@@ -73,7 +73,7 @@ function status(film) {
       film.lines.every((_, i) => ['pcm', 'wav'].some((e) => has(film, `work/voice/${String(i).padStart(2, '0')}.${e}`))) || !!(T && !T.draft && same),
     ],
     ['time', 'words timed', !!(T && !T.draft && same)],
-    ['music', 'music made', has(film, 'work/music.bin') || !!T?.audio],
+    ['music', 'music made', has(film, 'work/music.bin') || (!!T?.audio && !has(film, 'work/voice'))],
     ['mix', 'sound mixed', !!T?.audio],
     ['render', 'film rendered', has(film, `out/${film.name}.mp4`)],
   ];
