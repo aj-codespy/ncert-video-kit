@@ -1,0 +1,641 @@
+{
+ "class": 5,
+ "books": [
+  {
+   "id": "5-eemm1",
+   "ncertCode": "eemm1",
+   "subject": "Mathematics",
+   "title": "Maths Mela",
+   "page": "https://ncert.nic.in/textbook.php?eemm1=0-15",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "5-eemm1-01",
+     "n": 1,
+     "title": "We the Travellers: I",
+     "topics": [
+      "Nearest Tens (10s), Hundreds (100s), and Thousands (1,000s)",
+      "Finding Large Numbers Around Us"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eemm101.pdf"
+     }
+    },
+    {
+     "id": "5-eemm1-02",
+     "n": 2,
+     "title": "Fractions",
+     "topics": [
+      "Making Equivalent Fractions",
+      "Comparing Fractions: Same Denominator",
+      "Comparing Fractions: Same Numerator",
+      "Fractions Greater Than 1",
+      "Comparing Fractions With Reference to 1 (a whole)"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eemm102.pdf"
+     }
+    },
+    {
+     "id": "5-eemm1-03",
+     "n": 3,
+     "title": "Angles as Turns",
+     "topics": [
+      "Angle Measuring Tool"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eemm103.pdf"
+     }
+    },
+    {
+     "id": "5-eemm1-04",
+     "n": 4,
+     "title": "We the Travellers: II",
+     "topics": [
+      "Making Sums Equal",
+      "Fuel Arithmetic",
+      "Relationship Between Addition and Subtraction",
+      "More Fuel Arithmetic",
+      "Sums of Consecutive Numbers",
+      "The Longest Land Route: Adding Large Numbers",
+      "Subtracting Large Numbers",
+      "Quick Sums and Differences",
+      "Even and Odd Numbers"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eemm104.pdf"
+     }
+    },
+    {
+     "id": "5-eemm1-05",
+     "n": 5,
+     "title": "Far and Near",
+     "topics": [
+      "Different Units but Same Measure",
+      "Measuring Long Distances",
+      "Relationships between Different Units",
+      "Adding and Subtracting Lengths",
+      "Multiplying and Dividing Lengths"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eemm105.pdf"
+     }
+    },
+    {
+     "id": "5-eemm1-06",
+     "n": 6,
+     "title": "The Dairy Farm",
+     "topics": [
+      "Order of Numbers in Multiplication",
+      "Patterns in Multiplication by 10s and 100s",
+      "Many Ways to Multiply",
+      "Doubling and Halving",
+      "Nearest Multiple",
+      "Multiplication Patterns"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eemm106.pdf"
+     }
+    },
+    {
+     "id": "5-eemm1-07",
+     "n": 7,
+     "title": "Shapes and Patterns",
+     "topics": [
+      "Tiling and Tessellation",
+      "Tangram",
+      "Kites",
+      "Circle Designs",
+      "Cube Connections",
+      "Icosahedron and Dodecahedron"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eemm107.pdf"
+     }
+    },
+    {
+     "id": "5-eemm1-08",
+     "n": 8,
+     "title": "Weight and Capacity",
+     "topics": [
+      "Different Units but Same Measure",
+      "Comparison between Different Weights",
+      "Milligram",
+      "From Tiny to Big",
+      "More Operations on Weight",
+      "Measuring Capacity",
+      "Big to Small, Small to Big"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eemm108.pdf"
+     }
+    },
+    {
+     "id": "5-eemm1-09",
+     "n": 9,
+     "title": "Coconut Farm",
+     "topics": [
+      "Patterns in Division and Place Value",
+      "Mental Strategies for Division",
+      "Division Using Place Value",
+      "Mathematical Statements"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eemm109.pdf"
+     }
+    },
+    {
+     "id": "5-eemm1-10",
+     "n": 10,
+     "title": "Symmetrical Designs",
+     "topics": []
+    },
+    {
+     "id": "5-eemm1-11",
+     "n": 11,
+     "title": "Grandmother’s Quilt",
+     "topics": [
+      "Comparing Shapes"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eemm111.pdf"
+     }
+    },
+    {
+     "id": "5-eemm1-12",
+     "n": 12,
+     "title": "Racing Seconds",
+     "topics": [
+      "Conversion of Hours to Minutes"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eemm112.pdf"
+     }
+    },
+    {
+     "id": "5-eemm1-13",
+     "n": 13,
+     "title": "Animal Jumps",
+     "topics": []
+    },
+    {
+     "id": "5-eemm1-14",
+     "n": 14,
+     "title": "Maps and Locations",
+     "topics": [
+      "Finding Directions",
+      "Map of a Room",
+      "Locating the Animals in the Zoological Park (Zoo)"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eemm114.pdf"
+     }
+    },
+    {
+     "id": "5-eemm1-15",
+     "n": 15,
+     "title": "Data Through Pictures",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "5-eeev1",
+   "ncertCode": "eeev1",
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World",
+   "page": "https://ncert.nic.in/textbook.php?eeev1=0-10",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "5-eeev1-01",
+     "n": 1,
+     "title": "Water: The Essence of Life",
+     "topics": [
+      "Water has Different Forms",
+      "Water Cycle",
+      "Groundwater",
+      "Surface Water",
+      "Our Lifeline: Rivers in India",
+      "Life in Water",
+      "Types of Plants in Water"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eeev101.pdf"
+     }
+    },
+    {
+     "id": "5-eeev1-02",
+     "n": 2,
+     "title": "Journey of a River",
+     "topics": []
+    },
+    {
+     "id": "5-eeev1-03",
+     "n": 3,
+     "title": "The Mystery of Food",
+     "topics": [
+      "Food Spoilage",
+      "My Food, My Pride",
+      "Chew Right!",
+      "Teeth and Chewing",
+      "Oral Hygiene",
+      "The Danger of Choking",
+      "Food in Our Body"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eeev103.pdf"
+     }
+    },
+    {
+     "id": "5-eeev1-04",
+     "n": 4,
+     "title": "Our School: A Happy Place",
+     "topics": [
+      "Green School",
+      "Waste Management",
+      "Dripping Water",
+      "Greenery Around Us",
+      "Traffic Signs",
+      "Fire Safety",
+      "What We do Matters!"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/eeev104.pdf"
+     }
+    },
+    {
+     "id": "5-eeev1-05",
+     "n": 5,
+     "title": "Our Vibrant Country",
+     "topics": []
+    },
+    {
+     "id": "5-eeev1-06",
+     "n": 6,
+     "title": "Some Unique Places",
+     "topics": []
+    },
+    {
+     "id": "5-eeev1-07",
+     "n": 7,
+     "title": "Energy: How Things Work",
+     "topics": []
+    },
+    {
+     "id": "5-eeev1-08",
+     "n": 8,
+     "title": "Clothes: How Things are Made",
+     "topics": []
+    },
+    {
+     "id": "5-eeev1-09",
+     "n": 9,
+     "title": "Rhythms of Nature",
+     "topics": []
+    },
+    {
+     "id": "5-eeev1-10",
+     "n": 10,
+     "title": "Earth: Our Shared Home",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "5-eesa1",
+   "ncertCode": "eesa1",
+   "subject": "English",
+   "title": "Santoor",
+   "page": "https://ncert.nic.in/textbook.php?eesa1=0-10",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "5-eesa1-01",
+     "n": 1,
+     "title": "Papa’s Spectacles",
+     "topics": []
+    },
+    {
+     "id": "5-eesa1-02",
+     "n": 2,
+     "title": "Gone with the Scooter",
+     "topics": []
+    },
+    {
+     "id": "5-eesa1-03",
+     "n": 3,
+     "title": "The Rainbow",
+     "topics": []
+    },
+    {
+     "id": "5-eesa1-04",
+     "n": 4,
+     "title": "The Wise Parrot",
+     "topics": []
+    },
+    {
+     "id": "5-eesa1-05",
+     "n": 5,
+     "title": "The Frog",
+     "topics": []
+    },
+    {
+     "id": "5-eesa1-06",
+     "n": 6,
+     "title": "What a Tank!",
+     "topics": []
+    },
+    {
+     "id": "5-eesa1-07",
+     "n": 7,
+     "title": "Gilli Danda",
+     "topics": []
+    },
+    {
+     "id": "5-eesa1-08",
+     "n": 8,
+     "title": "The Decision of the Panchayat",
+     "topics": []
+    },
+    {
+     "id": "5-eesa1-09",
+     "n": 9,
+     "title": "Vocation",
+     "topics": []
+    },
+    {
+     "id": "5-eesa1-10",
+     "n": 10,
+     "title": "Glass Bangles",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "5-ehve1",
+   "ncertCode": "ehve1",
+   "subject": "Hindi",
+   "title": "Veena",
+   "page": "https://ncert.nic.in/textbook.php?ehve1=0-12",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Unicode PDF whose pdftotext output has shaping artefacts on the contents pages. The contents text needed three in-place corrections (listed in its header: a U+FFFD for the reph+ई of कुर्सी and two word-spacing splits), each confirmed against the rendered pages. Chapter 8's title is printed on two lines. Unnumbered supplementary pieces (पेड़ का जादू, जागो प्यारे, होली आई, होली आई, हाथी और चींटी, दो मेंढकों की यात्रा, घूमो-देखो, गगनयान) are not chapters and are not included. Every title was compared with the rendered contents page (PDF page 17, PDF page 18, PDF page 19).",
+   "chapters": [
+    {
+     "id": "5-ehve1-01",
+     "n": 1,
+     "title": "किरन",
+     "topics": []
+    },
+    {
+     "id": "5-ehve1-02",
+     "n": 2,
+     "title": "न्याय की कुर्सी",
+     "topics": []
+    },
+    {
+     "id": "5-ehve1-03",
+     "n": 3,
+     "title": "चाँद का कुरता",
+     "topics": []
+    },
+    {
+     "id": "5-ehve1-04",
+     "n": 4,
+     "title": "साङकेन",
+     "topics": []
+    },
+    {
+     "id": "5-ehve1-05",
+     "n": 5,
+     "title": "सुंदरिया",
+     "topics": []
+    },
+    {
+     "id": "5-ehve1-06",
+     "n": 6,
+     "title": "चतुर चित्रकार",
+     "topics": []
+    },
+    {
+     "id": "5-ehve1-07",
+     "n": 7,
+     "title": "मेरा बचपन",
+     "topics": []
+    },
+    {
+     "id": "5-ehve1-08",
+     "n": 8,
+     "title": "काजीरंगा राष्‍ट्रीय उद्यान की यात्रा",
+     "topics": []
+    },
+    {
+     "id": "5-ehve1-09",
+     "n": 9,
+     "title": "न्याय",
+     "topics": []
+    },
+    {
+     "id": "5-ehve1-10",
+     "n": 10,
+     "title": "तीन मछलियाँ",
+     "topics": []
+    },
+    {
+     "id": "5-ehve1-11",
+     "n": 11,
+     "title": "हमारे ये कलामंदिर",
+     "topics": []
+    },
+    {
+     "id": "5-ehve1-12",
+     "n": 12,
+     "title": "गंगा की कहानी",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "5-eebu1",
+   "ncertCode": "eebu1",
+   "subject": "Arts",
+   "title": "Bansuri",
+   "page": "https://ncert.nic.in/textbook.php?eebu1=0-19",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "5-eebu1-01",
+     "n": 1,
+     "title": "Objects on the Move",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-02",
+     "n": 2,
+     "title": "Peeping Out of the Window",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-03",
+     "n": 3,
+     "title": "Picturing Stories",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-04",
+     "n": 4,
+     "title": "Imaginary Beings",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-05",
+     "n": 5,
+     "title": "Spreading the Message",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-06",
+     "n": 6,
+     "title": "Create a Scene",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-07",
+     "n": 7,
+     "title": "Stitch it for a Story",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-08",
+     "n": 8,
+     "title": "Time, Team, Technique",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-09",
+     "n": 9,
+     "title": "View and Review",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-10",
+     "n": 10,
+     "title": "Sing and Play",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-11",
+     "n": 11,
+     "title": "Music Around Me",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-12",
+     "n": 12,
+     "title": "Sounds and Instruments",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-13",
+     "n": 13,
+     "title": "Building Blocks",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-14",
+     "n": 14,
+     "title": "Ideas and Inspiration",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-15",
+     "n": 15,
+     "title": "My Everyday Activities in Modes of Dance",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-16",
+     "n": 16,
+     "title": "Dancing with Rhythm and Tempos",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-17",
+     "n": 17,
+     "title": "Dances of My Nation",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-18",
+     "n": 18,
+     "title": "My Dance Expresses Emotions and Narrates Stories",
+     "topics": []
+    },
+    {
+     "id": "5-eebu1-19",
+     "n": 19,
+     "title": "My Dance and Your Dance",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "5-eeky1",
+   "ncertCode": "eeky1",
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga",
+   "page": "https://ncert.nic.in/textbook.php?eeky1=0-3",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "5-eeky1-01",
+     "n": 1,
+     "title": "Throwing and Catching",
+     "topics": []
+    },
+    {
+     "id": "5-eeky1-02",
+     "n": 2,
+     "title": "Kicking and Receiving",
+     "topics": []
+    },
+    {
+     "id": "5-eeky1-03",
+     "n": 3,
+     "title": "Strike the Object",
+     "topics": []
+    },
+    {
+     "id": "5-eeky1-04",
+     "n": 4,
+     "title": "Little Steps",
+     "topics": []
+    },
+    {
+     "id": "5-eeky1-05",
+     "n": 5,
+     "title": "Local and Traditional Games",
+     "topics": []
+    },
+    {
+     "id": "5-eeky1-06",
+     "n": 6,
+     "title": "Yoga for Daily Life",
+     "topics": []
+    },
+    {
+     "id": "5-eeky1-07",
+     "n": 7,
+     "title": "Yoga Sadhana",
+     "topics": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "class": 1,
+ "books": [
+  {
+   "id": "1-aejm1",
+   "ncertCode": "aejm1",
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics",
+   "page": "https://ncert.nic.in/textbook.php?aejm1=0-13",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "1-aejm1-01",
+     "n": 1,
+     "title": "Finding the Furry Cat! (Pre-number Concepts)",
+     "topics": []
+    },
+    {
+     "id": "1-aejm1-02",
+     "n": 2,
+     "title": "What is Long? What is Round? (Shapes)",
+     "topics": []
+    },
+    {
+     "id": "1-aejm1-03",
+     "n": 3,
+     "title": "Mango Treat (Numbers 1 to 9)",
+     "topics": []
+    },
+    {
+     "id": "1-aejm1-04",
+     "n": 4,
+     "title": "Making 10 (Numbers 10 to 20)",
+     "topics": []
+    },
+    {
+     "id": "1-aejm1-05",
+     "n": 5,
+     "title": "How Many? (Addition and Subtraction of Single Digit Numbers)",
+     "topics": []
+    },
+    {
+     "id": "1-aejm1-06",
+     "n": 6,
+     "title": "Vegetable Farm (Addition and Subtraction up to 20)",
+     "topics": []
+    },
+    {
+     "id": "1-aejm1-07",
+     "n": 7,
+     "title": "Lina’s Family (Measurement)",
+     "topics": []
+    },
+    {
+     "id": "1-aejm1-08",
+     "n": 8,
+     "title": "Fun with Numbers (Numbers 21 to 99)",
+     "topics": []
+    },
+    {
+     "id": "1-aejm1-09",
+     "n": 9,
+     "title": "Utsav (Patterns)",
+     "topics": []
+    },
+    {
+     "id": "1-aejm1-10",
+     "n": 10,
+     "title": "How do I Spend my Day? (Time)",
+     "topics": []
+    },
+    {
+     "id": "1-aejm1-11",
+     "n": 11,
+     "title": "How Many Times? (Multiplication)",
+     "topics": []
+    },
+    {
+     "id": "1-aejm1-12",
+     "n": 12,
+     "title": "How Much Can We Spend? (Money)",
+     "topics": []
+    },
+    {
+     "id": "1-aejm1-13",
+     "n": 13,
+     "title": "So Many Toys (Data Handling)",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "1-aemr1",
+   "ncertCode": "aemr1",
+   "subject": "English",
+   "title": "Mridang",
+   "page": "https://ncert.nic.in/textbook.php?aemr1=0-9",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "1-aemr1-01",
+     "n": 1,
+     "title": "Two Little Hands",
+     "topics": []
+    },
+    {
+     "id": "1-aemr1-02",
+     "n": 2,
+     "title": "Greetings",
+     "topics": []
+    },
+    {
+     "id": "1-aemr1-03",
+     "n": 3,
+     "title": "Picture Time",
+     "topics": []
+    },
+    {
+     "id": "1-aemr1-04",
+     "n": 4,
+     "title": "The Cap-seller and the Monkeys",
+     "topics": []
+    },
+    {
+     "id": "1-aemr1-05",
+     "n": 5,
+     "title": "A Farm",
+     "topics": []
+    },
+    {
+     "id": "1-aemr1-06",
+     "n": 6,
+     "title": "Fun with Pictures",
+     "topics": []
+    },
+    {
+     "id": "1-aemr1-07",
+     "n": 7,
+     "title": "The Food we Eat",
+     "topics": []
+    },
+    {
+     "id": "1-aemr1-08",
+     "n": 8,
+     "title": "The Four Seasons",
+     "topics": []
+    },
+    {
+     "id": "1-aemr1-09",
+     "n": 9,
+     "title": "Anandi’s Rainbow",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "1-ahsr1",
+   "ncertCode": "ahsr1",
+   "subject": "Hindi",
+   "title": "Sarangi",
+   "page": "https://ncert.nic.in/textbook.php?ahsr1=0-19",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles copied verbatim (no Unicode normalisation) from pdftotext output of the official PDFs. The txt concatenates, unmodified, the prelims Contents page(s) in -layout and -raw mode and page 1 of every chapter PDF in -raw and default mode, each under a header naming the PDF URL and mode; a two-line heading is joined with one space. A title was accepted only when two extractions agree on the exact code-point sequence (the Contents -raw text keeps the correct glyph order but drops word spaces) and it passes Devanagari shaping checks; the prelims -layout text alone garbles some titles (vowel signs out of order). Genre tags printed after titles in the Contents, such as \"(कविता)\", are not part of the title. Exception: for chapter(s) 15 the Contents entry is garbled, so the title is confirmed only by the chapter opening page (its -raw and default-mode text, or default mode alone), within a small edit distance of the garbled entry.",
+   "chapters": [
+    {
+     "id": "1-ahsr1-01",
+     "n": 1,
+     "title": "मीना का परिवार",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-02",
+     "n": 2,
+     "title": "दादा-दादी",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-03",
+     "n": 3,
+     "title": "रीना का दिन",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-04",
+     "n": 4,
+     "title": "रानी भी",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-05",
+     "n": 5,
+     "title": "मिठाई",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-06",
+     "n": 6,
+     "title": "तीन साथी",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-07",
+     "n": 7,
+     "title": "वाह, मेरे घोड़े!",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-08",
+     "n": 8,
+     "title": "खतरे में साँप",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-09",
+     "n": 9,
+     "title": "आलू की सड़क",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-10",
+     "n": 10,
+     "title": "झूलम-झूली",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-11",
+     "n": 11,
+     "title": "भुट्टे",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-12",
+     "n": 12,
+     "title": "फूली रोटी",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-13",
+     "n": 13,
+     "title": "मेला",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-14",
+     "n": 14,
+     "title": "बरखा और मेघा",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-15",
+     "n": 15,
+     "title": "होली",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-16",
+     "n": 16,
+     "title": "जन्मदिवस पर पेड़ लगाओ",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-17",
+     "n": 17,
+     "title": "हवा",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-18",
+     "n": 18,
+     "title": "कितनी प्यारी है ये दुनिया",
+     "topics": []
+    },
+    {
+     "id": "1-ahsr1-19",
+     "n": 19,
+     "title": "चाँद का बच्चा",
+     "topics": []
+    }
+   ]
+  }
+ ]
+}

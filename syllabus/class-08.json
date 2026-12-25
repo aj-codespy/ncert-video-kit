@@ -1,0 +1,1014 @@
+{
+ "class": 8,
+ "books": [
+  {
+   "id": "8-hegp1",
+   "ncertCode": "hegp1",
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I",
+   "page": "https://ncert.nic.in/textbook.php?hegp1=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/hegp101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "8-hegp1-01",
+     "n": 1,
+     "title": "A Square and A Cube",
+     "topics": [
+      "Square Numbers",
+      "Cubic Numbers",
+      "A Pinch of History"
+     ]
+    },
+    {
+     "id": "8-hegp1-02",
+     "n": 2,
+     "title": "Power Play",
+     "topics": [
+      "Experiencing the Power Play",
+      "Exponential Notation and Operations",
+      "The Other Side of Powers",
+      "Powers of 10",
+      "Did You Ever Wonder?"
+     ]
+    },
+    {
+     "id": "8-hegp1-03",
+     "n": 3,
+     "title": "A Story of Numbers",
+     "topics": [
+      "Reema’s Curiosity",
+      "Some Early Number Systems",
+      "The Idea of a Base"
+     ]
+    },
+    {
+     "id": "8-hegp1-04",
+     "n": 4,
+     "title": "Quadrilaterals",
+     "topics": [
+      "Rectangles and Squares",
+      "Angles in a Quadrilateral",
+      "More Quadrilaterals with Parallel Opposite Sides",
+      "Quadrilaterals with Equal Sidelengths",
+      "Playing with Quadrilaterals",
+      "Kite and Trapezium"
+     ]
+    },
+    {
+     "id": "8-hegp1-05",
+     "n": 5,
+     "title": "Number Play",
+     "topics": [
+      "Is This a Multiple Of?",
+      "Checking Divisibility Quickly",
+      "Digits in Disguise"
+     ]
+    },
+    {
+     "id": "8-hegp1-06",
+     "n": 6,
+     "title": "We Distribute, Yet Things Multiply",
+     "topics": [
+      "Some Properties of Multiplication",
+      "Special Cases of the Distributive Property",
+      "Mind the Mistake, Mend the Mistake",
+      "This Way or That Way, All Ways Lead to the Bay"
+     ]
+    },
+    {
+     "id": "8-hegp1-07",
+     "n": 7,
+     "title": "Proportional Reasoning-1",
+     "topics": [
+      "Observing Similarity in Change",
+      "Ratios",
+      "Ratios in their Simplest Form",
+      "Problem Solving with Proportional Reasoning",
+      "Sharing, but Not Equally!",
+      "Unit Conversions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8-hegp2",
+   "ncertCode": "hegp2",
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II",
+   "page": "https://ncert.nic.in/textbook.php?hegp2=0-7",
+   "edition": "First Edition December 2025 Pausha 1947",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/hegp201.pdf"
+   },
+   "chapters": [
+    {
+     "id": "8-hegp2-01",
+     "n": 1,
+     "title": "Fractions in Disguise",
+     "topics": [
+      "Fractions as Percentages",
+      "Percentage of Some Quantity",
+      "Using Percentages"
+     ]
+    },
+    {
+     "id": "8-hegp2-02",
+     "n": 2,
+     "title": "The Baudhayana-Pythagoras Theorem",
+     "topics": [
+      "Doubling a Square",
+      "Halving a Square",
+      "Hypotenuse of an Isosceles Right Triangle",
+      "Combining Two Different Squares",
+      "Right Triangles Having Integer Sidelengths",
+      "A Long-Standing Open Problem"
+     ]
+    },
+    {
+     "id": "8-hegp2-03",
+     "n": 3,
+     "title": "Proportional Reasoning-2",
+     "topics": [
+      "Proportionality: A Quick Recap",
+      "Ratios in Maps",
+      "Ratios with More than 2 Terms",
+      "Dividing a Whole in a Given Ratio",
+      "A Slice of the Pie",
+      "Inverse Proportions"
+     ]
+    },
+    {
+     "id": "8-hegp2-04",
+     "n": 4,
+     "title": "Exploring Some Geometric Themes",
+     "topics": [
+      "Fractals",
+      "Visualising Solids"
+     ]
+    },
+    {
+     "id": "8-hegp2-05",
+     "n": 5,
+     "title": "Tales by Dots and Lines",
+     "topics": [
+      "The Balancing Act",
+      "Visualising and Interpreting Data"
+     ]
+    },
+    {
+     "id": "8-hegp2-06",
+     "n": 6,
+     "title": "Algebra Play",
+     "topics": [
+      "Thinking about ‘Think of a Number’ Tricks",
+      "Number Pyramids",
+      "Fun with Grids",
+      "The Largest Product",
+      "Decoding Divisibility Tricks"
+     ]
+    },
+    {
+     "id": "8-hegp2-07",
+     "n": 7,
+     "title": "Area",
+     "topics": [
+      "Rectangle and Squares"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8-hecu1",
+   "ncertCode": "hecu1",
+   "subject": "Science",
+   "title": "Curiosity",
+   "page": "https://ncert.nic.in/textbook.php?hecu1=0-13",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/hecu101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "8-hecu1-01",
+     "n": 1,
+     "title": "Exploring the Investigative World of Science",
+     "topics": []
+    },
+    {
+     "id": "8-hecu1-02",
+     "n": 2,
+     "title": "The Invisible Living World: Beyond Our Naked Eye",
+     "topics": [
+      "What Is a Cell?",
+      "What Are the Levels of Organisation in the Body of a Living Organism?",
+      "What Are Microorganisms?",
+      "How Are We Connected to Microbes?",
+      "Why Is Cell Considered to Be a Basic Unit of Life?"
+     ]
+    },
+    {
+     "id": "8-hecu1-03",
+     "n": 3,
+     "title": "Health: The Ultimate Treasure",
+     "topics": [
+      "Health: Is It More Than Not Falling Sick?",
+      "How Can We Stay Healthy?",
+      "How Do We Know That We Are Unwell?",
+      "Diseases: What Are the Causes and Types?",
+      "How to Prevent and Control Diseases?"
+     ]
+    },
+    {
+     "id": "8-hecu1-04",
+     "n": 4,
+     "title": "Electricity: Magnetic and Heating Effects",
+     "topics": [
+      "Does an Electric Current Have a Magnetic Effect?",
+      "Does a Current Carrying Wire Get Hot?",
+      "How Does a Battery Generate Electricity?"
+     ]
+    },
+    {
+     "id": "8-hecu1-05",
+     "n": 5,
+     "title": "Exploring Forces",
+     "topics": [
+      "What Is a Force?",
+      "What Can a Force Do to the Objects on Which It Is Applied?",
+      "Are Forces an Interaction Between Two or More Objects?",
+      "What Are the Different Types of Forces?",
+      "Weight and Its Measurement",
+      "Floating and Sinking"
+     ]
+    },
+    {
+     "id": "8-hecu1-06",
+     "n": 6,
+     "title": "Pressure, Winds, Storms, and Cyclones",
+     "topics": [
+      "Pressure",
+      "Pressure Exerted by Air",
+      "Formation of Wind",
+      "High-Speed Winds Result in Lowering of Air Pressure",
+      "Storms, Thunderstorms, and Lightning",
+      "Cyclone"
+     ]
+    },
+    {
+     "id": "8-hecu1-07",
+     "n": 7,
+     "title": "Particulate Nature of Matter",
+     "topics": [
+      "What Is Matter Composed of?",
+      "What Decides Different States of Matter?",
+      "How Does the Interparticle Spacing Differ in the Three States of Matter?",
+      "How Particles Move in Different States of Matter?"
+     ]
+    },
+    {
+     "id": "8-hecu1-08",
+     "n": 8,
+     "title": "Nature of Matter: Elements, Compounds, and Mixtures",
+     "topics": [
+      "What Are Mixtures?",
+      "What Are Pure Substances?",
+      "What Are the Types of Pure Substances?",
+      "How Do We Use Elements, Compounds, and Mixtures?",
+      "What Are Minerals?"
+     ]
+    },
+    {
+     "id": "8-hecu1-09",
+     "n": 9,
+     "title": "The Amazing World of Solutes, Solvents, and Solutions",
+     "topics": [
+      "What Are Solute, Solvent, and Solution?",
+      "How Much Solute Can a Fixed Amount of Solvent Dissolve?",
+      "Solubility of Gases",
+      "Why Do Objects Float or Sink in Water?",
+      "What Is Density?"
+     ]
+    },
+    {
+     "id": "8-hecu1-10",
+     "n": 10,
+     "title": "Light: Mirrors and Lenses",
+     "topics": [
+      "What Are Spherical Mirrors?",
+      "What Are the Characteristics of Images Formed by Spherical Mirrors?",
+      "What Are the Laws of Reflection?",
+      "What Is a Lens?"
+     ]
+    },
+    {
+     "id": "8-hecu1-11",
+     "n": 11,
+     "title": "Keeping Time with the Skies",
+     "topics": [
+      "How Does the Moon’s Appearance Change and Why?",
+      "How Did Calendars Come into Existence?",
+      "Are Festivals Related to Astronomical Phenomena?",
+      "Why Do We Launch Artificial Satellites in Space?"
+     ]
+    },
+    {
+     "id": "8-hecu1-12",
+     "n": 12,
+     "title": "How Nature Works in Harmony",
+     "topics": [
+      "How Do We Experience and Interpret Our Surroundings?",
+      "Who All Live Together in Nature?",
+      "Does Every Organism in a Community Matter?",
+      "What Are the Different Types of Interactions Among Organisms and their Surroundings?",
+      "Who Eats Whom?",
+      "What Happens to Waste in Nature?",
+      "How Does One Change Lead to Another?",
+      "How Do Interactions Maintain Balance in Ecosystems?",
+      "What Are the Benefits of an Ecosystem?"
+     ]
+    },
+    {
+     "id": "8-hecu1-13",
+     "n": 13,
+     "title": "Our Home: Earth, a Unique Life Sustaining Planet",
+     "topics": [
+      "Why Is Earth a Unique Planet?",
+      "What Do the Planets of Our Solar System Look Like?",
+      "What Makes the Earth Suitable for Life to Exist",
+      "What Allows Life to Be Sustained on Earth?",
+      "What Keeps Life from Disappearing?",
+      "What Are the Threats to Life on Earth?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8-hees1",
+   "ncertCode": "hees1",
+   "subject": "Social Science",
+   "title": "Exploring Society: India and Beyond Part I",
+   "page": "https://ncert.nic.in/textbook.php?hees1=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "8-hees1-01",
+     "n": 1,
+     "title": "Natural Resources and Their Use",
+     "topics": []
+    },
+    {
+     "id": "8-hees1-02",
+     "n": 2,
+     "title": "Reshaping India’s Political Map",
+     "topics": []
+    },
+    {
+     "id": "8-hees1-03",
+     "n": 3,
+     "title": "The Rise of the Marathas",
+     "topics": []
+    },
+    {
+     "id": "8-hees1-04",
+     "n": 4,
+     "title": "The Colonial Era in India",
+     "topics": []
+    },
+    {
+     "id": "8-hees1-05",
+     "n": 5,
+     "title": "Universal Franchise and India’s Electoral System",
+     "topics": []
+    },
+    {
+     "id": "8-hees1-06",
+     "n": 6,
+     "title": "The Parliamentary System: Legislature and Executive",
+     "topics": []
+    },
+    {
+     "id": "8-hees1-07",
+     "n": 7,
+     "title": "Factors of Production",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "8-hees2",
+   "ncertCode": "hees2",
+   "subject": "Social Science",
+   "title": "Exploring Society: India and Beyond Part II",
+   "page": "https://ncert.nic.in/textbook.php?hees2=0-8",
+   "edition": "First Edition June 2026 Jyeshtha 1948",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "8-hees2-01",
+     "n": 1,
+     "title": "World Geography: Some Glimpses",
+     "topics": []
+    },
+    {
+     "id": "8-hees2-02",
+     "n": 2,
+     "title": "India’s Long Road to Independence",
+     "topics": []
+    },
+    {
+     "id": "8-hees2-03",
+     "n": 3,
+     "title": "A Journey Through Indian Architecture",
+     "topics": []
+    },
+    {
+     "id": "8-hees2-04",
+     "n": 4,
+     "title": "The Role of the Judiciary in Our Society",
+     "topics": []
+    },
+    {
+     "id": "8-hees2-05",
+     "n": 5,
+     "title": "Citizenship: Rights and Duties",
+     "topics": []
+    },
+    {
+     "id": "8-hees2-06",
+     "n": 6,
+     "title": "Dynamics of Population",
+     "topics": []
+    },
+    {
+     "id": "8-hees2-07",
+     "n": 7,
+     "title": "India’s Urban Landscape",
+     "topics": []
+    },
+    {
+     "id": "8-hees2-08",
+     "n": 8,
+     "title": "Cultural Currents: 13th to 17th Centuries",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "8-hepr1",
+   "ncertCode": "hepr1",
+   "subject": "English",
+   "title": "Poorvi",
+   "page": "https://ncert.nic.in/textbook.php?hepr1=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Site lists 5 parts (units); contents has 5 units containing 15 lessons, kept as chapters.",
+   "chapters": [
+    {
+     "id": "8-hepr1-01",
+     "n": 1,
+     "title": "The Wit that Won Hearts",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-02",
+     "n": 2,
+     "title": "A Concrete Example",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-03",
+     "n": 3,
+     "title": "Wisdom Paves the Way",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-04",
+     "n": 4,
+     "title": "A Tale of Valour: Major Somnath Sharma and the Battle of Badgam",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-05",
+     "n": 5,
+     "title": "Somebody’s Mother",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-06",
+     "n": 6,
+     "title": "Verghese Kurien: I Too Had A Dream",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-07",
+     "n": 7,
+     "title": "The Case of the Fifth Word",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-08",
+     "n": 8,
+     "title": "The Magic Brush of Dreams",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-09",
+     "n": 9,
+     "title": "Spectacular Wonders",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-10",
+     "n": 10,
+     "title": "The Cherry Tree",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-11",
+     "n": 11,
+     "title": "Harvest Hymn",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-12",
+     "n": 12,
+     "title": "Waiting for the Rain",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-13",
+     "n": 13,
+     "title": "Feathered Friend",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-14",
+     "n": 14,
+     "title": "Magnifying Glass",
+     "topics": []
+    },
+    {
+     "id": "8-hepr1-15",
+     "n": 15,
+     "title": "Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "8-hhml1",
+   "ncertCode": "hhml1",
+   "subject": "Hindi",
+   "title": "Malhar",
+   "page": "https://ncert.nic.in/textbook.php?hhml1=0-10",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Unicode PDF with shaping artefacts (doubled conjuncts, split words) in pdftotext output. The contents text needed three in-place corrections (listed in its header; 'एक आ‍शीर््ववाद' had a doubled र््व and a stray ZWJ), each confirmed against the rendered page. Genre tags such as '(कविता)' are not part of the title; the '(पढ़ने के लिए)' supplementary readings are not chapters. Zero-width joiners inside स्‍वदेश and स्‍वप्‍न are kept as extracted. Every title was compared with the rendered contents page (PDF page 17).",
+   "chapters": [
+    {
+     "id": "8-hhml1-01",
+     "n": 1,
+     "title": "स्‍वदेश",
+     "topics": []
+    },
+    {
+     "id": "8-hhml1-02",
+     "n": 2,
+     "title": "दो गौरैया",
+     "topics": []
+    },
+    {
+     "id": "8-hhml1-03",
+     "n": 3,
+     "title": "एक आशीर्वाद",
+     "topics": []
+    },
+    {
+     "id": "8-hhml1-04",
+     "n": 4,
+     "title": "हरिद्वार",
+     "topics": []
+    },
+    {
+     "id": "8-hhml1-05",
+     "n": 5,
+     "title": "कबीर के दोहे",
+     "topics": []
+    },
+    {
+     "id": "8-hhml1-06",
+     "n": 6,
+     "title": "एक टोकरी भर मिट्टी",
+     "topics": []
+    },
+    {
+     "id": "8-hhml1-07",
+     "n": 7,
+     "title": "मत बाँधो",
+     "topics": []
+    },
+    {
+     "id": "8-hhml1-08",
+     "n": 8,
+     "title": "नए मेहमान",
+     "topics": []
+    },
+    {
+     "id": "8-hhml1-09",
+     "n": 9,
+     "title": "आदमी का अनुपात",
+     "topics": []
+    },
+    {
+     "id": "8-hhml1-10",
+     "n": 10,
+     "title": "तरुण के स्‍वप्‍न",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "8-hsde1",
+   "ncertCode": "hsde1",
+   "subject": "Sanskrit",
+   "title": "Deepakam",
+   "page": "https://ncert.nic.in/textbook.php?hsde1=0-16",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles copied verbatim (no Unicode normalisation) from pdftotext output of the official PDFs. The txt concatenates, unmodified, the prelims Contents page(s) in -layout and -raw mode and page 1 of every chapter PDF in -raw and default mode, each under a header naming the PDF URL and mode; a two-line heading is joined with one space. A title was accepted only when two extractions agree on the exact code-point sequence (the Contents -raw text keeps the correct glyph order but drops word spaces) and it passes Devanagari shaping checks; the prelims -layout text alone garbles some titles (vowel signs out of order). Genre tags printed after titles in the Contents, such as \"(कविता)\", are not part of the title.",
+   "chapters": [
+    {
+     "id": "8-hsde1-01",
+     "n": 1,
+     "title": "संगच्छध्वं संवदध्वम्",
+     "topics": []
+    },
+    {
+     "id": "8-hsde1-02",
+     "n": 2,
+     "title": "अल्पानामपि वस्तूनां संहतिः कार्यसाधिका",
+     "topics": []
+    },
+    {
+     "id": "8-hsde1-03",
+     "n": 3,
+     "title": "सुभाषितरसं पीत्वा जीवनं सफलं कुरु",
+     "topics": []
+    },
+    {
+     "id": "8-hsde1-04",
+     "n": 4,
+     "title": "प्रणम्यो देशभक्तोऽयं गोपबन्धुर्महामनाः",
+     "topics": []
+    },
+    {
+     "id": "8-hsde1-05",
+     "n": 5,
+     "title": "गीता सुगीता कर्तव्या",
+     "topics": []
+    },
+    {
+     "id": "8-hsde1-06",
+     "n": 6,
+     "title": "डिजि‍भारतम् - युगपरिवर्तनम्",
+     "topics": []
+    },
+    {
+     "id": "8-hsde1-07",
+     "n": 7,
+     "title": "मञ्जुलमञ्जूषा सुन्दरसुरभाषा",
+     "topics": []
+    },
+    {
+     "id": "8-hsde1-08",
+     "n": 8,
+     "title": "पश्यत कोणमैशान्यं भारतस्य मनोहरम्",
+     "topics": []
+    },
+    {
+     "id": "8-hsde1-09",
+     "n": 9,
+     "title": "कोऽरुक् ? कोऽरुक् ? कोऽरुक् ?",
+     "topics": []
+    },
+    {
+     "id": "8-hsde1-10",
+     "n": 10,
+     "title": "सन्निमित्ते वरं त्यागः (क-भागः)",
+     "topics": []
+    },
+    {
+     "id": "8-hsde1-11",
+     "n": 11,
+     "title": "सन्निमित्ते वरं त्यागः (ख-भागः)",
+     "topics": []
+    },
+    {
+     "id": "8-hsde1-12",
+     "n": 12,
+     "title": "सम्यग्वर्णप्रयोगेण ब्रह्मलोके महीयते",
+     "topics": []
+    },
+    {
+     "id": "8-hsde1-13",
+     "n": 13,
+     "title": "वर्णोच्चारण-शिक्षा १",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "8-hekr1",
+   "ncertCode": "hekr1",
+   "subject": "Arts",
+   "title": "Kriti",
+   "page": "https://ncert.nic.in/textbook.php?hekr1=0-19",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "8-hekr1-01",
+     "n": 1,
+     "title": "Bringing Words Alive: Play Reading",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-02",
+     "n": 2,
+     "title": "One Stage, Many Scripts",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-03",
+     "n": 3,
+     "title": "From Page to Stage",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-04",
+     "n": 4,
+     "title": "Applause and Advice",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-05",
+     "n": 5,
+     "title": "Discovering the Elements of Music",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-06",
+     "n": 6,
+     "title": "Musical Instruments",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-07",
+     "n": 7,
+     "title": "Indian Classical Music",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-08",
+     "n": 8,
+     "title": "Inspiration and Imagination",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-09",
+     "n": 9,
+     "title": "My World of Music",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-10",
+     "n": 10,
+     "title": "Inner Dynamics of Dance",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-11",
+     "n": 11,
+     "title": "Pan Indian Dance Forms",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-12",
+     "n": 12,
+     "title": "Dance for Well-being",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-13",
+     "n": 13,
+     "title": "Innovation, Inclusivity and Inspiring Change",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-14",
+     "n": 14,
+     "title": "A Presentation of Dance and Choreography",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-15",
+     "n": 15,
+     "title": "Elements and Principles of Visual Art and Design",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-16",
+     "n": 16,
+     "title": "Still Life in Colour",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-17",
+     "n": 17,
+     "title": "People in Places",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-18",
+     "n": 18,
+     "title": "Arts of the People, With the People, For the People",
+     "topics": []
+    },
+    {
+     "id": "8-hekr1-19",
+     "n": 19,
+     "title": "Campaign for Art Awareness",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "8-heky1",
+   "ncertCode": "heky1",
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra",
+   "page": "https://ncert.nic.in/textbook.php?heky1=0-6",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The book is organised in units of activities, not numbered chapters: each unit is given as a chapter and its listed activities as topics.",
+   "chapters": [
+    {
+     "id": "8-heky1-01",
+     "n": 1,
+     "title": "Foundations of Physical Education and Well-being",
+     "topics": [
+      "Horse Vault Race",
+      "Progressive Mass Drill",
+      "Baraf Pānī",
+      "Chār Tālī",
+      "Conduction Relay",
+      "Motion-in-Action Relay",
+      "Breathing in Action",
+      "Flex and React Challenge",
+      "Move Like a Machine",
+      "Adapt and Achieve"
+     ]
+    },
+    {
+     "id": "8-heky1-02",
+     "n": 2,
+     "title": "Physical and Motor Fitness",
+     "topics": [
+      "Crawl to the Front",
+      "Rock-Paper-Championship Run",
+      "Modified Triathlon Activity",
+      "Pass, Sit, and Score",
+      "Crab Crawl Ball Relay",
+      "Hitting Running Target Game",
+      "Kick Volleyball",
+      "Ropeless Tug of War",
+      "Swāsthya Dauḍ"
+     ]
+    },
+    {
+     "id": "8-heky1-03",
+     "n": 3,
+     "title": "Fundamental Skills of Sports – Athletics",
+     "topics": [
+      "Crouch or Sitting Start",
+      "Chase and Tag",
+      "Reaction Game",
+      "Long Jump",
+      "Standing Broad Jump",
+      "Hopping",
+      "Making an Arch",
+      "Landing",
+      "High Jump",
+      "Heading Suspended Ball",
+      "Trikoṇa Kainchī Kūda",
+      "Putting ball"
+     ]
+    },
+    {
+     "id": "8-heky1-04",
+     "n": 4,
+     "title": "Fundamental Skills of Sports – Table Tennis",
+     "topics": [
+      "Grip",
+      "Footwork",
+      "Forehand Push",
+      "Backhand Push",
+      "Basic Service",
+      "Topspin Service",
+      "Backspin Service",
+      "Forehand Drive",
+      "Backhand Drive",
+      "Forehand Topspin",
+      "Backhand Topspin",
+      "Smash",
+      "Table Tennis Game"
+     ]
+    },
+    {
+     "id": "8-heky1-05",
+     "n": 5,
+     "title": "Fundamental Skills of Sports – Volleyball",
+     "topics": [
+      "Underhand Pass",
+      "Overhead Pass",
+      "Underhand Serve",
+      "Overhead Serve",
+      "Setting",
+      "Spike",
+      "Block",
+      "Dig",
+      "Ball Rotation Activity",
+      "Ace Accuracy Contest",
+      "Ball Throw Activity",
+      "11-Point Match"
+     ]
+    },
+    {
+     "id": "8-heky1-06",
+     "n": 6,
+     "title": "Yoga",
+     "topics": [
+      "Yoga for Daily Life",
+      "Yoga Sādhanā",
+      "Āsanā",
+      "Prānāyāma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8-hekb1",
+   "ncertCode": "hekb1",
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh",
+   "page": "https://ncert.nic.in/textbook.php?hekb1=0-7",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "8-hekb1-01",
+     "n": 1,
+     "title": "Hydroponics: Growing Plants without Soil",
+     "topics": []
+    },
+    {
+     "id": "8-hekb1-02",
+     "n": 2,
+     "title": "Feeding and Caring for Farm Animals",
+     "topics": []
+    },
+    {
+     "id": "8-hekb1-03",
+     "n": 3,
+     "title": "Working with Wood and Bamboo",
+     "topics": []
+    },
+    {
+     "id": "8-hekb1-04",
+     "n": 4,
+     "title": "Home Automation",
+     "topics": []
+    },
+    {
+     "id": "8-hekb1-05",
+     "n": 5,
+     "title": "Water Audit for Water Management",
+     "topics": []
+    },
+    {
+     "id": "8-hekb1-06",
+     "n": 6,
+     "title": "Creating Advertisements",
+     "topics": []
+    }
+   ]
+  }
+ ]
+}

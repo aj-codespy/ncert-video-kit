@@ -1,0 +1,1312 @@
+{
+ "class": 9,
+ "books": [
+  {
+   "id": "9-iemh1",
+   "ncertCode": "iemh1",
+   "subject": "Mathematics",
+   "title": "Ganita Manjari Part I",
+   "page": "https://ncert.nic.in/textbook.php?iemh1=0-8",
+   "edition": "First Edition April 2026 Chaitra 1948",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook.php?iemh1=0-8"
+   },
+   "chapters": [
+    {
+     "id": "9-iemh1-01",
+     "n": 1,
+     "title": "Orienting Yourself: The Use of Coordinates",
+     "topics": [
+      "Settling In",
+      "The 2-d Cartesian Coordinate System",
+      "Distance Between Two Points in the 2-D Plane"
+     ]
+    },
+    {
+     "id": "9-iemh1-02",
+     "n": 2,
+     "title": "Introduction to Linear Polynomials",
+     "topics": [
+      "Linear Polynomials",
+      "Exploring linear patterns",
+      "Linear growth and linear decay",
+      "Linear Relationships",
+      "Visualising linear relationships"
+     ]
+    },
+    {
+     "id": "9-iemh1-03",
+     "n": 3,
+     "title": "The World of Numbers",
+     "topics": [
+      "The Dawn of Mathematics: The Human Need to Count",
+      "The Revolution of Śhūnya: When Nothing Became Something",
+      "Integers: Expanding the Horizon",
+      "Filling the Spaces: Fractions and Rational Numbers",
+      "Irrational Numbers",
+      "Real Numbers: Decimals and Cyclic Patterns"
+     ]
+    },
+    {
+     "id": "9-iemh1-04",
+     "n": 4,
+     "title": "Exploring Algebraic Identities",
+     "topics": [
+      "Visualising Identities",
+      "Factorisation of Algebraic Expressions Using Identities",
+      "More Identities",
+      "Factorisation Using Algebra Tiles",
+      "Factorisation Without Using Algebra Tiles",
+      "Finding New Identities",
+      "Simplifying Rational Expressions"
+     ]
+    },
+    {
+     "id": "9-iemh1-05",
+     "n": 5,
+     "title": "I’m Up and Down, and Round and Round",
+     "topics": [
+      "Symmetries of a Circle",
+      "How Many Circles?",
+      "Chords and the Angles They Subtend",
+      "Midpoints and Perpendicular Bisectors of Chords",
+      "Distance of Chords from the Centre",
+      "Angles Subtended by an Arc",
+      "Concyclicity of Points"
+     ]
+    },
+    {
+     "id": "9-iemh1-06",
+     "n": 6,
+     "title": "Measuring Space: Perimeter and Area",
+     "topics": [
+      "Perimeter of a Shape",
+      "Perimeter of a Circle: The C/D Ratio",
+      "π Is Irrational",
+      "Length of an Arc of a Circle",
+      "Problems, Puzzles, and Paradoxes on Perimeter",
+      "Area of a Rectangle",
+      "Area of a Parallelogram",
+      "Area of a Triangle",
+      "Squaring a Rectangle",
+      "Area of a Circle"
+     ]
+    },
+    {
+     "id": "9-iemh1-07",
+     "n": 7,
+     "title": "The Mathematics of Maybe: Introduction to Probability",
+     "topics": [
+      "What is Probability?",
+      "Measuring Probability Objectively",
+      "Elements of Probability: Sample Spaces and Events",
+      "Tree diagrams"
+     ]
+    },
+    {
+     "id": "9-iemh1-08",
+     "n": 8,
+     "title": "Predicting What Comes Next: Exploring Sequences and Progressions",
+     "topics": [
+      "Introduction to Sequences",
+      "Explicit Rule for a Sequence",
+      "Recursive Rule for a Sequence",
+      "Arithmetic Progressions",
+      "Sum of the First n Natural Numbers",
+      "Geometric Progressions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9-iemh2",
+   "ncertCode": "iemh2",
+   "subject": "Mathematics",
+   "title": "Ganita Manjari Part II",
+   "page": "https://ncert.nic.in/textbook.php?iemh2=0-6",
+   "edition": "First Edition August 2026 Shravana 1948",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook.php?iemh2=0-6"
+   },
+   "chapters": [
+    {
+     "id": "9-iemh2-01",
+     "n": 1,
+     "title": "Propositions and their Converses",
+     "topics": []
+    },
+    {
+     "id": "9-iemh2-02",
+     "n": 2,
+     "title": "How Quantities Combine: Understanding Data",
+     "topics": [
+      "Combining Things",
+      "Visualising and Interpreting Data"
+     ]
+    },
+    {
+     "id": "9-iemh2-03",
+     "n": 3,
+     "title": "The World of Algorithms",
+     "topics": [
+      "Adding Numbers",
+      "Greatest Common Divisor",
+      "Data Structures"
+     ]
+    },
+    {
+     "id": "9-iemh2-04",
+     "n": 4,
+     "title": "Quadrilaterals",
+     "topics": [
+      "What Exactly is a Quadrilateral?",
+      "Parallelograms",
+      "Applications of Parallelograms",
+      "Tiling the Plane Using Any 4-gon"
+     ]
+    },
+    {
+     "id": "9-iemh2-05",
+     "n": 5,
+     "title": "Two Variables, One Line",
+     "topics": [
+      "Linear Equations in Two Variables",
+      "Solution of Linear Equation in Two Variables",
+      "Slope-intercept form of a Linear Equation in Two Variables",
+      "Pair of Linear Equations in Two Variables",
+      "Finding Solutions to a Pair of Linear Equations",
+      "Graphical Method for Solving A Pair of Linear Equations in Two Variables"
+     ]
+    },
+    {
+     "id": "9-iemh2-06",
+     "n": 6,
+     "title": "Math of Space: Surface Area and Volume",
+     "topics": [
+      "Cuboids and Cubes",
+      "Right Circular Cylinder",
+      "Cones",
+      "Pyramidal Shapes",
+      "Spheres and Hemispheres",
+      "Areas and Volumes Around Us"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9-iesc1",
+   "ncertCode": "iesc1",
+   "subject": "Science",
+   "title": "Exploration",
+   "page": "https://ncert.nic.in/textbook.php?iesc1=0-13",
+   "edition": "First Edition April 2026 Chaitra 1948",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook.php?iesc1=0-13"
+   },
+   "chapters": [
+    {
+     "id": "9-iesc1-01",
+     "n": 1,
+     "title": "Exploration: Entering the World of Secondary Science",
+     "topics": []
+    },
+    {
+     "id": "9-iesc1-02",
+     "n": 2,
+     "title": "Cell: The Building Block of Life",
+     "topics": [
+      "How to Study Cells?",
+      "Structure of a Cell",
+      "The Cell Interior: A Coordinated Working System",
+      "How do Normal Cells Grow and Divide?",
+      "Cell Theory: The Unifying Principle of Biology"
+     ]
+    },
+    {
+     "id": "9-iesc1-03",
+     "n": 3,
+     "title": "Tissues in Action",
+     "topics": [
+      "Why are Plant and Animal Tissues Different?",
+      "Tissues for Growth in Plants",
+      "Animal Tissues",
+      "The Musculoskeletal System",
+      "Types of Joints",
+      "Skeletal System"
+     ]
+    },
+    {
+     "id": "9-iesc1-04",
+     "n": 4,
+     "title": "Describing Motion Around Us",
+     "topics": [
+      "Motion in a Straight Line",
+      "Graphical Representation of Motion",
+      "Kinematic Equations for Motion in a Straight Line with Constant Acceleration",
+      "Motion in a Plane"
+     ]
+    },
+    {
+     "id": "9-iesc1-05",
+     "n": 5,
+     "title": "Exploring Mixtures and their Separation",
+     "topics": [
+      "How Can We Classify Mixtures?",
+      "Solutions",
+      "Methods of Separation of Homogeneous Mixtures",
+      "How Can We Separate the Components of Heterogeneous Mixtures?",
+      "Tyndall Effect"
+     ]
+    },
+    {
+     "id": "9-iesc1-06",
+     "n": 6,
+     "title": "How Forces Affect Motion",
+     "topics": [
+      "The Concept of Force",
+      "Balanced and Unbalanced Forces",
+      "Newton’s First Law of Motion",
+      "Newton’s Second Law of Motion",
+      "Newton’s Third Law of Motion",
+      "Forces Acting on a System of Objects"
+     ]
+    },
+    {
+     "id": "9-iesc1-07",
+     "n": 7,
+     "title": "Work, Energy, and Simple Machines",
+     "topics": [
+      "Work Done by a Constant Force",
+      "The Work-Energy Theorem",
+      "Forms of Energy",
+      "Mechanical Energy",
+      "Power",
+      "Simple Machines"
+     ]
+    },
+    {
+     "id": "9-iesc1-08",
+     "n": 8,
+     "title": "Journey Inside the Atom",
+     "topics": [
+      "Rediscovering the Roots of Atomic Theory",
+      "A Short Historical Journey Through Atomic Models",
+      "Symbols of Elements",
+      "Atomic Number",
+      "Mass Number",
+      "How Are Electrons Distributed in Different Energy Levels?",
+      "Combining Capacity of an Atom: Valency",
+      "A Deeper Look into Atomic Structure"
+     ]
+    },
+    {
+     "id": "9-iesc1-09",
+     "n": 9,
+     "title": "Atomic Foundations of Matter",
+     "topics": [
+      "Law of Conservation of Mass",
+      "Law of Constant Proportions",
+      "Dalton’s Atomic Theory",
+      "How Atoms Combine?",
+      "Writing Chemical Formulae",
+      "Properties of the Ionic and the Covalent Compounds",
+      "Molecular Mass of Covalent Compounds",
+      "Formula Unit Mass of Ionic Compounds"
+     ]
+    },
+    {
+     "id": "9-iesc1-10",
+     "n": 10,
+     "title": "Sound Waves: Characteristics and Applications",
+     "topics": [
+      "Production of Sound",
+      "Propagation of Sound",
+      "Sound Waves",
+      "Energy of Sound Waves",
+      "Graphical Representation of a Sound Wave",
+      "Characteristics of a Sound Wave",
+      "Reflection of Sound",
+      "Ultrasonic and Infrasonic Waves, and their Applications"
+     ]
+    },
+    {
+     "id": "9-iesc1-11",
+     "n": 11,
+     "title": "Reproduction: How Life Continues",
+     "topics": [
+      "Asexual Reproduction",
+      "Sexual Reproduction",
+      "Sexual Reproduction in Animals",
+      "Variations in Reproduction in Animals",
+      "Reproduction in Human Beings"
+     ]
+    },
+    {
+     "id": "9-iesc1-12",
+     "n": 12,
+     "title": "Patterns in Life: Diversity and Classification",
+     "topics": [
+      "India as a Biodiversity Hotspot",
+      "How has the Biodiversity Evolved?",
+      "How to Classify Organisms?",
+      "The Need for Classification",
+      "Biological Classification Systems Over Time",
+      "Five Kingdom Classification",
+      "Adaptations as Outcomes of Structural Change",
+      "Scientific Naming: The Binomial System",
+      "Fossils as Evidence",
+      "Biodiversity Under Threat"
+     ]
+    },
+    {
+     "id": "9-iesc1-13",
+     "n": 13,
+     "title": "Earth as a System: Energy, Matter, and Life",
+     "topics": [
+      "Uneven Heating of the Earth",
+      "Uneven Heating Causes Wind and Ocean Currents",
+      "Biogeochemical Cycles",
+      "Human Impact on Earth’s Processes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9-iest1",
+   "ncertCode": "iest1",
+   "subject": "Social Science",
+   "title": "Understanding Society: India and Beyond Part I",
+   "page": "https://ncert.nic.in/textbook.php?iest1=0-9",
+   "edition": "First Edition June 2026 Jyeshtha 1948",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "9-iest1-01",
+     "n": 1,
+     "title": "Understanding Social Science",
+     "topics": [
+      "Meaning, scope and relevance of Social Science",
+      "Understanding Social Science from an Indian perspective"
+     ]
+    },
+    {
+     "id": "9-iest1-02",
+     "n": 2,
+     "title": "Shaping of the Earth’s Surface",
+     "topics": [
+      "Theory of plate tectonics",
+      "Interior of the Earth",
+      "Role of weathering and erosion",
+      "Agents of gradation: river, waves and currents, wind, glaciers, and underground water",
+      "Landforms and disasters"
+     ]
+    },
+    {
+     "id": "9-iest1-03",
+     "n": 3,
+     "title": "Atmosphere and Climate",
+     "topics": [
+      "Structure and composition; elements of weather and climate",
+      "Seasons of India and monsoons",
+      "Climate change",
+      "Floods",
+      "Carbon footprint"
+     ]
+    },
+    {
+     "id": "9-iest1-04",
+     "n": 4,
+     "title": "Early Humans and Beginning of Civilisation",
+     "topics": [
+      "Cultural development from 2 million years ago",
+      "Early human history, periodisation: Archaeological ages",
+      "Who are human ancestors?",
+      "Palaeolithic hunter-gatherers and use of stone tools",
+      "Mesolithic transition to food production: Mesolithic sites and tools",
+      "Neolithic and the beginning of farming",
+      "Harappan and contemporary cultures",
+      "Mesopotamian, egyptian, and chinese civilisation"
+     ]
+    },
+    {
+     "id": "9-iest1-05",
+     "n": 5,
+     "title": "State and Society up to 1000 CE",
+     "topics": [
+      "Vedic Age: geography; texts; rituals; political institutions, and social order",
+      "Administrative structure of early empires",
+      "Quest for knowledge",
+      "Traders and trade routes, guilds and merchants, crafts and industries"
+     ]
+    },
+    {
+     "id": "9-iest1-06",
+     "n": 6,
+     "title": "Democracy",
+     "topics": [
+      "Meaning features and types of democracy",
+      "Roots of democracy in India",
+      "Challenges to democracy in India",
+      "Democratic systems in the world"
+     ]
+    },
+    {
+     "id": "9-iest1-07",
+     "n": 7,
+     "title": "Elections",
+     "topics": [
+      "Factors of importance of elections",
+      "Electoral systems",
+      "Delimitation Commission",
+      "Election Commission of India and its role",
+      "Constituency, electoral rolls, enumerators",
+      "Party system in India"
+     ]
+    },
+    {
+     "id": "9-iest1-08",
+     "n": 8,
+     "title": "Building Blocks in Economics: The Problem of Choice",
+     "topics": [
+      "Scarcity of resources, opportunity cost and the need for making choice",
+      "What do economists do?",
+      "What to produce, how to produce, and for whom to produce?",
+      "Welfare economy"
+     ]
+    },
+    {
+     "id": "9-iest1-09",
+     "n": 9,
+     "title": "The Price Puzzle: What Drives the Market",
+     "topics": [
+      "Laws of demand and supply"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9-iest2",
+   "ncertCode": "iest2",
+   "subject": "Social Science",
+   "title": "Understanding Society: India and Beyond Part II",
+   "page": "https://ncert.nic.in/textbook.php?iest2=0-6",
+   "edition": "First Edition September 2026 Bhadrapada 1948",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "9-iest2-01",
+     "n": 1,
+     "title": "Oceans and Life",
+     "topics": [
+      "Introduction to ocean relief, movement of ocean water- waves, tides and currents",
+      "Marine resources and their significance",
+      "Open seas, navigation fishing, and livelihood concerns and challenges",
+      "Cyclones and Tsunamis: early warning systems",
+      "International maritime rules and regulations"
+     ]
+    },
+    {
+     "id": "9-iest2-02",
+     "n": 2,
+     "title": "Life on Earth",
+     "topics": [
+      "Biomes: Distribution and characteristics; biosphere reserves in India",
+      "Forest and ecotourism; forest dwellers, their livelihoods, and challenges",
+      "Forest and wildlife conservation",
+      "Government efforts to support forest dwellers"
+     ]
+    },
+    {
+     "id": "9-iest2-03",
+     "n": 3,
+     "title": "Resistance and Resilience (1000–1700 CE)",
+     "topics": [
+      "Safeguarding sovereignty: resistance, alliances and confederacies",
+      "Development of art and architecture, languages and literature",
+      "The Bhakti tradition",
+      "Forts and fortifications",
+      "Expansion of Indian economy and state"
+     ]
+    },
+    {
+     "id": "9-iest2-04",
+     "n": 4,
+     "title": "Governance and Public Policy",
+     "topics": []
+    },
+    {
+     "id": "9-iest2-05",
+     "n": 5,
+     "title": "Managing Your Personal Finances",
+     "topics": [
+      "Relevance of personal financial management in daily life",
+      "Inflation and its impact on purchasing power",
+      "Simple vs. compound interest rate",
+      "Budgeting",
+      "Risk and insurance",
+      "Personal income tax"
+     ]
+    },
+    {
+     "id": "9-iest2-06",
+     "n": 6,
+     "title": "From Ideas to Startups",
+     "topics": [
+      "Case studies of successful entrepreneurs",
+      "Creative destruction with examples",
+      "Start-up ecosystem in India",
+      "Stages of starting and executing a business idea through a business plan",
+      "Some basic accounting concepts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9-iebe1",
+   "ncertCode": "iebe1",
+   "subject": "English",
+   "title": "Kaveri",
+   "page": "https://ncert.nic.in/textbook.php?iebe1=0-8",
+   "edition": "First Edition January 2026 Pausha 1947",
+   "checked": "2026-12-05",
+   "note": "Site lists 8 chapters = the 8 numbered pieces in the contents; the contents also lists unnumbered pieces (poems / companion texts), all 16 kept as chapters in contents order.",
+   "chapters": [
+    {
+     "id": "9-iebe1-01",
+     "n": 1,
+     "title": "How I Taught My Grandmother to Read",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-02",
+     "n": 2,
+     "title": "Bharat Our Land",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-03",
+     "n": 3,
+     "title": "The Pot Maker",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-04",
+     "n": 4,
+     "title": "Gifts of Grace: Honouring Our Vocations",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-05",
+     "n": 5,
+     "title": "Winds of Change",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-06",
+     "n": 6,
+     "title": "Canvas of Soil",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-07",
+     "n": 7,
+     "title": "Vitamin-M",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-08",
+     "n": 8,
+     "title": "I Cannot Remember My Mother",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-09",
+     "n": 9,
+     "title": "The World of Limitless Possibilities",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-10",
+     "n": 10,
+     "title": "Nine Gold Medals",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-11",
+     "n": 11,
+     "title": "Twin Melodies",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-12",
+     "n": 12,
+     "title": "A Friend Found in Music",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-13",
+     "n": 13,
+     "title": "Carrier of Words",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-14",
+     "n": 14,
+     "title": "Words",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-15",
+     "n": 15,
+     "title": "Follow That Dream",
+     "topics": []
+    },
+    {
+     "id": "9-iebe1-16",
+     "n": 16,
+     "title": "Believe in Yourself",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "9-ihga1",
+   "ncertCode": "ihga1",
+   "subject": "Hindi",
+   "title": "Ganga",
+   "page": "https://ncert.nic.in/textbook.php?ihga1=0-12",
+   "edition": "First edition, March 2026 (मार्च 2026, चैत्र 1948) per the imprint page; no reprint line",
+   "checked": "2026-12-05",
+   "note": "Unicode PDF with doubled vowel signs and conjuncts in pdftotext output. The contents text needed six in-place corrections, each confirmed against the rendered page. Chapter 4 is printed with the subtitle '(लता मंगेशकर से साक्षात्कार)', which is left out of the title. 'रीढ़ की हड्‌डी' keeps the ZWNJ (explicit halant, as printed). The '(साथ-साथ पढ़ें)' readings are not chapters. Every title was compared with the rendered contents page (PDF page 17).",
+   "chapters": [
+    {
+     "id": "9-ihga1-01",
+     "n": 1,
+     "title": "दो बैलों की कथा",
+     "topics": []
+    },
+    {
+     "id": "9-ihga1-02",
+     "n": 2,
+     "title": "क्या लिखूँ?",
+     "topics": []
+    },
+    {
+     "id": "9-ihga1-03",
+     "n": 3,
+     "title": "संवादहीन",
+     "topics": []
+    },
+    {
+     "id": "9-ihga1-04",
+     "n": 4,
+     "title": "ऐसी भी बातें होती हैं",
+     "topics": []
+    },
+    {
+     "id": "9-ihga1-05",
+     "n": 5,
+     "title": "आखिरी चट्टान तक",
+     "topics": []
+    },
+    {
+     "id": "9-ihga1-06",
+     "n": 6,
+     "title": "रीढ़ की हड्‌डी",
+     "topics": []
+    },
+    {
+     "id": "9-ihga1-07",
+     "n": 7,
+     "title": "मैं और मेरा देश",
+     "topics": []
+    },
+    {
+     "id": "9-ihga1-08",
+     "n": 8,
+     "title": "पद",
+     "topics": []
+    },
+    {
+     "id": "9-ihga1-09",
+     "n": 9,
+     "title": "राम-लक्ष्मण-परशुराम संवाद",
+     "topics": []
+    },
+    {
+     "id": "9-ihga1-10",
+     "n": 10,
+     "title": "भारति, जय, विजयकरे!",
+     "topics": []
+    },
+    {
+     "id": "9-ihga1-11",
+     "n": 11,
+     "title": "झाँसी की रानी",
+     "topics": []
+    },
+    {
+     "id": "9-ihga1-12",
+     "n": 12,
+     "title": "घर की याद",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "9-ihsh1",
+   "ncertCode": "ihsh1",
+   "subject": "Sanskrit",
+   "title": "Sharada",
+   "page": "https://ncert.nic.in/textbook.php?ihsh1=0-16",
+   "edition": "First edition (imprint: प्रथम संस्करण), April 2026, Chaitra 1948 (no reprint line)",
+   "checked": "2026-12-05",
+   "note": "Titles copied verbatim (no Unicode normalisation) from pdftotext output of the official PDFs. The txt concatenates, unmodified, the prelims Contents page(s) in -layout and -raw mode and page 1 of every chapter PDF in -raw and default mode, each under a header naming the PDF URL and mode; a two-line heading is joined with one space. A title was accepted only when two extractions agree on the exact code-point sequence (the Contents -raw text keeps the correct glyph order but drops word spaces) and it passes Devanagari shaping checks; the prelims -layout text alone garbles some titles (vowel signs out of order). Genre tags printed after titles in the Contents, such as \"(कविता)\", are not part of the title. Chapter PDFs were not downloaded for this book: titles come from the Contents page only (-layout and -raw agreeing).",
+   "chapters": [
+    {
+     "id": "9-ihsh1-01",
+     "n": 1,
+     "title": "सत्यं शिवं सुन्दरं संस्कृतम्",
+     "topics": []
+    },
+    {
+     "id": "9-ihsh1-02",
+     "n": 2,
+     "title": "सुखस्य मूलं धर्मः धर्मस्य मूलम् अर्थः",
+     "topics": []
+    },
+    {
+     "id": "9-ihsh1-03",
+     "n": 3,
+     "title": "आत्मवत्सर्वभूतेषु यः पश्यति सः पण्डितः",
+     "topics": []
+    },
+    {
+     "id": "9-ihsh1-04",
+     "n": 4,
+     "title": "न खलु वयस्तेजसो हेतुः",
+     "topics": []
+    },
+    {
+     "id": "9-ihsh1-05",
+     "n": 5,
+     "title": "एषा सा कृतकबुद्धिः मानवबुद्धेः सहकरी",
+     "topics": []
+    },
+    {
+     "id": "9-ihsh1-06",
+     "n": 6,
+     "title": "मनःपूतं समाचरेत्",
+     "topics": []
+    },
+    {
+     "id": "9-ihsh1-07",
+     "n": 7,
+     "title": "उपायं चिन्तयेत् प्राज्ञस्तथापायं च चिन्तयेत्",
+     "topics": []
+    },
+    {
+     "id": "9-ihsh1-08",
+     "n": 8,
+     "title": "अन्‍नाद् आनन्दं प्रति",
+     "topics": []
+    },
+    {
+     "id": "9-ihsh1-09",
+     "n": 9,
+     "title": "कृतं प्रतिकृतं भूयादेष धर्मः सनातनः",
+     "topics": []
+    },
+    {
+     "id": "9-ihsh1-10",
+     "n": 10,
+     "title": "णमो अरिहन्ताणम्",
+     "topics": []
+    },
+    {
+     "id": "9-ihsh1-11",
+     "n": 11,
+     "title": "वर्णोच्चारण-शिक्षा २",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "9-isanskritr21",
+   "ncertCode": "isanskritr21",
+   "subject": "Sanskrit",
+   "title": "Risikulya (R2)",
+   "page": "https://ncert.nic.in/textbook.php?isanskritr21=0-10",
+   "edition": "First edition (प्रथम संस्करण), August 2026 (अगस्त 2026, श्रावण 1948) per the imprint page; no reprint line",
+   "checked": "2026-12-06",
+   "note": "Unicode (Kokila) PDF whose text layer doubles halants and consonants in conjuncts. All ten extracted titles were corrected to the form on the rendered page; spacing follows the render and the -raw text. Zero-width joiners after a halant (श्‍च, क्‍ति, ष्‍ठि) are kept as extracted. The परिशिष्टम् 1-3 entries are not chapters. Site book title: 'Risikulya(R2)' (ऋषिकुल्या), the class 9 reader for students taking Sanskrit as second language (R-2), listed alongside Sharada. Every title was compared with the rendered contents page (PDF page 11).",
+   "chapters": [
+    {
+     "id": "9-isanskritr21-01",
+     "n": 1,
+     "title": "अहमस्मि भारतस्य संविधानम्",
+     "topics": []
+    },
+    {
+     "id": "9-isanskritr21-02",
+     "n": 2,
+     "title": "योऽधीतविद्यः सकलः स सर्वेषां गुरुर्भवेत्",
+     "topics": []
+    },
+    {
+     "id": "9-isanskritr21-03",
+     "n": 3,
+     "title": "वैद्यवृत्तिश्‍चतुर्विधा",
+     "topics": []
+    },
+    {
+     "id": "9-isanskritr21-04",
+     "n": 4,
+     "title": "सा देवी सर्वभूतेषु शक्‍तिरूपेण संस्थिता",
+     "topics": []
+    },
+    {
+     "id": "9-isanskritr21-05",
+     "n": 5,
+     "title": "पञ्च शीलानि आचरेम, आदर्शसमाजं रचयेम",
+     "topics": []
+    },
+    {
+     "id": "9-isanskritr21-06",
+     "n": 6,
+     "title": "समर्थेन कृषिः कार्या लोकानां हितकाम्यया",
+     "topics": []
+    },
+    {
+     "id": "9-isanskritr21-07",
+     "n": 7,
+     "title": "धर्मश्‍च व्यवहारश्‍च चरित्रं राजशासनम्",
+     "topics": []
+    },
+    {
+     "id": "9-isanskritr21-08",
+     "n": 8,
+     "title": "यक्ष-युधिष्‍ठिरसंवादः",
+     "topics": []
+    },
+    {
+     "id": "9-isanskritr21-09",
+     "n": 9,
+     "title": "यादृशम् अन्नं तादृशं मनः",
+     "topics": []
+    },
+    {
+     "id": "9-isanskritr21-10",
+     "n": 10,
+     "title": "स्वाध्यायान्मा प्रमदः",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "9-iemr1",
+   "ncertCode": "iemr1",
+   "subject": "Arts",
+   "title": "Madhurima",
+   "page": "https://ncert.nic.in/textbook.php?iemr1=0-17",
+   "edition": "First Edition April 2026 Chaitra 1948",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "9-iemr1-01",
+     "n": 1,
+     "title": "Introduction to the History of Arts",
+     "topics": [
+      "Our Cultural Heritage",
+      "Purpose of the Arts",
+      "Śhruti, Smṛiti, and Timeless Traditions",
+      "50,000 BCE – 4000 BCE",
+      "4000 BCE – 500 BCE",
+      "500 BCE – 600 CE",
+      "600 CE – 1200 CE",
+      "Living Traditions"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemr101.pdf"
+     }
+    },
+    {
+     "id": "9-iemr1-02",
+     "n": 2,
+     "title": "The Stage Is Yours",
+     "topics": [
+      "Revisiting the Basics with Vidūṣhaka",
+      "Form Your Theatre Team",
+      "Finding Your Story"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemr102.pdf"
+     }
+    },
+    {
+     "id": "9-iemr1-03",
+     "n": 3,
+     "title": "Symbols and Metaphors on Stage",
+     "topics": [
+      "Symbolism and Metaphors in Theatre",
+      "Symbolism Using Colour",
+      "Symbolism Using Music",
+      "Symbolism Using Costumes",
+      "Symbolism Using Make-up",
+      "Symbolism in Sets and Props",
+      "Symbolism Using Light"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemr103.pdf"
+     }
+    },
+    {
+     "id": "9-iemr1-04",
+     "n": 4,
+     "title": "Creativity in Light and Sound",
+     "topics": []
+    },
+    {
+     "id": "9-iemr1-05",
+     "n": 5,
+     "title": "From Vision to Performance: Direction and Acting",
+     "topics": []
+    },
+    {
+     "id": "9-iemr1-06",
+     "n": 6,
+     "title": "Music and Us",
+     "topics": []
+    },
+    {
+     "id": "9-iemr1-07",
+     "n": 7,
+     "title": "The Science of Music",
+     "topics": [
+      "The Science of Sound",
+      "Biology of the Human Voice",
+      "Mathematics in Tāla"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemr107.pdf"
+     }
+    },
+    {
+     "id": "9-iemr1-08",
+     "n": 8,
+     "title": "Rāga and Tāla",
+     "topics": [
+      "Svara",
+      "Rāga",
+      "Compositions",
+      "Tāla"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemr108.pdf"
+     }
+    },
+    {
+     "id": "9-iemr1-09",
+     "n": 9,
+     "title": "Music Travels Around the World",
+     "topics": [
+      "Music and Migration",
+      "Families of Musical Instruments"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/iemr109.pdf"
+     }
+    },
+    {
+     "id": "9-iemr1-10",
+     "n": 10,
+     "title": "Components of Dance",
+     "topics": []
+    },
+    {
+     "id": "9-iemr1-11",
+     "n": 11,
+     "title": "Dance as Visual Storytelling",
+     "topics": []
+    },
+    {
+     "id": "9-iemr1-12",
+     "n": 12,
+     "title": "Cultural Connections Through Dance",
+     "topics": []
+    },
+    {
+     "id": "9-iemr1-13",
+     "n": 13,
+     "title": "Dance Choreography",
+     "topics": []
+    },
+    {
+     "id": "9-iemr1-14",
+     "n": 14,
+     "title": "Exploring the Fundamentals of Visual Arts",
+     "topics": []
+    },
+    {
+     "id": "9-iemr1-15",
+     "n": 15,
+     "title": "Mediums and Techniques in Visual Art",
+     "topics": []
+    },
+    {
+     "id": "9-iemr1-16",
+     "n": 16,
+     "title": "Visual Composition",
+     "topics": []
+    },
+    {
+     "id": "9-iemr1-17",
+     "n": 17,
+     "title": "Branches of Visual Arts",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "9-iehp1",
+   "ncertCode": "iehp1",
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Praveen",
+   "page": "https://ncert.nic.in/textbook.php?iehp1=0-6",
+   "edition": "First Edition April 2026 Chaitra 1948",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "9-iehp1-01",
+     "n": 1,
+     "title": "Physical Education and Well-being",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-02",
+     "n": 2,
+     "title": "History and Culture of Physical Education in India",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-03",
+     "n": 3,
+     "title": "Careers in Physical Education",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-04",
+     "n": 4,
+     "title": "Fitness and its Components",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-05",
+     "n": 5,
+     "title": "Understanding Our Body",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-06",
+     "n": 6,
+     "title": "Cardiorespiratory System",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-07",
+     "n": 7,
+     "title": "Growth, Development, and Maturation",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-08",
+     "n": 8,
+     "title": "First Aid",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-09",
+     "n": 9,
+     "title": "Olympic Values",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-10",
+     "n": 10,
+     "title": "The Ancient Olympic Games",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-11",
+     "n": 11,
+     "title": "The Modern Olympic Games",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-12",
+     "n": 12,
+     "title": "Sports and Inclusivity",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-13",
+     "n": 13,
+     "title": "Sports and Disability",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-14",
+     "n": 14,
+     "title": "Disability Etiquettes: Respecting Everyone with Dignity",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-15",
+     "n": 15,
+     "title": "Young Athlete",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-16",
+     "n": 16,
+     "title": "Women in Sports",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-17",
+     "n": 17,
+     "title": "Age is Just a Number",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-18",
+     "n": 18,
+     "title": "Indigenious Martial Arts and Sport",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-19",
+     "n": 19,
+     "title": "Combat Sports",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-20",
+     "n": 20,
+     "title": "Outdoor Sports",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-21",
+     "n": 21,
+     "title": "Samagra Svāsthya (Yoga for Holistic Health)",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-22",
+     "n": 22,
+     "title": "Yogamaya Jīvana (Lifestyle for Holistic Health)",
+     "topics": []
+    },
+    {
+     "id": "9-iehp1-23",
+     "n": 23,
+     "title": "Yoga for Personal Excellence",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "9-iekv1",
+   "ncertCode": "iekv1",
+   "subject": "Skill Education",
+   "title": "Kaushal Vikas",
+   "page": "https://ncert.nic.in/textbook.php?iekv1=0-12",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "9-iekv1-01",
+     "n": 1,
+     "title": "Introduction to Agricultural Practices",
+     "topics": []
+    },
+    {
+     "id": "9-iekv1-02",
+     "n": 2,
+     "title": "Rooftop Gardening",
+     "topics": []
+    },
+    {
+     "id": "9-iekv1-03",
+     "n": 3,
+     "title": "Precision Farming",
+     "topics": []
+    },
+    {
+     "id": "9-iekv1-04",
+     "n": 4,
+     "title": "Additional Vocations: Work with Life Forms",
+     "topics": []
+    },
+    {
+     "id": "9-iekv1-05",
+     "n": 5,
+     "title": "Shaping Materials",
+     "topics": []
+    },
+    {
+     "id": "9-iekv1-06",
+     "n": 6,
+     "title": "Construction",
+     "topics": []
+    },
+    {
+     "id": "9-iekv1-07",
+     "n": 7,
+     "title": "Apparel",
+     "topics": []
+    },
+    {
+     "id": "9-iekv1-08",
+     "n": 8,
+     "title": "Additional Vocations: Work with Machines and Materials",
+     "topics": []
+    },
+    {
+     "id": "9-iekv1-09",
+     "n": 9,
+     "title": "Personal and Lifestyle Services",
+     "topics": []
+    },
+    {
+     "id": "9-iekv1-10",
+     "n": 10,
+     "title": "Healthcare",
+     "topics": []
+    },
+    {
+     "id": "9-iekv1-11",
+     "n": 11,
+     "title": "Tourism",
+     "topics": []
+    },
+    {
+     "id": "9-iekv1-12",
+     "n": 12,
+     "title": "Additional Vocations: Work in Human Services",
+     "topics": []
+    }
+   ]
+  }
+ ]
+}

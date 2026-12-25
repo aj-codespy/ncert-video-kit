@@ -1,0 +1,3958 @@
+{
+ "class": 12,
+ "books": [
+  {
+   "id": "12-lemh1",
+   "ncertCode": "lemh1",
+   "subject": "Mathematics",
+   "title": "Mathematics Part I",
+   "page": "https://ncert.nic.in/textbook.php?lemh1=0-6",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/lemh101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-lemh1-01",
+     "n": 1,
+     "title": "Relations and Functions",
+     "topics": [
+      "Types of Relations",
+      "Types of Functions",
+      "Composition of Functions and Invertible Function"
+     ]
+    },
+    {
+     "id": "12-lemh1-02",
+     "n": 2,
+     "title": "Inverse Trigonometric Functions",
+     "topics": [
+      "Properties of Inverse Trigonometric Functions"
+     ]
+    },
+    {
+     "id": "12-lemh1-03",
+     "n": 3,
+     "title": "Matrices",
+     "topics": [
+      "Matrix",
+      "Types of Matrices",
+      "Operations on Matrices",
+      "Transpose of a Matrix",
+      "Symmetric and Skew Symmetric Matrices",
+      "Invertible Matrices"
+     ]
+    },
+    {
+     "id": "12-lemh1-04",
+     "n": 4,
+     "title": "Determinants",
+     "topics": [
+      "Determinant",
+      "Area of a Triangle",
+      "Minors and Cofactors",
+      "Adjoint and Inverse of a Matrix",
+      "Applications of Determinants and Matrices"
+     ]
+    },
+    {
+     "id": "12-lemh1-05",
+     "n": 5,
+     "title": "Continuity and Differentiability",
+     "topics": [
+      "Continuity",
+      "Differentiability",
+      "Exponential and Logarithmic Functions",
+      "Logarithmic Differentiation",
+      "Derivatives of Functions in Parametric Forms",
+      "Second Order Derivative"
+     ]
+    },
+    {
+     "id": "12-lemh1-06",
+     "n": 6,
+     "title": "Application of Derivatives",
+     "topics": [
+      "Rate of Change of Quantities",
+      "Increasing and Decreasing Functions",
+      "Maxima and Minima"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lemh2",
+   "ncertCode": "lemh2",
+   "subject": "Mathematics",
+   "title": "Mathematics Part II",
+   "page": "https://ncert.nic.in/textbook.php?lemh2=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/lemh201.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-lemh2-01",
+     "n": 1,
+     "title": "Integrals",
+     "topics": [
+      "Integration as an Inverse Process of Differentiation",
+      "Methods of Integration",
+      "Integrals of Some Particular Functions",
+      "Integration by Partial Fractions",
+      "Integration by Parts",
+      "Definite Integral",
+      "Fundamental Theorem of Calculus",
+      "Evaluation of Definite Integrals by Substitution",
+      "Some Properties of Definite Integrals"
+     ]
+    },
+    {
+     "id": "12-lemh2-02",
+     "n": 2,
+     "title": "Application of Integrals",
+     "topics": [
+      "Area under Simple Curves"
+     ]
+    },
+    {
+     "id": "12-lemh2-03",
+     "n": 3,
+     "title": "Differential Equations",
+     "topics": [
+      "General and Particular Solutions of a Differential Equation",
+      "Methods of Solving First Order, First Degree Differential Equations"
+     ]
+    },
+    {
+     "id": "12-lemh2-04",
+     "n": 4,
+     "title": "Vector Algebra",
+     "topics": [
+      "Some Basic Concepts",
+      "Types of Vectors",
+      "Addition of Vectors",
+      "Multiplication of a Vector by a Scalar",
+      "Product of Two Vectors"
+     ]
+    },
+    {
+     "id": "12-lemh2-05",
+     "n": 5,
+     "title": "Three Dimensional Geometry",
+     "topics": [
+      "Direction Cosines and Direction Ratios of a Line",
+      "Equation of a Line in Space",
+      "Angle between Two Lines",
+      "Shortest Distance between Two Lines"
+     ]
+    },
+    {
+     "id": "12-lemh2-06",
+     "n": 6,
+     "title": "Linear Programming",
+     "topics": [
+      "Linear Programming Problem and its Mathematical Formulation"
+     ]
+    },
+    {
+     "id": "12-lemh2-07",
+     "n": 7,
+     "title": "Probability",
+     "topics": [
+      "Conditional Probability",
+      "Multiplication Theorem on Probability",
+      "Independent Events",
+      "Bayes' Theorem"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-leph1",
+   "ncertCode": "leph1",
+   "subject": "Physics",
+   "title": "Physics Part I",
+   "page": "https://ncert.nic.in/textbook.php?leph1=0-8",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles printed in capitals are shown in title case.",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/leph101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-leph1-01",
+     "n": 1,
+     "title": "Electric Charges and Fields",
+     "topics": [
+      "Electric Charge",
+      "Conductors and Insulators",
+      "Basic Properties of Electric Charge",
+      "Coulomb’s Law",
+      "Forces Between Multiple Charges",
+      "Electric Field",
+      "Electric Field Lines",
+      "Electric Flux",
+      "Electric Dipole",
+      "Dipole in a Uniform External Field",
+      "Continuous Charge Distribution",
+      "Gauss’s Law",
+      "Applications of Gauss’s Law"
+     ]
+    },
+    {
+     "id": "12-leph1-02",
+     "n": 2,
+     "title": "Electrostatic Potential and Capacitance",
+     "topics": [
+      "Electrostatic Potential",
+      "Potential Due to a Point Charge",
+      "Potential Due to an Electric Dipole",
+      "Potential Due to a System of Charges",
+      "Equipotential Surfaces",
+      "Potential Energy of a System of Charges",
+      "Potential Energy in an External Field",
+      "Electrostatics of Conductors",
+      "Dielectrics and Polarisation",
+      "Capacitors and Capacitance",
+      "The Parallel Plate Capacitor",
+      "Effect of Dielectric on Capacitance",
+      "Combination of Capacitors",
+      "Energy Stored in a Capacitor"
+     ]
+    },
+    {
+     "id": "12-leph1-03",
+     "n": 3,
+     "title": "Current Electricity",
+     "topics": [
+      "Electric Current",
+      "Electric Currents in Conductors",
+      "Ohm’s Law",
+      "Drift of Electrons and the Origin of Resistivity",
+      "Limitations of Ohm’s Law",
+      "Resistivity of Various Materials",
+      "Temperature Dependence of Resistivity",
+      "Electrical Energy, Power",
+      "Cells, EMF, Internal Resistance",
+      "Cells in Series and in Parallel",
+      "Kirchhoff’s Rules",
+      "Wheatstone Bridge"
+     ]
+    },
+    {
+     "id": "12-leph1-04",
+     "n": 4,
+     "title": "Moving Charges and Magnetism",
+     "topics": [
+      "Magnetic Force",
+      "Motion in a Magnetic Field",
+      "Magnetic Field on the Axis of a Circular Current Loop",
+      "Ampere’s Circuital Law",
+      "The Solenoid",
+      "Force Between Two Parallel Currents, the Ampere",
+      "Torque on Current Loop, Magnetic Dipole",
+      "The Moving Coil Galvanometer"
+     ]
+    },
+    {
+     "id": "12-leph1-05",
+     "n": 5,
+     "title": "Magnetism and Matter",
+     "topics": [
+      "The Bar Magnet",
+      "Magnetism and Gauss’s Law",
+      "Magnetisation and Magnetic Intensity",
+      "Magnetic Properties of Materials"
+     ]
+    },
+    {
+     "id": "12-leph1-06",
+     "n": 6,
+     "title": "Electromagnetic Induction",
+     "topics": [
+      "The Experiments of Faraday and Henry",
+      "Magnetic Flux",
+      "Faraday’s Law of Induction",
+      "Lenz’s Law and Conservation of Energy",
+      "Motional Electromotive Force",
+      "Inductance",
+      "AC Generator"
+     ]
+    },
+    {
+     "id": "12-leph1-07",
+     "n": 7,
+     "title": "Alternating Current",
+     "topics": [
+      "AC Voltage Applied to a Resistor",
+      "Representation of AC Current and Voltage by Rotating Vectors: Phasors",
+      "AC Voltage Applied to an Inductor",
+      "AC Voltage Applied to a Capacitor",
+      "AC Voltage Applied to a Series LCR Circuit",
+      "Power in AC Circuit: The Power Factor",
+      "Transformers"
+     ]
+    },
+    {
+     "id": "12-leph1-08",
+     "n": 8,
+     "title": "Electromagnetic Waves",
+     "topics": [
+      "Displacement Current",
+      "Electromagnetic Spectrum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-leph2",
+   "ncertCode": "leph2",
+   "subject": "Physics",
+   "title": "Physics Part II",
+   "page": "https://ncert.nic.in/textbook.php?leph2=0-6",
+   "edition": "First Edition March 2007 Chaitra 1928; Revised Edition November 2022 Agrahayana 1944; Reprinted December 2025 Agrahayana 1947",
+   "checked": "2026-12-05",
+   "note": "Titles printed in capitals are shown in title case.",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/leph201.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-leph2-01",
+     "n": 1,
+     "title": "Ray Optics and Optical Instruments",
+     "topics": [
+      "Reflection of Light by Spherical Mirrors",
+      "Refraction",
+      "Total Internal Reflection",
+      "Refraction at Spherical Surfaces and by Lenses",
+      "Refraction through a Prism",
+      "Optical Instruments"
+     ]
+    },
+    {
+     "id": "12-leph2-02",
+     "n": 2,
+     "title": "Wave Optics",
+     "topics": [
+      "Huygens Principle",
+      "Coherent and Incoherent Addition of Waves",
+      "Interference of Light Waves and Young’s Experiment",
+      "Diffraction",
+      "Polarisation"
+     ]
+    },
+    {
+     "id": "12-leph2-03",
+     "n": 3,
+     "title": "Dual Nature of Radiation and Matter",
+     "topics": [
+      "Electron Emission",
+      "Photoelectric Effect",
+      "Experimental Study of Photoelectric Effect",
+      "Photoelectric Effect and Wave Theory of Light",
+      "Einstein’s Photoelectric Equation: Energy Quantum of Radiation",
+      "Particle Nature of Light: The Photon",
+      "Wave Nature of Matter"
+     ]
+    },
+    {
+     "id": "12-leph2-04",
+     "n": 4,
+     "title": "Atoms",
+     "topics": [
+      "Atomic Spectra",
+      "Bohr Model of the Hydrogen Atom",
+      "The Line Spectra of the Hydrogen Atom",
+      "De Broglie’s Explanation of Bohr’s Second Postulate of Quantisation"
+     ]
+    },
+    {
+     "id": "12-leph2-05",
+     "n": 5,
+     "title": "Nuclei",
+     "topics": [
+      "Atomic Masses and Composition of Nucleus",
+      "Size of the Nucleus",
+      "Mass-Energy and Nuclear Binding Energy",
+      "Nuclear Force",
+      "Radioactivity",
+      "Nuclear Energy"
+     ]
+    },
+    {
+     "id": "12-leph2-06",
+     "n": 6,
+     "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+     "topics": [
+      "Classification of Metals, Conductors and Semiconductors",
+      "Intrinsic Semiconductor",
+      "Extrinsic Semiconductor",
+      "p-n Junction",
+      "Semiconductor Diode",
+      "Application of Junction Diode as a Rectifier"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lech1",
+   "ncertCode": "lech1",
+   "subject": "Chemistry",
+   "title": "Chemistry Part I",
+   "page": "https://ncert.nic.in/textbook.php?lech1=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-lech1-01",
+     "n": 1,
+     "title": "Solutions",
+     "topics": [
+      "Types of Solutions",
+      "Expression of Concentration of Solutions",
+      "Solubility",
+      "Vapour Pressure of Liquid Solutions",
+      "Ideal and Non-Ideal Solutions",
+      "Colligative Properties and Determination of Molar Mass",
+      "Abnormal Molecular Masses"
+     ]
+    },
+    {
+     "id": "12-lech1-02",
+     "n": 2,
+     "title": "Electrochemistry",
+     "topics": [
+      "Electrochemical Cells",
+      "Galvanic Cells",
+      "Nernst Equation",
+      "Conductance of Electrolytic solutions",
+      "Electrolytic Cells and Electrolysis",
+      "Batteries",
+      "Fuel Cells",
+      "Corrosion"
+     ]
+    },
+    {
+     "id": "12-lech1-03",
+     "n": 3,
+     "title": "Chemical Kinetics",
+     "topics": [
+      "Rate of a Chemical reaction",
+      "Factors influencing rate of reaction",
+      "Integrated rate equations",
+      "Temperature Dependence of the rate of a reaction",
+      "Collision theory of Chemical Reactions"
+     ]
+    },
+    {
+     "id": "12-lech1-04",
+     "n": 4,
+     "title": "The d-and f-Block Elements",
+     "topics": [
+      "Position in the Periodic Table",
+      "Electronic configuration of the d-Block Elements",
+      "General properties of the Transition Elements (d-Block)",
+      "Some Important Compounds of Transition Elements",
+      "The Lanthanoids",
+      "The Actinoids",
+      "Some Applications of d- and f- Block Elements"
+     ]
+    },
+    {
+     "id": "12-lech1-05",
+     "n": 5,
+     "title": "Coordination Compounds",
+     "topics": [
+      "Werner’s Theory of Coordination Compound",
+      "Definition of Some important terms pertaining to Coordination Compounds",
+      "Nomenclature of Coordination Compounds",
+      "Isomerism in Coordination Compounds",
+      "Bonding in coordination compounds",
+      "Bonding in Metal Carbonyls",
+      "Importance and Applications of Coordination Compounds"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lech2",
+   "ncertCode": "lech2",
+   "subject": "Chemistry",
+   "title": "Chemistry Part II",
+   "page": "https://ncert.nic.in/textbook.php?lech2=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-lech2-01",
+     "n": 1,
+     "title": "Haloalkanes and Haloarenes",
+     "topics": [
+      "Classification of Haloalkanes and Haloarenes",
+      "Nomenclature",
+      "Nature of C-X bond",
+      "Methods of Preparation of Haloalkanes",
+      "Preparation of Haloarenes",
+      "Physical Properties",
+      "Chemical Reactions",
+      "Polyhalogen Compounds"
+     ]
+    },
+    {
+     "id": "12-lech2-02",
+     "n": 2,
+     "title": "Alcohols, Phenols and Ethers",
+     "topics": [
+      "Classification of Alcohols, Phenols and Ethers",
+      "Nomenclature",
+      "Structures of Functional Groups",
+      "Alcohols and Phenols",
+      "Some commercially Important Alcohols",
+      "Ethers"
+     ]
+    },
+    {
+     "id": "12-lech2-03",
+     "n": 3,
+     "title": "Aldehydes, Ketones and Carboxylic Acids",
+     "topics": [
+      "Nomenclature and Structure of Carbonyl Group",
+      "Preparation of Aldehydes and Ketones",
+      "Physical Properties and Chemical Reactions",
+      "Uses of Aldehydes and Ketones",
+      "Nomenclature Structure of Carboxyl Group",
+      "Methods of Preparation of Carboxylic Acids",
+      "Uses of Carboxylic Acids"
+     ]
+    },
+    {
+     "id": "12-lech2-04",
+     "n": 4,
+     "title": "Amines",
+     "topics": [
+      "Structure of Amines",
+      "Classification of Amines",
+      "Nomenclature",
+      "Preparation of Amines",
+      "Physical Properties",
+      "Chemical Reactions",
+      "Methods of Preparation of Diazonium Salts",
+      "Importance of Diazonium Salts in Synthesis of Aromatic Compounds"
+     ]
+    },
+    {
+     "id": "12-lech2-05",
+     "n": 5,
+     "title": "Biomolecules",
+     "topics": [
+      "Carbohydrates",
+      "Proteins",
+      "Enzymes",
+      "Vitamins",
+      "Nucleic Acids",
+      "Hormones"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lebo1",
+   "ncertCode": "lebo1",
+   "subject": "Biology",
+   "title": "Biology",
+   "page": "https://ncert.nic.in/textbook.php?lebo1=0-13",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Biology_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-lebo1-01",
+     "n": 1,
+     "title": "Sexual Reproduction in Flowering Plants",
+     "topics": [
+      "Flower structure",
+      "Development of male and female gametophytes",
+      "Pollination - types, agencies and examples",
+      "Out breeding devices",
+      "Pollen-pistil interaction",
+      "Double fertilization",
+      "Post fertilization events - development of endosperm and embryo",
+      "Development of seed and formation of fruit",
+      "Special modes- apomixis, parthenocarpy, polyembryony",
+      "Significance of seed dispersal and fruit formation"
+     ]
+    },
+    {
+     "id": "12-lebo1-02",
+     "n": 2,
+     "title": "Human Reproduction",
+     "topics": [
+      "Male and female reproductive systems",
+      "Microscopic anatomy of testis and ovary",
+      "Gametogenesis -spermatogenesis and oogenesis",
+      "Menstrual cycle",
+      "Fertilisation, embryo development upto blastocyst formation, implantation",
+      "Pregnancy and placenta formation (elementary idea)",
+      "Parturition (elementary idea)",
+      "Lactation (elementary idea)"
+     ]
+    },
+    {
+     "id": "12-lebo1-03",
+     "n": 3,
+     "title": "Reproductive Health",
+     "topics": [
+      "Need for reproductive health and prevention of Sexually Transmitted Diseases (STDs)",
+      "Birth control - need and methods, contraception and medical termination of pregnancy (MTP)",
+      "Amniocentesis"
+     ]
+    },
+    {
+     "id": "12-lebo1-04",
+     "n": 4,
+     "title": "Principles of Inheritance and Variation",
+     "topics": [
+      "Heredity and variation: Mendelian inheritance",
+      "Deviations from Mendelism: incomplete dominance",
+      "Co-dominance",
+      "Multiple alleles and inheritance of blood groups",
+      "Pleiotropy",
+      "Elementary idea of polygenic inheritance",
+      "Chromosome theory of inheritance",
+      "Chromosomes and genes",
+      "Sex determination - in humans, birds and honey bee",
+      "Linkage and crossing over",
+      "Sex linked inheritance - haemophilia, colour blindness",
+      "Mendelian disorders in humans - thalassemia",
+      "Chromosomal disorders in humans",
+      "Down's syndrome, Turner's and Klinefelter's syndromes"
+     ]
+    },
+    {
+     "id": "12-lebo1-05",
+     "n": 5,
+     "title": "Molecular Basis of Inheritance",
+     "topics": [
+      "Search for genetic material and DNA as genetic material",
+      "Structure of DNA and RNA",
+      "DNA packaging",
+      "DNA replication",
+      "Central Dogma",
+      "Transcription, genetic code, translation",
+      "Gene expression and regulation - lac operon",
+      "Genome, Human and rice genome projects",
+      "DNA fingerprinting"
+     ]
+    },
+    {
+     "id": "12-lebo1-06",
+     "n": 6,
+     "title": "Evolution",
+     "topics": [
+      "Origin of life",
+      "Darwin's contribution, modern synthetic theory of evolution",
+      "Gene flow and genetic drift",
+      "Hardy- Weinberg's principle",
+      "Adaptive radiation",
+      "Human evolution"
+     ]
+    },
+    {
+     "id": "12-lebo1-07",
+     "n": 7,
+     "title": "Human Health and Disease",
+     "topics": [
+      "Pathogens",
+      "Basic concepts of immunology - vaccines",
+      "Cancer, HIV and AIDS",
+      "Adolescence - drug and alcohol abuse"
+     ]
+    },
+    {
+     "id": "12-lebo1-08",
+     "n": 8,
+     "title": "Microbes in Human Welfare",
+     "topics": []
+    },
+    {
+     "id": "12-lebo1-09",
+     "n": 9,
+     "title": "Biotechnology : Principles and Processes",
+     "topics": [
+      "Genetic Engineering (Recombinant DNA Technology)"
+     ]
+    },
+    {
+     "id": "12-lebo1-10",
+     "n": 10,
+     "title": "Biotechnology and its Applications",
+     "topics": [
+      "Stem cell technology",
+      "Gene therapy",
+      "Genetically modified organisms - Bt crops",
+      "Transgenic animals",
+      "Biosafety issues, biopiracy and patents"
+     ]
+    },
+    {
+     "id": "12-lebo1-11",
+     "n": 11,
+     "title": "Organisms and Populations",
+     "topics": [
+      "Population interactions - mutualism, competition, predation, parasitism",
+      "Population attributes - growth, birth rate and death rate, age distribution"
+     ]
+    },
+    {
+     "id": "12-lebo1-12",
+     "n": 12,
+     "title": "Ecosystem",
+     "topics": [
+      "Ecosystems: Patterns, components",
+      "Productivity and decomposition",
+      "Energy flow",
+      "Pyramids of number, biomass, energy"
+     ]
+    },
+    {
+     "id": "12-lebo1-13",
+     "n": 13,
+     "title": "Biodiversity and Conservation",
+     "topics": [
+      "Biodiversity-Concept, patterns, importance",
+      "Loss of biodiversity",
+      "Biodiversity conservation",
+      "Hotspots",
+      "Endangered organisms",
+      "Extinction",
+      "Red Data Book",
+      "Sacred Groves",
+      "Biosphere reserves",
+      "National parks",
+      "Wildlife",
+      "Sanctuaries and Ramsar sites"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lehs1",
+   "ncertCode": "lehs1",
+   "subject": "History",
+   "title": "Themes in Indian History Part I",
+   "page": "https://ncert.nic.in/textbook.php?lehs1=0-4",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Chapter = the theme title in capitals; the contents also prints a subtitle and period under each (e.g. \"The Harappan Civilisation\"), not included. Titles printed in capitals are shown in title case.",
+   "chapters": [
+    {
+     "id": "12-lehs1-01",
+     "n": 1,
+     "title": "Bricks, Beads and Bones",
+     "topics": [
+      "Beginnings",
+      "Subsistence Strategies",
+      "Mohanjodaro",
+      "Tracking Social Differences",
+      "Finding Out About Craft Production",
+      "Strategies for Procuring Materials",
+      "Seals, Script, Weights",
+      "Ancient Authority",
+      "The End of the Civilisation",
+      "Discovering the Harappan Civilisation",
+      "Problems of Piecing Together the Past"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf"
+     }
+    },
+    {
+     "id": "12-lehs1-02",
+     "n": 2,
+     "title": "Kings, Farmers and Towns",
+     "topics": [
+      "Prinsep and Piyadassi",
+      "The Earliest States",
+      "An Early Empire",
+      "New Notions of Kingship",
+      "A Changing Countryside",
+      "Towns and Trade",
+      "Back to Basics",
+      "The Limitations of Inscriptional Evidence"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf"
+     }
+    },
+    {
+     "id": "12-lehs1-03",
+     "n": 3,
+     "title": "Kinship, Caste and Class",
+     "topics": [
+      "The Critical Edition of the Mahabharata",
+      "Kinship and Marriage",
+      "Social Differences: Within and Beyond the Framework of Caste",
+      "Beyond Birth",
+      "Explaining Social Differences: A Social Contract",
+      "Handling Texts",
+      "A Dynamic Text"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/lehs103.pdf"
+     }
+    },
+    {
+     "id": "12-lehs1-04",
+     "n": 4,
+     "title": "Thinkers, Beliefs and Buildings",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-lehs2",
+   "ncertCode": "lehs2",
+   "subject": "History",
+   "title": "Themes in Indian History Part II",
+   "page": "https://ncert.nic.in/textbook.php?lehs2=0-4",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Chapter = the theme title in capitals; the contents also prints a subtitle and period under each (e.g. \"The Harappan Civilisation\"), not included. Titles printed in capitals are shown in title case.",
+   "chapters": [
+    {
+     "id": "12-lehs2-01",
+     "n": 1,
+     "title": "Through the Eyes of Travellers",
+     "topics": []
+    },
+    {
+     "id": "12-lehs2-02",
+     "n": 2,
+     "title": "Bhakti-Sufi Traditions",
+     "topics": []
+    },
+    {
+     "id": "12-lehs2-03",
+     "n": 3,
+     "title": "An Imperial Capital: Vijayanagara",
+     "topics": []
+    },
+    {
+     "id": "12-lehs2-04",
+     "n": 4,
+     "title": "Peasants, Zamindars and the State",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-lehs3",
+   "ncertCode": "lehs3",
+   "subject": "History",
+   "title": "Themes in Indian History Part III",
+   "page": "https://ncert.nic.in/textbook.php?lehs3=0-4",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Chapter = the theme title in capitals; the contents also prints a subtitle and period under each (e.g. \"The Harappan Civilisation\"), not included. Titles printed in capitals are shown in title case.",
+   "chapters": [
+    {
+     "id": "12-lehs3-01",
+     "n": 1,
+     "title": "Colonialism and the Countryside",
+     "topics": []
+    },
+    {
+     "id": "12-lehs3-02",
+     "n": 2,
+     "title": "Rebels and the Raj",
+     "topics": []
+    },
+    {
+     "id": "12-lehs3-03",
+     "n": 3,
+     "title": "Mahatma Gandhi and the Nationalist Movement",
+     "topics": [
+      "A Leader Announces Himself",
+      "The Making and Unmaking of Non-cooperation",
+      "The Salt Satyagraha",
+      "Quit India",
+      "The Last Heroic Days",
+      "Knowing Gandhi"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf"
+     }
+    },
+    {
+     "id": "12-lehs3-04",
+     "n": 4,
+     "title": "Framing the Constitution",
+     "topics": [
+      "A Tumultuous Time",
+      "The Vision of the Constitution",
+      "Defining Rights",
+      "The Powers of the State",
+      "The Language of the Nation"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "12-legy1",
+   "ncertCode": "legy1",
+   "subject": "Geography",
+   "title": "Fundamentals of Human Geography",
+   "page": "https://ncert.nic.in/textbook.php?legy1=0-8",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Named by book because two Geography books share chapter titles.",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Geography_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-legy1-01",
+     "n": 1,
+     "title": "Human Geography Nature and Scope",
+     "topics": [
+      "Introduction to Human Geography",
+      "Approaches to study Human Geography Regional and Systematic Geography, Dualism",
+      "Nature of Human Geography",
+      "Naturalisation of Humans and Humanisation of Nature",
+      "Schools of thought in Human Geography",
+      "Fields and subfields of Human Geography"
+     ]
+    },
+    {
+     "id": "12-legy1-02",
+     "n": 2,
+     "title": "The World Population Distribution, Density and Growth",
+     "topics": [
+      "Population-distribution and density",
+      "Factors influencing the distribution of population",
+      "Population Growth",
+      "Components of Population Change",
+      "Demographic Transition",
+      "Population Control Measures"
+     ]
+    },
+    {
+     "id": "12-legy1-03",
+     "n": 3,
+     "title": "Human Development",
+     "topics": [
+      "Human development - concept; selected indicators",
+      "Growth and Development",
+      "The four pillars of Human Development",
+      "Approaches to Human Development",
+      "Measuring Human Development- HDI, HPI and GNH",
+      "International comparisons"
+     ]
+    },
+    {
+     "id": "12-legy1-04",
+     "n": 4,
+     "title": "Primary Activities",
+     "topics": [
+      "Hunting and Gathering, Pastoralism",
+      "Nomadic Herding, Commercial Livestock Rearing",
+      "Types of agriculture",
+      "Primitive Subsistence",
+      "Intensive Subsistence",
+      "Commercial Agriculture",
+      "Plantation Agriculture",
+      "Extensive Commercial Grain Cultivation",
+      "Mixed Farming",
+      "Dairy farming",
+      "Mediterranean Agriculture",
+      "Market Gardening and Horticulture",
+      "Cooperative Farming",
+      "Collective Farming",
+      "Mining, factors affecting mining",
+      "Methods of Mining"
+     ]
+    },
+    {
+     "id": "12-legy1-05",
+     "n": 5,
+     "title": "Secondary Activities",
+     "topics": [
+      "Manufacturing: Characteristics of Modern large-Scale Manufacturing",
+      "Factors influencing industrial location",
+      "Concept of High-tech Industry"
+     ]
+    },
+    {
+     "id": "12-legy1-06",
+     "n": 6,
+     "title": "Tertiary and Quaternary Activities",
+     "topics": [
+      "Tertiary activities-concept and types",
+      "Trade and Commerce: Retail and Wholesale trading, Transport, Factors Affecting Transport",
+      "Communication",
+      "Services",
+      "People engaged in tertiary activities",
+      "Tourism, Major tourist regions",
+      "Tourist attractions - some examples from selected countries",
+      "Medical Services for Overseas Patients in India",
+      "Quaternary and Quinary activities-concept",
+      "The Digital Divide"
+     ]
+    },
+    {
+     "id": "12-legy1-07",
+     "n": 7,
+     "title": "Transport and Communication",
+     "topics": [
+      "Transport",
+      "Modes of Transportation",
+      "Land transport: Roadways, Highways, Road Density, Border Roads",
+      "Water Transport: Important Sea Routes, Shipping Canals, Inland waterways",
+      "Air transport: Inter-Continental air routes",
+      "Pipelines",
+      "Communications: Satellite Communications and Cyber Space- Internet"
+     ]
+    },
+    {
+     "id": "12-legy1-08",
+     "n": 8,
+     "title": "International Trade",
+     "topics": [
+      "History of International trade",
+      "Why Does International Trade Exist?",
+      "Basis of International Trade",
+      "Balance of Trade",
+      "Types of International Trade: Bilateral and Multi-lateral trade",
+      "Case for Free Trade",
+      "Concept of Dumping",
+      "World Trade Organisation",
+      "Regional Trade Blocs",
+      "Concerns Related to International Trade",
+      "Gateways of International trade: Ports",
+      "Types of Port"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-legy3",
+   "ncertCode": "legy3",
+   "subject": "Geography",
+   "title": "Practical Work in Geography Part II",
+   "page": "https://ncert.nic.in/textbook.php?legy3=0-4",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Named by book because two Geography books share chapter titles.",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Geography_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-legy3-01",
+     "n": 1,
+     "title": "Data – Its Source and Compilation",
+     "topics": [
+      "What is Data, Sources of data: Primary, Secondary and Unpublished sources",
+      "Tabulation and Classification of Data",
+      "Grouping of Data",
+      "Frequency Polygon"
+     ]
+    },
+    {
+     "id": "12-legy3-02",
+     "n": 2,
+     "title": "Data Processing",
+     "topics": [
+      "Tabulating and processing of data",
+      "Measures of Central Tendency: Mean, Median and Mode",
+      "Comparison of Mean, Median and Mode"
+     ]
+    },
+    {
+     "id": "12-legy3-03",
+     "n": 3,
+     "title": "Graphical Representation of Data",
+     "topics": [
+      "Thematic maps",
+      "Construction of Dot Map",
+      "Choropleth Map and Isopleth map"
+     ]
+    },
+    {
+     "id": "12-legy3-04",
+     "n": 4,
+     "title": "Spatial Information Technology",
+     "topics": [
+      "Introduction to GIS",
+      "Advantages of GIS",
+      "Components of GIS",
+      "Spatial data formats",
+      "Sequence of GIS activities",
+      "Spatial data input",
+      "Entering attribute data",
+      "Data Linkages and matching",
+      "Spatial analysis: Overlay Analysis Operation and Buffer Operation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-legy2",
+   "ncertCode": "legy2",
+   "subject": "Geography",
+   "title": "India: People and Economy",
+   "page": "https://ncert.nic.in/textbook.php?legy2=0-9",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Named by book because two Geography books share chapter titles.",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Geography_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-legy2-01",
+     "n": 1,
+     "title": "Population : Distribution, Density, Growth and Composition",
+     "topics": [
+      "Distribution of Population",
+      "Density of Population",
+      "Growth of population",
+      "Four distinct phases of population growth",
+      "Regional Variation in Population Growth",
+      "Composition of Working Population",
+      "Promoting Gender Sensitivity through ‘Beti Bachao Beti Padhao’ Social Campaign"
+     ]
+    },
+    {
+     "id": "12-legy2-02",
+     "n": 2,
+     "title": "Human Settlements",
+     "topics": [
+      "Rural settlements - types and distribution",
+      "Urban settlements - types, distribution",
+      "Evolution of Towns in India",
+      "Urbanisation in India",
+      "Functional Classification of Towns",
+      "Smart Cities Mission"
+     ]
+    },
+    {
+     "id": "12-legy2-03",
+     "n": 3,
+     "title": "Land Resources and Agriculture",
+     "topics": [
+      "Land resources- general land use",
+      "Land use categories",
+      "Land-use Changes in India",
+      "Common Property Resources",
+      "Agricultural Land Use in India",
+      "Cropping Seasons in India",
+      "Types of Farming",
+      "Agricultural development in India",
+      "Growth of Agricultural Output and Technology",
+      "Problems of Indian Agriculture"
+     ]
+    },
+    {
+     "id": "12-legy2-04",
+     "n": 4,
+     "title": "Water Resources",
+     "topics": [
+      "Water resources- Surface water and Groundwater Resources",
+      "Lagoons and Backwaters",
+      "Water Demand and Utilisation - irrigation, domestic, industrial and other uses",
+      "Emerging Water Problems: Deterioration of Water Quality",
+      "Water Conservation and Management",
+      "Prevention of Water Pollution",
+      "Rain water harvesting and Watershed management"
+     ]
+    },
+    {
+     "id": "12-legy2-05",
+     "n": 5,
+     "title": "Mineral and Energy Resources",
+     "topics": [
+      "Mineral Resources: Introduction and Types",
+      "Major mineral belts of India",
+      "Non-metallic minerals (Mica)",
+      "Conservation of Mineral Resources"
+     ]
+    },
+    {
+     "id": "12-legy2-06",
+     "n": 6,
+     "title": "Planning and Sustainable Development in Indian Context",
+     "topics": [
+      "Planning- Introduction",
+      "Target Area Planning: Hill Area Development Programme, Drought Prone Area Programme",
+      "Concept of Sustainable Development",
+      "Integrated Tribal Development Project in Bharmaur Region",
+      "Indira Gandhi Canal (Nahar) Command Area"
+     ]
+    },
+    {
+     "id": "12-legy2-07",
+     "n": 7,
+     "title": "Transport and Communication",
+     "topics": [
+      "Communication Networks- Personal and Mass Communication Systems"
+     ]
+    },
+    {
+     "id": "12-legy2-08",
+     "n": 8,
+     "title": "International Trade",
+     "topics": [
+      "Changing Pattern of the Composition of India’s Exports and Import",
+      "Direction of Trade",
+      "Sea Ports as Gateways of International Trade",
+      "Major Seaports of India along with their hinterlands",
+      "Airports"
+     ]
+    },
+    {
+     "id": "12-legy2-09",
+     "n": 9,
+     "title": "Geographical Perspective on Selected Issues and Problems",
+     "topics": [
+      "Environmental pollution- Introduction and types",
+      "Urban-waste disposal",
+      "Rural-Urban Migration: Case Study",
+      "Problems of Slums",
+      "Land degradation: Case study"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-leps1",
+   "ncertCode": "leps1",
+   "subject": "Political Science",
+   "title": "Contemporary World Politics",
+   "page": "https://ncert.nic.in/textbook.php?leps1=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/PoliticalScience_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-leps1-01",
+     "n": 1,
+     "title": "The End of Bipolarity",
+     "topics": [
+      "The Soviet System",
+      "Gorbachev and the disintegration",
+      "Causes and Consequences of disintegration of Soviet Union",
+      "Shock Therapy and its Consequences",
+      "New entities in world politics",
+      "Russia",
+      "Balkan States",
+      "Central Asian States"
+     ]
+    },
+    {
+     "id": "12-leps1-02",
+     "n": 2,
+     "title": "Contemporary Centres of Power",
+     "topics": [
+      "European Union",
+      "Association of Southeast Asian Nations",
+      "Rise of China as an economic power",
+      "Japan and South Korea as emerging powers"
+     ]
+    },
+    {
+     "id": "12-leps1-03",
+     "n": 3,
+     "title": "Contemporary South Asia",
+     "topics": [
+      "Military and Democracy in Pakistan and Bangladesh",
+      "Monarchy and Democracy in Nepal",
+      "Ethnic Conflict and Democracy in Sri Lanka",
+      "India-Pakistan Conflicts",
+      "India and its Neighbours",
+      "Peace and Cooperation"
+     ]
+    },
+    {
+     "id": "12-leps1-04",
+     "n": 4,
+     "title": "International Organisations",
+     "topics": [
+      "Meaning and importance of International Organisations",
+      "Evolution of the UN",
+      "Structures and functions of International Organisations",
+      "Principal Organs of UN",
+      "Reform of the UN after Cold War",
+      "Reform of Structures, Processes and Jurisdiction of the UN",
+      "India and the UN Reforms",
+      "Key Agencies: IMF, World Bank, WTO, ILO, IAEA",
+      "NGO: Amnesty International, Human Rights Watch",
+      "Implications and Future of International Organisations"
+     ]
+    },
+    {
+     "id": "12-leps1-05",
+     "n": 5,
+     "title": "Security in the Contemporary World",
+     "topics": [
+      "Meaning and Type of Security",
+      "Traditional concept of Security",
+      "Non-tradition notions of Security",
+      "New Sources of Threats",
+      "Cooperative Security",
+      "India’s Security strategy"
+     ]
+    },
+    {
+     "id": "12-leps1-06",
+     "n": 6,
+     "title": "Environment and Natural Resources",
+     "topics": [
+      "Environmental Concerns",
+      "Global Commons",
+      "Common but differentiated responsibilities",
+      "India’s Stand on Environment Issues",
+      "Environmental Movements",
+      "Resource Geopolitics",
+      "Rights of Indigenous peoples"
+     ]
+    },
+    {
+     "id": "12-leps1-07",
+     "n": 7,
+     "title": "Globalisation",
+     "topics": [
+      "Concept of globalisation",
+      "Causes and Consequences of globalisation",
+      "India and globalization",
+      "Resistance to globalisation",
+      "India and resistance to globalisation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-leps2",
+   "ncertCode": "leps2",
+   "subject": "Political Science",
+   "title": "Politics in India Since Independence",
+   "page": "https://ncert.nic.in/textbook.php?leps2=0-8",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/PoliticalScience_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-leps2-01",
+     "n": 1,
+     "title": "Challenges of nation building",
+     "topics": [
+      "Challenges for the new Nation",
+      "Three Challenges",
+      "Partition: Displacement and Rehabilitation",
+      "Consequences of Partition",
+      "Integration of Princely States",
+      "Government’s approach",
+      "Hyderabad",
+      "Manipur",
+      "Reorganisation of States"
+     ]
+    },
+    {
+     "id": "12-leps2-02",
+     "n": 2,
+     "title": "Era of one-party dominance",
+     "topics": [
+      "Challenge of building democracy",
+      "Nature of Congress dominance",
+      "Congress as social and ideological coalition",
+      "Tolerance and management of Factions",
+      "Emergence of opposition parties"
+     ]
+    },
+    {
+     "id": "12-leps2-03",
+     "n": 3,
+     "title": "Politics of planned development",
+     "topics": [
+      "Political contestation",
+      "Ideas of Development",
+      "Planning",
+      "Planning Commission",
+      "The Early Initiatives",
+      "The First Five Year Plan",
+      "Rapid Industrialisation"
+     ]
+    },
+    {
+     "id": "12-leps2-04",
+     "n": 4,
+     "title": "India’s external relations",
+     "topics": [
+      "International Context",
+      "The Policy of Non-Alignment",
+      "Nehru’s role",
+      "Distance from two camps",
+      "Afro Asian Unity",
+      "Peace and conflict with China",
+      "War and Peace with Pakistan",
+      "Bangladesh War 1971",
+      "India’s Nuclear Policy"
+     ]
+    },
+    {
+     "id": "12-leps2-05",
+     "n": 5,
+     "title": "Challenges to and restoration of the congress system",
+     "topics": [
+      "Challenge of Political Succession",
+      "From Nehru to Shastri",
+      "From Shastri to Indira Gandhi",
+      "Context of the Election",
+      "Non Congressism",
+      "Electoral Verdict",
+      "Coalitions",
+      "Defections",
+      "Split in the Congress",
+      "Indira vs the Syndicate",
+      "Presidential Election 1969",
+      "The 1971 Election and Restoration of Congress",
+      "The outcome and after Restoration"
+     ]
+    },
+    {
+     "id": "12-leps2-06",
+     "n": 6,
+     "title": "The crisis of democratic order",
+     "topics": [
+      "Background to Emergency",
+      "Economic Context",
+      "Gujarat and Bihar Movements",
+      "Conflict with Judiciary",
+      "Declaration of Emergency",
+      "Crisis and response",
+      "Consequences",
+      "Lessons of the Emergency",
+      "Politics after Emergency",
+      "Lok Sabha Elections 1977",
+      "Janata Government",
+      "Legacy"
+     ]
+    },
+    {
+     "id": "12-leps2-07",
+     "n": 7,
+     "title": "Regional aspirations",
+     "topics": [
+      "Region and the Nation",
+      "Indian Approach",
+      "Areas of Tension",
+      "Jammu and Kashmir",
+      "Roots of the Problem",
+      "External and Internal disputes",
+      "Politics since 1948",
+      "Insurgency and After",
+      "2022 and Beyond",
+      "Punjab",
+      "Political Context",
+      "Cycle of Violence",
+      "Road to Peace",
+      "The Northeast",
+      "Demand for autonomy",
+      "Secessionist Movements",
+      "Movements against outsiders",
+      "Assam and National Integration"
+     ]
+    },
+    {
+     "id": "12-leps2-08",
+     "n": 8,
+     "title": "Recent developments in indian politics",
+     "topics": [
+      "Context of 1990s",
+      "Era of Coalition",
+      "Alliance Politics",
+      "Political rise of the Backward Classes",
+      "Mandal Implemented",
+      "Political Fallouts",
+      "Communalism, Secularism and Democracy",
+      "Ayodhya Issue",
+      "From Legal proceedings to amicable acceptance",
+      "Emergence of New Consensus",
+      "Lok Sabha Elections (2004- 2019)",
+      "Growing Consensus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-leec2",
+   "ncertCode": "leec2",
+   "subject": "Economics",
+   "title": "Introductory Microeconomics",
+   "page": "https://ncert.nic.in/textbook.php?leec2=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles printed in capitals are shown in title case. Named by book because two Economics books share chapter titles.",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/leec201.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-leec2-01",
+     "n": 1,
+     "title": "Introduction",
+     "topics": [
+      "A Simple Economy",
+      "Central Problems of an Economy",
+      "Organisation of Economic Activities",
+      "Positive and Normative Economics",
+      "Microeconomics and Macroeconomics",
+      "Plan of the Book"
+     ]
+    },
+    {
+     "id": "12-leec2-02",
+     "n": 2,
+     "title": "Theory of Consumer Behaviour",
+     "topics": [
+      "Utility",
+      "The Consumer’s Budget",
+      "Optimal Choice of the Consumer",
+      "Demand",
+      "Market Demand",
+      "Elasticity of Demand"
+     ]
+    },
+    {
+     "id": "12-leec2-03",
+     "n": 3,
+     "title": "Production and Costs",
+     "topics": [
+      "Production Function",
+      "The Short Run and the Long Run",
+      "Total Product, Average Product and Marginal Product",
+      "Shapes of Total Product, Marginal Product and Average Product Curves",
+      "Returns to Scale",
+      "Costs"
+     ]
+    },
+    {
+     "id": "12-leec2-04",
+     "n": 4,
+     "title": "The Theory of the Firm Under Perfect Competition",
+     "topics": [
+      "Perfect Competition: Defining Features",
+      "Revenue",
+      "Profit Maximisation",
+      "Supply Curve of a Firm",
+      "Determinants of a Firm’s Supply Curve",
+      "Market Supply Curve",
+      "Price Elasticity of Supply"
+     ]
+    },
+    {
+     "id": "12-leec2-05",
+     "n": 5,
+     "title": "Market Equilibrium",
+     "topics": [
+      "Equilibrium, Excess Demand, Excess Supply"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-leec1",
+   "ncertCode": "leec1",
+   "subject": "Economics",
+   "title": "Introductory Macroeconomics",
+   "page": "https://ncert.nic.in/textbook.php?leec1=0-6",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles checked against pdftotext -raw of the Contents page (pages 9-10, leec1ps-contents-raw.txt): -layout splits \"NATIONA L\" in chapter 2. Titles printed in capitals are shown in title case. Named by book because two Economics books share chapter titles.",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/leec101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-leec1-01",
+     "n": 1,
+     "title": "Introduction",
+     "topics": [
+      "Emergence of Macroeconomics",
+      "Context of the Present Book of Macroeconomics"
+     ]
+    },
+    {
+     "id": "12-leec1-02",
+     "n": 2,
+     "title": "National Income Accounting",
+     "topics": [
+      "Some Basic Concepts of Macroeconomics",
+      "Some Macroeconomic Identities",
+      "Nominal and Real GDP",
+      "GDP and Welfare"
+     ]
+    },
+    {
+     "id": "12-leec1-03",
+     "n": 3,
+     "title": "Money and Banking",
+     "topics": [
+      "Functions of Money",
+      "Demand for Money and Supply of Money",
+      "Money Creation by Banking System",
+      "Policy Tools to Control Money Supply"
+     ]
+    },
+    {
+     "id": "12-leec1-04",
+     "n": 4,
+     "title": "Determination of Income and Employment",
+     "topics": [
+      "Aggregate Demand and its Components",
+      "Determination of Income in Two-Sector Model",
+      "Determination of Equilibrium Income in the Short Run",
+      "Some More Concepts"
+     ]
+    },
+    {
+     "id": "12-leec1-05",
+     "n": 5,
+     "title": "Government Budget and the Economy",
+     "topics": [
+      "Government Budget: Meaning and its Components",
+      "Balanced, Surplus and Deficit Budget"
+     ]
+    },
+    {
+     "id": "12-leec1-06",
+     "n": 6,
+     "title": "Open Economy Macroeconomics",
+     "topics": [
+      "The Balance of Payments",
+      "The Foreign Exchange Market"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lefl1",
+   "ncertCode": "lefl1",
+   "subject": "English",
+   "title": "Flamingo",
+   "page": "https://ncert.nic.in/textbook.php?lefl1=0-13",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Prose chapters 1-8 then Poetry 1-5, in contents order. \"The Interview\" has Part I and Part II in the contents.",
+   "chapters": [
+    {
+     "id": "12-lefl1-01",
+     "n": 1,
+     "title": "The Last Lesson",
+     "topics": []
+    },
+    {
+     "id": "12-lefl1-02",
+     "n": 2,
+     "title": "Lost Spring",
+     "topics": []
+    },
+    {
+     "id": "12-lefl1-03",
+     "n": 3,
+     "title": "Deep Water",
+     "topics": []
+    },
+    {
+     "id": "12-lefl1-04",
+     "n": 4,
+     "title": "The Rattrap",
+     "topics": []
+    },
+    {
+     "id": "12-lefl1-05",
+     "n": 5,
+     "title": "Indigo",
+     "topics": []
+    },
+    {
+     "id": "12-lefl1-06",
+     "n": 6,
+     "title": "Poets and Pancakes",
+     "topics": []
+    },
+    {
+     "id": "12-lefl1-07",
+     "n": 7,
+     "title": "The Interview",
+     "topics": []
+    },
+    {
+     "id": "12-lefl1-08",
+     "n": 8,
+     "title": "Going Places",
+     "topics": []
+    },
+    {
+     "id": "12-lefl1-09",
+     "n": 9,
+     "title": "My Mother at Sixty-six",
+     "topics": []
+    },
+    {
+     "id": "12-lefl1-10",
+     "n": 10,
+     "title": "Keeping Quiet",
+     "topics": []
+    },
+    {
+     "id": "12-lefl1-11",
+     "n": 11,
+     "title": "A Thing of Beauty",
+     "topics": []
+    },
+    {
+     "id": "12-lefl1-12",
+     "n": 12,
+     "title": "A Roadside Stand",
+     "topics": []
+    },
+    {
+     "id": "12-lefl1-13",
+     "n": 13,
+     "title": "Aunt Jennifer’s Tigers",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-levt1",
+   "ncertCode": "levt1",
+   "subject": "English",
+   "title": "Vistas (Supplementary Reader)",
+   "page": "https://ncert.nic.in/textbook.php?levt1=0-6",
+   "edition": "First Edition April 2007 Chaitra 1929; Revised Edition November 2022 Agrahayana 1944; Reprinted January 2026 Pausha 1947",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "12-levt1-01",
+     "n": 1,
+     "title": "The Third Level",
+     "topics": []
+    },
+    {
+     "id": "12-levt1-02",
+     "n": 2,
+     "title": "The Tiger King",
+     "topics": []
+    },
+    {
+     "id": "12-levt1-03",
+     "n": 3,
+     "title": "Journey to the end of the Earth",
+     "topics": []
+    },
+    {
+     "id": "12-levt1-04",
+     "n": 4,
+     "title": "The Enemy",
+     "topics": []
+    },
+    {
+     "id": "12-levt1-05",
+     "n": 5,
+     "title": "On the face of It",
+     "topics": []
+    },
+    {
+     "id": "12-levt1-06",
+     "n": 6,
+     "title": "Memories of Childhood",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-lekl1",
+   "ncertCode": "lekl1",
+   "subject": "English",
+   "title": "Kaleidoscope (Elective)",
+   "page": "https://ncert.nic.in/textbook.php?lekl1=0-21",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "12-lekl1-01",
+     "n": 1,
+     "title": "I Sell my Dreams",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-02",
+     "n": 2,
+     "title": "Eveline",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-03",
+     "n": 3,
+     "title": "A Wedding in Brownsville",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-04",
+     "n": 4,
+     "title": "Tomorrow",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-05",
+     "n": 5,
+     "title": "One Centimetre",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-06",
+     "n": 6,
+     "title": "A Lecture Upon the Shadow",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-07",
+     "n": 7,
+     "title": "Poems by Milton",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-08",
+     "n": 8,
+     "title": "Poems by Blake",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-09",
+     "n": 9,
+     "title": "Kubla Khan",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-10",
+     "n": 10,
+     "title": "Trees",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-11",
+     "n": 11,
+     "title": "The Wild Swans at Coole",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-12",
+     "n": 12,
+     "title": "Time and Time Again",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-13",
+     "n": 13,
+     "title": "Blood",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-14",
+     "n": 14,
+     "title": "Freedom",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-15",
+     "n": 15,
+     "title": "The Mark on the Wall",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-16",
+     "n": 16,
+     "title": "Film-making",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-17",
+     "n": 17,
+     "title": "Why the Novel Matters",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-18",
+     "n": 18,
+     "title": "The Argumentative Indian",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-19",
+     "n": 19,
+     "title": "On Science Fiction",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-20",
+     "n": 20,
+     "title": "Chandalika",
+     "topics": []
+    },
+    {
+     "id": "12-lekl1-21",
+     "n": 21,
+     "title": "Broken Images",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-lhat1",
+   "ncertCode": "lhat1",
+   "subject": "Hindi",
+   "title": "Antra",
+   "page": "https://ncert.nic.in/textbook.php?lhat1=0-21",
+   "edition": "Reprint 2025-26 (as printed on the prelims pages of the PDF served on 2026-12-05)",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. The contents numbers each chapter by its author; the chapter title is the work's title, and where one chapter has several works the title is the author's name as printed and the works are listed as topics. Order: कविता खंड 1-9 (आधुनिक 1-5, प्राचीन 6-9) then गद्य खंड 1-8. The author name of chapter 3 is printed on two lines and joined with one space. The site's selector says 0-21, but only lhat101-lhat117 exist as PDFs, matching the 17 entries in the contents, so the book has 17 chapters. Every title was compared with the rendered contents page (PDF page 15, PDF page 16). The chapter printed as 'तुलसीदास' with its works numbered beneath is titled 'तुलसीदास: ' plus those works, because the other Hindi book for this class has a chapter with the same author name.",
+   "chapters": [
+    {
+     "id": "12-lhat1-01",
+     "n": 1,
+     "title": "जयशंकर प्रसाद",
+     "topics": [
+      "देवसेना का गीत",
+      "कार्नेलिया का गीत"
+     ]
+    },
+    {
+     "id": "12-lhat1-02",
+     "n": 2,
+     "title": "सरोज स्मृति",
+     "topics": []
+    },
+    {
+     "id": "12-lhat1-03",
+     "n": 3,
+     "title": "सच्चिदानंद हीरानंद वात्स्यायन ‘अज्ञेय’",
+     "topics": [
+      "यह दीप अकेला",
+      "मैंने देखा, एक बूँद"
+     ]
+    },
+    {
+     "id": "12-lhat1-04",
+     "n": 4,
+     "title": "केदारनाथ सिंह",
+     "topics": [
+      "बनारस",
+      "दिशा"
+     ]
+    },
+    {
+     "id": "12-lhat1-05",
+     "n": 5,
+     "title": "रघुवीर सहाय",
+     "topics": [
+      "वसंत आया",
+      "तोड़ो"
+     ]
+    },
+    {
+     "id": "12-lhat1-06",
+     "n": 6,
+     "title": "तुलसीदास: भरत-राम का प्रेम, पद",
+     "topics": [
+      "भरत-राम का प्रेम",
+      "पद"
+     ]
+    },
+    {
+     "id": "12-lhat1-07",
+     "n": 7,
+     "title": "बारहमासा",
+     "topics": []
+    },
+    {
+     "id": "12-lhat1-08",
+     "n": 8,
+     "title": "पद",
+     "topics": []
+    },
+    {
+     "id": "12-lhat1-09",
+     "n": 9,
+     "title": "कवित्त",
+     "topics": []
+    },
+    {
+     "id": "12-lhat1-10",
+     "n": 10,
+     "title": "प्रेमघन की छाया-स्मृति",
+     "topics": []
+    },
+    {
+     "id": "12-lhat1-11",
+     "n": 11,
+     "title": "सुमिरिनी के मनके",
+     "topics": []
+    },
+    {
+     "id": "12-lhat1-12",
+     "n": 12,
+     "title": "संवदिया",
+     "topics": []
+    },
+    {
+     "id": "12-lhat1-13",
+     "n": 13,
+     "title": "गांधी, नेहरू और यास्सेर अराफ़ात",
+     "topics": []
+    },
+    {
+     "id": "12-lhat1-14",
+     "n": 14,
+     "title": "शेर, पहचान, चार हाथ, साझा",
+     "topics": []
+    },
+    {
+     "id": "12-lhat1-15",
+     "n": 15,
+     "title": "जहाँ कोई वापसी नहीं",
+     "topics": []
+    },
+    {
+     "id": "12-lhat1-16",
+     "n": 16,
+     "title": "दूसरा देवदास",
+     "topics": []
+    },
+    {
+     "id": "12-lhat1-17",
+     "n": 17,
+     "title": "कुटज",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-lhan1",
+   "ncertCode": "lhan1",
+   "subject": "Hindi",
+   "title": "Antral Bhag 2",
+   "page": "https://ncert.nic.in/textbook.php?lhan1=0-3",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. The unnumbered 'लेखक परिचय' is back matter. Every title was compared with the rendered contents page (PDF page 11).",
+   "chapters": [
+    {
+     "id": "12-lhan1-01",
+     "n": 1,
+     "title": "सूरदास की झोंपड़ी",
+     "topics": []
+    },
+    {
+     "id": "12-lhan1-02",
+     "n": 2,
+     "title": "बिस्कोहर की माटी",
+     "topics": []
+    },
+    {
+     "id": "12-lhan1-03",
+     "n": 3,
+     "title": "अपना मालवा: खाऊ-उजाड़ू सभ्यता में",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-lhar1",
+   "ncertCode": "lhar1",
+   "subject": "Hindi",
+   "title": "Aroh",
+   "page": "https://ncert.nic.in/textbook.php?lhar1=0-15",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. The contents numbers each chapter by its author; the chapter title is the work's title, and where one chapter has several works the title is the author's name as printed and the works are listed as topics. The contents is in two columns per page; chapters are ordered by their printed numbers 1-15. Every title was compared with the rendered contents page (PDF page 11, PDF page 12). The chapter printed as 'तुलसीदास' with its works numbered beneath is titled 'तुलसीदास: ' plus those works, because the other Hindi book for this class has a chapter with the same author name.",
+   "chapters": [
+    {
+     "id": "12-lhar1-01",
+     "n": 1,
+     "title": "हरिवंश राय बच्चन",
+     "topics": [
+      "आत्मपरिचय",
+      "एक गीत"
+     ]
+    },
+    {
+     "id": "12-lhar1-02",
+     "n": 2,
+     "title": "पतंग",
+     "topics": []
+    },
+    {
+     "id": "12-lhar1-03",
+     "n": 3,
+     "title": "कुँवर नारायण",
+     "topics": [
+      "कविता के बहाने",
+      "बात सीधी थी पर"
+     ]
+    },
+    {
+     "id": "12-lhar1-04",
+     "n": 4,
+     "title": "कैमरे में बंद अपाहिज",
+     "topics": []
+    },
+    {
+     "id": "12-lhar1-05",
+     "n": 5,
+     "title": "उषा",
+     "topics": []
+    },
+    {
+     "id": "12-lhar1-06",
+     "n": 6,
+     "title": "बादल राग",
+     "topics": []
+    },
+    {
+     "id": "12-lhar1-07",
+     "n": 7,
+     "title": "तुलसीदास: कवितावली (उत्तर कांड से), लक्ष्मण-मूर्च्छा और राम का विलाप",
+     "topics": [
+      "कवितावली (उत्तर कांड से)",
+      "लक्ष्मण-मूर्च्छा और राम का विलाप"
+     ]
+    },
+    {
+     "id": "12-lhar1-08",
+     "n": 8,
+     "title": "रुबाइयाँ",
+     "topics": []
+    },
+    {
+     "id": "12-lhar1-09",
+     "n": 9,
+     "title": "उमाशंकर जोशी",
+     "topics": [
+      "छोटा मेरा खेत",
+      "बगुलों के पंख"
+     ]
+    },
+    {
+     "id": "12-lhar1-10",
+     "n": 10,
+     "title": "भक्तिन",
+     "topics": []
+    },
+    {
+     "id": "12-lhar1-11",
+     "n": 11,
+     "title": "बाज़ार दर्शन",
+     "topics": []
+    },
+    {
+     "id": "12-lhar1-12",
+     "n": 12,
+     "title": "काले मेघा पानी दे",
+     "topics": []
+    },
+    {
+     "id": "12-lhar1-13",
+     "n": 13,
+     "title": "पहलवान की ढोलक",
+     "topics": []
+    },
+    {
+     "id": "12-lhar1-14",
+     "n": 14,
+     "title": "शिरीष के फूल",
+     "topics": []
+    },
+    {
+     "id": "12-lhar1-15",
+     "n": 15,
+     "title": "बाबा साहेब भीमराव आंबेडकर",
+     "topics": [
+      "श्रम विभाजन और जाति-प्रथा",
+      "मेरी कल्पना का आदर्श समाज"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lhvt1",
+   "ncertCode": "lhvt1",
+   "subject": "Hindi",
+   "title": "Vitan",
+   "page": "https://ncert.nic.in/textbook.php?lhvt1=0-3",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. Every title was compared with the rendered contents page (PDF page 13).",
+   "chapters": [
+    {
+     "id": "12-lhvt1-01",
+     "n": 1,
+     "title": "सिल्वर वैडिंग",
+     "topics": []
+    },
+    {
+     "id": "12-lhvt1-02",
+     "n": 2,
+     "title": "जूझ",
+     "topics": []
+    },
+    {
+     "id": "12-lhvt1-03",
+     "n": 3,
+     "title": "अतीत में दबे पाँव",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-kham1",
+   "ncertCode": "kham1",
+   "subject": "Hindi",
+   "title": "Abhivyakti Aur Madhyam",
+   "page": "https://ncert.nic.in/textbook.php?kham1=0-16",
+   "edition": "Reprint 2025-26 (as printed on the prelims pages of the PDF served on 2026-12-06)",
+   "checked": "2026-12-06",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya glyph fonts, so pdftotext gives Latin mojibake. The contents pages were converted with a Walkman-Chanakya glyph table; every title and class tag was compared character by character with the rendered pages. One pdftotext artefact was fixed (रो .जगार -> रोज़गार, nukta glyph split off; the render shows रोज़गार). The site lists this book once, under 'Class XI & XII Combined' (textbook.php?kham1=0-16, 16 chapter PDFs). The book itself tags each chapter for class 11 or class 12 (and for the core 'आधार' and/or elective 'ऐच्छिक' course); this entry holds the chapters tagged for grade 12, in book order. The other grade's entry holds the rest; together they are all 16 chapters. Every title was compared with the rendered contents page (PDF page 11, PDF page 12).",
+   "chapters": [
+    {
+     "id": "12-kham1-01",
+     "n": 1,
+     "title": "विभिन्न माध्यमों के लिए लेखन",
+     "topics": []
+    },
+    {
+     "id": "12-kham1-02",
+     "n": 2,
+     "title": "पत्रकारीय लेखन के विभिन्न रूप और लेखन प्रक्रिया",
+     "topics": []
+    },
+    {
+     "id": "12-kham1-03",
+     "n": 3,
+     "title": "विशेष लेखन: स्वरूप और प्रकार",
+     "topics": []
+    },
+    {
+     "id": "12-kham1-04",
+     "n": 4,
+     "title": "कैसे बनती है कविता",
+     "topics": []
+    },
+    {
+     "id": "12-kham1-05",
+     "n": 5,
+     "title": "नाटक लिखने का व्याकरण",
+     "topics": []
+    },
+    {
+     "id": "12-kham1-06",
+     "n": 6,
+     "title": "कैसे लिखें कहानी",
+     "topics": []
+    },
+    {
+     "id": "12-kham1-07",
+     "n": 7,
+     "title": "कैसे करें कहानी का नाट्य रूपांतरण",
+     "topics": []
+    },
+    {
+     "id": "12-kham1-08",
+     "n": 8,
+     "title": "कैसे बनता है रेडियो नाटक",
+     "topics": []
+    },
+    {
+     "id": "12-kham1-09",
+     "n": 9,
+     "title": "नए और अप्रत्याशित विषयों पर लेखन",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-lhsk1",
+   "ncertCode": "lhsk1",
+   "subject": "Sanskrit",
+   "title": "Bhaswati",
+   "page": "https://ncert.nic.in/textbook.php?lhsk1=0-10",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. Titles are the text after 'प्रथमः पाठः' etc. on each contents line; मङ्गलम् and the परिशिष्ट entries are not chapters. Every title was compared with the rendered contents page (PDF page 15).",
+   "chapters": [
+    {
+     "id": "12-lhsk1-01",
+     "n": 1,
+     "title": "अनुशासनम्",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk1-02",
+     "n": 2,
+     "title": "मातुराज्ञा गरीयसी",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk1-03",
+     "n": 3,
+     "title": "प्रजानुरञ्जको नृपः",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk1-04",
+     "n": 4,
+     "title": "दौवारिकस्य निष्ठा",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk1-05",
+     "n": 5,
+     "title": "सूक्ति-सौरभम्",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk1-06",
+     "n": 6,
+     "title": "नैकेनापि समं गता वसुमती",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk1-07",
+     "n": 7,
+     "title": "हल्दीघाटी",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk1-08",
+     "n": 8,
+     "title": "मदालसा",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk1-09",
+     "n": 9,
+     "title": "कार्याकार्यव्यवस्थितिः",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk1-10",
+     "n": 10,
+     "title": "विद्यास्थानानि",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-lhsk2",
+   "ncertCode": "lhsk2",
+   "subject": "Sanskrit",
+   "title": "Shaswati",
+   "page": "https://ncert.nic.in/textbook.php?lhsk2=0-11",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. Titles are the text after 'प्रथमः पाठः' etc. on each contents line; मङ्गलम् and the परिशिष्ट entries are not chapters. Every title was compared with the rendered contents page (PDF page 17).",
+   "chapters": [
+    {
+     "id": "12-lhsk2-01",
+     "n": 1,
+     "title": "विद्ययाऽमृतमश्नुते",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk2-02",
+     "n": 2,
+     "title": "रघुकौत्ससंवादः",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk2-03",
+     "n": 3,
+     "title": "बालकौतुकम्",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk2-04",
+     "n": 4,
+     "title": "कर्मगौरवम्",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk2-05",
+     "n": 5,
+     "title": "शुकनासोपदेशः",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk2-06",
+     "n": 6,
+     "title": "सूक्तिसुधा",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk2-07",
+     "n": 7,
+     "title": "विक्रमस्यौदार्यम्",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk2-08",
+     "n": 8,
+     "title": "कार्यं वा साधयेयं, देहं वा पातयेयम्",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk2-09",
+     "n": 9,
+     "title": "दीनबन्धुः श्रीनायारः",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk2-10",
+     "n": 10,
+     "title": "योगस्य वैशिष्ट्यम्",
+     "topics": []
+    },
+    {
+     "id": "12-lhsk2-11",
+     "n": 11,
+     "title": "कथं शब्दानुशासनं कर्तव्यम्",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-klss1",
+   "ncertCode": "klss1",
+   "subject": "Sanskrit",
+   "title": "Sanskrit Sahitya Parichay",
+   "page": "https://ncert.nic.in/textbook.php?klss1=0-12",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-06",
+   "note": "Unicode (Kokila) PDF; the contents text needed three corrections of split words or a misplaced u-matra, each confirmed by the -raw text and the rendered page. Chapters are the 12 'अध्याय' rows; the परिशिष्ट I-V lists are not chapters. Zero-width joiners inside words are kept as extracted. The site lists this book once, under 'Class XI & XII Combined' (textbook.php?klss1=0-12), and unlike Abhivyakti Aur Madhyam its contents does not assign chapters to a class, so it is one book for both years. Every title was compared with the rendered contents page (PDF page 13). The site lists this book once for classes 11 and 12 and the contents does not split it by class, so the list is repeated for both.",
+   "chapters": [
+    {
+     "id": "12-klss1-01",
+     "n": 1,
+     "title": "संस्‍कृत भाषा: उद्भव एवं विकास",
+     "topics": []
+    },
+    {
+     "id": "12-klss1-02",
+     "n": 2,
+     "title": "वैदिक साहित्‍य",
+     "topics": []
+    },
+    {
+     "id": "12-klss1-03",
+     "n": 3,
+     "title": "रामायण, महाभारत एवं पुराण",
+     "topics": []
+    },
+    {
+     "id": "12-klss1-04",
+     "n": 4,
+     "title": "महाकाव्‍य",
+     "topics": []
+    },
+    {
+     "id": "12-klss1-05",
+     "n": 5,
+     "title": "ऐतिहासिक महाकाव्‍य",
+     "topics": []
+    },
+    {
+     "id": "12-klss1-06",
+     "n": 6,
+     "title": "काव्‍य की अन्‍य विधाएँ",
+     "topics": []
+    },
+    {
+     "id": "12-klss1-07",
+     "n": 7,
+     "title": "गद्यकाव्‍य एवं चम्‍पूकाव्‍य",
+     "topics": []
+    },
+    {
+     "id": "12-klss1-08",
+     "n": 8,
+     "title": "कथा साहित्‍य",
+     "topics": []
+    },
+    {
+     "id": "12-klss1-09",
+     "n": 9,
+     "title": "नाट्य–साहित्‍य",
+     "topics": []
+    },
+    {
+     "id": "12-klss1-10",
+     "n": 10,
+     "title": "आधुनिक संस्‍कृत साहित्‍य",
+     "topics": []
+    },
+    {
+     "id": "12-klss1-11",
+     "n": 11,
+     "title": "संस्‍कृत कवयित्रियाँ",
+     "topics": []
+    },
+    {
+     "id": "12-klss1-12",
+     "n": 12,
+     "title": "शास्‍त्रीय साहित्‍य",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-leac1",
+   "ncertCode": "leac1",
+   "subject": "Accountancy",
+   "title": "Accountancy Part I",
+   "page": "https://ncert.nic.in/textbook.php?leac1=0-4",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/leac101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-leac1-01",
+     "n": 1,
+     "title": "Accounting for Partnership: Basic Concepts",
+     "topics": [
+      "Nature of Partnership",
+      "Partnership Deed",
+      "Special Aspects of Partnership Accounts",
+      "Maintenance of Capital Accounts of Partners",
+      "Distribution of Profit among Partners",
+      "Guarantee of Profit to a Partner",
+      "Past Adjustments"
+     ]
+    },
+    {
+     "id": "12-leac1-02",
+     "n": 2,
+     "title": "Reconstitution of a Partnership Firm – Admission of a Partner",
+     "topics": [
+      "Admission of a New Partner",
+      "New Profit Sharing Ratio",
+      "Sacrificing Ratio",
+      "Goodwill",
+      "Adjustment for Accumulated Profits and Losses",
+      "Revaluation of Assets and Reassessment of Liabilities",
+      "Adjustment of Capitals",
+      "Change in Profit Sharing Ratio among the Existing Partners"
+     ]
+    },
+    {
+     "id": "12-leac1-03",
+     "n": 3,
+     "title": "Reconstitution of a Partnership Firm – Retirement/Death of a Partner",
+     "topics": [
+      "New Profit Sharing Ratio",
+      "Gaining Ratio",
+      "Treatment of Goodwill",
+      "Adjustment for Revaluation of Assets and Liabilities",
+      "Adjustment of Accumulated Profits and Losses",
+      "Disposal of Amount Due to Retiring Partner",
+      "Adjustment of Partners’ Capitals",
+      "Death of a Partner"
+     ]
+    },
+    {
+     "id": "12-leac1-04",
+     "n": 4,
+     "title": "Dissolution of Partnership Firm",
+     "topics": [
+      "Dissolution of Partnership",
+      "Dissolution of a Firm",
+      "Settlement of Accounts",
+      "Accounting Treatment"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-leac2",
+   "ncertCode": "leac2",
+   "subject": "Accountancy",
+   "title": "Accountancy Part II",
+   "page": "https://ncert.nic.in/textbook.php?leac2=0-6",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/leac201.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-leac2-01",
+     "n": 1,
+     "title": "Accounting for Share Capital",
+     "topics": [
+      "Features of a Company",
+      "Kinds of Companies",
+      "Share Capital of a Company",
+      "Nature and Classes of Shares",
+      "Issue of Shares",
+      "Accounting Treatment",
+      "Forfeiture of Shares"
+     ]
+    },
+    {
+     "id": "12-leac2-02",
+     "n": 2,
+     "title": "Issue and Redemption of Debentures",
+     "topics": [
+      "Meaning of Debentures",
+      "Distinction between Shares and Debentures",
+      "Types of Debentures",
+      "Issue of Debentures",
+      "Over Subscription",
+      "Issue of Debentures for Consideration other than Cash",
+      "Issue of Debentures as a Collateral Security",
+      "Terms of Issue of Debentures",
+      "Interest on Debentures",
+      "Writing off Discount/Loss on Issue of Debentures",
+      "Redemption of Debentures",
+      "Redemption by Payment in Lump Sum",
+      "Redemption by Purchase in Open Market",
+      "Redemption by Conversion"
+     ]
+    },
+    {
+     "id": "12-leac2-03",
+     "n": 3,
+     "title": "Financial Statements of a Company",
+     "topics": [
+      "Meaning of Financial Statements",
+      "Nature of Financial Statements",
+      "Objectives of Financial Statements",
+      "Types of Financial Statements",
+      "Uses and Importance of Financial Statements",
+      "Limitations of Financial Statements"
+     ]
+    },
+    {
+     "id": "12-leac2-04",
+     "n": 4,
+     "title": "Analysis of Financial Statements",
+     "topics": [
+      "Meaning of Analysis of Financial Statements",
+      "Significance of Analysis of Financial Statements",
+      "Objectives of Analysis of Financial Statements",
+      "Tools of Analysis of Financial Statements",
+      "Comparative Statements",
+      "Common Size Statement",
+      "Limitations of Financial Analysis"
+     ]
+    },
+    {
+     "id": "12-leac2-05",
+     "n": 5,
+     "title": "Accounting Ratios",
+     "topics": [
+      "Meaning of Accounting Ratios",
+      "Objectives of Ratio Analysis",
+      "Advantages of Ratio Analysis",
+      "Limitations of Ratio Analysis",
+      "Types of Ratios",
+      "Liquidity Ratios",
+      "Solvency Ratios",
+      "Activity (or Turnover) Ratio",
+      "Profitability Ratios"
+     ]
+    },
+    {
+     "id": "12-leac2-06",
+     "n": 6,
+     "title": "Cash Flow Statement",
+     "topics": [
+      "Objectives of Cash Flow Statement",
+      "Benefits of Cash Flow Statement",
+      "Cash and Cash Equivalents",
+      "Cash Flows",
+      "Classification of Activities for the Preparation of Cash Flow Statement",
+      "Ascertaining Cash Flow from Operating Activities",
+      "Ascertainment of Cash Flow from Investing and Financing Activities",
+      "Preparation of Cash Flow Statement"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-leca1",
+   "ncertCode": "leca1",
+   "subject": "Accountancy",
+   "title": "Computerised Accounting System",
+   "page": "https://ncert.nic.in/textbook.php?leca1=0-4",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "12-leca1-01",
+     "n": 1,
+     "title": "Overview of Computerised Accounting System",
+     "topics": [
+      "Computerised Accounting System",
+      "Components of CAS",
+      "Salient Features of CAS",
+      "Grouping of Accounts",
+      "Using Software of CAS",
+      "Advantages of CAS",
+      "Limitations of CAS",
+      "Accounting Information System (AIS)"
+     ]
+    },
+    {
+     "id": "12-leca1-02",
+     "n": 2,
+     "title": "Spreadsheet",
+     "topics": [
+      "Basic Concepts of Spreadsheet",
+      "Data Entry, Text Management and Cell Formatting",
+      "Data Formatting",
+      "Output Reports",
+      "Preparation of Reports Using Pivot Table",
+      "Common Errors (Messages) in Spreadsheet"
+     ]
+    },
+    {
+     "id": "12-leca1-03",
+     "n": 3,
+     "title": "Use of Spreadsheet in Business Applications",
+     "topics": [
+      "Payroll Accounting",
+      "Asset Accounting",
+      "Loan Repayment Schedule"
+     ]
+    },
+    {
+     "id": "12-leca1-04",
+     "n": 4,
+     "title": "Graphs and Charts for Business Data",
+     "topics": [
+      "Graphs and Charts",
+      "Basics Steps for Graphs/Charts/Diagrams Using Excel",
+      "Advantages in Using Graph/Chart"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lebt1",
+   "ncertCode": "lebt1",
+   "subject": "Biotechnology",
+   "title": "Biotechnology",
+   "page": "https://ncert.nic.in/textbook.php?lebt1=0-13",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "12-lebt1-01",
+     "n": 1,
+     "title": "An Overview of Recombinant DNA Technology",
+     "topics": [
+      "An Overview of Recombinant DNA Technology"
+     ]
+    },
+    {
+     "id": "12-lebt1-02",
+     "n": 2,
+     "title": "Host–Vector System",
+     "topics": [
+      "Two Key Components of Recombinant DNA Technology",
+      "Host",
+      "Vector",
+      "Eukaryotic Host Vector System",
+      "Expression Vectors",
+      "Shuttle vectors"
+     ]
+    },
+    {
+     "id": "12-lebt1-03",
+     "n": 3,
+     "title": "Gene Cloning",
+     "topics": [
+      "Identification of Candidate Gene",
+      "Isolation of Nucleic Acids",
+      "Enzymes used for Recombinant Dna Technology",
+      "Modes of Dna Transfer",
+      "Screening and Selection",
+      "Blotting Techniques",
+      "Polymerase Chain Reaction (PCR)",
+      "DNA Libraries"
+     ]
+    },
+    {
+     "id": "12-lebt1-04",
+     "n": 4,
+     "title": "Applications of Recombinant DNA Technology",
+     "topics": [
+      "Dna Fingerprinting",
+      "Transgenic Organism",
+      "Gene Therapy",
+      "Recombinant Vaccines",
+      "Therapeutic Agents/Molecules: Monoclonal Antibodies, Insulin and Growth Hormone"
+     ]
+    },
+    {
+     "id": "12-lebt1-05",
+     "n": 5,
+     "title": "Genome Technology and Engineering",
+     "topics": [
+      "Mapping of the Genome: Genetic and Physical",
+      "High–Throughput DNA Sequencing",
+      "Other Genome-related Technology",
+      "Genome Engineering",
+      "Structural, Functional and Comparative Genomics",
+      "Protein Engineering"
+     ]
+    },
+    {
+     "id": "12-lebt1-06",
+     "n": 6,
+     "title": "Microbial Culture",
+     "topics": [
+      "Historical Perspective",
+      "Nutritional Requirements and Culture Media",
+      "Sterilisation Methods",
+      "Pure Culture Techniques",
+      "Factors Affecting Microbial Growth",
+      "The Growth Curve"
+     ]
+    },
+    {
+     "id": "12-lebt1-07",
+     "n": 7,
+     "title": "Plant Tissue Culture",
+     "topics": [
+      "Historical Perspective",
+      "Plant Cell and Tissue Culture Techniques",
+      "Nutrient Media",
+      "Culture Types",
+      "Applications of Plant Cell and Tissue Culture"
+     ]
+    },
+    {
+     "id": "12-lebt1-08",
+     "n": 8,
+     "title": "Animal Cell Culture",
+     "topics": [
+      "Historical Perspective",
+      "Culture Media",
+      "Physical Environment for Culturing Animal Cells",
+      "Equipment Used for Cell Culture",
+      "Types of Animal Cell Cultures and Cell Lines",
+      "Cell Viability Determination",
+      "Advantages of Animal Cell Culture",
+      "Applications of Animal Cell Culture"
+     ]
+    },
+    {
+     "id": "12-lebt1-09",
+     "n": 9,
+     "title": "Stem Cell Culture and Organ Culture",
+     "topics": [
+      "Stem Cell Culture",
+      "Organ Culture"
+     ]
+    },
+    {
+     "id": "12-lebt1-10",
+     "n": 10,
+     "title": "Bioprocessing and Biomanufacturing",
+     "topics": [
+      "Historical Perspective",
+      "Instrumentation in Bioprocessing: Bioreactor and Fermenter Design",
+      "Operational Stages of Bioprocess",
+      "Bioprocessing and Biomanufacturing of Desired Products"
+     ]
+    },
+    {
+     "id": "12-lebt1-11",
+     "n": 11,
+     "title": "Bioremediation",
+     "topics": [
+      "Waste Water Treatment",
+      "Solid Waste Management",
+      "Management and Disposal of Bio-medical Waste",
+      "Bioremediation of Pesticides"
+     ]
+    },
+    {
+     "id": "12-lebt1-12",
+     "n": 12,
+     "title": "Recent Innovations in Biotechnology",
+     "topics": [
+      "Environmental Biotechnology",
+      "Plant Biotechnology",
+      "Regenerative Medicine",
+      "Nanobiotechnology",
+      "Synthetic Biology",
+      "Future Prospects"
+     ]
+    },
+    {
+     "id": "12-lebt1-13",
+     "n": 13,
+     "title": "Entrepreneurship",
+     "topics": [
+      "\u0007Concept of Entrepreneurship",
+      "Sources of Funds",
+      "\u0007Entrepreneurship in Biotechnology",
+      "Concept of IPR",
+      "Biopiracy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lebs1",
+   "ncertCode": "lebs1",
+   "subject": "Business Studies",
+   "title": "Business Studies Part I",
+   "page": "https://ncert.nic.in/textbook.php?lebs1=0-8",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/BusinessStudies_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-lebs1-01",
+     "n": 1,
+     "title": "Nature and Significance of Management",
+     "topics": [
+      "Management - concept, objectives, and importance",
+      "Management as Science, Art and Profession",
+      "Levels of Management",
+      "Management functions-planning, organizing, staffing, directing and controlling",
+      "Coordination- concept and importance"
+     ]
+    },
+    {
+     "id": "12-lebs1-02",
+     "n": 2,
+     "title": "Principles of Management",
+     "topics": [
+      "Principles of Management - concept and significance",
+      "Fayol’s principles of management",
+      "Taylor’s Scientific management - principles and techniques"
+     ]
+    },
+    {
+     "id": "12-lebs1-03",
+     "n": 3,
+     "title": "Business Environment",
+     "topics": [
+      "Business Environment- concept and importance",
+      "Dimensions of Business Environment - Economic, Social, Technological, Political and Legal",
+      "Demonetization - concept and features"
+     ]
+    },
+    {
+     "id": "12-lebs1-04",
+     "n": 4,
+     "title": "Planning",
+     "topics": [
+      "Planning: Concept, importance and limitation",
+      "Planning process",
+      "Single use and Standing Plans",
+      "Objectives, Strategy, Policy, Procedure, Method, Rule, Budget and Programme"
+     ]
+    },
+    {
+     "id": "12-lebs1-05",
+     "n": 5,
+     "title": "Organising",
+     "topics": [
+      "Organising: Concept and importance",
+      "Organising Process",
+      "Structure of organisation- functional and divisional concept",
+      "Formal and informal organization - concept",
+      "Delegation: concept, elements and importance",
+      "Decentralization: concept and importance"
+     ]
+    },
+    {
+     "id": "12-lebs1-06",
+     "n": 6,
+     "title": "Staffing",
+     "topics": [
+      "Staffing: Concept and importance of staffing",
+      "Staffing as a part of Human Resource Management concept",
+      "Staffing process",
+      "Recruitment process",
+      "Selection process",
+      "Training and Development - Concept and importance",
+      "Methods of training - on the job and off the job - vestibule training",
+      "Apprenticeship training and internship training"
+     ]
+    },
+    {
+     "id": "12-lebs1-07",
+     "n": 7,
+     "title": "Directing",
+     "topics": [
+      "Directing: Concept and importance",
+      "Elements of Directing",
+      "Motivation - concept, Maslow’s hierarchy of needs, Financial and non-financial incentives",
+      "Leadership - concept, styles - authoritative, democratic and laissez faire",
+      "Communication - concept, formal and informal communication",
+      "Barriers to effective communication, how to overcome the barriers"
+     ]
+    },
+    {
+     "id": "12-lebs1-08",
+     "n": 8,
+     "title": "Controlling",
+     "topics": [
+      "Controlling - Concept and importance",
+      "Relationship between planning and controlling",
+      "Steps in process of control"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lebs2",
+   "ncertCode": "lebs2",
+   "subject": "Business Studies",
+   "title": "Business Studies Part II",
+   "page": "https://ncert.nic.in/textbook.php?lebs2=0-3",
+   "edition": "First Edition May 2007 Jyaistha 1929; Revised Edition August 2022 Sharavana 1944; Reprinted December 2025 Agrahayana 1947",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/BusinessStudies_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-lebs2-01",
+     "n": 1,
+     "title": "Financial Management",
+     "topics": [
+      "Financial Management: Concept, role and objectives",
+      "Financial decisions: investment, financing and dividend - Meaning and factors affecting",
+      "Financial Planning - concept and importance",
+      "Capital Structure: concept and factors affecting capital structure",
+      "Fixed and Working Capital - Concept and factors affecting their requirements"
+     ]
+    },
+    {
+     "id": "12-lebs2-02",
+     "n": 2,
+     "title": "Marketing",
+     "topics": [
+      "Marketing: Concept, functions and philosophies",
+      "Marketing Mix: Concept and elements",
+      "Product: branding, labelling and packaging (concept)",
+      "Price - Concept, Factors determining price",
+      "Physical Distribution: concept, components and channels of distribution",
+      "Promotion: Concept and elements",
+      "Advertising, Personal Selling, Sales Promotion and Public Relations"
+     ]
+    },
+    {
+     "id": "12-lebs2-03",
+     "n": 3,
+     "title": "Consumer Protection",
+     "topics": [
+      "Consumer Protection: Concept and importance",
+      "The Consumer Protection Act, 2019",
+      "Meaning of consumer",
+      "Rights and responsibilities of consumers",
+      "Who can file a complaint",
+      "Redressal machinery",
+      "Remedies available"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lecs1",
+   "ncertCode": "lecs1",
+   "subject": "Computer Science",
+   "title": "Computer Science",
+   "page": "https://ncert.nic.in/textbook.php?lecs1=0-13",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/lecs101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-lecs1-01",
+     "n": 1,
+     "title": "Exception Handling in Python",
+     "topics": [
+      "Syntax Errors",
+      "Exceptions",
+      "Built-in Exceptions",
+      "Raising Exceptions",
+      "Handling Exceptions",
+      "Finally Clause"
+     ]
+    },
+    {
+     "id": "12-lecs1-02",
+     "n": 2,
+     "title": "File Handling in Python",
+     "topics": [
+      "Introduction to Files",
+      "Types of Files",
+      "Opening and Closing a Text File",
+      "Writing to a Text File",
+      "Reading from a Text File",
+      "Setting Offsets in a File",
+      "Creating and Traversing a Text File",
+      "The Pickle Module"
+     ]
+    },
+    {
+     "id": "12-lecs1-03",
+     "n": 3,
+     "title": "Stack",
+     "topics": [
+      "Operations on Stack",
+      "Implementation of Stack in Python",
+      "Notations for Arithmetic Expressions",
+      "Conversion from Infix to Postfix Notation",
+      "Evaluation of Postfix Expression"
+     ]
+    },
+    {
+     "id": "12-lecs1-04",
+     "n": 4,
+     "title": "Queue",
+     "topics": [
+      "Introduction to Queue",
+      "Operations on Queue",
+      "Implementation of Queue using Python",
+      "Introduction to Deque",
+      "Implementation of Deque Using Python"
+     ]
+    },
+    {
+     "id": "12-lecs1-05",
+     "n": 5,
+     "title": "Sorting",
+     "topics": [
+      "Bubble Sort",
+      "Selection Sort",
+      "Insertion Sort",
+      "Time Complexity of Algorithms"
+     ]
+    },
+    {
+     "id": "12-lecs1-06",
+     "n": 6,
+     "title": "Searching",
+     "topics": [
+      "Linear Search",
+      "Binary Search",
+      "Search by Hashing"
+     ]
+    },
+    {
+     "id": "12-lecs1-07",
+     "n": 7,
+     "title": "Understanding Data",
+     "topics": [
+      "Introduction to Data",
+      "Data Collection",
+      "Data Storage",
+      "Data Processing",
+      "Statistical Techniques for Data Processing"
+     ]
+    },
+    {
+     "id": "12-lecs1-08",
+     "n": 8,
+     "title": "Database Concepts",
+     "topics": [
+      "File System",
+      "Database Management System",
+      "Relational Data Model",
+      "Keys in a Relational Database"
+     ]
+    },
+    {
+     "id": "12-lecs1-09",
+     "n": 9,
+     "title": "Structured Query Language (SQL)",
+     "topics": [
+      "Data Types and Constraints in MySQL",
+      "SQL for Data Definition",
+      "SQL for Data Manipulation",
+      "SQL for Data Query",
+      "Data Updation and Deletion",
+      "Functions in SQL",
+      "GROUP BY Clause in SQL",
+      "Operations on Relations",
+      "Using Two Relations in a Query"
+     ]
+    },
+    {
+     "id": "12-lecs1-10",
+     "n": 10,
+     "title": "Computer Networks",
+     "topics": [
+      "Introduction to Computer Networks",
+      "Evolution of Networking",
+      "Types of Networks",
+      "Network Devices",
+      "Networking Topologies",
+      "Identifying Nodes in a Networked Communication",
+      "Internet, Web and the Internet of Things",
+      "Domain Name System"
+     ]
+    },
+    {
+     "id": "12-lecs1-11",
+     "n": 11,
+     "title": "Data Communication",
+     "topics": [
+      "Concept of Communication",
+      "Components of Data Communication",
+      "Measuring Capacity of Communication Media",
+      "Types of Data Communication",
+      "Switching Techniques",
+      "Transmission Media",
+      "Mobile Telecommunication Technologies",
+      "Protocol"
+     ]
+    },
+    {
+     "id": "12-lecs1-12",
+     "n": 12,
+     "title": "Security Aspects",
+     "topics": [
+      "Threats and Prevention",
+      "Malware",
+      "Antivirus",
+      "Spam",
+      "HTTP vs HTTPS",
+      "Firewall",
+      "Cookies",
+      "Hackers and Crackers",
+      "Network Security Threats"
+     ]
+    },
+    {
+     "id": "12-lecs1-13",
+     "n": 13,
+     "title": "Project Based Learning",
+     "topics": [
+      "Approaches for Solving Projects",
+      "Teamwork",
+      "Project Descriptions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-khsr2",
+   "ncertCode": "khsr2",
+   "subject": "Creative Writing and Translation",
+   "title": "Srijan-II",
+   "page": "https://ncert.nic.in/textbook.php?khsr2=0-4",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "12-khsr2-01",
+     "n": 1,
+     "title": "Literary Writing",
+     "topics": [
+      "An Idea and Its Development",
+      "Writing Poetry",
+      "Writing a Short Story"
+     ]
+    },
+    {
+     "id": "12-khsr2-02",
+     "n": 2,
+     "title": "Media Writing",
+     "topics": [
+      "Feature Writing",
+      "Article Writing",
+      "Script (Radio, Television)",
+      "Writing for the New Media"
+     ]
+    },
+    {
+     "id": "12-khsr2-03",
+     "n": 3,
+     "title": "The Process of Translation",
+     "topics": [
+      "An Introduction",
+      "Analysis",
+      "Transference",
+      "Restructuring"
+     ]
+    },
+    {
+     "id": "12-khsr2-04",
+     "n": 4,
+     "title": "Editing",
+     "topics": [
+      "Understanding Editing",
+      "Proof Reading and Editing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lefa1",
+   "ncertCode": "lefa1",
+   "subject": "Fine Art",
+   "title": "An Introduction to Indian Art Part-II",
+   "page": "https://ncert.nic.in/textbook.php?lefa1=0-8",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "12-lefa1-01",
+     "n": 1,
+     "title": "The Manuscript Painting Tradition",
+     "topics": []
+    },
+    {
+     "id": "12-lefa1-02",
+     "n": 2,
+     "title": "The Rajasthani Schools of Painting",
+     "topics": []
+    },
+    {
+     "id": "12-lefa1-03",
+     "n": 3,
+     "title": "The Mughal School of Miniature Painting",
+     "topics": []
+    },
+    {
+     "id": "12-lefa1-04",
+     "n": 4,
+     "title": "The Deccani Schools of Painting",
+     "topics": []
+    },
+    {
+     "id": "12-lefa1-05",
+     "n": 5,
+     "title": "The Pahari Schools of Painting",
+     "topics": []
+    },
+    {
+     "id": "12-lefa1-06",
+     "n": 6,
+     "title": "The Bengal School and Cultural Nationalism",
+     "topics": []
+    },
+    {
+     "id": "12-lefa1-07",
+     "n": 7,
+     "title": "The Modern Indian Art",
+     "topics": []
+    },
+    {
+     "id": "12-lefa1-08",
+     "n": 8,
+     "title": "The Living Art Traditions of India",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-lehe1",
+   "ncertCode": "lehe1",
+   "subject": "Home Science",
+   "title": "Human Ecology and Family Sciences Part I",
+   "page": "https://ncert.nic.in/textbook.php?lehe1=0-7",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "12-lehe1-01",
+     "n": 1,
+     "title": "Work, Livelihood and Career",
+     "topics": []
+    },
+    {
+     "id": "12-lehe1-02",
+     "n": 2,
+     "title": "Clinical Nutrition and Dietetics",
+     "topics": []
+    },
+    {
+     "id": "12-lehe1-03",
+     "n": 3,
+     "title": "Public Nutrition and Health",
+     "topics": []
+    },
+    {
+     "id": "12-lehe1-04",
+     "n": 4,
+     "title": "Food Processing and Technology",
+     "topics": []
+    },
+    {
+     "id": "12-lehe1-05",
+     "n": 5,
+     "title": "Food Quality and Food Safety",
+     "topics": []
+    },
+    {
+     "id": "12-lehe1-06",
+     "n": 6,
+     "title": "Early Childhood Care and Education",
+     "topics": []
+    },
+    {
+     "id": "12-lehe1-07",
+     "n": 7,
+     "title": "Management of Support Services, Institutions and Programmes for Children, Youth and Elderly",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-lehe2",
+   "ncertCode": "lehe2",
+   "subject": "Home Science",
+   "title": "Human Ecology and Family Sciences Part II",
+   "page": "https://ncert.nic.in/textbook.php?lehe2=0-7",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "12-lehe2-01",
+     "n": 1,
+     "title": "Design for Fabric and Apparel",
+     "topics": []
+    },
+    {
+     "id": "12-lehe2-02",
+     "n": 2,
+     "title": "Fashion Design and Merchandising",
+     "topics": []
+    },
+    {
+     "id": "12-lehe2-03",
+     "n": 3,
+     "title": "Care and Maintenance of Fabrics in Institutions",
+     "topics": []
+    },
+    {
+     "id": "12-lehe2-04",
+     "n": 4,
+     "title": "Hospitality Management",
+     "topics": []
+    },
+    {
+     "id": "12-lehe2-05",
+     "n": 5,
+     "title": "Consumer Education and Protection",
+     "topics": []
+    },
+    {
+     "id": "12-lehe2-06",
+     "n": 6,
+     "title": "Development Communication and Journalism",
+     "topics": []
+    },
+    {
+     "id": "12-lehe2-07",
+     "n": 7,
+     "title": "Corporate Communication and Public Relations",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-leip1",
+   "ncertCode": "leip1",
+   "subject": "Informatics Practices",
+   "title": "Informatics Practices",
+   "page": "https://ncert.nic.in/textbook.php?leip1=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/leip101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-leip1-01",
+     "n": 1,
+     "title": "Querying and SQL Functions",
+     "topics": [
+      "Functions in SQL",
+      "GROUP BY in SQL",
+      "Operations on Relations",
+      "Using Two Relations in a Query"
+     ]
+    },
+    {
+     "id": "12-leip1-02",
+     "n": 2,
+     "title": "Data Handling using Pandas - I",
+     "topics": [
+      "Introduction to Python Libraries",
+      "Series",
+      "DataFrame",
+      "Importing and Exporting Data between CSV Files and DataFrames",
+      "Pandas Series Vs NumPy ndarray"
+     ]
+    },
+    {
+     "id": "12-leip1-03",
+     "n": 3,
+     "title": "Data Handling using Pandas - II",
+     "topics": [
+      "Descriptive Statistics",
+      "Data Aggregations",
+      "Sorting a DataFrame",
+      "GROUP BY Functions",
+      "Altering the Index",
+      "Other DataFrame Operations",
+      "Handling Missing Values",
+      "Import and Export of Data between Pandas and MySQL"
+     ]
+    },
+    {
+     "id": "12-leip1-04",
+     "n": 4,
+     "title": "Plotting Data using Matplotlib",
+     "topics": [
+      "Plotting using Matplotlib",
+      "Customisation of Plots",
+      "The Pandas Plot function (Pandas Visualisation)"
+     ]
+    },
+    {
+     "id": "12-leip1-05",
+     "n": 5,
+     "title": "Internet and Web",
+     "topics": [
+      "Types of Networks",
+      "Network Devices",
+      "Networking Topologies",
+      "The Internet",
+      "Applications of Internet",
+      "Website",
+      "Web Page",
+      "Web Server",
+      "Hosting of a Website",
+      "Browser"
+     ]
+    },
+    {
+     "id": "12-leip1-06",
+     "n": 6,
+     "title": "Societal Impacts",
+     "topics": [
+      "Digital Footprints",
+      "Digital Society and Netizen",
+      "Data Protection",
+      "Creative Commons",
+      "Cyber Crime",
+      "Indian Information Technology Act (IT Act)",
+      "E-waste: Hazards and Management",
+      "Impact on Health"
+     ]
+    },
+    {
+     "id": "12-leip1-07",
+     "n": 7,
+     "title": "Project Based Learning",
+     "topics": [
+      "Approaches for Solving Projects",
+      "Teamwork",
+      "Project Descriptions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lepy1",
+   "ncertCode": "lepy1",
+   "subject": "Psychology",
+   "title": "Psychology",
+   "page": "https://ncert.nic.in/textbook.php?lepy1=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Psychology_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-lepy1-01",
+     "n": 1,
+     "title": "Variations in Psychological Attributes",
+     "topics": [
+      "Individual Differences in Human Functioning",
+      "Assessment of Psychological Attributes",
+      "Intelligence",
+      "Psychometric Theories of Intelligence",
+      "Triarchic Theory of Intelligence",
+      "Theory of Multiple Intelligences",
+      "Individual Differences in Intelligence",
+      "Culture and Intelligence",
+      "Emotional Intelligence",
+      "Special Abilities: Aptitude: Nature and Measurement",
+      "Creativity"
+     ]
+    },
+    {
+     "id": "12-lepy1-02",
+     "n": 2,
+     "title": "Self and Personality",
+     "topics": [
+      "Concept of Self",
+      "Cognitive and Behavioural aspects of Self",
+      "Culture and Self",
+      "Concept of Personality",
+      "Major Approaches to the Study of Personality",
+      "Type Approaches",
+      "Trait Approaches",
+      "Psychodynamic Approach and Post Freudian Approaches",
+      "Behavioural Approach",
+      "Cultural Approach",
+      "Humanistic Approach",
+      "Assessment of Personality",
+      "Self-report Measures",
+      "Projective Techniques",
+      "Behavioural Analysis"
+     ]
+    },
+    {
+     "id": "12-lepy1-03",
+     "n": 3,
+     "title": "Meeting Life Challenges",
+     "topics": [
+      "Nature, Types and Sources of Stress",
+      "Effects of Stress on Psychological Functioning and Health",
+      "Stress and Health",
+      "General Adaptation Syndrome",
+      "Stress and Immune System",
+      "Lifestyle",
+      "Coping with Stress",
+      "Stress Management Techniques",
+      "Promoting Positive Health and Well-being",
+      "Life Skills",
+      "Positive Health"
+     ]
+    },
+    {
+     "id": "12-lepy1-04",
+     "n": 4,
+     "title": "Psychological Disorders",
+     "topics": [
+      "Concepts of Abnormality and Psychological Disorders",
+      "Historical Background",
+      "Classification of Psychological Disorders",
+      "Factors Underlying Abnormal Behaviour",
+      "Major Psychological Disorders",
+      "Anxiety Disorders",
+      "Obsessive-Compulsive and Related Disorders",
+      "Trauma-and Stressor-Related Disorders",
+      "Somatic Symptom and Related Disorders",
+      "Dissociative Disorders",
+      "Depressive Disorder",
+      "Bipolar and Related Disorders",
+      "Schizophrenia Spectrum and Other Psychotic Disorders",
+      "Neurodevelopmental Disorders",
+      "Disruptive, Impulse-Control and Conduct Disorders",
+      "Feeding and Eating Disorders",
+      "Substance Related and Addictive Disorders"
+     ]
+    },
+    {
+     "id": "12-lepy1-05",
+     "n": 5,
+     "title": "Therapeutic Approaches",
+     "topics": [
+      "Nature and Process of psychotherapy",
+      "Therapeutic relationship",
+      "Types of Therapies",
+      "Behaviour Therapy",
+      "Cognitive Therapy",
+      "Humanistic-Existential Therapy",
+      "Alternative Therapies",
+      "Factors contributing to healing in Psychotherapy",
+      "Ethics in Psychotherapy",
+      "Rehabilitation of the Mentally Ill"
+     ]
+    },
+    {
+     "id": "12-lepy1-06",
+     "n": 6,
+     "title": "Attitude and Social Cognition",
+     "topics": [
+      "Explaining Social Behaviour",
+      "Nature and Components of Attitudes",
+      "Attitude Formation and Change",
+      "Attitude Formation",
+      "Attitude Change",
+      "Attitude-Behaviour Relationship",
+      "Prejudice and Discrimination",
+      "Strategies for Handling Prejudice"
+     ]
+    },
+    {
+     "id": "12-lepy1-07",
+     "n": 7,
+     "title": "Social Influence and Group Processes",
+     "topics": [
+      "Nature and Formation of Groups",
+      "Type of Groups",
+      "Influence of Group on Individual Behaviour",
+      "Social Loafing",
+      "Group Polarisation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-lesy1",
+   "ncertCode": "lesy1",
+   "subject": "Sociology",
+   "title": "Indian Society",
+   "page": "https://ncert.nic.in/textbook.php?lesy1=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Sociology_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-lesy1-01",
+     "n": 1,
+     "title": "Introducing Indian Society",
+     "topics": [
+      "Colonialism",
+      "Nationalism",
+      "Class and Community"
+     ]
+    },
+    {
+     "id": "12-lesy1-02",
+     "n": 2,
+     "title": "The Demographic Structure of the Indian Society",
+     "topics": [
+      "Theories and concepts in demography",
+      "Rural-Urban Linkages and Divisions",
+      "Population Policy in India"
+     ]
+    },
+    {
+     "id": "12-lesy1-03",
+     "n": 3,
+     "title": "Social Institutions: Continuity and Change",
+     "topics": [
+      "Caste and the Caste System",
+      "Tribal Communities",
+      "Family and Kinship"
+     ]
+    },
+    {
+     "id": "12-lesy1-04",
+     "n": 4,
+     "title": "The Market as a Social Institution",
+     "topics": [
+      "Sociological Perspectives on Markets and the Economy",
+      "Caste-based markets and trading networks in precolonial and colonial India",
+      "Social Organisation of Markets: ‘Traditional Business Communities’",
+      "Colonialism and the Emergence of New Markets",
+      "Understanding Capitalism as a Social System",
+      "Commoditisation and Consumption",
+      "Globalisation: Interlinking of Local, Regional, National and International Markets",
+      "Debate on Liberalisation: Market Versus State"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/lesy104.pdf"
+     }
+    },
+    {
+     "id": "12-lesy1-05",
+     "n": 5,
+     "title": "Patterns of Social Inequality and Exclusion",
+     "topics": [
+      "Social Inequality and Social Exclusion",
+      "Systems justifying and perpetuating Inequality - Caste, Tribe, the Other Backward Classes",
+      "Adivasi Struggles",
+      "The Struggle for Women’s Equality and Rights",
+      "The struggles of the Differently Abled"
+     ]
+    },
+    {
+     "id": "12-lesy1-06",
+     "n": 6,
+     "title": "The Challenges of Cultural Diversity",
+     "topics": [
+      "Cultural communities and the nation state",
+      "Regionalism in the Indian context",
+      "The Nation state and religion related issues and identities",
+      "Communalism, secularism and the nation state",
+      "State and Civil Society"
+     ]
+    },
+    {
+     "id": "12-lesy1-07",
+     "n": 7,
+     "title": "Suggestions for Project Work",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "12-lesy2",
+   "ncertCode": "lesy2",
+   "subject": "Sociology",
+   "title": "Social Change and Development in India",
+   "page": "https://ncert.nic.in/textbook.php?lesy2=0-8",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Sociology_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "12-lesy2-01",
+     "n": 1,
+     "title": "Structural Change",
+     "topics": [
+      "Understanding Colonialism",
+      "Industrialization",
+      "Urbanization"
+     ]
+    },
+    {
+     "id": "12-lesy2-02",
+     "n": 2,
+     "title": "Cultural Change",
+     "topics": [
+      "Social Reform Movements"
+     ]
+    },
+    {
+     "id": "12-lesy2-03",
+     "n": 3,
+     "title": "The Constitution and Social Change",
+     "topics": [
+      "Constitutional Norms and Social Justice: Interpretation to Aid Social Justice",
+      "Ideals of Panchayati Raj",
+      "Powers and Responsibilities of Panchayats",
+      "Panchayati Raj in Tribal Areas",
+      "Democratisation and Inequality"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/lesy203.pdf"
+     }
+    },
+    {
+     "id": "12-lesy2-04",
+     "n": 4,
+     "title": "Change and Development in Rural Society",
+     "topics": [
+      "Agrarian Structure: Caste & class in Rural India",
+      "Land Reforms, Green Revolution and Emerging Agrarian society",
+      "Green revolution and its social consequences",
+      "Transformation in Rural Society",
+      "Circulation of labour",
+      "Globalization, Liberalization and Rural Society"
+     ]
+    },
+    {
+     "id": "12-lesy2-05",
+     "n": 5,
+     "title": "Change and Development in Industrial Society",
+     "topics": [
+      "From Planned Industrialization to Liberalization",
+      "How people find Jobs"
+     ]
+    },
+    {
+     "id": "12-lesy2-06",
+     "n": 6,
+     "title": "Globalisation and Social Change",
+     "topics": [
+      "Are Global Interconnections New to World and to India",
+      "The Early Years",
+      "Colonialism and the Global Connection",
+      "Independent India and the World",
+      "Understanding Globalisation",
+      "The Different Dimensions of Globalisation",
+      "Global Communications",
+      "Globalisation and Labour",
+      "Globalisation and Employment",
+      "Globalisation and Political Changes",
+      "Globalisation and Culture",
+      "Gender and Culture",
+      "Culture of Consumption",
+      "Corporate Culture"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/lesy206.pdf"
+     }
+    },
+    {
+     "id": "12-lesy2-07",
+     "n": 7,
+     "title": "Mass Media and Communications",
+     "topics": [
+      "The Beginnings of Modern Mass Media",
+      "Mass Media in Independent India",
+      "Globalisation and the Media"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/lesy207.pdf"
+     }
+    },
+    {
+     "id": "12-lesy2-08",
+     "n": 8,
+     "title": "Social Movements",
+     "topics": [
+      "Concept of Social Movements",
+      "Theories and Classification of Social Movements",
+      "Environmental Movements",
+      "Class-Based Movements: Workers, Peasants",
+      "Tribal Movements",
+      "Women’s Movements in Independent India"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1618 @@
+{
+ "class": 10,
+ "books": [
+  {
+   "id": "10-jemh1",
+   "ncertCode": "jemh1",
+   "subject": "Mathematics",
+   "title": "Mathematics",
+   "page": "https://ncert.nic.in/textbook.php?jemh1=0-14",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook.php?jemh1=0-14"
+   },
+   "chapters": [
+    {
+     "id": "10-jemh1-01",
+     "n": 1,
+     "title": "Real Numbers",
+     "topics": [
+      "The Fundamental Theorem of Arithmetic",
+      "Revisiting Irrational Numbers"
+     ]
+    },
+    {
+     "id": "10-jemh1-02",
+     "n": 2,
+     "title": "Polynomials",
+     "topics": [
+      "Geometrical Meaning of the Zeroes of a Polynomial",
+      "Relationship between Zeroes and Coefficients of a Polynomial"
+     ]
+    },
+    {
+     "id": "10-jemh1-03",
+     "n": 3,
+     "title": "Pair of Linear Equations in Two Variables",
+     "topics": [
+      "Graphical Method of Solution of a Pair of Linear Equations",
+      "Algebraic Methods of Solving a Pair of Linear Equations"
+     ]
+    },
+    {
+     "id": "10-jemh1-04",
+     "n": 4,
+     "title": "Quadratic Equations",
+     "topics": [
+      "Solution of a Quadratic Equation by Factorisation",
+      "Nature of Roots"
+     ]
+    },
+    {
+     "id": "10-jemh1-05",
+     "n": 5,
+     "title": "Arithmetic Progressions",
+     "topics": [
+      "nth Term of an AP",
+      "Sum of First n Terms of an AP"
+     ]
+    },
+    {
+     "id": "10-jemh1-06",
+     "n": 6,
+     "title": "Triangles",
+     "topics": [
+      "Similar Figures",
+      "Similarity of Triangles",
+      "Criteria for Similarity of Triangles"
+     ]
+    },
+    {
+     "id": "10-jemh1-07",
+     "n": 7,
+     "title": "Coordinate Geometry",
+     "topics": [
+      "Distance Formula",
+      "Section Formula"
+     ]
+    },
+    {
+     "id": "10-jemh1-08",
+     "n": 8,
+     "title": "Introduction to Trigonometry",
+     "topics": [
+      "Trigonometric Ratios",
+      "Trigonometric Ratios of Some Specific Angles",
+      "Trigonometric Identities"
+     ]
+    },
+    {
+     "id": "10-jemh1-09",
+     "n": 9,
+     "title": "Some Applications of Trigonometry",
+     "topics": [
+      "Heights and Distances"
+     ]
+    },
+    {
+     "id": "10-jemh1-10",
+     "n": 10,
+     "title": "Circles",
+     "topics": [
+      "Tangent to a Circle",
+      "Number of Tangents from a Point on a Circle"
+     ]
+    },
+    {
+     "id": "10-jemh1-11",
+     "n": 11,
+     "title": "Areas Related to Circles",
+     "topics": [
+      "Areas of Sector and Segment of a Circle"
+     ]
+    },
+    {
+     "id": "10-jemh1-12",
+     "n": 12,
+     "title": "Surface Areas and Volumes",
+     "topics": [
+      "Surface Area of a Combination of Solids",
+      "Volume of a Combination of Solids"
+     ]
+    },
+    {
+     "id": "10-jemh1-13",
+     "n": 13,
+     "title": "Statistics",
+     "topics": [
+      "Mean of Grouped Data",
+      "Mode of Grouped Data",
+      "Median of Grouped Data"
+     ]
+    },
+    {
+     "id": "10-jemh1-14",
+     "n": 14,
+     "title": "Probability",
+     "topics": [
+      "Probability: A Theoretical Approach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10-jesc1",
+   "ncertCode": "jesc1",
+   "subject": "Science",
+   "title": "Science",
+   "page": "https://ncert.nic.in/textbook.php?jesc1=0-13",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook.php?jesc1=0-13"
+   },
+   "chapters": [
+    {
+     "id": "10-jesc1-01",
+     "n": 1,
+     "title": "Chemical Reactions and Equations",
+     "topics": [
+      "Types of Chemical Reactions",
+      "Have You Observed the Effects of Oxidation Reactions in Everyday Life?"
+     ]
+    },
+    {
+     "id": "10-jesc1-02",
+     "n": 2,
+     "title": "Acids, Bases and Salts",
+     "topics": [
+      "Understanding the Chemical Properties of Acids and Bases",
+      "What Do All Acids and All Bases Have in Common?",
+      "How Strong Are Acid or Base Solutions?",
+      "More About Salts"
+     ]
+    },
+    {
+     "id": "10-jesc1-03",
+     "n": 3,
+     "title": "Metals and Non-metals",
+     "topics": [
+      "Chemical Properties of Metals",
+      "How Do Metals and Non-Metals React?",
+      "Occurrence of Metals",
+      "Corrosion"
+     ]
+    },
+    {
+     "id": "10-jesc1-04",
+     "n": 4,
+     "title": "Carbon and its Compounds",
+     "topics": [
+      "Bonding in Carbon: The Covalent Bond",
+      "Versatile Nature of Carbon",
+      "Chemical Properties of Carbon Compounds",
+      "Some Important Carbon Compounds: Ethanol and Ethanoic Acid",
+      "Soaps and Detergents"
+     ]
+    },
+    {
+     "id": "10-jesc1-05",
+     "n": 5,
+     "title": "Life Processes",
+     "topics": [
+      "What Are Life Processes?",
+      "Nutrition",
+      "Respiration",
+      "Excretion"
+     ]
+    },
+    {
+     "id": "10-jesc1-06",
+     "n": 6,
+     "title": "Control and Coordination",
+     "topics": [
+      "Animals: Nervous System",
+      "Hormones in Animals"
+     ]
+    },
+    {
+     "id": "10-jesc1-07",
+     "n": 7,
+     "title": "How do Organisms Reproduce?",
+     "topics": [
+      "Do Organisms Create Exact Copies of Themselves?",
+      "Modes of Reproduction Used by Single Organisms",
+      "Sexual Reproduction"
+     ]
+    },
+    {
+     "id": "10-jesc1-08",
+     "n": 8,
+     "title": "Heredity",
+     "topics": []
+    },
+    {
+     "id": "10-jesc1-09",
+     "n": 9,
+     "title": "Light – Reflection and Refraction",
+     "topics": [
+      "Reflection of Light",
+      "Spherical Mirrors",
+      "Refraction of Light"
+     ]
+    },
+    {
+     "id": "10-jesc1-10",
+     "n": 10,
+     "title": "The Human Eye and the Colourful World",
+     "topics": [
+      "The Human Eye",
+      "Defects of Vision and Their Correction",
+      "Refraction of Light through a Prism",
+      "Dispersion of White Light by a Glass Prism",
+      "Atmospheric Refraction",
+      "Scattering of Light"
+     ]
+    },
+    {
+     "id": "10-jesc1-11",
+     "n": 11,
+     "title": "Electricity",
+     "topics": [
+      "Electric Current and Circuit",
+      "Electric Potential and Potential Difference",
+      "Circuit Diagram",
+      "Ohm’s Law",
+      "Factors on Which the Resistance of a Conductor Depends",
+      "Resistance of a System of Resistors",
+      "Heating Effect of Electric Current",
+      "Electric Power"
+     ]
+    },
+    {
+     "id": "10-jesc1-12",
+     "n": 12,
+     "title": "Magnetic Effects of Electric Current",
+     "topics": [
+      "Magnetic Field and Field Lines",
+      "Domestic Electric Circuits"
+     ]
+    },
+    {
+     "id": "10-jesc1-13",
+     "n": 13,
+     "title": "Our Environment",
+     "topics": [
+      "Eco-System: What Are its Components?",
+      "How Do Our Activities Affect the Environment?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10-jess3",
+   "ncertCode": "jess3",
+   "subject": "History",
+   "title": "India and the Contemporary World – II",
+   "page": "https://ncert.nic.in/textbook.php?jess3=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "10-jess3-01",
+     "n": 1,
+     "title": "The Rise of Nationalism in Europe",
+     "topics": [
+      "The French Revolution and the Idea of the Nation",
+      "The Making of Nationalism in Europe",
+      "The Aristocracy and the New Middle Class",
+      "What did Liberal Nationalism Stand for?",
+      "A New Conservatism after 1815",
+      "The Revolutionaries",
+      "The Age of Revolutions: 1830-1848",
+      "The Romantic Imagination and National Feeling",
+      "Hunger, Hardship and Popular Revolt",
+      "1848: The Revolution of the Liberals",
+      "The Making of Germany and Italy",
+      "Germany: Can the Army be the Architect of a Nation?",
+      "Italy Unified",
+      "The Strange Case of Britain",
+      "Visualising the Nation",
+      "Nationalism and Imperialism"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://byjus.com/ncert-solutions-class-10-social-science-history-chapter-1-rise-of-nationalism-in-europe/"
+     }
+    },
+    {
+     "id": "10-jess3-02",
+     "n": 2,
+     "title": "Nationalism in India",
+     "topics": [
+      "The First World War, Khilafat and Non-Cooperation",
+      "The Idea of Satyagraha",
+      "The Rowlatt Act",
+      "Why Non-cooperation?",
+      "Differing Strands within the Movement",
+      "The Movement in the Towns",
+      "Rebellion in the Countryside",
+      "Swaraj in the Plantations",
+      "Towards Civil Disobedience",
+      "The Salt March and the Civil Disobedience Movement",
+      "The Limits of Civil Disobedience",
+      "The Sense of Collective Belonging"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://byjus.com/ncert-solutions-class-10-social-science-history-chapter-2-nationalism-in-india/"
+     }
+    },
+    {
+     "id": "10-jess3-03",
+     "n": 3,
+     "title": "The Making of a Global World",
+     "topics": [
+      "The Pre-modern World",
+      "Silk Routes Link the World",
+      "Food Travels: Spaghetti and Potato",
+      "Conquest, Disease and Trade",
+      "A World Economy Takes Shape",
+      "Role of Technology",
+      "Rinderpest, or the Cattle Plague",
+      "Indentured Labour Migration from India",
+      "Indian Entrepreneurs Abroad",
+      "Indian Trade, Colonialism and the Global System",
+      "The Inter-war Economy",
+      "Wartime Transformations",
+      "Post-war Recovery",
+      "Rise of Mass Production and Consumption",
+      "The Great Depression",
+      "India and the Great Depression",
+      "The Early Post-war Years"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://byjus.com/ncert-solutions-class-10-social-science-history-chapter-3-the-making-of-a-global-world/"
+     }
+    },
+    {
+     "id": "10-jess3-04",
+     "n": 4,
+     "title": "The Age of Industrialisation",
+     "topics": [
+      "Before the Industrial Revolution",
+      "The Coming Up of the Factory",
+      "The Pace of Industrial Change",
+      "Hand Labour and Steam Power",
+      "Life of the Workers",
+      "Industrialisation in the Colonies",
+      "The Age of Indian Textiles",
+      "What Happened to Weavers?",
+      "Manchester Comes to India",
+      "Factories Come Up",
+      "Where Did the Workers Come From?",
+      "The Peculiarities of Industrial Growth",
+      "Market for Goods"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://byjus.com/ncert-solutions-class-10-social-science-history-chapter-4-the-age-of-industrilisation/"
+     }
+    },
+    {
+     "id": "10-jess3-05",
+     "n": 5,
+     "title": "Print Culture and the Modern World",
+     "topics": [
+      "The First Printed Books",
+      "Print in Japan",
+      "Print Comes to Europe",
+      "Gutenberg and the Printing Press",
+      "The Print Revolution and Its Impact",
+      "A New Reading Public",
+      "Religious Debates and the Fear of Print",
+      "Print and Dissent",
+      "The Reading Mania",
+      "Tremble, therefore, tyrants of the world!",
+      "Print Culture and the French Revolution",
+      "The Nineteenth Century",
+      "Children, Women and Workers",
+      "India and the World of Print",
+      "Manuscripts Before the Age of Print",
+      "Print Comes to India",
+      "Religious Reform and Public Debates",
+      "New Forms of Publication",
+      "Women and Print",
+      "Print and the Poor People",
+      "Print and Censorship"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://byjus.com/ncert-solutions-class-10-social-science-history-chapter-5-print-culture-and-the-modern-world/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "10-jess1",
+   "ncertCode": "jess1",
+   "subject": "Geography",
+   "title": "Contemporary India-II",
+   "page": "https://ncert.nic.in/textbook.php?jess1=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "10-jess1-01",
+     "n": 1,
+     "title": "Resources and Development",
+     "topics": [
+      "Development of Resources",
+      "Resource Planning",
+      "Resource Planning in India",
+      "Land Resources",
+      "Land Utilisation",
+      "Land Use Pattern in India",
+      "Soil as a Resource",
+      "Classification of Soils",
+      "Alluvial Soils",
+      "Black Soil",
+      "Red and Yellow Soils",
+      "Laterite Soil",
+      "Arid Soils",
+      "Forest Soils",
+      "Soil Erosion and Soil Conservation"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/jess101.pdf"
+     }
+    },
+    {
+     "id": "10-jess1-02",
+     "n": 2,
+     "title": "Forest and Wildlife Resources",
+     "topics": [
+      "Flora and Fauna in India",
+      "Conservation of Forest and Wildlife in India",
+      "Types and Distribution of Forest and Wildlife Resources",
+      "Community and Conservation"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/jess102.pdf"
+     }
+    },
+    {
+     "id": "10-jess1-03",
+     "n": 3,
+     "title": "Water Resources",
+     "topics": []
+    },
+    {
+     "id": "10-jess1-04",
+     "n": 4,
+     "title": "Agriculture",
+     "topics": []
+    },
+    {
+     "id": "10-jess1-05",
+     "n": 5,
+     "title": "Minerals and Energy Resources",
+     "topics": [
+      "Ferrous Minerals",
+      "Non-Ferrous Minerals",
+      "Non-Metallic Minerals",
+      "Rock Minerals",
+      "Energy Resources",
+      "Conventional Sources of Energy",
+      "Non-Conventional Sources of Energy",
+      "Conservation of Energy Resources"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://www.vedantu.com/ncert-solutions/ncert-solutions-class-10-social-science-contemporary-india"
+     }
+    },
+    {
+     "id": "10-jess1-06",
+     "n": 6,
+     "title": "Manufacturing Industries",
+     "topics": [
+      "Importance of Manufacturing",
+      "Agro-based Industries",
+      "Jute Textiles",
+      "Sugar Industry",
+      "Mineral-based Industries",
+      "Iron and Steel Industry",
+      "Aluminium Smelting",
+      "Chemical Industries",
+      "Cement Industry",
+      "Automobile Industry",
+      "Information Technology and Electronics Industry",
+      "Industrial Pollution and Environmental Degradation",
+      "Control of Environmental Degradation"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/jess106.pdf"
+     }
+    },
+    {
+     "id": "10-jess1-07",
+     "n": 7,
+     "title": "Lifelines of National Economy",
+     "topics": [
+      "Roadways",
+      "Railways",
+      "Pipelines",
+      "Waterways",
+      "Major Sea Ports",
+      "Communication",
+      "International Trade"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://byjus.com/ncert-solutions-class-10-social-science-geography-chapter-7-lifelines-of-national-economy/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "10-jess4",
+   "ncertCode": "jess4",
+   "subject": "Political Science",
+   "title": "Democratic Politics-II",
+   "page": "https://ncert.nic.in/textbook.php?jess4=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "10-jess4-01",
+     "n": 1,
+     "title": "Power-sharing",
+     "topics": [
+      "Belgium and Sri Lanka",
+      "Majoritarianism in Sri Lanka",
+      "Accommodation in Belgium",
+      "Forms of power-sharing"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://byjus.com/ncert-solutions-class-10-social-science-political-science-chapter-1-power-sharing/"
+     }
+    },
+    {
+     "id": "10-jess4-02",
+     "n": 2,
+     "title": "Federalism",
+     "topics": [
+      "What is federalism?",
+      "What makes India a federal country?",
+      "How is federalism practised?",
+      "Language policy",
+      "Decentralisation in India"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://byjus.com/ncert-solutions-class-10-social-science-political-science-chapter-2-federalism/"
+     }
+    },
+    {
+     "id": "10-jess4-03",
+     "n": 3,
+     "title": "Gender, Religion and Caste",
+     "topics": [
+      "Gender and politics",
+      "Public/private division",
+      "Women’s political representation",
+      "Religion, communalism and politics",
+      "Communalism",
+      "Secular state",
+      "Caste and politics",
+      "Caste inequalities",
+      "Caste in politics",
+      "Politics in caste"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://byjus.com/ncert-solutions-class-10-social-science-political-science-chapter-4-gender-religion-and-caste/"
+     }
+    },
+    {
+     "id": "10-jess4-04",
+     "n": 4,
+     "title": "Political Parties",
+     "topics": [
+      "Why do we need political parties?",
+      "How many parties should we have?",
+      "National parties",
+      "State parties",
+      "Challenges to political parties",
+      "How can parties be reformed?"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://byjus.com/ncert-solutions-class-10-social-science-political-science-chapter-6-political-parties/"
+     }
+    },
+    {
+     "id": "10-jess4-05",
+     "n": 5,
+     "title": "Outcomes of Democracy",
+     "topics": [
+      "How do we assess democracy’s outcomes?",
+      "Accountable, responsive and legitimate government",
+      "Economic growth and development",
+      "Reduction of inequality and poverty",
+      "Accommodation of social diversity",
+      "Dignity and freedom of the citizens"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://byjus.com/ncert-solutions-class-10-social-science-political-science-chapter-7-outcomes-of-democracy/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "10-jess2",
+   "ncertCode": "jess2",
+   "subject": "Economics",
+   "title": "Understanding Economic Development",
+   "page": "https://ncert.nic.in/textbook.php?jess2=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles printed in capitals are shown in title case.",
+   "chapters": [
+    {
+     "id": "10-jess2-01",
+     "n": 1,
+     "title": "Development",
+     "topics": [
+      "What Development Promises: Different People, Different Goals",
+      "Income and Other Goals",
+      "National Development",
+      "How to Compare Different Countries or States?",
+      "Income and Other Criteria",
+      "Public Facilities",
+      "Sustainability of Development"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/jess201.pdf"
+     }
+    },
+    {
+     "id": "10-jess2-02",
+     "n": 2,
+     "title": "Sectors of the Indian Economy",
+     "topics": [
+      "Sectors of Economic Activities",
+      "Comparing the Three Sectors",
+      "Primary, Secondary and Tertiary Sectors in India",
+      "Division of Sectors as Organised and Unorganised",
+      "Sectors in Terms of Ownership: Public and Private Sectors"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/jess202.pdf"
+     }
+    },
+    {
+     "id": "10-jess2-03",
+     "n": 3,
+     "title": "Money and Credit",
+     "topics": []
+    },
+    {
+     "id": "10-jess2-04",
+     "n": 4,
+     "title": "Globalisation and the Indian Economy",
+     "topics": [
+      "Production Across Countries",
+      "Interlinking Production Across Countries",
+      "Foreign Trade and Integration of Markets",
+      "What Is Globalisation?",
+      "Factors That Have Enabled Globalisation",
+      "Impact of Globalisation in India",
+      "The Struggle for a Fair Globalisation"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/jess204.pdf"
+     }
+    },
+    {
+     "id": "10-jess2-05",
+     "n": 5,
+     "title": "Consumer Rights",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "10-jeff1",
+   "ncertCode": "jeff1",
+   "subject": "English",
+   "title": "First Flight",
+   "page": "https://ncert.nic.in/textbook.php?jeff1=0-9",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Site lists 9 chapters = the 9 numbered pieces in the contents; the contents also lists unnumbered pieces (poems / companion texts), all 19 kept as chapters in contents order.",
+   "chapters": [
+    {
+     "id": "10-jeff1-01",
+     "n": 1,
+     "title": "A Letter to God",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-02",
+     "n": 2,
+     "title": "Dust of Snow",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-03",
+     "n": 3,
+     "title": "Fire and Ice",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-04",
+     "n": 4,
+     "title": "Nelson Mandela : Long Walk to Freedom",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-05",
+     "n": 5,
+     "title": "A Tiger in the Zoo",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-06",
+     "n": 6,
+     "title": "Two Stories about Flying",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-07",
+     "n": 7,
+     "title": "How to Tell Wild Animals",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-08",
+     "n": 8,
+     "title": "The Ball Poem",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-09",
+     "n": 9,
+     "title": "From the Diary of Anne Frank",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-10",
+     "n": 10,
+     "title": "Amanda!",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-11",
+     "n": 11,
+     "title": "Glimpses of India",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-12",
+     "n": 12,
+     "title": "The Trees",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-13",
+     "n": 13,
+     "title": "Mijbil the Otter",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-14",
+     "n": 14,
+     "title": "Fog",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-15",
+     "n": 15,
+     "title": "Madam Rides the Bus",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-16",
+     "n": 16,
+     "title": "The Tale of Custard the Dragon",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-17",
+     "n": 17,
+     "title": "The Sermon at Benares",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-18",
+     "n": 18,
+     "title": "For Anne Gregory",
+     "topics": []
+    },
+    {
+     "id": "10-jeff1-19",
+     "n": 19,
+     "title": "The Proposal",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "10-jefp1",
+   "ncertCode": "jefp1",
+   "subject": "English",
+   "title": "Footprints without Feet (Supplementary Reader)",
+   "page": "https://ncert.nic.in/textbook.php?jefp1=0-9",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "10-jefp1-01",
+     "n": 1,
+     "title": "A Triumph of Surgery",
+     "topics": []
+    },
+    {
+     "id": "10-jefp1-02",
+     "n": 2,
+     "title": "The Thief’s Story",
+     "topics": []
+    },
+    {
+     "id": "10-jefp1-03",
+     "n": 3,
+     "title": "The Midnight Visitor",
+     "topics": []
+    },
+    {
+     "id": "10-jefp1-04",
+     "n": 4,
+     "title": "A Question of Trust",
+     "topics": []
+    },
+    {
+     "id": "10-jefp1-05",
+     "n": 5,
+     "title": "Footprints without Feet",
+     "topics": []
+    },
+    {
+     "id": "10-jefp1-06",
+     "n": 6,
+     "title": "The Making of a Scientist",
+     "topics": []
+    },
+    {
+     "id": "10-jefp1-07",
+     "n": 7,
+     "title": "The Necklace",
+     "topics": []
+    },
+    {
+     "id": "10-jefp1-08",
+     "n": 8,
+     "title": "Bholi",
+     "topics": []
+    },
+    {
+     "id": "10-jefp1-09",
+     "n": 9,
+     "title": "The Book That Saved the Earth",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "10-jewe2",
+   "ncertCode": "jewe2",
+   "subject": "English",
+   "title": "Words and Expressions 2 (Workbook)",
+   "page": "https://ncert.nic.in/textbook.php?jewe2=0-9",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "10-jewe2-01",
+     "n": 1,
+     "title": "A Letter to God",
+     "topics": []
+    },
+    {
+     "id": "10-jewe2-02",
+     "n": 2,
+     "title": "Nelson Mandela: Long Walk to Freedom",
+     "topics": []
+    },
+    {
+     "id": "10-jewe2-03",
+     "n": 3,
+     "title": "Two Stories about Flying",
+     "topics": []
+    },
+    {
+     "id": "10-jewe2-04",
+     "n": 4,
+     "title": "From the Diary of Anne Frank",
+     "topics": []
+    },
+    {
+     "id": "10-jewe2-05",
+     "n": 5,
+     "title": "Glimpses of India",
+     "topics": []
+    },
+    {
+     "id": "10-jewe2-06",
+     "n": 6,
+     "title": "Mijbil the Otter",
+     "topics": []
+    },
+    {
+     "id": "10-jewe2-07",
+     "n": 7,
+     "title": "Madam Rides the Bus",
+     "topics": []
+    },
+    {
+     "id": "10-jewe2-08",
+     "n": 8,
+     "title": "The Sermon at Benaras",
+     "topics": []
+    },
+    {
+     "id": "10-jewe2-09",
+     "n": 9,
+     "title": "The Proposal",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "10-jhkr1",
+   "ncertCode": "jhkr1",
+   "subject": "Hindi",
+   "title": "Kritika",
+   "page": "https://ncert.nic.in/textbook.php?jhkr1=0-3",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. The unnumbered 'लेखक-परिचय' (author notes) after chapter 3 is back matter, not a chapter. Every title was compared with the rendered contents page (PDF page 13).",
+   "chapters": [
+    {
+     "id": "10-jhkr1-01",
+     "n": 1,
+     "title": "माता का अँचल",
+     "topics": []
+    },
+    {
+     "id": "10-jhkr1-02",
+     "n": 2,
+     "title": "साना-साना हाथ जोड़ि...",
+     "topics": []
+    },
+    {
+     "id": "10-jhkr1-03",
+     "n": 3,
+     "title": "मैं क्यों लिखता हूँ?",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "10-jhks1",
+   "ncertCode": "jhks1",
+   "subject": "Hindi",
+   "title": "Kshitij-2",
+   "page": "https://ncert.nic.in/textbook.php?jhks1=0-12",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. The contents numbers each chapter by its author; the chapter title is the work's title, and where one chapter has several works the title is the author's name as printed and the works are listed as topics. Two pdftotext word-spacing splits inside the Surdas topics were joined after checking the rendered page (listed in the txt header). Every title was compared with the rendered contents page (PDF page 13, PDF page 14).",
+   "chapters": [
+    {
+     "id": "10-jhks1-01",
+     "n": 1,
+     "title": "सूरदास",
+     "topics": [
+      "ऊधौ, तुम हौ अति बड़भागी",
+      "मन की मन ही माँझ रही",
+      "हमारैं हरि हारिल की लकरी",
+      "हरि हैं राजनीति पढ़ि आए"
+     ]
+    },
+    {
+     "id": "10-jhks1-02",
+     "n": 2,
+     "title": "राम-लक्ष्मण-परशुराम संवाद",
+     "topics": []
+    },
+    {
+     "id": "10-jhks1-03",
+     "n": 3,
+     "title": "आत्मकथ्य",
+     "topics": []
+    },
+    {
+     "id": "10-jhks1-04",
+     "n": 4,
+     "title": "सूर्यकांत त्रिपाठी ‘निराला’",
+     "topics": [
+      "उत्साह",
+      "अट नहीं रही है"
+     ]
+    },
+    {
+     "id": "10-jhks1-05",
+     "n": 5,
+     "title": "नागार्जुन",
+     "topics": [
+      "यह दंतुरित मुसकान",
+      "फसल"
+     ]
+    },
+    {
+     "id": "10-jhks1-06",
+     "n": 6,
+     "title": "संगतकार",
+     "topics": []
+    },
+    {
+     "id": "10-jhks1-07",
+     "n": 7,
+     "title": "नेताजी का चश्मा",
+     "topics": []
+    },
+    {
+     "id": "10-jhks1-08",
+     "n": 8,
+     "title": "बालगोबिन भगत",
+     "topics": []
+    },
+    {
+     "id": "10-jhks1-09",
+     "n": 9,
+     "title": "लखनवी अंदाज़",
+     "topics": []
+    },
+    {
+     "id": "10-jhks1-10",
+     "n": 10,
+     "title": "एक कहानी यह भी",
+     "topics": []
+    },
+    {
+     "id": "10-jhks1-11",
+     "n": 11,
+     "title": "नौबतखाने में इबादत",
+     "topics": []
+    },
+    {
+     "id": "10-jhks1-12",
+     "n": 12,
+     "title": "संस्कृति",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "10-jhsy1",
+   "ncertCode": "jhsy1",
+   "subject": "Hindi",
+   "title": "Sanchayan Bhag-2",
+   "page": "https://ncert.nic.in/textbook.php?jhsy1=0-3",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. Contents lists 'author - title'; the title part is used. The unnumbered 'लेखक परिचय' is back matter. Every title was compared with the rendered contents page (PDF page 11).",
+   "chapters": [
+    {
+     "id": "10-jhsy1-01",
+     "n": 1,
+     "title": "हरिहर काका",
+     "topics": []
+    },
+    {
+     "id": "10-jhsy1-02",
+     "n": 2,
+     "title": "सपनों के-से दिन",
+     "topics": []
+    },
+    {
+     "id": "10-jhsy1-03",
+     "n": 3,
+     "title": "टोपी शुक्ला",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "10-jhsp1",
+   "ncertCode": "jhsp1",
+   "subject": "Hindi",
+   "title": "Sparsh",
+   "page": "https://ncert.nic.in/textbook.php?jhsp1=0-14",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. Contents lists 'author - title'; the title part is used. The genre tag '(एकांकी)' after कारतूस is not part of the title. Every title was compared with the rendered contents page (PDF page 15, PDF page 16).",
+   "chapters": [
+    {
+     "id": "10-jhsp1-01",
+     "n": 1,
+     "title": "साखी",
+     "topics": []
+    },
+    {
+     "id": "10-jhsp1-02",
+     "n": 2,
+     "title": "पद",
+     "topics": []
+    },
+    {
+     "id": "10-jhsp1-03",
+     "n": 3,
+     "title": "मनुष्यता",
+     "topics": []
+    },
+    {
+     "id": "10-jhsp1-04",
+     "n": 4,
+     "title": "पर्वत प्रदेश में पावस",
+     "topics": []
+    },
+    {
+     "id": "10-jhsp1-05",
+     "n": 5,
+     "title": "तोप",
+     "topics": []
+    },
+    {
+     "id": "10-jhsp1-06",
+     "n": 6,
+     "title": "कर चले हम फ़िदा",
+     "topics": []
+    },
+    {
+     "id": "10-jhsp1-07",
+     "n": 7,
+     "title": "आत्मत्राण",
+     "topics": []
+    },
+    {
+     "id": "10-jhsp1-08",
+     "n": 8,
+     "title": "बड़े भाई साहब",
+     "topics": []
+    },
+    {
+     "id": "10-jhsp1-09",
+     "n": 9,
+     "title": "डायरी का एक पन्ना",
+     "topics": []
+    },
+    {
+     "id": "10-jhsp1-10",
+     "n": 10,
+     "title": "तताँरा-वामीरो कथा",
+     "topics": []
+    },
+    {
+     "id": "10-jhsp1-11",
+     "n": 11,
+     "title": "तीसरी कसम के शिल्पकार शैलेंद्र",
+     "topics": []
+    },
+    {
+     "id": "10-jhsp1-12",
+     "n": 12,
+     "title": "अब कहाँ दूसरे के दुख से दुखी होने वाले",
+     "topics": []
+    },
+    {
+     "id": "10-jhsp1-13",
+     "n": 13,
+     "title": "पतझर में टूटी पत्तियाँ",
+     "topics": [
+      "गिन्नी का सोना",
+      "झेन की देन"
+     ]
+    },
+    {
+     "id": "10-jhsp1-14",
+     "n": 14,
+     "title": "कारतूस",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "10-jsab1",
+   "ncertCode": "jsab1",
+   "subject": "Sanskrit",
+   "title": "Abhyaswaan Bhav-II",
+   "page": "https://ncert.nic.in/textbook.php?jsab1=0-14",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles copied verbatim (no Unicode normalisation) from pdftotext output of the official PDFs. The txt concatenates, unmodified, the prelims Contents page(s) in -layout and -raw mode and page 1 of every chapter PDF in -raw and default mode, each under a header naming the PDF URL and mode; a two-line heading is joined with one space. A title was accepted only when two extractions agree on the exact code-point sequence (the Contents -raw text keeps the correct glyph order but drops word spaces) and it passes Devanagari shaping checks; the prelims -layout text alone garbles some titles (vowel signs out of order). Genre tags printed after titles in the Contents, such as \"(कविता)\", are not part of the title. Chosen by hand from the txt: chapter 3 (the Contents -layout text splits the word (\"अनचु ्छेदलेखनम्\"); copied from the Contents -raw text, a single word with no spacing question). Chapter PDFs were not downloaded for this book: titles come from the Contents page only (-layout and -raw agreeing).",
+   "chapters": [
+    {
+     "id": "10-jsab1-01",
+     "n": 1,
+     "title": "अप‍ठितावबोधनम्",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-02",
+     "n": 2,
+     "title": "पत्रलेखनम्",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-03",
+     "n": 3,
+     "title": "अनुच्‍छेदलेखनम्",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-04",
+     "n": 4,
+     "title": "चित्रवर्णनम्",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-05",
+     "n": 5,
+     "title": "रचनानुवाद: (वाक्‍यरचनाकौशलम्)",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-06",
+     "n": 6,
+     "title": "सन्धि:",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-07",
+     "n": 7,
+     "title": "समासा:",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-08",
+     "n": 8,
+     "title": "प्रत्‍यया:",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-09",
+     "n": 9,
+     "title": "अव्‍ययानि",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-10",
+     "n": 10,
+     "title": "समय:",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-11",
+     "n": 11,
+     "title": "वाच्‍यम्",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-12",
+     "n": 12,
+     "title": "अशुद्धिसंशोधनम्",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-13",
+     "n": 13,
+     "title": "मिश्रिताभ्‍यास:",
+     "topics": []
+    },
+    {
+     "id": "10-jsab1-14",
+     "n": 14,
+     "title": "आदर्शप्रश्‍नपत्रम्",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "10-jhsk1",
+   "ncertCode": "jhsk1",
+   "subject": "Sanskrit",
+   "title": "Shemushi",
+   "page": "https://ncert.nic.in/textbook.php?jhsk1=0-10",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. Titles are the text after 'प्रथमः पाठः' etc. on each contents line; मङ्गलम् and the परिशिष्ट entries are not chapters. One character is not visually confirmed: the glyph stream for lesson 6 is 'lkSgknZa' (reph Z followed by anusvara a) in all five places it occurs in the prelims, which converts to 'सौहार्दं', but at 900 dpi (png/zoom900-jhsk1-17-17.png) the printed word shows the reph and no separate anusvara dot (the dot may be hidden under the reph). The encoded form 'सौहार्दं' is kept. Every title was compared with the rendered contents page (PDF page 17).",
+   "chapters": [
+    {
+     "id": "10-jhsk1-01",
+     "n": 1,
+     "title": "शुचिपर्यावरणम्",
+     "topics": []
+    },
+    {
+     "id": "10-jhsk1-02",
+     "n": 2,
+     "title": "बुद्धिर्बलवती सदा",
+     "topics": []
+    },
+    {
+     "id": "10-jhsk1-03",
+     "n": 3,
+     "title": "शिशुलालनम्",
+     "topics": []
+    },
+    {
+     "id": "10-jhsk1-04",
+     "n": 4,
+     "title": "जननी तुल्यवत्सला",
+     "topics": []
+    },
+    {
+     "id": "10-jhsk1-05",
+     "n": 5,
+     "title": "सुभाषितानि",
+     "topics": []
+    },
+    {
+     "id": "10-jhsk1-06",
+     "n": 6,
+     "title": "सौहार्दं प्रकृतेः शोभा",
+     "topics": []
+    },
+    {
+     "id": "10-jhsk1-07",
+     "n": 7,
+     "title": "विचित्रः साक्षी",
+     "topics": []
+    },
+    {
+     "id": "10-jhsk1-08",
+     "n": 8,
+     "title": "सूक्तयः",
+     "topics": []
+    },
+    {
+     "id": "10-jhsk1-09",
+     "n": 9,
+     "title": "भूकम्पविभीषिका",
+     "topics": []
+    },
+    {
+     "id": "10-jhsk1-10",
+     "n": 10,
+     "title": "अन्योक्तयः",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "10-jhva1",
+   "ncertCode": "jhva1",
+   "subject": "Sanskrit",
+   "title": "Vyakaranavithi",
+   "page": "https://ncert.nic.in/textbook.php?jhva1=0-12",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Unicode PDF (grammar book; contents keyed by ordinal words प्रथम... द्वादश). The contents text needed four in-place corrections of misplaced i-matra/halant and split words, each confirmed against the rendered page. Zero-width joiners inside words are kept as extracted. Every title was compared with the rendered contents page (PDF page 13).",
+   "chapters": [
+    {
+     "id": "10-jhva1-01",
+     "n": 1,
+     "title": "वर्ण विचार",
+     "topics": []
+    },
+    {
+     "id": "10-jhva1-02",
+     "n": 2,
+     "title": "संज्ञा एवं परिभाषा प्रकरण",
+     "topics": []
+    },
+    {
+     "id": "10-jhva1-03",
+     "n": 3,
+     "title": "सन्धि",
+     "topics": [
+      "स्‍वर (अच्) सन्धि",
+      "व्‍यञ्जन (हल्) सन्‍धि",
+      "विसर्ग सन्‍धि"
+     ]
+    },
+    {
+     "id": "10-jhva1-04",
+     "n": 4,
+     "title": "शब्‍दरूप सामान्‍य परिचय",
+     "topics": []
+    },
+    {
+     "id": "10-jhva1-05",
+     "n": 5,
+     "title": "धातुरूप सामान्‍य परिचय",
+     "topics": []
+    },
+    {
+     "id": "10-jhva1-06",
+     "n": 6,
+     "title": "उपसर्ग",
+     "topics": []
+    },
+    {
+     "id": "10-jhva1-07",
+     "n": 7,
+     "title": "अव्‍यय",
+     "topics": []
+    },
+    {
+     "id": "10-jhva1-08",
+     "n": 8,
+     "title": "प्रत्‍यय",
+     "topics": [
+      "कृत् प्रत्‍यय",
+      "तद्धित प्रत्‍यय",
+      "स्‍त्री प्रत्‍यय"
+     ]
+    },
+    {
+     "id": "10-jhva1-09",
+     "n": 9,
+     "title": "समास परिचय",
+     "topics": []
+    },
+    {
+     "id": "10-jhva1-10",
+     "n": 10,
+     "title": "कारक और विभक्‍ति",
+     "topics": []
+    },
+    {
+     "id": "10-jhva1-11",
+     "n": 11,
+     "title": "वाच्‍य परिवर्तन",
+     "topics": []
+    },
+    {
+     "id": "10-jhva1-12",
+     "n": 12,
+     "title": "रचना प्रयोग",
+     "topics": [
+      "पत्रम्",
+      "दूरभाषवार्ता",
+      "अपठित गद्यांश"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10-jehp1",
+   "ncertCode": "jehp1",
+   "subject": "Health and Physical Education",
+   "title": "Health and Physical Education",
+   "page": "https://ncert.nic.in/textbook.php?jehp1=0-13",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "10-jehp1-01",
+     "n": 1,
+     "title": "Physical Education: Relation with other Subjects",
+     "topics": [
+      "What is Physical Education?",
+      "Need and Importance of Physical Education",
+      "Objectives of Physical Education",
+      "Scope of Physical Education",
+      "Play, Games and Sport",
+      "Relationship of Health and Physical Education with other Disciplines of Knowledge",
+      "Myths and Misconceptions about Physical Education"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/jehp101.pdf"
+     }
+    },
+    {
+     "id": "10-jehp1-02",
+     "n": 2,
+     "title": "Effects of Physical Activities on Human Body",
+     "topics": [
+      "Organ Systems of Human Body",
+      "Effect of Yoga on the Body"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/jehp102.pdf"
+     }
+    },
+    {
+     "id": "10-jehp1-03",
+     "n": 3,
+     "title": "Growth and Development during Adolescence",
+     "topics": []
+    },
+    {
+     "id": "10-jehp1-04",
+     "n": 4,
+     "title": "Individual Games and Sports I",
+     "topics": [
+      "Track and Field",
+      "Track Events",
+      "Field Events"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/jehp104.pdf"
+     }
+    },
+    {
+     "id": "10-jehp1-05",
+     "n": 5,
+     "title": "Individual Games and Sports II",
+     "topics": []
+    },
+    {
+     "id": "10-jehp1-06",
+     "n": 6,
+     "title": "Team Games and Sports I",
+     "topics": []
+    },
+    {
+     "id": "10-jehp1-07",
+     "n": 7,
+     "title": "Team Games and Sports II",
+     "topics": []
+    },
+    {
+     "id": "10-jehp1-08",
+     "n": 8,
+     "title": "Yoga for Healthy Living",
+     "topics": []
+    },
+    {
+     "id": "10-jehp1-09",
+     "n": 9,
+     "title": "Dietary Considerations and Food Quality",
+     "topics": []
+    },
+    {
+     "id": "10-jehp1-10",
+     "n": 10,
+     "title": "Safety Measures for Healthy Living",
+     "topics": []
+    },
+    {
+     "id": "10-jehp1-11",
+     "n": 11,
+     "title": "Healthy Community Living",
+     "topics": []
+    },
+    {
+     "id": "10-jehp1-12",
+     "n": 12,
+     "title": "Social Health",
+     "topics": []
+    },
+    {
+     "id": "10-jehp1-13",
+     "n": 13,
+     "title": "Agencies and Awards Promoting Health, Sports and Yoga",
+     "topics": []
+    }
+   ]
+  }
+ ]
+}

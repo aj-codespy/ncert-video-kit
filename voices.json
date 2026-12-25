@@ -1,0 +1,8 @@
+{
+ "american-male":   {"voice": "ash",     "say": "American man, General American accent: warm, dry, wry and calm"},
+ "american-female": {"voice": "coral",   "say": "American woman, General American accent: bright, curious, warm and clear"},
+ "british-male":    {"voice": "ballad",  "say": "British man, modern standard southern English accent: warm, dry, gently amused, documentary style"},
+ "british-female":  {"voice": "sage",    "say": "British woman, modern standard southern English accent: crisp, warm, quietly witty"},
+ "indian-male":     {"voice": "echo",    "say": "Indian man, clear educated Indian English accent: friendly, calm and encouraging"},
+ "indian-female":   {"voice": "shimmer", "say": "Indian woman, clear educated Indian English accent: warm, lively and encouraging"}
+}

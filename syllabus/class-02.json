@@ -1,0 +1,339 @@
+{
+ "class": 2,
+ "books": [
+  {
+   "id": "2-bejm1",
+   "ncertCode": "bejm1",
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics",
+   "page": "https://ncert.nic.in/textbook.php?bejm1=0-11",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "2-bejm1-01",
+     "n": 1,
+     "title": "A Day at the Beach",
+     "topics": []
+    },
+    {
+     "id": "2-bejm1-02",
+     "n": 2,
+     "title": "Shapes Around Us",
+     "topics": []
+    },
+    {
+     "id": "2-bejm1-03",
+     "n": 3,
+     "title": "Fun with Numbers",
+     "topics": []
+    },
+    {
+     "id": "2-bejm1-04",
+     "n": 4,
+     "title": "Shadow Story (Togalu)",
+     "topics": []
+    },
+    {
+     "id": "2-bejm1-05",
+     "n": 5,
+     "title": "Playing with Lines",
+     "topics": []
+    },
+    {
+     "id": "2-bejm1-06",
+     "n": 6,
+     "title": "Decoration for Festival",
+     "topics": []
+    },
+    {
+     "id": "2-bejm1-07",
+     "n": 7,
+     "title": "Rani’s Gift",
+     "topics": []
+    },
+    {
+     "id": "2-bejm1-08",
+     "n": 8,
+     "title": "Grouping and Sharing",
+     "topics": []
+    },
+    {
+     "id": "2-bejm1-09",
+     "n": 9,
+     "title": "Which Season is it?",
+     "topics": []
+    },
+    {
+     "id": "2-bejm1-10",
+     "n": 10,
+     "title": "Fun at the Fair",
+     "topics": []
+    },
+    {
+     "id": "2-bejm1-11",
+     "n": 11,
+     "title": "Data Handling",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "2-bemr1",
+   "ncertCode": "bemr1",
+   "subject": "English",
+   "title": "Mridang",
+   "page": "https://ncert.nic.in/textbook.php?bemr1=0-13",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "2-bemr1-01",
+     "n": 1,
+     "title": "My Bicycle",
+     "topics": []
+    },
+    {
+     "id": "2-bemr1-02",
+     "n": 2,
+     "title": "Picture Reading",
+     "topics": []
+    },
+    {
+     "id": "2-bemr1-03",
+     "n": 3,
+     "title": "It is Fun",
+     "topics": []
+    },
+    {
+     "id": "2-bemr1-04",
+     "n": 4,
+     "title": "Seeing without Seeing",
+     "topics": []
+    },
+    {
+     "id": "2-bemr1-05",
+     "n": 5,
+     "title": "Come Back Soon",
+     "topics": []
+    },
+    {
+     "id": "2-bemr1-06",
+     "n": 6,
+     "title": "Between Home and School",
+     "topics": []
+    },
+    {
+     "id": "2-bemr1-07",
+     "n": 7,
+     "title": "This is My Town",
+     "topics": []
+    },
+    {
+     "id": "2-bemr1-08",
+     "n": 8,
+     "title": "A Show of Clouds",
+     "topics": []
+    },
+    {
+     "id": "2-bemr1-09",
+     "n": 9,
+     "title": "My Name",
+     "topics": []
+    },
+    {
+     "id": "2-bemr1-10",
+     "n": 10,
+     "title": "The Crow",
+     "topics": []
+    },
+    {
+     "id": "2-bemr1-11",
+     "n": 11,
+     "title": "The Smart Monkey",
+     "topics": []
+    },
+    {
+     "id": "2-bemr1-12",
+     "n": 12,
+     "title": "Little Drops of Water",
+     "topics": []
+    },
+    {
+     "id": "2-bemr1-13",
+     "n": 13,
+     "title": "We are all Indians",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "2-bhsr1",
+   "ncertCode": "bhsr1",
+   "subject": "Hindi",
+   "title": "Sarangi",
+   "page": "https://ncert.nic.in/textbook.php?bhsr1=0-26",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles copied verbatim (no Unicode normalisation) from pdftotext output of the official PDFs. The txt concatenates, unmodified, the prelims Contents page(s) in -layout and -raw mode and page 1 of every chapter PDF in -raw and default mode, each under a header naming the PDF URL and mode; a two-line heading is joined with one space. A title was accepted only when two extractions agree on the exact code-point sequence (the Contents -raw text keeps the correct glyph order but drops word spaces) and it passes Devanagari shaping checks; the prelims -layout text alone garbles some titles (vowel signs out of order). Genre tags printed after titles in the Contents, such as \"(कविता)\", are not part of the title. Exception: for chapter(s) 24 the Contents entry is garbled, so the title is confirmed only by the chapter opening page (its -raw and default-mode text, or default mode alone), within a small edit distance of the garbled entry.",
+   "chapters": [
+    {
+     "id": "2-bhsr1-01",
+     "n": 1,
+     "title": "नीमा की दादी",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-02",
+     "n": 2,
+     "title": "घर",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-03",
+     "n": 3,
+     "title": "माला की चाँदी की पायल",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-04",
+     "n": 4,
+     "title": "माँ",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-05",
+     "n": 5,
+     "title": "थाथू और मैं",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-06",
+     "n": 6,
+     "title": "चींटा",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-07",
+     "n": 7,
+     "title": "टिल्लू जी",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-08",
+     "n": 8,
+     "title": "तीन दोस्त",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-09",
+     "n": 9,
+     "title": "दुनिया रंग-बिरंगी",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-10",
+     "n": 10,
+     "title": "कौन",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-11",
+     "n": 11,
+     "title": "बैंगनी जोजो",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-12",
+     "n": 12,
+     "title": "तोसिया का सपना",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-13",
+     "n": 13,
+     "title": "तालाब",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-14",
+     "n": 14,
+     "title": "बीज",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-15",
+     "n": 15,
+     "title": "किसान",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-16",
+     "n": 16,
+     "title": "मूली",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-17",
+     "n": 17,
+     "title": "बरसात और मेंढक",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-18",
+     "n": 18,
+     "title": "शेर और चूहे की दोस्ती",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-19",
+     "n": 19,
+     "title": "आउट",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-20",
+     "n": 20,
+     "title": "छुपन-छुपाई",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-21",
+     "n": 21,
+     "title": "हाथी साइकिल",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-22",
+     "n": 22,
+     "title": "चार दिशाएँ",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-23",
+     "n": 23,
+     "title": "चंदा मामा",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-24",
+     "n": 24,
+     "title": "गिरे ताल में चंदा मामा",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-25",
+     "n": 25,
+     "title": "सबसे बड़ा छाता",
+     "topics": []
+    },
+    {
+     "id": "2-bhsr1-26",
+     "n": 26,
+     "title": "बादल",
+     "topics": []
+    }
+   ]
+  }
+ ]
+}

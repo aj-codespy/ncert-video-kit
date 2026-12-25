@@ -1,0 +1,65 @@
+{
+ "title": "Why Can't Light Turn a Corner?",
+ "chapter": "7-gecu1-11",
+ "language": "en",
+ "voice": "american-male",
+ "speed": 1.05,
+ "budget": 1.0,
+ "ending": 8.5,
+ "mustSay": [
+  "straight line",
+  "transparent",
+  "translucent",
+  "opaque",
+  "shadow",
+  "reflection",
+  "luminous",
+  "image",
+  "upright",
+  "lateral inversion",
+  "pinhole camera",
+  "periscope"
+ ],
+ "pauses": {
+  "default": 0.5,
+  "0": 0.7,
+  "1": 0.6,
+  "2": 0.7,
+  "3": 1.1,
+  "4": 0.8,
+  "5": 1.0,
+  "6": 0.9,
+  "7": 0.9,
+  "8": 0.8,
+  "9": 0.9,
+  "10": 1.0,
+  "11": 0.9,
+  "12": 0.8,
+  "13": 0.9,
+  "14": 1.2,
+  "15": 1.1,
+  "16": 1.0,
+  "17": 0.9,
+  "18": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, curious animated science explainer about light, shadows and mirrors, set at a sunny Mediterranean seaside, about 220 seconds long, 104 BPM, G major. 0-12s: wide sunrise wonder, soft strings swell, glockenspiel, one held warm chord. 12-38s: light playful curiosity, pizzicato strings, nylon guitar, vibraphone, upright bass; the last few seconds thin out to a questioning held note. 38-56s: bouncy experiment groove, marimba, hand claps, mandolin. 56-94s: gentle mysterious shadow theme, clarinet, soft brushes, low vibraphone, a little tiptoe. 94-117s: shimmering dreamy night music, celesta, harp, airy strings. 117-154s: a graceful curious waltz for a mirror twin, accordion, pizzicato, glockenspiel, small playful pauses. 154-171s: quirky tinkering music, plucked strings, woodblocks, bassoon. 171-190s: adventurous undersea theme, soft sonar pings, rising strings, light snare. 190-200s: calm and thoughtful, solo piano. 200-220s: the opening wonder theme returns, full, warm and hopeful, strings, guitar and glockenspiel, ending on one clean soft final chord at the very end. No vocals.",
+  "dips": [
+   {
+    "from": "3:how",
+    "to": "3:end",
+    "level": 0.35
+   },
+   {
+    "from": "14:lateral",
+    "to": "14:end",
+    "level": 0.4
+   },
+   {
+    "from": "17:never",
+    "to": "17:end",
+    "level": 0.45
+   }
+  ]
+ }
+}

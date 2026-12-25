@@ -1,0 +1,10 @@
+[
+  {"on": "0:moon", "play": "bell", "with": [784, 1.4], "gain": 0.4},
+  {"on": "1:trees", "play": "whoosh", "with": [0.7, 200, 2500], "gain": 0.4},
+  {"on": "1:houses", "play": "whoosh", "with": [0.7, 200, 2000], "gain": 0.4},
+  {"on": "1:refuses", "play": "boom", "with": [0.4, 90], "gain": 0.7},
+  {"on": "2:quickly", "play": "whoosh", "with": [0.4, 500, 5000], "gain": 0.5},
+  {"on": "3:kilometres", "play": "rise", "with": [0.8], "gain": 0.3},
+  {"on": "3:steps", "play": "pop", "with": [420], "gain": 0.4, "times": 4, "every": 0.18},
+  {"on": "4:left", "play": "ding", "with": [1046], "gain": 0.35}
+]

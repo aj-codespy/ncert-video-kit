@@ -1,0 +1,184 @@
+#!/usr/bin/env node
+// The one command:  npm run film -- <step> <film>
+import fs from 'node:fs';
+import path from 'node:path';
+import {spawnSync} from 'node:child_process';
+import {ROOT, open, read, write, stop, py, wallet, allChapters} from './lib.mjs';
+
+const HELP = `
+npm run film -- <step> ...
+
+  Choose a lesson
+    find class 7 light            search the syllabus (Classes 1-12)
+    show 7-gecu1-11               one chapter and its topics
+    new 7-gecu1-11 my-film        start a film for that chapter (free)
+
+  Make it (each step says what it spent)
+    script   my-film              check the script
+    voices   my-film              hear your first line in every voice
+    pictures my-film [--dry]      make the 1-3 picture sheets  (--dry shows the prompts, free)
+    cut      my-film              cut the sheets into clean pictures
+    grid     my-film              pictures with a pixel grid, for placing faces and props
+    voice    my-film [--redo 4]   record the narration
+    time     my-film [--draft]    find when every word is spoken  (--draft guesses, free, no voice needed)
+    music    my-film              make the music
+    mix      my-film              voice + music + sound effects
+
+  Look at it
+    check    my-film              run every scene without rendering
+    preview  my-film              open it in the browser
+    look     my-film [--at 3,9.5] contact sheets of real frames  [--cloud] [--full]
+    render   my-film [--part 0-10] the finished mp4  [--cloud]
+    patch    my-film 24-32        re-render only those seconds (cloud)
+    listen   my-film              is every word clear over the music?
+
+    status   my-film              what is done and what comes next
+    done     my-film              mark the chapter as made in the syllabus
+`;
+
+const argv = process.argv.slice(2),
+  flags = {},
+  args = [];
+for (let i = 0; i < argv.length; i++) {
+  if (!argv[i].startsWith('--')) {
+    args.push(argv[i]);
+    continue;
+  }
+  const k = argv[i].slice(2);
+  flags[k] = ['redo', 'at', 'part', 'text'].includes(k) && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[++i] : true;
+}
+const [step, name, ...rest] = args;
+const has = (f, p) => fs.existsSync(f.at(p));
+
+function status(film) {
+  const T = has(film, 'data/timing.json') ? read(film.at('data/timing.json')) : null;
+  const sheets = has(film, 'pictures.json') ? read(film.at('pictures.json')).sheets : [];
+  const same = T && JSON.stringify(T.lines.map((l) => l.text)) === JSON.stringify(film.lines);
+  const all = [
+    ['script', 'script written', film.lines.length > 0],
+    [
+      'pictures',
+      `${sheets.length} picture sheet(s) made`,
+      sheets.every((s) => has(film, `work/sheets/${s.name}.png`)) ||
+        (has(film, 'data/art.json') && !sheets.some((s) => s.items.some((x) => !read(film.at('data/art.json'))[x.name]))),
+    ],
+    [
+      'cut',
+      'pictures cut out',
+      !sheets.length || (has(film, 'data/art.json') && sheets.every((s) => s.items.every((x) => read(film.at('data/art.json'))[x.name]))),
+    ],
+    [
+      'voice',
+      'narration recorded',
+      film.lines.every((_, i) => ['pcm', 'wav'].some((e) => has(film, `work/voice/${String(i).padStart(2, '0')}.${e}`))) || !!(T && !T.draft && same),
+    ],
+    ['time', 'words timed', !!(T && !T.draft && same)],
+    ['music', 'music made', has(film, 'work/music.bin') || !!T?.audio],
+    ['mix', 'sound mixed', !!T?.audio],
+    ['render', 'film rendered', has(film, `out/${film.name}.mp4`)],
+  ];
+  console.log(`${film.conf.title}\n`);
+  all.forEach(([, d, ok]) => console.log(`  ${ok ? '✓' : '·'} ${d}`));
+  const next = all.find((x) => !x[2]);
+  console.log(`\nSpent: $${wallet(film).total().toFixed(2)} of $${film.conf.budget ?? 1}`);
+  console.log(next ? `Next: npm run film -- ${next[0]} ${film.name}` : 'Everything is made. Watch it, then: npm run film -- done ' + film.name);
+}
+
+function start(id, slug) {
+  const c = allChapters().find((x) => x.id === id) || stop(`No chapter "${id}". Search with: npm run film -- find <words>`);
+  if (!/^[a-z0-9][a-z0-9-]{1,40}$/.test(slug || '')) stop('Give the film a short name in small letters and dashes, e.g. why-iron-rusts');
+  const dir = path.join(ROOT, 'films', slug);
+  if (fs.existsSync(dir)) stop(`films/${slug} already exists.`);
+  fs.cpSync(path.join(ROOT, 'films/_starter'), dir, {recursive: true});
+  const conf = read(path.join(dir, 'film.json'));
+  write(path.join(dir, 'film.json'), {...conf, chapter: id});
+  const fill = {
+    CLASS: c.class,
+    SUBJECT: c.book.subject,
+    BOOK: c.book.title,
+    EDITION: c.book.edition ? ` (${c.book.edition})` : '',
+    CHAPTER: c.title,
+    PAGE: c.book.page,
+    ID: id,
+    TOPICS: c.topics.length
+      ? c.topics.map((t) => `- [ ] ${t}`).join('\n')
+      : '- NCERT prints no topic list for this chapter. Read it and list the ideas here.',
+  };
+  const b = path.join(dir, 'brief.md');
+  fs.writeFileSync(
+    b,
+    fs.readFileSync(b, 'utf8').replace(/\{\{(\w+)\}\}/g, (_, k) => fill[k]),
+  );
+  console.log(
+    `✓ films/${slug}\n\nNext: read the chapter (${c.book.page}), fill in films/${slug}/brief.md, then write films/${slug}/script.txt.\nHow to do both well: docs/CONCEPT.md`,
+  );
+}
+
+const steps = {
+  find: async () => (await import('./syllabus.mjs')).find([name, ...rest].filter(Boolean)),
+  show: async () => (await import('./syllabus.mjs')).show(name),
+  browse: async () => (await import('./syllabus.mjs')).browse(),
+  new: () => start(name, rest[0]),
+  status: () => status(open(name)),
+  script: async () => {
+    const {bad, tip, facts} = (await import('./check-script.mjs')).checkScript(open(name));
+    Object.entries(facts).forEach(([k, v]) => console.log(`${k}: ${v}`));
+    bad.forEach((b) => console.log('✗ ' + b));
+    tip.forEach((t) => console.log('? ' + t));
+    console.log(
+      bad.length
+        ? '\nFix every ✗ before spending money.'
+        : '\n✓ Nothing blocks this script. Now read it aloud once, as a student who did not ask for it.',
+    );
+    if (bad.length) process.exitCode = 1;
+  },
+  voices: async () => (await import('./voice.mjs')).audition(open(name), typeof flags.text === 'string' ? flags.text : undefined),
+  pictures: async () => (await import('./pictures.mjs')).pictures(open(name), {dry: flags.dry, redo: flags.redo}),
+  cut: async () => {
+    const f = open(name);
+    (await import('./pictures.mjs')).plan(f);
+    py(f, 'cut.py');
+  },
+  grid: () => py(open(name), 'grid.py'),
+  voice: async () => (await import('./voice.mjs')).voice(open(name), {redo: flags.redo}),
+  time: () => py(open(name), 'timing.py', ...(flags.draft ? ['--draft'] : [])),
+  music: async () => (await import('./music.mjs')).music(open(name), {redo: flags.redo}),
+  mix: () => py(open(name), 'mix.py'),
+  listen: () => py(open(name), 'listen.py'),
+  check: async () => {
+    const {problems, frames} = await (await import('./check-scenes.mjs')).checkScenes(open(name));
+    problems.forEach((p) => console.log('✗ ' + p));
+    if (problems.length) process.exitCode = 1;
+    else console.log(`✓ ${frames} moments checked, no crashes and no broken numbers. Now look at real frames: npm run film -- look ${name}`);
+  },
+  preview: () => {
+    open(name);
+    spawnSync('npx', ['remotion', 'studio'], {cwd: ROOT, stdio: 'inherit', env: {...process.env, FILM: name}});
+  },
+  look: async () =>
+    (await import('./render.mjs')).look(open(name), {
+      times: typeof flags.at === 'string' ? flags.at.split(',') : undefined,
+      inCloud: flags.cloud,
+      full: flags.full,
+    }),
+  render: async () => {
+    const [from, to] = typeof flags.part === 'string' ? flags.part.split('-').map(Number) : [];
+    await (await import('./render.mjs')).render(open(name), {inCloud: flags.cloud, from, to});
+  },
+  patch: async () => (await import('./render.mjs')).patch(open(name), rest.length ? rest : stop('Which seconds? e.g. 24-32 40-54')),
+  done: async () => {
+    const f = open(name);
+    if (!f.conf.chapter) stop('film.json has no "chapter".');
+    (await import('./syllabus.mjs')).setVideo(f.conf.chapter, {title: f.conf.title, status: 'made', film: f.name});
+  },
+};
+
+if (!step || step === 'help' || !steps[step]) {
+  console.log(step && step !== 'help' ? `There is no step called "${step}".${HELP}` : HELP);
+  process.exit(step && step !== 'help' ? 1 : 0);
+}
+try {
+  await steps[step]();
+} catch (e) {
+  stop(e.message);
+}

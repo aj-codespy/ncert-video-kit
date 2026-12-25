@@ -1,0 +1,1116 @@
+{
+ "class": 6,
+ "books": [
+  {
+   "id": "6-fegp1",
+   "ncertCode": "fegp1",
+   "subject": "Mathematics",
+   "title": "Ganita Prakash",
+   "page": "https://ncert.nic.in/textbook.php?fegp1=0-10",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/fegp101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "6-fegp1-01",
+     "n": 1,
+     "title": "Patterns in Mathematics",
+     "topics": [
+      "What is Mathematics?",
+      "Patterns in Numbers",
+      "Visualising Number Sequences",
+      "Relations among Number Sequences",
+      "Patterns in Shapes",
+      "Relation to Number Sequences"
+     ]
+    },
+    {
+     "id": "6-fegp1-02",
+     "n": 2,
+     "title": "Lines and Angles",
+     "topics": [
+      "Point",
+      "Line Segment",
+      "Line",
+      "Ray",
+      "Angle",
+      "Comparing Angles",
+      "Making Rotating Arms",
+      "Special Types of Angles",
+      "Measuring Angles",
+      "Drawing Angles",
+      "Types of Angles and their Measures"
+     ]
+    },
+    {
+     "id": "6-fegp1-03",
+     "n": 3,
+     "title": "Number Play",
+     "topics": [
+      "Numbers can Tell us Things",
+      "Supercells",
+      "Patterns of Numbers on the Number Line",
+      "Playing with Digits",
+      "Pretty Palindromic Patterns",
+      "The Magic Number of Kaprekar",
+      "Clock and Calendar Numbers",
+      "Mental Math",
+      "Playing with Number Patterns",
+      "An Unsolved Mystery: the Collatz Conjecture!",
+      "Simple Estimation",
+      "Games and Winning Strategies"
+     ]
+    },
+    {
+     "id": "6-fegp1-04",
+     "n": 4,
+     "title": "Data Handling and Presentation",
+     "topics": [
+      "Collecting and Organising Data",
+      "Pictographs",
+      "Bar Graphs",
+      "Drawing a Bar Graph",
+      "Artistic and Aesthetic Considerations"
+     ]
+    },
+    {
+     "id": "6-fegp1-05",
+     "n": 5,
+     "title": "Prime Time",
+     "topics": [
+      "Common Multiples and Common Factors",
+      "Prime Numbers",
+      "Co-prime numbers for safekeeping treasures",
+      "Prime Factorisation",
+      "Divisibility Tests",
+      "Fun with numbers"
+     ]
+    },
+    {
+     "id": "6-fegp1-06",
+     "n": 6,
+     "title": "Perimeter and Area",
+     "topics": [
+      "Perimeter",
+      "Area",
+      "Area of a Triangle"
+     ]
+    },
+    {
+     "id": "6-fegp1-07",
+     "n": 7,
+     "title": "Fractions",
+     "topics": [
+      "Fractional Units and Equal Shares",
+      "Fractional Units as Parts of a Whole",
+      "Measuring Using Fractional Units",
+      "Marking Fraction Lengths on the Number Line",
+      "Mixed Fractions",
+      "Equivalent Fractions",
+      "Comparing Fractions",
+      "Addition and Subtraction of Fractions",
+      "A Pinch of History"
+     ]
+    },
+    {
+     "id": "6-fegp1-08",
+     "n": 8,
+     "title": "Playing with Constructions",
+     "topics": [
+      "Artwork",
+      "Squares and Rectangles",
+      "Constructing Squares and Rectangles",
+      "An Exploration in Rectangles",
+      "Exploring Diagonals of Rectangles and Squares",
+      "Points Equidistant from Two Given Points"
+     ]
+    },
+    {
+     "id": "6-fegp1-09",
+     "n": 9,
+     "title": "Symmetry",
+     "topics": [
+      "Line of Symmetry",
+      "Rotational Symmetry"
+     ]
+    },
+    {
+     "id": "6-fegp1-10",
+     "n": 10,
+     "title": "The Other Side of Zero",
+     "topics": [
+      "Bela’s Building of Fun",
+      "The Token Model",
+      "Integers in Other Places",
+      "Explorations with Integers",
+      "A Pinch of History"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6-fecu1",
+   "ncertCode": "fecu1",
+   "subject": "Science",
+   "title": "Curiosity",
+   "page": "https://ncert.nic.in/textbook.php?fecu1=0-12",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/fecu101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "6-fecu1-01",
+     "n": 1,
+     "title": "The Wonderful World of Science",
+     "topics": []
+    },
+    {
+     "id": "6-fecu1-02",
+     "n": 2,
+     "title": "Diversity in the Living World",
+     "topics": [
+      "Diversity in Plants and Animals Around Us",
+      "How to Group Plants and Animals?",
+      "Plants and Animals in Different Surroundings"
+     ]
+    },
+    {
+     "id": "6-fecu1-03",
+     "n": 3,
+     "title": "Mindful Eating: A Path to a Healthy Body",
+     "topics": [
+      "What Do We Eat?",
+      "What are the Components of Food?",
+      "How to Test Different Components of Food?",
+      "Balanced Diet",
+      "Millets: Nutrition-rich Cereals",
+      "Food Miles: From Farm to Our Plate"
+     ]
+    },
+    {
+     "id": "6-fecu1-04",
+     "n": 4,
+     "title": "Exploring Magnets",
+     "topics": [
+      "Magnetic and Non-magnetic Materials",
+      "Poles of Magnet",
+      "Finding Directions",
+      "Attraction and Repulsion between Magnets",
+      "Fun with Magnets"
+     ]
+    },
+    {
+     "id": "6-fecu1-05",
+     "n": 5,
+     "title": "Measurement of Length and Motion",
+     "topics": [
+      "How do we Measure?",
+      "Standard Units",
+      "Correct Way of Measuring Length",
+      "Measuring the length of a curved line",
+      "Describing Position",
+      "Moving Things",
+      "Types of Motion"
+     ]
+    },
+    {
+     "id": "6-fecu1-06",
+     "n": 6,
+     "title": "Materials Around Us",
+     "topics": [
+      "Observing Objects Around Us",
+      "How to Group Materials?",
+      "What are the different Properties of Materials?",
+      "What is Matter?"
+     ]
+    },
+    {
+     "id": "6-fecu1-07",
+     "n": 7,
+     "title": "Temperature and its Measurement",
+     "topics": [
+      "Hot or Cold?",
+      "Temperature",
+      "Measuring Temperature"
+     ]
+    },
+    {
+     "id": "6-fecu1-08",
+     "n": 8,
+     "title": "A Journey through States of Water",
+     "topics": [
+      "Investigating Water’s Disappearing Act",
+      "Another Mystery",
+      "What are the different States of Water?",
+      "How can we change the States of Water?",
+      "How can Water be Evaporated Faster or Slower?",
+      "Cooling Effect",
+      "How do Clouds give us Rain?"
+     ]
+    },
+    {
+     "id": "6-fecu1-09",
+     "n": 9,
+     "title": "Methods of Separation in Everyday Life",
+     "topics": []
+    },
+    {
+     "id": "6-fecu1-10",
+     "n": 10,
+     "title": "Living Creatures: Exploring their Characteristics",
+     "topics": [
+      "What Sets the Living Apart from the Non-living?",
+      "Essential Conditions for Germination of a Seed",
+      "Growth and Movement in Plants",
+      "Life Cycle of a Plant",
+      "Life Cycle of Animals"
+     ]
+    },
+    {
+     "id": "6-fecu1-11",
+     "n": 11,
+     "title": "Nature’s Treasures",
+     "topics": [
+      "Air",
+      "Water",
+      "Energy from the Sun",
+      "Forests",
+      "Soil, Rocks and Minerals",
+      "Fossil Fuels",
+      "Natural Resources: renewable and non-renewable",
+      "Resources we use"
+     ]
+    },
+    {
+     "id": "6-fecu1-12",
+     "n": 12,
+     "title": "Beyond Earth",
+     "topics": [
+      "Stars and Constellations",
+      "Night Sky Watching",
+      "Our Solar System",
+      "The Milky Way Galaxy",
+      "The Universe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6-fees1",
+   "ncertCode": "fees1",
+   "subject": "Social Science",
+   "title": "Exploring Society: India and Beyond",
+   "page": "https://ncert.nic.in/textbook.php?fees1=0-14",
+   "edition": "First Edition June 2024 Jyeshtha 1946; Reprinted February 2026 Phalguna 1947",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "6-fees1-01",
+     "n": 1,
+     "title": "Locating Places on the Earth",
+     "topics": [
+      "A Map and Its Components",
+      "Mapping the Earth",
+      "Latitudes",
+      "Longitudes",
+      "Understanding Time Zones"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://www.studyrankers.com/2025/03/locating-places-on-the-earth-class6-social-science-notes.html"
+     }
+    },
+    {
+     "id": "6-fees1-02",
+     "n": 2,
+     "title": "Oceans and Continents",
+     "topics": [
+      "The Distribution of Water and Land on the Earth",
+      "Oceans",
+      "Continents",
+      "Islands",
+      "Oceans and Life"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://edurev.in/t/366351/Chapter-Notes-Oceans-and-Continents"
+     }
+    },
+    {
+     "id": "6-fees1-03",
+     "n": 3,
+     "title": "Landforms and Life",
+     "topics": [
+      "Mountains",
+      "Plateaus",
+      "Plains"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://www.studyrankers.com/2025/03/landforms-and-life-class6-social-science-notes.html"
+     }
+    },
+    {
+     "id": "6-fees1-04",
+     "n": 4,
+     "title": "Timeline and Sources of History",
+     "topics": [
+      "How Do We Learn About the Past?",
+      "How Is Time Measured in History?",
+      "What Are the Sources of History?",
+      "The Beginnings of Human History",
+      "The First Crops"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://edurev.in/t/366398/Chapter-Notes-Timeline-and-Sources-of-History"
+     }
+    },
+    {
+     "id": "6-fees1-05",
+     "n": 5,
+     "title": "India, That Is Bharat",
+     "topics": [
+      "How Indians Named India",
+      "How Foreigners Named India"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://edurev.in/t/366399/Chapter-Notes-India-That-Is-Bharat"
+     }
+    },
+    {
+     "id": "6-fees1-06",
+     "n": 6,
+     "title": "The Beginnings of Indian Civilisation",
+     "topics": [
+      "What Is a Civilisation?",
+      "From Village to City",
+      "Town-Planning",
+      "Water Management",
+      "What Did the Harappans Eat?",
+      "A Brisk Trade",
+      "The End or a New Beginning?"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://edurev.in/t/366400/Chapter-Notes-The-Beginnings-of-Indian-Civilisation"
+     }
+    },
+    {
+     "id": "6-fees1-07",
+     "n": 7,
+     "title": "India's Cultural Roots",
+     "topics": [
+      "The Vedas and Vedic Culture",
+      "What are the Vedas?",
+      "Vedic society",
+      "Vedic schools of thought",
+      "Buddhism",
+      "Jainism",
+      "Folk and Tribal Roots",
+      "What is a tribe?"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://www.studyrankers.com/2025/03/indias-cultural-roots-class6-social-science-notes.html"
+     }
+    },
+    {
+     "id": "6-fees1-08",
+     "n": 8,
+     "title": "Unity in Diversity, or 'Many in the One'",
+     "topics": [
+      "A Rich Diversity",
+      "Food for All",
+      "Textiles and Clothing",
+      "Festivals Galore",
+      "An Epic Spread"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://edurev.in/t/366430/Chapter-Notes-Unity-in-Diversity-or-Many-in-the-One"
+     }
+    },
+    {
+     "id": "6-fees1-09",
+     "n": 9,
+     "title": "Family and Community",
+     "topics": [
+      "Family",
+      "Roles and Responsibilities",
+      "Community"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://www.studyrankers.com/2025/03/family-and-community-class6-social-science-notes.html"
+     }
+    },
+    {
+     "id": "6-fees1-10",
+     "n": 10,
+     "title": "Grassroots Democracy: Part 1: Governance",
+     "topics": [
+      "Three Organs of Government",
+      "Three Levels of Government",
+      "Democracy"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://www.studyrankers.com/2025/03/grassroot-democracy-part1-governance-class6-social-science-notes.html"
+     }
+    },
+    {
+     "id": "6-fees1-11",
+     "n": 11,
+     "title": "Grassroots Democracy: Part 2: Local Government in Rural Areas",
+     "topics": [
+      "Panchayati Raj System",
+      "Gram Panchayat",
+      "Exemplary Sarpanchs",
+      "Child-Friendly Panchayat Initiative",
+      "Panchayat Samiti and Zila Parishad"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://www.studyrankers.com/2025/03/grassroot-democracy-part2-local-government-in-rural-areas-class6-social-science-notes.html"
+     }
+    },
+    {
+     "id": "6-fees1-12",
+     "n": 12,
+     "title": "Grassroots Democracy: Part 3: Local Government in Urban Areas",
+     "topics": [
+      "Urban Local Bodies"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://www.studyrankers.com/2025/03/grassroots-democracy-part3-local-government-in-urban-areas-class6-social-science-notes.html"
+     }
+    },
+    {
+     "id": "6-fees1-13",
+     "n": 13,
+     "title": "The Value of Work",
+     "topics": [
+      "Types of Economic Activities",
+      "The Importance of Non-Economic Activities",
+      "The strength of community participation"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://edurev.in/t/366413/Chapter-Notes-The-Value-of-Work"
+     }
+    },
+    {
+     "id": "6-fees1-14",
+     "n": 14,
+     "title": "Economic Activities Around Us",
+     "topics": [
+      "Secondary activities",
+      "Tertiary activities",
+      "Interdependence Among Sectors"
+     ],
+     "topicsFrom": {
+      "kind": "study-site",
+      "url": "https://edurev.in/t/366431/Chapter-Notes-Economic-Activities-Around-Us"
+     }
+    }
+   ]
+  },
+  {
+   "id": "6-fepr1",
+   "ncertCode": "fepr1",
+   "subject": "English",
+   "title": "Poorvi",
+   "page": "https://ncert.nic.in/textbook.php?fepr1=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Site lists 5 parts (units); contents has 5 units containing 16 lessons, kept as chapters.",
+   "chapters": [
+    {
+     "id": "6-fepr1-01",
+     "n": 1,
+     "title": "A Bottle of Dew",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-02",
+     "n": 2,
+     "title": "The Raven and the Fox",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-03",
+     "n": 3,
+     "title": "Rama to the Rescue",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-04",
+     "n": 4,
+     "title": "The Unlikely Best Friends",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-05",
+     "n": 5,
+     "title": "A Friend’s Prayer",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-06",
+     "n": 6,
+     "title": "The Chair",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-07",
+     "n": 7,
+     "title": "Neem Baba",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-08",
+     "n": 8,
+     "title": "What a Bird Thought",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-09",
+     "n": 9,
+     "title": "Spices that Heal Us",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-10",
+     "n": 10,
+     "title": "Change of Heart",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-11",
+     "n": 11,
+     "title": "The Winner",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-12",
+     "n": 12,
+     "title": "Yoga: A Way of Life",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-13",
+     "n": 13,
+     "title": "Hamara Bharat: Incredible India!",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-14",
+     "n": 14,
+     "title": "The Kites",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-15",
+     "n": 15,
+     "title": "Ila Sachani: Embroidering Dreams with her Feet",
+     "topics": []
+    },
+    {
+     "id": "6-fepr1-16",
+     "n": 16,
+     "title": "National War Memorial",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "6-fhml1",
+   "ncertCode": "fhml1",
+   "subject": "Hindi",
+   "title": "Malhar",
+   "page": "https://ncert.nic.in/textbook.php?fhml1=0-13",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles copied verbatim (no Unicode normalisation) from pdftotext output of the official PDFs. The txt concatenates, unmodified, the prelims Contents page(s) in -layout and -raw mode and page 1 of every chapter PDF in -raw and default mode, each under a header naming the PDF URL and mode; a two-line heading is joined with one space. A title was accepted only when two extractions agree on the exact code-point sequence (the Contents -raw text keeps the correct glyph order but drops word spaces) and it passes Devanagari shaping checks; the prelims -layout text alone garbles some titles (vowel signs out of order). Genre tags printed after titles in the Contents, such as \"(कविता)\", are not part of the title.",
+   "chapters": [
+    {
+     "id": "6-fhml1-01",
+     "n": 1,
+     "title": "मातृभूमि",
+     "topics": []
+    },
+    {
+     "id": "6-fhml1-02",
+     "n": 2,
+     "title": "गोल",
+     "topics": []
+    },
+    {
+     "id": "6-fhml1-03",
+     "n": 3,
+     "title": "पहली बूँद",
+     "topics": []
+    },
+    {
+     "id": "6-fhml1-04",
+     "n": 4,
+     "title": "हार की जीत",
+     "topics": []
+    },
+    {
+     "id": "6-fhml1-05",
+     "n": 5,
+     "title": "रहीम के दोहे",
+     "topics": []
+    },
+    {
+     "id": "6-fhml1-06",
+     "n": 6,
+     "title": "मेरी माँ",
+     "topics": []
+    },
+    {
+     "id": "6-fhml1-07",
+     "n": 7,
+     "title": "जलाते चलो",
+     "topics": []
+    },
+    {
+     "id": "6-fhml1-08",
+     "n": 8,
+     "title": "सत्रिया और बिहू नृत्य",
+     "topics": []
+    },
+    {
+     "id": "6-fhml1-09",
+     "n": 9,
+     "title": "मैया मैं नहिं माखन खायो",
+     "topics": []
+    },
+    {
+     "id": "6-fhml1-10",
+     "n": 10,
+     "title": "परीक्षा",
+     "topics": []
+    },
+    {
+     "id": "6-fhml1-11",
+     "n": 11,
+     "title": "चेतक की वीरता",
+     "topics": []
+    },
+    {
+     "id": "6-fhml1-12",
+     "n": 12,
+     "title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+     "topics": []
+    },
+    {
+     "id": "6-fhml1-13",
+     "n": 13,
+     "title": "पेड़ की बात",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "6-fsde1",
+   "ncertCode": "fsde1",
+   "subject": "Sanskrit",
+   "title": "Deepakam",
+   "page": "https://ncert.nic.in/textbook.php?fsde1=0-16",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles copied verbatim (no Unicode normalisation) from pdftotext output of the official PDFs. The txt concatenates, unmodified, the prelims Contents page(s) in -layout and -raw mode and page 1 of every chapter PDF in -raw and default mode, each under a header naming the PDF URL and mode; a two-line heading is joined with one space. A title was accepted only when two extractions agree on the exact code-point sequence (the Contents -raw text keeps the correct glyph order but drops word spaces) and it passes Devanagari shaping checks; the prelims -layout text alone garbles some titles (vowel signs out of order). Genre tags printed after titles in the Contents, such as \"(कविता)\", are not part of the title. Chosen by hand from the txt: chapter 6 (Contents -layout/-raw and the chapter page in default mode split \"उत्तिष् ठामि\"; title copied from the chapter opening page in -raw mode (fsde106.pdf), which matches the Contents code points).",
+   "chapters": [
+    {
+     "id": "6-fsde1-01",
+     "n": 1,
+     "title": "वयं वर्णमालां पठामः",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-02",
+     "n": 2,
+     "title": "संयुक्‍त-व्यञ्जनानि",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-03",
+     "n": 3,
+     "title": "एषः कः? एषा का? एतत् किम्?",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-04",
+     "n": 4,
+     "title": "अहं च त्वं च",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-05",
+     "n": 5,
+     "title": "संख्‍यागणना ननु सरला",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-06",
+     "n": 6,
+     "title": "अहं प्रातः उत्तिष्ठामि",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-07",
+     "n": 7,
+     "title": "शूराः वयं धीराः वयम्",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-08",
+     "n": 8,
+     "title": "सः एव महान् चित्रकारः",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-09",
+     "n": 9,
+     "title": "अतिथिदेवो भव",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-10",
+     "n": 10,
+     "title": "बुद्धिः सर्वार्थसाधिका",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-11",
+     "n": 11,
+     "title": "यः जानाति सः पण्डितः",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-12",
+     "n": 12,
+     "title": "त्वम् आपणं गच्छ",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-13",
+     "n": 13,
+     "title": "पृथिव्यां त्रीणि रत्नानि",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-14",
+     "n": 14,
+     "title": "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-15",
+     "n": 15,
+     "title": "माधवस्य प्रियम् अङ्गम्",
+     "topics": []
+    },
+    {
+     "id": "6-fsde1-16",
+     "n": 16,
+     "title": "वृक्षाः सत्पुरुषाः इव",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "6-fekr1",
+   "ncertCode": "fekr1",
+   "subject": "Arts",
+   "title": "Kriti-I",
+   "page": "https://ncert.nic.in/textbook.php?fekr1=0-22",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "6-fekr1-01",
+     "n": 1,
+     "title": "Objects and Still Life",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-02",
+     "n": 2,
+     "title": "Changing the Typical Picture",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-03",
+     "n": 3,
+     "title": "Portraying People",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-04",
+     "n": 4,
+     "title": "Paper Crafts",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-05",
+     "n": 5,
+     "title": "Seals to Prints",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-06",
+     "n": 6,
+     "title": "Music and your Emotions",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-07",
+     "n": 7,
+     "title": "Musical Instruments",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-08",
+     "n": 8,
+     "title": "Taal or Talam and Raga or Ragam in Indian Music",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-09",
+     "n": 9,
+     "title": "Melodies of Diversity",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-10",
+     "n": 10,
+     "title": "Songwriting",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-11",
+     "n": 11,
+     "title": "Music and Society",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-12",
+     "n": 12,
+     "title": "My Body in Motion",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-13",
+     "n": 13,
+     "title": "Breaking Barriers with Dance",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-14",
+     "n": 14,
+     "title": "Harmony in Motion",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-15",
+     "n": 15,
+     "title": "Dances of Our Land",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-16",
+     "n": 16,
+     "title": "Emotions Unveiled!",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-17",
+     "n": 17,
+     "title": "Let’s Design",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-18",
+     "n": 18,
+     "title": "In the Company of Theatre",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-19",
+     "n": 19,
+     "title": "Stories of Shadows and Strings: Puppetry",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-20",
+     "n": 20,
+     "title": "The Grand Finale",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-21",
+     "n": 21,
+     "title": "Integration of All Art Forms",
+     "topics": []
+    },
+    {
+     "id": "6-fekr1-22",
+     "n": 22,
+     "title": "Assessment",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "6-feky1",
+   "ncertCode": "feky1",
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra",
+   "page": "https://ncert.nic.in/textbook.php?feky1=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The book is organised in units of activities, not numbered chapters: each unit is given as a chapter and its listed activities as topics.",
+   "chapters": [
+    {
+     "id": "6-feky1-01",
+     "n": 1,
+     "title": "Importance of Physical Education and Well-being",
+     "topics": [
+      "Ice Water",
+      "Seven Stones",
+      "Aerobic Exercises",
+      "Follow Me",
+      "Number Game",
+      "Hula Hoop Jump"
+     ]
+    },
+    {
+     "id": "6-feky1-02",
+     "n": 2,
+     "title": "Motor Fitness",
+     "topics": [
+      "Obstacle Race",
+      "Balancing Act",
+      "Shivam Says",
+      "Collaborate and Conquer",
+      "Grab the Ball",
+      "Push-up Position and Pass the Ball",
+      "Tic-Tac-Toe Dribble Relay",
+      "Crocodile Race",
+      "Head, Shoulder, Knee and Ball"
+     ]
+    },
+    {
+     "id": "6-feky1-03",
+     "n": 3,
+     "title": "Fundamental Skills of Kho-Kho",
+     "topics": [
+      "Sitting",
+      "Chasing",
+      "Giving Kho",
+      "Running on a Straight Line",
+      "Dodging",
+      "Zig-Zag Running",
+      "Pole Turn",
+      "Covering Chase",
+      "Chain",
+      "Fake Kho",
+      "Pole Dive",
+      "Toe Tapping",
+      "3-2-3 Chain"
+     ]
+    },
+    {
+     "id": "6-feky1-04",
+     "n": 4,
+     "title": "Fundamental Skills of Handball",
+     "topics": [
+      "Passing",
+      "Catching",
+      "10-pass",
+      "Dribbling",
+      "Obstacle Dribbling",
+      "Shoot the Ball",
+      "Dodge Ball",
+      "Dribble and Shoot",
+      "Pass and Shoot",
+      "Shootout Tournament",
+      "Goalkeeper’s Defensive Skills",
+      "Blocking",
+      "Assimilation"
+     ]
+    },
+    {
+     "id": "6-feky1-05",
+     "n": 5,
+     "title": "Yoga",
+     "topics": [
+      "Yoga for Daily Life",
+      "Preparing for Yogic Practices",
+      "Āsanas",
+      "Prānāyāma",
+      "Dhārana, Dhyāna, and Samādhi",
+      "Krīdā Yoga"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6-fekb1",
+   "ncertCode": "fekb1",
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh",
+   "page": "https://ncert.nic.in/textbook.php?fekb1=0-6",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "6-fekb1-01",
+     "n": 1,
+     "title": "School Kitchen Garden",
+     "topics": []
+    },
+    {
+     "id": "6-fekb1-02",
+     "n": 2,
+     "title": "Biodiversity Register",
+     "topics": []
+    },
+    {
+     "id": "6-fekb1-03",
+     "n": 3,
+     "title": "Maker Skills",
+     "topics": []
+    },
+    {
+     "id": "6-fekb1-04",
+     "n": 4,
+     "title": "Animation and Games",
+     "topics": []
+    },
+    {
+     "id": "6-fekb1-05",
+     "n": 5,
+     "title": "School Museum",
+     "topics": []
+    },
+    {
+     "id": "6-fekb1-06",
+     "n": 6,
+     "title": "Cooking without Fire",
+     "topics": []
+    }
+   ]
+  }
+ ]
+}

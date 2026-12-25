@@ -1,0 +1,11 @@
+{
+ "title": "Why Does the Moon Follow You Home?",
+ "chapter": "7-gecu1-12",
+ "language": "en",
+ "voice": "british-female",
+ "speed": 1.05,
+ "budget": 1.0,
+ "mustSay": ["Moon", "far"],
+ "pauses": {"default": 0.6},
+ "music": {"prompt": "Instrumental underscore, a quiet curious night walk: soft celesta, pizzicato strings, warm low clarinet, 92 BPM.", "dips": []}
+}

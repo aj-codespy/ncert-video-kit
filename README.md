@@ -1,0 +1,74 @@
+# NCERT video kit
+
+Turn any NCERT chapter, Class 1 to 12, into a two-to-four-minute animated lesson that a student would choose to watch. A film costs about **one dollar** to make.
+
+![Frames from the example film](docs/example.jpg)
+
+Inside:
+
+- **The syllabus tree.** 167 NCERT books, 1,665 chapters and 3,518 topics, each with an id you can start a film from. [Browse it](syllabus/README.md).
+- **The pipeline.** Script check, picture sheets, clean cut-outs, narration, word timing, music, sound effects, rendering.
+- **Six narrators.** American, British and Indian, each as a man and a woman. [Hear them](docs/VOICES.md). You can also use your own voice.
+- **The rules for a good one.** How to find the idea, write the script and judge the result: [docs/CONCEPT.md](docs/CONCEPT.md).
+- **Two examples.** `films/light-corner` is a complete film. `films/moon-demo` is a small one drawn only in code, so it runs without keys or money.
+
+## How a film gets made
+
+Commands do the mechanical work. The idea, the script and the scenes are written by you together with an AI coding assistant such as Claude Code. Open this folder in it and say:
+
+> Make a film for Class 7 Science, "Heat Transfer in Nature". Use the British woman's voice.
+
+It will read [AGENTS.md](AGENTS.md), show you the idea and the script first, and ask before it spends anything.
+
+## Set up
+
+You need [Node 20+](https://nodejs.org), [ffmpeg](https://ffmpeg.org/download.html) and [uv](https://docs.astral.sh/uv/getting-started/installation/).
+
+```bash
+git clone https://github.com/aj-codespy/ncert-video-kit
+```
+
+```bash
+cd ncert-video-kit && npm install
+```
+
+Try the free demo (no keys needed):
+
+```bash
+npm run film -- preview moon-demo
+```
+
+To make your own films, copy `.env.example` to `.env` and add an [OpenRouter](https://openrouter.ai/keys) key. Pictures, voice and music all use it.
+
+## The steps
+
+| Step | Command | Cost |
+|---|---|--:|
+| Find a chapter | `npm run film -- find class 7 heat` | free |
+| Start the film | `npm run film -- new 7-gecu1-07 cold-metal` | free |
+| Write `brief.md`, then `script.txt` | `npm run film -- script cold-metal` checks it | free |
+| Choose a voice | `npm run film -- voices cold-metal` | $0.10 |
+| Make the 1 to 3 picture sheets | `npm run film -- pictures cold-metal` | $0.20–0.35 |
+| Cut them out | `npm run film -- cut cold-metal` | free |
+| Record the narration | `npm run film -- voice cold-metal` | $0.25–0.35 |
+| Time every word | `npm run film -- time cold-metal` | free |
+| Build one scene per line in `scenes.tsx` | `npm run film -- check cold-metal` | free |
+| Music, then the mix | `npm run film -- music cold-metal`, then `mix` | $0.10 |
+| Look at real frames | `npm run film -- look cold-metal` | free |
+| Render | `npm run film -- render cold-metal` | free, or about $0.09 with `--cloud` |
+
+Lost? `npm run film -- status cold-metal` says what is done and what comes next. Every film has a hard spending limit, `"budget"` in its `film.json` ($1 unless you change it).
+
+A four-minute film takes a long time to render on a laptop. `--cloud` renders it on your own AWS account in a few minutes: [docs/CLOUD.md](docs/CLOUD.md).
+
+## Before you publish a film
+
+- Have a subject teacher watch it. AI can state a wrong fact with great confidence.
+- Say that the voice is AI-generated, if it is. The voice provider requires it.
+- Check the current terms of the picture, voice and music services for your kind of use.
+
+## Licences
+
+The code is [MIT](LICENSE). It runs on [Remotion](https://www.remotion.dev/docs/license), which is free for individuals and small companies; larger companies need its paid licence.
+
+The syllabus files hold only book, chapter and topic names, with links to the official books at [ncert.nic.in](https://ncert.nic.in/textbook.php). This project is not connected with or endorsed by NCERT.

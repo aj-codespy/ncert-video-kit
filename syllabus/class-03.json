@@ -1,0 +1,570 @@
+{
+ "class": 3,
+ "books": [
+  {
+   "id": "3-cemm1",
+   "ncertCode": "cemm1",
+   "subject": "Mathematics",
+   "title": "Maths Mela",
+   "page": "https://ncert.nic.in/textbook.php?cemm1=0-14",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "3-cemm1-01",
+     "n": 1,
+     "title": "What’s in a Name?",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-02",
+     "n": 2,
+     "title": "Toy Joy",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-03",
+     "n": 3,
+     "title": "Double Century",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-04",
+     "n": 4,
+     "title": "Vacation with My Nani Maa",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-05",
+     "n": 5,
+     "title": "Fun with Shapes",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-06",
+     "n": 6,
+     "title": "House of Hundreds – I",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-07",
+     "n": 7,
+     "title": "Raksha Bandhan",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-08",
+     "n": 8,
+     "title": "Fair Share",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-09",
+     "n": 9,
+     "title": "House of Hundreds – II",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-10",
+     "n": 10,
+     "title": "Fun at Class Party!",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-11",
+     "n": 11,
+     "title": "Filling and Lifting",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-12",
+     "n": 12,
+     "title": "Give and Take",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-13",
+     "n": 13,
+     "title": "Time Goes On",
+     "topics": []
+    },
+    {
+     "id": "3-cemm1-14",
+     "n": 14,
+     "title": "The Surajkund Fair",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "3-ceev1",
+   "ncertCode": "ceev1",
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World",
+   "page": "https://ncert.nic.in/textbook.php?ceev1=0-12",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "3-ceev1-01",
+     "n": 1,
+     "title": "Family and Friends",
+     "topics": []
+    },
+    {
+     "id": "3-ceev1-02",
+     "n": 2,
+     "title": "Going to the Mela",
+     "topics": []
+    },
+    {
+     "id": "3-ceev1-03",
+     "n": 3,
+     "title": "Celebrating Festivals",
+     "topics": []
+    },
+    {
+     "id": "3-ceev1-04",
+     "n": 4,
+     "title": "Getting to Know Plants",
+     "topics": []
+    },
+    {
+     "id": "3-ceev1-05",
+     "n": 5,
+     "title": "Plants and Animals Live Together",
+     "topics": []
+    },
+    {
+     "id": "3-ceev1-06",
+     "n": 6,
+     "title": "Living in Harmony",
+     "topics": []
+    },
+    {
+     "id": "3-ceev1-07",
+     "n": 7,
+     "title": "Water: A Precious Gift",
+     "topics": []
+    },
+    {
+     "id": "3-ceev1-08",
+     "n": 8,
+     "title": "Food We Eat",
+     "topics": []
+    },
+    {
+     "id": "3-ceev1-09",
+     "n": 9,
+     "title": "Staying Healthy and Happy",
+     "topics": []
+    },
+    {
+     "id": "3-ceev1-10",
+     "n": 10,
+     "title": "This World of Things",
+     "topics": []
+    },
+    {
+     "id": "3-ceev1-11",
+     "n": 11,
+     "title": "Making Things",
+     "topics": []
+    },
+    {
+     "id": "3-ceev1-12",
+     "n": 12,
+     "title": "Taking Charge of Waste",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "3-cesa1",
+   "ncertCode": "cesa1",
+   "subject": "English",
+   "title": "Santoor",
+   "page": "https://ncert.nic.in/textbook.php?cesa1=0-12",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "3-cesa1-01",
+     "n": 1,
+     "title": "Colours",
+     "topics": []
+    },
+    {
+     "id": "3-cesa1-02",
+     "n": 2,
+     "title": "Badal and Moti",
+     "topics": []
+    },
+    {
+     "id": "3-cesa1-03",
+     "n": 3,
+     "title": "Best Friends",
+     "topics": []
+    },
+    {
+     "id": "3-cesa1-04",
+     "n": 4,
+     "title": "Out in the Garden",
+     "topics": []
+    },
+    {
+     "id": "3-cesa1-05",
+     "n": 5,
+     "title": "Talking Toys",
+     "topics": []
+    },
+    {
+     "id": "3-cesa1-06",
+     "n": 6,
+     "title": "Paper Boats",
+     "topics": []
+    },
+    {
+     "id": "3-cesa1-07",
+     "n": 7,
+     "title": "The Big Laddoo",
+     "topics": []
+    },
+    {
+     "id": "3-cesa1-08",
+     "n": 8,
+     "title": "Thank God",
+     "topics": []
+    },
+    {
+     "id": "3-cesa1-09",
+     "n": 9,
+     "title": "Madhu’s Wish",
+     "topics": []
+    },
+    {
+     "id": "3-cesa1-10",
+     "n": 10,
+     "title": "Night",
+     "topics": []
+    },
+    {
+     "id": "3-cesa1-11",
+     "n": 11,
+     "title": "Chanda Mama Counts the Stars",
+     "topics": []
+    },
+    {
+     "id": "3-cesa1-12",
+     "n": 12,
+     "title": "Chandrayaan",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "3-chve1",
+   "ncertCode": "chve1",
+   "subject": "Hindi",
+   "title": "Veena",
+   "page": "https://ncert.nic.in/textbook.php?chve1=0-18",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles copied verbatim (no Unicode normalisation) from pdftotext output of the official PDFs. The txt concatenates, unmodified, the prelims Contents page(s) in -layout and -raw mode and page 1 of every chapter PDF in -raw and default mode, each under a header naming the PDF URL and mode; a two-line heading is joined with one space. A title was accepted only when two extractions agree on the exact code-point sequence (the Contents -raw text keeps the correct glyph order but drops word spaces) and it passes Devanagari shaping checks; the prelims -layout text alone garbles some titles (vowel signs out of order). Genre tags printed after titles in the Contents, such as \"(कविता)\", are not part of the title. Chosen by hand from the txt: chapter 7 (the Contents entry has U+FFFD; title copied from the chapter opening page (chve107.pdf, default mode), where it follows the chapter number). Exception: for chapter(s) 6 the Contents entry is garbled, so the title is confirmed only by the chapter opening page (its -raw and default-mode text, or default mode alone), within a small edit distance of the garbled entry.",
+   "chapters": [
+    {
+     "id": "3-chve1-01",
+     "n": 1,
+     "title": "सीखो",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-02",
+     "n": 2,
+     "title": "चींटी",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-03",
+     "n": 3,
+     "title": "कितने पैर?",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-04",
+     "n": 4,
+     "title": "बया हमारी चिड़िया रानी!",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-05",
+     "n": 5,
+     "title": "आम का पेड़",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-06",
+     "n": 6,
+     "title": "बीरबल की खिचड़ी",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-07",
+     "n": 7,
+     "title": "मित्र को पत्र",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-08",
+     "n": 8,
+     "title": "चतुर गीदड़",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-09",
+     "n": 9,
+     "title": "प्रकृति पर्व: फूलदेई",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-10",
+     "n": 10,
+     "title": "रस्‍साकशी",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-11",
+     "n": 11,
+     "title": "एक जादुई पिटारा",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-12",
+     "n": 12,
+     "title": "अपना-अपना काम",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-13",
+     "n": 13,
+     "title": "पेड़ों की अम्‍मा ‘तिमक्‍काʼ",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-14",
+     "n": 14,
+     "title": "किसान की होशियारी",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-15",
+     "n": 15,
+     "title": "भारत",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-16",
+     "n": 16,
+     "title": "चंद्रयान",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-17",
+     "n": 17,
+     "title": "बोलने वाली माँद",
+     "topics": []
+    },
+    {
+     "id": "3-chve1-18",
+     "n": 18,
+     "title": "हम अनेक किंतु एक",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "3-cebu1",
+   "ncertCode": "cebu1",
+   "subject": "Arts",
+   "title": "Bansuri - I",
+   "page": "https://ncert.nic.in/textbook.php?cebu1=0-20",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "3-cebu1-01",
+     "n": 1,
+     "title": "Objects in Art",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-02",
+     "n": 2,
+     "title": "Plants in Art",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-03",
+     "n": 3,
+     "title": "Animals in Art",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-04",
+     "n": 4,
+     "title": "People Around Us",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-05",
+     "n": 5,
+     "title": "Festivals, Occasions, and Celebrations",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-06",
+     "n": 6,
+     "title": "Our National Anthem",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-07",
+     "n": 7,
+     "title": "Feel the Rhythm ta ka ta ki Ta",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-08",
+     "n": 8,
+     "title": "Travel Around",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-09",
+     "n": 9,
+     "title": "Musical Instruments",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-10",
+     "n": 10,
+     "title": "Celebratory Notes",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-11",
+     "n": 11,
+     "title": "Let us Dance",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-12",
+     "n": 12,
+     "title": "Dance for Joy",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-13",
+     "n": 13,
+     "title": "I Play and Dance",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-14",
+     "n": 14,
+     "title": "Dance with Nature",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-15",
+     "n": 15,
+     "title": "Explore",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-16",
+     "n": 16,
+     "title": "Imagine",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-17",
+     "n": 17,
+     "title": "Let’s Create",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-18",
+     "n": 18,
+     "title": "Look Around",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-19",
+     "n": 19,
+     "title": "Activities",
+     "topics": []
+    },
+    {
+     "id": "3-cebu1-20",
+     "n": 20,
+     "title": "Integrating All Art Forms",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "3-ceky1",
+   "ncertCode": "ceky1",
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga",
+   "page": "https://ncert.nic.in/textbook.php?ceky1=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "3-ceky1-01",
+     "n": 1,
+     "title": "Throwing and Catching",
+     "topics": []
+    },
+    {
+     "id": "3-ceky1-02",
+     "n": 2,
+     "title": "Kicking and Receiving",
+     "topics": []
+    },
+    {
+     "id": "3-ceky1-03",
+     "n": 3,
+     "title": "Strike the Ball",
+     "topics": []
+    },
+    {
+     "id": "3-ceky1-04",
+     "n": 4,
+     "title": "Little Steps",
+     "topics": []
+    },
+    {
+     "id": "3-ceky1-05",
+     "n": 5,
+     "title": "Local and Traditional Games",
+     "topics": []
+    },
+    {
+     "id": "3-ceky1-06",
+     "n": 6,
+     "title": "Yoga for Daily Life",
+     "topics": []
+    },
+    {
+     "id": "3-ceky1-07",
+     "n": 7,
+     "title": "Yogic Practices (Yoga Sadhana)",
+     "topics": []
+    }
+   ]
+  }
+ ]
+}

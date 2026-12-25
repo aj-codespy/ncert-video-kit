@@ -1,0 +1,524 @@
+[
+ {
+  "id": "1-aush1",
+  "ncertCode": "aush1",
+  "class": 1,
+  "subject": "Urdu",
+  "title": "Shahnai",
+  "page": "https://ncert.nic.in/textbook.php?aush1=0-18",
+  "chapterFiles": 18
+ },
+ {
+  "id": "2-bush1",
+  "ncertCode": "bush1",
+  "class": 2,
+  "subject": "Urdu",
+  "title": "Shahnai",
+  "page": "https://ncert.nic.in/textbook.php?bush1=0-19",
+  "chapterFiles": 19
+ },
+ {
+  "id": "3-cust1",
+  "ncertCode": "cust1",
+  "class": 3,
+  "subject": "Urdu",
+  "title": "Sitar",
+  "page": "https://ncert.nic.in/textbook.php?cust1=0-19",
+  "chapterFiles": 19
+ },
+ {
+  "id": "4-dust1",
+  "ncertCode": "dust1",
+  "class": 4,
+  "subject": "Urdu",
+  "title": "Sitaar",
+  "page": "https://ncert.nic.in/textbook.php?dust1=0-14",
+  "chapterFiles": 14
+ },
+ {
+  "id": "5-eust1",
+  "ncertCode": "eust1",
+  "class": 5,
+  "subject": "Urdu",
+  "title": "Sitaar",
+  "page": "https://ncert.nic.in/textbook.php?eust1=0-18",
+  "chapterFiles": 18
+ },
+ {
+  "id": "6-fuky1",
+  "ncertCode": "fuky1",
+  "class": 6,
+  "subject": "Urdu",
+  "title": "Khayal",
+  "page": "https://ncert.nic.in/textbook.php?fuky1=0-14",
+  "chapterFiles": 14
+ },
+ {
+  "id": "7-guky1",
+  "ncertCode": "guky1",
+  "class": 7,
+  "subject": "Urdu",
+  "title": "Khayal",
+  "page": "https://ncert.nic.in/textbook.php?guky1=0-14",
+  "chapterFiles": 14
+ },
+ {
+  "id": "8-hukl1",
+  "ncertCode": "hukl1",
+  "class": 8,
+  "subject": "Urdu",
+  "title": "Khayal",
+  "page": "https://ncert.nic.in/textbook.php?hukl1=0-21",
+  "chapterFiles": 21
+ },
+ {
+  "id": "9-iuju1",
+  "ncertCode": "iuju1",
+  "class": 9,
+  "subject": "Urdu",
+  "title": "Jamuna",
+  "page": "https://ncert.nic.in/textbook.php?iuju1=0-15",
+  "chapterFiles": 15
+ },
+ {
+  "id": "9-ievc1",
+  "ncertCode": "ievc1",
+  "class": 9,
+  "subject": "Vocational",
+  "title": "Cashier",
+  "page": "https://ncert.nic.in/textbook.php?ievc1=0-5",
+  "chapterFiles": 5
+ },
+ {
+  "id": "9-ieva1",
+  "ncertCode": "ieva1",
+  "class": 9,
+  "subject": "Vocational",
+  "title": "Store Operations Assistant",
+  "page": "https://ncert.nic.in/textbook.php?ieva1=0-4",
+  "chapterFiles": 4
+ },
+ {
+  "id": "9-ievs1",
+  "ncertCode": "ievs1",
+  "class": 9,
+  "subject": "Vocational",
+  "title": "Solanceous Crop Cultivator",
+  "page": "https://ncert.nic.in/textbook.php?ievs1=0-5",
+  "chapterFiles": 5
+ },
+ {
+  "id": "9-ievt1",
+  "ncertCode": "ievt1",
+  "class": 9,
+  "subject": "Vocational",
+  "title": "Assistant Beauty Therapist",
+  "page": "https://ncert.nic.in/textbook.php?ievt1=0-3",
+  "chapterFiles": 3
+ },
+ {
+  "id": "9-ievw1",
+  "ncertCode": "ievw1",
+  "class": 9,
+  "subject": "Vocational",
+  "title": "Animal Health Workers (Agriculture)",
+  "page": "https://ncert.nic.in/textbook.php?ievw1=0-4",
+  "chapterFiles": 4
+ },
+ {
+  "id": "9-ieve1",
+  "ncertCode": "ieve1",
+  "class": 9,
+  "subject": "Vocational",
+  "title": "Hand Embroiderer (Addawala)",
+  "page": "https://ncert.nic.in/textbook.php?ieve1=0-5",
+  "chapterFiles": 5
+ },
+ {
+  "id": "9-ievh1",
+  "ncertCode": "ievh1",
+  "class": 9,
+  "subject": "Vocational",
+  "title": "Hand Embroiderer",
+  "page": "https://ncert.nic.in/textbook.php?ievh1=0-5",
+  "chapterFiles": 5
+ },
+ {
+  "id": "9-iepg1",
+  "ncertCode": "iepg1",
+  "class": 9,
+  "subject": "Vocational",
+  "title": "Plumber General",
+  "page": "https://ncert.nic.in/textbook.php?iepg1=0-5",
+  "chapterFiles": 5
+ },
+ {
+  "id": "9-ieeo1",
+  "ncertCode": "ieeo1",
+  "class": 9,
+  "subject": "Vocational",
+  "title": "IT Domestic Data Entry Operator",
+  "page": "https://ncert.nic.in/textbook.php?ieeo1=0-5",
+  "chapterFiles": 5
+ },
+ {
+  "id": "9-iees1",
+  "ncertCode": "iees1",
+  "class": 9,
+  "subject": "Vocational",
+  "title": "Employability Skill",
+  "page": "https://ncert.nic.in/textbook.php?iees1=0-5",
+  "chapterFiles": 5
+ },
+ {
+  "id": "10-juge1",
+  "ncertCode": "juge1",
+  "class": 10,
+  "subject": "Urdu",
+  "title": "Gulzar-e-Urdu",
+  "page": "https://ncert.nic.in/textbook.php?juge1=0-12",
+  "chapterFiles": 12
+ },
+ {
+  "id": "10-june1",
+  "ncertCode": "june1",
+  "class": 10,
+  "subject": "Urdu",
+  "title": "Nawa-e-Urdu",
+  "page": "https://ncert.nic.in/textbook.php?june1=0-14",
+  "chapterFiles": 14
+ },
+ {
+  "id": "10-jujp1",
+  "ncertCode": "jujp1",
+  "class": 10,
+  "subject": "Urdu",
+  "title": "Jaan Pahechan",
+  "page": "https://ncert.nic.in/textbook.php?jujp1=0-22",
+  "chapterFiles": 22
+ },
+ {
+  "id": "10-judp1",
+  "ncertCode": "judp1",
+  "class": 10,
+  "subject": "Urdu",
+  "title": "Door-Paas",
+  "page": "https://ncert.nic.in/textbook.php?judp1=0-19",
+  "chapterFiles": 19
+ },
+ {
+  "id": "10-jusr1",
+  "ncertCode": "jusr1",
+  "class": 10,
+  "subject": "Urdu",
+  "title": "Sab Rang",
+  "page": "https://ncert.nic.in/textbook.php?jusr1=0-9",
+  "chapterFiles": 9
+ },
+ {
+  "id": "11-kepc1",
+  "ncertCode": "kepc1",
+  "class": 11,
+  "subject": "Vocational",
+  "title": "Floriculturist- Protected Cultivation",
+  "page": "https://ncert.nic.in/textbook.php?kepc1=0-5",
+  "chapterFiles": 5
+ },
+ {
+  "id": "11-kevt1",
+  "ncertCode": "kevt1",
+  "class": 11,
+  "subject": "Vocational",
+  "title": "Vision Technician",
+  "page": "https://ncert.nic.in/textbook.php?kevt1=0-7",
+  "chapterFiles": 7
+ },
+ {
+  "id": "11-keoc1",
+  "ncertCode": "keoc1",
+  "class": 11,
+  "subject": "Vocational",
+  "title": "Floriculturist",
+  "page": "https://ncert.nic.in/textbook.php?keoc1=0-6",
+  "chapterFiles": 6
+ },
+ {
+  "id": "11-keda1",
+  "ncertCode": "keda1",
+  "class": 11,
+  "subject": "Vocational",
+  "title": "General Duty Assistant",
+  "page": "https://ncert.nic.in/textbook.php?keda1=0-5",
+  "chapterFiles": 5
+ },
+ {
+  "id": "11-kedf1",
+  "ncertCode": "kedf1",
+  "class": 11,
+  "subject": "Vocational",
+  "title": "Dairy Farmer Enterpreneur",
+  "page": "https://ncert.nic.in/textbook.php?kedf1=0-4",
+  "chapterFiles": 4
+ },
+ {
+  "id": "11-kefc1",
+  "ncertCode": "kefc1",
+  "class": 11,
+  "subject": "Vocational",
+  "title": "Floriculturist",
+  "page": "https://ncert.nic.in/textbook.php?kefc1=0-6",
+  "chapterFiles": 6
+ },
+ {
+  "id": "11-kehc1",
+  "ncertCode": "kehc1",
+  "class": 11,
+  "subject": "Heritage Crafts",
+  "title": "Living Craft Traditions of India",
+  "page": "https://ncert.nic.in/textbook.php?kehc1=0-10",
+  "chapterFiles": 10
+ },
+ {
+  "id": "11-kegd1",
+  "ncertCode": "kegd1",
+  "class": 11,
+  "subject": "Graphics design",
+  "title": "The story of graphic design",
+  "page": "https://ncert.nic.in/textbook.php?kegd1=0-8",
+  "chapterFiles": 8
+ },
+ {
+  "id": "11-kect1",
+  "ncertCode": "kect1",
+  "class": 11,
+  "subject": "Computers and Communication Technology",
+  "title": "CCT Part-I",
+  "page": "https://ncert.nic.in/textbook.php?kect1=0-8",
+  "chapterFiles": 8
+ },
+ {
+  "id": "11-kect2",
+  "ncertCode": "kect2",
+  "class": 11,
+  "subject": "Computers and Communication Technology",
+  "title": "CCT Part-II",
+  "page": "https://ncert.nic.in/textbook.php?kect2=0-6",
+  "chapterFiles": 6
+ },
+ {
+  "id": "11-kuna1",
+  "ncertCode": "kuna1",
+  "class": 11,
+  "subject": "Urdu",
+  "title": "Nai Awaz",
+  "page": "https://ncert.nic.in/textbook.php?kuna1=0-20",
+  "chapterFiles": 20
+ },
+ {
+  "id": "11-kudh1",
+  "ncertCode": "kudh1",
+  "class": 11,
+  "subject": "Urdu",
+  "title": "Dhanak",
+  "page": "https://ncert.nic.in/textbook.php?kudh1=0-27",
+  "chapterFiles": 27
+ },
+ {
+  "id": "11-kuga1",
+  "ncertCode": "kuga1",
+  "class": 11,
+  "subject": "Urdu",
+  "title": "Gulistan e Adab",
+  "page": "https://ncert.nic.in/textbook.php?kuga1=0-22",
+  "chapterFiles": 22
+ },
+ {
+  "id": "11-kuku1",
+  "ncertCode": "kuku1",
+  "class": 11,
+  "subject": "Urdu",
+  "title": "Khyabane Urdu",
+  "page": "https://ncert.nic.in/textbook.php?kuku1=0-15",
+  "chapterFiles": 15
+ },
+ {
+  "id": "11-kucw1",
+  "ncertCode": "kucw1",
+  "class": 11,
+  "subject": "Creative Writing and Translation",
+  "title": "Takhleequi Jauhar",
+  "page": "https://ncert.nic.in/textbook.php?kucw1=0-4",
+  "chapterFiles": 4
+ },
+ {
+  "id": "11-khtp1",
+  "ncertCode": "khtp1",
+  "class": 11,
+  "subject": "Sangeet",
+  "title": "Tabla evam Pakhawaj",
+  "page": "https://ncert.nic.in/textbook.php?khtp1=0-8",
+  "chapterFiles": 8
+ },
+ {
+  "id": "11-khgv1",
+  "ncertCode": "khgv1",
+  "class": 11,
+  "subject": "Sangeet",
+  "title": "Hindustani Sangeet Gayan Evam Vadan",
+  "page": "https://ncert.nic.in/textbook.php?khgv1=0-10",
+  "chapterFiles": 10
+ },
+ {
+  "id": "12-luga1",
+  "ncertCode": "luga1",
+  "class": 12,
+  "subject": "Urdu",
+  "title": "Gulistan-e- Adab",
+  "page": "https://ncert.nic.in/textbook.php?luga1=0-12",
+  "chapterFiles": 12
+ },
+ {
+  "id": "12-luku1",
+  "ncertCode": "luku1",
+  "class": 12,
+  "subject": "Urdu",
+  "title": "Khayaban-e-Urdu",
+  "page": "https://ncert.nic.in/textbook.php?luku1=0-6",
+  "chapterFiles": 6
+ },
+ {
+  "id": "12-luna1",
+  "ncertCode": "luna1",
+  "class": 12,
+  "subject": "Urdu",
+  "title": "Nai Awaz",
+  "page": "https://ncert.nic.in/textbook.php?luna1=0-16",
+  "chapterFiles": 16
+ },
+ {
+  "id": "12-ludh1",
+  "ncertCode": "ludh1",
+  "class": 12,
+  "subject": "Urdu",
+  "title": "Dhanak",
+  "page": "https://ncert.nic.in/textbook.php?ludh1=0-12",
+  "chapterFiles": 12
+ },
+ {
+  "id": "12-lehc1",
+  "ncertCode": "lehc1",
+  "class": 12,
+  "subject": "Heritage Crafts",
+  "title": "Craft Tradition of India",
+  "page": "https://ncert.nic.in/textbook.php?lehc1=0-9",
+  "chapterFiles": 9
+ },
+ {
+  "id": "12-legd1",
+  "ncertCode": "legd1",
+  "class": 12,
+  "subject": "New Age Graphics Design",
+  "title": "New Age Graphics Design",
+  "page": "https://ncert.nic.in/textbook.php?legd1=0-12",
+  "chapterFiles": 12
+ },
+ {
+  "id": "12-lucw1",
+  "ncertCode": "lucw1",
+  "class": 12,
+  "subject": "Creative Writing & Translation",
+  "title": "Takhleequi Jauhar",
+  "page": "https://ncert.nic.in/textbook.php?lucw1=0-11",
+  "chapterFiles": 11
+ },
+ {
+  "id": "12-lstp1",
+  "ncertCode": "lstp1",
+  "class": 12,
+  "subject": "Sangeet",
+  "title": "Tabla evam Pakhawaj",
+  "page": "https://ncert.nic.in/textbook.php?lstp1=0-7",
+  "chapterFiles": 7
+ },
+ {
+  "id": "12-lsgv1",
+  "ncertCode": "lsgv1",
+  "class": 12,
+  "subject": "Sangeet",
+  "title": "Hindustani Sangeet Gayan Evam Vaadan",
+  "page": "https://ncert.nic.in/textbook.php?lsgv1=0-9",
+  "chapterFiles": 9
+ },
+ {
+  "id": "11-mehc1",
+  "ncertCode": "mehc1",
+  "class": 11,
+  "subject": "Heritage Crafts",
+  "title": "Exploring Craft Tradition of India",
+  "page": "https://ncert.nic.in/textbook.php?mehc1=0-10",
+  "chapterFiles": 10
+ },
+ {
+  "id": "12-mehc1",
+  "ncertCode": "mehc1",
+  "class": 12,
+  "subject": "Heritage Crafts",
+  "title": "Exploring Craft Tradition of India",
+  "page": "https://ncert.nic.in/textbook.php?mehc1=0-10",
+  "chapterFiles": 10
+ },
+ {
+  "id": "11-kuza1",
+  "ncertCode": "kuza1",
+  "class": 11,
+  "subject": "Urdu",
+  "title": "Zuban-O-Adab ki Tareekh",
+  "page": "https://ncert.nic.in/textbook.php?kuza1=0-23",
+  "chapterFiles": 23
+ },
+ {
+  "id": "12-kuza1",
+  "ncertCode": "kuza1",
+  "class": 12,
+  "subject": "Urdu",
+  "title": "Zuban-O-Adab ki Tareekh",
+  "page": "https://ncert.nic.in/textbook.php?kuza1=0-23",
+  "chapterFiles": 23
+ },
+ {
+  "id": "11-juuq1",
+  "ncertCode": "juuq1",
+  "class": 11,
+  "subject": "Urdu",
+  "title": "Urdu Qwaid aur Insha",
+  "page": "https://ncert.nic.in/textbook.php?juuq1=0-24",
+  "chapterFiles": 24
+ },
+ {
+  "id": "12-juuq1",
+  "ncertCode": "juuq1",
+  "class": 12,
+  "subject": "Urdu",
+  "title": "Urdu Qwaid aur Insha",
+  "page": "https://ncert.nic.in/textbook.php?juuq1=0-24",
+  "chapterFiles": 24
+ },
+ {
+  "id": "11-kuiz1",
+  "ncertCode": "kuiz1",
+  "class": 11,
+  "subject": "Urdu",
+  "title": "Izhar Aur Zara-e-Izhar",
+  "page": "https://ncert.nic.in/textbook.php?kuiz1=0-4",
+  "chapterFiles": 4
+ },
+ {
+  "id": "12-kuiz1",
+  "ncertCode": "kuiz1",
+  "class": 12,
+  "subject": "Urdu",
+  "title": "Izhar Aur Zara-e-Izhar",
+  "page": "https://ncert.nic.in/textbook.php?kuiz1=0-4",
+  "chapterFiles": 4
+ }
+]

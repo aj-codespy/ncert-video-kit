@@ -1,0 +1,64 @@
+{
+ "palette": "deep teal, dark navy, golden yellow, warm cream, coral and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "2K",
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "They are an affluent, stylish, modern family on holiday and a friend: everyone is polished, attractive and well-groomed, with neat styled hair, crisp well-fitted smart-casual clothes and confident upright posture. The three girl figures are identical in size, outfit and bag; the man is clearly taller. The girl is the same Indian girl of about twelve, warm medium-brown skin, big round head, glossy black hair pulled back off her face into a neat high ponytail tied with a golden-yellow scrunchie, no fringe over the face, always wearing a tailored golden-yellow blazer worn open over a crisp plain white top, dark navy slim trousers, spotless white sneakers, and a small coral cross-body bag whose strap runs diagonally across her chest to one hip (identical outfit and bag in all three of her poses).",
+   "items": [
+    {
+     "name": "girl",
+     "draw": "the girl, standing straight, facing the viewer, arms hanging relaxed a little away from her sides"
+    },
+    {
+     "name": "wave",
+     "draw": "the same girl, standing, facing the viewer, ONE arm raised straight up high above her head with an open hand, the other arm hanging relaxed"
+    },
+    {
+     "name": "peek",
+     "draw": "the same girl, body and head turned three-quarters to the right, leaning slightly forward with curiosity, both hands clasped behind her back"
+    },
+    {
+     "name": "dad",
+     "draw": "her father, a tall handsome Indian man of about forty, warm medium-brown skin, neat short black hair with a side parting, a well-trimmed short black beard along the jaw only, a fitted navy blazer over a light-blue open-collar shirt, beige chinos, brown leather loafers, a slim wristwatch, standing relaxed facing the viewer with one hand in his trouser pocket"
+    },
+    {
+     "name": "friend",
+     "draw": "a friendly European boy of about twelve, light skin, big round head, tidy wavy chestnut-brown hair, a coral knitted sweater over a white collared shirt, grey trousers, white sneakers, standing facing the viewer with one hand raised beside his head in a wave"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "prom",
+     "inset": 0.03,
+     "draw": "an elegant Mediterranean seaside promenade at golden hour seen from the side: a wide, completely empty, flat pale-stone pavement fills the lower 40 percent of the picture; behind it a low white balustrade, a calm turquoise sea, a small white lighthouse on a headland at the far right, and pastel villas with palm trees far away at the far left; a huge clear warm sky with the glow of the low sun at the top left corner"
+    },
+    {
+     "name": "room",
+     "draw": "a luxurious modern living room in the evening seen straight on: a wide EMPTY smooth plain deep-teal wall fills the whole centre of the picture; at the far left a tall window showing a dark blue evening sky with no moon; at the far right the end of an elegant cream sofa and a slim brass floor lamp; a pale wooden floor across the bottom fifth; soft warm light"
+    },
+    {
+     "name": "sea",
+     "draw": "the open sea at night seen from the side: calm dark navy water with a few flat wave shapes fills the lower half, a clear deep-blue sky with small stars and NO moon fills the upper half, and the tiny warm lights of a distant coastal town sit on the horizon at the far left"
+    },
+    {
+     "name": "lab",
+     "draw": "a dark, stylish study for experiments seen straight on: a wide empty polished wooden desk top runs across the lower third of the picture, a plain dark teal wall with nothing on it fills the middle, and bookshelves in dim silhouette stand only at the far left and far right edges; moody low light"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4191 @@
+{
+ "class": 11,
+ "books": [
+  {
+   "id": "11-kemh1",
+   "ncertCode": "kemh1",
+   "subject": "Mathematics",
+   "title": "Mathematics",
+   "page": "https://ncert.nic.in/textbook.php?kemh1=0-14",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-kemh1-01",
+     "n": 1,
+     "title": "Sets",
+     "topics": [
+      "Sets and their representations",
+      "Empty set",
+      "Finite and Infinite sets",
+      "Equal sets",
+      "Subsets",
+      "Subsets of a set of real numbers especially intervals (with notations)",
+      "Universal set",
+      "Venn diagrams",
+      "Union and Intersection of sets",
+      "Difference of sets",
+      "Complement of a set",
+      "Properties of Complement"
+     ]
+    },
+    {
+     "id": "11-kemh1-02",
+     "n": 2,
+     "title": "Relations and Functions",
+     "topics": [
+      "Ordered pairs",
+      "Cartesian product of sets",
+      "Number of elements in the Cartesian product of two finite sets",
+      "Cartesian product of the set of reals with itself (up to R x R x R)",
+      "Definition of relation",
+      "Pictorial diagrams",
+      "Domain, co-domain and range of a relation",
+      "Function as a special type of relation",
+      "Pictorial representation of a function",
+      "Domain, co-domain and range of a function",
+      "Real valued functions",
+      "Sum, difference, product and quotients of functions"
+     ]
+    },
+    {
+     "id": "11-kemh1-03",
+     "n": 3,
+     "title": "Trigonometric Functions",
+     "topics": [
+      "Positive and negative angles",
+      "Measuring angles in radians and in degrees and conversion from one measure to another",
+      "Definition of trigonometric functions with the help of unit circle",
+      "Signs of trigonometric functions",
+      "Domain and range of trigonometric functions and their graphs"
+     ]
+    },
+    {
+     "id": "11-kemh1-04",
+     "n": 4,
+     "title": "Complex Numbers and Quadratic Equations",
+     "topics": [
+      "Algebraic properties of complex numbers",
+      "Argand plane"
+     ]
+    },
+    {
+     "id": "11-kemh1-05",
+     "n": 5,
+     "title": "Linear Inequalities",
+     "topics": []
+    },
+    {
+     "id": "11-kemh1-06",
+     "n": 6,
+     "title": "Permutations and Combinations",
+     "topics": [
+      "Fundamental Principle of Counting",
+      "Permutations",
+      "Combinations"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kemh106.pdf"
+     }
+    },
+    {
+     "id": "11-kemh1-07",
+     "n": 7,
+     "title": "Binomial Theorem",
+     "topics": [
+      "Historical perspective",
+      "Statement and proof of the binomial theorem for positive integral indices",
+      "Pascal’s triangle"
+     ]
+    },
+    {
+     "id": "11-kemh1-08",
+     "n": 8,
+     "title": "Sequences and Series",
+     "topics": [
+      "Arithmetic Mean (A.M.)",
+      "Geometric Progression (G.P.)",
+      "General term of a G.P.",
+      "Sum of n terms of a G.P.",
+      "Infinite G.P. and its sum",
+      "Geometric mean (G.M.)",
+      "Relation between A.M. and G.M"
+     ]
+    },
+    {
+     "id": "11-kemh1-09",
+     "n": 9,
+     "title": "Straight Lines",
+     "topics": [
+      "Brief recall of two-dimensional geometry from earlier classes",
+      "Slope of a line and angle between two lines",
+      "Various forms of equations of a line",
+      "Distance of a point from a line"
+     ]
+    },
+    {
+     "id": "11-kemh1-10",
+     "n": 10,
+     "title": "Conic Sections",
+     "topics": [
+      "Sections of a cone",
+      "Standard equations and simple properties of parabola, ellipse and hyperbola",
+      "Standard equation of a circle"
+     ]
+    },
+    {
+     "id": "11-kemh1-11",
+     "n": 11,
+     "title": "Introduction to Three Dimensional Geometry",
+     "topics": [
+      "Coordinate axes and coordinate planes in three dimensions",
+      "Coordinates of a point",
+      "Distance between two points"
+     ]
+    },
+    {
+     "id": "11-kemh1-12",
+     "n": 12,
+     "title": "Limits and Derivatives",
+     "topics": [
+      "Intuitive idea of limit",
+      "Definition of derivative relate it to scope of tangent of the curve"
+     ]
+    },
+    {
+     "id": "11-kemh1-13",
+     "n": 13,
+     "title": "Statistics",
+     "topics": [
+      "Measures of Dispersion",
+      "Range",
+      "Mean deviation",
+      "Variance and standard deviation of ungrouped/grouped data"
+     ]
+    },
+    {
+     "id": "11-kemh1-14",
+     "n": 14,
+     "title": "Probability",
+     "topics": [
+      "Events",
+      "Occurrence of events",
+      "‘not’, ‘and’ and ‘or’ events",
+      "Exhaustive events",
+      "Mutually exclusive events",
+      "Axiomatic (set theoretic) probability",
+      "Probability of an event"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-keph1",
+   "ncertCode": "keph1",
+   "subject": "Physics",
+   "title": "Physics Part I",
+   "page": "https://ncert.nic.in/textbook.php?keph1=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Taken from the \"Contents of Physics Part I\" page printed in the Part II prelims (keph2ps.pdf); the Part I prelims Contents page for chapters 1-4 has no extractable text. Titles printed in capitals are shown in title case.",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-keph1-01",
+     "n": 1,
+     "title": "Units and Measurements",
+     "topics": [
+      "Need for measurement: Units of measurement",
+      "Systems of units",
+      "SI units",
+      "Fundamental and derived units",
+      "Significant figures",
+      "Determining the uncertainty in result",
+      "Dimensions of physical quantities",
+      "Dimensional analysis and its applications"
+     ]
+    },
+    {
+     "id": "11-keph1-02",
+     "n": 2,
+     "title": "Motion in a Straight Line",
+     "topics": [
+      "Frame of reference",
+      "Elementary concepts of differentiation and integration for describing motion",
+      "Uniform and non- uniform motion",
+      "Average speed and average velocity and instantaneous velocity",
+      "Uniformly accelerated motion",
+      "Velocity - time and position-time graphs",
+      "Relations for uniformly accelerated motion (graphical and calculus treatment)"
+     ]
+    },
+    {
+     "id": "11-keph1-03",
+     "n": 3,
+     "title": "Motion in a Plane",
+     "topics": [
+      "Scalar and vector quantities",
+      "Position and displacement vectors",
+      "General vectors and their notations",
+      "Equality of vectors",
+      "Multiplication of vectors by a real number",
+      "Addition and subtraction of vectors",
+      "Unit vector",
+      "Resolution of a vector in a plane",
+      "Rectangular components",
+      "Scalar and Vector product of vectors",
+      "Cases of uniform velocity and uniform acceleration- projectile motion",
+      "Uniform circular motion"
+     ]
+    },
+    {
+     "id": "11-keph1-04",
+     "n": 4,
+     "title": "Laws of Motion",
+     "topics": [
+      "Intuitive concept of force",
+      "Inertia",
+      "Newton's first law of motion",
+      "Momentum and Newton's second law of motion",
+      "Impulse",
+      "Newton's third law of motion",
+      "Law of conservation of linear momentum and its applications",
+      "Equilibrium of concurrent forces",
+      "Static and kinetic friction",
+      "Laws of friction",
+      "Rolling friction",
+      "Lubrication",
+      "Dynamics of uniform circular motion: Centripetal force",
+      "Examples of circular motion (vehicle on a level circular road, vehicle on a banked road)"
+     ]
+    },
+    {
+     "id": "11-keph1-05",
+     "n": 5,
+     "title": "Work, Energy and Power",
+     "topics": [
+      "Work done by a constant force and a variable force",
+      "Kinetic energy",
+      "Work- energy theorem",
+      "Power",
+      "Notion of potential energy",
+      "Potential energy of a spring",
+      "Conservative forces: non-conservative forces",
+      "Motion in a vertical circle",
+      "Elastic and inelastic collisions in one and two dimensions"
+     ]
+    },
+    {
+     "id": "11-keph1-06",
+     "n": 6,
+     "title": "System of Particles and Rotational Motion",
+     "topics": [
+      "Centre of mass of a two-particle system",
+      "Momentum conservation and Centre of mass motion",
+      "Centre of mass of a rigid body",
+      "Centre of mass of a uniform rod",
+      "Moment of a force",
+      "Torque",
+      "Angular momentum",
+      "Law of conservation of angular momentum and its applications",
+      "Equilibrium of rigid bodies",
+      "Rigid body rotation and equations of rotational motion",
+      "Comparison of linear and rotational motions",
+      "Moment of inertia",
+      "Radius of gyration",
+      "Values of moments of inertia for simple geometrical objects (no derivation)"
+     ]
+    },
+    {
+     "id": "11-keph1-07",
+     "n": 7,
+     "title": "Gravitation",
+     "topics": [
+      "Kepler's laws of planetary motion",
+      "Universal law of gravitation",
+      "Acceleration due to gravity and its variation with altitude and depth",
+      "Gravitational potential energy and gravitational potential",
+      "Escape speed",
+      "Orbital velocity of a satellite",
+      "Energy of an orbiting satellite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-keph2",
+   "ncertCode": "keph2",
+   "subject": "Physics",
+   "title": "Physics Part II",
+   "page": "https://ncert.nic.in/textbook.php?keph2=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles copied from page 1 of each chapter PDF (keph201.pdf to keph207.pdf, chapters 8-14), pdftotext -raw; the txt concatenates those seven unmodified outputs. The prelims Contents page (keph2ps.pdf) loses drop-cap letters in pdftotext, so it was not used. Capitalisation is as printed on the chapter opening pages (all caps). Titles printed in capitals are shown in title case.",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-keph2-01",
+     "n": 1,
+     "title": "Mechanical Properties of Solids",
+     "topics": [
+      "Elasticity",
+      "Stress-strain relationship",
+      "Hooke's law",
+      "Young’s modulus",
+      "Bulk modulus",
+      "Shear modulus of rigidity (qualitative idea only)",
+      "Poisson's ratio",
+      "Elastic energy",
+      "Application of elastic behavior of materials (qualitative idea only)"
+     ]
+    },
+    {
+     "id": "11-keph2-02",
+     "n": 2,
+     "title": "Mechanical Properties of Fluids",
+     "topics": [
+      "Pressure due to a fluid column",
+      "Pascal's law and its applications (hydraulic lift and hydraulic brakes)",
+      "Effect of gravity on fluid pressure",
+      "Viscosity",
+      "Stokes' law",
+      "Terminal velocity",
+      "Streamline and turbulent flow",
+      "Critical velocity",
+      "Bernoulli's theorem and its simple applications (Torricelli's law and Dynamic lift)",
+      "Surface energy and surface tension",
+      "Angle of contact",
+      "Excess of pressure across a curved surface",
+      "Application of surface tension ideas to drops, bubbles and capillary rise"
+     ]
+    },
+    {
+     "id": "11-keph2-03",
+     "n": 3,
+     "title": "Thermal Properties of Matter",
+     "topics": [
+      "Heat",
+      "Temperature",
+      "Thermal expansion",
+      "Thermal expansion of solids, liquids and gases",
+      "Anomalous expansion of water",
+      "Specific heat capacity",
+      "Cp, Cv - calorimetry",
+      "Change of state - latent heat capacity",
+      "Heat transfer-conduction, convection and radiation",
+      "Thermal conductivity",
+      "Qualitative ideas of Blackbody radiation",
+      "Wein's displacement Law",
+      "Stefan's law"
+     ]
+    },
+    {
+     "id": "11-keph2-04",
+     "n": 4,
+     "title": "Thermodynamics",
+     "topics": [
+      "Thermal equilibrium and definition of temperature",
+      "Zeroth law of thermodynamics",
+      "Heat, work and internal energy",
+      "First law of thermodynamics",
+      "Second law of thermodynamics: Thermodynamic state variable and equation of state"
+     ]
+    },
+    {
+     "id": "11-keph2-05",
+     "n": 5,
+     "title": "Kinetic Theory",
+     "topics": [
+      "Equation of state of a perfect gas",
+      "Work done in compressing a gas",
+      "Kinetic theory of gases - assumptions",
+      "Concept of pressure",
+      "Kinetic interpretation of temperature",
+      "rms speed of gas molecules",
+      "Degrees of freedom",
+      "Concept of mean free path",
+      "Avogadro's number"
+     ]
+    },
+    {
+     "id": "11-keph2-06",
+     "n": 6,
+     "title": "Oscillations",
+     "topics": [
+      "Periodic motion - time period",
+      "Frequency",
+      "Displacement as a function of time",
+      "Periodic functions and their applications",
+      "Simple harmonic motion (S.H.M)",
+      "Uniform circular motion and its equations of motion",
+      "Phase",
+      "Oscillations of a loaded spring- restoring force and force constant",
+      "Energy in S.H.M.",
+      "Kinetic and potential energies",
+      "Simple pendulum derivation of expression for its time period"
+     ]
+    },
+    {
+     "id": "11-keph2-07",
+     "n": 7,
+     "title": "Waves",
+     "topics": [
+      "Wave motion: Transverse and longitudinal waves",
+      "Speed of travelling wave",
+      "Displacement relation for a progressive wave",
+      "Principle of superposition of waves",
+      "Reflection of waves",
+      "Standing waves in strings and organ pipes",
+      "Fundamental mode and harmonics",
+      "Beats"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-kech1",
+   "ncertCode": "kech1",
+   "subject": "Chemistry",
+   "title": "Chemistry Part I",
+   "page": "https://ncert.nic.in/textbook.php?kech1=0-6",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-kech1-01",
+     "n": 1,
+     "title": "Some Basic Concepts of Chemistry",
+     "topics": [
+      "Importance of Chemistry",
+      "Nature of Matter",
+      "Properties of Matter and their Measurement",
+      "Uncertainty in Measurement",
+      "Laws of Chemical Combination",
+      "Dalton's Atomic Theory",
+      "Atomic and Molecular Masses",
+      "Mole Concept and Molar Masses",
+      "Percentage Composition",
+      "Stoichiometry and Stoichiometric Calculations"
+     ]
+    },
+    {
+     "id": "11-kech1-02",
+     "n": 2,
+     "title": "Structure of Atom",
+     "topics": [
+      "Discovery of Sub-atomic Particles",
+      "Atomic Models",
+      "Developments Leading to the Bohr’s Model of Atom",
+      "Bohr’s Model for Hydrogen Atom",
+      "Towards Quantum Mechanical Model of the Atom",
+      "Quantum Mechanical Model of Atom"
+     ]
+    },
+    {
+     "id": "11-kech1-03",
+     "n": 3,
+     "title": "Classification of Elements and Periodicity in Properties",
+     "topics": [
+      "Why we Need to Classify Elements",
+      "Genesis of Periodic Classification",
+      "Modern Periodic Law and the Present Form of Periodic Table",
+      "Nomenclature of Elements with Atomic Number > 100",
+      "Electronic Configuration of Elements and the Periodic Table",
+      "Electronic Configuration of Elements and Types of Elements: s-, p-, d-, f- Blocks",
+      "Periodic Trends in Properties of Elements"
+     ]
+    },
+    {
+     "id": "11-kech1-04",
+     "n": 4,
+     "title": "Chemical Bonding and Molecular Structure",
+     "topics": [
+      "Kossel-Lewis Approach to Chemical Bonding",
+      "Ionic or Electrovalent Bond",
+      "Bond Parameters",
+      "The Valence Shell Electron Pair Repulsion (VSEPR) Theory",
+      "Valence Bond Theory",
+      "Hybridisation",
+      "Molecular Orbital Theory",
+      "Bonding in Some Homonuclear Diatomic Molecules",
+      "Hydrogen Bonding"
+     ]
+    },
+    {
+     "id": "11-kech1-05",
+     "n": 5,
+     "title": "Thermodynamics",
+     "topics": [
+      "Thermodynamic Terms",
+      "Measurement of ∆U and ∆H: Calorimetry",
+      "Enthalpy Change, and ∆H of a Reaction: Reaction Enthalpy",
+      "Enthalpies for Different Types of Reactions",
+      "Spontaneity",
+      "Gibbs Energy Change and Equilibrium"
+     ]
+    },
+    {
+     "id": "11-kech1-06",
+     "n": 6,
+     "title": "Equilibrium",
+     "topics": [
+      "Equilibrium in Physical Processes",
+      "Equilibrium in Chemical Processes: Dynamic Equilibrium",
+      "Law of Chemical Equilibrium and Equilibrium Constant",
+      "Homogeneous Equilibria",
+      "Heterogeneous Equilibria",
+      "Applications of Equilibrium Constants",
+      "Relationship between Equilibrium Constant K, Reaction Quotient Q and Gibbs Energy G",
+      "Factors Affecting Equilibria",
+      "Ionic Equilibrium in Solution",
+      "Acids, Bases and Salts",
+      "Ionization of Acids and Bases",
+      "Buffer Solutions",
+      "Solubility Equilibria of Sparingly Soluble Salts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-kech2",
+   "ncertCode": "kech2",
+   "subject": "Chemistry",
+   "title": "Chemistry Part II",
+   "page": "https://ncert.nic.in/textbook.php?kech2=0-3",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-kech2-01",
+     "n": 1,
+     "title": "Redox Reactions",
+     "topics": [
+      "Classical Idea of Redox Reactions: Oxidation and Reduction Reactions",
+      "Redox Reactions in Terms of Electron Transfer Reactions",
+      "Oxidation Number",
+      "Redox Reactions and Electrode Processes"
+     ]
+    },
+    {
+     "id": "11-kech2-02",
+     "n": 2,
+     "title": "Organic Chemistry – Some Basic Principles and Techniques",
+     "topics": [
+      "Tetravalence of Carbon: Shapes of Organic Compounds",
+      "Structural Representations of Organic Compounds",
+      "Classification of Organic Compounds",
+      "Nomenclature of Organic Compounds",
+      "Isomerism",
+      "Fundamental Concepts in Organic Reaction Mechanism",
+      "Methods of Purification of Organic Compounds",
+      "Qualitative Analysis of Organic Compounds",
+      "Quantitative Analysis"
+     ]
+    },
+    {
+     "id": "11-kech2-03",
+     "n": 3,
+     "title": "Hydrocarbons",
+     "topics": [
+      "Classification of Hydrocarbons",
+      "Alkanes",
+      "Alkenes",
+      "Alkynes",
+      "Aromatic Hydrocarbon",
+      "Carcinogenic and Toxicity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-kebo1",
+   "ncertCode": "kebo1",
+   "subject": "Biology",
+   "title": "Biology",
+   "page": "https://ncert.nic.in/textbook.php?kebo1=0-19",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Biology_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-kebo1-01",
+     "n": 1,
+     "title": "The Living World",
+     "topics": [
+      "Biodiversity",
+      "Need for classification",
+      "Three domains of life",
+      "Taxonomy and systematics",
+      "Concept of species and taxonomical hierarchy",
+      "Binomial nomenclature"
+     ]
+    },
+    {
+     "id": "11-kebo1-02",
+     "n": 2,
+     "title": "Biological Classification",
+     "topics": [
+      "Five kingdom classification",
+      "Salient features and classification of Monera, Protista and Fungi into major groups",
+      "Lichens, Viruses and Viroids"
+     ]
+    },
+    {
+     "id": "11-kebo1-03",
+     "n": 3,
+     "title": "Plant Kingdom",
+     "topics": [
+      "Classification of plants into major groups"
+     ]
+    },
+    {
+     "id": "11-kebo1-04",
+     "n": 4,
+     "title": "Animal Kingdom",
+     "topics": [
+      "Basis of Classification",
+      "Levels of Organisation",
+      "Symmetry",
+      "Diploblastic and Triploblastic Organisation",
+      "Coelom",
+      "Segmentation",
+      "Notochord",
+      "Classification of Animals",
+      "Phylum: Porifera",
+      "Phylum: Coelenterata (Cnidaria)",
+      "Phylum: Ctenophora",
+      "Phylum: Platyhelminthes",
+      "Phylum: Aschelminthes",
+      "Phylum: Annelida",
+      "Phylum: Arthropoda",
+      "Phylum: Mollusca",
+      "Phylum: Echinodermata",
+      "Phylum: Hemichordata",
+      "Phylum: Chordata"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebo104.pdf"
+     }
+    },
+    {
+     "id": "11-kebo1-05",
+     "n": 5,
+     "title": "Morphology of Flowering Plants",
+     "topics": [
+      "The Root",
+      "The Stem",
+      "The Leaf",
+      "The Inflorescence",
+      "The Flower",
+      "The Fruit",
+      "The Seed",
+      "Semi-Technical Description of a Typical Flowering Plant",
+      "Solanaceae"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebo105.pdf"
+     }
+    },
+    {
+     "id": "11-kebo1-06",
+     "n": 6,
+     "title": "Anatomy of Flowering Plants",
+     "topics": [
+      "Anatomy and functions of tissue systems in dicots and monocots"
+     ]
+    },
+    {
+     "id": "11-kebo1-07",
+     "n": 7,
+     "title": "Structural Organisation in Animals",
+     "topics": [
+      "Organ and Organ System",
+      "Frogs",
+      "Morphology",
+      "Anatomy"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebo107.pdf"
+     }
+    },
+    {
+     "id": "11-kebo1-08",
+     "n": 8,
+     "title": "Cell : The Unit of Life",
+     "topics": [
+      "Cell theory and cell as the basic unit of life",
+      "Structure of prokaryotic and eukaryotic cells",
+      "Plant cell and animal cell",
+      "Cell envelope",
+      "Cell membrane, cell wall",
+      "Cell organelles - structure and function",
+      "Cytoskeleton, cilia, flagella, centrioles (ultrastructure and function)",
+      "Nucleus"
+     ]
+    },
+    {
+     "id": "11-kebo1-09",
+     "n": 9,
+     "title": "Biomolecules",
+     "topics": [
+      "How to Analyse Chemical Composition?",
+      "Primary and Secondary Metabolites",
+      "Biomacromolecules",
+      "Proteins",
+      "Polysaccharides",
+      "Nucleic Acids",
+      "Structure of Proteins",
+      "Enzymes"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebo109.pdf"
+     }
+    },
+    {
+     "id": "11-kebo1-10",
+     "n": 10,
+     "title": "Cell Cycle and Cell Division",
+     "topics": [
+      "Cell cycle, mitosis, meiosis and their significance"
+     ]
+    },
+    {
+     "id": "11-kebo1-11",
+     "n": 11,
+     "title": "Photosynthesis in Higher Plants",
+     "topics": [
+      "Photosynthesis as a means of autotrophic nutrition",
+      "Site of photosynthesis, pigments involved in photosynthesis (elementary idea)",
+      "Photochemical and biosynthetic phases of photosynthesis",
+      "Cyclic and non-cyclic photophosphorylation",
+      "Chemiosmotic hypothesis",
+      "Photorespiration",
+      "C3 and C4 pathways",
+      "Factors affecting photosynthesis"
+     ]
+    },
+    {
+     "id": "11-kebo1-12",
+     "n": 12,
+     "title": "Respiration in Plants",
+     "topics": [
+      "Exchange of gases",
+      "Energy relations - number of ATP molecules generated",
+      "Amphibolic pathways",
+      "Respiratory quotient"
+     ]
+    },
+    {
+     "id": "11-kebo1-13",
+     "n": 13,
+     "title": "Plant Growth and Development",
+     "topics": [
+      "Seed germination",
+      "Phases of plant growth and plant growth rate",
+      "Conditions of growth",
+      "Differentiation, dedifferentiation and redifferentiation",
+      "Sequence of developmental processes in a plant cell",
+      "Plant growth regulators - auxin, gibberellin, cytokinin, ethylene, ABA"
+     ]
+    },
+    {
+     "id": "11-kebo1-14",
+     "n": 14,
+     "title": "Breathing and Exchange of Gases",
+     "topics": [
+      "Respiratory organs in animals (recall only)",
+      "Respiratory system in humans",
+      "Disorders related to respiration - asthma, emphysema, occupational respiratory disorders"
+     ]
+    },
+    {
+     "id": "11-kebo1-15",
+     "n": 15,
+     "title": "Body Fluids and Circulation",
+     "topics": [
+      "Composition of blood, blood groups, coagulation of blood",
+      "Composition of lymph and its function",
+      "Human circulatory system - Structure of human heart and blood vessels",
+      "Cardiac cycle, cardiac output, ECG",
+      "Double circulation",
+      "Regulation of cardiac activity"
+     ]
+    },
+    {
+     "id": "11-kebo1-16",
+     "n": 16,
+     "title": "Excretory Products and their Elimination",
+     "topics": [
+      "Modes of excretion - ammonotelism, ureotelism, uricotelism",
+      "Human excretory system: structure and function",
+      "Urine formation, osmoregulation",
+      "Role of other organs in excretion",
+      "Disorders - uremia, renal failure, renal calculi, nephritis",
+      "Dialysis and artificial kidney, kidney transplant"
+     ]
+    },
+    {
+     "id": "11-kebo1-17",
+     "n": 17,
+     "title": "Locomotion and Movement",
+     "topics": [
+      "Types of movement - ciliary, flagellar, muscular",
+      "Skeletal muscle, contractile proteins and muscle contraction",
+      "Skeletal system and its functions",
+      "Joints"
+     ]
+    },
+    {
+     "id": "11-kebo1-18",
+     "n": 18,
+     "title": "Neural Control and Coordination",
+     "topics": [
+      "Neuron and nerves",
+      "Nervous system in humans - central nervous system",
+      "Peripheral nervous system and visceral nervous system",
+      "Generation and conduction of nerve impulse"
+     ]
+    },
+    {
+     "id": "11-kebo1-19",
+     "n": 19,
+     "title": "Chemical Coordination and Integration",
+     "topics": [
+      "Endocrine glands and hormones",
+      "Mechanism of hormone action (elementary idea)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-kehs1",
+   "ncertCode": "kehs1",
+   "subject": "History",
+   "title": "Themes in World History",
+   "page": "https://ncert.nic.in/textbook.php?kehs1=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "11-kehs1-01",
+     "n": 1,
+     "title": "Writing and City Life",
+     "topics": [
+      "Mesopotamia and its Geography",
+      "The Significance of Urbanism",
+      "Movement of Goods into Cities",
+      "The Development of Writing",
+      "The System of Writing",
+      "Literacy",
+      "The Uses of Writing",
+      "Urbanisation in Southern Mesopotamia: Temples and Kings",
+      "Life in the City",
+      "A Trading Town in a Pastoral Zone",
+      "Cities in Mesopotamian Culture",
+      "The Legacy of Writing"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf"
+     }
+    },
+    {
+     "id": "11-kehs1-02",
+     "n": 2,
+     "title": "An Empire Across Three Continents",
+     "topics": [
+      "The Early Empire",
+      "The Third-Century Crisis",
+      "Gender, Literacy, Culture",
+      "Economic Expansion",
+      "Controlling Workers",
+      "Social Hierarchies",
+      "Late Antiquity"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf"
+     }
+    },
+    {
+     "id": "11-kehs1-03",
+     "n": 3,
+     "title": "Nomadic Empires",
+     "topics": [
+      "Social and Political Background",
+      "The Career of Genghis Khan",
+      "The Mongols after Genghis Khan",
+      "Social, Political and Military Organisation",
+      "Conclusion: Situating Genghis Khan and the Mongols in World History"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf"
+     }
+    },
+    {
+     "id": "11-kehs1-04",
+     "n": 4,
+     "title": "The Three Orders",
+     "topics": [
+      "An Introduction to Feudalism",
+      "France and England",
+      "The Second Order: The Nobility",
+      "The Manorial Estate",
+      "The Knights",
+      "The First Order: The Clergy",
+      "Monks",
+      "The Church and Society",
+      "The Third Order: Peasants, Free and Unfree",
+      "England",
+      "Factors Affecting Social and Economic Relations",
+      "The Environment",
+      "Land Use",
+      "New Agricultural Technology",
+      "A Fourth Order? New Towns and Townspeople",
+      "Cathedral-towns",
+      "The Crisis of the Fourteenth Century",
+      "Social Unrest",
+      "Political Changes"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf"
+     }
+    },
+    {
+     "id": "11-kehs1-05",
+     "n": 5,
+     "title": "Changing Cultural Traditions",
+     "topics": [
+      "The Revival of Italian Cities",
+      "Universities and Humanism",
+      "The Humanist View of History",
+      "Science and Philosophy: The Arabs’ Contribution",
+      "Artists and Realism",
+      "Architecture",
+      "The First Printed Books",
+      "A New Concept of Human Beings",
+      "The Aspirations of Women",
+      "Debates within Christianity",
+      "The Copernican Revolution",
+      "Reading the Universe",
+      "Was there a European ‘Renaissance’ in the Fourteenth Century?"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf"
+     }
+    },
+    {
+     "id": "11-kehs1-06",
+     "n": 6,
+     "title": "Displacing Indigenous Peoples",
+     "topics": [
+      "European Imperialism",
+      "North America",
+      "The Native Peoples",
+      "Encounters with Europeans",
+      "Mutual Perceptions",
+      "The Native Peoples Lose their Land",
+      "The Gold Rush, and the Growth of Industries",
+      "Constitutional Rights",
+      "The Winds of Change…",
+      "Australia"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf"
+     }
+    },
+    {
+     "id": "11-kehs1-07",
+     "n": 7,
+     "title": "Paths to Modernisation",
+     "topics": [
+      "Japan",
+      "The Political System",
+      "The Meiji Restoration",
+      "Modernising the Economy",
+      "Industrial Workers",
+      "Aggressive Nationalism",
+      "‘Westernisation’ and ‘Tradition’",
+      "Daily Life",
+      "‘Overcoming Modernity’",
+      "After Defeat: Re-emerging as a Global Economic Power",
+      "China",
+      "Establishing the Republic",
+      "The Rise of the Communist Party of China",
+      "Establishing the New Democracy: 1949-65",
+      "Conflicting Visions: 1965-78",
+      "Reforms from 1978",
+      "The Story of Taiwan",
+      "The Story of Korea",
+      "A Post-War Nation",
+      "Rapid Industrialisation under Strong Leadership",
+      "Continued Economic Growth and Calls for Democratisation",
+      "Korean Democracy and the IMF Crisis",
+      "Two Roads to Modernisation"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "11-kegy2",
+   "ncertCode": "kegy2",
+   "subject": "Geography",
+   "title": "Fundamentals of Physical Geography",
+   "page": "https://ncert.nic.in/textbook.php?kegy2=0-14",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Geography_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-kegy2-01",
+     "n": 1,
+     "title": "Geography as a Discipline",
+     "topics": [
+      "Introduction to Geography as a discipline",
+      "Geography as an integrating discipline: Spatial and Temporal synthesis",
+      "Approaches to study Geography: Systematic and Regional",
+      "Branches of Geography: Physical Geography, Human Geography and Bio Geography",
+      "Physical Geography and its importance"
+     ]
+    },
+    {
+     "id": "11-kegy2-02",
+     "n": 2,
+     "title": "The Origin and Evolution of the Earth",
+     "topics": [
+      "Origin and evolution of the earth",
+      "Early theories: Origin of the Earth",
+      "Modern Theories: Origin of the universe",
+      "Formation of Stars and Planets",
+      "Evolution of the Earth: Lithosphere, Atmosphere and Hydrosphere",
+      "Origin of Life"
+     ]
+    },
+    {
+     "id": "11-kegy2-03",
+     "n": 3,
+     "title": "Interior of the Earth",
+     "topics": [
+      "Sources of Information about the Interior of the Earth (Direct and Indirect)",
+      "Structure of the Earth",
+      "Volcanoes and Volcanic landforms"
+     ]
+    },
+    {
+     "id": "11-kegy2-04",
+     "n": 4,
+     "title": "Distribution of Oceans and Continents",
+     "topics": [
+      "Continental Drift Theory, and Evidence in support of Continental Drift and Force for Drift",
+      "Post- Drift Studies",
+      "Ocean Floor Configuration",
+      "Distribution of Earthquakes and Volcanoes",
+      "Concept of Seafloor Spreading",
+      "Plate Tectonics: Types of Plate boundaries, Rate and forces for the Plate Movement",
+      "Movement of the Indian Plate"
+     ]
+    },
+    {
+     "id": "11-kegy2-05",
+     "n": 5,
+     "title": "Geomorphic Processes",
+     "topics": [
+      "Geomorphic processes: Exogenic and Endogenic",
+      "Endogenic Process: Diastrophism, Volcanism",
+      "Exogenic Processes: Weathering, Landslides",
+      "Soil: Processes and factors of Soil Formation"
+     ]
+    },
+    {
+     "id": "11-kegy2-06",
+     "n": 6,
+     "title": "Landforms and their Evolution",
+     "topics": [
+      "Running water: Erosional and Depositional Landforms",
+      "Wind: Erosional and Depositional Landforms"
+     ]
+    },
+    {
+     "id": "11-kegy2-07",
+     "n": 7,
+     "title": "Composition and Structure of Atmosphere",
+     "topics": [
+      "Atmosphere- composition and structure; elements of weather and climate"
+     ]
+    },
+    {
+     "id": "11-kegy2-08",
+     "n": 8,
+     "title": "Solar Radiation, Heat Balance and Temperature",
+     "topics": [
+      "Solar radiation: Variability of Insolation",
+      "Processes of Heating and Cooling of Atmosphere",
+      "Terrestrial Radiation",
+      "Heat budget of the earth",
+      "Temperature- Factors controlling temperature",
+      "Horizontal distribution of temperature",
+      "Inversion of temperature"
+     ]
+    },
+    {
+     "id": "11-kegy2-09",
+     "n": 9,
+     "title": "Atmospheric Circulation and Weather Systems",
+     "topics": [
+      "Atmospheric Pressure: Horizontal and Vertical Variation of Pressure",
+      "Forces affecting velocity and direction of Wind",
+      "General Circulation of the atmosphere: Pressure belts",
+      "Winds: Planetary, Seasonal and Local",
+      "Air masses and Fronts",
+      "Tropical and Extratropical cyclones",
+      "Thunderstorms and Tornadoes"
+     ]
+    },
+    {
+     "id": "11-kegy2-10",
+     "n": 10,
+     "title": "Water in the Atmosphere",
+     "topics": [
+      "Humidity-Absolute and Relative humidity",
+      "Evaporation and condensation",
+      "Different Forms of Condensation: dew, frost, fog, mist and cloud",
+      "Precipitation",
+      "Types of Rainfall and world distribution of rainfall"
+     ]
+    },
+    {
+     "id": "11-kegy2-11",
+     "n": 11,
+     "title": "World Climate and Climate Change",
+     "topics": [
+      "Group A : Tropical Humid Climates",
+      "Dry Climates : B",
+      "Warm Temperate (Mid-Latitude) Climates-C",
+      "Cold Snow Forest Climates (D)",
+      "Polar Climates (E)",
+      "Causes of Climate Change",
+      "Global Warming"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kegy211.pdf"
+     }
+    },
+    {
+     "id": "11-kegy2-12",
+     "n": 12,
+     "title": "Water (Oceans)",
+     "topics": [
+      "Hydrological Cycle",
+      "Major and Minor Relief Features of the Ocean Floor",
+      "Temperature and Salinity of Ocean Waters: Factors",
+      "Horizontal and Vertical distribution of temperature and Salinity"
+     ]
+    },
+    {
+     "id": "11-kegy2-13",
+     "n": 13,
+     "title": "Movements of Ocean Water",
+     "topics": [
+      "Movements of ocean water- Waves, Tides and Currents"
+     ]
+    },
+    {
+     "id": "11-kegy2-14",
+     "n": 14,
+     "title": "Biodiversity and Conservation",
+     "topics": [
+      "Genetic Diversity",
+      "Species Diversity",
+      "Ecosystem Diversity",
+      "Importance of Biodiversity",
+      "Ecological Role of Biodiversity",
+      "Economic Role of Biodiversity",
+      "Scientific Role of Biodiversity",
+      "Loss of Biodiversity",
+      "Endangered Species",
+      "Vulnerable Species",
+      "Rare Species",
+      "Conservation of Biodiversity"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kegy214.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "11-kegy3",
+   "ncertCode": "kegy3",
+   "subject": "Geography",
+   "title": "Practical Work in Geography Part I",
+   "page": "https://ncert.nic.in/textbook.php?kegy3=0-6",
+   "edition": "First Edition June 2006; Revised Edition October 2022; Reprinted March 2026",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Geography_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-kegy3-01",
+     "n": 1,
+     "title": "Introduction to Maps",
+     "topics": [
+      "Essentials of map making",
+      "History of map making",
+      "Maps -types",
+      "Uses of maps"
+     ]
+    },
+    {
+     "id": "11-kegy3-02",
+     "n": 2,
+     "title": "Map Scale",
+     "topics": [
+      "Scales-methods and construction",
+      "Conversion of scale"
+     ]
+    },
+    {
+     "id": "11-kegy3-03",
+     "n": 3,
+     "title": "Latitude, Longitude and Time",
+     "topics": [
+      "Drawing of Parallels of latitude and Meridians of longitude",
+      "Longitude and time",
+      "International date line"
+     ]
+    },
+    {
+     "id": "11-kegy3-04",
+     "n": 4,
+     "title": "Map Projections",
+     "topics": [
+      "Map Projection",
+      "Need for Map Projection",
+      "Elements of Map Projection",
+      "Classification of Map Projections",
+      "Constructing Some Selected Projections"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kegy304.pdf"
+     }
+    },
+    {
+     "id": "11-kegy3-05",
+     "n": 5,
+     "title": "Topographical Maps",
+     "topics": [
+      "Study of topographic maps (1 : 50,000 or 1 : 25,000 Survey of India maps)",
+      "Distribution of settlements"
+     ]
+    },
+    {
+     "id": "11-kegy3-06",
+     "n": 6,
+     "title": "Introduction to Remote Sensing",
+     "topics": [
+      "Satellite imageries",
+      "Stages in remote sensing data-acquisition",
+      "Platform and sensors and data products, (photographic and digital)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-kegy1",
+   "ncertCode": "kegy1",
+   "subject": "Geography",
+   "title": "India: Physical Environment",
+   "page": "https://ncert.nic.in/textbook.php?kegy1=0-6",
+   "edition": "First Edition March 2006 Phalguna 1927; Revised Edition February 2022, Phalguna 1944; Reprinted March 2026 Phalguna 1947",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Geography_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-kegy1-01",
+     "n": 1,
+     "title": "India: Location",
+     "topics": [
+      "Size",
+      "Latitudinal and Longitudinal extent",
+      "Indian Standard time",
+      "India and its neighbours"
+     ]
+    },
+    {
+     "id": "11-kegy1-02",
+     "n": 2,
+     "title": "Structure and Physiography",
+     "topics": [
+      "The Peninsular Block",
+      "The Himalayas and Other Peninsular Mountains",
+      "Indo-Ganga-Brahmaputra Plain",
+      "Physiography",
+      "The North and Northeastern Mountains",
+      "The Northern Plains",
+      "The Peninsular Plateau",
+      "The Indian Desert",
+      "The Coastal Plains",
+      "The Islands"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf"
+     }
+    },
+    {
+     "id": "11-kegy1-03",
+     "n": 3,
+     "title": "Drainage System",
+     "topics": [
+      "Drainage patterns",
+      "Concepts of River basin, Catchment Area, Watershed",
+      "Drainage and River systems of India: the Himalayan and the Peninsular",
+      "Extent of Usability of River Water- linking of rivers",
+      "Problems in using river water and water pollution"
+     ]
+    },
+    {
+     "id": "11-kegy1-04",
+     "n": 4,
+     "title": "Climate",
+     "topics": [
+      "Weather and climate",
+      "Unity and diversity in the Monsoon Climate",
+      "Factors determining the climate of India",
+      "The Nature and characteristics of Indian Monsoon",
+      "The Rhythm of Seasons",
+      "Distribution of Rainfall",
+      "Monsoon and the Economic Life in India",
+      "Global Warming"
+     ]
+    },
+    {
+     "id": "11-kegy1-05",
+     "n": 5,
+     "title": "Natural Vegetation",
+     "topics": [
+      "Natural vegetation: Introduction",
+      "Forest types and distribution",
+      "Conservation of forests",
+      "Wildlife; conservation; biosphere reserves"
+     ]
+    },
+    {
+     "id": "11-kegy1-06",
+     "n": 6,
+     "title": "Natural Hazards and Disasters",
+     "topics": [
+      "Classification of Natural Disasters",
+      "Natural Disasters and Hazards in India",
+      "Earthquakes",
+      "Tsunami",
+      "Tropical Cyclone",
+      "Floods",
+      "Droughts",
+      "Landslides",
+      "Disaster Management"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kegy106.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "11-keps1",
+   "ncertCode": "keps1",
+   "subject": "Political Science",
+   "title": "Political Theory",
+   "page": "https://ncert.nic.in/textbook.php?keps1=0-8",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/PoliticalScience_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-keps1-01",
+     "n": 1,
+     "title": "Political Theory: An Introduction",
+     "topics": [
+      "What is politics",
+      "What do we study in political theory",
+      "Putting Political theory into practice",
+      "Why should we study political theory"
+     ]
+    },
+    {
+     "id": "11-keps1-02",
+     "n": 2,
+     "title": "Freedom",
+     "topics": [
+      "The Ideal of freedom",
+      "The sources of Constraints-Why do we need constraints",
+      "The Harm Principle",
+      "Negative and Positive liberty"
+     ]
+    },
+    {
+     "id": "11-keps1-03",
+     "n": 3,
+     "title": "Equality",
+     "topics": [
+      "Why does equality matter",
+      "Three dimensions of equality",
+      "Feminism, Socialism",
+      "How can we promote equality"
+     ]
+    },
+    {
+     "id": "11-keps1-04",
+     "n": 4,
+     "title": "Social Justice",
+     "topics": [
+      "What is Justice",
+      "Just distribution",
+      "John Rawls Theory of Justice",
+      "Pursuing Social Justice",
+      "Free Markets versus State Intervention"
+     ]
+    },
+    {
+     "id": "11-keps1-05",
+     "n": 5,
+     "title": "Rights",
+     "topics": [
+      "What are Rights",
+      "Where do rights come from",
+      "Legal rights and the state",
+      "Kinds of rights",
+      "Rights and responsibilities"
+     ]
+    },
+    {
+     "id": "11-keps1-06",
+     "n": 6,
+     "title": "Citizenship",
+     "topics": [
+      "Full and equal membership",
+      "Equal Rights",
+      "Citizen and Nation",
+      "Universal Citizenship",
+      "Global Citizenship"
+     ]
+    },
+    {
+     "id": "11-keps1-07",
+     "n": 7,
+     "title": "Nationalism",
+     "topics": [
+      "Introducing Nationalism",
+      "Nations and Nationalism",
+      "National self-determination",
+      "Nationalism and Pluralism"
+     ]
+    },
+    {
+     "id": "11-keps1-08",
+     "n": 8,
+     "title": "Secularism",
+     "topics": [
+      "What is Secularism",
+      "Inter-religious Domination",
+      "Intra-religious Domination",
+      "Secular State",
+      "Criticisms of Indian secularism"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-keps2",
+   "ncertCode": "keps2",
+   "subject": "Political Science",
+   "title": "Indian Constitution at Work",
+   "page": "https://ncert.nic.in/textbook.php?keps2=0-10",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles printed in capitals are shown in title case.",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/PoliticalScience_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-keps2-01",
+     "n": 1,
+     "title": "Constitution: Why and How?",
+     "topics": [
+      "Why do we need a Constitution",
+      "The authority of a Constitution",
+      "How was the Indian Constitution made",
+      "Provisions adapted from Constitutions of different countries"
+     ]
+    },
+    {
+     "id": "11-keps2-02",
+     "n": 2,
+     "title": "Rights in the Indian Constitution",
+     "topics": [
+      "The importance of rights",
+      "Fundamental rights in the Indian Constitution",
+      "Directive principles of state policy",
+      "Relationship between fundamental rights and directive principles"
+     ]
+    },
+    {
+     "id": "11-keps2-03",
+     "n": 3,
+     "title": "Election and Representation",
+     "topics": [
+      "Elections and democracy",
+      "Election system in India",
+      "Why did India adopt the FPTP system",
+      "Reservation of constituencies",
+      "Free and fair elections",
+      "Electoral Reforms"
+     ]
+    },
+    {
+     "id": "11-keps2-04",
+     "n": 4,
+     "title": "Executive",
+     "topics": [
+      "What is an executive",
+      "What are the different types of executives",
+      "Parliamentary executive in India",
+      "Prime Minister and Council of ministers",
+      "Permanent Executive: Bureaucracy"
+     ]
+    },
+    {
+     "id": "11-keps2-05",
+     "n": 5,
+     "title": "Legislature",
+     "topics": [
+      "Why do we need a parliament",
+      "Why do we need two houses of parliament",
+      "What does the parliament do",
+      "How does the parliament make laws",
+      "How does the parliament control the executive",
+      "What do the committees of parliament do",
+      "How does the parliament regulate itself"
+     ]
+    },
+    {
+     "id": "11-keps2-06",
+     "n": 6,
+     "title": "Judiciary",
+     "topics": [
+      "Why do we need an independent judiciary",
+      "Structure of the Judiciary",
+      "Jurisdiction of supreme Court",
+      "Judiciary and Rights"
+     ]
+    },
+    {
+     "id": "11-keps2-07",
+     "n": 7,
+     "title": "Federalism",
+     "topics": [
+      "What is Federalism",
+      "Federalism in the Indian Constitution",
+      "Federalism with a strong central government",
+      "Conflicts in India’s federal system",
+      "Special provisions"
+     ]
+    },
+    {
+     "id": "11-keps2-08",
+     "n": 8,
+     "title": "Local Governments",
+     "topics": [
+      "Why local governments",
+      "Growth of Local Government in India",
+      "73rd and 74thamendments",
+      "73rd Amendment",
+      "74th Amendment"
+     ]
+    },
+    {
+     "id": "11-keps2-09",
+     "n": 9,
+     "title": "Constitution as a Living Document",
+     "topics": [
+      "Are constitutions static",
+      "How to amend the constitution",
+      "Why have there been so many amendments",
+      "Contents of amendments made so far",
+      "Basic structure and evolution of the constitution"
+     ]
+    },
+    {
+     "id": "11-keps2-10",
+     "n": 10,
+     "title": "The Philosophy of the Constitution",
+     "topics": [
+      "What is meant by philosophy of the constitution",
+      "Why do we need to go back to the Constituent Assembly",
+      "What is the political philosophy of our constitution",
+      "Procedural Achievements",
+      "Criticisms"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-keec1",
+   "ncertCode": "keec1",
+   "subject": "Economics",
+   "title": "Indian Economic Development",
+   "page": "https://ncert.nic.in/textbook.php?keec1=0-8",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles printed in capitals are shown in title case.",
+   "chapters": [
+    {
+     "id": "11-keec1-01",
+     "n": 1,
+     "title": "Indian Economy on the Eve of Independence",
+     "topics": [
+      "Low Level of Economic Development Under the Colonial Rule",
+      "Agricultural Sector",
+      "Industrial Sector",
+      "Foreign Trade",
+      "Demographic Condition",
+      "Occupational Structure",
+      "Infrastructure"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/keec101.pdf"
+     }
+    },
+    {
+     "id": "11-keec1-02",
+     "n": 2,
+     "title": "Indian Economy 1950-1990",
+     "topics": [
+      "The Goals of Five Year Plans",
+      "Agriculture",
+      "Industry and Trade",
+      "Trade Policy: Import Substitution"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+     }
+    },
+    {
+     "id": "11-keec1-03",
+     "n": 3,
+     "title": "Liberalisation, Privatisation and Globalisation: an Appraisal",
+     "topics": [
+      "Liberalisation",
+      "Privatisation",
+      "Globalisation"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/keec103.pdf"
+     }
+    },
+    {
+     "id": "11-keec1-04",
+     "n": 4,
+     "title": "Human Capital Formation in India",
+     "topics": [
+      "What Is Human Capital?",
+      "Sources of Human Capital",
+      "Human Capital and Human Development",
+      "State of Human Capital Formation in India",
+      "Education Sector in India",
+      "Future Prospects"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/keec104.pdf"
+     }
+    },
+    {
+     "id": "11-keec1-05",
+     "n": 5,
+     "title": "Rural Development",
+     "topics": [
+      "What Is Rural Development?",
+      "Credit and Marketing in Rural Areas",
+      "Agricultural Market System",
+      "Diversification into Productive Activities",
+      "Sustainable Development and Organic Farming"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/keec105.pdf"
+     }
+    },
+    {
+     "id": "11-keec1-06",
+     "n": 6,
+     "title": "Employment: Growth, Informalisation and Other Issues",
+     "topics": [
+      "Workers and Employment",
+      "Participation of People in Employment",
+      "Self-Employed and Hired Workers",
+      "Employment in Firms, Factories and Offices",
+      "Growth and Changing Structure of Employment",
+      "Informalisation of Indian Workforce",
+      "Unemployment",
+      "Government and Employment Generation"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/keec106.pdf"
+     }
+    },
+    {
+     "id": "11-keec1-07",
+     "n": 7,
+     "title": "Environment and Sustainable Development",
+     "topics": []
+    },
+    {
+     "id": "11-keec1-08",
+     "n": 8,
+     "title": "Comparative Development Experiences of India and Its Neighbours",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-kest1",
+   "ncertCode": "kest1",
+   "subject": "Economics",
+   "title": "Statistics for Economics",
+   "page": "https://ncert.nic.in/textbook.php?kest1=0-8",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "11-kest1-01",
+     "n": 1,
+     "title": "Introduction",
+     "topics": []
+    },
+    {
+     "id": "11-kest1-02",
+     "n": 2,
+     "title": "Collection of Data",
+     "topics": []
+    },
+    {
+     "id": "11-kest1-03",
+     "n": 3,
+     "title": "Organisation of Data",
+     "topics": [
+      "Raw Data",
+      "Classification of Data",
+      "Variables: Continuous and Discrete",
+      "What Is a Frequency Distribution?",
+      "Bivariate Frequency Distribution"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kest103.pdf"
+     }
+    },
+    {
+     "id": "11-kest1-04",
+     "n": 4,
+     "title": "Presentation of Data",
+     "topics": [
+      "Textual Presentation of Data",
+      "Tabular Presentation of Data",
+      "Tabulation of Data and Parts of a Table",
+      "Diagrammatic Presentation of Data"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kest104.pdf"
+     }
+    },
+    {
+     "id": "11-kest1-05",
+     "n": 5,
+     "title": "Measures of Central Tendency",
+     "topics": [
+      "Arithmetic Mean",
+      "Median",
+      "Mode",
+      "Relative Position of Arithmetic Mean, Median and Mode"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kest105.pdf"
+     }
+    },
+    {
+     "id": "11-kest1-06",
+     "n": 6,
+     "title": "Correlation",
+     "topics": [
+      "Types of Relationship",
+      "What Does Correlation Measure?",
+      "Types of Correlation",
+      "Techniques for Measuring Correlation",
+      "Scatter Diagram",
+      "Karl Pearson’s Coefficient of Correlation",
+      "Spearman’s rank correlation"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kest106.pdf"
+     }
+    },
+    {
+     "id": "11-kest1-07",
+     "n": 7,
+     "title": "Index Numbers",
+     "topics": [
+      "What Is an Index Number",
+      "Construction of an Index Number",
+      "Some Important Index Numbers",
+      "Issues in the Construction of an Index Number",
+      "Index Number in Economics"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kest107.pdf"
+     }
+    },
+    {
+     "id": "11-kest1-08",
+     "n": 8,
+     "title": "Use of Statistical Tools",
+     "topics": [
+      "Suggested List of Projects",
+      "Sample Project"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kest108.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "11-kehb1",
+   "ncertCode": "kehb1",
+   "subject": "English",
+   "title": "Hornbill",
+   "page": "https://ncert.nic.in/textbook.php?kehb1=0-14",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Reading Skills section only: 6 numbered prose chapters and 5 poems, in contents order; the Writing Skills section (6 pieces, Note-making to Creative Writing) is omitted. Site count is 14 and does not equal the contents. Observed: kehb101 page 1 opens with The Portrait of a Lady / A Photograph / We’re Not Afraid to Die..., kehb106 opens with Silk Road (so 101-106 hold the 6 reading units with their poems); kehb107-110 return the NCERT HTML home page instead of a PDF; kehb111 page 1 lists Note-making / Summarising / Sub-titling, kehb112 is Summarising, kehb113 Sub-titling, kehb114 Essay-writing.",
+   "chapters": [
+    {
+     "id": "11-kehb1-01",
+     "n": 1,
+     "title": "The Portrait of a Lady",
+     "topics": []
+    },
+    {
+     "id": "11-kehb1-02",
+     "n": 2,
+     "title": "A Photograph",
+     "topics": []
+    },
+    {
+     "id": "11-kehb1-03",
+     "n": 3,
+     "title": "We’re Not Afraid to Die... if We Can All Be Together",
+     "topics": []
+    },
+    {
+     "id": "11-kehb1-04",
+     "n": 4,
+     "title": "Discovering Tut: the Saga Continues",
+     "topics": []
+    },
+    {
+     "id": "11-kehb1-05",
+     "n": 5,
+     "title": "The Laburnum Top",
+     "topics": []
+    },
+    {
+     "id": "11-kehb1-06",
+     "n": 6,
+     "title": "The Voice of the Rain",
+     "topics": []
+    },
+    {
+     "id": "11-kehb1-07",
+     "n": 7,
+     "title": "The Ailing Planet: the Green Movement’s Role",
+     "topics": []
+    },
+    {
+     "id": "11-kehb1-08",
+     "n": 8,
+     "title": "Childhood",
+     "topics": []
+    },
+    {
+     "id": "11-kehb1-09",
+     "n": 9,
+     "title": "The Adventure",
+     "topics": []
+    },
+    {
+     "id": "11-kehb1-10",
+     "n": 10,
+     "title": "Silk Road",
+     "topics": []
+    },
+    {
+     "id": "11-kehb1-11",
+     "n": 11,
+     "title": "Father to Son",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-kesp1",
+   "ncertCode": "kesp1",
+   "subject": "English",
+   "title": "Snapshots (Supplementary Reader)",
+   "page": "https://ncert.nic.in/textbook.php?kesp1=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "11-kesp1-01",
+     "n": 1,
+     "title": "The Summer of the Beautiful White Horse",
+     "topics": []
+    },
+    {
+     "id": "11-kesp1-02",
+     "n": 2,
+     "title": "The Address",
+     "topics": []
+    },
+    {
+     "id": "11-kesp1-03",
+     "n": 3,
+     "title": "Mother’s Day",
+     "topics": []
+    },
+    {
+     "id": "11-kesp1-04",
+     "n": 4,
+     "title": "Birth",
+     "topics": []
+    },
+    {
+     "id": "11-kesp1-05",
+     "n": 5,
+     "title": "The Tale of Melon City",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-keww1",
+   "ncertCode": "keww1",
+   "subject": "English",
+   "title": "Woven Words (Elective)",
+   "page": "https://ncert.nic.in/textbook.php?keww1=0-27",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "11-keww1-01",
+     "n": 1,
+     "title": "The Lament",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-02",
+     "n": 2,
+     "title": "A Pair of Mustachios",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-03",
+     "n": 3,
+     "title": "The Rocking-horse Winner",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-04",
+     "n": 4,
+     "title": "The Adventure of the Three Garridebs",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-05",
+     "n": 5,
+     "title": "Pappachi’s Moth",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-06",
+     "n": 6,
+     "title": "The Third and Final Continent",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-07",
+     "n": 7,
+     "title": "Glory at Twilight",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-08",
+     "n": 8,
+     "title": "The Luncheon",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-09",
+     "n": 9,
+     "title": "The Peacock",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-10",
+     "n": 10,
+     "title": "Let me Not to the Marriage of True Minds",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-11",
+     "n": 11,
+     "title": "Coming",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-12",
+     "n": 12,
+     "title": "Telephone Conversation",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-13",
+     "n": 13,
+     "title": "The World is too Much With Us",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-14",
+     "n": 14,
+     "title": "Mother Tongue",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-15",
+     "n": 15,
+     "title": "Hawk Roosting",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-16",
+     "n": 16,
+     "title": "For Elkana",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-17",
+     "n": 17,
+     "title": "Refugee Blues",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-18",
+     "n": 18,
+     "title": "Felling of the Banyan Tree",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-19",
+     "n": 19,
+     "title": "Ode to a Nightingale",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-20",
+     "n": 20,
+     "title": "Ajamil and the Tigers",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-21",
+     "n": 21,
+     "title": "My Watch",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-22",
+     "n": 22,
+     "title": "My Three Passions",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-23",
+     "n": 23,
+     "title": "Patterns of Creativity",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-24",
+     "n": 24,
+     "title": "Tribal Verse",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-25",
+     "n": 25,
+     "title": "What is a Good Book?",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-26",
+     "n": 26,
+     "title": "The Story",
+     "topics": []
+    },
+    {
+     "id": "11-keww1-27",
+     "n": 27,
+     "title": "Bridges",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-khat1",
+   "ncertCode": "khat1",
+   "subject": "Hindi",
+   "title": "Antra",
+   "page": "https://ncert.nic.in/textbook.php?khat1=0-16",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. The contents numbers each chapter by its author; the chapter title is the work's title, and where one chapter has several works the title is the author's name as printed and the works are listed as topics. The contents prints no chapter numbers (author ▫ title rows); order is as printed: गद्य-खंड (8) then काव्य-खंड (8), matching the site's 16 chapter PDFs. Every title was compared with the rendered contents page (PDF page 15, PDF page 16).",
+   "chapters": [
+    {
+     "id": "11-khat1-01",
+     "n": 1,
+     "title": "ईदगाह",
+     "topics": []
+    },
+    {
+     "id": "11-khat1-02",
+     "n": 2,
+     "title": "दोपहर का भोजन",
+     "topics": []
+    },
+    {
+     "id": "11-khat1-03",
+     "n": 3,
+     "title": "टार्च बेचनेवाले",
+     "topics": []
+    },
+    {
+     "id": "11-khat1-04",
+     "n": 4,
+     "title": "गूँगे",
+     "topics": []
+    },
+    {
+     "id": "11-khat1-05",
+     "n": 5,
+     "title": "ज्योतिबा फुले",
+     "topics": []
+    },
+    {
+     "id": "11-khat1-06",
+     "n": 6,
+     "title": "खानाबदोश",
+     "topics": []
+    },
+    {
+     "id": "11-khat1-07",
+     "n": 7,
+     "title": "उसकी माँ",
+     "topics": []
+    },
+    {
+     "id": "11-khat1-08",
+     "n": 8,
+     "title": "भारतवर्ष की उन्नति कैसे हो सकती है?",
+     "topics": []
+    },
+    {
+     "id": "11-khat1-09",
+     "n": 9,
+     "title": "कबीर",
+     "topics": [
+      "अरे इन दोहुन राह न पाई",
+      "बालम, आवो हमारे गेह रे"
+     ]
+    },
+    {
+     "id": "11-khat1-10",
+     "n": 10,
+     "title": "सूरदास",
+     "topics": [
+      "खेलन में को काको गुसैयाँ",
+      "मुरली तऊ गुपालहिं भावति"
+     ]
+    },
+    {
+     "id": "11-khat1-11",
+     "n": 11,
+     "title": "देव",
+     "topics": [
+      "हँसी की चोट",
+      "सपना",
+      "दरबार"
+     ]
+    },
+    {
+     "id": "11-khat1-12",
+     "n": 12,
+     "title": "संध्या के बाद",
+     "topics": []
+    },
+    {
+     "id": "11-khat1-13",
+     "n": 13,
+     "title": "जाग तुझको दूर जाना",
+     "topics": []
+    },
+    {
+     "id": "11-khat1-14",
+     "n": 14,
+     "title": "बादल को घिरते देखा है",
+     "topics": []
+    },
+    {
+     "id": "11-khat1-15",
+     "n": 15,
+     "title": "हस्तक्षेप",
+     "topics": []
+    },
+    {
+     "id": "11-khat1-16",
+     "n": 16,
+     "title": "घर में वापसी",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-khan1",
+   "ncertCode": "khan1",
+   "subject": "Hindi",
+   "title": "Antral",
+   "page": "https://ncert.nic.in/textbook.php?khan1=0-2",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. Topics are the bulleted section names printed under each chapter. Every title was compared with the rendered contents page (PDF page 13).",
+   "chapters": [
+    {
+     "id": "11-khan1-01",
+     "n": 1,
+     "title": "हुसैन की कहानी अपनी ज़बानी",
+     "topics": [
+      "बड़ौदा का बोर्डिंग स्कूल",
+      "रानीपुर बाज़ार"
+     ]
+    },
+    {
+     "id": "11-khan1-02",
+     "n": 2,
+     "title": "आवारा मसीहा",
+     "topics": [
+      "दिशाहारा"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-khar1",
+   "ncertCode": "khar1",
+   "subject": "Hindi",
+   "title": "Aroh",
+   "page": "https://ncert.nic.in/textbook.php?khar1=0-16",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. The contents numbers each chapter by its author; the chapter title is the work's title, and where one chapter has several works the title is the author's name as printed and the works are listed as topics. Order: गद्य खंड 1-8 then काव्य खंड 1-8 (the contents restarts numbering at 1 for poetry). Every title was compared with the rendered contents page (PDF page 13, PDF page 14).",
+   "chapters": [
+    {
+     "id": "11-khar1-01",
+     "n": 1,
+     "title": "नमक का दारोगा",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-02",
+     "n": 2,
+     "title": "मियाँ नसीरुद्दीन",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-03",
+     "n": 3,
+     "title": "अपू के साथ ढाई साल",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-04",
+     "n": 4,
+     "title": "विदाई-संभाषण",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-05",
+     "n": 5,
+     "title": "गलता लोहा",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-06",
+     "n": 6,
+     "title": "रजनी",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-07",
+     "n": 7,
+     "title": "जामुन का पेड़",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-08",
+     "n": 8,
+     "title": "भारत माता",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-09",
+     "n": 9,
+     "title": "हम तौ एक एक करि जांनां",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-10",
+     "n": 10,
+     "title": "मेरे तो गिरधर गोपाल, दूसरो न कोई",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-11",
+     "n": 11,
+     "title": "घर की याद",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-12",
+     "n": 12,
+     "title": "चंपा काले काले अच्छर नहीं चीन्हती",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-13",
+     "n": 13,
+     "title": "गज़ल",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-14",
+     "n": 14,
+     "title": "अक्कमहादेवी",
+     "topics": [
+      "हे भूख! मत मचल",
+      "हे मेरे जूही के फूल जैसे ईश्वर"
+     ]
+    },
+    {
+     "id": "11-khar1-15",
+     "n": 15,
+     "title": "सबसे खतरनाक",
+     "topics": []
+    },
+    {
+     "id": "11-khar1-16",
+     "n": 16,
+     "title": "आओ, मिलकर बचाएँ",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-khvt1",
+   "ncertCode": "khvt1",
+   "subject": "Hindi",
+   "title": "Vitan",
+   "page": "https://ncert.nic.in/textbook.php?khvt1=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. Chapter 1's title is printed on two lines and joined with one space. The asterisk after आलो-आँधारि is a footnote marker (footnote: 'अँधेरे का उजाला'). Item 5 'लेखकों के बारे में' (about the authors) is numbered in the contents and is one of the site's 5 chapter PDFs, so it is listed, but it is back matter (author notes), not a lesson; a consumer may drop it. The fifth contents item, 'लेखकों के बारे में' (about the authors), is back matter and is left out. Every title was compared with the rendered contents page (PDF page 11).",
+   "chapters": [
+    {
+     "id": "11-khvt1-01",
+     "n": 1,
+     "title": "भारतीय गायिकाओं में बेजोड़ : लता मंगेशकर",
+     "topics": []
+    },
+    {
+     "id": "11-khvt1-02",
+     "n": 2,
+     "title": "राजस्थान की रजत बूँदें",
+     "topics": []
+    },
+    {
+     "id": "11-khvt1-03",
+     "n": 3,
+     "title": "आलो-आँधारि",
+     "topics": []
+    },
+    {
+     "id": "11-khvt1-04",
+     "n": 4,
+     "title": "भारतीय कलाएँ",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-kham1",
+   "ncertCode": "kham1",
+   "subject": "Hindi",
+   "title": "Abhivyakti Aur Madhyam",
+   "page": "https://ncert.nic.in/textbook.php?kham1=0-16",
+   "edition": "Reprint 2025-26 (as printed on the prelims pages of the PDF served on 2026-12-06)",
+   "checked": "2026-12-06",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya glyph fonts, so pdftotext gives Latin mojibake. The contents pages were converted with a Walkman-Chanakya glyph table; every title and class tag was compared character by character with the rendered pages. One pdftotext artefact was fixed (रो .जगार -> रोज़गार, nukta glyph split off; the render shows रोज़गार). The site lists this book once, under 'Class XI & XII Combined' (textbook.php?kham1=0-16, 16 chapter PDFs). The book itself tags each chapter for class 11 or class 12 (and for the core 'आधार' and/or elective 'ऐच्छिक' course); this entry holds the chapters tagged for grade 11, in book order. The other grade's entry holds the rest; together they are all 16 chapters. Every title was compared with the rendered contents page (PDF page 11, PDF page 12).",
+   "chapters": [
+    {
+     "id": "11-kham1-01",
+     "n": 1,
+     "title": "जनसंचार माध्यम",
+     "topics": []
+    },
+    {
+     "id": "11-kham1-02",
+     "n": 2,
+     "title": "पत्रकारिता के विविध आयाम",
+     "topics": []
+    },
+    {
+     "id": "11-kham1-03",
+     "n": 3,
+     "title": "डायरी लिखने की कला",
+     "topics": []
+    },
+    {
+     "id": "11-kham1-04",
+     "n": 4,
+     "title": "कथा-पटकथा",
+     "topics": []
+    },
+    {
+     "id": "11-kham1-05",
+     "n": 5,
+     "title": "कार्यालयी लेखन और प्रक्रिया",
+     "topics": []
+    },
+    {
+     "id": "11-kham1-06",
+     "n": 6,
+     "title": "स्ववृत्त (बायोडेटा) लेखन और रोज़गार संबंधी आवेदन पत्र",
+     "topics": []
+    },
+    {
+     "id": "11-kham1-07",
+     "n": 7,
+     "title": "कोश-एक परिचय",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-khsk1",
+   "ncertCode": "khsk1",
+   "subject": "Sanskrit",
+   "title": "Bhaswati",
+   "page": "https://ncert.nic.in/textbook.php?khsk1=0-11",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. Titles are the text after 'प्रथमः पाठः' etc. on each contents line; मङ्गलम् and the परिशिष्ट entries are not chapters. Every title was compared with the rendered contents page (PDF page 39).",
+   "chapters": [
+    {
+     "id": "11-khsk1-01",
+     "n": 1,
+     "title": "कुशलप्रशासनम्",
+     "topics": []
+    },
+    {
+     "id": "11-khsk1-02",
+     "n": 2,
+     "title": "सूक्तिसुधा",
+     "topics": []
+    },
+    {
+     "id": "11-khsk1-03",
+     "n": 3,
+     "title": "ऋतुचर्या",
+     "topics": []
+    },
+    {
+     "id": "11-khsk1-04",
+     "n": 4,
+     "title": "वीरः सर्वदमनः",
+     "topics": []
+    },
+    {
+     "id": "11-khsk1-05",
+     "n": 5,
+     "title": "शुकशावकोदन्तः",
+     "topics": []
+    },
+    {
+     "id": "11-khsk1-06",
+     "n": 6,
+     "title": "भव्यः सत्याग्रहाश्रमः",
+     "topics": []
+    },
+    {
+     "id": "11-khsk1-07",
+     "n": 7,
+     "title": "सङ्गीतानुरागी सुब्बण्णः",
+     "topics": []
+    },
+    {
+     "id": "11-khsk1-08",
+     "n": 8,
+     "title": "वस्त्रविक्रयः",
+     "topics": []
+    },
+    {
+     "id": "11-khsk1-09",
+     "n": 9,
+     "title": "यद्भूतहितं तत्सत्यम्",
+     "topics": []
+    },
+    {
+     "id": "11-khsk1-10",
+     "n": 10,
+     "title": "स मे प्रियः",
+     "topics": []
+    },
+    {
+     "id": "11-khsk1-11",
+     "n": 11,
+     "title": "अथ शिक्षां प्रवक्ष्यामि",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-khsk2",
+   "ncertCode": "khsk2",
+   "subject": "Sanskrit",
+   "title": "Shashwati",
+   "page": "https://ncert.nic.in/textbook.php?khsk2=0-11",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "The prelims PDF is set in the legacy Walkman-Chanakya/Chanakya glyph fonts (no Unicode map), so pdftotext gives Latin mojibake. The contents page(s) were converted to Unicode with a Walkman-Chanakya glyph table (a Kruti-Dev-family glyph table with Walkman-Chanakya differences; Latin-font text such as 'Reprint' and roman page numbers comes out garbled and should be ignored). Every chapter title and topic was then compared character by character with the rendered contents page(s); only titles that matched were kept. Titles are the text after 'प्रथमः पाठः' etc. on each contents line; मङ्गलम् and the परिशिष्ट entries are not chapters. Every title was compared with the rendered contents page (PDF page 39).",
+   "chapters": [
+    {
+     "id": "11-khsk2-01",
+     "n": 1,
+     "title": "वेदामृतम्",
+     "topics": []
+    },
+    {
+     "id": "11-khsk2-02",
+     "n": 2,
+     "title": "परोपकाराय सतां विभूतयः",
+     "topics": []
+    },
+    {
+     "id": "11-khsk2-03",
+     "n": 3,
+     "title": "मानो हि महतां धनम्",
+     "topics": []
+    },
+    {
+     "id": "11-khsk2-04",
+     "n": 4,
+     "title": "सौवर्णशकटिका",
+     "topics": []
+    },
+    {
+     "id": "11-khsk2-05",
+     "n": 5,
+     "title": "आहारविचारः",
+     "topics": []
+    },
+    {
+     "id": "11-khsk2-06",
+     "n": 6,
+     "title": "सन्ततिप्रबोधनम्",
+     "topics": []
+    },
+    {
+     "id": "11-khsk2-07",
+     "n": 7,
+     "title": "विज्ञाननौका",
+     "topics": []
+    },
+    {
+     "id": "11-khsk2-08",
+     "n": 8,
+     "title": "कन्थामाणिक्यम्",
+     "topics": []
+    },
+    {
+     "id": "11-khsk2-09",
+     "n": 9,
+     "title": "ईशः कुत्रास्ति",
+     "topics": []
+    },
+    {
+     "id": "11-khsk2-10",
+     "n": 10,
+     "title": "सत्त्वमाहो रजस्तमः",
+     "topics": []
+    },
+    {
+     "id": "11-khsk2-11",
+     "n": 11,
+     "title": "नवद्रव्याणि",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-klss1",
+   "ncertCode": "klss1",
+   "subject": "Sanskrit",
+   "title": "Sanskrit Sahitya Parichay",
+   "page": "https://ncert.nic.in/textbook.php?klss1=0-12",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-06",
+   "note": "Unicode (Kokila) PDF; the contents text needed three corrections of split words or a misplaced u-matra, each confirmed by the -raw text and the rendered page. Chapters are the 12 'अध्याय' rows; the परिशिष्ट I-V lists are not chapters. Zero-width joiners inside words are kept as extracted. The site lists this book once, under 'Class XI & XII Combined' (textbook.php?klss1=0-12), and unlike Abhivyakti Aur Madhyam its contents does not assign chapters to a class, so it is one book for both years. Every title was compared with the rendered contents page (PDF page 13). The site lists this book once for classes 11 and 12 and the contents does not split it by class, so the list is repeated for both.",
+   "chapters": [
+    {
+     "id": "11-klss1-01",
+     "n": 1,
+     "title": "संस्‍कृत भाषा: उद्भव एवं विकास",
+     "topics": []
+    },
+    {
+     "id": "11-klss1-02",
+     "n": 2,
+     "title": "वैदिक साहित्‍य",
+     "topics": []
+    },
+    {
+     "id": "11-klss1-03",
+     "n": 3,
+     "title": "रामायण, महाभारत एवं पुराण",
+     "topics": []
+    },
+    {
+     "id": "11-klss1-04",
+     "n": 4,
+     "title": "महाकाव्‍य",
+     "topics": []
+    },
+    {
+     "id": "11-klss1-05",
+     "n": 5,
+     "title": "ऐतिहासिक महाकाव्‍य",
+     "topics": []
+    },
+    {
+     "id": "11-klss1-06",
+     "n": 6,
+     "title": "काव्‍य की अन्‍य विधाएँ",
+     "topics": []
+    },
+    {
+     "id": "11-klss1-07",
+     "n": 7,
+     "title": "गद्यकाव्‍य एवं चम्‍पूकाव्‍य",
+     "topics": []
+    },
+    {
+     "id": "11-klss1-08",
+     "n": 8,
+     "title": "कथा साहित्‍य",
+     "topics": []
+    },
+    {
+     "id": "11-klss1-09",
+     "n": 9,
+     "title": "नाट्य–साहित्‍य",
+     "topics": []
+    },
+    {
+     "id": "11-klss1-10",
+     "n": 10,
+     "title": "आधुनिक संस्‍कृत साहित्‍य",
+     "topics": []
+    },
+    {
+     "id": "11-klss1-11",
+     "n": 11,
+     "title": "संस्‍कृत कवयित्रियाँ",
+     "topics": []
+    },
+    {
+     "id": "11-klss1-12",
+     "n": 12,
+     "title": "शास्‍त्रीय साहित्‍य",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-keac1",
+   "ncertCode": "keac1",
+   "subject": "Accountancy",
+   "title": "Financial Accounting Part I",
+   "page": "https://ncert.nic.in/textbook.php?keac1=0-7",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/keac101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-keac1-01",
+     "n": 1,
+     "title": "Introduction to Accounting",
+     "topics": [
+      "Meaning of Accounting",
+      "Accounting as a Source of Information",
+      "Objectives of Accounting",
+      "Role of Accounting",
+      "Basic Terms in Accounting"
+     ]
+    },
+    {
+     "id": "11-keac1-02",
+     "n": 2,
+     "title": "Theory Base of Accounting",
+     "topics": [
+      "Generally Accepted Accounting Principles",
+      "Basic Accounting Concepts",
+      "Systems of Accounting",
+      "Basis of Accounting",
+      "Accounting Standards"
+     ]
+    },
+    {
+     "id": "11-keac1-03",
+     "n": 3,
+     "title": "Recording of Transactions - I",
+     "topics": [
+      "Business Transactions and Source Document",
+      "Accounting Equation",
+      "Using Debit and Credit",
+      "Books of Original Entry",
+      "The Ledger",
+      "Posting from Journal"
+     ]
+    },
+    {
+     "id": "11-keac1-04",
+     "n": 4,
+     "title": "Recording of Transactions - II",
+     "topics": [
+      "Cash Book",
+      "Purchases (Journal) Book",
+      "Purchases Return (Journal) Book",
+      "Sales (Journal) Book",
+      "Sales Return (Journal) Book",
+      "Journal Proper",
+      "Balancing the Accounts"
+     ]
+    },
+    {
+     "id": "11-keac1-05",
+     "n": 5,
+     "title": "Bank Reconciliation Statement",
+     "topics": [
+      "Need for Reconciliation",
+      "Preparation of Bank Reconciliation Statement"
+     ]
+    },
+    {
+     "id": "11-keac1-06",
+     "n": 6,
+     "title": "Trial Balance and Rectification of Errors",
+     "topics": [
+      "Meaning of Trial Balance",
+      "Objectives of Preparing the Trial Balance",
+      "Preparation of Trial Balance",
+      "Significance of Agreement of Trial Balance",
+      "Searching of Errors",
+      "Rectification of Errors"
+     ]
+    },
+    {
+     "id": "11-keac1-07",
+     "n": 7,
+     "title": "Depreciation, Provisions and Reserves",
+     "topics": [
+      "Depreciation",
+      "Depreciation and other Similar Terms",
+      "Causes of Depreciation",
+      "Need for Depreciation",
+      "Factors Affecting the Amount of Depreciation",
+      "Methods of Calculating Depreciation Amount",
+      "Straight Line Method and Written Down Method: A Comparative Analysis",
+      "Methods of Recording Depreciation",
+      "Disposal of Asset",
+      "Effect of any Addition or Extension to the Existing Asset",
+      "Provisions",
+      "Reserves",
+      "Secret Reserve"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-keac2",
+   "ncertCode": "keac2",
+   "subject": "Accountancy",
+   "title": "Financial Accounting Part II",
+   "page": "https://ncert.nic.in/textbook.php?keac2=0-2",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/keac201.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-keac2-01",
+     "n": 1,
+     "title": "Financial Statements - I",
+     "topics": [
+      "Distinction between Capital and Revenue",
+      "Financial Statements",
+      "Trading and Profit and Loss Account",
+      "Operating Profit (EBIT)",
+      "Balance Sheet",
+      "Opening Entry"
+     ]
+    },
+    {
+     "id": "11-keac2-02",
+     "n": 2,
+     "title": "Financial Statements - II",
+     "topics": [
+      "Need for Adjustments",
+      "Closing Stock",
+      "Outstanding Expenses",
+      "Prepaid Expenses",
+      "Accrued Income",
+      "Income Received in Advance",
+      "Depreciation",
+      "Bad Debts",
+      "Provision for Bad and Doubtful Debts",
+      "Provision for Discount on Debtors",
+      "Manager’s Commission",
+      "Interest on Capital"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-kebt1",
+   "ncertCode": "kebt1",
+   "subject": "Biotechnology",
+   "title": "Biotechnology",
+   "page": "https://ncert.nic.in/textbook.php?kebt1=0-12",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "11-kebt1-01",
+     "n": 1,
+     "title": "Introduction",
+     "topics": [
+      "Historical Perspectives",
+      "Applications of Modern Biotechnology",
+      "Biotechnology in India: Academic Prospects and Industrial Scenario"
+     ]
+    },
+    {
+     "id": "11-kebt1-02",
+     "n": 2,
+     "title": "Cellular Organelles",
+     "topics": [
+      "Plasma Membrane",
+      "Cell Wall",
+      "Endomembrane System",
+      "Mitochondria",
+      "Plastids",
+      "Ribosomes",
+      "Microbodies",
+      "Cytoskeleton",
+      "Cilia and Flagella",
+      "Centrosome and Centrioles",
+      "Nucleus",
+      "Chromosome"
+     ]
+    },
+    {
+     "id": "11-kebt1-03",
+     "n": 3,
+     "title": "Biomolecules",
+     "topics": [
+      "Carbohydrates",
+      "Fatty Acids and Lipids",
+      "Amino Acids",
+      "Protein Structure",
+      "Nucleic Acids"
+     ]
+    },
+    {
+     "id": "11-kebt1-04",
+     "n": 4,
+     "title": "Enzymes and Bioenergetics",
+     "topics": [
+      "Enzymes: Classification and Mode of Action",
+      "Brief Introduction to Bioenergetics"
+     ]
+    },
+    {
+     "id": "11-kebt1-05",
+     "n": 5,
+     "title": "Cellular Processes",
+     "topics": [
+      "Cell Signaling",
+      "Metabolic Pathways",
+      "Cell Cycle",
+      "Programmed Cell Death (Apoptosis)",
+      "Cell Differentiation",
+      "Cell Migration"
+     ]
+    },
+    {
+     "id": "11-kebt1-06",
+     "n": 6,
+     "title": "Basic Principles of Inheritance",
+     "topics": [
+      "Introduction to Inheritance",
+      "Linkage and Crossing Over",
+      "Recombination",
+      "Sex-linked Inheritance",
+      "Extrachromosomal Inheritance",
+      "Polyploidy",
+      "Reverse Genetics"
+     ]
+    },
+    {
+     "id": "11-kebt1-07",
+     "n": 7,
+     "title": "Basic Processes",
+     "topics": [
+      "DNA as the Genetic Material",
+      "Prokaryotic and Eukaryotic Gene Organisation",
+      "DNA Replication",
+      "Gene Expression",
+      "Genetic Code",
+      "Translation",
+      "Gene Mutation",
+      "DNA Repair",
+      "Regulation of Gene Expression"
+     ]
+    },
+    {
+     "id": "11-kebt1-08",
+     "n": 8,
+     "title": "Genetic Disorder",
+     "topics": [
+      "Chromosomal Abnormalities and Syndromes",
+      "Monogenic Disorders and Pedigree Mapping",
+      "Polygenic Disorders"
+     ]
+    },
+    {
+     "id": "11-kebt1-09",
+     "n": 9,
+     "title": "Introduction to Bioinformatics",
+     "topics": [
+      "The Utility of Basic Mathematical and",
+      "Introduction",
+      "Biological Databases",
+      "Genome Informatics",
+      "Role of Artificial Intelligence (AI) in Future"
+     ]
+    },
+    {
+     "id": "11-kebt1-10",
+     "n": 10,
+     "title": "Protein Informatics and Cheminformatics",
+     "topics": [
+      "Protein Informatics",
+      "Cheminformatics"
+     ]
+    },
+    {
+     "id": "11-kebt1-11",
+     "n": 11,
+     "title": "Programming and Systems Biology",
+     "topics": [
+      "Programming in Biology",
+      "Systems Biology"
+     ]
+    },
+    {
+     "id": "11-kebt1-12",
+     "n": 12,
+     "title": "Tools and Techniques",
+     "topics": [
+      "Microscopy",
+      "Centrifugation",
+      "Electrophoresis",
+      "Enzyme-linked Immunosorbent Assay (ELISA)",
+      "Chromatography",
+      "Spectroscopy",
+      "Mass Spectrometry",
+      "Fluorescence in Situ Hybridisation (FISH)",
+      "DNA Sequencing",
+      "DNA Microarray",
+      "Flow Cytometry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-kebs1",
+   "ncertCode": "kebs1",
+   "subject": "Business Studies",
+   "title": "Business Studies",
+   "page": "https://ncert.nic.in/textbook.php?kebs1=0-11",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "11-kebs1-01",
+     "n": 1,
+     "title": "Business, Trade and Commerce",
+     "topics": [
+      "Concept of Business",
+      "Classification of Business Activities",
+      "Objectives of Business",
+      "Classification of Objectives of Business",
+      "Business Risk",
+      "Starting a Business: Basic Factors"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebs101.pdf"
+     }
+    },
+    {
+     "id": "11-kebs1-02",
+     "n": 2,
+     "title": "Forms of Business Organisation",
+     "topics": [
+      "Sole Proprietorship",
+      "Joint Hindu Family Business",
+      "Partnership",
+      "Cooperative Society",
+      "Joint Stock Company",
+      "Choice of Form of Business"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebs102.pdf"
+     }
+    },
+    {
+     "id": "11-kebs1-03",
+     "n": 3,
+     "title": "Private, Public and Global Enterprises",
+     "topics": [
+      "Private Sector and Public Sector",
+      "Forms of Organising Public Sector Enterprises",
+      "Changing Role of Public Sector",
+      "Global Enterprises",
+      "Joint Ventures",
+      "Public Private Partnership (PPP)"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebs103.pdf"
+     }
+    },
+    {
+     "id": "11-kebs1-04",
+     "n": 4,
+     "title": "Business Services",
+     "topics": [
+      "Nature of Services",
+      "Types of Services",
+      "Banking",
+      "Insurance",
+      "Communication Services",
+      "Transportation"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebs104.pdf"
+     }
+    },
+    {
+     "id": "11-kebs1-05",
+     "n": 5,
+     "title": "Emerging Modes of Business",
+     "topics": [
+      "e-Business",
+      "Benefits of e-Business",
+      "Limitations of e-Business",
+      "Online Transactions",
+      "Security and Safety of e-Transactions: e-Business Risks",
+      "Resources Required for Successful e-business Implementation"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebs105.pdf"
+     }
+    },
+    {
+     "id": "11-kebs1-06",
+     "n": 6,
+     "title": "Social Responsibilities of Business and Business Ethics",
+     "topics": [
+      "Concept of Social Responsibility",
+      "Need for Social Responsibility",
+      "Kinds of Social Responsibility",
+      "Social Responsibility Towards Different Interest Groups",
+      "Business and Environmental Protection",
+      "Business Ethics"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebs106.pdf"
+     }
+    },
+    {
+     "id": "11-kebs1-07",
+     "n": 7,
+     "title": "Formation of a Company",
+     "topics": [
+      "Promotion of a Company",
+      "Incorporation",
+      "Capital Subscription"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebs107.pdf"
+     }
+    },
+    {
+     "id": "11-kebs1-08",
+     "n": 8,
+     "title": "Sources of Business Finance",
+     "topics": [
+      "Meaning, Nature and Significance of Business Finance",
+      "Classification of Sources of Funds",
+      "Sources of Finance",
+      "International Financing",
+      "Factors Affecting the Choice of the Source of Funds"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebs108.pdf"
+     }
+    },
+    {
+     "id": "11-kebs1-09",
+     "n": 9,
+     "title": "MSME and Business Entrepreneurship",
+     "topics": [
+      "Micro, Small and Medium Enterprises",
+      "Role of MSME",
+      "Problems Associated With MSME",
+      "MSME and Entrepreneurship Development",
+      "Intellectual Property Rights (IPR)"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebs109.pdf"
+     }
+    },
+    {
+     "id": "11-kebs1-10",
+     "n": 10,
+     "title": "Internal Trade",
+     "topics": [
+      "Wholesale Trade",
+      "Retail Trade",
+      "Types of Retailing Trade",
+      "Role of Commerce and Industry Associations is in Promotion of Internal Trade"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebs110.pdf"
+     }
+    },
+    {
+     "id": "11-kebs1-11",
+     "n": 11,
+     "title": "International Business",
+     "topics": [
+      "Meaning of International Business",
+      "Reason for International Business",
+      "International Business vs. Domestic Business",
+      "Scope of International Business",
+      "Benefits of International Business",
+      "Modes of Entry into International Business",
+      "Exporting and Importing",
+      "Contract Manufacturing",
+      "Licensing and Franchising",
+      "Joint Ventures",
+      "Wholly Owned Subsidiaries",
+      "Export-Import Procedures and Documentation",
+      "Export Procedure",
+      "Import Procedure"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kebs111.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "11-kecs1",
+   "ncertCode": "kecs1",
+   "subject": "Computer Science",
+   "title": "Computer Science",
+   "page": "https://ncert.nic.in/textbook.php?kecs1=0-11",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/kecs101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-kecs1-01",
+     "n": 1,
+     "title": "Computer System",
+     "topics": [
+      "Introduction to Computer System",
+      "Evolution of Computer",
+      "Computer Memory",
+      "Data Transfer between Memory and CPU",
+      "Microprocessors",
+      "Data and Information",
+      "Software",
+      "Operating System"
+     ]
+    },
+    {
+     "id": "11-kecs1-02",
+     "n": 2,
+     "title": "Encoding Schemes and Number System",
+     "topics": [
+      "Number System",
+      "Conversion between Number Systems"
+     ]
+    },
+    {
+     "id": "11-kecs1-03",
+     "n": 3,
+     "title": "Emerging Trends",
+     "topics": [
+      "Artificial Intelligence (AI)",
+      "Big data",
+      "Internet of Things (IoT)",
+      "Cloud Computing",
+      "Grid Computing",
+      "Blockchains"
+     ]
+    },
+    {
+     "id": "11-kecs1-04",
+     "n": 4,
+     "title": "Introduction to Problem Solving",
+     "topics": [
+      "Steps for Problem Solving",
+      "Algorithm",
+      "Representation of Algorithms",
+      "Flow of Control",
+      "Verifying Algorithms",
+      "Comparison of Algorithm",
+      "Coding",
+      "Decomposition"
+     ]
+    },
+    {
+     "id": "11-kecs1-05",
+     "n": 5,
+     "title": "Getting Started with Python",
+     "topics": [
+      "Introduction to Python",
+      "Python Keywords",
+      "Identifiers",
+      "Variables",
+      "Comments",
+      "Everything is an Object",
+      "Data Types",
+      "Operators",
+      "Expressions",
+      "Statement",
+      "Input and Output",
+      "Type Conversion",
+      "Debugging"
+     ]
+    },
+    {
+     "id": "11-kecs1-06",
+     "n": 6,
+     "title": "Flow of Control",
+     "topics": [
+      "Selection",
+      "Indentation",
+      "Repetition",
+      "Break and Continue Statement",
+      "Nested Loops"
+     ]
+    },
+    {
+     "id": "11-kecs1-07",
+     "n": 7,
+     "title": "Functions",
+     "topics": [
+      "User Defined Functions",
+      "Scope of a Variable",
+      "Python Standard Library"
+     ]
+    },
+    {
+     "id": "11-kecs1-08",
+     "n": 8,
+     "title": "Strings",
+     "topics": [
+      "String Operations",
+      "Traversing a String",
+      "String Methods and Built-in Functions",
+      "Handling Strings"
+     ]
+    },
+    {
+     "id": "11-kecs1-09",
+     "n": 9,
+     "title": "Lists",
+     "topics": [
+      "Introduction to List",
+      "List Operations",
+      "Traversing a List",
+      "List Methods and Built-in Functions",
+      "Nested Lists",
+      "Copying Lists",
+      "List as Argument to a Function",
+      "List Manipulation"
+     ]
+    },
+    {
+     "id": "11-kecs1-10",
+     "n": 10,
+     "title": "Tuples and Dictionaries",
+     "topics": [
+      "Introduction to Tuples",
+      "Tuple Operations",
+      "Tuple Methods and Built-in Functions",
+      "Tuple Assignment",
+      "Nested Tuples",
+      "Tuple Handling",
+      "Introduction to Dictionaries",
+      "Dictionaries are Mutable",
+      "Dictionary Operations",
+      "Traversing a Dictionary",
+      "Dictionary methods and Built-in functions",
+      "Manipulating Dictionaries"
+     ]
+    },
+    {
+     "id": "11-kecs1-11",
+     "n": 11,
+     "title": "Societal Impact",
+     "topics": [
+      "Digital Footprints",
+      "Digital Society and Netizen",
+      "Data Protection",
+      "Cyber Crime",
+      "Indian Information Technology Act (IT Act)",
+      "Impact on Health"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-khsr1",
+   "ncertCode": "khsr1",
+   "subject": "Creative Writing and Translation",
+   "title": "Srijan",
+   "page": "https://ncert.nic.in/textbook.php?khsr1=0-4",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "11-khsr1-01",
+     "n": 1,
+     "title": "Creativity and Writing",
+     "topics": [
+      "What is Creativity?",
+      "Creative Expression in Writing"
+     ]
+    },
+    {
+     "id": "11-khsr1-02",
+     "n": 2,
+     "title": "Literary Writing",
+     "topics": []
+    },
+    {
+     "id": "11-khsr1-03",
+     "n": 3,
+     "title": "Media",
+     "topics": [
+      "Media Writing — an Introduction",
+      "Media Writing"
+     ]
+    },
+    {
+     "id": "11-khsr1-04",
+     "n": 4,
+     "title": "Translation",
+     "topics": [
+      "Introducing Translation",
+      "Types of Translation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-kefa1",
+   "ncertCode": "kefa1",
+   "subject": "Fine Art",
+   "title": "An Introduction to Indian Art Part-I",
+   "page": "https://ncert.nic.in/textbook.php?kefa1=0-8",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Two titles wrap onto a second line after the page number in the -layout text; the txt appends the unmodified default-mode pdftotext output of the Contents page (page 11), where those titles read continuously.",
+   "chapters": [
+    {
+     "id": "11-kefa1-01",
+     "n": 1,
+     "title": "Prehistoric Rock Paintings",
+     "topics": []
+    },
+    {
+     "id": "11-kefa1-02",
+     "n": 2,
+     "title": "Arts of the Indus Valley",
+     "topics": []
+    },
+    {
+     "id": "11-kefa1-03",
+     "n": 3,
+     "title": "Arts of the Mauryan Period",
+     "topics": []
+    },
+    {
+     "id": "11-kefa1-04",
+     "n": 4,
+     "title": "Post-Mauryan Trends in Indian Art and Architecture",
+     "topics": []
+    },
+    {
+     "id": "11-kefa1-05",
+     "n": 5,
+     "title": "Later Mural Traditions",
+     "topics": []
+    },
+    {
+     "id": "11-kefa1-06",
+     "n": 6,
+     "title": "Temple Architecture and Sculpture",
+     "topics": []
+    },
+    {
+     "id": "11-kefa1-07",
+     "n": 7,
+     "title": "Indian Bronze Sculpture",
+     "topics": []
+    },
+    {
+     "id": "11-kefa1-08",
+     "n": 8,
+     "title": "Some Aspects of Indo-Islamic Architecture",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-kehp1",
+   "ncertCode": "kehp1",
+   "subject": "Health and Physical Education",
+   "title": "Health and Physical Education",
+   "page": "https://ncert.nic.in/textbook.php?kehp1=0-11",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "11-kehp1-01",
+     "n": 1,
+     "title": "Physical Education",
+     "topics": []
+    },
+    {
+     "id": "11-kehp1-02",
+     "n": 2,
+     "title": "Understanding Health",
+     "topics": []
+    },
+    {
+     "id": "11-kehp1-03",
+     "n": 3,
+     "title": "Physical and Physiological Aspects of Physical Education and Sports",
+     "topics": []
+    },
+    {
+     "id": "11-kehp1-04",
+     "n": 4,
+     "title": "Individual Games",
+     "topics": []
+    },
+    {
+     "id": "11-kehp1-05",
+     "n": 5,
+     "title": "Team Games",
+     "topics": []
+    },
+    {
+     "id": "11-kehp1-06",
+     "n": 6,
+     "title": "Yoga and its Relevance in the Modern Times",
+     "topics": []
+    },
+    {
+     "id": "11-kehp1-07",
+     "n": 7,
+     "title": "Safety and Security",
+     "topics": []
+    },
+    {
+     "id": "11-kehp1-08",
+     "n": 8,
+     "title": "Health Related Physical Fitness",
+     "topics": []
+    },
+    {
+     "id": "11-kehp1-09",
+     "n": 9,
+     "title": "Measurement and Evaluation",
+     "topics": []
+    },
+    {
+     "id": "11-kehp1-10",
+     "n": 10,
+     "title": "Tournaments and Competitions",
+     "topics": []
+    },
+    {
+     "id": "11-kehp1-11",
+     "n": 11,
+     "title": "Adventure Sports",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-kehe1",
+   "ncertCode": "kehe1",
+   "subject": "Home Science",
+   "title": "Human Ecology and Family Sciences Part I",
+   "page": "https://ncert.nic.in/textbook.php?kehe1=0-7",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "11-kehe1-01",
+     "n": 1,
+     "title": "Introduction: Evolution of the Discipline and its Relevance to Quality of Life",
+     "topics": []
+    },
+    {
+     "id": "11-kehe1-02",
+     "n": 2,
+     "title": "Understanding the Self",
+     "topics": [
+      "What makes me ‘I’",
+      "Development and Characteristics of the Self",
+      "Influences on Identity"
+     ]
+    },
+    {
+     "id": "11-kehe1-03",
+     "n": 3,
+     "title": "Food, Nutrition, Health and Fitness",
+     "topics": []
+    },
+    {
+     "id": "11-kehe1-04",
+     "n": 4,
+     "title": "Management of Resources",
+     "topics": []
+    },
+    {
+     "id": "11-kehe1-05",
+     "n": 5,
+     "title": "Fabrics Around Us",
+     "topics": []
+    },
+    {
+     "id": "11-kehe1-06",
+     "n": 6,
+     "title": "Media and Communication Technology",
+     "topics": []
+    },
+    {
+     "id": "11-kehe1-07",
+     "n": 7,
+     "title": "Concerns and Needs in Diverse Contexts",
+     "topics": [
+      "Nutrition, Health and Hygiene",
+      "Resource Availability and Management",
+      "Textile Traditions in India"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-kehe2",
+   "ncertCode": "kehe2",
+   "subject": "Home Science",
+   "title": "Human Ecology and Family Sciences Part II",
+   "page": "https://ncert.nic.in/textbook.php?kehe2=0-4",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "11-kehe2-01",
+     "n": 1,
+     "title": "Survival, Growth and Development",
+     "topics": []
+    },
+    {
+     "id": "11-kehe2-02",
+     "n": 2,
+     "title": "Nutrition, Health and Well-Being",
+     "topics": []
+    },
+    {
+     "id": "11-kehe2-03",
+     "n": 3,
+     "title": "Our Apparel",
+     "topics": []
+    },
+    {
+     "id": "11-kehe2-04",
+     "n": 4,
+     "title": "Financial Management and Planning",
+     "topics": []
+    },
+    {
+     "id": "11-kehe2-05",
+     "n": 5,
+     "title": "Care and Maintenance of Fabrics",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-keip1",
+   "ncertCode": "keip1",
+   "subject": "Informatics Practices",
+   "title": "Informatics Practices",
+   "page": "https://ncert.nic.in/textbook.php?keip1=0-8",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook/pdf/keip101.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-keip1-01",
+     "n": 1,
+     "title": "Computer System",
+     "topics": [
+      "Introduction to Computer System",
+      "Evolution of Computer",
+      "Computer Memory",
+      "Software"
+     ]
+    },
+    {
+     "id": "11-keip1-02",
+     "n": 2,
+     "title": "Emerging Trends",
+     "topics": [
+      "Introduction to Emerging Trends",
+      "Artificial Intelligence (AI)",
+      "Big Data",
+      "Internet of Things (IoT)",
+      "Cloud Computing",
+      "Grid Computing",
+      "Blockchains"
+     ]
+    },
+    {
+     "id": "11-keip1-03",
+     "n": 3,
+     "title": "Brief Overview of Python",
+     "topics": [
+      "Introduction to Python",
+      "Python Keywords",
+      "Identifiers",
+      "Variables",
+      "Data Types",
+      "Operators",
+      "Expressions",
+      "Input and Output",
+      "Debugging",
+      "Functions",
+      "if..else Statements",
+      "For Loop",
+      "Nested Loops"
+     ]
+    },
+    {
+     "id": "11-keip1-04",
+     "n": 4,
+     "title": "Working with Lists and Dictionaries",
+     "topics": [
+      "Introduction to List",
+      "List Operations",
+      "Traversing a List",
+      "List Methods and Built-in Functions",
+      "List Manipulation",
+      "Introduction to Dictionaries",
+      "Traversing a Dictionary",
+      "Dictionary Methods and Built-in Functions",
+      "Manipulating Dictionaries"
+     ]
+    },
+    {
+     "id": "11-keip1-05",
+     "n": 5,
+     "title": "Understanding Data",
+     "topics": [
+      "Introduction to Data",
+      "Data Collection",
+      "Data Storage",
+      "Data Processing",
+      "Statistical Techniques for Data Processing"
+     ]
+    },
+    {
+     "id": "11-keip1-06",
+     "n": 6,
+     "title": "Introduction to NumPy",
+     "topics": [
+      "Array",
+      "NumPy Array",
+      "Indexing and Slicing",
+      "Operations on Arrays",
+      "Concatenating Arrays",
+      "Reshaping Arrays",
+      "Splitting Arrays",
+      "Statistical Operations on Arrays",
+      "Loading Arrays from Files",
+      "Saving NumPy Arrays in Files on Disk"
+     ]
+    },
+    {
+     "id": "11-keip1-07",
+     "n": 7,
+     "title": "Database Concepts",
+     "topics": [
+      "File System",
+      "Database Management System",
+      "Relational Data Model",
+      "Keys in a Relational Database"
+     ]
+    },
+    {
+     "id": "11-keip1-08",
+     "n": 8,
+     "title": "Introduction to Structured Query Language (SQL)",
+     "topics": [
+      "Structured Query Language (SQL)",
+      "Data Types and Constraints in MySQL",
+      "SQL for Data Definition",
+      "SQL for Data Manipulation",
+      "SQL for Data Query",
+      "Data Updation and Deletion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-keks1",
+   "ncertCode": "keks1",
+   "subject": "Knowledge Traditions and Practices of India",
+   "title": "Knowledge Traditions and Practices of India",
+   "page": "https://ncert.nic.in/textbook.php?keks1=0-9",
+   "checked": "2026-12-26",
+   "note": "Read from the contents page of NCERT's own book.",
+   "chapters": [
+    {
+     "id": "11-keks1-01",
+     "n": 1,
+     "title": "Language and Literature of India",
+     "topics": []
+    },
+    {
+     "id": "11-keks1-02",
+     "n": 2,
+     "title": "Indian Philosophical Systems",
+     "topics": []
+    },
+    {
+     "id": "11-keks1-03",
+     "n": 3,
+     "title": "Performing Art Traditions in India",
+     "topics": []
+    },
+    {
+     "id": "11-keks1-04",
+     "n": 4,
+     "title": "Indian Art and Architecture",
+     "topics": []
+    },
+    {
+     "id": "11-keks1-05",
+     "n": 5,
+     "title": "Astronomy in India",
+     "topics": []
+    },
+    {
+     "id": "11-keks1-06",
+     "n": 6,
+     "title": "Mathematics in India",
+     "topics": []
+    },
+    {
+     "id": "11-keks1-07",
+     "n": 7,
+     "title": "Introducing Ayurveda: the Science of Health and Disease",
+     "topics": []
+    },
+    {
+     "id": "11-keks1-08",
+     "n": 8,
+     "title": "Chemistry and Metallurgy in India",
+     "topics": []
+    },
+    {
+     "id": "11-keks1-09",
+     "n": 9,
+     "title": "Yoga",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "11-kepy1",
+   "ncertCode": "kepy1",
+   "subject": "Psychology",
+   "title": "Introduction to Psychology",
+   "page": "https://ncert.nic.in/textbook.php?kepy1=0-8",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Psychology_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-kepy1-01",
+     "n": 1,
+     "title": "What is Psychology?",
+     "topics": [
+      "Nature of Psychology",
+      "Understanding Mind and Behaviour",
+      "Popular Notions about the Discipline of Psychology",
+      "Evolution of Psychology",
+      "Development of Psychology in India",
+      "Branches of Psychology",
+      "Psychology and Other Disciplines",
+      "Psychology in Everyday Life"
+     ]
+    },
+    {
+     "id": "11-kepy1-02",
+     "n": 2,
+     "title": "Methods of Enquiry in Psychology",
+     "topics": [
+      "Goals of Psychological Enquiry",
+      "Nature of Psychological Data",
+      "Some Important Methods in Psychology",
+      "Analysis of Data",
+      "Limitations of Psychological Enquiry",
+      "Ethical Issues"
+     ]
+    },
+    {
+     "id": "11-kepy1-03",
+     "n": 3,
+     "title": "Human Development",
+     "topics": [
+      "Meaning of Development",
+      "Factors Influencing Development",
+      "Context of Development",
+      "Overview of Developmental Stages"
+     ]
+    },
+    {
+     "id": "11-kepy1-04",
+     "n": 4,
+     "title": "Sensory, Attentional and Perceptual Processes",
+     "topics": [
+      "Knowing the world",
+      "Nature and varieties of Stimulus",
+      "Sense Modalities",
+      "Attentional Processes",
+      "Perceptual Processes",
+      "The Perceiver",
+      "Principles of Perceptual Organisation",
+      "Perception of Space, Depth and Distance",
+      "Perceptual Constancies",
+      "Illusions",
+      "Socio-Cultural Influences on Perception"
+     ]
+    },
+    {
+     "id": "11-kepy1-05",
+     "n": 5,
+     "title": "Learning",
+     "topics": [
+      "Nature of Learning",
+      "Paradigms of Learning",
+      "Classical Conditioning",
+      "Operant/Instrumental Conditioning",
+      "Observational Learning",
+      "Cognitive Learning",
+      "Verbal Learning",
+      "Skill Learning",
+      "Factors Facilitating Learning",
+      "Learning Disabilities"
+     ]
+    },
+    {
+     "id": "11-kepy1-06",
+     "n": 6,
+     "title": "Human Memory",
+     "topics": [
+      "Nature of memory",
+      "Information Processing Approach : The Stage Model",
+      "Memory Systems : Sensory, Short-term and Long-term Memories",
+      "Levels of Processing",
+      "Types of Long-term Memory",
+      "Nature and Causes of Forgetting",
+      "Enhancing Memory"
+     ]
+    },
+    {
+     "id": "11-kepy1-07",
+     "n": 7,
+     "title": "Thinking",
+     "topics": [
+      "Nature of Thinking",
+      "The Processes of Thinking",
+      "Problem Solving",
+      "Reasoning",
+      "Decision-making",
+      "Nature and Process of Creative Thinking",
+      "Thought and Language",
+      "Development of Language and Language Use"
+     ]
+    },
+    {
+     "id": "11-kepy1-08",
+     "n": 8,
+     "title": "Motivation and Emotion",
+     "topics": [
+      "Nature of Motivation",
+      "Types of Motives",
+      "Maslow’s Hierarchy of Needs",
+      "Nature of Emotions",
+      "Expression of Emotions",
+      "Managing Negative Emotions",
+      "Enhancing Positive Emotions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-kesy1",
+   "ncertCode": "kesy1",
+   "subject": "Sociology",
+   "title": "Introducing Sociology",
+   "page": "https://ncert.nic.in/textbook.php?kesy1=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles printed in capitals are shown in title case.",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Sociology_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-kesy1-01",
+     "n": 1,
+     "title": "Sociology and Society",
+     "topics": [
+      "Introducing Society: Individuals and collectivities",
+      "Pluralities and Inequalities among societies",
+      "Introducing Sociology: Emergence",
+      "Nature and Scope",
+      "Relationship with other Social Science disciplines"
+     ]
+    },
+    {
+     "id": "11-kesy1-02",
+     "n": 2,
+     "title": "Terms, Concepts and Their Use in Sociology",
+     "topics": [
+      "Social Groups and Society",
+      "Social Stratification",
+      "Status and Role",
+      "Society & Social Control"
+     ]
+    },
+    {
+     "id": "11-kesy1-03",
+     "n": 3,
+     "title": "Understanding Social Institutions",
+     "topics": [
+      "Family, Marriage and Kinship",
+      "Work & Economic Life",
+      "Political Institutions",
+      "Religion as a Social Institution",
+      "Education as a Social Institution"
+     ]
+    },
+    {
+     "id": "11-kesy1-04",
+     "n": 4,
+     "title": "Culture and Socialisation",
+     "topics": [
+      "Defining Culture",
+      "Dimensions of Culture",
+      "Socialization",
+      "Agencies of Socialisation &Sociology"
+     ]
+    },
+    {
+     "id": "11-kesy1-05",
+     "n": 5,
+     "title": "Doing Sociology: Research Methods",
+     "topics": [
+      "Some Methodological Issues",
+      "Objectivity and Subjectivity in Sociology",
+      "Multiple Methods and Choice of Methods",
+      "Participant Observation",
+      "Field Work in Social Anthropology",
+      "Field Work in Sociology",
+      "Some Limitations of Participant Observation",
+      "Surveys",
+      "Interview"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kesy105.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "11-kesy2",
+   "ncertCode": "kesy2",
+   "subject": "Sociology",
+   "title": "Understanding Society",
+   "page": "https://ncert.nic.in/textbook.php?kesy2=0-5",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles printed in capitals are shown in title case.",
+   "topicsFrom": {
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Sociology_SecP2_2026-27.pdf"
+   },
+   "chapters": [
+    {
+     "id": "11-kesy2-01",
+     "n": 1,
+     "title": "Social Structure, Stratification and Social Processes in Society",
+     "topics": []
+    },
+    {
+     "id": "11-kesy2-02",
+     "n": 2,
+     "title": "Social Change and Social Order in Rural and Urban Society",
+     "topics": [
+      "Social Change: Types, Causes and Consequences",
+      "Social Order: Domination, Authority and Law; Contestation, Crime and Violence",
+      "Concepts: Village, Town and City",
+      "Social Order and Social Change in Rural and Urban Areas"
+     ]
+    },
+    {
+     "id": "11-kesy2-03",
+     "n": 3,
+     "title": "Environment and Society",
+     "topics": [
+      "Major Environmental Problems and Risks",
+      "Resource Depletion",
+      "Pollution",
+      "Global Warming",
+      "Genetically Modified Organisms",
+      "Natural and Man-made Environmental Disasters",
+      "Why Environmental Problems Are Also Social Problems",
+      "Sustainable Development"
+     ],
+     "topicsFrom": {
+      "url": "https://ncert.nic.in/textbook/pdf/kesy203.pdf"
+     }
+    },
+    {
+     "id": "11-kesy2-04",
+     "n": 4,
+     "title": "Introducing Western Sociologists",
+     "topics": [
+      "The Context of Sociology",
+      "Karl Marx on Class Conflict",
+      "Emile Durkheim: Division of Labour in society",
+      "Max Weber: Interpretive Sociology, Ideal Type & Bureaucracy"
+     ]
+    },
+    {
+     "id": "11-kesy2-05",
+     "n": 5,
+     "title": "Indian Sociologists",
+     "topics": [
+      "G.S. Ghurye on Caste and Race",
+      "D.P. Mukherjee on Tradition and Change",
+      "A.R. Desai on the State",
+      "M.N. Srinivas on the Village"
+     ]
+    }
+   ]
+  }
+ ]
+}

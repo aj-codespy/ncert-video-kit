@@ -1,0 +1,516 @@
+{
+ "class": 4,
+ "books": [
+  {
+   "id": "4-demm1",
+   "ncertCode": "demm1",
+   "subject": "Mathematics",
+   "title": "Maths Mela",
+   "page": "https://ncert.nic.in/textbook.php?demm1=0-14",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "4-demm1-01",
+     "n": 1,
+     "title": "Shapes Around Us",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-02",
+     "n": 2,
+     "title": "Hide and Seek",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-03",
+     "n": 3,
+     "title": "Pattern Around Us",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-04",
+     "n": 4,
+     "title": "Thousands Around Us",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-05",
+     "n": 5,
+     "title": "Sharing and Measuring",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-06",
+     "n": 6,
+     "title": "Measuring Length",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-07",
+     "n": 7,
+     "title": "The Cleanest Village",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-08",
+     "n": 8,
+     "title": "Weigh it, Pour it",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-09",
+     "n": 9,
+     "title": "Equal Groups",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-10",
+     "n": 10,
+     "title": "Elephants,Tigers, and Leopards",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-11",
+     "n": 11,
+     "title": "Fun with Symmetry",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-12",
+     "n": 12,
+     "title": "Ticking Clocks and Turning Calendar",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-13",
+     "n": 13,
+     "title": "The Transport Museum",
+     "topics": []
+    },
+    {
+     "id": "4-demm1-14",
+     "n": 14,
+     "title": "Data Handling",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "4-deev1",
+   "ncertCode": "deev1",
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World",
+   "page": "https://ncert.nic.in/textbook.php?deev1=0-10",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "4-deev1-01",
+     "n": 1,
+     "title": "Living Together",
+     "topics": []
+    },
+    {
+     "id": "4-deev1-02",
+     "n": 2,
+     "title": "Exploring Our Neighbourhood",
+     "topics": []
+    },
+    {
+     "id": "4-deev1-03",
+     "n": 3,
+     "title": "Nature Trail",
+     "topics": []
+    },
+    {
+     "id": "4-deev1-04",
+     "n": 4,
+     "title": "Growing up with Nature",
+     "topics": []
+    },
+    {
+     "id": "4-deev1-05",
+     "n": 5,
+     "title": "Food for Health",
+     "topics": []
+    },
+    {
+     "id": "4-deev1-06",
+     "n": 6,
+     "title": "Happy and Healthy Living",
+     "topics": []
+    },
+    {
+     "id": "4-deev1-07",
+     "n": 7,
+     "title": "How Things Work",
+     "topics": []
+    },
+    {
+     "id": "4-deev1-08",
+     "n": 8,
+     "title": "How Things are Made",
+     "topics": []
+    },
+    {
+     "id": "4-deev1-09",
+     "n": 9,
+     "title": "Different Lands, Different Lives",
+     "topics": []
+    },
+    {
+     "id": "4-deev1-10",
+     "n": 10,
+     "title": "Our Sky",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "4-desa1",
+   "ncertCode": "desa1",
+   "subject": "English",
+   "title": "Santoor",
+   "page": "https://ncert.nic.in/textbook.php?desa1=0-12",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "4-desa1-01",
+     "n": 1,
+     "title": "Together We Can",
+     "topics": []
+    },
+    {
+     "id": "4-desa1-02",
+     "n": 2,
+     "title": "The Tinkling Bells",
+     "topics": []
+    },
+    {
+     "id": "4-desa1-03",
+     "n": 3,
+     "title": "Be Smart, Be Safe",
+     "topics": []
+    },
+    {
+     "id": "4-desa1-04",
+     "n": 4,
+     "title": "One Thing at a Time",
+     "topics": []
+    },
+    {
+     "id": "4-desa1-05",
+     "n": 5,
+     "title": "The Old Stag",
+     "topics": []
+    },
+    {
+     "id": "4-desa1-06",
+     "n": 6,
+     "title": "Braille",
+     "topics": []
+    },
+    {
+     "id": "4-desa1-07",
+     "n": 7,
+     "title": "Fit Body, Fit Mind, Fit Nation",
+     "topics": []
+    },
+    {
+     "id": "4-desa1-08",
+     "n": 8,
+     "title": "The Lagori Champions",
+     "topics": []
+    },
+    {
+     "id": "4-desa1-09",
+     "n": 9,
+     "title": "Hekko",
+     "topics": []
+    },
+    {
+     "id": "4-desa1-10",
+     "n": 10,
+     "title": "The Swing",
+     "topics": []
+    },
+    {
+     "id": "4-desa1-11",
+     "n": 11,
+     "title": "A Journey to the Magical Mountains",
+     "topics": []
+    },
+    {
+     "id": "4-desa1-12",
+     "n": 12,
+     "title": "Maheshwar",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "4-dhve1",
+   "ncertCode": "dhve1",
+   "subject": "Hindi",
+   "title": "Veena",
+   "page": "https://ncert.nic.in/textbook.php?dhve1=0-13",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "note": "Titles copied verbatim (no Unicode normalisation) from pdftotext output of the official PDFs. The txt concatenates, unmodified, the prelims Contents page(s) in -layout and -raw mode and page 1 of every chapter PDF in -raw and default mode, each under a header naming the PDF URL and mode; a two-line heading is joined with one space. A title was accepted only when two extractions agree on the exact code-point sequence (the Contents -raw text keeps the correct glyph order but drops word spaces) and it passes Devanagari shaping checks; the prelims -layout text alone garbles some titles (vowel signs out of order). Genre tags printed after titles in the Contents, such as \"(कविता)\", are not part of the title.",
+   "chapters": [
+    {
+     "id": "4-dhve1-01",
+     "n": 1,
+     "title": "चिड़िया का गीत",
+     "topics": []
+    },
+    {
+     "id": "4-dhve1-02",
+     "n": 2,
+     "title": "बगीचे का घोंघा",
+     "topics": []
+    },
+    {
+     "id": "4-dhve1-03",
+     "n": 3,
+     "title": "नीम",
+     "topics": []
+    },
+    {
+     "id": "4-dhve1-04",
+     "n": 4,
+     "title": "हमारा आहार",
+     "topics": []
+    },
+    {
+     "id": "4-dhve1-05",
+     "n": 5,
+     "title": "आसमान गिरा",
+     "topics": []
+    },
+    {
+     "id": "4-dhve1-06",
+     "n": 6,
+     "title": "जयपुर से पत्र",
+     "topics": []
+    },
+    {
+     "id": "4-dhve1-07",
+     "n": 7,
+     "title": "नकली हीरे",
+     "topics": []
+    },
+    {
+     "id": "4-dhve1-08",
+     "n": 8,
+     "title": "ओणम के रंग",
+     "topics": []
+    },
+    {
+     "id": "4-dhve1-09",
+     "n": 9,
+     "title": "मिठाइयों का सम्मेलन",
+     "topics": []
+    },
+    {
+     "id": "4-dhve1-10",
+     "n": 10,
+     "title": "कैमरा",
+     "topics": []
+    },
+    {
+     "id": "4-dhve1-11",
+     "n": 11,
+     "title": "कविता का कमाल",
+     "topics": []
+    },
+    {
+     "id": "4-dhve1-12",
+     "n": 12,
+     "title": "शतरंज में मात",
+     "topics": []
+    },
+    {
+     "id": "4-dhve1-13",
+     "n": 13,
+     "title": "हमारा आदित्य",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "4-debu1",
+   "ncertCode": "debu1",
+   "subject": "Arts",
+   "title": "Bansuri",
+   "page": "https://ncert.nic.in/textbook.php?debu1=0-18",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "4-debu1-01",
+     "n": 1,
+     "title": "Arrangements of Objects",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-02",
+     "n": 2,
+     "title": "Textures in Nature",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-03",
+     "n": 3,
+     "title": "Aqua World",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-04",
+     "n": 4,
+     "title": "People in Action",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-05",
+     "n": 5,
+     "title": "Explore!",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-06",
+     "n": 6,
+     "title": "Imagine",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-07",
+     "n": 7,
+     "title": "Let’s Create",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-08",
+     "n": 8,
+     "title": "Look Around",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-09",
+     "n": 9,
+     "title": "Sing and Play",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-10",
+     "n": 10,
+     "title": "Making Music",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-11",
+     "n": 11,
+     "title": "Songs and Stories",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-12",
+     "n": 12,
+     "title": "Think, Feel, Create",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-13",
+     "n": 13,
+     "title": "Sounds and Instruments",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-14",
+     "n": 14,
+     "title": "My Body in Dance",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-15",
+     "n": 15,
+     "title": "My Dance Tells Stories",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-16",
+     "n": 16,
+     "title": "Creating My Dance",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-17",
+     "n": 17,
+     "title": "Emotion and Expression in Dance",
+     "topics": []
+    },
+    {
+     "id": "4-debu1-18",
+     "n": 18,
+     "title": "Dances Around Me",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "id": "4-deky1",
+   "ncertCode": "deky1",
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga",
+   "page": "https://ncert.nic.in/textbook.php?deky1=0-3",
+   "edition": "Reprint 2026-27",
+   "checked": "2026-12-05",
+   "chapters": [
+    {
+     "id": "4-deky1-01",
+     "n": 1,
+     "title": "Throwing and Catching",
+     "topics": []
+    },
+    {
+     "id": "4-deky1-02",
+     "n": 2,
+     "title": "Kicking and Receiving",
+     "topics": []
+    },
+    {
+     "id": "4-deky1-03",
+     "n": 3,
+     "title": "Strike the Shuttlecock",
+     "topics": []
+    },
+    {
+     "id": "4-deky1-04",
+     "n": 4,
+     "title": "Little Steps",
+     "topics": []
+    },
+    {
+     "id": "4-deky1-05",
+     "n": 5,
+     "title": "Local and Traditional Games",
+     "topics": []
+    },
+    {
+     "id": "4-deky1-06",
+     "n": 6,
+     "title": "Yoga for Daily Life",
+     "topics": []
+    },
+    {
+     "id": "4-deky1-07",
+     "n": 7,
+     "title": "Yoga Sadhana",
+     "topics": []
+    }
+   ]
+  }
+ ]
+}

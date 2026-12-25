@@ -1,0 +1,28 @@
+{
+  "name": "ncert-video-kit",
+  "version": "1.0.0",
+  "description": "Turn any NCERT chapter, Classes 1-12, into a short animated lesson for about a dollar.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "film": "node kit/film.mjs",
+    "test": "node --test kit/test.mjs",
+    "types": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.536",
+    "@remotion/cli": "4.0.536",
+    "@remotion/google-fonts": "4.0.536",
+    "@remotion/renderer": "4.0.536",
+    "esbuild": "0.28.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.536"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}
