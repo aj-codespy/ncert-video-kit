@@ -1,0 +1,110 @@
+{
+ "palette": "turquoise as the clear hero colour, coral, warm sand gold, crisp white, soft lilac and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "The same young Indian woman of about twenty-two in all eight drawings, a cheerful sailor: long black hair in one high ponytail tied with a yellow band, white-and-navy striped long-sleeved top, a neat coral life vest zipped over it, white trousers rolled up to the calf, bare feet. Polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "sail",
+     "draw": "sitting on an unseen low bench, seen from the side facing right, leaning back at ease, one arm stretched out behind her as if resting on a tiller"
+    },
+    {
+     "name": "hop",
+     "draw": "hopping on one foot in surprise, facing the viewer, one knee high, both arms out for balance, as if the ground is very hot"
+    },
+    {
+     "name": "relax",
+     "draw": "standing facing the viewer, very calm, head tipped back a little, arms loosely open, feet together"
+    },
+    {
+     "name": "walk",
+     "draw": "walking to the right in full stride, seen from the side, arms swinging"
+    },
+    {
+     "name": "look",
+     "draw": "standing turned three-quarters to the right, one hand shading her brow, looking up and far to the right"
+    },
+    {
+     "name": "wind",
+     "draw": "standing turned to the right, leaning forward into a strong wind that comes from the right, ponytail and clothes blowing to the left, one arm out"
+    },
+    {
+     "name": "yawn",
+     "draw": "standing turned three-quarters to the right, stretching with a big yawn, one arm high, the other bent"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy, both arms high, ponytail flying, feet off the ground"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "In all four pictures the LAND is on the LEFT and the SEA is on the RIGHT.",
+   "items": [
+    {
+     "name": "noon",
+     "inset": 0.03,
+     "draw": "a beautiful bay at midday seen side-on like a side-scrolling film: elegant white seaside villas with tall open windows facing the sea and coconut palms on the left, turquoise sea with small white waves on the right, big blue sky, a wide empty middle, flat pale golden sand across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "dawn",
+     "inset": 0.03,
+     "draw": "the same bay just before sunrise, light and clear: pearly pink, peach and pale lilac sky, a soft glow on the sea horizon at the right, calm silvery-turquoise water, white villas and palms at the left, a small wooden jetty, flat pale sand across the bottom quarter"
+    },
+    {
+     "name": "opensea",
+     "inset": 0.03,
+     "draw": "the open sea on a sunny day seen side-on from low over the water: sparkling turquoise water across the bottom third, a thin green coast with tiny white houses far away at the left, huge blue sky with a few round white clouds, wide empty middle"
+    },
+    {
+     "name": "evening",
+     "inset": 0.03,
+     "draw": "the same bay in a light early evening after sunset: luminous soft lilac and pale blue sky, a big pale moon, warm lamps in the villa windows at the left, calm pastel sea at the right, bright and gentle, not night-dark, flat pale lilac sand across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Imaginary worlds, glowing and pastel.",
+   "items": [
+    {
+     "name": "slice",
+     "inset": 0.03,
+     "draw": "a cut-away slice of a coast like a beautiful museum model seen exactly side-on: on the left half golden land with neat layers of earth and a few palms on its flat top, on the right half deep clear turquoise sea in cross-section with a flat surface at the same height as the land, land and sea filling the bottom third, a vast empty pale blue sky above them"
+    },
+    {
+     "name": "sandworld",
+     "inset": 0.03,
+     "draw": "down among giant rounded grains of sand as big as boulders, honey, peach and rose coloured, glassy and glowing in bright sunshine, blue sky between them, a flat sandy floor across the bottom quarter, wide empty middle",
+     "lit": true
+    },
+    {
+     "name": "seaworld",
+     "inset": 0.03,
+     "draw": "inside a bright shallow sea seen side-on: pale aqua and turquoise water, long soft sunbeams from the surface, a few smooth white stones and soft pink corals at the edges, a flat white sandy floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "skyworld",
+     "inset": 0.03,
+     "draw": "high up in a bright pastel sky seen side-on: rounded white, peach and pale pink clouds like soft hills, clear light blue air between them, a flat floor of cloud across the bottom quarter, wide empty middle"
+    }
+   ]
+  }
+ ]
+}

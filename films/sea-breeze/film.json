@@ -1,0 +1,26 @@
+{
+ "title": "Who Turns the Beach Wind Around?",
+ "chapter": "7-gecu1-07",
+ "topic": "Heat Transfer in Nature: Convection, Land and Sea Breeze",
+ "language": "en",
+ "voice": "british-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "convection",
+  "sea breeze",
+  "land breeze",
+  "warm air",
+  "heat"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "5": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated explainer, no vocals, 108 BPM, D major. Light ukulele, marimba, accordion, flute, soft hand percussion, upright bass, a hint of sea shanty. 0-14s breezy and curious, a little sail filling; 14-50s playful, sunny, bouncing; 50-72s rising and swirling, going round and round; 72-92s softer, slower, evening calm; 92-108s the opening tune again, turned upside down; 108-130s full, happy, coming home, clean resolved ending."
+ }
+}
