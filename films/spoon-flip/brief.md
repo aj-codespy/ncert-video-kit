@@ -45,3 +45,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 - **8** side mirror of a moving car on the coast road; a truck small in the mirror, then the camera turns and it is big and close.
 - **9** the dome opens, the giant silver bowl turns up to the stars, starlight falls in as fine lines and gathers to one bright point.
 - **10** rooftop at dusk, lights on; two quick flips of the spoon as a recap (concave / convex), then she folds her arms while everybody else stares at their spoons; last sparkle on the spoon.
+
+## Notes for the builder
+
+The spoon is the star: draw it beautifully in code (metal gradients, a true curved reflection of the room). Her reflections are her own painted poses clipped into the bowl or the mirror: upside down and small in the hollow (concave) side at arm's length, upright and small on the bulging (convex) side. The ray pictures must be right: angle in equals angle out at each spot, rays from a concave mirror meet and cross, rays from a convex mirror spread and never meet, a flat mirror gives an upright picture of the same size with left and right swapped. Compute the bounces, do not eyeball them.

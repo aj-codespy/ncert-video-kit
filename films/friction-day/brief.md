@@ -45,3 +45,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 - **8** one step in slow motion: foot pushes back (arrow), friction pushes forward (arrow); without it the foot just swims; with it, he moves; footprints light up.
 - **9** the square: everybody drifts and bows; the clock strikes 12; Friction sighs, rolls up his sleeves, grabs the world with a thousand hands: THUNK, all still; the ball rolls in and stops at his foot.
 - **10** next morning, same first shot; feet on floor; tiny hands hold them; he stands; a small nod down at the floor; badge back on.
+
+## Notes for the builder
+
+Friction is the hero: a palm-sized fuzzy creature drawn in code, orange-brown, with dozens of tiny hooked hands, tired kind eyes, an enamel badge and a dry sense of humour. Give him real moods and at least one gesture in every line where he appears. Spend your best effort on him, he is what people will remember. The `slip` pose already has an open mouth painted on: set mouth: false for that pose. Slapstick, never cruel: nobody is hurt, no crash with damage, only polite bumps. The runaway ball crosses the background of every scene from the moment it starts until the end of line 9. Arrows: friction always points against the sliding.

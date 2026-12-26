@@ -45,3 +45,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 - **8** long night: all the stars turn round one that stays still; a caravan of camels walks under it; an arrow of light says N.
 - **9** he presses switches; hoods drop over lamps, office floors go dark row by row; the amber dome shrinks; Hanle valley under a full river of stars.
 - **10** the study: one click. Dark. Two eyes adjust (soft iris). Then one star. One more. One more, exactly on the last three beats; the Milky Way fades in after the voice ends.
+
+## Notes for the builder
+
+One of the two dark films: night, but never murky. On a phone screen the people and the stars must be easy to see, so keep a warm or cool rim light on him and use real contrast. The `torch` pose holds a torch with no beam: draw the beam in code from the lens, soft and full of dust. In `gaze` he is seen from behind: use the picture without a drawn face. The `cityair` painting looks a little more like a photo than the others: grade it (tint, haze, soft glow) so that it belongs. Constellations use true star positions: Orion (three belt stars in a short, slightly tilted row, Betelgeuse orange at one shoulder, Rigel blue-white at the opposite foot), Canis Major with Sirius down and to the left of the belt as seen from India, the seven stars of Saptarishi with the two end stars of the bowl pointing at the Pole Star. Stars far from the pole turn round it counter-clockwise when we look north.

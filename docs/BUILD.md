@@ -4,6 +4,18 @@ Several films can be built at the same time, one session each. The script, voice
 
 **Touch only `films/<name>/`.** Do not change the kit, the script, `film.json`, `pictures.json`, `data/` or another film. Buy nothing: no `pictures`, `voice`, `music`, `render` or `--cloud`. No keys are needed.
 
+## The bar
+
+A film that is only a person and a label in front of a background is thrown away, however correct it is. `films/torch-chain` is the standard. Aim to beat it.
+
+- **Every line has at least two shots**, in the painted places, with a camera that travels for a reason and the idea itself in motion. Something new to see every second and a half.
+- **People are always the painted poses**, never drawn in code. Several poses per line, changed on a word, with small life in between: breath, sway, blink. People sheets are 4K, so a pose can be 2000 px tall: set `size` in `makePeople` so that the drawn eyes suit that head, and look at every face with `--full`.
+- **Everything else in code sits well in the paintings**: outline, gradients, light from one side, a shadow on the ground. No bare circles or rectangles.
+- **Light is bright, warm and saturated** unless the brief says the film is dark: glints, light shafts, drifting dust, soft shadows.
+- **The film may be rendered in 4K**: keep drawn lines and words as vectors, and avoid huge full-frame blur filters, which are slow.
+- **Words on screen are few, large and short.** Never over a face, never the narration again.
+- **The last picture stays alive and beautiful** through the ending seconds after the voice stops.
+
 ## Get ready
 
 ```bash
@@ -16,7 +28,7 @@ npm run film -- grid <name>        # writes work/check/heads.jpg and place_*.jpg
 
 ## Read, in this order
 
-1. `films/<name>/brief.md`, `script.txt` and `data/timing.json`
+1. `films/<name>/brief.md` (above all "Notes for the builder"), `script.txt` and `data/timing.json`
 2. `docs/SCENES.md`, all of it. "The bar" is what the film will be judged on
 3. `films/torch-chain/cast.tsx` and `scenes.tsx`: the standard to match or beat. Reuse its ways of working (shaded materials, characters with hands and moods, camera paths, dives, crowds). Do not copy its pictures
 4. `src/kit/index.ts` and the files it names

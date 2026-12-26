@@ -44,3 +44,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 - **8** the garden splits like a pop-up book: living things light up in gold (biotic), water, light, soil and air in blue (abiotic); then arrows everywhere join: ecosystem.
 - **9** a hand of light pulls the fish thread out: every knot along it jerks; flowers fold up across the hill; thread is put back; they open again.
 - **10** she walks past the pond at golden hour, looks down; dive under the surface; the fish chews, one bubble, a blink.
+
+## Notes for the builder
+
+Here the painted creatures are the actors: `fish` (its eye is a blank pale disc: draw the pupil, lid and mood in code), `larva`, `dragonbody` with four `dragonwing` pictures that beat fast, `bee` (add two blurred wings in code), `wingleft` and `wingright` as one butterfly whose wings fold, with a thin code-drawn body between them. Give the fish a personality: a small, pleased, unhurried hero. `pondfull` and `pondbare` show the same garden with and without flowers: cross them with a travelling edge, petal by petal, for the big chain reaction. The red detective thread ties the clues together through the whole film. Quantities on screen are "more" and "fewer", never invented numbers; the only number is the eight ponds.

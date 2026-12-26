@@ -46,3 +46,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 - **8** the workshop: a pendulum clicks into a clock and the gears wake up one after another; camera goes inside; -10 s / +10 s on a tiny dial; applause of ticking.
 - **9** zoom from gear to atom: a glowing atom trembles inside glass; a counter with huge numbers runs; around it moon, waves, heart, swing all repeat.
 - **10** the garden at golden hour; the two swings; pull back: the tree is the case of a giant clock, the swings its pendulum, the palace its face; tick; tock.
+
+## Notes for the builder
+
+Use real pendulum motion everywhere: angle = A * cos(2 * pi * t / T), T from the square root of the length, small angles, slow at the ends and fast in the middle; both swings share one T and only A differs. The ropes run from the painted branch to the fists of the girl; use `out` on the forward half, `back` on the return, and tilt her with the rope. `calm` is her friend on the second swing. The elephant is a friendly code-drawn giant in wedding dress, not a grey blob: outline, gradients, ears that follow late. Say on screen once: "true for gentle swings". The last picture, where the garden turns out to be a huge clock with the swing as its pendulum, is the reason for the film.

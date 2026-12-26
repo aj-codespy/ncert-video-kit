@@ -45,3 +45,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 - **9** the ribbon dives over the bay, drinks, and showers the east coast; rice fields light up with rings.
 - **10** both seasons side by side, breathing in and out like one pair of lungs: summer in, winter out.
 - **11** the veranda again; everything holds its breath; cup down, umbrella up; three, two, one: first drop on her palm, then the whole glorious downpour, golden light through rain; she winks.
+
+## Notes for the builder
+
+The wind is a character: one pale gold ribbon, drawn in code, that runs through the whole film, changes colour with its load of water and has a will of its own (no face needed). Maps come from the kit: INDIA, ASIA, LANKA and mapXY in src/kit/maps.ts. Do not draw a country from memory. Directions matter: the summer wind comes FROM the southwest, the winter wind FROM the northeast. The rain comes to the Western Ghats from the sea side, the left. L (low pressure) sits over the hot land in summer, H (high) over the sea; in winter the other way round. The house filled to 11 metres says that it shows an amount, not a flood. The three, two, one and the first drop must land exactly on the words, and the downpour is the big finish: let it be glorious.

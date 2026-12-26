@@ -47,3 +47,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 - **9** the Moon fills the frame, tower tip stops just short; silence; one fold; the tower shoots past the Moon, which turns its head to watch.
 - **10** a graph drawn live as a paper ribbon: flat, flat, flat, then straight up out of the frame, camera chasing it.
 - **11** back in the sunny flat; he presses a fat wad that refuses to fold; then one thin sheet floats down against the pale Moon in the window; small 46 on it; hold.
+
+## Notes for the builder
+
+The growing paper tower is the star: a real stack with a paper edge texture that you can recognise at every size, from a sheet to a tower past the Moon. The number of folds is always on screen as a small, elegant counter once folding starts, and it must match the words. Heights must be to scale inside one picture; where that is impossible (Earth and Moon in one frame) write "not to scale". Indian number commas: 10,00,000 and 3,84,400. The one huge moment is the last fold that jumps past the Moon: leave a beat of stillness before it.

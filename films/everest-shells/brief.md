@@ -46,3 +46,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 - **9** a ruler beside the peak: a thousand tiny ticks run up fast to 5 m, the height of a giraffe drawn in code beside it.
 - **10** one drop falls off an icicle, camera rides it: stream, river, fields, three rivers named on a map in their true courses, delta, sea.
 - **11** she closes her hand round the stone; pull back from the summit until sea and mountain are in one picture; the sea lily drawn in light over the peak.
+
+## Notes for the builder
+
+Maps come from the kit: PIECES (loose continents to one scale), INDIA, ASIA, RIVERS and mapXY in src/kit/maps.ts. Do not draw a country from memory. India sat between Africa, Madagascar, Antarctica and Australia in Gondwana; write "simplified" on that map. The sea creatures are drawn in code to match the painted sea floor: sea lilies (crinoids: a jointed stalk and a cup of feathery arms, animals, not plants), trilobites (three long lobes, many legs, no fish tail). The sea floor painting shows spiral shells: fine as set dressing, never named. The camera drop from the summit through the rock into the old sea, and the collision, are the two moments people must remember.

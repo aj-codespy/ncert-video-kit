@@ -46,3 +46,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 - **9** three code-drawn daisies with EXACTLY 13, 21 and 34 petals; petals light up one by one with a running count.
 - **10** poem beads on the left and petals on the right circle each other in the dusk garden and form the same spiral of dots.
 - **11** concert hall: she claps eight beats; thirty-four different trays rise like a glowing organ, bend into a ring, and become the thirty-four petals of the daisy; hold.
+
+## Notes for the builder
+
+Counting must be exact, a pupil will pause the film and count: 1, 2, 3, 5, 8 rhythm trays for 1, 2, 3, 4, 5 beats, a long bead exactly twice as long as a short one, every tray different, daisies with exactly 13, 21 and 34 petals, 34 different trays for 8 beats. Generate the trays with a small function instead of typing them. Beads, trays and petals share one lovely enamel-like material so that the poem and the flower clearly belong together. Everything in the picture moves on the beat of the words. The last picture, 34 trays bending into a ring and becoming the 34 petals, is the reason for the film: give it time and make it beautiful.
