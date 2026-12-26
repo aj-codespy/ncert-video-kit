@@ -1,11 +1,14 @@
 // Stills and films, on this computer or on your own AWS account (Remotion Lambda).
 import fs from 'node:fs';
 import path from 'node:path';
+import {spawnSync} from 'node:child_process';
 import {ROOT, read, py, stop, wallet, pool} from './lib.mjs';
 import {withFilm} from './webpack.mjs';
 
 const ENTRY = path.join(ROOT, 'src/index.tsx');
 const QUALITY = {codec: 'h264', crf: 21, imageFormat: 'jpeg', jpegQuality: 90, pixelFormat: 'yuv420p'};
+// films are 4K (3840x2160) unless film.json says "size": "1080p". Scenes are always written for a 1920x1080 screen
+const big = (film) => film.conf.size !== '1080p';
 const pub = (film) => {
   fs.mkdirSync(film.at('public/audio'), {recursive: true});
   return film.at('public');
@@ -86,18 +89,19 @@ export async function fetchLater(film, renderId) {
   await fetchFilm({L, region, bucketName}, renderId, film.at('out', film.name + '.mp4'));
   console.log('✓ films/' + film.name + '/out/' + film.name + '.mp4');
 }
-async function cloudPart(c, out, extra = {}) {
+async function cloudPart(c, film, out, extra = {}) {
   const {renderId} = await c.L.renderMediaOnLambda({
     region: c.region,
     functionName: c.functionName,
     serveUrl: c.serveUrl,
     composition: 'Film',
     ...QUALITY,
-    framesPerLambda: 120,
+    scale: big(film) ? 2 : 1,
+    framesPerLambda: big(film) ? 60 : 120,
     concurrencyPerLambda: 1,
     maxRetries: 2,
     privacy: 'private',
-    timeoutInMilliseconds: 180000,
+    timeoutInMilliseconds: 280000,
     ...extra,
   });
   for (;;) {
@@ -182,7 +186,7 @@ export async function render(film, {inCloud, from, to} = {}) {
     const c = await cloud(film);
     let cost = 0;
     try {
-      cost = await cloudPart(c, out, range);
+      cost = await cloudPart(c, film, out, range);
     } finally {
       await c.clean();
     }
@@ -197,6 +201,7 @@ export async function render(film, {inCloud, from, to} = {}) {
         outputLocation: out,
         ...l.chrome,
         ...QUALITY,
+        scale: big(film) ? 2 : 1,
         ...range,
         onProgress: ({progress}) => {
           if (progress >= shown + 0.1) {
@@ -217,6 +222,7 @@ export async function patch(film, ranges) {
   const base = film.at('out', film.name + '.mp4'),
     T = read(film.at('data/timing.json'));
   if (!fs.existsSync(base)) stop('Render the whole film with --cloud once before patching it.');
+  const wide = +spawnSync('ffprobe', ['-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width', '-of', 'csv=p=0', base], {encoding: 'utf8'}).stdout.trim() || 1920; // new pieces must match the film
   const parts = ranges.map((r) => r.split('-').map(Number)).sort((a, b) => a[0] - b[0]);
   parts.forEach(([a, b], i) => {
     if (!(b > a) || a % 2 || (b % 2 && b < T.length) || (i && a < parts[i - 1][1]))
@@ -228,7 +234,8 @@ export async function patch(film, ranges) {
   try {
     await Promise.all(
       parts.map(async ([a, b]) => {
-        sum += await cloudPart(c, film.at('work/parts', a + '.mp4'), {
+        sum += await cloudPart(c, film, film.at('work/parts', a + '.mp4'), {
+          scale: wide / 1920,
           muted: true,
           frameRange: [a * 60, Math.min(Math.round(b * 60), Math.round(T.length * 60)) - 1],
         });

@@ -17,13 +17,14 @@ export async function checkScenes(film) {
       loader: 'tsx',
       contents: `
       import React from 'react';import {renderToStaticMarkup as R} from 'react-dom/server';import {START} from './src/Film';import {SCENES} from '@film/scenes';import timing from '@film/data/timing.json';
-      const bad={};let n=0,big=0;const note=(k,m)=>{bad[k]??=m};
+      const bad={},use={};let n=0,big=0;const note=(k,m)=>{bad[k]??=m};
       if(SCENES.length!==timing.lines.length)note('count','scenes.tsx has '+SCENES.length+' scenes but the script has '+timing.lines.length+' lines');
       else for(let f=0;f<timing.length*10;f++){const t=f/10;let i=0;START.forEach((s,k)=>{if(t>=s)i=k});
         for(const k of [i,...(i&&t-START[i]<.72?[i-1]:[])]){const C=SCENES[k].C;try{const h=R(<svg><C t={t}/></svg>);n++;big=Math.max(big,h.length);
+          if(k===i)for(const id of new Set([...h.matchAll(/art\\/([\\w-]+)\\.(?:jpg|webp)/g)].map((m)=>m[1]))){const u=(use[id]??={s:0,k:{}});u.s+=.1;u.k[k]=1}
           const m=h.match(/.{0,60}(NaN|undefined|Infinity).{0,20}/);if(m)note(k+'v','scene '+k+' at '+t+' s: '+m[0]);
           const g=h.match(/ (?:r|rx|ry|width|height)="-[^"]+"/);if(g)note(k+'n','scene '+k+' at '+t+' s: negative size'+g[0])}catch(e){note(k+'c','scene '+k+' at '+t+' s stops: '+e.message.slice(0,220))}}}
-      console.log(JSON.stringify({n,big,bad:Object.values(bad)}));`,
+      console.log(JSON.stringify({n,big,use,bad:Object.values(bad)}));`,
     },
     bundle: true,
     platform: 'node',
@@ -40,5 +41,10 @@ export async function checkScenes(film) {
   if (r.status !== 0 || !line?.startsWith('{'))
     return {problems: [...problems, 'The scenes could not start: ' + (r.stderr || r.stdout).slice(-600)], frames: 0};
   const d = JSON.parse(line);
-  return {problems: [...problems, ...d.bad], frames: d.n};
+  // every bought picture has to earn its place
+  const art = fs.existsSync(film.at('data/art.json')) ? Object.keys(read(film.at('data/art.json'))) : [];
+  const pictures = art
+    .filter((id) => !/_(sh|lit|blur)$/.test(id) || d.use[id])
+    .map((id) => ({id, seconds: Math.round(d.use[id]?.s ?? 0), scenes: Object.keys(d.use[id]?.k ?? {}).length}));
+  return {problems: [...problems, ...d.bad], frames: d.n, pictures};
 }

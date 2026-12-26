@@ -147,10 +147,13 @@ const steps = {
   mix: () => py(open(name), 'mix.py'),
   listen: () => py(open(name), 'listen.py'),
   check: async () => {
-    const {problems, frames} = await (await import('./check-scenes.mjs')).checkScenes(open(name));
+    const {problems, frames, pictures = []} = await (await import('./check-scenes.mjs')).checkScenes(open(name));
     problems.forEach((p) => console.log('✗ ' + p));
     if (problems.length) process.exitCode = 1;
     else console.log(`✓ ${frames} moments checked, no crashes and no broken numbers. Now look at real frames: npm run film -- look ${name}`);
+    if (pictures.length) console.log('Pictures on screen: ' + pictures.map((p) => `${p.id} ${p.seconds}s/${p.scenes}`).join(', ') + '  (seconds/scenes)');
+    const weak = pictures.filter((p) => p.seconds < 3);
+    if (weak.length) console.log('? Hardly used: ' + weak.map((p) => p.id).join(', ') + '. They are paid for: give each one a real moment.');
   },
   preview: () => {
     open(name);

@@ -23,7 +23,7 @@ for s in json.load(open('pictures.json', encoding='utf8'))['sheets']:
             cv2.putText(c, n, (8, c.shape[0] - 10), 0, .9, (0, 255, 255), 2)
             heads.append(c)
         elif s['kind'] == 'places':                                               # as <Wide id=...> shows it on the 1920x1080 screen
-            c = cv2.imread(f'public/art/{n}.jpg')[54:1134, 96:2016].copy()
+            c = cv2.resize(cv2.imread(f'public/art/{n}.jpg'), (2112, 1188), interpolation=cv2.INTER_AREA)[54:1134, 96:2016].copy()
             for x in range(0, 1920, 100):
                 cv2.line(c, (x, 0), (x, 1080), (255, 255, 255) if x % 500 == 0 else (190, 190, 190), 1)
                 cv2.putText(c, str(x), (x + 3, 18), 0, .55, (0, 255, 255), 2)

@@ -1,6 +1,7 @@
 import React from 'react';
 import {Pic, Glow, pr, eo, ei, back, cl, rnd, sn, blink, fontFamily} from './core';
 import {Eye, Arc, Laugh} from './face';
+import conf from '@film/film.json';
 export type P = [number, number];
 export const GOLD = '#ffd23a',
   INK = '#0b2531';
@@ -334,12 +335,13 @@ export const Inset: React.FC<{
 /* the last card: what to remember */
 export const Recap: React.FC<{t: number; a: number; rows: string[]}> = ({t, a, rows}) => {
   if (t < a) return null;
-  const p = pr(t, a, a + 0.5, eo);
+  const p = pr(t, a, a + 0.5, eo),
+    day = (conf as {look?: string}).look === 'bright';
   return (
     <g opacity={p}>
-      <rect width={1920} height={1080} fill="#07202b" opacity=".9" />
+      <rect width={1920} height={1080} fill={day ? '#bfe6f5' : '#07202b'} opacity={day ? 0.72 : 0.9} />
       <g transform={`translate(0 ${(1 - p) * 40})`}>
-        <rect x={250} y={130} width={1420} height={820} rx={36} fill="#0f3442" />
+        <rect x={250} y={130} width={1420} height={820} rx={36} fill={day ? '#fffaf0' : '#0f3442'} />
         <rect x={250} y={130} width={1420} height={130} rx={36} fill={GOLD} />
         <rect x={250} y={220} width={1420} height={40} fill={GOLD} />
         <text x={960} y={222} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={72} fill="#3a2400">
@@ -353,7 +355,7 @@ export const Recap: React.FC<{t: number; a: number; rows: string[]}> = ({t, a, r
               <text x={330} y={366 + i * 118} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={38} fill="#3a2400">
                 {i + 1}
               </text>
-              <text x={390} y={366 + i * 118} fontFamily={fontFamily} fontWeight={800} fontSize={40} fill="#fff">
+              <text x={390} y={366 + i * 118} fontFamily={fontFamily} fontWeight={800} fontSize={40} fill={day ? '#17364a' : '#fff'}>
                 {r}
               </text>
             </g>

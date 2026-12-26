@@ -34,6 +34,10 @@ npm run film -- grid <name>        # writes work/check/heads.jpg and place_*.jpg
 
 Look at a frame at least every second and a half of the whole film (`look <name> --at ...`, about twelve frames at a time), and at doubtful ones with `--full`. Go through `docs/REVIEW.md`. Look above all for: a face that is off the head or upside down, hands that miss what they hold, feet that float, labels on top of each other or cut off, things that pop in from nowhere, an empty or plain screen, wrong science, a frame that would bore you. Fix, then look again at the same moments. Do two full rounds.
 
+If `film.json` says `"look": "bright"`, read "Bright films" in `docs/SCENES.md` first and keep the brightness that `look` prints at 150 or more.
+
+`check` ends with the time each picture is on screen. None may be marked "hardly used".
+
 ## Hand over
 
 Commit only `films/<name>/` (`work/` and `out/` are ignored) on your own branch and push it. A commit message says what the film is, in one line. No names, addresses or tool credits in commits, code or pull requests. Finish with a short report: the branch, what you checked, and what you are still not happy with.

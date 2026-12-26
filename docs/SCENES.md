@@ -73,6 +73,30 @@ These are the things people notice when a film feels like low effort:
 - **One thing to look at.** Lots of life in the background, one clear star in front. After the important moment, hold for a second so that it can be read.
 - **Transitions carry over**: dive into the drop, and we are inside it. No scene starts from an empty screen.
 
+## Bright films
+
+`"look": "bright"` in `film.json` (and on the place sheets in `pictures.json`) means a sunny film. `look` prints the brightness: the whole film must average **150 or more** of 255, and no more than one short scene may be darker than 110.
+
+- Daylight, open sky, white and pastel walls, clear saturated colour. Shade is blue or lilac, never black or brown.
+- Do not lay dark sheets, dark vignettes or night skies over the picture to make something stand out. Use a white glow, a pale burst, a soft blur of the background, or size.
+- Dark navy is for outlines and lettering, not for areas. Big words: strong colour with a white edge, or navy on a white card.
+- The inside of a cell, a wire or a cloud is a glowing pastel world, not a cave. Space is a clear bright blue with pale stars.
+- Homes, schools, shops and clothes are modern, elegant and well kept; people are neat, stylish and at ease.
+
+## Use every picture to the full
+
+The sheets are the only thing a film pays for, so work them hard. `check` lists how long each picture is on screen and in how many scenes.
+
+- Every pose and every place gets a real moment of at least three seconds. Most places should serve two or more scenes.
+- One painting is many shots: wide, a slow push into a corner of it, a pan along it, a low close-up, out of focus behind a close-up (`_blur`), lit up (`_lit`). Never the same framing twice.
+- Put things **into** the painting: characters stand behind its table, water runs along its floor, a drawn door opens in its wall. A picture that is only wallpaper is wasted.
+- One person has many poses: swap them on spoken words, flip them, lean and squash them, crop to a big close-up for a reaction.
+- When something is finished, let it stay and matter later: the glass from scene 2 is still on the table in scene 9.
+
+## 4K
+
+Films are rendered at 3840x2160. Scenes are still written for a 1920x1080 screen; everything drawn in code and all lettering comes out sharp by itself. Keep a painted place below a zoom of 1.6 and a person below their own pixels, and never turn drawn things into bitmaps.
+
 ## What makes a scene good
 
 - **Show the sentence, do not decorate it.** With the sound off, the idea should still come across.

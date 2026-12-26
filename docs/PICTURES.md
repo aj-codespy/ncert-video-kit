@@ -34,6 +34,7 @@ Draw in code whatever is geometric or has to move or change: arrows, rays, molec
 | `peel` | Shaves a thin dark outline off. Try 0.6 for people, leave it out for props |
 | `refs` | Pictures whose drawing style is copied. `kit/style/people.jpg` keeps people alike from film to film |
 | `look` | On a places sheet: `"rich"` paints deep, detailed, cinematic places. Use it: plain backgrounds look cheap |
+| `look`: `"bright"` | The same depth in full daylight, with elegant modern settings. Pair it with `"look": "bright"` in `film.json` |
 | `lit` | On a place: also makes `<name>_lit`, the same place full of light, for `Lit` (a lamp, dawn, a reveal) |
 | `blur` | On a place: `9` also makes `<name>_blur`, for a far layer behind fast movement |
 | `size` | `2K` or `4K`. Places are 4K unless you say otherwise |

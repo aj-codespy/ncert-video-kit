@@ -8,6 +8,9 @@ const STYLE =
 // "look": "rich" in pictures.json: painted places with depth and detail, for scenes the camera travels through
 const RICH =
   'Premium 2D animated-feature background painting for a science film: clean stylised shapes with NO outlines, but richly detailed and deep: a clear foreground, middle ground and far background, atmospheric haze between them, dramatic cinematic light with glowing highlights and coloured bounce light, soft volumetric rays, many small thoughtful details everywhere to discover. Never plain, never empty, never clip art, not photographic. ';
+// "look": "bright" in pictures.json: the same care, in daylight. Use it for most films
+const BRIGHT =
+  'Premium 2D animated-feature background painting for a cheerful science film: clean stylised shapes with NO outlines, richly detailed and deep, with a clear foreground, middle ground and far background. HIGH-KEY, BRIGHT AND SUNLIT: generous morning or midday daylight, light walls and pale floors, big blue skies, fresh saturated cheerful colours, soft light-coloured shadows, airy and open. Elegant, contemporary, well-kept, upper-middle-class taste wherever people live, study or shop: designer furniture, large windows, healthy plants, beautiful materials. Many small thoughtful details to discover. NEVER dark, gloomy, brown, dusty, shabby, foggy or night-time; no vignette; never plain, never clip art, not photographic. ';
 const KEYS = {green: ['pure green #00FF00', 'green'], magenta: ['pure magenta #FF00FF', 'magenta, pink or purple']};
 const flat = (k) =>
   ` Background: one perfectly flat, uniform, ${KEYS[k][0]} everywhere, including the gaps between arms and body and between legs. No shadows, glow, floor or reflections on the background. Nothing in the picture itself is ${KEYS[k][1]}. Every item is complete, sharp-edged, and separated from its neighbours and from the picture edge by a wide empty gap. No text, no letters, no dividing lines.`;
@@ -15,7 +18,8 @@ const BLANK = ' IMPORTANT: every face is completely blank smooth skin: no eyes, 
 const SPOT = {'2x2': ['TOP LEFT', 'TOP RIGHT', 'BOTTOM LEFT', 'BOTTOM RIGHT'], '2x1': ['LEFT', 'RIGHT']};
 
 export function prompt(p, s) {
-  const style = ((s.look || (s.kind === 'places' && p.look)) === 'rich' ? RICH : STYLE) + (p.palette ? `Palette: ${p.palette}. ` : '');
+  const look = s.look || (s.kind === 'places' && p.look),
+    style = ({rich: RICH, bright: BRIGHT}[look] || STYLE) + (p.palette ? `Palette: ${p.palette}. ` : '');
   const n = s.items.length,
     list = s.items.map((x, i) => `${i + 1}: ${x.draw}`).join('; ') + '.';
   if (s.kind === 'people')

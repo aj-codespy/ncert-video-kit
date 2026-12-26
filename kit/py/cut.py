@@ -130,13 +130,14 @@ def places(s, art):
             w2 = int(h * 2112 / 1188); c = c[:, (w - w2) // 2:(w - w2) // 2 + w2]
         else:
             c = c[(h - t) // 2:(h - t) // 2 + t]
-        c = cv2.resize(c, (2112, 1188), interpolation=cv2.INTER_AREA if c.shape[1] >= 2112 else cv2.INTER_LANCZOS4)
+        W2 = max(2112, min(2816, c.shape[1] // 16 * 16)); H2 = W2 * 9 // 16                 # keeps what the sheet has: the film is 4K
+        c = cv2.resize(c, (W2, H2), interpolation=cv2.INTER_AREA if c.shape[1] >= W2 else cv2.INTER_LANCZOS4)
         cv2.imwrite(f"{OUT}{it['name']}.jpg", c, [cv2.IMWRITE_JPEG_QUALITY, 90])
-        art[it['name']] = [2112, 1188, 'jpg']
+        art[it['name']] = [W2, H2, 'jpg']
         # extra copies made from the same painting, for free: out of focus, and lit up by a warm light
         extra = {}
         if it.get('blur'):
-            extra['_blur'] = cv2.GaussianBlur(c, (0, 0), float(it['blur']))
+            extra['_blur'] = cv2.GaussianBlur(c, (0, 0), float(it['blur']) * W2 / 2112)
         if it.get('lit'):
             f = c.astype(np.float32) / 255
             f = np.power(f, .58) * np.array([.86, 1.02, 1.16], np.float32)
@@ -144,7 +145,7 @@ def places(s, art):
             extra['_lit'] = np.clip((g + (f - g) * 1.25) * 255, 0, 255).astype(np.uint8)
         for k, v in extra.items():
             cv2.imwrite(f"{OUT}{it['name']}{k}.jpg", v, [cv2.IMWRITE_JPEG_QUALITY, 88])
-            art[it['name'] + k] = [2112, 1188, 'jpg']
+            art[it['name'] + k] = [W2, H2, 'jpg']
 
 
 def proof(names):
