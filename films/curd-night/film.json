@@ -1,0 +1,25 @@
+{
+ "title": "The Night Shift in Your Kitchen",
+ "chapter": "8-hecu1-02",
+ "topic": "How Are We Connected to Microbes?",
+ "language": "en",
+ "voice": "american-female",
+ "speed": 1.05,
+ "budget": 1.35,
+ "ending": 7.5,
+ "mustSay": [
+  "microorganisms",
+  "bacteria",
+  "Lactobacillus",
+  "lactic acid",
+  "yeast",
+  "carbon dioxide"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "3": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated explainer, no vocals, 104 BPM, E flat major. Plucky pizzicato strings, marimba, clarinet, upright bass, light percussion, celesta, sneaky bassoon. 0-12s curious and mysterious; 12-45s playful, bouncing; 45-80s building, adventurous; 80-105s big reveal, full and bright; 105-150s warm, tender, resolved ending."
+ }
+}

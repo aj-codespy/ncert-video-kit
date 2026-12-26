@@ -1,0 +1,99 @@
+{
+ "palette": "deep teal, dark navy, golden yellow, coral, warm cream and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The same Indian boy of about nine in all six drawings: tousled but neat black hair, soft teal pyjamas with a pattern of small stars, bare feet. polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish clothes. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "spoon",
+     "draw": "standing turned three-quarters to the right, reaching out to the right with a small spoon held over something, careful"
+    },
+    {
+     "name": "sleep",
+     "draw": "lying on his side asleep, seen from the side, head to the left on a white pillow, smiling"
+    },
+    {
+     "name": "peek",
+     "draw": "bending forward to the right, both hands lifting something invisible in front of him, eyes wide"
+    },
+    {
+     "name": "yawn",
+     "draw": "standing facing the viewer, stretching and yawning, one arm up"
+    },
+    {
+     "name": "wash",
+     "draw": "standing turned three-quarters to the right, rubbing his two hands together in front of him with soap foam"
+    },
+    {
+     "name": "eat",
+     "draw": "standing facing the viewer, holding a small white bowl in one hand and a spoon near his mouth, delighted"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a cosy Indian home kitchen at night seen straight on: moonlight through a window, copper pots, spice jars, plants, tiled wall, a wide clear counter across the bottom third",
+     "lit": true
+    },
+    {
+     "name": "bakery",
+     "inset": 0.03,
+     "draw": "a small stone bakery at night seen straight on: glowing brick oven, sacks of flour, wooden shelves, a wide floury table across the bottom third"
+    },
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "draw": "a lush kitchen garden cut open to show the soil, seen side-on: bean plants and leaves in the top third, rich brown earth with roots, stones and compost filling the lower two thirds"
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a candle-lit seventeenth-century Dutch study seen straight on: leaded window, brass instruments, lenses, papers, a wide clear table across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "milkhall",
+     "inset": 0.03,
+     "draw": "the inside of a bowl of milk imagined as a vast creamy-white glowing factory hall, seen side-on like a side-scrolling film: soft rounded pearly pillars and floating round golden globes, pipes and balconies made of cream, a flat pale floor across the bottom third",
+     "lit": true
+    },
+    {
+     "name": "icehall",
+     "inset": 0.03,
+     "draw": "the same kind of pearly hall but frozen, blue and still, frost, icicles, flat icy floor across the bottom third"
+    },
+    {
+     "name": "doughcave",
+     "inset": 0.03,
+     "draw": "the inside of bread dough imagined as a warm golden stretchy cavern with large round bubbles in the walls, seen side-on, soft flat floor across the bottom quarter"
+    },
+    {
+     "name": "dropworld",
+     "inset": 0.03,
+     "draw": "the inside of a drop of pond water imagined as a glowing green-blue world, seen side-on, floating plants and light rays, empty middle, no creatures"
+    }
+   ]
+  }
+ ]
+}
