@@ -1,0 +1,109 @@
+{
+ "palette": "fresh aqua blue as the clear hero colour, terracotta orange, lemon yellow, crisp white and blush pink",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "The same Indian girl of about eleven in all eight drawings: glossy black chin-length bob with a lemon-yellow hair clip, white short-sleeved blouse with a round collar, terracotta-orange pinafore dress to the knee, white socks, white canvas shoes. Polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "crouch",
+     "draw": "crouching down, seen from the side facing right, one hand reaching out low in front of her as if letting go of a small boat, smiling posture"
+    },
+    {
+     "name": "lost",
+     "draw": "standing facing the viewer, both palms turned up at her sides, looking down at the ground in front of her, puzzled"
+    },
+    {
+     "name": "inspect",
+     "draw": "bending far forward to the right, seen from the side, one hand up near her face as if holding a magnifying glass, the other hand on her knee, like a detective"
+    },
+    {
+     "name": "walk",
+     "draw": "walking to the right in full stride, seen from the side, arms swinging"
+    },
+    {
+     "name": "point",
+     "draw": "standing turned three-quarters to the right, pointing up and to the right with a straight arm, excited"
+    },
+    {
+     "name": "shiver",
+     "draw": "standing facing the viewer, shoulders up, both arms wrapped around herself, knees together, shivering"
+    },
+    {
+     "name": "offer",
+     "draw": "standing turned three-quarters to the right, one arm stretched out in front at chest height, hand curved as if around a drinking glass, the other hand on her hip"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy with both arms high and face turned up to the sky, one foot kicked back"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "patio",
+     "inset": 0.03,
+     "draw": "the garden terrace of a stylish modern villa in fresh morning sunshine after rain seen side-on: white walls, large glass doors, bougainvillea, big planters, blue sky with white clouds, a wide clear floor of pale smooth stone slabs with one very shallow dry dip in the middle across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a sunny designer kitchen seen straight on: white and pale aqua cabinets, a bowl of lemons, large window to a garden, hanging lamps, a wide clear white marble counter across the bottom quarter"
+    },
+    {
+     "name": "veranda",
+     "inset": 0.03,
+     "draw": "an elegant airy veranda at midday seen straight on: white columns, cane chairs, a white ceiling fan, patterned pale floor tiles, green garden beyond, a low clear wooden table top across the bottom quarter, empty middle"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a wide sunny back garden seen side-on: an empty clothes line between two white posts, fluttering grasses, flower beds, a white garden wall, big windy blue sky with small clouds, flat short lawn across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Imaginary worlds, glowing and pastel.",
+   "items": [
+    {
+     "name": "dropworld",
+     "inset": 0.03,
+     "draw": "the inside of a clear drop of water imagined as a bright round aqua hall seen side-on: curved glassy walls full of light, soft pale-blue bubbles, sunbeams, the bright curved surface of the water as a ceiling, flat pale floor across the bottom quarter, empty middle"
+    },
+    {
+     "name": "airworld",
+     "inset": 0.03,
+     "draw": "high-key open air seen side-on imagined as a friendly pastel world: pale yellow and sky-blue layers of warm light, tiny floating golden specks of dust, the soft-focus top of a garden far below across the bottom quarter, empty middle"
+    },
+    {
+     "name": "claywall",
+     "inset": 0.03,
+     "draw": "the inside of the wall of a clay pot imagined as a warm apricot and peach honeycomb seen side-on: many rounded connected tunnels running from left to right, soft light coming in from the right, a wide main tunnel through the middle, flat floor across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "cloudtop",
+     "inset": 0.03,
+     "draw": "on top of and inside a bright cloud seen side-on: rounded white, pearl and blush-pink cloud hills, pale blue sky, sunlight from above, a flat floor of soft cloud across the bottom quarter, empty middle"
+    }
+   ]
+  }
+ ]
+}

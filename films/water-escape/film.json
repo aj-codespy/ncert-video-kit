@@ -1,0 +1,26 @@
+{
+ "title": "Who Took the Puddle?",
+ "chapter": "6-fecu1-08",
+ "topic": "A Journey through States of Water",
+ "language": "en",
+ "voice": "indian-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "evaporation",
+  "water vapour",
+  "condensation",
+  "gas",
+  "liquid"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "4": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated explainer, no vocals, 104 BPM, F major. Plucky pizzicato strings, bansuri-like flute, glass marimba, light tabla, upright bass, water-drop percussion, whistling. 0-12s curious, a tiny mystery on tiptoe; 12-45s playful detective, sneaking and bouncing; 45-65s sparkling, cool, a clever catch; 65-92s warm and flowing, a happy reveal; 92-108s rising into the sky, then soft falling rain of notes; 108-128s bright, fresh, smiling, clean resolved ending."
+ }
+}
