@@ -1,0 +1,29 @@
+{
+ "title": "Eight Feet Long. But Whose Feet?",
+ "chapter": "6-fecu1-05",
+ "topic": "Measuring Length and Standard Units",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "unit",
+  "handspan",
+  "standard unit",
+  "metre",
+  "centimetre",
+  "si unit"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "2": 1.0,
+  "4": 0.9,
+  "7": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a dry, warm family comedy about a bed that is too short, no vocals, 108 BPM, G major. Bassoon, clarinet, pizzicato strings, upright bass, wood blocks, light brushes, a soft harmonium. 0-12s proud entrance that stops one note short; 12-30s careful heel-to-toe footsteps on wood blocks, puzzled; 30-55s the penny drops, neat plucked strings; 55-75s broader and orderly, strings line up in step; 75-98s a small detective tiptoe, then a clean solution; 98-125s cosy lullaby waltz for bassoon and strings, ending on one long comfortable final chord."
+ }
+}

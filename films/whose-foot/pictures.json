@@ -1,0 +1,106 @@
+{
+ "palette": "bright poppy red as the hero colour, warm cream, honey-coloured wood, sky blue, a little navy",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "Two people with fixed clothes. THE GRANDFATHER (drawings 1 to 4): a tall slim elegant Indian man of about seventy, neat silver hair, trimmed silver moustache, round thin gold glasses, a cream linen shirt, navy trousers, bare feet with long neat feet. THE GIRL (drawings 5 to 8): an Indian girl of eleven, half his height, shiny black hair in a short bob with a cream hairband, a poppy-red cotton dress with short sleeves and big pockets, bare small neat feet. Polished, well-groomed, good-looking; warm natural skin, big round heads, neat hair, clean stylish modern clothes. Each person is identical in face, size, hair and clothes in all of their own drawings. All hands are empty. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "lie",
+     "draw": "the grandfather, lying flat on his back, seen exactly from the side, head to the left, long legs straight, both feet pointing up at the right, hands folded on his chest, trying to look comfortable, no bed drawn"
+    },
+    {
+     "name": "pace",
+     "draw": "the grandfather, seen exactly from the side walking heel-to-toe to the right, one foot placed directly in front of the other and touching it, arms out for balance, looking down"
+    },
+    {
+     "name": "puzzled",
+     "draw": "the grandfather, facing the viewer, one hand on his hip, the other hand scratching his head, politely baffled"
+    },
+    {
+     "name": "content",
+     "draw": "the grandfather, facing the viewer, arms opened wide in delight, standing on his toes, a big happy moment"
+    },
+    {
+     "name": "tiptoe",
+     "draw": "the girl, seen exactly from the side walking heel-to-toe to the right, one foot placed directly in front of the other and touching it, arms out for balance, looking down"
+    },
+    {
+     "name": "gasp",
+     "draw": "the girl, facing the viewer, both hands on her cheeks, jumping back with one foot off the ground, a huge shocked moment"
+    },
+    {
+     "name": "spread",
+     "draw": "the girl, facing the viewer, both arms stretched out wide to the sides at shoulder height, fingers straight, as if showing a length"
+    },
+    {
+     "name": "kneel",
+     "draw": "the girl, kneeling and seen from the side facing right, bending forward, one arm reaching down in front of her with the finger pointing at the floor, detective-like"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "draw": "a grandfather's sunny bedroom seen straight on: cream walls, a tall window with red-flowering trees outside, a bookshelf, a round red rug rolled up at one side, a wide EMPTY space where a bed would stand, plain honey-coloured wooden floor across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "workshop",
+     "inset": 0.03,
+     "draw": "a modern, very tidy furniture workshop seen straight on: honey-coloured wood stacked by size, a big skylight, red hand tools hanging in neat rows, no writing, a long clear wooden workbench across the bottom quarter"
+    },
+    {
+     "name": "clothshop",
+     "inset": 0.03,
+     "draw": "an elegant bright fabric shop seen straight on: shelves of neatly rolled plain cloth in red, cream, sky blue and yellow, brass lamps, a wide clear cream counter across the bottom quarter"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a long airy verandah of a stylish family home seen side-on: white arches, a garden with red hibiscus beyond, cane chairs far to one side, a long clear plain pale stone floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "shoeworld",
+     "inset": 0.03,
+     "draw": "a cheerful landscape made of giant clean shoes of very different sizes standing like hills and houses, red, cream and sky blue, under a bright sky, a smooth flat cream path across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "evenland",
+     "inset": 0.03,
+     "draw": "a bright calm land where everything is exactly the same width: identical cream columns in one straight, evenly spaced row, blue sky between them, a perfectly flat polished cream floor across the bottom quarter with no marks on it"
+    },
+    {
+     "name": "tapehill",
+     "inset": 0.03,
+     "draw": "soft pastel hills with one giant plain poppy-red ribbon, completely blank, rolling over them like a road, pale blue sky, the ribbon lying flat and wide across the bottom quarter"
+    },
+    {
+     "name": "blanketland",
+     "inset": 0.03,
+     "draw": "a dreamy landscape made of giant soft folded cream and red blankets and pillows like rounded hills, morning light, a smooth flat cream mattress plain across the bottom quarter, wide empty middle"
+    }
+   ]
+  }
+ ]
+}
