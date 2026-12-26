@@ -1,0 +1,108 @@
+{
+ "palette": "warm marigold yellow as the clear hero colour, clear sky blue, soft terracotta, crisp white and pale lilac",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "The same Indian woman of about thirty in all eight drawings, an archaeologist: shoulder-length black wavy hair tucked behind her ears under a wide cream sun hat, sky-blue linen shirt with rolled sleeves, well-cut sand-coloured trousers, neat brown lace-up boots, a marigold-yellow scarf round her neck. Polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "walk",
+     "draw": "walking to the right in full stride, seen from the side, arms swinging, cheerful"
+    },
+    {
+     "name": "brush",
+     "draw": "kneeling on one knee, seen from the side facing right, one hand low in front of her as if brushing the ground with a tiny brush, the other hand on her knee"
+    },
+    {
+     "name": "found",
+     "draw": "kneeling, facing three-quarters to the right, both hands cupped in front of her at chest height as if holding something precious, delighted"
+    },
+    {
+     "name": "think",
+     "draw": "standing facing the viewer, one hand on her chin, the other arm folded, head tilted"
+    },
+    {
+     "name": "point",
+     "draw": "standing turned three-quarters to the right, one straight arm pointing to the right at shoulder height, the other hand on her hip, like a guide"
+    },
+    {
+     "name": "compare",
+     "draw": "standing facing the viewer, both hands held out palms up at different heights like a pair of scales, weighing two things"
+    },
+    {
+     "name": "listen",
+     "draw": "sitting on an unseen low stool, seen from the side facing right, leaning forward with elbows on her knees, chin on her hands, listening"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy, one arm high, the other hand holding her hat on her head"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "dig",
+     "inset": 0.03,
+     "draw": "a tidy archaeological dig on a sunny morning seen side-on: neat square trenches with clean straight edges and rope lines, white shade tents far at the back, scattered trees, wide blue sky, flat pale golden earth across the bottom quarter, wide empty middle",
+     "blur": 9
+    },
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "draw": "a bright stylish modern bedroom of a student seen straight on: a bed with white and yellow bedding at the left, a plain empty wooden chair near the centre, bookshelves, large window with sunshine, clean pale wooden floor across the bottom quarter"
+    },
+    {
+     "name": "museum",
+     "inset": 0.03,
+     "draw": "a bright modern museum hall seen straight on: high white walls, a long glass roof with daylight, a few clay pots in glass cases at the far sides, one large empty white display stand across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "lab",
+     "inset": 0.03,
+     "draw": "a sunny modern science laboratory seen straight on: large windows with trees outside, white shelves with glassware, one sleek cream-coloured machine at the right, a wide clear white bench across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Storybook places, softly glowing and pastel.",
+   "items": [
+    {
+     "name": "layers",
+     "inset": 0.03,
+     "draw": "a clean cut through the ground seen exactly side-on like a layer cake: a thin strip of green grass and blue sky at the very top, below it six wide horizontal bands of earth in cream, honey, peach, terracotta, rose and pale lilac, small stones, the whole centre plain and empty, a flat floor of pale swept earth across the bottom quarter, brightly lit"
+    },
+    {
+     "name": "village",
+     "inset": 0.03,
+     "draw": "a sunny small farming village of long ago seen side-on: simple neat mud-brick houses with flat roofs, a courtyard with a small unlit clay fireplace at the right, large clay jars, a field of grain and a river behind, blue sky, flat swept earth across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "timeroad",
+     "inset": 0.03,
+     "draw": "an imaginary glowing road through time seen side-on: one long straight pale path running from the left edge to the right edge across the bottom quarter, soft pastel hills behind it that change from lilac at the left through peach to fresh sky blue at the right, tiny plain milestones without writing, big empty bright sky"
+    },
+    {
+     "name": "archive",
+     "inset": 0.03,
+     "draw": "a light airy round reading room seen straight on: tall white shelves with old books, scrolls and boxes around the walls, a glass dome with sunshine, a wide clear pale wooden table across the bottom quarter, empty middle"
+    }
+   ]
+  }
+ ]
+}

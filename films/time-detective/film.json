@@ -1,0 +1,27 @@
+{
+ "title": "Who Lost This Toy 4,000 Years Ago?",
+ "chapter": "6-fees1-04",
+ "topic": "Timeline and Sources of History",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "archaeologist",
+  "timeline",
+  "Common Era",
+  "BCE",
+  "sources of history"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 1.0,
+  "5": 0.9,
+  "9": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated explainer, no vocals, 96 BPM, D major. Clarinet, celesta, soft hand drum, plucked santoor-like dulcimer, warm cello, upright bass, brushed percussion like a small broom. 0-12s quiet wonder, a music box of long ago; 12-40s dry, curious, gently comic, brushing and tapping; 40-62s small discoveries, each with a bell; 62-85s a long walking tune that steps backwards; 85-104s tender cello, a child's melody; 104-128s smiling, bright, playful, clean resolved ending."
+ }
+}
