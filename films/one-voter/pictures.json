@@ -1,0 +1,99 @@
+{
+ "palette": "deep teal, dark navy, golden yellow, coral, warm cream and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The same dignified Indian woman of about forty-five from a mountain village in all six drawings: grey-streaked black hair in a neat bun, warm smile, handwoven deep-red wrap dress with fine geometric borders, simple silver earrings, dark shawl, sturdy sandals. polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish clothes. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "walk",
+     "draw": "walking to the right, seen from the side, calm and sure"
+    },
+    {
+     "name": "finger",
+     "draw": "facing the viewer, proudly holding up her left index finger with a short dark ink line on the nail"
+    },
+    {
+     "name": "press",
+     "draw": "standing seen from the side facing right, one arm stretched forward and slightly down, index finger pressing an invisible button"
+    },
+    {
+     "name": "think",
+     "draw": "standing turned three-quarters to the right, hand on her chin"
+    },
+    {
+     "name": "look",
+     "draw": "bending slightly forward to the right, looking closely at something at chest height"
+    },
+    {
+     "name": "wave",
+     "draw": "standing facing the viewer, waving, warm smile"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "mountain",
+     "inset": 0.03,
+     "draw": "misty green Himalayan mountains at dawn seen side-on like a side-scrolling film: terraces, pine forest, waterfalls, rope bridge far away, a flat narrow path across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "hut",
+     "inset": 0.03,
+     "draw": "a small neat wooden village schoolhouse in the mountains seen straight on in morning light, prayer-free plain cloth bunting, flowers, stone yard across the bottom quarter, no flags, no people"
+    },
+    {
+     "name": "booth",
+     "inset": 0.03,
+     "draw": "the inside of a simple wooden classroom used as a voting room seen straight on: windows with mountain light, a wide table across the bottom right, blank papers, clear floor across the bottom quarter, no posters"
+    },
+    {
+     "name": "city",
+     "inset": 0.03,
+     "draw": "a busy modern Indian city street seen side-on at noon: colourful buildings, trees, blank shop signs, flat road across the bottom quarter, no people"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "scale",
+     "inset": 0.03,
+     "draw": "a grand dreamlike hall with enormous golden weighing-scale arches, marble floor across the bottom third, deep blue starry ceiling, seen straight on, no objects in the middle"
+    },
+    {
+     "name": "counting",
+     "inset": 0.03,
+     "draw": "a large counting hall at night seen straight on: long rows of tables under warm lamps, high windows, clear floor across the bottom third, no people, no symbols"
+    },
+    {
+     "name": "track",
+     "inset": 0.03,
+     "draw": "a stadium running track at golden hour seen side-on like a side-scrolling film, blank coloured banners, flat red track across the bottom third, no people"
+    },
+    {
+     "name": "sunset",
+     "inset": 0.03,
+     "draw": "the same green mountains at a glorious golden sunset seen side-on, long winding path, flat ground across the bottom quarter",
+     "lit": true
+    }
+   ]
+  }
+ ]
+}

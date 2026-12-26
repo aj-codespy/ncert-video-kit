@@ -1,0 +1,25 @@
+{
+ "title": "Why Build a Polling Station for One Person?",
+ "chapter": "8-hees1-05",
+ "topic": "Universal Franchise",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 1.35,
+ "ending": 7.5,
+ "mustSay": [
+  "universal adult franchise",
+  "secret ballot",
+  "Election Commission",
+  "constituency",
+  "first past the post",
+  "eighteen"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "3": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated explainer, no vocals, 98 BPM, G major. Plucky pizzicato strings, marimba, clarinet, upright bass, light percussion, mountain flute, warm strings, light snare. 0-12s curious and mysterious; 12-45s playful, bouncing; 45-80s building, adventurous; 80-105s big reveal, full and bright; 105-150s warm, tender, resolved ending."
+ }
+}
