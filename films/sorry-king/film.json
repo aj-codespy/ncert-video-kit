@@ -1,0 +1,30 @@
+{
+ "title": "The King Who Won and Said Sorry",
+ "chapter": "7-gees1-05",
+ "topic": "Ashoka, the king who chose peace",
+ "language": "en",
+ "voice": {
+  "elevenlabs": "MgKG6W05zBkvXijkNguO",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 7.5,
+ "mustSay": [
+  "Ashoka",
+  "Kalinga",
+  "edicts",
+  "Buddha",
+  "Prakrit"
+ ],
+ "pauses": {
+  "0": 1,
+  "2": 1.3,
+  "3": 1.4,
+  "default": 0.85
+ },
+ "music": {
+  "prompt": "Dark, cinematic orchestral instrumental for an animated historical epic: deep war drums, low strings, distant horns and a lone sarangi at 76 BPM in D minor. It starts tense and proud, surges into thundering drums within the first half minute, falls away to near silence and one grieving solo line, then slowly brightens with bansuri, warm strings and soft voices-like pads into a calm, noble D major sunrise. No vocals.",
+  "dips": []
+ }
+}

@@ -17,7 +17,7 @@ npm run film -- <step> ...
     script   my-film              check the script
     voices   my-film              hear your first line in every voice
     pictures my-film [--dry]      make the 1-3 picture sheets  (--dry shows the prompts, free)
-    cut      my-film              cut the sheets into clean pictures
+    cut      my-film [--4k]       cut the sheets into clean pictures  (--4k keeps every pixel, for a 4K render)
     grid     my-film              pictures with a pixel grid, for placing faces and props
     voice    my-film [--redo 4]   record the narration
     time     my-film [--draft]    find when every word is spoken  (--draft guesses, free, no voice needed)
@@ -28,7 +28,7 @@ npm run film -- <step> ...
     check    my-film              run every scene without rendering
     preview  my-film              open it in the browser
     look     my-film [--at 3,9.5] contact sheets of real frames  [--cloud] [--full]
-    render   my-film [--part 0-10] the finished mp4  [--cloud]
+    render   my-film [--part 0-10] the finished mp4  [--cloud] [--4k]
     patch    my-film 24-32        re-render only those seconds (cloud)
     fetch    my-film <render>     download a cloud render again if the connection dropped
     listen   my-film              is every word clear over the music?
@@ -138,7 +138,7 @@ const steps = {
   cut: async () => {
     const f = open(name);
     (await import('./pictures.mjs')).plan(f);
-    py(f, 'cut.py');
+    py(f, 'cut.py', ...(flags['4k'] ? ['--4k'] : []));
   },
   grid: () => py(open(name), 'grid.py'),
   voice: async () => (await import('./voice.mjs')).voice(open(name), {redo: flags.redo}),
@@ -164,7 +164,7 @@ const steps = {
     }),
   render: async () => {
     const [from, to] = typeof flags.part === 'string' ? flags.part.split('-').map(Number) : [];
-    await (await import('./render.mjs')).render(open(name), {inCloud: flags.cloud, from, to});
+    await (await import('./render.mjs')).render(open(name), {inCloud: flags.cloud, from, to, uhd: flags['4k']});
   },
   fetch: async () => (await import('./render.mjs')).fetchLater(open(name), rest[0] || stop('Which render?')),
   patch: async () => (await import('./render.mjs')).patch(open(name), rest.length ? rest : stop('Which seconds? e.g. 24-32 40-54')),

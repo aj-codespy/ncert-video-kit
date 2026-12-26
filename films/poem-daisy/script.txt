@@ -1,0 +1,12 @@
+Thirteen hundred years ago, a poet solved a puzzle about rhythm. This daisy is wearing the answer. So how does a flower know a poem?
+Start with your hands. In many Indian languages, a syllable is either short or long. A short one lasts one beat. Ta. A long one lasts two. Taaa.
+So how many rhythms can you make? With one beat, only one. With two beats, two: short short, or long.
+Three beats give you three. Four beats give you five. Five beats, and your fingers are in a knot. There has to be a cleverer way.
+There is. Every rhythm has to begin with something. Begin with a short, and you have four beats left to fill. Begin with a long, and you have three.
+So the rhythms of five are the rhythms of four, plus the rhythms of three. Five plus three is eight. No tapping needed.
+And it never stops. Each number is the two before it, added together. One, two, three, five, eight, thirteen, twenty-one, thirty-four.
+The scholar Virahanka wrote down this rule around the year seven hundred. And of course, he wrote it as a poem.
+Five hundred years later, an Italian mathematician wrote about the same numbers. His name was Fibonacci. Guess whose name they got.
+Now step into the garden, and count the petals on a daisy. Very often there are thirteen. Or twenty-one. Or thirty-four.
+The daisy has never heard a poem. The poem says nothing about daisies. And yet the same numbers live in both.
+So how many rhythms fit into eight beats? You do not have to try them all. Thirty-four. One for every petal on this flower.

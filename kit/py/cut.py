@@ -7,6 +7,7 @@ import json, os, sys
 import cv2, numpy as np
 
 RAW, OUT = 'work/sheets/', 'public/art/'
+UHD = '--4k' in sys.argv     # keeps every pixel of the sheet; art.json stays the same, so no scene moves
 disk = lambda n: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (n, n))
 
 
@@ -103,11 +104,11 @@ def items(s, art, report):
         ys, xs = slice(max(y - 8, 0), y + h + 8), slice(max(x - 8, 0), x + w + 8)
         p = c[ys, xs].copy()
         p[..., 3] *= lab[ys, xs] == i
-        p = shrink(p, s.get('maxWidth', 1400))
-        q = np.clip(p, 0, 255).astype(np.uint8)
+        big, p = p, shrink(p, s.get('maxWidth', 1400))
+        art[nm] = [p.shape[1], p.shape[0], 'webp']
+        q = np.clip(shrink(big, 9999) if UHD else p, 0, 255).astype(np.uint8)
         cv2.imwrite(f'{OUT}{nm}.webp', q, [cv2.IMWRITE_WEBP_QUALITY, 93])
-        art[nm] = [q.shape[1], q.shape[0], 'webp']
-        report.append((nm, q.shape[1], q.shape[0], rim(p, key)))
+        report.append((nm, p.shape[1], p.shape[0], rim(p, key)))
         if s.get('shadows'):                                                            # a flat silhouette, for cast shadows
             q = q.copy()
             q[..., :3] = (40, 22, 14)
@@ -130,13 +131,14 @@ def places(s, art):
             w2 = int(h * 2112 / 1188); c = c[:, (w - w2) // 2:(w - w2) // 2 + w2]
         else:
             c = c[(h - t) // 2:(h - t) // 2 + t]
-        c = cv2.resize(c, (2112, 1188), interpolation=cv2.INTER_AREA if c.shape[1] >= 2112 else cv2.INTER_LANCZOS4)
-        cv2.imwrite(f"{OUT}{it['name']}.jpg", c, [cv2.IMWRITE_JPEG_QUALITY, 90])
+        W2 = max(2112, c.shape[1]) if UHD else 2112
+        c = cv2.resize(c, (W2, round(W2 * 1188 / 2112)), interpolation=cv2.INTER_AREA if c.shape[1] >= W2 else cv2.INTER_LANCZOS4)
+        cv2.imwrite(f"{OUT}{it['name']}.jpg", c, [cv2.IMWRITE_JPEG_QUALITY, 94 if UHD else 90])
         art[it['name']] = [2112, 1188, 'jpg']
         # extra copies made from the same painting, for free: out of focus, and lit up by a warm light
         extra = {}
         if it.get('blur'):
-            extra['_blur'] = cv2.GaussianBlur(c, (0, 0), float(it['blur']))
+            extra['_blur'] = cv2.GaussianBlur(c, (0, 0), float(it['blur']) * W2 / 2112)
         if it.get('lit'):
             f = c.astype(np.float32) / 255
             f = np.power(f, .58) * np.array([.86, 1.02, 1.16], np.float32)

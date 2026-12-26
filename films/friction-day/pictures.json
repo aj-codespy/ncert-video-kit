@@ -1,0 +1,106 @@
+{
+ "palette": "cobalt blue, sunny yellow, tomato orange, mint, white marble and warm peach; bright, crisp, cheerful",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same stylish young Indian man of about twenty-four in all seven drawings: neat black hair swept back, a well-cut cobalt-blue suit, white shirt, tomato-orange tie, white sneakers. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round head. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "walk",
+     "draw": "side-on facing right, a confident long walking stride, arms swinging"
+    },
+    {
+     "name": "slip",
+     "draw": "side-on, falling backwards, both feet shooting out to the right, arms flung up, tie flying"
+    },
+    {
+     "name": "glide",
+     "draw": "side-on facing right, standing stiff and straight on both feet as if sliding helplessly, arms held out low for balance, leaning slightly back"
+    },
+    {
+     "name": "run",
+     "draw": "side-on facing right, running hard with big steps as if on the spot, elbows bent"
+    },
+    {
+     "name": "cling",
+     "draw": "side-on facing right, leaning at a steep angle with both arms stretched forward as if holding on to a pole"
+    },
+    {
+     "name": "sorry",
+     "draw": "facing the viewer, bowing slightly with both palms pressed together in apology"
+    },
+    {
+     "name": "stand",
+     "draw": "standing straight facing the viewer, arms relaxed a little away from his sides"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "draw": "a bright designer bedroom in the morning seen side-on: big window with a sunny city, blue and yellow furniture, round rug, polished wooden floor across the bottom quarter"
+    },
+    {
+     "name": "mall",
+     "inset": 0.03,
+     "draw": "a dazzling luxury shopping mall atrium seen side-on: shining white marble floor across the bottom quarter, glass lifts, plants, balconies, sunlight from a glass roof, no writing"
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "a beautiful sunny modern city boulevard seen side-on: trees, cafes with striped awnings, elegant buildings, wide clean empty road across the bottom third, no cars, no writing",
+     "blur": 9
+    },
+    {
+     "name": "park",
+     "inset": 0.03,
+     "draw": "a bright green park and football field seen side-on in sunshine: thick grass across the bottom third, flowering trees, a lake, towers far away"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "ridges",
+     "inset": 0.03,
+     "draw": "an imaginary landscape seen side-on: a polished table surface magnified thousands of times into a warm honey-coloured mountain range of jagged peaks and valleys that fills the bottom half, soft peach light and haze above"
+    },
+    {
+     "name": "wool",
+     "inset": 0.03,
+     "draw": "the inside of a woollen jumper magnified into a dreamy jungle: huge soft twisted orange and yellow yarn ropes crossing in depth, tiny fibres glowing in back light, large empty middle"
+    },
+    {
+     "name": "airfield",
+     "inset": 0.03,
+     "draw": "a bright seaside airport and harbour seen side-on: a runway across the bottom quarter, sparkling bay with a pier, blue sky with streaky clouds, a railway bridge far away, no vehicles"
+    },
+    {
+     "name": "square",
+     "inset": 0.03,
+     "draw": "a grand sunny city square at noon seen straight on: a tall clock tower without numbers in the middle, fountains, flags, flower stalls, pale stone floor across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

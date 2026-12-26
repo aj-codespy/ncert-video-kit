@@ -18,6 +18,16 @@ npm run film -- render light-corner --cloud
 
 `look --cloud` makes the contact sheets there too. `patch <film> 24-32` re-renders only those seconds and joins them into the finished film without touching the rest. Use even seconds.
 
+For a 4K film, keep every pixel of the painted sheets first, then draw everything at twice the size:
+
+```bash
+npm run film -- cut light-corner --4k
+npm run film -- render light-corner --cloud --4k
+npm run film -- cut light-corner
+```
+
+The film is saved beside the normal one as `light-corner-4k.mp4`. The last line puts the small pictures back, which are the ones to commit.
+
 If the download drops, it goes on where it stopped. If it still fails, `fetch <film> <render>` gets the finished film again without paying twice.
 
 No Chrome on the machine, or no way to download one? `CHROME=/path/to/chrome npm run film -- look <film>` uses the one you have.

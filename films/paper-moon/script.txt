@@ -1,0 +1,12 @@
+This is a sheet of paper. That is the Moon. With nothing but folding, you could get from one to the other. So how many folds would it take? A thousand? A million?
+Take very thin paper: one thousandth of a centimetre. Fold it once, and it is two layers thick. Again, four. Again, eight. Every fold doubles it.
+Ten folds, and it is one centimetre thick. About as thick as your finger. The Moon is not worried.
+Seventeen folds: one hundred and thirty-one centimetres. It is up to your chin. And this is where doubling stops being polite.
+Twenty folds, and it is through the roof: ten metres. Twenty-six folds: six hundred and seventy metres. One more, and you are looking down on the tallest building in the world.
+Thirty folds. More than ten kilometres. Wave to the aeroplanes.
+Here is the trick. Adding climbs one step at a time. Doubling jumps. Every new fold adds as much as the whole tower you have built so far.
+There is a short way to write it. Two, multiplied by itself thirty times, is two to the power thirty. That small raised number is the exponent. Here, it simply counts your folds.
+And every ten folds make the tower one thousand and twenty-four times taller. Ten folds, a centimetre. Twenty, ten metres. Thirty, ten kilometres. Forty, almost eleven thousand kilometres.
+Forty-five folds, and the Moon fills the whole sky. Now fold it just once more. Forty-six. And you have sailed straight past it.
+This is called exponential growth. For a long time, it looks like nothing. And then, suddenly, it is everything.
+Real paper gives up after about seven folds. Go on, try it. But look at that sheet in your hand once more. One thin page. Only forty-six folds from the Moon.

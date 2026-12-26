@@ -1,0 +1,119 @@
+{
+ "palette": "turquoise water, sunflower yellow, coral, raspberry, leaf green and white; bright, lush, sunlit",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "magenta",
+   "size": "4K",
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same young Indian woman naturalist of about twenty-five in all six drawings: long wavy black hair in a loose low ponytail, wide straw hat with a yellow ribbon, crisp white shirt with rolled sleeves, leaf-green trousers, tan boots, small canvas shoulder bag. Upper-middle-class, polished, well-groomed, bright and curious; warm natural skin, big round head. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "notes",
+     "draw": "standing three-quarters to the right, writing in a small open notebook"
+    },
+    {
+     "name": "crouch",
+     "draw": "crouching low, side-on facing right, one hand on her knee, looking down at something on the ground in front of her"
+    },
+    {
+     "name": "spy",
+     "draw": "three-quarters to the right, holding binoculars up to her face with both hands, elbows out"
+    },
+    {
+     "name": "aha",
+     "draw": "facing the viewer, one finger raised, delighted"
+    },
+    {
+     "name": "puzzled",
+     "draw": "facing the viewer, one hand holding the brim of her hat, the other palm up, puzzled"
+    },
+    {
+     "name": "strollby",
+     "draw": "side-on facing right, walking happily, one hand holding the strap of her bag"
+    }
+   ]
+  },
+  {
+   "name": "creatures",
+   "kind": "props",
+   "key": "magenta",
+   "size": "4K",
+   "rows": 2,
+   "about": "Beautiful, slightly stylised animals and plants for an animated nature film, seen exactly side-on, facing right, crisp and rich in colour, lit from above.",
+   "items": [
+    {
+     "name": "fish",
+     "draw": "a plump charming golden-orange and white pond fish, side-on facing right, fins spread, plain round eye socket area left blank"
+    },
+    {
+     "name": "larva",
+     "draw": "a dragonfly larva, side-on facing right, stout brown-green body, six legs, big head"
+    },
+    {
+     "name": "dragonbody",
+     "draw": "the body of a splendid emerald and turquoise dragonfly WITHOUT any wings, side-on facing right, long thin striped tail, huge ruby-red round eyes, legs tucked"
+    },
+    {
+     "name": "dragonwing",
+     "draw": "one single long transparent dragonfly wing with fine veins, lying horizontally, root at the left"
+    },
+    {
+     "name": "bee",
+     "draw": "a round fluffy honeybee WITHOUT wings, side-on facing right, golden and dark brown stripes, tiny balls of yellow pollen on its legs"
+    },
+    {
+     "name": "wingleft",
+     "draw": "the butterfly's two left wings, orange with dark edges"
+    },
+    {
+     "name": "wingright",
+     "draw": "the butterfly's two right wings, the mirror image"
+    },
+    {
+     "name": "bloom",
+     "draw": "a bush with many bright golden-yellow five-petalled flowers and small leaves"
+    },
+    {
+     "name": "baldbush",
+     "draw": "the same bush with leaves only and two small closed buds"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "pondfull",
+     "inset": 0.03,
+     "draw": "a gorgeous sunlit garden of a country villa seen straight on: a round clear blue pond in the middle with stone edge, masses of golden, coral and white flowers all around it, a pale villa and tall trees behind, blue sky",
+     "blur": 9
+    },
+    {
+     "name": "pondbare",
+     "inset": 0.03,
+     "draw": "the same kind of sunlit villa garden seen straight on: a round clear blue pond in the middle with stone edge, only plain green grass and leafy bushes around it with almost no flowers, tall trees behind, blue sky"
+    },
+    {
+     "name": "underwater",
+     "inset": 0.03,
+     "draw": "the inside of a clear garden pond seen side-on: turquoise water with bright sunbeams, waving green water plants, lotus stems going up, pebbles and roots on the floor, the shining surface at the very top, large open middle"
+    },
+    {
+     "name": "meadow",
+     "inset": 0.03,
+     "draw": "a flower meadow seen from an insect's eye height in bright sun: giant golden, coral and white blossoms and stems at the left and right edges, soft green and blue bokeh, large open sky in the middle"
+    }
+   ]
+  }
+ ]
+}

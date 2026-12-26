@@ -1,0 +1,101 @@
+{
+ "palette": "brilliant sky blue, snow white, turquoise sea, sunlit gold, coral orange and fresh green; bright and luminous",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same young Indian woman mountaineer of about twenty-six in all six drawings: long black plait over one shoulder, a bright coral-orange down jacket with a navy yoke, navy climbing trousers, coral boots, snow goggles pushed up on her forehead, cream woollen cap. Polished, well-groomed, confident; warm natural skin, big round head. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "climb",
+     "draw": "side-on facing right, taking a big step uphill, leaning forward, one hand on her raised knee"
+    },
+    {
+     "name": "pick",
+     "draw": "down on one knee, turned three-quarters to the right, one hand reaching to the ground to pick something up"
+    },
+    {
+     "name": "stone",
+     "draw": "standing three-quarters to the right, one open palm held out in front of her at chest height, looking down at it closely (nothing in the hand)"
+    },
+    {
+     "name": "amazed",
+     "draw": "facing the viewer, both arms thrown wide, head back, astonished"
+    },
+    {
+     "name": "push",
+     "draw": "side-on facing right, leaning far forward, both arms straight, pushing something heavy along the floor at knee height"
+    },
+    {
+     "name": "triumph",
+     "draw": "standing tall facing the viewer, one arm raised high in triumph, the other on her hip"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "summit",
+     "inset": 0.03,
+     "draw": "the snowy highest summit of the Himalayas on a brilliant blue morning seen straight on: sparkling white ridge with grey rock showing, endless lower peaks in golden light behind, flat snow across the bottom quarter"
+    },
+    {
+     "name": "seafloor",
+     "inset": 0.03,
+     "draw": "a sunlit warm shallow ancient sea seen under water, side-on: turquoise water with bright rays, a sandy floor with flower-like sea lilies on stalks, spiral shells, soft corals in coral, gold and lilac, large open middle; no fish"
+    },
+    {
+     "name": "gondwana",
+     "inset": 0.03,
+     "draw": "a lush prehistoric coast seen from high above on a sunny day: huge green land with giant ferns, rivers and hills meeting a turquoise sea, white beaches, soft clouds"
+    },
+    {
+     "name": "ocean",
+     "inset": 0.03,
+     "draw": "a wide sparkling tropical ocean in bright sun seen from high above at a slant, a few cloud shadows, tiny green islands at the horizon, empty middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "home",
+     "inset": 0.03,
+     "draw": "an elegant sunny living room in a hill villa seen side-on: polished wooden floor across the bottom third, a plain cream wall at the right side, big windows with mountains, flowers, brass lamps"
+    },
+    {
+     "name": "folds",
+     "inset": 0.03,
+     "draw": "a gigantic sunlit Himalayan cliff showing thick bands of rock in cream, rust, gold and slate blue, bent into huge smooth waves like folded cloth, blue sky, a green valley at the foot"
+    },
+    {
+     "name": "valley",
+     "inset": 0.03,
+     "draw": "a bright Himalayan valley in summer seen side-on: a turquoise river running from snowy peaks through terraced green fields and blossoming trees, villages with slate roofs, flowers in front"
+    },
+    {
+     "name": "delta",
+     "inset": 0.03,
+     "draw": "a wide golden river mouth meeting a blue sea at sunrise seen from above at a slant, green mangrove islands, winding silver channels, soft pink clouds"
+    }
+   ]
+  }
+ ]
+}

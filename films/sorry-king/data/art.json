@@ -1,0 +1,92 @@
+{
+ "victory": [
+  1066,
+  1372,
+  "webp"
+ ],
+ "command": [
+  1285,
+  1229,
+  "webp"
+ ],
+ "walkslow": [
+  711,
+  1172,
+  "webp"
+ ],
+ "kneeldown": [
+  1019,
+  867,
+  "webp"
+ ],
+ "folded": [
+  714,
+  1299,
+  "webp"
+ ],
+ "speak": [
+  864,
+  1341,
+  "webp"
+ ],
+ "touch": [
+  868,
+  1309,
+  "webp"
+ ],
+ "carver": [
+  764,
+  1244,
+  "webp"
+ ],
+ "camp": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "camp_blur": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "afterwar": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "throne": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "throne_lit": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "kalinga": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "rockdawn": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "road": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "sarnath": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "nightpath": [
+  2112,
+  1188,
+  "jpg"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "palette": "golden-shower yellow, turquoise sea, lush leaf green, hot coral, white and marigold; bright, sunny, saturated",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same elegant Indian grandmother of about sixty-eight in all seven drawings: silver hair in a neat low bun with a small white flower, a fine raspberry-pink silk sari with a broad gold border and a cream blouse, pearl earrings, slim gold bangles, flat sandals. Graceful, wealthy, well-groomed, mischievous; warm natural skin, big round head. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "tea",
+     "draw": "standing three-quarters to the right, holding a white cup and saucer in both hands at chest height"
+    },
+    {
+     "name": "look",
+     "draw": "side-on facing right, one hand shading her eyes, looking far away"
+    },
+    {
+     "name": "count",
+     "draw": "facing the viewer, holding up one hand and counting on its fingers with the other"
+    },
+    {
+     "name": "hop",
+     "draw": "side-on facing right, hopping on one bare foot, holding her sari hem up with both hands, elbows out"
+    },
+    {
+     "name": "breeze",
+     "draw": "three-quarters to the right, arms open wide, leaning into a strong wind from the right, sari end flying out behind her"
+    },
+    {
+     "name": "umbrella",
+     "draw": "standing straight facing the viewer, holding an open bright yellow umbrella above her head with one hand, other hand on her hip"
+    },
+    {
+     "name": "palm",
+     "draw": "three-quarters to the right, one arm stretched out in front with the palm turned up as if to catch the first raindrop"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "villa",
+     "inset": 0.03,
+     "draw": "the wide veranda of a beautiful white seaside villa on the coast of Kerala in bright sun seen straight on: carved pillars, cane chairs, flower pots, a large golden shower tree hanging full of long yellow blossom at the left, turquoise sea behind, clear tiled floor across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "beach",
+     "inset": 0.03,
+     "draw": "a brilliant tropical beach at noon seen side-on: golden sand on the left half and sparkling turquoise sea on the right half, coconut palms far left, blazing blue sky, no umbrellas"
+    },
+    {
+     "name": "plains",
+     "inset": 0.03,
+     "draw": "the hot northern plains of India in high summer seen side-on: golden harvested fields, a few dusty trees, a distant fort, shimmering heat, huge pale-gold sky"
+    },
+    {
+     "name": "ocean",
+     "inset": 0.03,
+     "draw": "a wide deep-blue tropical ocean in sunshine seen side-on from a low height, rolling waves in the bottom third, gigantic white and lilac monsoon clouds towering at the left horizon, blue sky at the right"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "ghats",
+     "inset": 0.03,
+     "draw": "a long steep wall of lush green mountains seen side-on in cross view: jungle and many silver waterfalls on the left slope, the summit in the middle, dry golden plateau on the right slope, dramatic bright sky above"
+    },
+    {
+     "name": "meghalaya",
+     "inset": 0.03,
+     "draw": "the misty green hills of Meghalaya seen straight on: tall waterfalls falling off cliffs, a living root bridge, glowing wet leaves, sunbeams, a flat stone ledge across the bottom fifth"
+    },
+    {
+     "name": "winter",
+     "inset": 0.03,
+     "draw": "the same kind of northern Indian fields in cool clear winter morning light seen side-on: green wheat, thin mist, pale blue sky, far snowy mountains"
+    },
+    {
+     "name": "eastcoast",
+     "inset": 0.03,
+     "draw": "the palm-lined east coast of Tamil Nadu under a soft silver-blue shower seen side-on: rice fields shining like mirrors, a carved stone temple tower far away, sea at the right, bright gap in the clouds"
+    }
+   ]
+  }
+ ]
+}

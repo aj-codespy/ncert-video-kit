@@ -1,0 +1,28 @@
+{
+ "title": "The Day Friction Quit",
+ "chapter": "8-hecu1-05",
+ "topic": "Friction",
+ "language": "en",
+ "voice": {
+  "elevenlabs": "9PvnT6XRzlljoaDG6Knu",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 7.5,
+ "mustSay": [
+  "friction",
+  "contact force",
+  "surface",
+  "motion"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "6": 1,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Cheerful, comic big-band style instrumental for a slapstick animated film: bouncy clarinet, muted brass, xylophone, plucked double bass and light swing drums at 126 BPM in B flat major. It starts tidy and polite, slips into cartoonish sliding chaos through the middle with trombone slides, then lands in a proud, sunny, satisfied finish. No vocals.",
+  "dips": []
+ }
+}

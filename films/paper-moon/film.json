@@ -1,0 +1,28 @@
+{
+ "title": "How Many Folds to Reach the Moon?",
+ "chapter": "8-hegp1-02",
+ "topic": "Exponential growth",
+ "language": "en",
+ "voice": {
+  "elevenlabs": "bajNon13EdhNMndG3z05",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 7.5,
+ "mustSay": [
+  "doubles",
+  "exponent",
+  "to the power",
+  "exponential"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "9": 1,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Bright, building orchestral-pop instrumental for an animated adventure: bouncing piano, plucked strings, claps and glockenspiel at 112 BPM in D major. It begins small and playful with a single piano, adds a layer again and again as it climbs, reaches a soaring, spacious peak about two thirds in, then settles into a gentle, smiling ending. No vocals.",
+  "dips": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "title": "How Does a Daisy Know a Poem?",
+ "chapter": "7-gegp1-06",
+ "topic": "The Virahanka-Fibonacci numbers",
+ "language": "en",
+ "voice": {
+  "elevenlabs": "vYENaCJHl4vFKNDYPr8y",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 7.5,
+ "mustSay": [
+  "Virahanka",
+  "Fibonacci",
+  "rhythm",
+  "beats",
+  "syllable"
+ ],
+ "pauses": {
+  "1": 1,
+  "6": 0.9,
+  "default": 0.75
+ },
+ "music": {
+  "prompt": "Radiant, rhythmic Indian fusion instrumental for an animated film: tabla, hand claps, kanjira, marimba, sitar and warm strings at 96 BPM in E major. It starts with sparse claps and a single plucked line, adds one interlocking pattern after another through the middle until it dances, then thins to a tender, blossoming finish. No vocals.",
+  "dips": []
+ }
+}

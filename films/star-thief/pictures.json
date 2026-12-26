@@ -1,0 +1,103 @@
+{
+ "palette": "midnight blue, deep indigo, amber street-light gold, neon coral and cyan, silver starlight; dark, rich and cinematic",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same young Indian man of about thirty, a stylish detective, in all six drawings: neat black hair with a side parting, a long midnight-navy coat with the collar up, mustard-yellow scarf, charcoal trousers, polished brown shoes. Handsome, well-groomed, polished; warm natural skin, big round head. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "sneak",
+     "draw": "side-on facing right, walking with long careful steps, coat swinging, one hand in his pocket"
+    },
+    {
+     "name": "torch",
+     "draw": "standing three-quarters to the right, one arm raised high holding a small torch pointing up to the upper right"
+    },
+    {
+     "name": "lens",
+     "draw": "leaning forward to the right, holding a round magnifying glass up in front of his face"
+    },
+    {
+     "name": "gaze",
+     "draw": "standing seen from behind, head tipped back looking up, hands in coat pockets"
+    },
+    {
+     "name": "accuse",
+     "draw": "facing the viewer, one arm stretched out pointing sharply to the right, coat flaring"
+    },
+    {
+     "name": "switch",
+     "draw": "side-on facing right, one arm stretched up and forward with one finger out, as if pressing a wall switch at head height"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "roof",
+     "inset": 0.03,
+     "draw": "a penthouse roof terrace at night seen straight on: sleek railings, plants, a water tank, glowing skyscrapers all around, a hazy amber-violet sky with no stars, large empty sky in the upper two thirds, flat floor across the bottom fifth"
+    },
+    {
+     "name": "nubra",
+     "inset": 0.03,
+     "draw": "a high desert valley in Ladakh at night seen straight on: sand dunes, a white monastery on a hill, snowy mountains, a very deep clear blue-black sky with no stars painted, sky filling the upper two thirds"
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "an elegant shopping boulevard at night after rain seen side-on: round street lamps, bright shop windows without any writing, neon shapes, wet reflecting pavement across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "cityair",
+     "inset": 0.03,
+     "draw": "a huge modern city at night seen from high above at a slant, thousands of golden and white lights, avenues like glowing rivers, thick luminous amber haze above it, dark sky at the very top"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "haze",
+     "inset": 0.03,
+     "draw": "the inside of a glowing night haze high above a city: drifting layers of smoke and dust lit amber and coral from below, dark indigo above, large soft empty middle"
+    },
+    {
+     "name": "caravan",
+     "inset": 0.03,
+     "draw": "a moonless desert night seen side-on: rolling blue dunes, a distant campfire glow, a very deep clear indigo sky with no stars painted filling the upper two thirds"
+    },
+    {
+     "name": "cotnight",
+     "inset": 0.03,
+     "draw": "a sleeping village courtyard in central India at night seen straight on: painted mud walls, a big tree, clay pots, warm lamp in a doorway, deep blue sky with no stars painted filling the upper half"
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a cosy stylish apartment study at night seen side-on: bookshelves, a brass desk lamp, a big window with the city glowing outside, a plain wall at the right, clear floor across the bottom fifth",
+     "lit": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "palette": "sunset coral, apricot, golden yellow, sky blue, turquoise, polished silver and warm cream; bright and luminous",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "magenta",
+   "size": "4K",
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same Indian girl of about twelve in all seven drawings: glossy black hair in a high ponytail tied with a yellow ribbon, an elegant turquoise party dress with a white collar and short sleeves, white shoes, small gold earrings. Upper-middle-class, polished, well-groomed, lively; warm natural skin, big round head. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "lean",
+     "draw": "standing, turned three-quarters to the right, leaning forward from the waist with both hands behind her back, looking curiously at something at face height"
+    },
+    {
+     "name": "hold",
+     "draw": "standing turned three-quarters to the right, right arm stretched out in front at face height, hand closed as if holding a spoon upright (no spoon drawn)"
+    },
+    {
+     "name": "shock",
+     "draw": "facing the viewer, both hands on her cheeks, body leaning back in surprise"
+    },
+    {
+     "name": "front",
+     "draw": "standing perfectly straight and symmetrical, facing the viewer exactly, arms relaxed a little away from her sides"
+    },
+    {
+     "name": "point",
+     "draw": "facing the viewer, one arm pointing up and to the right, the other hand on her hip"
+    },
+    {
+     "name": "think",
+     "draw": "standing three-quarters to the left, one hand on her chin, thinking"
+    },
+    {
+     "name": "proud",
+     "draw": "facing the viewer, arms folded, chin up, very pleased with herself"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "rooftop",
+     "inset": 0.03,
+     "draw": "a glamorous rooftop restaurant at golden hour seen straight on: white tablecloths, glass balustrade, hanging lights, flowers, a glittering modern Indian city skyline and a peach and turquoise sky behind; an empty table top across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "table",
+     "inset": 0.03,
+     "draw": "a close view across an elegant dinner table: white linen, crystal glasses, folded napkins and flowers at the far left and right edges, a big softly blurred sunset city in the middle; a wide empty tablecloth across the bottom third"
+    },
+    {
+     "name": "dressing",
+     "inset": 0.03,
+     "draw": "a bright elegant dressing room in a beautiful home seen straight on, cream and apricot walls, morning sun, one very large empty flat wall mirror frame in the centre with plain pale glass, clear floor across the bottom fifth"
+    },
+    {
+     "name": "cave",
+     "inset": 0.03,
+     "draw": "the inside of a gigantic polished silver bowl imagined as a dreamy cave of mirror-smooth metal, seen straight on: sweeping curved silver walls catching gold, coral and turquoise light, large empty middle, smooth floor"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "clinic",
+     "inset": 0.03,
+     "draw": "a cheerful modern dental clinic seen straight on, white and turquoise, big sunny window, plants, lamp, a clean empty middle"
+    },
+    {
+     "name": "road",
+     "inset": 0.03,
+     "draw": "a sunny coastal highway seen from behind the wheel height, straight road running to the horizon between a sparkling turquoise sea and golden hills with palms, bright blue sky with small clouds"
+    },
+    {
+     "name": "observatory",
+     "inset": 0.03,
+     "draw": "a large telescope dome open on a mountain top at deep blue dusk with a rich starry sky and pink horizon, seen straight on, the slit of the dome open, empty flat platform across the bottom fifth",
+     "lit": true
+    },
+    {
+     "name": "lobby",
+     "inset": 0.03,
+     "draw": "a dazzling round luxury hotel lobby seen through a wide angle: marble floor, tall windows, chandeliers, plants, bright daylight, big empty centre"
+    }
+   ]
+  }
+ ]
+}

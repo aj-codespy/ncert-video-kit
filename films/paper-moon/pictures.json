@@ -1,0 +1,105 @@
+{
+ "palette": "sunny yellow, sky blue, crisp white, coral, mint accents and soft lilac; bright, airy, sunlit",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same Indian boy of about thirteen in all seven drawings: neat short wavy black hair, bright yellow hoodie with a white stripe across the chest, navy joggers, clean white sneakers. Upper-middle-class, polished, well-groomed, lively; warm natural skin, big round head. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "fold",
+     "draw": "standing turned three-quarters to the right, both arms forward at waist height, palms flat and pressing down hard on something invisible"
+    },
+    {
+     "name": "show",
+     "draw": "facing the viewer, both arms forward holding up an invisible sheet between his two hands at chest height, hands open as if pinching its top corners"
+    },
+    {
+     "name": "lookup",
+     "draw": "standing side-on facing right, head tipped far back, one hand shading his eyes, looking straight up"
+    },
+    {
+     "name": "reach",
+     "draw": "on tiptoe facing the viewer, one arm stretched as high as it goes"
+    },
+    {
+     "name": "ride",
+     "draw": "crouching low, knees bent, both arms out sideways for balance, as if standing on something that is shooting upwards"
+    },
+    {
+     "name": "wave",
+     "draw": "facing the viewer, waving happily with one raised hand, other arm relaxed"
+    },
+    {
+     "name": "shrug",
+     "draw": "facing the viewer, both palms up, shoulders raised, smiling shrug"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "flat",
+     "inset": 0.03,
+     "draw": "a bright luxurious high-rise living room in the morning seen straight on: floor-to-ceiling windows, white sofa, plants, art, a pale full moon faint in a blue morning sky outside, a wide clear wooden table top across the bottom quarter"
+    },
+    {
+     "name": "balcony",
+     "inset": 0.03,
+     "draw": "a sunny penthouse terrace garden high above a modern green Indian city seen straight on, glass balustrade, flowers, blue sky with small white clouds, clear tiled floor across the bottom fifth"
+    },
+    {
+     "name": "towers",
+     "inset": 0.03,
+     "draw": "a gleaming desert city of glass skyscrapers beside a turquoise sea in bright daylight, seen from high up, one extremely tall slim stepped silver tower standing a little left of the middle, large open sky"
+    },
+    {
+     "name": "highsky",
+     "inset": 0.03,
+     "draw": "the sky at the height where aeroplanes fly, seen side-on: brilliant blue above, a sunlit sea of fluffy white clouds below, gentle curve of the horizon"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "orbit",
+     "inset": 0.03,
+     "draw": "the bright blue Earth with white swirling clouds curving across the bottom quarter, seen from space, deep indigo space with fine stars and a soft violet glow above, large empty middle"
+    },
+    {
+     "name": "moonland",
+     "inset": 0.03,
+     "draw": "the surface of the Moon in bright sunlight seen straight on: silver-white dunes and craters, indigo starry sky, the small blue Earth far away in the upper right corner, flat ground across the bottom third"
+    },
+    {
+     "name": "steps",
+     "inset": 0.03,
+     "draw": "a dreamlike bright landscape made only of folded white paper seen side-on: giant paper steps climbing from left to right, paper hills, paper clouds, sky-blue and apricot light, large empty sky"
+    },
+    {
+     "name": "desk",
+     "inset": 0.03,
+     "draw": "a sunny study desk seen straight on and very close: wooden top across the bottom third, blurred colourful books, pencils, a globe and a window with leaves behind"
+    }
+   ]
+  }
+ ]
+}

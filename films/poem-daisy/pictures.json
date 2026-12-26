@@ -1,0 +1,111 @@
+{
+ "palette": "marigold, raspberry pink, daisy white and yolk yellow, leaf green, sky blue and warm ivory; bright and joyful",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "rows": 2,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three characters, eight drawings in two rows of four. THE GIRL: the same Indian girl of about fourteen in five drawings, long black plait with a white flower, marigold-yellow silk kurta with raspberry-pink trim, white leggings, golden sandals. THE POET: the same Indian scholar of about forty in two drawings, short dark beard, hair in a neat topknot, ivory dhoti and a rust-red shawl over one shoulder, simple gold earrings. THE ITALIAN: a medieval Italian scholar of about thirty-five in one drawing, long deep-blue robe, round red cap, light olive skin. All polished, well-groomed, dignified; big round heads. Each character is identical in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "clap",
+     "draw": "THE GIRL facing the viewer, hands about to clap in front of her chest, a gap between the palms"
+    },
+    {
+     "name": "tap",
+     "draw": "THE GIRL sitting cross-legged facing the viewer, both hands tapping her knees"
+    },
+    {
+     "name": "tangle",
+     "draw": "THE GIRL facing the viewer, looking at her ten spread fingers, confused, elbows out"
+    },
+    {
+     "name": "kneel",
+     "draw": "THE GIRL kneeling on one knee side-on facing right, reaching one hand forward and slightly down to touch a flower (no flower drawn)"
+    },
+    {
+     "name": "dance",
+     "draw": "THE GIRL in a joyful dance pose facing the viewer, one arm curved above her head, one foot lifted"
+    },
+    {
+     "name": "poet",
+     "draw": "THE POET sitting cross-legged three-quarters to the right, writing with a stylus on a long palm-leaf held on his knee"
+    },
+    {
+     "name": "idea",
+     "draw": "THE POET standing facing the viewer, one finger raised, delighted"
+    },
+    {
+     "name": "italian",
+     "draw": "THE ITALIAN standing three-quarters to the left, holding an open book in one hand, the other hand raised, looking pleased"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "draw": "a glorious sunny villa garden seen straight on: a wide lawn, white daisies and marigolds everywhere, rose arches, a stone fountain, a pale yellow mansion far behind, blue sky, flat grass across the bottom quarter"
+    },
+    {
+     "name": "daisies",
+     "inset": 0.03,
+     "draw": "a daisy meadow seen from an insect's eye height, looking up: giant green stems and leaves at the left and right edges, brilliant blue sky with small clouds and sunbeams filling the large empty middle"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a grand modern concert hall seen from the stage side: warm wooden waves on the ceiling, golden lights, empty red seats, a wide clear polished stage floor across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "music",
+     "inset": 0.03,
+     "draw": "a bright elegant music room at home seen straight on: large windows, carpets, tabla, tanpura and sitar standing at the far left and right edges, sunlight on a clear wooden floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "scholar",
+     "inset": 0.03,
+     "draw": "the airy courtyard of an ancient Indian place of learning around the year 700 seen straight on: carved sandstone pillars, a lotus pool, shelves of palm-leaf manuscripts, a big tree with sunlight, clear stone floor across the bottom quarter"
+    },
+    {
+     "name": "pisa",
+     "inset": 0.03,
+     "draw": "a sunny medieval Italian port city around the year 1200 seen side-on: pink and cream stone houses, sailing ships, striped cathedral far away, blue sea, clear stone quay across the bottom quarter"
+    },
+    {
+     "name": "stairs",
+     "inset": 0.03,
+     "draw": "a dreamlike bright landscape seen side-on: a staircase of glowing marigold and raspberry blocks each much taller than the last climbing to the right into a sky of soft pink clouds"
+    },
+    {
+     "name": "night",
+     "inset": 0.03,
+     "draw": "a magical garden at dusk seen straight on: deep violet-blue sky, hanging lanterns, thousands of white daisies glowing, clear grass across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

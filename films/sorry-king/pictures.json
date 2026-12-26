@@ -1,0 +1,112 @@
+{
+ "palette": "deep crimson, burnt orange torchlight, midnight indigo, black smoke, then rose and pale gold dawn; dark, rich and cinematic",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "rows": 2,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two characters, eight drawings in two rows of four. THE KING: the same powerful Indian emperor of about thirty-eight in seven drawings, strong build, short dark beard, a crimson and gold turban with a jewel, gold necklace and armbands, deep crimson cloak over an ivory dhoti with a gold belt. THE CARVER: an Indian stone carver of about fifty in one drawing, grey hair tied back, indigo cloth, bare arms. Both dignified, well-groomed; big round heads. The king is identical in every drawing. Every pose is powerful, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "victory",
+     "draw": "THE KING standing tall facing the viewer, one arm raised high with a sword, cloak flying"
+    },
+    {
+     "name": "command",
+     "draw": "THE KING side-on facing right, one arm stretched out pointing forward, cloak blowing back"
+    },
+    {
+     "name": "walkslow",
+     "draw": "THE KING side-on facing right, walking slowly, head bowed, arms hanging"
+    },
+    {
+     "name": "kneeldown",
+     "draw": "THE KING on one knee, three-quarters to the right, head bowed, one hand on the ground, the other over his heart"
+    },
+    {
+     "name": "folded",
+     "draw": "THE KING standing facing the viewer, eyes-down posture, both palms pressed together in front of his chest"
+    },
+    {
+     "name": "speak",
+     "draw": "THE KING three-quarters to the right, one open hand stretched out gently as if speaking to people"
+    },
+    {
+     "name": "touch",
+     "draw": "THE KING seen side-on facing right, one hand raised flat at head height as if touching a rock wall"
+    },
+    {
+     "name": "carver",
+     "draw": "THE CARVER side-on facing right, one arm forward holding a chisel at head height, the other raised with a hammer"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "camp",
+     "inset": 0.03,
+     "draw": "a vast ancient Indian war camp at night seen straight on: crimson and gold tents, hundreds of torches and fires stretching to the horizon, tall banners, smoke and stars, flat trampled ground across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "afterwar",
+     "inset": 0.03,
+     "draw": "an empty silent plain at blood-red dusk after an ancient battle seen side-on: broken chariot wheels, fallen banners and shields, drifting smoke, a river shining far away, black hills; no bodies, no people"
+    },
+    {
+     "name": "throne",
+     "inset": 0.03,
+     "draw": "the great pillared hall of an ancient Indian palace at night seen straight on: polished wooden and stone pillars, oil lamps, deep shadows, an empty golden throne on steps in the middle, shining floor across the bottom fifth",
+     "lit": true
+    },
+    {
+     "name": "kalinga",
+     "inset": 0.03,
+     "draw": "a rich ancient port city on the east coast of India at sunset seen from the sea side: wooden towers, palm trees, ships, temples and lamps, warm light on the water across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "rockdawn",
+     "inset": 0.03,
+     "draw": "a huge smooth granite boulder on a green hillside at first light seen straight on: the flat empty rock face fills the middle, mist in the valley behind, rose and gold sky, grass across the bottom sixth"
+    },
+    {
+     "name": "road",
+     "inset": 0.03,
+     "draw": "a long ancient Indian road at early morning seen side-on: young shade trees in rows, a round stone well, a small rest house with a thatched roof, fields and soft mist, clear dirt road across the bottom quarter"
+    },
+    {
+     "name": "sarnath",
+     "inset": 0.03,
+     "draw": "a peaceful green park with a brick stupa and small monasteries at golden sunrise seen straight on, large empty sky in the middle, flat grass across the bottom quarter"
+    },
+    {
+     "name": "nightpath",
+     "inset": 0.03,
+     "draw": "a dark forest path at blue night seen side-on: black trees, one moonbeam, fireflies, fog, clear ground across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

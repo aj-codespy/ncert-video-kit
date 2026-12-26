@@ -1,0 +1,28 @@
+{
+ "title": "Who Turned You Upside Down in a Spoon?",
+ "chapter": "8-hecu1-10",
+ "topic": "Spherical mirrors",
+ "language": "en",
+ "voice": {
+  "elevenlabs": "zJrRUu1KEcKH8qdpNaPJ",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 7.5,
+ "mustSay": [
+  "concave",
+  "convex",
+  "inverted",
+  "image"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "4": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Playful, elegant instrumental for an animated film: pizzicato strings, vibraphone, soft jazz brushes and a cheeky clarinet at 108 BPM in F major. It starts light and curious, opens into a shimmering sense of wonder in the middle, and ends warm, stylish and resolved. No vocals.",
+  "dips": []
+ }
+}

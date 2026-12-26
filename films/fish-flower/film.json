@@ -1,0 +1,29 @@
+{
+ "title": "How Does a Fish Grow a Flower?",
+ "chapter": "8-hecu1-12",
+ "topic": "How living things in a community depend on each other",
+ "language": "en",
+ "voice": {
+  "elevenlabs": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 7.5,
+ "mustSay": [
+  "pollen",
+  "larvae",
+  "biotic",
+  "abiotic",
+  "ecosystem"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "6": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Sunny, mischievous instrumental for an animated nature mystery: marimba, pizzicato strings, flute, ukulele and soft shakers at 110 BPM in G major. It starts sneaky and curious on tiptoe, becomes busy and buzzing through the middle with quick woodwinds, opens into a lush, happy bloom, and ends light and satisfied. No vocals.",
+  "dips": []
+ }
+}

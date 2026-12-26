@@ -6,6 +6,8 @@ import {withFilm} from './webpack.mjs';
 
 const ENTRY = path.join(ROOT, 'src/index.tsx');
 const QUALITY = {codec: 'h264', crf: 21, imageFormat: 'jpeg', jpegQuality: 90, pixelFormat: 'yuv420p'};
+// 4K = the same film drawn at twice the size. Fewer frames per machine, because each one is four times the work.
+const UHD = {scale: 2, crf: 22, jpegQuality: 92};
 const pub = (film) => {
   fs.mkdirSync(film.at('public/audio'), {recursive: true});
   return film.at('public');
@@ -172,21 +174,21 @@ export async function look(film, {times, inCloud, full} = {}) {
   py(film, 'sheet.py');
 }
 
-export async function render(film, {inCloud, from, to} = {}) {
+export async function render(film, {inCloud, from, to, uhd} = {}) {
   const T = read(film.at('data/timing.json'));
   if (!T.audio) console.log('! This film has no sound yet: it will be silent. Run the mix step to add it.');
-  const out = film.at('out', film.name + (from !== undefined ? `-${from}-${to}` : '') + '.mp4');
+  const out = film.at('out', film.name + (from !== undefined ? `-${from}-${to}` : '') + (uhd ? '-4k' : '') + '.mp4');
   const range = from !== undefined ? {frameRange: [Math.round(from * 60), Math.round(to * 60) - 1]} : {};
   fs.mkdirSync(path.dirname(out), {recursive: true});
   if (inCloud) {
     const c = await cloud(film);
     let cost = 0;
     try {
-      cost = await cloudPart(c, out, range);
+      cost = await cloudPart(c, out, uhd ? {...range, ...UHD, framesPerLambda: 60} : range);
     } finally {
       await c.clean();
     }
-    spent(film, 'cloud render', cost);
+    spent(film, uhd ? 'cloud render 4K' : 'cloud render', cost);
   } else {
     const l = await local(film);
     let shown = 0;
@@ -197,6 +199,7 @@ export async function render(film, {inCloud, from, to} = {}) {
         outputLocation: out,
         ...l.chrome,
         ...QUALITY,
+        ...(uhd ? UHD : {}),
         ...range,
         onProgress: ({progress}) => {
           if (progress >= shown + 0.1) {

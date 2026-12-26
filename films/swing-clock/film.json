@@ -1,0 +1,28 @@
+{
+ "title": "Why Can't You Cheat a Swing?",
+ "chapter": "7-gecu1-08",
+ "topic": "The simple pendulum",
+ "language": "en",
+ "voice": {
+  "elevenlabs": "F9ouWFOKQi80JiC8qo7i",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 7.5,
+ "mustSay": [
+  "pendulum",
+  "oscillation",
+  "time period",
+  "length"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "3": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Graceful, whimsical instrumental waltz for an animated film: celesta, plucked strings, light woodwinds and a soft ticking woodblock at 120 BPM in C major, three beats in a bar. It starts airy and playful, grows into a sweeping ballroom waltz with full strings in the middle, then slows to a gentle music-box ending. No vocals.",
+  "dips": []
+ }
+}

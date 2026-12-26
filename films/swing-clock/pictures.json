@@ -1,0 +1,111 @@
+{
+ "palette": "sky blue, cherry red, blossom pink, ivory, warm gold and fresh green; bright, elegant, sunlit",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "rows": 2,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three characters, eight drawings in two rows of four. THE GIRL: the same Indian girl of about ten in four drawings, shoulder-length black hair with a red hairband, cherry-red dress with white dots and a white collar, white socks, red shoes. THE FRIEND: the same Indian girl of about ten in two drawings, two short plaits, sunny yellow t-shirt, sky-blue dungarees, white sneakers. GALILEO: a young Italian man of about twenty around the year 1583 in two drawings, wavy auburn hair, deep plum velvet doublet with a white collar, dark breeches and stockings. All polished, well-groomed; big round heads. Each character is identical in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "out",
+     "draw": "THE GIRL sitting side-on facing right as if on a swing, leaning back, legs stretched straight out in front, both hands up beside her head as if gripping two ropes (no swing, no ropes drawn)"
+    },
+    {
+     "name": "back",
+     "draw": "THE GIRL sitting side-on facing right as if on a swing, leaning forward, knees bent and feet tucked under her, both hands up beside her head as if gripping two ropes (no swing, no ropes drawn)"
+    },
+    {
+     "name": "wonder",
+     "draw": "THE GIRL standing facing the viewer, hands on hips, head tilted, suspicious"
+    },
+    {
+     "name": "cheer",
+     "draw": "THE GIRL jumping for joy, both arms high"
+    },
+    {
+     "name": "calm",
+     "draw": "THE FRIEND sitting side-on facing right as if on a swing, upright and relaxed, knees bent, both hands up beside her head as if gripping two ropes (no swing, no ropes drawn)"
+    },
+    {
+     "name": "pushing",
+     "draw": "THE FRIEND standing side-on facing right, both arms pushing forward at chest height"
+    },
+    {
+     "name": "pulse",
+     "draw": "GALILEO standing three-quarters to the right, head tipped back looking up, two fingers of one hand on the wrist of the other"
+    },
+    {
+     "name": "eureka",
+     "draw": "GALILEO facing the viewer, one arm pointing up, astonished and delighted"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "park",
+     "inset": 0.03,
+     "draw": "a palace garden in full spring sunshine seen side-on: one enormous old tree with a thick straight horizontal branch running across the top of the picture, pink blossom, flower beds, a white palace far behind, wide lawn across the bottom quarter"
+    },
+    {
+     "name": "church",
+     "inset": 0.03,
+     "draw": "the inside of a magnificent Italian cathedral in morning light seen straight on: tall striped marble arches, coloured sunbeams, a very high painted ceiling, empty middle, polished floor across the bottom fifth",
+     "lit": true
+    },
+    {
+     "name": "lobby",
+     "inset": 0.03,
+     "draw": "the grand sunlit lobby of a heritage palace hotel seen straight on: marble columns, a curved staircase, tall windows, big flower vases, very high ceiling, empty middle, shining floor across the bottom quarter"
+    },
+    {
+     "name": "courtyard",
+     "inset": 0.03,
+     "draw": "a bright royal Indian courtyard of long ago seen straight on: carved arches, a square stone water tank in the middle, a bronze gong at the left, banners, sunlight"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "workshop",
+     "inset": 0.03,
+     "draw": "a cosy Dutch clockmaker's workshop of the year 1656 seen straight on: tall window with daylight, blue and white tiles, shelves of brass gears and tools, a wide clear wooden workbench across the bottom quarter"
+    },
+    {
+     "name": "gears",
+     "inset": 0.03,
+     "draw": "the inside of a giant golden clock seen straight on: huge brass wheels and springs in depth at the edges, warm light, large empty middle"
+    },
+    {
+     "name": "atomlab",
+     "inset": 0.03,
+     "draw": "a clean futuristic laboratory in bright white and sky blue seen straight on: a glowing glass chamber in the middle, polished steel, soft light, clear floor across the bottom fifth"
+    },
+    {
+     "name": "skyhigh",
+     "inset": 0.03,
+     "draw": "a bright dreamy sky above the clouds seen side-on: fluffy pink and white clouds in the bottom third, sunbeams, wide empty blue"
+    }
+   ]
+  }
+ ]
+}

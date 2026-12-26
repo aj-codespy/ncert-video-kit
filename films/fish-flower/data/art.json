@@ -1,0 +1,102 @@
+{
+ "notes": [
+  837,
+  2282,
+  "webp"
+ ],
+ "crouch": [
+  1000,
+  1480,
+  "webp"
+ ],
+ "spy": [
+  782,
+  2286,
+  "webp"
+ ],
+ "aha": [
+  854,
+  2290,
+  "webp"
+ ],
+ "puzzled": [
+  996,
+  2275,
+  "webp"
+ ],
+ "strollby": [
+  811,
+  2287,
+  "webp"
+ ],
+ "fish": [
+  1156,
+  791,
+  "webp"
+ ],
+ "larva": [
+  1124,
+  640,
+  "webp"
+ ],
+ "dragonbody": [
+  1167,
+  487,
+  "webp"
+ ],
+ "dragonwing": [
+  1148,
+  369,
+  "webp"
+ ],
+ "bee": [
+  1047,
+  665,
+  "webp"
+ ],
+ "wingleft": [
+  553,
+  816,
+  "webp"
+ ],
+ "wingright": [
+  553,
+  815,
+  "webp"
+ ],
+ "bloom": [
+  1144,
+  802,
+  "webp"
+ ],
+ "baldbush": [
+  1145,
+  802,
+  "webp"
+ ],
+ "pondfull": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "pondfull_blur": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "pondbare": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "underwater": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "meadow": [
+  2112,
+  1188,
+  "jpg"
+ ]
+}
