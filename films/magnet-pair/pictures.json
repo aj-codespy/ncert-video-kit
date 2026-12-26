@@ -1,0 +1,100 @@
+{
+ "palette": "deep teal, dark navy, golden yellow, coral, warm cream and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The same young Indian woman sailor, about twenty-five, in all six drawings: long dark plait, golden-yellow raincoat open over a navy striped jumper, navy trousers, brown boots. polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish clothes. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "steer",
+     "draw": "standing, turned three-quarters to the right, both hands gripping an invisible ship wheel at chest height (no wheel drawn), braced against the wind, coat flying"
+    },
+    {
+     "name": "lost",
+     "draw": "standing facing the viewer, one hand shading her eyes, looking far away, worried"
+    },
+    {
+     "name": "compass",
+     "draw": "standing turned three-quarters to the right, holding a small round brass compass flat on her open palm in front of her and looking down at it"
+    },
+    {
+     "name": "push",
+     "draw": "leaning forward to the right with both arms straight out, pushing hard against something invisible"
+    },
+    {
+     "name": "snap",
+     "draw": "facing the viewer, both fists together in front of her chest as if snapping a stick, elbows out"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy, both arms high"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "storm",
+     "inset": 0.03,
+     "draw": "a wild night sea in a storm seen side-on like a side-scrolling film: huge dark teal waves, black clouds, rain, a faint horizon; empty, no ship; the bottom third is water",
+     "blur": 9
+    },
+    {
+     "name": "deck",
+     "inset": 0.03,
+     "draw": "the wooden deck of an old sailing ship at night seen straight on: masts, ropes, lanterns, railings, stormy sky behind, a flat clear deck across the bottom third",
+     "lit": true
+    },
+    {
+     "name": "workshop",
+     "inset": 0.03,
+     "draw": "a magical magnet workshop seen straight on: tall wooden shelves with horseshoe magnets, gears, coils, brass instruments and globes, warm lamps, a wide clear wooden workbench across the bottom quarter"
+    },
+    {
+     "name": "calm",
+     "inset": 0.03,
+     "draw": "the same sea at golden dawn, calm, seen side-on, a far green coast with a small lighthouse, pink clouds, the bottom third is water"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "metal",
+     "inset": 0.03,
+     "draw": "the inside of a magnet imagined as a vast hall, seen side-on: endless neat rows of polished steel-blue and crimson crystal blocks receding into haze, a flat smooth floor across the bottom third"
+    },
+    {
+     "name": "space",
+     "inset": 0.03,
+     "draw": "deep space with a glowing teal nebula and stars, large empty middle, no planets"
+    },
+    {
+     "name": "northland",
+     "inset": 0.03,
+     "draw": "a snowy northern landscape at night with green and violet northern lights, seen straight on, mountains, pine trees, flat snow across the bottom third",
+     "lit": true
+    },
+    {
+     "name": "harbour",
+     "inset": 0.03,
+     "draw": "an old Indian port at sunset seen side-on: carved wooden dhows, stone steps, warehouses, palm trees, calm water across the bottom third"
+    }
+   ]
+  }
+ ]
+}
