@@ -1,0 +1,29 @@
+{
+ "title": "Can You Un-Bake a Cake?",
+ "chapter": "7-gecu1-05",
+ "topic": "Physical and Chemical Changes",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "physical change",
+  "chemical change",
+  "new substance",
+  "carbon dioxide",
+  "dissolves",
+  "state"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "1": 0.9,
+  "5": 1.0,
+  "9": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a cheerful kitchen caper before a party, no vocals, 112 BPM, F major. Celesta, bansuri flute, light tabla, pizzicato strings, accordion, finger snaps, music box. 0-12s sweet and proud, then one wrong note; 12-30s hopeful tiptoe, small backwards-sounding flourishes; 30-52s sly and questioning, short stops; 52-75s wide bubbling wonder, rising strings and celesta; 75-92s relief, flowing and golden; 92-130s small warm candle-lit moment that opens into a happy party, ending on one soft final chord."
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "palette": "raspberry pink as the hero colour, vanilla cream, golden sponge yellow, powder blue, white and warm caramel",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The same Indian girl of about twelve in all seven drawings: chin-length wavy black hair with a powder-blue headband, a raspberry-pink short-sleeved dress to the knee under a clean white apron with one front pocket, white ankle socks, powder-blue canvas shoes. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish modern clothes. Identical in face, size, hair and clothes in every drawing. All hands are empty. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "proud",
+     "draw": "facing the viewer, both arms held out in front with palms up as if presenting a cake, chest out, beaming"
+    },
+    {
+     "name": "gasp",
+     "draw": "facing the viewer, both hands flying to the sides of her head, knees bent, up on her toes, a huge horrified gasp"
+    },
+    {
+     "name": "think",
+     "draw": "standing turned three-quarters to the right, one hand on her chin, the other arm folded under it, weight on one leg"
+    },
+    {
+     "name": "carry",
+     "draw": "seen from the side walking to the right on careful tiptoe, both arms stretched forward with palms up as if carrying a plate"
+    },
+    {
+     "name": "crumble",
+     "draw": "standing turned three-quarters to the right, leaning over, both hands together in front of her at waist height with the fingers curled as if crumbling something between them, concentrating"
+    },
+    {
+     "name": "pour",
+     "draw": "standing turned three-quarters to the right, one arm raised and tipped with the fingers curled as if pouring from a jug, the other hand behind her back, elegant"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy facing the viewer, both arms high, apron flying"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bakekitchen",
+     "inset": 0.03,
+     "draw": "a gorgeous sunny home kitchen seen straight on: vanilla walls, raspberry-pink oven built into white cabinets on the right, white shelves with glass jars, a window full of morning light, a wide clear white marble counter across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "nook",
+     "inset": 0.03,
+     "draw": "a cheerful breakfast corner by a tall garden window seen side-on: powder-blue bench, round paper lamp, flowers, a wide pale wooden table across the bottom quarter, its top completely clear"
+    },
+    {
+     "name": "coldshelf",
+     "inset": 0.03,
+     "draw": "the inside of a very clean brightly lit modern fridge seen straight on: white glowing walls, glass shelves with fruit, milk bottles with no labels and jars at the sides, a wide EMPTY middle, a clear glass shelf across the bottom quarter"
+    },
+    {
+     "name": "party",
+     "inset": 0.03,
+     "draw": "a stylish birthday party set up on a sunny white roof terrace seen straight on: powder-blue and raspberry balloons, paper garlands, fairy lights, city trees and blue sky beyond, a long table with a white cloth across the bottom quarter, its middle clear"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "batterworld",
+     "inset": 0.03,
+     "draw": "the inside of cake batter imagined as a glowing vanilla-cream lagoon world seen side-on: soft swirls and ribbons of cream, floating golden grains, warm light from above, a smooth soft floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "spongeworld",
+     "inset": 0.03,
+     "draw": "the inside of a baked cake imagined as a bright golden sponge palace seen side-on: airy round holes and arches of soft yellow crumb, sunlight streaming through the holes, a thick caramel-brown roof at the very top, a flat springy floor across the bottom quarter"
+    },
+    {
+     "name": "syrupworld",
+     "inset": 0.03,
+     "draw": "the inside of a glass of clear warm water imagined as a shining pale-blue underwater world seen side-on: rays of light, a few sugar crystals like clear pink-white boulders at the sides, glassy curved walls far away, a flat bright floor across the bottom quarter"
+    },
+    {
+     "name": "flameworld",
+     "inset": 0.03,
+     "draw": "the inside of a candle flame imagined as a radiant peach, gold and pale-pink sky world seen side-on: tall soft curtains of light rising upwards, a smooth pool of clear melted cream-white wax across the bottom quarter, very bright, gentle and safe"
+    }
+   ]
+  }
+ ]
+}
