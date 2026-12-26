@@ -1,0 +1,28 @@
+{
+ "title": "How Many People Make One Cupcake?",
+ "chapter": "8-hees1-07",
+ "topic": "Factors of Production",
+ "language": "en",
+ "voice": "american-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "land",
+  "labour",
+  "capital",
+  "technology",
+  "entrepreneurship",
+  "factors of production"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "6": 1.1,
+  "9": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated explainer, no vocals, 110 BPM, E flat major. A small cinema band: piano, clarinet, muted trumpet, glockenspiel, upright bass, brushes, whisk and spoon percussion. 0-12s a grand film-ending theme that is far too big for a cupcake, then a wink; 12-55s one new instrument for each new helper; 55-64s everybody stops, awkward silence, one triangle; 64-90s the band starts again all together, driving and hopeful; 90-104s light, quick, four little bites; 104-128s the grand credits theme again, now truly earned, clean resolved ending."
+ }
+}

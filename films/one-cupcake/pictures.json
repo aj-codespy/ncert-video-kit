@@ -1,0 +1,109 @@
+{
+ "palette": "strawberry pink as the clear hero colour, butter yellow, crisp white and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "The same Indian woman of about twenty-six in all eight drawings, a cafe owner: black hair in a neat low bun with a soft fringe, white shirt with sleeves rolled to the elbow, strawberry-pink apron dress over it to the knee, white sneakers, small gold ear studs. Polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "dream",
+     "draw": "standing turned three-quarters to the right, both hands clasped together under her chin, face lifted, full of an idea"
+    },
+    {
+     "name": "walk",
+     "draw": "walking to the right in full stride, seen from the side, arms swinging, determined"
+    },
+    {
+     "name": "present",
+     "draw": "standing turned three-quarters to the right, one arm sweeping out wide to the right to introduce someone, the other hand on her chest, like a show host"
+    },
+    {
+     "name": "wait",
+     "draw": "standing facing the viewer, arms folded, one foot tapping, head tipped, waiting"
+    },
+    {
+     "name": "call",
+     "draw": "standing turned three-quarters to the right, one hand held flat beside her ear as if holding a phone, the other hand waving orders in the air"
+    },
+    {
+     "name": "carry",
+     "draw": "walking carefully to the right, seen from the side, both hands held out flat in front of her as if carrying a small plate"
+    },
+    {
+     "name": "nervous",
+     "draw": "standing facing the viewer, biting her nails posture with both hands near her mouth, knees together, shoulders up"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy, both arms high, one foot kicked back"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "shop",
+     "inset": 0.03,
+     "draw": "a charming small new cafe seen straight on from inside: white walls, large sunny front window with a plain striped awning, empty shelves, pendant lamps, plants, a pale pink counter with a wide clear white top across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "wheatfield",
+     "inset": 0.03,
+     "draw": "a golden wheat field under a big blue sky seen side-on: gentle hills, one white farmhouse far away, a few round trees, a small bright rain cloud far at the right, flat path of clean earth across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "road",
+     "inset": 0.03,
+     "draw": "a clean modern city road seen side-on like a side-scrolling film: elegant pastel shops with awnings and no writing, trees in planters, cyclists' lane, blue sky, flat light-grey road across the bottom quarter"
+    },
+    {
+     "name": "bakery",
+     "inset": 0.03,
+     "draw": "a sparkling modern bakery kitchen seen straight on: a large cream-coloured oven with a glass door at the right, a stand mixer, hanging copper pans, white tiles, tall windows, a wide clear pale marble worktop across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Storybook places, softly glowing and pastel.",
+   "items": [
+    {
+     "name": "cinema",
+     "inset": 0.03,
+     "draw": "an elegant bright small cinema hall seen from the back straight towards the front: a huge glowing plain white empty screen filling the centre, pale pink curtains at the sides, rows of rounded cream seats across the bottom quarter, lights on"
+    },
+    {
+     "name": "stage",
+     "inset": 0.03,
+     "draw": "a cheerful theatre stage seen straight on in full light: butter-yellow curtains open wide, soft white spotlights, a plain pale sky-blue back wall, flat pale wooden floor across the bottom quarter, wide empty middle",
+     "lit": true
+    },
+    {
+     "name": "bank",
+     "inset": 0.03,
+     "draw": "a bright welcoming modern bank hall seen straight on: high windows, white marble, plants, glass meeting corner at the side, a long clear pale wooden counter across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "cakeworld",
+     "inset": 0.03,
+     "draw": "a giant miniature landscape of a cupcake seen side-on: rolling hills of strawberry-pink and cream icing with a few pastel sugar pearls as big as boulders, light blue sky, flat smooth icing across the bottom quarter, wide empty middle"
+    }
+   ]
+  }
+ ]
+}
