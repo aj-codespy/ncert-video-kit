@@ -1512,7 +1512,7 @@ const S8E: React.FC<T> = ({t}) => {
             <rect x={BX + 28 * U} y={290} width={6 * U * cl(gap)} height={100} fill="#ffe28a" opacity={0.75 + 0.25 * sn(t, 0.6)} stroke={OUT} strokeWidth={6} />
           </g>
         )}
-        <Txt x={960} y={932} s={46} c="#cfe0df">out of 100 votes</Txt>
+        <Txt x={960} y={932} s={46} c="#cfe0df">made-up candidates, out of 100 votes</Txt>
       </Layer>
       <Pop t={t} a={half} b={wd(8, 'just') - 0.05} x={1190} y={800} s={90} c="#ff9a7e">not needed!</Pop>
       <Pop t={t} a={more - 0.03} x={1360} y={850} s={92} c={GOLD}>just a few more</Pop>
