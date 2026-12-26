@@ -1,0 +1,106 @@
+{
+ "palette": "luminous ultramarine blue and violet as the hero colours, warm peach, cream and marigold gold",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "Two people with fixed clothes. THE MOTHER (drawings 1 to 4): an elegant Indian woman of about thirty-eight, shoulder-length wavy black hair, a peach silk-cotton kurta to the knee, cream straight trousers, small gold earrings, tan flat shoes. THE BOY (drawings 5 to 8): an Indian boy of twelve, short neat black hair, a marigold-gold polo shirt, navy trousers, white canvas shoes. Polished, well-groomed, good-looking; warm natural skin, big round heads, neat hair, clean stylish modern clothes. Each person is identical in face, size, hair and clothes in all of their own drawings. All hands are empty. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "sure",
+     "draw": "the mother, standing three-quarters to the right, one hand on her hip, the other pointing straight up, completely certain"
+    },
+    {
+     "name": "beam",
+     "draw": "the mother, seen from the side facing right, one arm stretched forward with fingers curled as if holding a torch"
+    },
+    {
+     "name": "calm",
+     "draw": "the mother, standing with folded arms, weight on one leg, head tilted, waiting to be proved right"
+    },
+    {
+     "name": "sit",
+     "draw": "the mother, sitting on the ground, seen from the side facing right, leaning back on both hands, face lifted to the sky"
+    },
+    {
+     "name": "scoff",
+     "draw": "the boy, facing the viewer, one hand waving the idea away, chin up, over-confident"
+    },
+    {
+     "name": "stride",
+     "draw": "the boy, seen from the side walking to the right with one very long step, arms swinging"
+    },
+    {
+     "name": "wonder",
+     "draw": "the boy, seen from behind, both arms slowly opening, looking up, a huge moment of awe"
+    },
+    {
+     "name": "wash",
+     "draw": "the boy, seen from the side facing right, sleeves pushed up, both hands in front of him at waist height as if washing a plate"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a stylish hill-town family terrace at noon seen straight on: a lunch table far at one side, white walls, violet flowers, blue hills beyond, a HUGE plain clear blue sky filling the upper two thirds with no sun visible, pale stone floor across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a beautiful modern kitchen seen straight on: a wide window over a deep sink, cream cupboards, violet tiles, copper lamps, a clear pale counter across the bottom quarter"
+    },
+    {
+     "name": "dusklawn",
+     "inset": 0.03,
+     "draw": "an evening scene, still light: a hillside lawn just after sunset seen straight on: a smooth sky glowing from peach near the hills to clear violet-blue above, empty of stars, dark-violet trees at both sides, flat lawn across the bottom quarter"
+    },
+    {
+     "name": "starridge",
+     "inset": 0.03,
+     "draw": "THE ONE EXCEPTION on this sheet to the daylight rule, a clear luminous night: a high grassy ridge at night under a rich luminous ultramarine and violet sky sprinkled with fine tiny faint stars, glowing and clear, far hills in soft blue, no moon, no bright star patterns, no Milky Way, flat pale-violet grass across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "glowhall",
+     "inset": 0.03,
+     "draw": "a warm golden world made of light: great soft marigold and cream clouds of glow curving round a wide open middle, bright and gentle, a smooth flat golden floor across the bottom quarter"
+    },
+    {
+     "name": "longroad",
+     "inset": 0.03,
+     "draw": "a straight pale road running from side to side across a wide pastel violet land with small rounded hills, seen side-on, enormous soft peach-and-blue sky, the road flat across the bottom quarter, wide and empty"
+    },
+    {
+     "name": "starsea",
+     "inset": 0.03,
+     "draw": "THE ONE EXCEPTION on this sheet to the daylight rule, a clear luminous night: deep space imagined as a rich luminous blue and violet sea of fine tiny stars with soft glowing mist, bright and beautiful, a smooth flat pale-violet platform across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "nightless",
+     "inset": 0.03,
+     "draw": "a cheerful backstage of the sky: tall soft blue velvet-like curtains drawn to both sides, a bright pale-blue empty wall between them, small gold ropes, a smooth flat cream stage floor across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

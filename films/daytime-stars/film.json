@@ -1,0 +1,30 @@
+{
+ "title": "Where Do the Stars Go at Lunchtime?",
+ "chapter": "6-fecu1-12",
+ "topic": "Beyond Earth: The Sun, Stars and Planets",
+ "language": "en",
+ "voice": "indian-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "star",
+  "constellation",
+  "planet",
+  "milky way",
+  "galaxy",
+  "sun is a star"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "1": 0.9,
+  "5": 0.9,
+  "7": 0.9,
+  "9": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a playful family bet that turns into wonder, no vocals, 104 BPM, A flat major. Sitar-like plucked strings, vibraphone, soft synth pads, bansuri flute, finger snaps, light tabla, warm strings. 0-10s jaunty lunchtime tune with a wink; 10-28s tiptoe, teasing; 28-50s bright and confident, brass-like warmth; 50-62s suddenly huge and quiet, one far-off note; 62-85s dusk, notes appear one at a time like lights; 85-105s wide and glowing, slow strings and flute; 105-125s the lunchtime tune returns with soap-bubble vibraphone, ending on one bright final chord."
+ }
+}
