@@ -1079,7 +1079,7 @@ const S8: React.FC<T> = ({t}) => {
           <Note t={t} x={hx} y={G2(hx) + 8} s={0.95} hat="helmet" mood={t > wake ? 'shock' : 'happy2'} lx={t > turn ? -0.8 : 1} ly={t > owe ? -0.7 : 0} go={t > owe ? 1 : 0} pace={t > turn ? 4.4 : 1} dir={-1} up={t > wake && t < wake + 0.35 ? Math.sin(((t - wake) / 0.35) * Math.PI) * 60 : 0} lh={t > turn ? [-116, -160 + sn(t, 0.3) * 20] : undefined} rh={t > turn ? [116, -160 - sn(t, 0.3) * 20] : undefined} />
         </Layer>
         <g transform={`translate(0 ${-420 * (1 - pr(t, owe - 0.1, owe + 0.35, back))})`}>
-          <Board t={t} x={480} y={190} s={1} title="you owe" value={say(Math.round(money(n)))} bump={n > 0 && n < 24 ? 0.5 : 0} c={n > 12 ? '#ff9a80' : '#fff'} />
+          <Board t={t} x={480} y={190} s={1} title="you owe" value={say(Math.round(money(Math.floor(n + 0.01))))} bump={n > 0 && n < 24 ? 0.5 : 0} c={n > 12 ? '#ff9a80' : '#fff'} />
         </g>
         <Tag t={t} a={owe + 0.4} b={bor + 0.4} x={480} y={350} s={34} c="#4a4a82">
           {`after ${Math.floor(n + 0.01)} years at 6%`}
