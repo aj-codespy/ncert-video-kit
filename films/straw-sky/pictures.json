@@ -1,0 +1,99 @@
+{
+ "palette": "deep teal, dark navy, golden yellow, coral, warm cream and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The same Indian girl of about eleven in all six drawings: shoulder-length wavy black hair with a coral hairband, sunny yellow t-shirt, sky-blue dungarees, white sneakers. polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish clothes. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "sip",
+     "draw": "standing, seen from the side facing right, leaning forward, lips pursed as if around a straw (no straw, no glass drawn), hands behind her back"
+    },
+    {
+     "name": "shock",
+     "draw": "facing the viewer, hands on her cheeks, looking up"
+    },
+    {
+     "name": "squash",
+     "draw": "knees bent, both hands above her head as if holding up a heavy ceiling, straining"
+    },
+    {
+     "name": "point",
+     "draw": "standing turned three-quarters to the right, pointing up and to the right, delighted"
+    },
+    {
+     "name": "wind",
+     "draw": "leaning to the right into a strong wind, hair and clothes blowing to the left, one arm shielding her face"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy, both arms high"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "cafe",
+     "inset": 0.03,
+     "draw": "a charming open-air rooftop cafe on a bright summer day seen straight on: huge blue sky with towering white clouds in the upper two thirds, plants, colourful awnings, city far below, a wide clear table top across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "a breezy seaside street seen side-on like a side-scrolling film: colourful houses, palm trees, kites, washing lines, blue sea beyond, a flat pavement across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "storm",
+     "inset": 0.03,
+     "draw": "a dramatic coast in a violent storm seen side-on: dark swirling clouds, bending palm trees, huge waves, flat wet ground across the bottom quarter"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a bright modern tiled kitchen wall seen straight on, warm sunlight, plants, shelves with jars, a big empty tiled wall in the middle, a wide counter across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "sky",
+     "inset": 0.03,
+     "draw": "a tall view up through layers of sky: soft blue below, towering golden clouds, deep indigo with first stars at the top, no ground"
+    },
+    {
+     "name": "lemonade",
+     "inset": 0.03,
+     "draw": "the inside of a glass of lemonade imagined as a glowing golden underwater cavern, seen side-on: bubbles, floating lemon slices like giant moons, shafts of light, sandy sugar floor across the bottom fifth"
+    },
+    {
+     "name": "tube",
+     "inset": 0.03,
+     "draw": "the inside of a giant transparent drinking straw seen side-on: curved glassy walls with pale coral stripes, light rays, empty middle"
+    },
+    {
+     "name": "moon",
+     "inset": 0.03,
+     "draw": "the grey surface of the Moon seen side-on, craters, black sky with stars and the small blue Earth, flat ground across the bottom third"
+    }
+   ]
+  }
+ ]
+}
