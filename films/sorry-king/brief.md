@@ -24,6 +24,7 @@
 | 100,000 killed and 150,000 carried away, by his own count | Major Rock Edict 13: Dhammika, The Edicts of King Ashoka; World History Encyclopedia, The Edicts of Ashoka |
 | Edicts on rocks and polished pillars, mostly in Prakrit, in Brahmi script | Chapter 5, same section |
 | Wells, trees, rest houses, medical care for people and animals; we need not take every claim literally | Chapter 5, same section |
+| Edict sites lit on the map: Girnar, Sopara, Kalsi, Dhauli, Jaugada, Yerragudi, Maski, Brahmagiri, Sanchi, Sarnath, Lauriya Nandangarh, Rampurva, Shahbazgarhi, Mansehra, Delhi-Topra (positions approximate) | Dhammika, The Edicts of King Ashoka; World History Encyclopedia, The Edicts of Ashoka |
 | The Sarnath capital is the national emblem; the dharmachakra is on the flag | Chapter 5, Fig. 5.20 |
 
 ## The painted pictures
