@@ -1,0 +1,25 @@
+{
+ "title": "Who Keeps Eating the Moon?",
+ "chapter": "8-hecu1-11",
+ "topic": "How Does the Moon’s Appearance Change and Why?",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "budget": 1.35,
+ "ending": 7.5,
+ "mustSay": [
+  "Moon",
+  "Sun",
+  "waxing",
+  "waning",
+  "full Moon",
+  "lunar eclipse"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "3": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated explainer, no vocals, 96 BPM, A minor to C major. Plucky pizzicato strings, marimba, clarinet, upright bass, light percussion, jazzy detective brushes, bansuri flute, tabla. 0-12s curious and mysterious; 12-45s playful, bouncing; 45-80s building, adventurous; 80-105s big reveal, full and bright; 105-150s warm, tender, resolved ending."
+ }
+}

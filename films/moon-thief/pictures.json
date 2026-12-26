@@ -1,0 +1,99 @@
+{
+ "palette": "deep teal, dark navy, golden yellow, coral, warm cream and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The same Indian girl of about ten in all six drawings, dressed as a small detective: two neat black plaits, a plum-coloured coat with a belt over a cream shirt, mustard scarf, dark leggings, brown ankle boots. polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish clothes. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "magnify",
+     "draw": "standing turned three-quarters to the right, holding a big magnifying glass up in front of her with one hand, leaning forward to look"
+    },
+    {
+     "name": "accuse",
+     "draw": "standing turned three-quarters to the right, one arm stretched out pointing firmly to the right"
+    },
+    {
+     "name": "lookup",
+     "draw": "standing, head tilted back, looking up and to the right in wonder, hands clasped"
+    },
+    {
+     "name": "orange",
+     "draw": "standing seen from the side facing right, one arm stretched straight out and slightly up to the right with an open palm holding a round orange"
+    },
+    {
+     "name": "shrug",
+     "draw": "facing the viewer, both palms up, puzzled"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy, both arms high"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "rooftop",
+     "inset": 0.03,
+     "draw": "an Indian city rooftop terrace at night seen straight on: water tanks, plants in pots, fairy lights, washing line, city lights far away, an enormous starry deep-blue sky filling the upper two thirds with NO moon in it, a flat clear terrace floor across the bottom quarter"
+    },
+    {
+     "name": "evening",
+     "inset": 0.03,
+     "draw": "the same kind of city skyline at sunset seen side-on: orange and violet sky with NO sun and NO moon drawn, temple towers, trees, flat ground across the bottom quarter"
+    },
+    {
+     "name": "room",
+     "inset": 0.03,
+     "draw": "a cosy dark living room at night seen straight on: bookshelves, curtains, armchair, patterned rug, big empty dim wall in the middle, wooden floor across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "office",
+     "inset": 0.03,
+     "draw": "an old-fashioned detective office at night seen straight on: big pinboard wall with string and blank papers, desk lamp, filing cabinets, blinds, a clear floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "space",
+     "inset": 0.03,
+     "draw": "deep space with rich violet and teal nebula, many stars, large empty middle, no planets, no moon"
+    },
+    {
+     "name": "moonland",
+     "inset": 0.03,
+     "draw": "the surface of the Moon seen side-on like a side-scrolling film: silver craters, hills, long shadows, black starry sky, flat ground across the bottom third",
+     "lit": true
+    },
+    {
+     "name": "sunny",
+     "inset": 0.03,
+     "draw": "a blazing golden space scene glowing from the far left edge, swirling warm plasma clouds fading to dark starry blue on the right, no planets"
+    },
+    {
+     "name": "festival",
+     "inset": 0.03,
+     "draw": "an Indian riverside town at night during a festival of lamps seen side-on: ghats, small temples, thousands of oil lamps, calm river across the bottom third, starry sky with NO moon"
+    }
+   ]
+  }
+ ]
+}
