@@ -1,0 +1,26 @@
+{
+ "title": "Who Invited the Monsoon?",
+ "chapter": "7-gees1-03",
+ "topic": "The Monsoon",
+ "language": "en",
+ "voice": "indian-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "monsoon",
+  "low pressure",
+  "high pressure",
+  "Western Ghats",
+  "heats up faster"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "3": 0.9,
+  "9": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, patient, gently comic animated explainer, no vocals, 94 BPM, D major. Bansuri flute, santoor, soft tabla, acoustic guitar, light strings, small finger cymbals. 0-25s sunny, sleepy, everyone waiting; 25-45s curious, a secret arriving; 45-62s the wind sets off, building, running strings; 62-85s joyful arrival, full rhythm, dancing; 85-105s calm, wide, breathing out; 105-130s one soft pause, then a happy splash of an ending."
+ }
+}

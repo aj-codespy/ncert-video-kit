@@ -1,0 +1,107 @@
+{
+ "palette": "bright magenta pink as the one hero colour, with sky blue, warm sand, white, soft gold and navy for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "The same Indian boy of about twelve in all eight drawings: thick neat black hair with a side parting, crisp white linen shirt with rolled sleeves and a small magenta-pink collar trim, navy shorts, white sneakers with magenta-pink laces. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "walk",
+     "draw": "walking to the right, seen from the side, hopeful springy step, one arm swinging forward"
+    },
+    {
+     "name": "hold",
+     "draw": "standing, turned three-quarters to the right, one arm raised straight up with a closed fist at the top as if holding the handle of an umbrella, looking up, serious"
+    },
+    {
+     "name": "wait",
+     "draw": "sitting on the ground, facing the viewer, knees up, both elbows on his knees, chin on his fists, very patient"
+    },
+    {
+     "name": "hot",
+     "draw": "standing, facing the viewer, shoulders dropped, one hand fanning his face, the back of the other hand on his forehead, melting in the heat"
+    },
+    {
+     "name": "lookup",
+     "draw": "standing, seen from the side facing right, head tipped far back, one flat hand above his eyes, searching the sky"
+    },
+    {
+     "name": "polite",
+     "draw": "seen from the side facing right, a small elegant bow, one hand on his chest, the other arm held out with an open palm"
+    },
+    {
+     "name": "run",
+     "draw": "running to the right at full speed, seen from the side, arms pumping, laughing"
+    },
+    {
+     "name": "joy",
+     "draw": "facing the viewer, face turned up with eyes closed and a huge smile, both arms stretched wide, palms up, one foot off the ground"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "an airy designer top-floor living room in a sunny Indian city seen straight on, its whole back wall of tall glass doors standing wide open to a roof terrace: white walls, a cane sofa and a paper lamp at the far left, big clay pots with thirsty plants at the doors, a view of leafy rooftops under a huge pale hot sky, wide empty sand-coloured tiled floor across the bottom quarter"
+    },
+    {
+     "name": "fields",
+     "inset": 0.03,
+     "draw": "wide farmland seen side-on at the end of a hot summer: bare golden-brown level fields in neat squares, a dried pond at the far left, a few trees, a tidy white farmhouse far away, huge pale sky, a flat strip of dry earth across the bottom quarter"
+    },
+    {
+     "name": "ghats",
+     "inset": 0.03,
+     "draw": "a long wall of steep lush hills seen side-on, rising from a bright blue sea with a narrow palm coast on the left to a high ridge at the right of the middle, then dropping to a drier golden plateau on the far right, big clear sky above, a flat strip of coast and rock across the bottom quarter"
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "a clean leafy residential street of modern white and cream houses in an Indian city seen side-on: garden walls with pink bougainvillea, big trees, wide light stone pavement and a smooth road across the bottom quarter, no cars, no wires",
+     "blur": 9
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "ocean",
+     "inset": 0.03,
+     "draw": "the open Indian Ocean on a brilliant day seen from just above the water: deep blue to turquoise sea with soft rolling waves to a far straight horizon, enormous clean sky with a few small clouds, a calm flat band of water across the bottom quarter"
+    },
+    {
+     "name": "skyroad",
+     "inset": 0.03,
+     "draw": "a fantasy road high in the sky seen side-on: a wide smooth path of white and pale-pink cloud running from left to right, soft towers of cumulus cloud behind, golden light, pale blue air, the flat cloud path fills the bottom quarter"
+    },
+    {
+     "name": "pressure",
+     "inset": 0.03,
+     "draw": "a bright toy-like diorama of land beside sea seen exactly side-on in cross-section: on the right half a warm golden block of flat land, on the left half a clear blue block of sea at the same level, a huge empty pastel sky above both, thick clean cut edges across the bottom quarter"
+    },
+    {
+     "name": "cloudroom",
+     "inset": 0.03,
+     "draw": "the inside of a giant rain cloud imagined as an airy palace seen straight on: rounded walls of glowing pearl white and soft pink, thousands of tiny hanging crystal droplets high above, sunlight pouring in through openings, a wide flat misty floor across the bottom quarter, bright, empty middle"
+    }
+   ]
+  }
+ ]
+}
