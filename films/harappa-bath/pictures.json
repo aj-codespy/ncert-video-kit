@@ -1,0 +1,99 @@
+{
+ "palette": "deep teal, dark navy, golden yellow, coral, warm cream and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The same girl of about ten from the ancient Harappan city in all six drawings: long black hair in a neat bun with a red ribbon, warm brown skin, simple elegant knee-length terracotta-red cotton wrap dress with a cream border, bead necklace, many white bangles on one arm, bare feet. polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish clothes. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "pour",
+     "draw": "standing seen from the side facing right, fully dressed, tipping a clay pot forward with both hands so that it pours to the right (no water drawn)"
+    },
+    {
+     "name": "run",
+     "draw": "running to the right, seen from the side, laughing, looking down at the ground ahead"
+    },
+    {
+     "name": "point",
+     "draw": "standing turned three-quarters to the right, one arm pointing up and to the right, proud"
+    },
+    {
+     "name": "carry",
+     "draw": "walking to the right carrying a round clay pot on her head with one hand"
+    },
+    {
+     "name": "seal",
+     "draw": "standing turned three-quarters to the right, holding up a small square carved stone in one hand and looking at it"
+    },
+    {
+     "name": "wave",
+     "draw": "standing facing the viewer, waving goodbye with one hand, gentle smile"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "house",
+     "inset": 0.03,
+     "draw": "the inner courtyard and brick washing area of a tidy ancient Harappan brick house seen straight on in morning light: clay pots, small well, doorway, brick floor across the bottom quarter, no people"
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "a straight street of an ancient Harappan city seen side-on like a side-scrolling film: tall plain walls of neat baked bricks, wooden doors, flat roofs with cloth awnings, a flat brick street across the bottom third",
+     "blur": 9
+    },
+    {
+     "name": "reservoir",
+     "inset": 0.03,
+     "draw": "a giant ancient stone reservoir with steps, full of clear green-blue water, in a dry desert landscape at golden hour, seen straight on"
+    },
+    {
+     "name": "port",
+     "inset": 0.03,
+     "draw": "an ancient Indus river port seen side-on: reed and wooden boats, brick dock, bundles, clay jars, wide river across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "aerial",
+     "inset": 0.03,
+     "draw": "an ancient planned brick city seen from high above at an angle in golden light: a neat grid of straight streets, flat roofs, a raised walled upper town on the far left, river beyond, fields"
+    },
+    {
+     "name": "tunnel",
+     "inset": 0.03,
+     "draw": "the inside of a long ancient brick-lined covered drain seen side-on like a side-scrolling film: neat brick walls, small openings above with shafts of sun, a shallow clean-looking stream across the bottom quarter"
+    },
+    {
+     "name": "ruins",
+     "inset": 0.03,
+     "draw": "quiet brick ruins of an ancient city at sunset seen straight on, long shadows, dry grass, wide sky, flat ground across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "dry",
+     "inset": 0.03,
+     "draw": "a wide dried-up river bed with cracked earth and a few distant huts seen side-on, dusty haze, flat ground across the bottom third"
+    }
+   ]
+  }
+ ]
+}
