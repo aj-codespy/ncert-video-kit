@@ -25,6 +25,7 @@
 | Shadows, water, sand and candles told the time; the ghatika bowl sank in 24 minutes | Chapter 8, section 8.1 and Fascinating facts |
 | Huygens, 1656; early pendulum clocks gained or lost about 10 seconds a day | Chapter 8, Know a scientist; Dive deeper |
 | Atomic clocks lose one second in millions of years | Chapter 8, Dive deeper |
+| The counter beside the atom runs at the real rate of a caesium clock: 9,192,631,770 ticks a second | the SI definition of the second (BIPM, The International System of Units) |
 | The equal time is nearly exact for gentle swings; the screen says so | general physics; the chapter says "moved slightly to one side" |
 
 ## The painted pictures

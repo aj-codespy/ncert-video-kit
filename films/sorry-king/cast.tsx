@@ -593,12 +593,23 @@ export const Capital: React.FC<{t: number; x: number; y: number; s?: number; whe
         return <path key={i} d={`M${Math.cos(g) * 40} ${-160 + Math.sin(g) * 40}L${Math.cos(g) * 66} ${-160 + Math.sin(g) * 66}`} stroke="#8a6a4c" strokeWidth={3} opacity={0.8} />;
       })}
       {/* a broad, stern face */}
-      <path d="M-34 -184Q0 -200 34 -184Q38 -150 22 -126Q0 -114 -22 -126Q-38 -150 -34 -184Z" fill="#f6e6c8" stroke="#4a3424" strokeWidth={3.5} />
-      <path d="M-30 -178L-5 -170M30 -178L5 -170" fill="none" stroke="#4a3424" strokeWidth={5} strokeLinecap="round" />
-      <path d="M-24 -164Q-16 -170 -8 -164Q-16 -159 -24 -164ZM24 -164Q16 -170 8 -164Q16 -159 24 -164Z" fill="#3a2418" stroke="#3a2418" strokeWidth={2} />
-      <path d="M-8 -154H8L4 -146H-4Z" fill="#5a3a2a" />
-      <path d="M-18 -138Q0 -146 18 -138L14 -124Q0 -118 -14 -124Z" fill="#4a2a1e" stroke="#4a3424" strokeWidth={2.5} />
-      <path d="M-14 -137L14 -137" stroke="#f6e6c8" strokeWidth={3} />
+      {/* small round ears, set in the mane */}
+      {[-1, 1].map((d) => (
+        <g key={d} transform={`translate(${d * 40} -206) scale(${d} 1)`}>
+          <path d="M-14 8Q-14 -18 6 -18Q24 -14 16 14Z" fill="#f2deba" stroke="#4a3424" strokeWidth={3.5} />
+          <path d="M-4 6Q-4 -8 6 -8Q12 -4 9 8Z" fill="#b08a64" />
+        </g>
+      ))}
+      {/* a cat's head: wide brow, long flat nose bridge, heavy muzzle */}
+      <path d="M-40 -188Q-24 -208 0 -206Q24 -208 40 -188Q46 -168 35 -150Q38 -128 20 -118Q0 -108 -20 -118Q-38 -128 -35 -150Q-46 -168 -40 -188Z" fill="#f6e6c8" stroke="#4a3424" strokeWidth={3.5} />
+      <path d="M-10 -196Q-15 -176 -14 -158M10 -196Q15 -176 14 -158" fill="none" stroke="#8a6a4c" strokeWidth={2.6} strokeLinecap="round" />
+      <path d="M-34 -178Q-24 -188 -14 -177M34 -178Q24 -188 14 -177" fill="none" stroke="#4a3424" strokeWidth={3.5} strokeLinecap="round" />
+      <path d="M-31 -171Q-23 -179 -15 -169Q-24 -164 -31 -171ZM31 -171Q23 -179 15 -169Q24 -164 31 -171Z" fill="#3a2418" />
+      <path d="M-15 -157Q0 -163 15 -157Q12 -146 0 -142Q-12 -146 -15 -157Z" fill="#5a3a2a" stroke="#4a3424" strokeWidth={2} strokeLinejoin="round" />
+      <path d="M0 -142V-133M0 -133Q-9 -124 -25 -131M0 -133Q9 -124 25 -131" fill="none" stroke="#4a3424" strokeWidth={3.4} strokeLinecap="round" />
+      {[-26, -20, 20, 26].map((q, i) => (
+        <circle key={q} cx={q} cy={-141 + (i % 3 ? 4 : 0)} r={1.7} fill="#6a4a34" />
+      ))}
     </g>
     <Glow x={-40} y={-200} r={140} c="#fff1c8" o={0.25 + 0.05 * sn(t, 3)} />
   </g>
@@ -653,24 +664,24 @@ export const Tree: React.FC<{t: number; x: number; y: number; s?: number; g: num
   const blobs = [...Array(26)].map((_, i) => {
     const a = rnd(i * 3.3 + seed) * Math.PI * 2,
       r = Math.sqrt(rnd(i * 5.7 + seed)),
-      bx = Math.cos(a) * r * 78,
-      by = Math.sin(a) * r * 52 - 10;
+      bx = Math.cos(a) * r * (70 + 22 * rnd(seed * 3 + 1)),
+      by = Math.sin(a) * r * 56 - 14;
     return [bx, by, 22 + rnd(i * 1.9 + seed) * 16, rnd(i * 7.1 + seed)] as number[];
   });
-  const greens = ['#3f6a22', '#527f2a', '#6a9a34', '#86b244'];
+  const greens = ['#38582a', '#486c30', '#5e8438', '#7a9c48'];
   return (
     <g>
       <ellipse cx={x + 24 * s} cy={y} rx={90 * s * leaves + 30 * s} ry={10 * s + 6 * s * leaves} fill="#3a2a10" opacity={0.3} />
       <path d={`M${x - 5 * s} ${y}Q${x - 4 * s} ${y - h * 0.5} ${x + sw} ${y - h}L${x + 3 * s + sw} ${y - h}Q${x + 4 * s} ${y - h * 0.5} ${x + 6 * s} ${y}Z`} fill="url(#pWood)" stroke="#2a1608" strokeWidth={2.5} />
       <g transform={`translate(${x + sw} ${y - h}) scale(${leaves * s})`}>
         {blobs.map(([bx, by, r], i) => (
-          <ellipse key={'o' + i} cx={bx} cy={by} rx={r + 4} ry={(r + 4) * 0.8} fill="#22380f" />
+          <ellipse key={'o' + i} cx={bx} cy={by} rx={r + 2.5} ry={(r + 2.5) * 0.8} fill="#263a18" />
         ))}
         {blobs.map(([bx, by, r, c], i) => (
           <ellipse key={i} cx={bx + sn(t, 2.6, i * 0.1) * 1.5} cy={by} rx={r} ry={r * 0.8} fill={greens[Math.min(3, Math.floor((c * 0.6 + (-by + 60) / 220) * 4))]} />
         ))}
         {blobs.slice(0, 9).map(([bx, by, r], i) => (
-          <ellipse key={'h' + i} cx={bx - r * 0.3} cy={by - r * 0.35} rx={r * 0.45} ry={r * 0.3} fill="#c8e07a" opacity={0.45} />
+          <ellipse key={'h' + i} cx={bx - r * 0.3} cy={by - r * 0.35} rx={r * 0.45} ry={r * 0.3} fill="#c4d488" opacity={0.28} />
         ))}
       </g>
       {/* the brick guard that protects a planted sapling */}

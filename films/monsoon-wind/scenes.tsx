@@ -1323,21 +1323,22 @@ const S11: React.FC<T> = ({t}) => {
                 return <Drop key={i * 3 + k} x={rx} y={ry + q * q * 420} r={7 * (1 - q * 0.3)} o={rainO * Math.sin(q * Math.PI)} />;
               });
             })}
-          <Pop t={t} a={three} b={two - 0.05} x={560} y={330} s={240} c={GOLDEN} edge={INK}>
-            3
-          </Pop>
-          <Pop t={t} a={two} b={one - 0.05} x={560} y={330} s={240} c={GOLDEN} edge={INK}>
-            2
-          </Pop>
-          <Pop t={t} a={one} b={pour + 0.4} x={560} y={330} s={260} c={GOLDEN} edge={INK}>
-            1
-          </Pop>
+          <Digit t={t} a={three} b={two - 0.05} n="3" />
+          <Digit t={t} a={two} b={one - 0.05} n="2" />
+          <Digit t={t} a={one} b={pour + 0.4} n="1" />
           <Recap2 t={t} a={recap} />
         </Villa>
       </Iris>
     </g>
   );
 };
+/** one big number of the countdown */
+const Digit: React.FC<{t: number; a: number; b: number; n: string}> = ({t, a, b, n}) =>
+  t < a || t > b ? null : (
+    <text transform={`translate(560 ${420 + sn(t, 3.1) * 4}) scale(${pr(t, a, a + 0.35, back) * (1 - pr(t, b - 0.2, b))})`} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={260} fill={GOLDEN} stroke={INK} strokeWidth={34} strokeLinejoin="round" paintOrder="stroke">
+      {n}
+    </text>
+  );
 /** a rainbow over the sea, pinned to the villa painting */
 const Rainbow: React.FC<{t: number; o: number}> = ({t, o}) =>
   o <= 0 ? null : (

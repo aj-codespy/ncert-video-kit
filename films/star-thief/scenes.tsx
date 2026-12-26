@@ -451,9 +451,9 @@ const S3: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       {t < off ? street : t < look ? offices : t < leaks ? lookShot : city}
-      {t > off - 0.1 && t < off + 0.25 && <rect width={1920} height={1080} fill="#fff4d8" opacity={1 - pr(t, off - 0.1, off + 0.25)} />}
-      {t > look - 0.1 && t < look + 0.25 && <rect width={1920} height={1080} fill="#fff4d8" opacity={0.8 * (1 - pr(t, look - 0.1, look + 0.25))} />}
-      {t > leaks - 0.1 && t < leaks + 0.25 && <rect width={1920} height={1080} fill="#fff4d8" opacity={0.8 * (1 - pr(t, leaks - 0.1, leaks + 0.25))} />}
+      {t > off - 0.1 && t < off + 0.25 && <rect width={1920} height={1080} fill="#ffcf8a" opacity={0.3 * (1 - pr(t, off - 0.1, off + 0.3))} />}
+      {t > look - 0.1 && t < look + 0.25 && <rect width={1920} height={1080} fill="#ffcf8a" opacity={0.25 * (1 - pr(t, look - 0.1, look + 0.3))} />}
+      {t > leaks - 0.1 && t < leaks + 0.25 && <rect width={1920} height={1080} fill="#ffcf8a" opacity={0.25 * (1 - pr(t, leaks - 0.1, leaks + 0.3))} />}
     </g>
   );
 };
@@ -578,7 +578,7 @@ const S4: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       {t < faint ? haze : t < never ? star : city}
-      {[faint, never].map((a, i) => (t > a - 0.1 && t < a + 0.3 ? <rect key={i} width={1920} height={1080} fill="#ffd8a0" opacity={0.7 * (1 - pr(t, a - 0.1, a + 0.3))} /> : null))}
+      {[faint, never].map((a, i) => (t > a - 0.1 && t < a + 0.3 ? <rect key={i} width={1920} height={1080} fill="#ffd8a0" opacity={0.3 * (1 - pr(t, a - 0.1, a + 0.3))} /> : null))}
     </g>
   );
 };
@@ -599,12 +599,12 @@ const S5: React.FC<T> = ({t}) => {
       <Paint />
       <Roof t={t} v={v} glow={0.85} stars={0.6} />
       <Layer v={v} d={0.85}>
-        <Thief t={t} x={tx} y={900 + (1 - rise) * 700 - tip} s={0.72} lean={t > walk - 0.2 ? 8 + sn(t, 0.5) * 3 : sn(t, 3) * 2} sack={pr(t, look, walk + 0.3)} o={rise} grin={t > lp ? 1 : 0.4} look={-0.6} shh={pr(t, name - 0.3, name + 0.1) * (1 - pr(t, lp + 0.6, lp + 1))} step={t > walk - 0.2 ? (t - walk) * 6 : 0} />
+        <Thief t={t} x={tx} y={1000 + (1 - rise) * 700 - tip} s={0.72} lean={t > walk - 0.2 ? 8 + sn(t, 0.5) * 3 : sn(t, 3) * 2} sack={pr(t, look, walk + 0.3)} o={rise} grin={t > lp ? 1 : 0.4} look={-0.6} shh={pr(t, name - 0.3, name + 0.1) * (1 - pr(t, lp + 0.6, lp + 1))} step={t > walk - 0.2 ? (t - walk) * 6 : 0} />
         {t > art &&
           [...Array(6)].map((_, i) => {
             const a = t * 1.2 + (i * Math.PI) / 3,
               x = tx + Math.cos(a) * 300,
-              y = 440 + Math.sin(a) * 90;
+              y = 540 + Math.sin(a) * 90;
             return (
               <g key={i} opacity={pr(t, art, art + 0.5)} transform={`translate(${x} ${y}) scale(${0.8 + 0.2 * Math.sin(a)})`}>
                 <Glow x={0} y={-6} r={50} c="#ffd27a" o={0.8} />

@@ -886,7 +886,7 @@ const Screen: React.FC<{t: number; x: number; y: number; value: string; label: s
       <text x={0} y={-36} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={34} fill="#5a8cb0">
         {label}
       </text>
-      <text x={0} y={52} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={84} fill={c}>
+      <text x={0} y={52} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={Math.min(84, 960 / Math.max(1, value.length))} fill={c}>
         {value}
       </text>
     </g>
@@ -915,7 +915,7 @@ const S9: React.FC<T> = ({t}) => {
         <Place id="atomlab" v={v} d={1} />
         <Atom t={t} x={ax} y={ay} r={140 * v.z * 0.9} shake={pr(t, trem - 0.2, trem + 0.3)} />
         <Motes t={t} n={26} c="#dff4ff" o={0.6} r={3} />
-        <Screen t={t} x={1480} y={880} label="atom ticks" value={fmt(Math.max(0, t - (trem - 0.2)) * 91926317.7)} o={popIn(t, trem - 0.2) * 0.85} />
+        <Screen t={t} x={1480} y={880} label="caesium atom ticks" value={fmt(Math.max(0, t - (trem - 0.2)) * 9192631770)} o={popIn(t, trem - 0.2) * 0.85} />
         {shot === 1 && (
           <g>
             <Pop t={t} a={second - 0.1} x={470} y={300} s={120} c="#ff5a6a" edge="#5a0d1a" r={-4}>1 second</Pop>

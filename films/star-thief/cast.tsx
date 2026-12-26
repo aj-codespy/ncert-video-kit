@@ -431,6 +431,13 @@ export const Thief: React.FC<{t: number; x: number; y: number; s?: number; lean?
         </clipPath>
       </defs>
       <ellipse cx={0} cy={-480} rx={460} ry={640} fill="url(#sAmber)" opacity={0.6} />
+      {/* the far arm over its shoulder, holding the sack behind */}
+      <g transform={`translate(150 -760) rotate(${-6 + sn(t, 2.6) * 2})`}>
+        <path d="M6 -36C80 -112 180 -150 292 -92L272 -26C190 -66 124 -14 78 66Z" fill="#d9774e" stroke="#fff0c0" strokeWidth={6} strokeLinejoin="round" />
+        <path d="M36 -34C100 -86 180 -114 262 -76" stroke="#ffc890" strokeWidth={8} fill="none" strokeLinecap="round" opacity={0.6} />
+        <Sack t={t} x={250} y={74} s={0.8} open={sack} a={14} />
+        <circle cx={284} cy={-44} r={36} fill="#26102c" stroke="#fff0c0" strokeWidth={6} />
+      </g>
       <g mask={`url(#${id}k)`}>
         <path d={body} fill="url(#sThief)" opacity={0.78} />
         <g clipPath={`url(#${id}c)`}>
@@ -456,15 +463,12 @@ export const Thief: React.FC<{t: number; x: number; y: number; s?: number; lean?
       ))}
       <path d={`M-20 -822Q14 ${-822 + 26 * grin} 50 -826`} stroke="#ffe2a0" strokeWidth={7} fill="none" strokeLinecap="round" />
       {/* the near arm: a finger to its lips, or down by its side */}
-      <g opacity={0.95} style={{mixBlendMode: 'screen'}}>
-        <path d={`M-170 -720Q${mix(-230, -150, shh)} ${mix(-480, -720, shh)} ${mix(-210, -30, shh)} ${mix(-330, -830, shh)}`} stroke="#ff9a6a" strokeWidth={60} fill="none" strokeLinecap="round" opacity={0.55} />
-        <circle cx={mix(-210, -30, shh)} cy={mix(-330, -830, shh)} r={30} fill="#ffe0b0" opacity={0.7} />
-        {shh > 0.5 && <path d="M-30 -840V-900" stroke="#ffe0b0" strokeWidth={18} strokeLinecap="round" />}
-      </g>
-      {/* the far arm over its shoulder, holding the sack behind */}
-      <g transform={`translate(150 -760) rotate(${-6 + sn(t, 2.6) * 2})`}>
-        <path d="M0 0Q150 -130 292 -62" stroke="#ffb878" strokeWidth={52} fill="none" strokeLinecap="round" opacity={0.9} style={{mixBlendMode: 'screen'}} />
-        <Sack t={t} x={250} y={50} s={0.7} open={sack} a={22} />
+      <g strokeLinecap="round" fill="none">
+        {[['#fff0c0', 76], ['#d9774e', 64]].map(([c, w]) => (
+          <path key={c} d={`M-150 -716Q${mix(-236, -190, shh)} ${mix(-520, -640, shh)} ${mix(-214, -46, shh)} ${mix(-350, -790, shh)}`} stroke={c as string} strokeWidth={w as number} />
+        ))}
+        {shh > 0.5 && <path d="M-24 -806L-6 -872" stroke="#26102c" strokeWidth={26} />}
+        <circle cx={mix(-214, -34, shh)} cy={mix(-322, -796, shh)} r={34} fill="#26102c" stroke="#fff0c0" strokeWidth={6} />
       </g>
     </g>
   );
@@ -474,7 +478,9 @@ export const Sack: React.FC<{t: number; x: number; y: number; s?: number; open: 
   <g transform={`translate(${x} ${y}) rotate(${a + sn(t, 2.6, 0.3) * 3}) scale(${s})`} strokeLinejoin="round">
     {open > 0 && <circle cx={-40} cy={-150} r={260 * open} fill="url(#sHalo)" opacity={open} />}
     <path d="M-150 -60C-200 60 -160 230 0 240C160 230 200 60 150 -60C120 -120 60 -140 0 -140C-60 -140 -120 -120 -150 -60Z" fill="url(#sSack)" stroke={NAVY} strokeWidth={8} />
-    <path d="M-110 -20C-140 60 -120 160 -40 200" stroke="#7a6ac0" strokeWidth={10} fill="none" opacity={0.5} strokeLinecap="round" />
+    <path d="M-50 -138C-104 -176 -96 -216 -58 -206C-44 -232 -14 -232 0 -208C14 -232 44 -232 58 -206C96 -216 104 -176 50 -138Z" fill="url(#sSack)" stroke={NAVY} strokeWidth={8} />
+    <path d="M-34 -128C-80 -90 -110 -40 -122 20M-10 -130C-24 -80 -34 -40 -38 10M20 -130C44 -90 66 -50 74 -6M46 -122C86 -90 112 -50 124 0" stroke="#0e0828" strokeWidth={7} fill="none" opacity={0.45} strokeLinecap="round" />
+    <path d="M-118 0C-146 70 -122 160 -44 202" stroke="#8a78d8" strokeWidth={10} fill="none" opacity={0.55} strokeLinecap="round" />
     {[...Array(9)].map((_, i) => (
       <circle key={i} cx={-110 + rnd(i * 3) * 220} cy={-40 + rnd(i * 5) * 230} r={3 + rnd(i) * 3} fill="#ffe9a8" opacity={0.4 + 0.5 * Math.abs(sn(t, 1.5, rnd(i)))} />
     ))}

@@ -450,7 +450,8 @@ export const Carpet: React.FC<{x0: number; wall: number; len: number; y: number;
     const env = Math.sin(q * Math.PI) ** 0.7 * (0.75 + 0.25 * Math.sin(q * 3 + 1));
     return A * env * (0.5 - 0.5 * Math.cos(q * Math.PI * 2 * bumps)) * (0.8 + 0.2 * (q > 0.33 && q < 0.66 ? 1.4 : 1));
   };
-  const D = 70; // half the depth of the carpet, seen from above
+  const D = 46, // half the depth of the carpet, seen from above
+    K = 62; // the far edge leans this much to the right, the near edge as much to the left: that lays it on the floor
   const xs = [...Array(N + 1)].map((_, i) => mix(x0, x1, i / N));
   const segs = [];
   for (let i = 0; i < N; i++) {
@@ -460,15 +461,15 @@ export const Carpet: React.FC<{x0: number; wall: number; len: number; y: number;
       hb = h(b),
       slope = (hb - ha) / (b - a);
     const c = mixc(mixc('#c8463a', '#ff8a6a', cl(-slope * 0.9 + 0.35)), '#7a1f24', cl(slope * 0.7));
-    segs.push(<path key={i} d={`M${a} ${y - D - ha}L${b} ${y - D - hb}L${b} ${y + D - hb}L${a} ${y + D - ha}Z`} fill={c} stroke={c} strokeWidth={1} />);
+    segs.push(<path key={i} d={`M${a + K} ${y - D - ha}L${b + K} ${y - D - hb}L${b - K} ${y + D - hb}L${a - K} ${y + D - ha}Z`} fill={c} stroke={c} strokeWidth={1.5} />);
   }
-  const edge = (dy: number) => 'M' + xs.map((x) => `${x} ${y + dy - h(x)}`).join('L');
+  const edge = (dy: number) => 'M' + xs.map((x) => `${x - (dy / D) * K} ${y + dy - h(x)}`).join('L');
   // motifs: gold medallions along the middle, placed by distance along the carpet so they ride the folds
   const motifs = [...Array(9)].map((_, i) => {
     const x = mix(x0 + 50, x1 - 50, i / 8),
       sl = Math.atan2(-(h(x + 6) - h(x - 6)), 12);
     return (
-      <g key={i} transform={`translate(${x} ${y - h(x)}) scale(${Math.max(0.25, Math.cos(sl))} 1)`}>
+      <g key={i} transform={`matrix(${Math.cos(sl)} ${Math.sin(sl)} ${-K / 70} ${D / 70} ${x} ${y - h(x)})`}>
         <path d="M0 -38L26 0L0 38L-26 0Z" fill="#f6c453" stroke="#7a3a10" strokeWidth={3} />
         <path d="M0 -20L13 0L0 20L-13 0Z" fill="#1f5f86" />
         <circle r={5} fill="#fff3c0" />
@@ -477,19 +478,22 @@ export const Carpet: React.FC<{x0: number; wall: number; len: number; y: number;
   });
   return (
     <g strokeLinejoin="round">
-      <path d={`M${x0} ${y + D + 6}L${x1} ${y + D + 6}L${x1} ${y + D + 22}L${x0} ${y + D + 22}Z`} fill="#3a1d0c" opacity={0.25} />
+      <path d={`M${x0 - K - 14} ${y + D + 4}L${x1 - K} ${y + D + 4}L${x1 - K} ${y + D + 18}L${x0 - K + 10} ${y + D + 18}Z`} fill="#3a1d0c" opacity={0.28} />
+      {/* the dark hollow under each wrinkle, down to the floor */}
+      <path d={`${edge(D)}L${x1 - K} ${y + D}L${x0 - K} ${y + D}Z`} fill="#4a1a16" opacity={0.85} />
+      <path d={`${edge(-D)}L${x1 + K} ${y - D}L${x0 + K} ${y - D}Z`} fill="#4a1a16" opacity={0.85} />
       {segs}
-      <path d={edge(-D + 10)} stroke="#f6c453" strokeWidth={8} fill="none" />
-      <path d={edge(D - 10)} stroke="#f6c453" strokeWidth={8} fill="none" />
-      <path d={edge(-D + 24)} stroke="#1f5f86" strokeWidth={6} fill="none" strokeDasharray="14 10" />
-      <path d={edge(D - 24)} stroke="#1f5f86" strokeWidth={6} fill="none" strokeDasharray="14 10" />
+      <path d={edge(-D + 7)} stroke="#f6c453" strokeWidth={8} fill="none" />
+      <path d={edge(D - 7)} stroke="#f6c453" strokeWidth={8} fill="none" />
+      <path d={edge(-D + 17)} stroke="#1f5f86" strokeWidth={6} fill="none" strokeDasharray="14 10" />
+      <path d={edge(D - 17)} stroke="#1f5f86" strokeWidth={6} fill="none" strokeDasharray="14 10" />
       {motifs}
       <path d={edge(-D)} stroke={INKY} strokeWidth={4} fill="none" />
       <path d={edge(D)} stroke={INKY} strokeWidth={4} fill="none" />
-      <path d={`M${x0} ${y - D - h(x0)}V${y + D - h(x0)}M${x1} ${y - D - h(x1)}V${y + D - h(x1)}`} stroke={INKY} strokeWidth={4} />
+      <path d={`M${x0 + K} ${y - D - h(x0)}L${x0 - K} ${y + D - h(x0)}M${x1 + K} ${y - D - h(x1)}L${x1 - K} ${y + D - h(x1)}`} stroke={INKY} strokeWidth={4} />
       {/* fringe */}
       {[...Array(10)].map((_, i) => (
-        <path key={i} d={`M${x0} ${y - D + 8 + i * 14}l-18 ${sn(t, 1.4, i * 0.1) * 3}`} stroke="#f3e2b8" strokeWidth={4} strokeLinecap="round" />
+        <path key={i} d={`M${mix(x0 + K, x0 - K, (i + 0.5) / 10)} ${mix(y - D, y + D, (i + 0.5) / 10)}l-20 ${2 + sn(t, 1.4, i * 0.1) * 3}`} stroke="#f3e2b8" strokeWidth={4} strokeLinecap="round" />
       ))}
     </g>
   );
@@ -662,7 +666,7 @@ export const Bubbles: React.FC<{t: number; n?: number; x0?: number; x1?: number;
 export const Counter: React.FC<{t: number; x: number; y: number; v: number; s?: number; suffix?: string; c?: string; a?: number}> = ({t, x, y, v, s = 96, suffix = '', c = '#ffffff', a = 0}) => (
   <g transform={`translate(${x} ${y + sn(t, 3.1) * 3}) rotate(${a})`}>
     <text textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={s} fill={c} stroke={NAVY} strokeWidth={s * 0.22} strokeLinejoin="round" paintOrder="stroke">
-      {Math.round(v).toLocaleString('en-US') + suffix}
+      {Math.round(v).toLocaleString('en-IN') + suffix}
     </text>
   </g>
 );

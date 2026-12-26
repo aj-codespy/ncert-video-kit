@@ -181,7 +181,7 @@ export const Counter: React.FC<{t: number; n: number; sub?: string; o?: number; 
   const a = Math.floor(n + 1e-6),
     f = eio(cl(n - a));
   const roll = (k: number, dy: number, op: number) => (
-    <text x={44} y={36 + dy} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={86} fill={CORAL} opacity={op}>
+    <text x={72} y={34 + dy} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={80} fill={CORAL} opacity={op}>
       {k < 0 ? '?' : k}
     </text>
   );
@@ -191,11 +191,11 @@ export const Counter: React.FC<{t: number; n: number; sub?: string; o?: number; 
       <rect x={-148} y={-72} width={300} height={sub ? 194 : 144} rx={30} fill={dark ? '#fffaf0' : '#ffffff'} stroke={INK} strokeWidth={4} />
       <path d="M-118 -40h40l20 18-20 18h-40z" fill={SUN} stroke={INK} strokeWidth={3} strokeLinejoin="round" />
       <path d="M-78 -40v36" stroke={INK} strokeWidth={2.5} />
-      <text x={-108} y={44} fontFamily={fontFamily} fontWeight={800} fontSize={30} fill={NAVY} letterSpacing={2}>
+      <text x={-122} y={42} fontFamily={fontFamily} fontWeight={800} fontSize={27} fill={NAVY} letterSpacing={1}>
         FOLDS
       </text>
       <clipPath id="ctrclip">
-        <rect x={-10} y={-62} width={150} height={124} />
+        <rect x={-4} y={-62} width={150} height={124} />
       </clipPath>
       <g clipPath="url(#ctrclip)">
         {roll(a, -f * 110, 1 - f)}
@@ -407,7 +407,7 @@ export const Card: React.FC<{x: number; y: number; w: number; h: number; tx: str
   );
 
 /** a painted place in the world, at depth d, with its sky carried on above its top edge so that a camera can look up past it */
-export const Far: React.FC<{id: string; v: View; d?: number; up: string; top: [string, string]; x?: number; y?: number; k?: number; children?: any; stars?: number; t?: number; bot?: string}> = ({
+export const Far: React.FC<{id: string; v: View; d?: number; up: string; top: [string, string]; x?: number; y?: number; k?: number; children?: any; stars?: number; t?: number; bot?: string; fade?: number}> = ({
   id,
   v,
   d = 1,
@@ -420,11 +420,13 @@ export const Far: React.FC<{id: string; v: View; d?: number; up: string; top: [s
   stars = 0,
   t = 0,
   bot,
+  fade = 170,
 }) => (
   <Layer v={v} d={d}>
     <g transform={`translate(${x} ${y}) scale(${k})`}>
       <defs>
-        <linearGradient id={'fa' + id} x1="0" x2="1">
+        {/* one picture wide and reflected, like the painting's own copies beside it, so the colours meet all along the edge */}
+        <linearGradient id={'fa' + id} gradientUnits="userSpaceOnUse" x1={-96} x2={2016} y1={0} y2={0} spreadMethod="reflect">
           <stop offset="0" stopColor={top[0]} />
           <stop offset="1" stopColor={top[1]} />
         </linearGradient>
@@ -432,6 +434,13 @@ export const Far: React.FC<{id: string; v: View; d?: number; up: string; top: [s
           <stop offset="0" stopColor={up} stopOpacity="1" />
           <stop offset="1" stopColor={up} stopOpacity="0" />
         </linearGradient>
+        <linearGradient id={'fm' + id} gradientUnits="userSpaceOnUse" x1={0} x2={0} y1={-54} y2={fade}>
+          <stop offset="0" stopColor="#fff" />
+          <stop offset="1" stopColor="#fff" stopOpacity="0" />
+        </linearGradient>
+        <mask id={'fk' + id} maskUnits="userSpaceOnUse" x={-3000} y={-60} width={8000} height={fade + 60}>
+          <rect x={-3000} y={-60} width={8000} height={fade + 60} fill={`url(#fm${id})`} />
+        </mask>
       </defs>
       <rect x={-3000} y={-9000} width={8000} height={8952} fill={`url(#fa${id})`} />
       <rect x={-3000} y={-9000} width={8000} height={8400} fill={`url(#fb${id})`} />
@@ -447,6 +456,8 @@ export const Far: React.FC<{id: string; v: View; d?: number; up: string; top: [s
       <g transform="translate(4026 0) scale(-1 1)">
         <Pic id={id} x={-96} y={-54} w={2112} />
       </g>
+      {/* the sky above melts into the top of the painting */}
+      <rect x={-3000} y={-60} width={8000} height={fade + 60} fill={`url(#fa${id})`} mask={`url(#fk${id})`} />
       {children}
     </g>
   </Layer>

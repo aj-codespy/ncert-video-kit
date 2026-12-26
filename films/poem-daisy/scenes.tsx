@@ -698,29 +698,6 @@ const S7: React.FC<T> = ({t}) => {
   );
 };
 
-/* a small merchant ship with a wake */
-const Ship: React.FC<{t: number; x: number; y: number; s?: number; go?: number}> = ({t, x, y, s = 1, go = 1}) => (
-  <g transform={`translate(${x} ${y + sn(t, 1.6) * 4}) scale(${s})`}>
-    {[0, 1, 2].map((k) => (
-      <path key={k} d={`M${120 + k * 60} ${22 + k * 4}q30 ${6 + k * 3} ${70 + k * 30} 0`} stroke="#fff" strokeWidth={6 - k * 1.5} fill="none" strokeLinecap="round" opacity={go * (0.8 - k * 0.22) * (0.6 + 0.4 * Math.abs(sn(t, 0.7, k * 0.3)))} />
-    ))}
-    <g transform={`rotate(${sn(t, 2.2) * 2})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
-      <ellipse cx={0} cy={30} rx={150} ry={12} fill="#1d4f7a" opacity={0.35} stroke="none" />
-      <path d="M-30 -10V-250M60 -10V-200" strokeWidth={8} />
-      <path d={`M-26 -240Q${40 + sn(t, 1.4) * 6} -180 ${20 + sn(t, 1.4) * 6} -50H-26Z`} fill="url(#eT)" />
-      <path d={`M-34 -230Q${-100 + sn(t, 1.4) * 4} -170 ${-84 + sn(t, 1.4) * 4} -60H-34Z`} fill="url(#eT)" />
-      <path d={`M64 -190Q${120 + sn(t, 1.3) * 5} -140 ${108 + sn(t, 1.3) * 5} -50H64Z`} fill="url(#eT)" />
-      <path d="M-24 -170Q14 -150 16 -120H-24Z" fill="#c8325f" opacity={0.85} strokeWidth={0} />
-      <path d={`M-30 -250L${10 + sn(t, 0.6) * 5} -240L-30 -230Z`} fill={RASP} />
-      <path d="M-160 -26H170Q160 10 120 30H-120Q-150 8 -160 -26Z" fill="url(#eWood)" />
-      <path d="M-150 -14H160" stroke="#f0c070" strokeWidth={4} />
-      {[-90, -40, 10, 60, 110].map((cx) => (
-        <circle key={cx} cx={cx} cy={4} r={7} fill="#3a1a08" strokeWidth={2.5} />
-      ))}
-    </g>
-  </g>
-);
-
 /* 8  Five hundred years later, an Italian mathematician wrote about the same numbers. His name was Fibonacci. Guess whose name they got. */
 const S8: React.FC<T> = ({t}) => {
   const five = wd(8, 'Five'),
@@ -742,7 +719,6 @@ const S8: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="pisa" v={v} d={0.5}>
-        <Ship t={t} x={mix(2200, 1430, pr(t, L(8) - 0.3, ital, eo))} y={930} s={0.85} go={1 - pr(t, ital - 0.5, ital + 0.5)} />
       </Place>
       <Motes t={t} n={24} c="#ffffff" o={0.5} r={3.5} />
       <Layer v={v}>
@@ -769,11 +745,11 @@ const S8: React.FC<T> = ({t}) => {
       <Year t={t} a={five - 0.2} b={ital + 0.2} x={1240} y={190} n={year + ' CE'} s={0.9} />
       {plate > 0 && (
         <g>
-          <Plate t={t} x={1160 + vk * 170} y={mix(-260, 170, plate)} w={640} s={60} swing={sn(t, 1.7) * 2.5 * (1 - vk * 0.6)} cord={90} shine={pr(t, guess, guess + 0.8, lin)}>
+          <Plate t={t} x={1160 + vk * 170} y={mix(-260, 170, plate)} w={640} s={55} swing={sn(t, 1.7) * 2.5 * (1 - vk * 0.6)} cord={90} shine={pr(t, guess, guess + 0.8, lin)}>
             Fibonacci numbers
           </Plate>
           {vk > 0 && (
-            <Plate t={t} x={mix(-300, 1160 + 170 - 320 - 200, vk)} y={170} w={400} s={60} swing={(1 - vk) * -10 + sn(t, 1.7) * 1.5} cord={90} c="url(#eL)" shine={pr(t, got + 0.3, got + 1.1, lin)}>
+            <Plate t={t} x={mix(-300, 1160 + 170 - 320 - 200, vk)} y={170} w={400} s={55} swing={(1 - vk) * -10 + sn(t, 1.7) * 1.5} cord={90} c="url(#eL)" shine={pr(t, got + 0.3, got + 1.1, lin)}>
               Virahanka–
             </Plate>
           )}

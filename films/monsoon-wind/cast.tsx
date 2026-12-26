@@ -1,7 +1,8 @@
 // The cast, props and sets of "Who Tells the Rain When to Come?".
 // The grandmother and the places are painted (pictures.json). The wind, the pressure, the map and every prop are drawn here so they can act.
 import React from 'react';
-import {ASIA, RIVERS, Face, Glow, INDIA, LANKA, Layer, Motes, Place, Shimmer, Spark, back, blink, cl, eo, fontFamily, makePeople, mapXY, mix, mixc, pr, rnd, sn, type Mood, type P, type Person, type View} from '@kit';
+import {ASIA_WIDE} from './wide';
+import {RIVERS, Face, Glow, INDIA, LANKA, Layer, Motes, Place, Shimmer, Spark, back, blink, cl, eo, fontFamily, makePeople, mapXY, mix, mixc, pr, rnd, sn, type Mood, type P, type Person, type View} from '@kit';
 
 export const INK = '#3b1d14'; // the warm dark edge of the paintings
 export const SEA_INK = '#0f3a52';
@@ -775,13 +776,13 @@ export const MapWorld: React.FC<{t: number; v: View; heat?: number; front?: numb
           <stop offset="1" stopColor={land2} />
         </linearGradient>
         <clipPath id={id + 'Clip'}>
-          <path d={ASIA} transform={`translate(${MX} ${MY})`} />
+          <path d={ASIA_WIDE} transform={`translate(${MX} ${MY})`} />
         </clipPath>
         <clipPath id={id + 'ClipIn'}>
           <path d={INDIA} transform={`translate(${MX} ${MY})`} />
         </clipPath>
         <clipPath id={id + 'Clip0'}>
-          <path d={ASIA} />
+          <path d={ASIA_WIDE} />
         </clipPath>
       </defs>
       <Layer v={v}>
@@ -792,12 +793,12 @@ export const MapWorld: React.FC<{t: number; v: View; heat?: number; front?: numb
           return <path key={i} d={`M${x} ${y}q14 -8 28 0t28 0`} stroke="#e8fdff" strokeWidth={3} fill="none" opacity={0.25 + 0.25 * Math.abs(sn(t, 3, rnd(i)))} />;
         })}
         <g transform={`translate(${MX} ${MY})`}>
-          <path d={ASIA} transform="translate(7 11)" fill="#0b4a6a" opacity={0.35} />
-          <path d={ASIA} fill="none" stroke="#e8fdff" strokeWidth={10} opacity={0.6} strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+          <path d={ASIA_WIDE} transform="translate(7 11)" fill="#0b4a6a" opacity={0.35} />
+          <path d={ASIA_WIDE} fill="none" stroke="#e8fdff" strokeWidth={10} opacity={0.6} strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
           <path d={LANKA} fill="none" stroke="#e8fdff" strokeWidth={10} opacity={0.6} strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
-          <path d={ASIA} fill={`url(#${id}Land)`} stroke={INK} strokeWidth={3} strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+          <path d={ASIA_WIDE} fill={`url(#${id}Land)`} stroke={INK} strokeWidth={3} strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
           <g clipPath={`url(#${id}Clip0)`}>
-            <path d={ASIA} fill="none" stroke="#ffffff" strokeWidth={16} opacity={0.22} strokeLinejoin="round" transform="translate(-3 -4)" vectorEffect="non-scaling-stroke" />
+            <path d={ASIA_WIDE} fill="none" stroke="#ffffff" strokeWidth={16} opacity={0.22} strokeLinejoin="round" transform="translate(-3 -4)" vectorEffect="non-scaling-stroke" />
           </g>
           {[RIVERS.ganga, RIVERS.brahmaputra, RIVERS.indus].map((r, i) => (
             <path key={i} d={r} fill="none" stroke="#3aa8d8" strokeWidth={3.5} strokeLinecap="round" strokeLinejoin="round" opacity={0.85} vectorEffect="non-scaling-stroke" />

@@ -577,9 +577,7 @@ const S4: React.FC<T> = ({t}) => {
                 return <path key={i} d={`M${-200 - q * 900} ${-40 - q * 60}Q${-120 - q * 500} 0 ${-200 - q * 900} ${40 + q * 60}`} stroke="#fff" strokeWidth={8 * (1 - q)} fill="none" opacity={1 - q} strokeLinecap="round" />;
               })}
               <g transform="scale(2.6 1.25) rotate(90)">
-                <path d="M-90 -80Q0 -140 100 -60" stroke="none" fill="none" />
                 <Land id="india" x={0} y={0} fill="url(#pIndia)" />
-                <NorthSea t={t} o={1} />
               </g>
               {/* bow wave */}
               {[0, 1, 2].map((i) => (
@@ -631,7 +629,7 @@ const S4: React.FC<T> = ({t}) => {
               })()}
             </g>
           )}
-          <Pop t={t} a={mil} x={760} y={200} s={88} c={GOLD}>
+          <Pop t={t} a={mil} b={LE(4)} x={760} y={200} s={88} c={GOLD}>
             millions of years
           </Pop>
         </g>
@@ -758,9 +756,11 @@ const S6: React.FC<T> = ({t}) => {
                 <stop offset="1" stopColor="#f1e1c0" />
               </linearGradient>
             </defs>
-            <rect x={WALL} y={-200} width={700} height={FLOOR + 300} fill="url(#wallG)" />
-            <rect x={WALL} y={-200} width={26} height={FLOOR + 300} fill="#c9b48e" opacity={0.6} />
-            <rect x={WALL} y={FLOOR - 40} width={700} height={160} fill="#9c6a3c" stroke={INKY} strokeWidth={4} />
+            {/* the carpet lies on the floor and its far edge runs in behind the wall's face */}
+            <Carpet x0={x0} wall={WALL} len={CLEN} y={FLOOR + 30} t={t} />
+            <rect x={WALL - 62} y={-200} width={800} height={FLOOR + 310} fill="url(#wallG)" />
+            <rect x={WALL - 62} y={-200} width={26} height={FLOOR + 310} fill="#c9b48e" opacity={0.6} />
+            <rect x={WALL - 62} y={FLOOR - 20} width={800} height={140} fill="#9c6a3c" stroke={INKY} strokeWidth={4} />
             <g transform={`translate(${WALL + 190} 420) rotate(${t > eu ? sn(t, 1.3) * 2 : 0})`} strokeLinejoin="round">
               <rect x={-120} y={-80} width={240} height={160} rx={8} fill="#c98b52" stroke={INKY} strokeWidth={5} />
               <rect x={-100} y={-60} width={200} height={120} fill="#fff8e8" />
@@ -768,13 +768,11 @@ const S6: React.FC<T> = ({t}) => {
                 EURASIA
               </Txt>
             </g>
-            <ellipse cx={(WALL + x0) / 2} cy={FLOOR + 80} rx={900} ry={30} fill="#5a3418" opacity={0.18} />
-            <Carpet x0={x0} wall={WALL} len={CLEN} y={FLOOR} t={t} />
             {/* a big spiral shell ornament rides the carpet up a fold */}
-            <g transform={`translate(${shellX + (x0 - (WALL - CLEN)) * 0.35} ${FLOOR - 40 - shellH}) rotate(${sn(t, 1.1) * 4 * cl(shellH / 60)})`}>
+            <g transform={`translate(${shellX + (x0 - (WALL - CLEN)) * 0.35} ${FLOOR - 8 - shellH}) rotate(${sn(t, 1.1) * 4 * cl(shellH / 60)})`}>
               <Shell x={0} y={0} r={46} />
             </g>
-            <Trunk x={tx + 140} y={FLOOR + 30 - carpetH(tx + 140, x0, WALL, CLEN)} w={280} tall={1.4} />
+            <Trunk x={tx + 140} y={FLOOR + 52 - carpetH(tx + 140, x0, WALL, CLEN)} w={280} tall={1.4} />
             <ellipse cx={feet + 40} cy={FLOOR + 104} rx={170} ry={16} fill="#3a1d0c" opacity={0.25} />
             <Kid t={t} id="push" x={feet} y={FLOOR + 100} gh={gh} mood={t > wr ? 'shock' : t > wall ? 'worry' : 'happy2'} lx={0.8} ly={t > wr ? -0.4 : 0.2} a={sn(t, 0.5) * 0.8} />
             {[0, 1, 2].map((i) => (t > wall && t < so ? <path key={i} d={`M${feet + 260 + i * 16} ${FLOOR - 470 - i * 30}q10 -14 0 -26`} stroke="#fff" strokeWidth={5} fill="none" opacity={0.7 * Math.abs(sn(t, 0.6, i * 0.3))} /> : null))}

@@ -1056,7 +1056,7 @@ const S9: React.FC<T> = ({t}) => {
         <Burst t={t} x={PX} y={PY - 700} p={pr(t, gather, star + 0.3)} r={110} />
       </Layer>
       <NotToScale />
-      <Card t={t} a={concave - 0.1} x={1620} y={250} s={52} c={GOLDR}>
+      <Card t={t} a={concave - 0.1} x={1480} y={250} s={52} c={GOLDR}>
         giant concave mirror
       </Card>
       <Motes t={t} n={20} c="#dfe9ff" o={0.45} />

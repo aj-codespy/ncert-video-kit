@@ -173,7 +173,8 @@ export const Spoon: React.FC<{
         ) : (
           <g>
             <path d={`M${-rx * 0.55} ${-ry * 0.3}Q${-rx * 0.45} ${-ry * 0.62} ${-rx * 0.12} ${-ry * 0.72}`} stroke="#fff" strokeWidth={s * 0.045} fill="none" strokeLinecap="round" opacity=".7" />
-            <path d={`M0 ${ry * 0.98}Q${rx * 0.04} ${ry * 0.5} 0 ${ry * 0.15}`} stroke="#fff" strokeWidth={s * 0.03} fill="none" strokeLinecap="round" opacity=".5" />
+            {/* the ridge, only on a bare spoon: over a reflection it would run down the face */}
+            {!view && <path d={`M0 ${ry * 0.98}Q${rx * 0.04} ${ry * 0.5} 0 ${ry * 0.15}`} stroke="#fff" strokeWidth={s * 0.03} fill="none" strokeLinecap="round" opacity=".5" />}
             <path d={`M${rx * 0.75} ${-ry * 0.2}Q${rx * 0.8} ${ry * 0.3} ${rx * 0.5} ${ry * 0.7}`} stroke="#fff" strokeWidth={s * 0.02} fill="none" strokeLinecap="round" opacity=".4" />
           </g>
         )}

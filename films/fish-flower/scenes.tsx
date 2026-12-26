@@ -906,13 +906,32 @@ const Blossom: React.FC<{
   id: string;
   children?: any;
   under?: any;
-}> = ({t, v, p, x, y, id, children, under}) => {
+  some?: [number, number, number][];
+}> = ({t, v, p, x, y, id, children, under, some}) => {
   const r = p * 1500;
   return (
     <g>
       <Garden t={t} v={v} bare fish={0}>
         {under}
       </Garden>
+      {/* this pond has fish, so a few flowers grow beside it from the start */}
+      {p < 1 && some && (
+        <g>
+          <radialGradient id={id + 'g'}>
+            <stop offset=".55" stopColor="#fff" />
+            <stop offset="1" stopColor="#fff" stopOpacity="0" />
+          </radialGradient>
+          <mask id={id + 'm'} maskUnits="userSpaceOnUse" x={0} y={0} width={1920} height={1080}>
+            {some.map(([wx, wy, wr], i) => {
+              const [sx, sy] = proj(v, wx, wy);
+              return <ellipse key={i} cx={sx} cy={sy} rx={wr * v.z} ry={wr * 0.7 * v.z} fill={`url(#${id}g)`} />;
+            })}
+          </mask>
+          <g mask={`url(#${id}m)`}>
+            <Garden t={t} v={v} fish={0} />
+          </g>
+        </g>
+      )}
       {p > 0 && (
         <g>
           <clipPath id={id}>
@@ -1002,6 +1021,7 @@ const S6: React.FC<T> = ({t}) => {
           x={965}
           y={860}
           id="s6bl"
+          some={[[740, 640, 190], [1240, 640, 150]]}
           under={
             <g>
               <Stake t={t} x={250} y={800} s={1.1} text="1" />

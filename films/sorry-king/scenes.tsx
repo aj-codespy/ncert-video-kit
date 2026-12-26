@@ -364,10 +364,10 @@ const S3: React.FC<T> = ({t}) => {
         by his own count
       </Title>
       <Title t={t} a={hund + 0.1} x={960} y={200} s={110} c="#fff4e6">
-        100,000 killed
+        1,00,000 killed
       </Title>
       <Title t={t} a={more} x={960} y={272} s={46} sp={0.06} c="#e8dcea">
-        150,000 carried away
+        1,50,000 carried away
       </Title>
       <Grade id="s3" night={0.85} />
     </g>
@@ -463,10 +463,10 @@ const S5: React.FC<T> = ({t}) => {
         {kneel && !swordDown && <Sword x={hand[0] - 30} y={hand[1] + 14} a={-4} s={0.62} />}
       </Layer>
       <Grade id="s5" night={0.8 - warm * 0.2} warm={warm * 0.6} wc="#ffb04a" />
-      <Title t={t} a={buddha - 0.2} b={gave - 0.3} x={760} y={190} s={64} sp={0.08} c="#fff0c8">
+      <Title t={t} a={buddha - 0.2} b={gave - 0.5} x={1400} y={620} s={56} sp={0.08} c="#fff0c8">
         the Buddha's teaching
       </Title>
-      <Title t={t} a={gave + 0.2} x={760} y={190} s={64} sp={0.08} c="#fff0c8">
+      <Title t={t} a={gave + 0.2} x={1400} y={620} s={64} sp={0.08} c="#fff0c8">
         no more war
       </Title>
     </g>
@@ -886,6 +886,7 @@ const S10: React.FC<T> = ({t}) => {
         sorry
       </Title>
       <g>
+        <rect x={756} y={104} width={1088} height={252} rx={40} fill="#160a14" opacity={0.62 * pr(t, end + 0.9, end + 1.5)} />
         {['After Kalinga, Ashoka chose peace.', 'He cut his words into rock and pillars.', 'Read them as a king\'s claims.'].map((r, i) => (
           <Title key={i} t={t} a={end + 1.2 + i * 1.1} x={1300} y={170 + i * 70} s={44} sp={0.03} c="#fff6e8">
             {r}
@@ -903,7 +904,7 @@ export const SCENES: Scene[] = [
   {C: S3, from: ['#0a0610', 1100, 560]},
   {C: S4, k: 'dis'},
   {C: S5, k: 'dis'},
-  {C: S6, k: 'dis'},
+  {C: S6, from: ['#0c0a18', 960, 560]},
   {C: S7, k: 'dis'},
   {C: S8, k: 'dis'},
   {C: S9, k: 'dis'},

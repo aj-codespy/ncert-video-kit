@@ -487,7 +487,7 @@ const S3: React.FC<T> = ({t}) => {
         )}
       </Layer>
       <Note t={t} a={cmW - 0.1} b={LE(3) + 0.6} x={proj(v, BXs, FLOOR - h - 80)[0] - 60} y={proj(v, BXs, FLOOR - h - 80)[1]} tx="131 cm" s={44} />
-      <Counter t={t} n={jumps(t, st, 10)} sub={say(k)} />
+      <Counter t={t} n={jumps(t, st, 10)} sub={say(Math.round(jumps(t, st, 10)))} />
     </g>
   );
 };
@@ -527,7 +527,7 @@ const S4: React.FC<T> = ({t}) => {
         </Layer>
         <Rush t={t} o={pr(t, st[0], st[0] + 0.3) * (1 - pr(t, tenM - 0.2, tenM + 0.4)) * 0.9} />
         <Note t={t} a={tenM} b={cut} x={proj(v, BXs - 320, top + 40)[0]} y={proj(v, BXs, top + 40)[1]} tx="10 m" s={50} />
-        <Counter t={t} n={jumps(t, st, 17)} sub={say(k)} />
+        <Counter t={t} n={jumps(t, st, 17)} sub={say(Math.round(jumps(t, st, 17)))} />
       </g>
     );
   }
@@ -572,7 +572,7 @@ const S4: React.FC<T> = ({t}) => {
       <Note t={t} a={seventy} b={more} x={proj(v, BXs + 150, top)[0]} y={proj(v, BXs, top)[1]} tx="670 m" s={44} />
       <Note t={t} a={more + 0.5} x={proj(v, BXs + 170, top + 30)[0]} y={proj(v, BXs, top + 30)[1]} tx="1.3 km" s={44} />
       <Note t={t} a={down + 0.3} x={proj(v, 645, -20)[0]} y={proj(v, 645, 60)[1]} tx="tallest building" s={34} dot={MINT} />
-      <Counter t={t} n={jumps(t, st, 20)} sub={say(k)} />
+      <Counter t={t} n={jumps(t, st, 20)} sub={say(Math.round(jumps(t, st, 20)))} />
     </g>
   );
 };
@@ -1219,10 +1219,10 @@ const S11: React.FC<T> = ({t}) => {
             return (
               <g key={i} opacity={q} transform={`translate(${(1 - q) * 30} 0)`}>
                 <circle cx={1210} cy={498 + i * 96} r={20} fill={c} stroke={INK} strokeWidth={3} />
-                <text x={1250} y={512 + i * 96} fontFamily={fontFamily} fontWeight={800} fontSize={40} fill={NAVY}>
+                <text x={1250} y={511 + i * 96} fontFamily={fontFamily} fontWeight={800} fontSize={37} fill={NAVY}>
                   {parts[0]}
                   {parts[1] && (
-                    <tspan dy={-18} fontSize={26}>
+                    <tspan dy={-17} fontSize={24}>
                       {parts[1]}
                     </tspan>
                   )}
