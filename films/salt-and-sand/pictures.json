@@ -1,0 +1,108 @@
+{
+ "palette": "raspberry red as the clear hero colour, warm cream, powder blue, marigold yellow, crisp white and a little navy",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "The same Indian girl of about twelve in all eight drawings: long black hair in one neat thick side braid tied with a white ribbon, raspberry-red knitted short-sleeved top, high-waisted cream trousers, navy ballet flats. Polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "elbow",
+     "draw": "standing seen from the side facing right, twisting round with one elbow stuck out behind her, one leg lifted, off balance"
+    },
+    {
+     "name": "oops",
+     "draw": "facing the viewer, frozen, both hands over her mouth, shoulders up, knees together"
+    },
+    {
+     "name": "plan",
+     "draw": "standing facing the viewer, one finger raised beside her head, the other hand on her hip, clever and calm"
+    },
+    {
+     "name": "sneak",
+     "draw": "tiptoeing to the right with big careful steps, seen from the side, back bent, both hands held up in front of her like a burglar in a cartoon"
+    },
+    {
+     "name": "hold",
+     "draw": "standing turned three-quarters to the right, one arm stretched out and down, fist closed as if holding a string with something hanging from it"
+    },
+    {
+     "name": "shake",
+     "draw": "standing turned three-quarters to the right, both hands in front of her at waist height as if holding the rim of a wide round tray, elbows out"
+    },
+    {
+     "name": "pour",
+     "draw": "standing turned three-quarters to the right, both hands together in front of her, slowly tilting something, tongue-in-cheek concentration, head bent"
+    },
+    {
+     "name": "innocent",
+     "draw": "standing straight facing the viewer, both hands behind her back, feet neatly together, looking up and away"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a bright elegant Indian family kitchen seen straight on: cream cabinets, powder-blue tiles, brass pots on a high shelf, large window with sunshine, a round wall clock shape with a completely blank face at the upper left, a wide clear pale marble counter across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "planroom",
+     "inset": 0.03,
+     "draw": "a sunny study corner seen straight on: a very large empty pale-blue pinboard filling the middle of the wall, shelves with neat boxes and plants, a window at the side, a wide clear white table across the bottom quarter"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "an airy entrance hall of a stylish home seen straight on: a tall white double door with coloured glass in the centre, afternoon sun pouring in, a round mirror, a vase of marigolds, patterned pale floor tiles across the bottom quarter"
+    },
+    {
+     "name": "window",
+     "inset": 0.03,
+     "draw": "a wide sunny kitchen window ledge seen close and straight on: open white shutters, blue sky and treetops outside, small herb pots at the far edges, a broad clear white stone ledge across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Imaginary worlds, glowing and pastel.",
+   "items": [
+    {
+     "name": "bowlworld",
+     "inset": 0.03,
+     "draw": "down inside a big cream china bowl imagined as a bright round valley seen side-on: smooth curved shining walls, sky at the top, soft hills of pale gold and white grains at the edges, flat floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "sieveworld",
+     "inset": 0.03,
+     "draw": "standing under a gigantic shining sieve seen side-on: the wire net stretches across the very top of the picture like a glass roof with neat square holes, sunlight falling through in beams, cream-coloured open space below, flat pale floor across the bottom quarter"
+    },
+    {
+     "name": "saltwater",
+     "inset": 0.03,
+     "draw": "inside clear water seen side-on: pale powder-blue and white light, soft beams from the bright surface at the top, a smooth layer of golden sand across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "paperworld",
+     "inset": 0.03,
+     "draw": "the inside of filter paper imagined as a bright white forest seen side-on: thick soft white and cream fibres crossing like smooth branches with small gaps between them, light from above, an open space below them, flat pale floor across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

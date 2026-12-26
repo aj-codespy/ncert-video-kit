@@ -1,0 +1,27 @@
+{
+ "title": "Can You Get Salt Back Out of Sand?",
+ "chapter": "6-fecu1-09",
+ "topic": "Methods of Separation in Everyday Life",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "mixture",
+  "sieving",
+  "sedimentation",
+  "decantation",
+  "filtration",
+  "evaporation"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "8": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated explainer, no vocals, 120 BPM, A minor turning to A major. A playful heist tune: walking upright bass, brushed drums, finger snaps, muted trumpet, pizzicato strings, bongos, a ticking wood block. 0-12s crash, silence, then tiptoe; 12-34s the plan, snapping and cool; 34-62s one job after another, each with a small brass hit; 62-86s slower, holding its breath, ticking; 86-104s the clock races, big bright finish; 104-125s a door opens, innocent, sweet, clean resolved ending."
+ }
+}

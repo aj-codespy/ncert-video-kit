@@ -1,0 +1,87 @@
+{
+ "elbow": [
+  722,
+  1292,
+  "webp"
+ ],
+ "oops": [
+  395,
+  1324,
+  "webp"
+ ],
+ "plan": [
+  574,
+  1326,
+  "webp"
+ ],
+ "sneak": [
+  587,
+  1236,
+  "webp"
+ ],
+ "hold": [
+  790,
+  1310,
+  "webp"
+ ],
+ "shake": [
+  564,
+  1325,
+  "webp"
+ ],
+ "pour": [
+  518,
+  1302,
+  "webp"
+ ],
+ "innocent": [
+  391,
+  1330,
+  "webp"
+ ],
+ "kitchen": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "kitchen_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "planroom": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "hall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "window": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bowlworld": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "sieveworld": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "saltwater": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "paperworld": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
