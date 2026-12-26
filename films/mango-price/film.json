@@ -1,0 +1,27 @@
+{
+ "title": "What Did the Cheap Mango Do Wrong?",
+ "chapter": "7-gees1-12",
+ "topic": "Demand, Supply and Price",
+ "language": "en",
+ "voice": "american-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "market",
+  "price",
+  "buyer",
+  "seller",
+  "demand",
+  "supply"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "4": 0.9,
+  "7": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, witty animated explainer set at a weekend market, no vocals, 116 BPM, C major. Nylon guitar, accordion, hand percussion, marimba, upright bass, whistling, light brass. 0-12s sly and curious; 12-45s strolling, playful; 45-75s a quick musical-chairs dance with cheeky stops; 75-88s slow, patient, almost asleep; 88-108s full, generous, sunny parade; 108-130s relaxed, sweet, smiling end."
+ }
+}

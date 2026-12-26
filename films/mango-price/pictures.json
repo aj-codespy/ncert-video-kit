@@ -1,0 +1,108 @@
+{
+ "palette": "ripe mango yellow as the one hero colour, with sky blue, white, blush pink and navy for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Two people. THE GIRL (five drawings): an Indian girl of about twelve, long glossy black hair in a loose side braid with a white ribbon, sky-blue linen sundress with white buttons, white sneakers. THE SELLER (three drawings): an elegant friendly Indian man of about forty, neat short black hair and trimmed beard, crisp white linen shirt with rolled sleeves, navy apron, beige trousers, tan leather shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "walk",
+     "draw": "the girl walking to the right with a happy bounce, seen from the side, one arm swinging forward"
+    },
+    {
+     "name": "shock",
+     "draw": "the girl facing the viewer, leaning back, both hands on her cheeks, astonished"
+    },
+    {
+     "name": "wait",
+     "draw": "the girl sitting cross-legged on the ground, facing the viewer, chin resting on both hands, very patient"
+    },
+    {
+     "name": "offer",
+     "draw": "the girl turned three-quarters to the right, one arm stretched out to the right at waist height with open palm, the other on her hip"
+    },
+    {
+     "name": "cheer",
+     "draw": "the girl jumping for joy, both arms high, braid flying"
+    },
+    {
+     "name": "sellopen",
+     "draw": "the seller facing the viewer, both arms spread wide in a proud welcome"
+    },
+    {
+     "name": "sellpanic",
+     "draw": "the seller facing the viewer, both hands on top of his head, elbows out, knees bent, dismayed"
+    },
+    {
+     "name": "selloffer",
+     "draw": "the seller turned three-quarters to the left, one arm stretched out to the left at waist height with open palm, the other hand on his chest"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "market",
+     "inset": 0.03,
+     "draw": "an elegant weekend farmers' market in a sunny park seen side-on: cream and pale-yellow canvas stalls with flowers, fruit and bread, string bunting, tall trees, blue sky, a wide clear pale stone path across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "stall",
+     "inset": 0.03,
+     "draw": "a close view of one beautiful fruit stall seen straight on: striped cream and yellow awning, flower garlands on the posts, melons and berries in baskets at both sides, a big empty space in the middle, a wide empty wooden counter across the bottom quarter"
+    },
+    {
+     "name": "orchard",
+     "inset": 0.03,
+     "draw": "a sunny mango orchard seen side-on: round leafy trees with some golden mangoes, one large branch reaching across the top, soft hills, blue sky, wide flat grass across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "balcony",
+     "inset": 0.03,
+     "draw": "the plant-filled balcony of a designer apartment seen straight on: white walls, pale wood deck, a hammock at the far left, terracotta pots, a wide view of a clean leafy city under a big blue sky, flat deck across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "party",
+     "inset": 0.03,
+     "draw": "a garden lawn prepared for a party, seen side-on: white pavilion with bunting far behind, flower beds in pink and white, a bandstand at the far right, bright sky, a wide completely empty flat lawn in the middle and across the bottom quarter, no chairs"
+    },
+    {
+     "name": "road",
+     "inset": 0.03,
+     "draw": "a smooth country road through rich farmland on a bright morning, seen side-on like a side-scrolling film: orchards, white fences, a neat packing house, windmills, big sky, a flat pale road across the bottom quarter"
+    },
+    {
+     "name": "mangoworld",
+     "inset": 0.03,
+     "draw": "the inside of a ripe mango imagined as a glowing golden world, seen side-on: smooth rolling hills of juicy yellow-orange, soft rays of light, honey-like droplets floating, pale peach sky, a flat golden floor across the bottom quarter, empty middle"
+    },
+    {
+     "name": "arcade",
+     "inset": 0.03,
+     "draw": "a grand airy market arcade with a glass roof seen in one-point perspective straight on: two long rows of white stalls with empty wooden counters stretching away, hanging flower baskets, sunlight on a wide clean cream floor across the bottom third"
+    }
+   ]
+  }
+ ]
+}
