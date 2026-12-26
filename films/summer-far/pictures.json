@@ -1,0 +1,106 @@
+{
+ "palette": "ripe mango yellow as the hero colour, turquoise, bright sky blue, white, warm coral and a little navy",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "Two people with fixed clothes, a brother and sister of about twelve. THE BOY (drawings 1 to 5): an Indian boy, short wavy black hair with a side parting, a bright sky-blue short-sleeved linen shirt, white shorts, tan sandals. THE GIRL (drawings 6 to 8): an Indian girl, long black hair in one thick plait over her shoulder, a thick mango-yellow roll-neck sweater, navy trousers, a coral knitted scarf, brown leather boots. Polished, well-groomed, good-looking; warm natural skin, big round heads, neat hair, clean stylish modern clothes. The boy is identical in face, size, hair and clothes in all his drawings, and the girl in all of hers. All hands are empty. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "melt",
+     "draw": "the boy, facing the viewer, one hand raised with fingers curled as if holding a cone, looking at it in dismay, the other hand wiping his forehead"
+    },
+    {
+     "name": "doubt",
+     "draw": "the boy, standing turned three-quarters to the right, arms folded, head tilted, not convinced"
+    },
+    {
+     "name": "walk",
+     "draw": "the boy, seen from the side walking to the right, long easy step, arms swinging"
+    },
+    {
+     "name": "point",
+     "draw": "the boy, turned three-quarters to the right, one arm pointing high up and to the right, the other hand shading his eyes"
+    },
+    {
+     "name": "wow",
+     "draw": "the boy, leaping with both arms flung wide, a huge delighted surprise"
+    },
+    {
+     "name": "shiver",
+     "draw": "the girl, facing the viewer, hugging herself, knees together, shoulders up to her ears"
+    },
+    {
+     "name": "spread",
+     "draw": "the girl, standing turned three-quarters to the right, bending forward, one arm sweeping sideways with the fingers closed as if spreading butter with a knife"
+    },
+    {
+     "name": "cosy",
+     "draw": "the girl, facing the viewer, relaxed and pleased, one arm held out to the side with the palm up as if offering something, the other hand resting on her scarf"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a stylish Indian rooftop terrace in bright early summer seen straight on: white parapet, mango-yellow sunshade, turquoise planters with bougainvillea, a leafy modern city beyond, a huge blazing blue sky, pale stone floor across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "winterpark",
+     "inset": 0.03,
+     "draw": "a beautiful landscaped city park on a bright crisp winter morning seen side-on: pale blue sky, a low soft light with long pale-lilac shadows, beds of marigolds and white flowers, bare elegant trees, a wide cream path across the bottom quarter"
+    },
+    {
+     "name": "cricket",
+     "inset": 0.03,
+     "draw": "a sunny seaside cricket ground in full summer seen side-on: a neat short lawn, a small white pavilion with a turquoise roof, turquoise ocean and pale cliffs beyond, tall gum trees, a flat clear pitch across the bottom quarter"
+    },
+    {
+     "name": "breakfast",
+     "inset": 0.03,
+     "draw": "a luxurious sunlit breakfast table seen from very low and close, like a landscape: an EMPTY white cloth plain in the middle, a glass butter dish and a jar of mango jam towering at the sides, a tall window with blue sky behind, flat white table top across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "brightspace",
+     "inset": 0.03,
+     "draw": "outer space as a cheerful clear bright-blue sky-like expanse with pale white and yellow stars and faint turquoise swirls, seen side-on, very light and glowing, wide and empty, NO planets and NO sun"
+    },
+    {
+     "name": "sunbeams",
+     "inset": 0.03,
+     "draw": "the inside of a stream of sunlight imagined as a radiant world of soft mango-yellow and white ribbons of light flowing from the upper left to the lower right, tiny golden sparkles, a flat pale golden floor across the bottom quarter"
+    },
+    {
+     "name": "horizon",
+     "inset": 0.03,
+     "draw": "a huge simple open landscape for watching the sky, seen side-on: a very wide clear blue sky filling the upper three quarters, tiny modern city and trees along a low flat horizon, a smooth pale meadow across the bottom quarter, NO sun in the sky"
+    },
+    {
+     "name": "globetop",
+     "inset": 0.03,
+     "draw": "a friendly giant curved surface like the top of a world seen from close by: smooth turquoise sea and soft mango-yellow and white land shapes curving away at both sides, bright blue sky above, small white clouds, a gently flat clear area across the bottom quarter, no borders and no real countries"
+    }
+   ]
+  }
+ ]
+}

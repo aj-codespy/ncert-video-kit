@@ -1,0 +1,27 @@
+{
+ "title": "Why Is It Hot When the Sun Is Far Away?",
+ "chapter": "7-gecu1-12",
+ "topic": "Seasons and the Tilt of the Earth",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "axis",
+  "tilt",
+  "revolution",
+  "northern hemisphere",
+  "season"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "3": 0.9,
+  "7": 0.8
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, dry-witted journey around the Sun, no vocals, 100 BPM, B flat major. Steel-string guitar, santoor, marimba, warm strings, double bass, soft shaker, a little French horn. 0-10s hot and lazy, slow slide of a melting melody; 10-30s suspicious and amused, plucked strings; 30-58s wide and graceful, a slow turning waltz in space, santoor and strings; 58-80s homely breakfast tune, marimba and guitar; 80-100s golden, long-lined, growing; 100-130s the lazy opening tune returns cosy and warm, ending on one clean final chord."
+ }
+}
