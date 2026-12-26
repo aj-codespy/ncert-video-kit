@@ -1,0 +1,108 @@
+{
+ "palette": "clear sky blue as the one hero colour, with warm cream, butter yellow, white, tomato red and soft walnut brown",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Two characters. THE ROBOT (six drawings): a friendly small kitchen robot, about as tall as a ten-year-old child, smooth rounded sky-blue and white enamel body, big round head with a dark glass face showing two large glowing cream-white oval eyes, two bendy arms with soft white three-finger hands, two short sturdy legs with round white feet, one small slanted scratch on its left shoulder, one short cream antenna. THE STUDENT (two drawings): an Indian girl of about eleven, glossy black hair in a neat shoulder-length bob with a cream hairband, butter-yellow cotton top, white knee-length shorts, sky-blue sneakers. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "walk",
+     "draw": "the robot marching to the right, seen from the side, one knee up, one arm swinging forward, very busy"
+    },
+    {
+     "name": "ask",
+     "draw": "the robot turned three-quarters to the right, head tilted, one finger touching the side of its head, eyes wide with a question"
+    },
+    {
+     "name": "serve",
+     "draw": "the robot turned three-quarters to the right, both arms stretched forward at waist height with open palms up, presenting something, proud"
+    },
+    {
+     "name": "shocked",
+     "draw": "the robot facing the viewer, leaning back, both hands on the sides of its head, eyes huge"
+    },
+    {
+     "name": "bend",
+     "draw": "the robot seen from the side facing right, bending forward with hands behind its back, inspecting something at knee height"
+    },
+    {
+     "name": "longing",
+     "draw": "the robot sitting, facing the viewer, both hands on its middle, head tilted to one side, eyes soft and wistful"
+    },
+    {
+     "name": "girllaugh",
+     "draw": "the girl standing, turned three-quarters to the left, laughing, one hand on her stomach, the other pointing playfully to the left"
+    },
+    {
+     "name": "girlsit",
+     "draw": "the girl sitting upright seen from the front from the waist up, cut off cleanly at the waist as if behind a table, both forearms resting forward, eager smile"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a designer family kitchen on a sunny morning seen straight on: cream cabinets, sky-blue tiles, brass details, big window with trees, open shelves with bowls, a wide empty pale stone counter across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "pantry",
+     "inset": 0.03,
+     "draw": "a beautiful walk-in pantry seen straight on: tall cream shelves with rows of clear glass jars of grains, pulses and nuts without labels, baskets of fruit and vegetables on both sides, a skylight, empty middle, pale wooden floor across the bottom quarter"
+    },
+    {
+     "name": "dining",
+     "inset": 0.03,
+     "draw": "a stylish sunlit dining room seen straight on: round paper lamp, white curtains, a large plain wall in the middle, plants, a wide walnut dining table with a completely empty top across the bottom quarter"
+    },
+    {
+     "name": "playground",
+     "inset": 0.03,
+     "draw": "a premium school sports ground on a bright day seen side-on: white school building with blue shutters far behind, trees, a climbing frame at the far right, wide flat grass and a light running track across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "site",
+     "inset": 0.03,
+     "draw": "a cheerful fantasy building site for a house seen side-on: a half-built cream and sky-blue house in the middle distance with an open front showing empty rooms, neat scaffolding, soft clouds, no machines, a wide flat pale sandy ground across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "brickroom",
+     "inset": 0.03,
+     "draw": "the inside of a glowing half-built house seen straight on: walls of large smooth rounded peach and cream blocks that stop halfway up, open sky above with light streaming in, a wide gap in the middle wall, clean pale floor across the bottom quarter"
+    },
+    {
+     "name": "toolroom",
+     "inset": 0.03,
+     "draw": "a bright fantasy workshop inside a house seen straight on: white walls with rows of tiny empty drawers in pastel colours, round windows, a long shelf of little glowing glass pots without writing, soft gold light, a wide empty white bench across the bottom quarter"
+    },
+    {
+     "name": "tunnel",
+     "inset": 0.03,
+     "draw": "a long clean rounded corridor imagined inside the body, seen side-on: smooth glowing peach and rose-cream walls, soft light from above, gentle curves, a shallow shining flat path across the bottom quarter, empty, tidy and friendly"
+    }
+   ]
+  }
+ ]
+}

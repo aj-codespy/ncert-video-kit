@@ -1,0 +1,27 @@
+{
+ "title": "What Is All This Food For?",
+ "chapter": "6-fecu1-03",
+ "topic": "Components of Food and a Balanced Diet",
+ "language": "en",
+ "voice": "british-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "carbohydrates",
+  "fats",
+  "proteins",
+  "vitamins and minerals",
+  "roughage",
+  "balanced diet"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "3": 0.9,
+  "8": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a charming animated story about a small kitchen robot, no vocals, 110 BPM, A major. Toy piano, soft synth bleeps, pizzicato strings, clarinet, whisk-like shakers, upright bass. 0-18s neat, mechanical, curious; 18-38s proud and a little wrong; 38-60s a gentle thought, warmer strings; 60-90s cheerful kitchen bustle, layers added one by one; 90-105s everything together, full and bright; 105-130s tender, wistful, with a small smile at the end."
+ }
+}
