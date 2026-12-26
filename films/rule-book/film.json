@@ -1,0 +1,27 @@
+{
+ "title": "What If a Game Had No Rules?",
+ "chapter": "7-gees1-10",
+ "topic": "The Constitution of India: An Introduction",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "constitution",
+  "Constituent Assembly",
+  "fundamental rights",
+  "fundamental duties",
+  "amendment",
+  "judiciary"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "2": 0.9,
+  "9": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a lively animated explainer that grows from a playground game to a whole country, no vocals, 112 BPM, G major. Kazoo-like clarinet, bouncing tuba, hand claps, then warm strings, soft brass, light dholak and piano. 0-22s happy chaos, slightly out of step; 22-32s it falls apart, one lonely note; 32-45s calm, everyone sits together; 45-85s wide, dignified, hopeful; 85-100s nimble and clever; 100-130s the game again, now perfectly in step, quiet proud ending."
+ }
+}

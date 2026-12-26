@@ -1,0 +1,107 @@
+{
+ "palette": "rich grape purple as the one hero colour, with cream, sky blue, soft pink, warm honey and white",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "The same Indian girl of about twelve in all eight drawings, a quiet, clever player: glossy black hair in two short neat braids, grape-purple sports T-shirt with cream sleeve edges and no number or writing, cream sports shorts, long cream socks, grape-purple and white trainers. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "walk",
+     "draw": "walking to the right, seen from the side, calm confident step, one arm swinging forward"
+    },
+    {
+     "name": "confused",
+     "draw": "standing, facing the viewer, shoulders up, both palms open to the sides, head tilted, one eyebrow raised"
+    },
+    {
+     "name": "sulk",
+     "draw": "sitting on the ground, seen three-quarters from the right, knees pulled up, arms wrapped round them, chin on her knees, looking sideways"
+    },
+    {
+     "name": "write",
+     "draw": "sitting cross-legged on the ground, facing the viewer, head bent down, one hand held low in front as if writing with a pencil, the other hand flat as if on a page, concentrating"
+    },
+    {
+     "name": "speak",
+     "draw": "standing, turned three-quarters to the right, one hand raised with one finger up, polite and firm, speaking"
+    },
+    {
+     "name": "present",
+     "draw": "standing, turned three-quarters to the right, one arm sweeping up and out to the right with an open palm, showing something large, proud"
+    },
+    {
+     "name": "kick",
+     "draw": "kicking an invisible ball to the right at full power, seen from the side, one leg swung high, arms out for balance"
+    },
+    {
+     "name": "goaljoy",
+     "draw": "jumping high, facing the viewer, both fists up, braids flying, laughing"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "ground",
+     "inset": 0.03,
+     "draw": "a premium school football ground on a sunny day seen side-on: smooth striped grass, white clubhouse, big trees, blue sky, no goals, no posts, no benches, flat empty grass across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "bench",
+     "inset": 0.03,
+     "draw": "the shady edge of a sports ground seen straight on: a long low cream wooden bench with a completely empty seat across the lower part, a flowering tree with pink blossom behind it, sunny grass beyond, flat grass across the bottom quarter"
+    },
+    {
+     "name": "country",
+     "inset": 0.03,
+     "draw": "a bright storybook landscape of many different places joined together seen side-on: snowy mountains at the far left, a river, a modern city, golden farmland, forest, desert dunes and a sea coast at the far right, one wide flat cream path across the bottom quarter, no flags, no famous buildings"
+    },
+    {
+     "name": "forest",
+     "inset": 0.03,
+     "draw": "a sunlit forest beside a clear river seen side-on: tall healthy trees, soft light rays, stepping stones, flowers, a wide flat grassy bank across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bookhall",
+     "inset": 0.03,
+     "draw": "a grand airy hall inside a giant book seen straight on: tall curved walls made of cream blank pages, a ribbon in grape purple hanging at the far left, warm honey light from above, a wide flat floor of smooth paper across the bottom quarter, empty middle, no writing"
+    },
+    {
+     "name": "assembly",
+     "inset": 0.03,
+     "draw": "a bright round meeting hall seen straight on: curved rows of empty honey-coloured wooden desks and cream seats rising on both sides, tall windows, a plain cream wall panel in the middle, wide flat polished floor across the bottom quarter, no flags, no emblems, no portraits"
+    },
+    {
+     "name": "threerooms",
+     "inset": 0.03,
+     "draw": "an open doll's-house building seen straight on with exactly three equal tall rooms side by side: the left room soft pink, the middle room sky blue, the right room honey, each completely empty with a window, cream walls between them, one flat cream floor across the bottom quarter"
+    },
+    {
+     "name": "promise",
+     "inset": 0.03,
+     "draw": "a serene fantasy courtyard in the clouds seen straight on: a wide open cream archway in the middle, two empty round stone pedestals at the left and the right, soft purple and pink flowers, glowing sky, flat pale stone floor across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}
