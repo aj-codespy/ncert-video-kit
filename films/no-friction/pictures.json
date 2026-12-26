@@ -1,0 +1,102 @@
+{
+ "palette": "vivid cobalt blue as the hero colour, clean white, lemon yellow, warm coral, pale aqua and light birch wood",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The same Indian boy of about thirteen in all seven drawings: short thick black hair neatly styled up at the front, a white school polo shirt with a cobalt-blue collar, cobalt-blue trousers, a lemon-yellow wristband, white socks and white sneakers with coral soles. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish modern clothes. Identical in face, size, hair and clothes in every drawing. All hands are empty. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "step",
+     "draw": "seen from the side walking to the right in mid-stride, front heel down, back foot pushing off on its toes, arms swinging, confident"
+    },
+    {
+     "name": "slip",
+     "draw": "seen from the side facing right, falling: both legs shooting out to the left behind him, chest dropping forward, arms flung out, a big surprise"
+    },
+    {
+     "name": "sit",
+     "draw": "sitting on the ground turned three-quarters to the right, legs out in front, hands beside him, head tilted, puzzled"
+    },
+    {
+     "name": "reach",
+     "draw": "standing turned three-quarters to the right, one arm stretched out with the fingers curled as if round a door knob, the other arm out for balance"
+    },
+    {
+     "name": "glide",
+     "draw": "seen from the side facing right, sliding very fast in a half-crouch like a surfer, arms wide, hair and shirt blowing back to the left"
+    },
+    {
+     "name": "wave",
+     "draw": "facing the viewer, one arm waving high, the other hand on his hip, polite and amazed"
+    },
+    {
+     "name": "leap",
+     "draw": "seen from the side, springing up and to the right with great joy, back foot just leaving the ground, one fist up"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "draw": "a sunny designer bedroom for a teenager seen side-on: a low white bed with cobalt cushions on the far left, a huge window with blue sky, shelves with books and a globe, a wide clear middle, glossy pale birch floor across the bottom quarter"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a bright modern family kitchen seen straight on: white cabinets, a big plain pale-aqua fridge standing right of centre with an EMPTY smooth door, a fruit bowl, plants, a large window, wide clear floor of pale tiles across the bottom quarter"
+    },
+    {
+     "name": "drive",
+     "inset": 0.03,
+     "draw": "the outside of an elegant modern white house on a sunny morning seen side-on: an open front door on the left, a smooth pale driveway sloping gently down to the right through a flower garden to a clean road, blue sky, the slope across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "school",
+     "inset": 0.03,
+     "draw": "the front of a handsome contemporary school campus on a bright morning seen side-on: white and cobalt buildings with glass, wide lawns, flowering trees, a smooth flat clean road across the bottom quarter, no vehicles"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bumps",
+     "inset": 0.03,
+     "draw": "the surface of a shiny floor hugely magnified, imagined as a bright pastel landscape seen side-on: rows of small rounded pale-aqua hills and valleys stretching to the horizon, white sky with glowing sunlight, the rounded hills running across the bottom third"
+    },
+    {
+     "name": "glass",
+     "inset": 0.03,
+     "draw": "a dreamlike perfectly smooth world seen side-on: an endless flat mirror-bright pale-blue floor across the bottom quarter, soft white and lemon clouds reflected in it, bright sky, nothing at all to hold on to"
+    },
+    {
+     "name": "fridgeworld",
+     "inset": 0.03,
+     "draw": "the smooth door of a giant fridge seen from very close, imagined as a towering pale-aqua glossy cliff filling the right two thirds, with sunny kitchen shapes soft and far away on the left, a flat white tiled ledge across the bottom quarter"
+    },
+    {
+     "name": "skywell",
+     "inset": 0.03,
+     "draw": "a tall bright column of open morning sky inside a sunlit white tower of windows and floating lemon curtains, seen side-on, an airy empty middle for things to fall through, a soft flat white floor across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "title": "What If Friction Took the Morning Off?",
+ "chapter": "8-hecu1-05",
+ "topic": "Friction: Contact and Non-contact Forces",
+ "language": "en",
+ "voice": "american-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "friction",
+  "force",
+  "contact force",
+  "non-contact force",
+  "gravity",
+  "magnet"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "2": 0.9,
+  "5": 0.9,
+  "9": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a breezy slapstick morning, no vocals, 124 BPM, C major. Ukulele, hand claps, slide guitar, slide whistle used sparingly, tuba, xylophone, light drum kit. 0-10s a lazy sunny wake-up; 10-28s confident strut that suddenly loses its footing; 28-48s curious and tidy, plucked strings and xylophone; 48-75s playful chain of small accidents with short stops; 75-100s smooth gliding waltz feel, wide strings, weightless and fast; 100-130s the steady beat lands again, warm and grounded, ending on one firm happy chord."
+ }
+}
