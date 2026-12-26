@@ -1,0 +1,109 @@
+{
+ "palette": "bright tangerine orange as the clear hero colour, aqua, crisp white, sunny yellow and soft coral",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "The same Indian boy of about thirteen in all eight drawings: short curly black hair, neat, a crisp tangerine-orange short-sleeved linen shirt over a white t-shirt, white shorts to the knee, tan canvas shoes. Polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "judge",
+     "draw": "standing facing the viewer, both arms held out to the sides at chest height like a referee showing two rivals, chin up"
+    },
+    {
+     "name": "stir",
+     "draw": "standing turned three-quarters to the right, one hand held out in front at waist height as if stirring with a spoon, the other hand holding the edge of something invisible"
+    },
+    {
+     "name": "sip",
+     "draw": "standing seen from the side facing right, leaning forward, lips pursed as if around a straw, hands behind his back"
+    },
+    {
+     "name": "tickle",
+     "draw": "facing the viewer, shoulders up to his ears, laughing with one hand in front of his nose, one foot lifted"
+    },
+    {
+     "name": "bored",
+     "draw": "standing facing the viewer, shoulders sagging, arms hanging down, head tipped to one side, deeply disappointed"
+    },
+    {
+     "name": "peer",
+     "draw": "bending far forward to the right, seen from the side, hands on his knees, looking closely at something low in front of him"
+    },
+    {
+     "name": "walk",
+     "draw": "walking to the right in full stride, seen from the side, arms swinging, in a cheerful hurry"
+    },
+    {
+     "name": "rest",
+     "draw": "sitting on an unseen chair, seen from the side facing right, legs stretched out and crossed, one arm behind his head, content"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a stylish modern rooftop terrace on a hot sunny day seen side-on: white planters with flowering trees, cream sofas at the far left, a city of light buildings far below, huge blue sky, a wide clear white stone table top across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "aquarium",
+     "inset": 0.03,
+     "draw": "a sunny corner of the same modern terrace seen straight on: a pale wooden deck, big potted palms at the edges, white wall with climbing pink flowers, a low wide white shelf running across the bottom quarter with nothing on it, strong sunlight falling on the empty middle"
+    },
+    {
+     "name": "pond",
+     "inset": 0.03,
+     "draw": "a clean garden pond in summer seen side-on at water level: water lilies, smooth stones and flowering bushes around it, one large shady tree at the left, blue sky, calm clear water across the bottom third, wide empty middle"
+    },
+    {
+     "name": "lounge",
+     "inset": 0.03,
+     "draw": "a cool elegant living room seen straight on: tall windows with white curtains, pale blue walls, a white sofa at the side, big leafy plants, a wide clear glass-topped table across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Imaginary worlds, glowing and pastel.",
+   "items": [
+    {
+     "name": "fizzworld",
+     "inset": 0.03,
+     "draw": "the inside of a glass of orange fizz imagined as a grand bright party hall seen side-on: glowing tangerine and peach walls of curved glass, soft round hanging lamps like bubbles, two floating orange slices like balconies, flat pale floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "coolhall",
+     "inset": 0.03,
+     "draw": "the same grand party hall seen side-on but fresh and cool: pale aqua and white, big smooth clear ice blocks as columns, sparkling light, flat pale blue floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "warmhall",
+     "inset": 0.03,
+     "draw": "the same grand party hall seen side-on but hot: bright yellow and coral light, thin wavy curtains blowing, a very wide tall open doorway full of white light at the top centre, flat pale floor across the bottom quarter, wide empty middle",
+     "lit": true
+    },
+    {
+     "name": "fishworld",
+     "inset": 0.03,
+     "draw": "inside a clear sunlit fish tank seen side-on: pale aqua water, soft sunbeams from the bright surface at the top, a few smooth white stones, slim water plants at both edges, flat white sand across the bottom quarter, wide empty middle"
+    }
+   ]
+  }
+ ]
+}

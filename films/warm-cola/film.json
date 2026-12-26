@@ -1,0 +1,28 @@
+{
+ "title": "Why Does a Warm Fizzy Drink Go Flat?",
+ "chapter": "8-hecu1-09",
+ "topic": "The Amazing World of Solutes, Solvents, and Solutions",
+ "language": "en",
+ "voice": "american-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "solute",
+  "solvent",
+  "solution",
+  "solubility",
+  "carbon dioxide",
+  "oxygen"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "4": 0.9,
+  "7": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated explainer, no vocals, 116 BPM, A major. Bossa-style nylon guitar, vibraphone, soft shaker, clarinet, upright bass, bubbly pizzicato pops, finger snaps. 0-12s sunny and cheeky, a race about to start; 12-45s a smart little garden party, more guests joining; 45-66s racing, then a comic slide down as the fizz dies; 66-80s suddenly quiet, one tender vibraphone; 80-96s light and quick, a small rescue; 96-125s relaxed, warm, happy party tune, clean resolved ending."
+ }
+}
