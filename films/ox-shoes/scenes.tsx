@@ -520,12 +520,12 @@ const S4: React.FC<T> = ({t}) => {
   );
 };
 
-/* 5  And you only need one pair. You cannot pay with a slice of ox. */
+/* 5  And you only need one pair. An ox does not come in small change. */
 const S5: React.FC<T> = ({t}) => {
   const one = wd(5, 'one') - 0.05,
-    slice0 = wd(5, 'cannot') - 0.2,
-    sl = wd(5, 'slice'),
-    ox = wd(5, 'ox'),
+    slice0 = wd(5, 'an') - 0.1,
+    sl = wd(5, 'small'),
+    ox = wd(5, 'change'),
     div = wd(5, 'divide'),
     carry = wd(5, 'hard', 2) - 0.12,
     last = wd(5, 'and', 2) - 0.05;
@@ -541,9 +541,7 @@ const S5: React.FC<T> = ({t}) => {
     run = ox + 0.12,
     slip = pr(t, run, run + 0.5, eio),
     hide = pr(t, wd(5, 'hard') - 0.05, wd(5, 'hard') + 0.75, eio),
-    draw = pr(t, slice0 + 0.25, sl + 0.05, eio),
     bx = mix(mix(640, 830, slip), 1215, hide),
-    lineX = 640 - 118,
     vb = knock(fly(t, [[slice0, 720, 560, 1.15], [sl, 720, 590, 1.36], [seen + 0.3, 800, 560, 1.26], [run + 0.4, 900, 560, 1.06], [div, 1200, 560, 1.12], [carry, 1240, 560, 1.22]]), t, seen + 0.02, 10);
   /* C: hard to carry */
   const cx = (t - carry) * 240,
@@ -596,20 +594,17 @@ const S5: React.FC<T> = ({t}) => {
           <Motes t={t} n={24} c="#ffe9b0" o={0.5} r={3.4} />
           <Layer v={vb}>
             <Ox t={t} x={bx} y={G0} s={1.12} dist={bx} go={cl(hump(t, run, run + 0.5) + hump(t, wd(5, 'hard') - 0.05, wd(5, 'hard') + 0.75)) } mood={t < seen - 0.35 ? 'calm' : t < seen ? 'flat' : t < wd(5, 'hard') ? 'shock' : 'worry'} yaw={kf(t, [[sl - 0.3, 0.5], [seen, -1], [run, -1], [run + 0.4, -0.9], [div - 0.2, -0.6], [div + 0.3, 0.1]])} hx={kf(t, [[sl - 0.3, 0], [seen, -34], [run + 0.4, 0]])} hy={kf(t, [[sl - 0.3, 0], [seen, 10], [seen + 0.12, -40], [run + 0.4, 0], [div, 40]])} lx={t < seen - 0.35 ? 0.3 : t < div ? -1 : 0} ly={t > seen && t < run + 0.6 ? 0.6 : 0} chew={t < sl ? 0.8 : 0} grass={t < seen} a={hide > 0.9 ? Math.sin(t * 40) * 0.35 : 0} wag={t > seen ? 0.2 : 1} ear={t > seen && t < run ? 16 : 0} />
-            {/* only a line, and it stays behind when the ox leaves */}
-            <g transform={`translate(${lineX} 0) rotate(${pr(t, div - 0.3, div + 0.3, ei) * 80} 0 ${G0})`} opacity={1 - pr(t, div + 0.1, div + 0.35)}>
-              <path d={`M0 ${G0 - 640}C-60 ${G0 - 500} 40 ${G0 - 380} -10 ${G0 - 60}`} stroke="#2c1a12" strokeWidth={24} strokeDasharray="34 26" strokeDashoffset={-t * 60} strokeLinecap="round" fill="none" clipPath="url(#drawn)" />
-              <path d={`M0 ${G0 - 640}C-60 ${G0 - 500} 40 ${G0 - 380} -10 ${G0 - 60}`} stroke="#fff6e0" strokeWidth={13} strokeDasharray="34 26" strokeDashoffset={-t * 60} strokeLinecap="round" fill="none" clipPath="url(#drawn)" />
-              <clipPath id="drawn">
-                <rect x={-200} y={0} width={400} height={G0 - 650 + draw * 600} />
-              </clipPath>
-              {draw > 0 && draw < 1 && <Sparks t={t} n={6} x={-60} y={G0 - 700 + draw * 600} w={120} h={90} r={26} c="#ffffff" />}
-            </g>
+            {/* an ox in small change: five tiny oxen, gone again on "divide" */}
+            {[0, 1, 2, 3, 4].map((i) => {
+              const k = popIn(t, sl - 0.1 + i * 0.09, 0.3) * (1 - pr(t, div - 0.15 + i * 0.03, div + 0.05 + i * 0.03));
+              return k > 0.01 ? <Ox key={i} t={t + i * 0.7} x={250 + i * 112} y={G0 + 14 - Math.abs(sn(t, 1.7, i * 0.23)) * 34} s={0.2 * k} mood="happy" yaw={0.5} /> : null;
+            })}
+            {[0, 1, 2, 3, 4].map((i) => <Poof key={i} t={t} a={div - 0.12 + i * 0.03} x={250 + i * 112} y={G0 - 40} r={46} n={6} c="#fff3d8" />)}
             <Man t={t} id="refuse" x={1425} y={G0 + 36} gh={700} look={t > div ? 'flat' : 'worry'} lx={-0.8} a={t > div - 0.4 ? Math.sin(t * 9) * 1.4 : 0} />
             {t > div - 0.1 && [0, 1, 2].map((i) => sweat(t, bx + 520 + i * 22, 470, 10, i))}
           </Layer>
-          <Pop t={t} a={sl - 0.05} b={div - 0.2} x={1590} y={110} s={96} c="#ffb39c" r={3}>
-            a slice?!
+          <Pop t={t} a={sl - 0.05} b={div - 0.2} x={1400} y={110} s={96} c="#ffb39c" r={3}>
+            small change?
           </Pop>
           <Pop t={t} a={div - 0.05} b={carry} x={960} y={120} s={110} c={GOLD}>
             hard to divide
@@ -1414,9 +1409,7 @@ const S10: React.FC<T> = ({t}) => {
           <Layer v={vc}>
             <Man t={t} id="offer" x={270} y={G0 + 14} gh={680} look="happy" lx={0.9} shod />
             <Ox t={t} x={OX} y={G0} s={1.06} flip lie={down} shoes mood={t < seen ? 'happy' : t < flick ? 'flat' : t < rel - 0.1 ? 'cross' : sigh > 0.2 && t < rel + 0.6 ? 'happy' : 'sleep'} yaw={kf(t, [[seen - 0.2, 0.5], [seen + 0.1, -0.95], [flick + 0.4, -0.95], [rel, 0.3]])} hx={kf(t, [[seen - 0.2, 0], [seen + 0.1, -30], [flick + 0.5, 0]])} hy={-sigh * 34 + down * 118} lx={t > seen - 0.1 && t < rel - 0.2 ? -1 : 0.4} wag={t > flick - 0.1 && t < flick + 0.4 ? 3.4 : 1} sy={1 + (t < rel + 0.2 ? sigh * 0.05 : -sigh * 0.05)} garland under={null} />
-            <path d={`M0 ${-560}C-60 -420 40 -300 -10 0`} transform={`translate(${lx + off * 1500} ${G0 - 40 - Math.sin(off * Math.PI) * 420}) rotate(${off * 900})`} stroke="#2c1a12" strokeWidth={24} strokeDasharray="34 26" strokeDashoffset={-t * 60} strokeLinecap="round" fill="none" opacity={t > wd(10, 'by') - 0.2 ? 1 - pr(off, 0.8, 1) : 0} />
-            {t > wd(10, 'by') - 0.2 && off < 1 && <path d={`M0 ${-560}C-60 -420 40 -300 -10 0`} transform={`translate(${lx + off * 1500} ${G0 - 40 - Math.sin(off * Math.PI) * 420}) rotate(${off * 900})`} stroke="#fff6e0" strokeWidth={14} strokeDasharray="34 26" strokeDashoffset={-t * 60} strokeLinecap="round" fill="none" />}
-            <Poof t={t} a={flick + 0.08} x={OX + 300} y={G0 - 330} r={120} n={8} c="#fff3d8" />
+            {t > wd(10, 'by') - 0.2 && off < 1 && <Moth t={t} x={lx + off * 1500} y={G0 - 420 - Math.sin(off * Math.PI) * 420} s={1.1} a={sn(t, 0.7) * 24 + off * 60} />}
             {/* the longest sigh in the village */}
             {t > rel && [...Array(9)].map((_, i) => {
               const q = (t - rel - i * 0.07) / 1.1;
