@@ -1,0 +1,82 @@
+{
+ "sniff": [
+  462,
+  1696,
+  "webp"
+ ],
+ "read": [
+  761,
+  1154,
+  "webp"
+ ],
+ "float": [
+  1030,
+  1506,
+  "webp"
+ ],
+ "stir": [
+  599,
+  1648,
+  "webp"
+ ],
+ "amazed": [
+  1037,
+  1695,
+  "webp"
+ ],
+ "cheer": [
+  885,
+  1546,
+  "webp"
+ ],
+ "bedroom": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "kitchen": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "kitchen_lit": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "corridor": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "corridor_blur": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "dining": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "solidland": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "waterland": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "airland": [
+  2112,
+  1188,
+  "jpg"
+ ],
+ "icehall": [
+  2112,
+  1188,
+  "jpg"
+ ]
+}

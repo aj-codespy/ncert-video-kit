@@ -1,0 +1,99 @@
+{
+ "palette": "deep teal, dark navy, golden yellow, coral, warm cream and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The same Indian boy of about eleven in all six drawings: soft curly black hair, round thin-rimmed glasses, burnt-orange hoodie, dark grey joggers, white sneakers. polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish clothes. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "sniff",
+     "draw": "standing seen from the side facing right, chin up, eyes closed, sniffing the air blissfully"
+    },
+    {
+     "name": "read",
+     "draw": "sitting cross-legged facing the viewer with an open book in his lap, looking up suddenly"
+    },
+    {
+     "name": "float",
+     "draw": "floating in the air, legs trailing to the left, following his nose to the right as if carried by a smell"
+    },
+    {
+     "name": "stir",
+     "draw": "standing turned three-quarters to the right, one hand making a stirring motion with a long spoon, looking down"
+    },
+    {
+     "name": "amazed",
+     "draw": "facing the viewer, both arms spread wide, amazed"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy, both arms high"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "draw": "a cosy boy bedroom at dusk seen straight on: bookshelves, desk with lamp, bed on the left, a closed wooden door on the right with a gap of light under it, flat floor across the bottom quarter"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a warm lively Indian home kitchen in the evening seen straight on: hanging pans, spices in jars, tiles, steam, a stove in the middle of a wide counter across the bottom third, no people",
+     "lit": true
+    },
+    {
+     "name": "corridor",
+     "inset": 0.03,
+     "draw": "a long warm-lit house corridor seen side-on like a side-scrolling film: pictures in frames (abstract), plants, doors, lamps, patterned wallpaper, a flat runner carpet across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "dining",
+     "inset": 0.03,
+     "draw": "a cosy dining room at night seen straight on: set table with empty bowls across the bottom third, hanging lamp, big window with rain"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "solidland",
+     "inset": 0.03,
+     "draw": "the inside of a piece of wood imagined as a grand honey-coloured cavern made of perfectly packed round pillars in neat rows, seen side-on, flat floor across the bottom third"
+    },
+    {
+     "name": "waterland",
+     "inset": 0.03,
+     "draw": "an underwater world seen side-on: turquoise light, soft rounded shapes, bubbles, flowing currents, sandy floor across the bottom fifth, no fish"
+    },
+    {
+     "name": "airland",
+     "inset": 0.03,
+     "draw": "an endless airy sky world, pale peach and blue haze, small far clouds, enormous empty space, no ground"
+    },
+    {
+     "name": "icehall",
+     "inset": 0.03,
+     "draw": "a hall of blue ice pillars and icicles seen side-on, some melting, warm orange glow rising from below, flat icy floor across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}
