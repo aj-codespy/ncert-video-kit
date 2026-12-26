@@ -1,0 +1,99 @@
+{
+ "palette": "deep teal, dark navy, golden yellow, coral, warm cream and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The same handsome Indian man of about thirty in all six drawings: short black hair, neat trimmed moustache, long indigo kurta, cream dhoti-style trousers, saffron shoulder cloth, bare feet. polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish clothes. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "lead",
+     "draw": "walking to the right, seen from the side, one hand holding a rope that ends in his fist, chest out, cheerful"
+    },
+    {
+     "name": "offer",
+     "draw": "standing turned three-quarters to the right, both hands held out open to the right, hopeful"
+    },
+    {
+     "name": "refuse",
+     "draw": "facing the viewer, arms crossed, shaking his head"
+    },
+    {
+     "name": "think",
+     "draw": "standing turned three-quarters to the right, scratching his head"
+    },
+    {
+     "name": "coins",
+     "draw": "standing turned three-quarters to the right, one hand held out flat with a small heap of gold coins on it, amazed"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy, both arms high, bare feet off the ground"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "road",
+     "inset": 0.03,
+     "draw": "a country road in ancient India in golden morning light seen side-on like a side-scrolling film: green fields, mud houses with painted walls, banyan trees, hills, a flat earth road across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "market",
+     "inset": 0.03,
+     "draw": "a bustling ancient Indian market seen side-on: colourful cloth awnings, baskets of grain and fruit, pots, hanging textiles, carved wooden stalls, flags, no people, a flat stone ground across the bottom quarter"
+    },
+    {
+     "name": "mint",
+     "inset": 0.03,
+     "draw": "an ancient Indian coin workshop seen straight on: glowing furnace, anvils, clay moulds, stone pillars, a wide clear stone table across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "modern",
+     "inset": 0.03,
+     "draw": "a modern Indian street market in the evening seen side-on: fruit carts, string lights, neat shop fronts with blank signs, flat road across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "scale",
+     "inset": 0.03,
+     "draw": "a grand dreamlike hall with enormous golden weighing-scale arches, marble floor across the bottom third, deep blue starry ceiling, seen straight on, no objects in the middle"
+    },
+    {
+     "name": "beach",
+     "inset": 0.03,
+     "draw": "a tropical shore seen side-on covered with small shells, turquoise sea, palm trees, wooden trading boats far away, flat sand across the bottom third"
+    },
+    {
+     "name": "digital",
+     "inset": 0.03,
+     "draw": "a glowing city made of soft teal and gold light squares at night, seen side-on, abstract, flat reflective floor across the bottom third"
+    },
+    {
+     "name": "dusk",
+     "inset": 0.03,
+     "draw": "the same country road at warm sunset with a small thatched farmhouse and a big tree, seen side-on, flat earth across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}
