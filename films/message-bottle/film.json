@@ -1,0 +1,30 @@
+{
+ "title": "Can a Letter Reach the Next Ocean?",
+ "chapter": "6-fees1-02",
+ "topic": "Oceans and Continents",
+ "language": "en",
+ "voice": "british-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "ocean",
+  "continent",
+  "island",
+  "pacific",
+  "algae",
+  "plastic"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "1": 1.0,
+  "4": 0.8,
+  "7": 1.0,
+  "8": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a long, gentle sea voyage with a sense of humour, no vocals, 96 BPM in a rolling 6/8, E flat major. Concertina, harp, warm strings, wooden flute, soft hand drum, bowed vibraphone. 0-10s a small hopeful tune, alone; 10-25s tidy and official, plucked strings; 25-45s sails fill, the tune begins to roll; 45-62s wide and playful, a deep friendly cello for the whale; 62-78s cold sparkle, harp and glass; 78-95s bright and full of life; 95-102s almost silent, one held note; 102-125s the first tune comes home on full strings, ending on one calm final chord."
+ }
+}

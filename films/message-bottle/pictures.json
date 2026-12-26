@@ -1,0 +1,106 @@
+{
+ "palette": "clear turquoise as the hero colour, white, warm sand, coral orange and lemon yellow",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "magenta",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "Two people with fixed clothes: the same person at two ages. THE CHILD (drawings 1 to 4): an Indian girl of eight, black hair in two short plaits with lemon-yellow ribbons, a lemon-yellow sundress with white dots, bare feet. THE WOMAN (drawings 5 to 8): the same person at twenty-eight, tall and elegant, black hair in one loose plait with a thin lemon-yellow ribbon, a white linen shirt with rolled sleeves, navy wide trousers, bare feet. No turquoise, no pink and no purple clothes. Polished, well-groomed, good-looking; warm natural skin, big round heads, neat hair, clean stylish modern clothes. Each person is identical in face, size, hair and clothes in all of their own drawings. All hands are empty. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "throw",
+     "draw": "the child, seen from the side facing right, leaning forward on one foot, one arm stretched out after something that has just slipped away"
+    },
+    {
+     "name": "write",
+     "draw": "the child, lying on her tummy, seen from the side facing right, one hand held as if writing, feet kicking in the air"
+    },
+    {
+     "name": "wave",
+     "draw": "the child, seen from behind, jumping and waving one arm high"
+    },
+    {
+     "name": "shrug",
+     "draw": "the child, facing the viewer, shoulders up, both palms open to the sides, asking a question"
+    },
+    {
+     "name": "stroll",
+     "draw": "the woman, seen from the side walking to the right along flat ground, relaxed long step"
+    },
+    {
+     "name": "pick",
+     "draw": "the woman, bending down, seen from the side facing right, one hand reaching to the ground"
+    },
+    {
+     "name": "read",
+     "draw": "the woman, standing three-quarters to the right, both hands raised in front of her as if holding a small sheet of paper, leaning towards it"
+    },
+    {
+     "name": "laugh",
+     "draw": "the woman, head thrown back, both arms open wide, one foot lifted, laughing with her whole body"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "beach",
+     "inset": 0.03,
+     "draw": "a beautiful clean Indian beach on a bright morning seen straight on: soft pale sand across the bottom quarter, calm turquoise sea, tall coconut palms at both sides, a stylish white beach house far at the left, white clouds",
+     "blur": 9
+    },
+    {
+     "name": "openwave",
+     "inset": 0.03,
+     "draw": "the open ocean seen from just above the water, no land anywhere: one long gentle turquoise swell in the middle distance, huge bright sky, white clouds, calm flat turquoise water across the bottom quarter"
+    },
+    {
+     "name": "icebay",
+     "inset": 0.03,
+     "draw": "a bright polar bay seen straight on: smooth white and pale-turquoise ice cliffs at both sides, floating ice, clear blue sky, flat calm water across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "maproom",
+     "inset": 0.03,
+     "draw": "a sunny stylish study by the sea seen straight on: one very large EMPTY cream wall in the middle, tall windows with sea light at both sides, brass lamp, shells on a shelf, a wide clear wooden table across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "reef",
+     "inset": 0.03,
+     "draw": "a sunlit coral reef world: rounded corals in coral orange, yellow and pink at both sides, clear glowing turquoise water, sunbeams, a flat pale sandy floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "bigblue",
+     "inset": 0.03,
+     "draw": "deep clear water imagined as a vast glowing blue-turquoise hall, light falling in soft wide beams from above, pale and luminous, not dark, a smooth flat pale-blue sea floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "glasshouse",
+     "inset": 0.03,
+     "draw": "the inside of a giant clear glass bottle lying on its side, imagined as a long bright glass room: curved walls, rippling turquoise light, a round cork door at the far end, a smooth flat glass floor across the bottom quarter, nothing inside"
+    },
+    {
+     "name": "cloudsea",
+     "inset": 0.03,
+     "draw": "high above the ocean in bright daylight: great soft white and pale-turquoise rain clouds like hills at both sides, the shining sea far below, a flat layer of pale cloud across the bottom quarter, wide empty middle"
+    }
+   ]
+  }
+ ]
+}
