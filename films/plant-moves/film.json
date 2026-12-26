@@ -1,0 +1,29 @@
+{
+ "title": "Can a Plant Move When You're Not Looking?",
+ "chapter": "6-fecu1-10",
+ "topic": "Living Creatures: Growth and Movement in Plants",
+ "language": "en",
+ "voice": "american-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "embryo",
+  "seed coat",
+  "germination",
+  "stimulus",
+  "response",
+  "respire"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "1": 0.9,
+  "6": 0.9,
+  "9": 0.6
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a deadpan action film starring a bean, no vocals, 120 BPM, D minor turning to D major. Surf guitar, marimba, bongos, muted trumpet, pizzicato bass, light kit. 0-10s almost still, one patient plucked note; 10-20s a tape-like whirr up to speed; 20-48s secret-mission groove, low and sneaky; 48-66s mock car chase, guitar and bongos; 66-70s a sudden stop, then a slow brave rise; 70-88s swinging circular groove; 88-110s sunny and proud, full band; 110-125s the first patient plucked note returns, ending on one tiny final pluck."
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "palette": "fresh leaf green as the hero colour, warm cream, sunshine yellow, sky blue, terracotta for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "magenta",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "One person: an Indian boy of eleven, thick wavy black hair neatly cut, a sunshine-yellow T-shirt, a navy open overshirt, cream trousers, white canvas shoes. No pink, red or purple clothes. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish modern clothes. Identical in face, size, hair and clothes in every drawing. All hands are empty. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "water",
+     "draw": "standing, seen from the side facing right, one arm stretched out and tilted down with fingers curled as if holding a small watering can"
+    },
+    {
+     "name": "stare",
+     "draw": "sitting cross-legged on the floor, chin on both fists, staring to the right, very bored"
+    },
+    {
+     "name": "scream",
+     "draw": "facing the viewer, both hands in his hair, body stretched tall on tiptoe, a huge moment of alarm"
+    },
+    {
+     "name": "walk",
+     "draw": "seen from the side walking to the right, long easy step, arms swinging"
+    },
+    {
+     "name": "touch",
+     "draw": "crouching, seen from the side facing right, one finger stretched out gently towards something low in front of him"
+    },
+    {
+     "name": "jump",
+     "draw": "leaping backwards with both arms thrown up, surprised and delighted"
+    },
+    {
+     "name": "lean",
+     "draw": "standing, bending sideways to the right from the waist, one hand cupped behind his ear, curious"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "desk",
+     "inset": 0.03,
+     "draw": "a stylish child's study by a big window seen straight on: a pale wooden desk top running across the bottom quarter, completely clear in the middle, cream wall, a shelf with a globe and plain books at one side, sunlight entering from the right",
+     "blur": 9
+    },
+    {
+     "name": "balcony",
+     "inset": 0.03,
+     "draw": "a sunny modern apartment balcony garden seen straight on: white railing, terracotta pots with leafy plants at both sides, blue sky, clear pale tiled floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "draw": "a bright family garden path seen side-on: neat lawn, yellow flowers, low hedges, a white wall with a blue gate, a clear strip of soft earth across the bottom quarter"
+    },
+    {
+     "name": "sill",
+     "inset": 0.03,
+     "draw": "a kitchen windowsill seen from very low and close, like a landscape: a wide clear white ledge across the bottom quarter, a huge bright window filling the RIGHT side, a glass jar and a tea towel towering at the left"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "underground",
+     "inset": 0.03,
+     "draw": "the world under a garden, imagined as a warm glowing honey-and-cream land: rounded crumbs of soil like soft boulders with airy gaps between them, small shining water drops, gentle light from above, a flat smooth earth floor across the bottom quarter, wide empty middle, never dark"
+    },
+    {
+     "name": "seedroom",
+     "inset": 0.03,
+     "draw": "the inside of a bean imagined as a cosy round cream-coloured hall with smooth curved walls glowing with soft light, pale and warm, a flat cream floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "leafhall",
+     "inset": 0.03,
+     "draw": "the inside of a leaf imagined as a bright airy green glasshouse: rows of rounded fresh-green pillars, small oval openings in the floor's far edge letting in blue sky, a flat pale-green floor across the bottom quarter"
+    },
+    {
+     "name": "skyroad",
+     "inset": 0.03,
+     "draw": "a tall bright world seen from bean height: giant pale-green stems far away like trees, a wide soft yellow beam of sunlight crossing from the top right, blue sky, a flat pale path across the bottom quarter, wide empty middle"
+    }
+   ]
+  }
+ ]
+}
