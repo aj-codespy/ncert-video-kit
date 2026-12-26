@@ -1,0 +1,99 @@
+{
+ "palette": "deep teal, dark navy, golden yellow, coral, warm cream and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The same Indian girl of about eleven in all six drawings, dressed as a young explorer: high black ponytail, coral-red jacket, khaki shorts, small tan backpack, hiking boots. polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish clothes. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "walk",
+     "draw": "walking to the right, seen from the side, big happy steps"
+    },
+    {
+     "name": "walkleft",
+     "draw": "walking to the left, seen from the side, big happy steps"
+    },
+    {
+     "name": "step",
+     "draw": "seen from the side facing right, balancing on one foot, the other foot stretched forward about to step over a line, arms out"
+    },
+    {
+     "name": "clock",
+     "draw": "facing the viewer, holding up a small round pocket watch in one hand and looking at it, confused"
+    },
+    {
+     "name": "yawn",
+     "draw": "facing the viewer, yawning and stretching"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy, both arms high"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "ocean",
+     "inset": 0.03,
+     "draw": "the wide Pacific Ocean at sunrise on the left side and deep night with stars on the right side, seen side-on, blending in the middle, calm flat water across the bottom third, no land, no sun disc"
+    },
+    {
+     "name": "breakfast",
+     "inset": 0.03,
+     "draw": "a sunny Indian home balcony with a breakfast table seen straight on in the morning, plants, city beyond, flat floor across the bottom quarter"
+    },
+    {
+     "name": "greenwich",
+     "inset": 0.03,
+     "draw": "a green English hill with an elegant old brick observatory with a dome on a mild day seen straight on, trees, far city, flat lawn across the bottom quarter"
+    },
+    {
+     "name": "ujjain",
+     "inset": 0.03,
+     "draw": "an ancient Indian riverside city of learning at golden hour seen straight on: temple towers, stone astronomical instruments, steps, river, flat stone terrace across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "space",
+     "inset": 0.03,
+     "draw": "deep space, dark blue with a warm glow from the far left edge, stars, large empty middle, no planets, no sun disc"
+    },
+    {
+     "name": "clockhall",
+     "inset": 0.03,
+     "draw": "a dreamlike endless hall of giant brass clockwork wheels and pendulums seen side-on, clocks have no numbers, flat floor across the bottom third"
+    },
+    {
+     "name": "island",
+     "inset": 0.03,
+     "draw": "a small tropical island at night seen side-on: palm trees, huts with warm windows, lagoon, starry sky, flat sand across the bottom third",
+     "lit": true
+    },
+    {
+     "name": "hills",
+     "inset": 0.03,
+     "draw": "misty green mountains of far eastern India at the first light of dawn seen side-on, flat grassy ground across the bottom quarter",
+     "lit": true
+    }
+   ]
+  }
+ ]
+}
