@@ -11,7 +11,8 @@ import {checkScenes} from './check-scenes.mjs';
 import {plan} from './pictures.mjs';
 
 const run = (...a) => spawnSync('node', ['kit/film.mjs', ...a], {cwd: ROOT, encoding: 'utf8'});
-const made = fs.readdirSync(path.join(ROOT, 'films')).filter((f) => !/^(_|zz-)/.test(f));
+// films that have reached the scene step
+const made = fs.readdirSync(path.join(ROOT, 'films')).filter((f) => !/^(_|zz-)/.test(f) && fs.existsSync(path.join(ROOT, 'films', f, 'scenes.tsx')));
 const scratch = (name, fn) => async () => {
   const dir = path.join(ROOT, 'films', name);
   fs.rmSync(dir, {recursive: true, force: true});

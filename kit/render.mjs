@@ -5,7 +5,7 @@ import {ROOT, read, py, stop, wallet, pool} from './lib.mjs';
 import {withFilm} from './webpack.mjs';
 
 const ENTRY = path.join(ROOT, 'src/index.tsx');
-const QUALITY = {codec: 'h264', crf: 18, imageFormat: 'jpeg', jpegQuality: 90, pixelFormat: 'yuv420p'};
+const QUALITY = {codec: 'h264', crf: 21, imageFormat: 'jpeg', jpegQuality: 90, pixelFormat: 'yuv420p'};
 const pub = (film) => {
   fs.mkdirSync(film.at('public/audio'), {recursive: true});
   return film.at('public');
@@ -14,10 +14,13 @@ const pub = (film) => {
 async function local(film) {
   const {bundle} = await import('@remotion/bundler');
   const r = await import('@remotion/renderer');
-  await r.ensureBrowser();
+  // CHROME=/path/to/chrome uses a browser you already have instead of downloading one
+  const browserExecutable = process.env.CHROME || null,
+    chromeMode = browserExecutable && !/shell/.test(browserExecutable) ? 'chrome-for-testing' : 'headless-shell';
+  await r.ensureBrowser({browserExecutable, chromeMode});
   const serveUrl = await bundle({entryPoint: ENTRY, publicDir: pub(film), webpackOverride: withFilm(film.name)});
-  const composition = await r.selectComposition({serveUrl, id: 'Film'});
-  return {r, serveUrl, composition, clean: () => fs.rmSync(serveUrl, {recursive: true, force: true})};
+  const composition = await r.selectComposition({serveUrl, id: 'Film', browserExecutable, chromeMode});
+  return {r, serveUrl, composition, chrome: {browserExecutable, chromeMode}, clean: () => fs.rmSync(serveUrl, {recursive: true, force: true})};
 }
 
 async function cloud(film) {
@@ -53,6 +56,36 @@ async function cloud(film) {
   return {L, region, functionName, bucketName, serveUrl, clean: () => L.deleteSite({bucketName, siteName, region})};
 }
 
+/** a finished film can be 100 MB: after a dropped connection it goes on where it stopped */
+async function fetchFilm(c, renderId, out) {
+  const tmp = out + '.part',
+    size = () => (fs.existsSync(tmp) ? fs.statSync(tmp).size : 0);
+  fs.rmSync(tmp, {force: true});
+  for (let i = 0, whole = Infinity; size() < whole; i++) {
+    if (i === 12) stop(`The film is rendered but did not arrive. Get it later:  npm run film -- fetch ${path.basename(out, '.mp4')} ${renderId}`);
+    try {
+      const url = await c.L.presignUrl({region: c.region, bucketName: c.bucketName, objectKey: `renders/${renderId}/out.mp4`, expiresInSeconds: 3600});
+      const have = size(),
+        res = await fetch(url, {headers: {Range: `bytes=${have}-`}, signal: AbortSignal.timeout(300000)});
+      if (!res.ok) throw new Error('status ' + res.status);
+      whole = have + Number(res.headers.get('content-length'));
+      for await (const part of res.body) fs.appendFileSync(tmp, part);
+    } catch (e) {
+      console.log(`! download stopped (${e.message}), going on from ${Math.round(size() / 1e6)} MB`);
+      await new Promise((r) => setTimeout(r, 4000));
+    }
+  }
+  fs.renameSync(tmp, out);
+}
+/** download a film that was rendered earlier */
+export async function fetchLater(film, renderId) {
+  const L = await import('@remotion/lambda');
+  const region = process.env.AWS_REGION || stop('Set AWS_REGION in .env (see docs/CLOUD.md).');
+  const {bucketName} = await L.getOrCreateBucket({region});
+  fs.mkdirSync(film.at('out'), {recursive: true});
+  await fetchFilm({L, region, bucketName}, renderId, film.at('out', film.name + '.mp4'));
+  console.log('✓ films/' + film.name + '/out/' + film.name + '.mp4');
+}
 async function cloudPart(c, out, extra = {}) {
   const {renderId} = await c.L.renderMediaOnLambda({
     region: c.region,
@@ -71,7 +104,7 @@ async function cloudPart(c, out, extra = {}) {
     const p = await c.L.getRenderProgress({renderId, bucketName: c.bucketName, functionName: c.functionName, region: c.region});
     if (p.fatalErrorEncountered) throw new Error(JSON.stringify(p.errors[0]).slice(0, 600));
     if (p.done) {
-      await c.L.downloadMedia({bucketName: c.bucketName, region: c.region, renderId, outPath: out});
+      await fetchFilm(c, renderId, out);
       return p.costs.accruedSoFar;
     }
     await new Promise((r) => setTimeout(r, 4000));
@@ -120,7 +153,7 @@ export async function look(film, {times, inCloud, full} = {}) {
     spent(film, 'cloud stills', sum);
   } else {
     const l = await local(film);
-    const browser = await l.r.openBrowser('chrome');
+    const browser = await l.r.openBrowser('chrome', l.chrome);
     try {
       await pool(times, 2, (t) =>
         l.r.renderStill({
@@ -162,6 +195,7 @@ export async function render(film, {inCloud, from, to} = {}) {
         serveUrl: l.serveUrl,
         composition: l.composition,
         outputLocation: out,
+        ...l.chrome,
         ...QUALITY,
         ...range,
         onProgress: ({progress}) => {

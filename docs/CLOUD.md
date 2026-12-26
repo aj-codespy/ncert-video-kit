@@ -18,4 +18,8 @@ npm run film -- render light-corner --cloud
 
 `look --cloud` makes the contact sheets there too. `patch <film> 24-32` re-renders only those seconds and joins them into the finished film without touching the rest. Use even seconds.
 
+If the download drops, it goes on where it stopped. If it still fails, `fetch <film> <render>` gets the finished film again without paying twice.
+
+No Chrome on the machine, or no way to download one? `CHROME=/path/to/chrome npm run film -- look <film>` uses the one you have.
+
 The first render creates one Lambda function and one storage bucket in your account. While a film renders, its files sit at a public web address that nobody is told about; the kit deletes them when it finishes. The finished film stays private in your bucket until you delete it.

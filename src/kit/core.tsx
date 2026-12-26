@@ -1,9 +1,9 @@
 import React, {useLayoutEffect, useRef} from 'react';
 import {Easing, continueRender, delayRender, staticFile} from 'remotion';
-import {loadFont} from '@remotion/google-fonts/Montserrat';
+import {fontFamily} from './font';
 import art from '@film/data/art.json';
 import timing from '@film/data/timing.json';
-export const {fontFamily} = loadFont('normal', {weights: ['800'], subsets: ['latin']});
+export {fontFamily};
 export const eo = Easing.bezier(0.16, 1, 0.3, 1),
   ei = Easing.bezier(0.6, 0, 0.9, 0.35),
   eio = Easing.bezier(0.65, 0, 0.35, 1),

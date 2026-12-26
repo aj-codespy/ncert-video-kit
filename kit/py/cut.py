@@ -133,6 +133,18 @@ def places(s, art):
         c = cv2.resize(c, (2112, 1188), interpolation=cv2.INTER_AREA if c.shape[1] >= 2112 else cv2.INTER_LANCZOS4)
         cv2.imwrite(f"{OUT}{it['name']}.jpg", c, [cv2.IMWRITE_JPEG_QUALITY, 90])
         art[it['name']] = [2112, 1188, 'jpg']
+        # extra copies made from the same painting, for free: out of focus, and lit up by a warm light
+        extra = {}
+        if it.get('blur'):
+            extra['_blur'] = cv2.GaussianBlur(c, (0, 0), float(it['blur']))
+        if it.get('lit'):
+            f = c.astype(np.float32) / 255
+            f = np.power(f, .58) * np.array([.86, 1.02, 1.16], np.float32)
+            g = f.mean(2, keepdims=True)
+            extra['_lit'] = np.clip((g + (f - g) * 1.25) * 255, 0, 255).astype(np.uint8)
+        for k, v in extra.items():
+            cv2.imwrite(f"{OUT}{it['name']}{k}.jpg", v, [cv2.IMWRITE_JPEG_QUALITY, 88])
+            art[it['name'] + k] = [2112, 1188, 'jpg']
 
 
 def proof(names):

@@ -6,7 +6,8 @@ import {KFace, P, Mood} from './parts';
  * face = [x, y, gap]: the point midway between the eyes and half the distance between them, in the picture's own pixels
  * (read them off work/check/heads.jpg, made by: npm run film -- grid <film>).
  */
-export type Person = {face: [number, number, number]; skin: string; brow: string; lips?: string; mouth?: boolean};
+/** size = how much bigger to draw the face when the sheet was made larger than usual; tilt = degrees the head leans */
+export type Person = {face: [number, number, number]; skin: string; brow: string; lips?: string; mouth?: boolean; size?: number; tilt?: number};
 /** `ruler` is the person whose height the `h` prop means; everyone else on the sheet scales with them, so sizes never drift. */
 export function makePeople<K extends string>(people: Record<K, Person>, ruler: NoInfer<K>) {
   const dim = (id: string): [number, number] => {
@@ -40,11 +41,12 @@ export function makePeople<K extends string>(people: Record<K, Person>, ruler: N
         transform={`translate(${x} ${y}) rotate(${a}) scale(${flip ? -k : k} ${k * (1 + sn(t, 2.8, seed) * 0.003)}) translate(${-W / 2} ${-H})`}
       >
         <Pic id={id} x={0} y={0} w={W} />
+        <g transform={`translate(${f.face[0]} ${f.face[1]}) rotate(${f.tilt || 0}) scale(${f.size || 1})`}>
         <KFace
           t={t}
-          cx={f.face[0]}
-          cy={f.face[1]}
-          g={f.face[2]}
+          cx={0}
+          cy={0}
+          g={f.face[2] / (f.size || 1)}
           mood={mood}
           lx={lx}
           ly={ly}
@@ -55,6 +57,7 @@ export function makePeople<K extends string>(people: Record<K, Person>, ruler: N
           shut={shut}
           seed={seed}
         />
+        </g>
       </g>
     );
   };

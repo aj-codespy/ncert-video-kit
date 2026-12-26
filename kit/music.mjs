@@ -1,10 +1,10 @@
 // Makes the music from film.json "music.prompt": work/music.bin. Or put your own music there.
 import fs from 'node:fs';
-import {stop, wallet, models, openrouter, audioStream, read} from './lib.mjs';
+import {made, stop, wallet, models, openrouter, audioStream, read} from './lib.mjs';
 
 export async function music(film, {redo} = {}) {
   const out = film.at('work/music.bin');
-  if (fs.existsSync(out) && redo === undefined) return console.log('✓ music: already made (add --redo to make it again)');
+  if (made(out) && redo === undefined) return console.log('✓ music: already made (add --redo to make it again)');
   const p = film.conf.music?.prompt || stop('Write "music": {"prompt": "..."} in film.json first.');
   const len = fs.existsSync(film.at('data/timing.json')) ? Math.round(read(film.at('data/timing.json')).length) : null;
   const money = wallet(film);

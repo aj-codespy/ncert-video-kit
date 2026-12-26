@@ -40,6 +40,9 @@ export function open(name) {
   return film;
 }
 
+/** true when a file is there and is not an empty leftover */
+export const made = (f) => fs.existsSync(f) && fs.statSync(f).size > 0;
+
 /** money spent on this film so far, with a hard cap from film.json ("budget", in US dollars) */
 export function wallet(film) {
   const f = film.at('data/spend.json');
@@ -49,6 +52,9 @@ export function wallet(film) {
   return {
     total: () => load().reduce((a, b) => a + b.cost, 0),
     hold(x, what) {
+      // a full disk loses what was just paid for, so look before paying
+      const d = fs.statfsSync(film.dir);
+      if (d.bavail * d.bsize < 7e8) stop(`Less than 700 MB of disk space is left. Make room first; ${what} was not bought.`);
       if (this.total() + held + x > cap) {
         console.log(
           `! Skipped ${what}: it could pass this film's budget of $${cap} ($${this.total().toFixed(2)} spent). Raise "budget" in film.json to allow it.`,

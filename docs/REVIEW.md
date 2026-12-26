@@ -9,6 +9,9 @@
 - Is each person the same person, in the same clothes, at the right size?
 - Can the smallest word be read on a phone?
 
+- Would it look good as a poster? If it is a person and a word on a background, build the scene again.
+- Compare it with the frame before: did anything move, and did it move for a reason?
+
 **Against the narration**
 - Does the picture match the sentence being spoken, at that word?
 - Does the picture claim something the script does not? (A sketch with six planets in the wrong order is a wrong fact.)

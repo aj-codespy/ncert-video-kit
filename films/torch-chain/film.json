@@ -1,0 +1,51 @@
+{
+ "title": "Why Does a Torch Light Up at Once?",
+ "chapter": "7-gecu1-03",
+ "topic": "A Simple Electrical Circuit",
+ "language": "en",
+ "voice": "british-female",
+ "speed": 1.05,
+ "budget": 1.25,
+ "ending": 7.5,
+ "mustSay": [
+  "switch",
+  "lamp",
+  "cell",
+  "positive terminal",
+  "negative terminal",
+  "electric current",
+  "circuit",
+  "conductors",
+  "insulators"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.7,
+  "1": 0.7,
+  "2": 1.0,
+  "6": 0.9,
+  "7": 0.8,
+  "9": 0.9,
+  "10": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated science explainer, 106 BPM, D major, no vocals. Plucky pizzicato strings, soft marimba, light mallets, upright bass, small hand percussion. 0-10s a quiet night, curious celesta; 10-28s sneaky and slow, tiptoe pizzicato for a snail; 28-65s bright and rolling, a bicycle ride with light shaker and clarinet; 65-105s playful, clockwork precision, small stops and starts; 105-125s inventive, bouncy; 125-140s careful, darker, sparse low strings; 140-165s warm, tender, resolved ending with strings and celesta.",
+  "dips": [
+   {
+    "from": "2:start",
+    "to": "2:end",
+    "level": 0.45
+   },
+   {
+    "from": "6:all#1",
+    "to": "6:end",
+    "level": 0.4
+   },
+   {
+    "from": "10:kill",
+    "to": "10:end",
+    "level": 0.4
+   }
+  ]
+ }
+}

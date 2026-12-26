@@ -30,6 +30,7 @@ npm run film -- <step> ...
     look     my-film [--at 3,9.5] contact sheets of real frames  [--cloud] [--full]
     render   my-film [--part 0-10] the finished mp4  [--cloud]
     patch    my-film 24-32        re-render only those seconds (cloud)
+    fetch    my-film <render>     download a cloud render again if the connection dropped
     listen   my-film              is every word clear over the music?
 
     status   my-film              what is done and what comes next
@@ -165,6 +166,7 @@ const steps = {
     const [from, to] = typeof flags.part === 'string' ? flags.part.split('-').map(Number) : [];
     await (await import('./render.mjs')).render(open(name), {inCloud: flags.cloud, from, to});
   },
+  fetch: async () => (await import('./render.mjs')).fetchLater(open(name), rest[0] || stop('Which render?')),
   patch: async () => (await import('./render.mjs')).patch(open(name), rest.length ? rest : stop('Which seconds? e.g. 24-32 40-54')),
   done: async () => {
     const f = open(name);

@@ -62,28 +62,41 @@ def trim(a):
     return a[keep]
 
 
+def match(i, text, near):
+    """Lines up the script's words with the heard ones: the time of every word it caught, and the stretches that sound wrong."""
+    said, odd = [w for w in text.split() if norm(w)], []
+    at = [None] * len(said)
+    ops = difflib.SequenceMatcher(None, [norm(w) for w in said], [w for _, w in near], autojunk=False).get_opcodes()
+    for op, a, b, c, d in ops:
+        if op == 'equal':
+            for k in range(b - a):
+                at[a + k] = near[c + k][0]
+        elif op != 'insert':
+            if op == 'replace':
+                at[a] = near[c][0]
+            x, y = norm(''.join(said[a:b])), ''.join(w for _, w in near[c:d])
+            if len(x) > 4 and not re.search(r'\d', y) and difflib.SequenceMatcher(None, x, y).ratio() < .75:             # numbers and spellings are fine
+                odd.append(f"line {i}: \"{' '.join(said[a:b])}\" was heard as \"{y or 'nothing'}\"")
+    return said, at, odd
+
+
 def spoken_words(lines, vo16):
     """Listens to the narration, then gives every SCRIPT word its time (so numbers and spellings always match the script)."""
     from faster_whisper import WhisperModel
     lang = film.get('language', 'en')
     m = WhisperModel('small.en' if lang == 'en' else 'small', device='cpu', compute_type='int8', cpu_threads=4)
-    heard = [(w.start, norm(w.word)) for s in m.transcribe(vo16, language=lang, beam_size=1, word_timestamps=True, condition_on_previous_text=False)[0] for w in s.words if norm(w.word)]
+    hear = lambda x, t0: [(w.start + t0, norm(w.word)) for s in m.transcribe(x, language=lang, beam_size=1, word_timestamps=True, condition_on_previous_text=False)[0] for w in s.words if norm(w.word)]
+    heard = hear(vo16, 0)
     words, odd = [], []
     for i, l in enumerate(lines):
-        said = [w for w in l['text'].split() if norm(w)]
         near = [(t, w) for t, w in heard if max(l['a'] - .6, lines[i - 1]['b'] - .1 if i else 0) <= t <= l['b'] + .1]
-        at = [None] * len(said)
-        ops = difflib.SequenceMatcher(None, [norm(w) for w in said], [w for _, w in near], autojunk=False).get_opcodes()
-        for op, a, b, c, d in ops:
-            if op == 'equal':
-                for k in range(b - a):
-                    at[a + k] = near[c + k][0]
-            elif op != 'insert':
-                if op == 'replace':
-                    at[a] = near[c][0]
-                x, y = norm(''.join(said[a:b])), ''.join(w for _, w in near[c:d])
-                if len(x) > 4 and not re.search(r'\d', y) and difflib.SequenceMatcher(None, x, y).ratio() < .75:             # numbers and spellings are fine
-                    odd.append(f"line {i}: \"{' '.join(said[a:b])}\" was heard as \"{y or 'nothing'}\"")
+        said, at, wrong = match(i, l['text'], near)
+        if wrong or at.count(None) > 2:                                       # it can skip a few words in a long recording: hear this line again by itself
+            t0 = max(0, l['a'] - .15)
+            again = match(i, l['text'], hear(vo16[int(t0 * 16000):int((l['b'] + .2) * 16000)], t0))
+            if again[1].count(None) < at.count(None) or len(again[2]) < len(wrong):
+                said, at, wrong = again
+        odd += wrong
         if at[0] is None:
             at[0] = l['a']
         known = [(k, t) for k, t in enumerate(at) if t is not None] + [(len(said), l['b'])]

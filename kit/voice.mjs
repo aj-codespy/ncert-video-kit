@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
-import {ROOT, read, stop, key, wallet, models, openrouter, audioStream, pool} from './lib.mjs';
+import {ROOT, made, read, stop, key, wallet, models, openrouter, audioStream, pool} from './lib.mjs';
 
 const VOICES = read(path.join(ROOT, 'voices.json'));
 const plain = (s) =>
@@ -62,7 +62,7 @@ export async function voice(film, {redo} = {}) {
         said = path.join(dir, two(i) + '.txt');
       if (fs.existsSync(path.join(dir, two(i) + '.wav'))) return console.log(i, 'your own recording');
       const tag = JSON.stringify(film.conf.voice) + '\n' + text;
-      if (fs.existsSync(out) && fs.existsSync(said) && fs.readFileSync(said, 'utf8') === tag && redo !== String(i)) return;
+      if (made(out) && made(said) && fs.readFileSync(said, 'utf8') === tag && redo !== String(i)) return;
       for (let n = 1; n <= 3; n++) {
         if (!money.hold(0.03, 'line ' + i)) return bad.push(i);
         let cost = 0;

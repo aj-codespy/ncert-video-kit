@@ -14,7 +14,6 @@
   "dependencies": {
     "@remotion/bundler": "4.0.536",
     "@remotion/cli": "4.0.536",
-    "@remotion/google-fonts": "4.0.536",
     "@remotion/renderer": "4.0.536",
     "esbuild": "0.28.1",
     "react": "19.3.1",

@@ -1,0 +1,12 @@
+Press the switch on a torch, and the lamp lights up at once. The electricity inside, meanwhile, is moving slower than a snail.
+Really. The tiny charges in that wire creep along at less than a millimetre a second. One that sets off from the cell could need more than half an hour to reach the lamp.
+So how does the lamp know, instantly, that you pressed the switch?
+Look at a bicycle. Push the pedal, and the back wheel turns at once. But no link raced to the back. The whole chain was already there, and it all moved together.
+A wire is the same. It is not an empty pipe, waiting to be filled. It is already full of charges, from end to end.
+The cell does the pushing. It has a positive terminal and a negative terminal, and it moves the whole crowd at once. That is an electric current.
+But a chain only works as a loop. Cut it anywhere, and every link stops. Not just the ones near the cut. All of them.
+And that is all a switch is: a gap. Close it, and the circuit is complete, so the lamp glows. Open it, and the whole crowd stands still.
+Put the switch before the lamp, or after the lamp. It makes no difference. A gap is a gap.
+So what can fill a gap? A key. A coin. A steel spoon. Metals let current through easily, so they are conductors. Plastic, rubber and dry wood do not. They are insulators.
+One warning. All this is for a torch cell. The push in a wall socket is about a hundred and fifty times stronger, and it can kill. Never experiment with that one.
+So the next time a torch obeys you at once, remember: nothing ran to the lamp. A slow, patient crowd was already waiting in the wire, and you let them all take one small step together.

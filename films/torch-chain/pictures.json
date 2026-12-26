@@ -1,0 +1,101 @@
+{
+ "palette": "deep teal, dark navy, golden yellow, warm copper, coral and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The boy is the same Indian boy of about twelve in all six drawings, identical in size, face shape and clothes: warm medium-brown skin, big round head, thick neat glossy black hair with a side parting and no fringe over the face, always wearing a crisp teal zip-up jacket worn open over a plain warm-cream t-shirt, dark navy slim trousers and spotless white sneakers. He looks polished, well-groomed and confident. Every pose is lively and dynamic, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "torch",
+     "draw": "the boy standing in a confident wide stance, body and head turned three-quarters to the right, his near arm stretched straight out horizontally to the right at shoulder height, holding a short coral-red torch (flashlight) with a silver head that points exactly right, switched off, no light beam; his other hand on his hip"
+    },
+    {
+     "name": "inspect",
+     "draw": "the boy standing, head tilted, turned three-quarters to the right, holding the same coral-red torch upright in front of his chest with both hands and looking down at it, puzzled"
+    },
+    {
+     "name": "think",
+     "draw": "the boy standing, head and body turned three-quarters to the right, one hand on his chin thinking, the other arm folded across his waist"
+    },
+    {
+     "name": "stop",
+     "draw": "the boy facing the viewer, leaning forward a little, both arms stretched out towards the viewer's left and right sides with open palms facing the viewer in a strong urgent stop gesture"
+    },
+    {
+     "name": "cheer",
+     "draw": "the boy jumping for joy, facing the viewer, both arms thrown up high with fists, knees bent, feet off the ground"
+    },
+    {
+     "name": "ride",
+     "draw": "ONLY the upper body of the boy, cut off cleanly at the hips with NO legs at all, seen exactly from the side facing right, leaning forward as if riding a bicycle: head up, back straight and slanted, both arms stretched forward and slightly down to the right with closed fists as if gripping a handlebar (no bicycle, no handlebar drawn), jacket flapping behind him in the wind"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "draw": "a cosy twelve-year-old inventor's bedroom at night, lights off, seen straight on: large window on the left with a glowing moon, city lights and drifting clouds outside, blue moonlight falling in shafts across a wooden floor, a bed with a patterned quilt under the window, a wall of shelves with books, model rockets, a globe, a telescope on a tripod, hanging paper planets and kites from the ceiling, a rug; the wall on the right half has only framed abstract pictures; dark navy blue mood",
+     "lit": true
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a young inventor's workbench at dusk seen straight on: a wide wooden desk top fills the bottom quarter and is mostly clear, on the wall behind it a big round window with an orange and purple sunset over rooftops, pegboard with tools, jars of screws, coils of copper wire, plants, books, blueprints with abstract drawings, warm string lights"
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "a beautiful tree-lined neighbourhood street in golden early morning light, seen exactly side-on like a side-scrolling film: far hills and hazy city towers, middle row of colourful houses with balconies, flowering trees, shops with striped awnings, hedges; a completely flat smooth grey road runs straight across the bottom quarter from edge to edge; no vehicles",
+     "blur": 9
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "an elegant old entrance hall on a stormy evening seen straight on: panelled teal walls, a tall window at the far left with dark storm clouds and rain, a carved staircase at the far right, a chandelier, long dramatic shadows, a polished chequered floor across the bottom fifth; the panelled wall in the middle has no pictures, no sockets and no switches"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "cavern",
+     "inset": 0.03,
+     "draw": "the inside of a copper wire imagined as a vast glowing cavern, seen exactly side-on like a side-scrolling film: endless neat rows of giant polished copper spheres stacked like a crystal lattice, receding into amber haze, golden light pouring between them, floating glowing specks, a smooth flat polished copper floor running straight across the bottom third from edge to edge"
+    },
+    {
+     "name": "pipe",
+     "inset": 0.03,
+     "draw": "the inside of a long cold empty metal pipe, seen exactly side-on like a side-scrolling film: dark blue-grey curved riveted wall with ribs, cobwebs, dripping water, a few dim shafts of cold light from holes above, a flat smooth floor running straight across the bottom third from edge to edge, lonely and hollow, completely empty"
+    },
+    {
+     "name": "harbour",
+     "inset": 0.03,
+     "draw": "a magical little harbour town at night seen from the sea: rows of tall narrow houses with all windows dark climbing a hill on both sides, church spire, moored sailing boats, distant mountains, deep blue starry sky with a few clouds filling the upper half, calm dark water with faint reflections across the bottom third; quiet, asleep, everything in deep navy and teal, no lamps lit",
+     "lit": true
+    },
+    {
+     "name": "canyon",
+     "inset": 0.03,
+     "draw": "a dramatic deep canyon at night seen straight on: tall layered teal and violet rock cliffs on the far left and far right, a waterfall, mist rising from the bottom, a rope of far-away mountains and a huge starry sky with a glowing nebula in the open middle, tiny pine trees on the ledges",
+     "lit": true
+    }
+   ]
+  }
+ ]
+}

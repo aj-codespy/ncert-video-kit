@@ -9,7 +9,7 @@ Work in this order. One film at a time. **Never make several films unless the pe
 5. **Stop and show the person** the idea, the script, the voice you suggest, the expected cost and how long you will need. Go on only when they agree.
 6. **Pictures.** List them in `pictures.json` ([docs/PICTURES.md](docs/PICTURES.md)). Three sheets at most; draw simple things in code. Read the prompts with `pictures <film> --dry` before paying. Then `pictures`, `cut`, `grid`. Open `work/check/proof.jpg` and look at every edge.
 7. **Voice.** `voice`, then `time`. If a line was misread, `voice <film> --redo <line>`.
-8. **Scenes.** One per line in `scenes.tsx` ([docs/SCENES.md](docs/SCENES.md)). `time <film> --draft` lets you build scenes before the voice exists. Run `check` after every change.
+8. **Scenes.** One per line in `scenes.tsx` ([docs/SCENES.md](docs/SCENES.md)). Read `films/torch-chain` first: that is the standard. `time <film> --draft` lets you build scenes before the voice exists. Run `check` after every change.
 9. **Sound.** `music`, write `sounds.json` ([docs/VOICES.md](docs/VOICES.md)), `mix`, `listen`.
 10. **Review.** `look`, then go through [docs/REVIEW.md](docs/REVIEW.md) frame by frame. Fix, look again, and only then `render`.
 11. **Hand over** the mp4 with what it cost, what you checked and what you could not check. After the person approves: `done <film>`.
@@ -23,6 +23,7 @@ Work in this order. One film at a time. **Never make several films unless the pe
 - Every fact is in the chapter or in a source you name in `brief.md`. When a drawing is not to scale, it says so.
 - Keys stay in `.env`. Never print them, never commit them.
 - `check` passing is not a review. Look at the pictures.
+- Never a person and a label on a plain background. Painted places, a travelling camera, and the idea itself in motion.
 
 ## Where things are
 

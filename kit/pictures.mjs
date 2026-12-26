@@ -1,10 +1,13 @@
 // Makes the picture sheets listed in pictures.json. Never more than three sheets per film.
 import fs from 'node:fs';
 import path from 'node:path';
-import {ROOT, read, stop, wallet, models, openrouter} from './lib.mjs';
+import {made, ROOT, read, stop, wallet, models, openrouter} from './lib.mjs';
 
 const STYLE =
   'Bold flat geometric motion-graphics illustration for a smart science explainer: big simple rounded shapes, crisp hard-edged light and shadow shapes with smooth gradients inside them, NO outlines and NO black contour lines anywhere, very little detail. Not clip art, not realistic, no texture. ';
+// "look": "rich" in pictures.json: painted places with depth and detail, for scenes the camera travels through
+const RICH =
+  'Premium 2D animated-feature background painting for a science film: clean stylised shapes with NO outlines, but richly detailed and deep: a clear foreground, middle ground and far background, atmospheric haze between them, dramatic cinematic light with glowing highlights and coloured bounce light, soft volumetric rays, many small thoughtful details everywhere to discover. Never plain, never empty, never clip art, not photographic. ';
 const KEYS = {green: ['pure green #00FF00', 'green'], magenta: ['pure magenta #FF00FF', 'magenta, pink or purple']};
 const flat = (k) =>
   ` Background: one perfectly flat, uniform, ${KEYS[k][0]} everywhere, including the gaps between arms and body and between legs. No shadows, glow, floor or reflections on the background. Nothing in the picture itself is ${KEYS[k][1]}. Every item is complete, sharp-edged, and separated from its neighbours and from the picture edge by a wide empty gap. No text, no letters, no dividing lines.`;
@@ -12,7 +15,7 @@ const BLANK = ' IMPORTANT: every face is completely blank smooth skin: no eyes, 
 const SPOT = {'2x2': ['TOP LEFT', 'TOP RIGHT', 'BOTTOM LEFT', 'BOTTOM RIGHT'], '2x1': ['LEFT', 'RIGHT']};
 
 export function prompt(p, s) {
-  const style = STYLE + (p.palette ? `Palette: ${p.palette}. ` : '');
+  const style = ((s.look || (s.kind === 'places' && p.look)) === 'rich' ? RICH : STYLE) + (p.palette ? `Palette: ${p.palette}. ` : '');
   const n = s.items.length,
     list = s.items.map((x, i) => `${i + 1}: ${x.draw}`).join('; ') + '.';
   if (s.kind === 'people')
@@ -61,7 +64,7 @@ export async function pictures(film, {dry, redo} = {}) {
   await Promise.all(
     p.sheets.map(async (s) => {
       const out = path.join(raw, s.name + '.png');
-      if (fs.existsSync(out) && redo !== s.name) return console.log(`✓ ${s.name}: already made (add --redo ${s.name} to make it again)`);
+      if (made(out) && redo !== s.name) return console.log(`✓ ${s.name}: already made (add --redo ${s.name} to make it again)`);
       const size = s.size || (s.kind === 'places' ? '4K' : '2K'),
         hold = size === '4K' ? 0.3 : 0.2;
       if (!money.hold(hold, s.name)) return;
