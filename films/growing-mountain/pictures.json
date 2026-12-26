@@ -1,0 +1,107 @@
+{
+ "palette": "warm coral red as the one hero colour, with snow white, turquoise, sky blue, sunny gold and soft lilac shade",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "The same Indian girl of about twelve in all eight drawings, a stylish young traveller: thick black hair in one long braid with a white band, coral-red light padded jacket worn open over a white top, navy trekking trousers, tan leather hiking boots with coral laces. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "walk",
+     "draw": "walking to the right, seen from the side, relaxed long stride, one arm swinging forward"
+    },
+    {
+     "name": "climb",
+     "draw": "climbing up to the right, seen from the side, one knee high, one arm reaching up as if for a hold, determined"
+    },
+    {
+     "name": "push",
+     "draw": "seen from the side facing right, leaning hard forward, both arms straight, pushing something heavy and invisible, back leg stretched"
+    },
+    {
+     "name": "shrug",
+     "draw": "facing the viewer, shoulders up, both palms open to the sides, head tilted"
+    },
+    {
+     "name": "shock",
+     "draw": "facing the viewer, both hands on her cheeks, leaning back, amazed"
+    },
+    {
+     "name": "sit",
+     "draw": "sitting cross-legged on the ground, facing the viewer, both hands cupped together in front of her chest"
+    },
+    {
+     "name": "point",
+     "draw": "turned three-quarters to the right, pointing far away to the right with one arm, delighted"
+    },
+    {
+     "name": "summit",
+     "draw": "facing the viewer, feet apart, both arms thrown wide open, head back, braid blowing to the left in the wind, pure joy"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "peak",
+     "inset": 0.03,
+     "draw": "the snowy top of the highest mountain on a dazzling clear day, seen side-on: one sharp white and pale-grey rock summit rising at the right, a sea of white clouds and lower snowy peaks far below, deep bright blue sky, a wide flat snow ledge across the bottom quarter"
+    },
+    {
+     "name": "terraces",
+     "inset": 0.03,
+     "draw": "a sunny mountain valley with farming terraces, seen side-on: curved green and gold steps cut into the slopes on both sides, a few elegant stone and wood houses with flowers, cone-shaped conifer trees, snowy mountains far behind, a wide flat field step across the bottom quarter"
+    },
+    {
+     "name": "plateau",
+     "inset": 0.03,
+     "draw": "a high wide plateau under a huge blue sky, seen side-on: a perfectly level golden grassland with a turquoise lake, its steep layered cliff edge dropping away at the far right with a tall white waterfall, distant snowy peaks, flat ground across the bottom quarter"
+    },
+    {
+     "name": "plains",
+     "inset": 0.03,
+     "draw": "wide flat river plains on a bright morning, seen side-on: a broad gentle turquoise river winding from faraway mountains, neat green and gold rice fields, a handsome modern farmhouse, clumps of trees, big sky, flat rich soil and short grass across the bottom quarter",
+     "lit": true
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "sea",
+     "inset": 0.03,
+     "draw": "the bright floor of a warm shallow ancient sea, seen side-on: clear turquoise water full of sunbeams, pale sand ripples, pastel corals and sea lilies at the sides, empty middle, soft flat sandy floor across the bottom quarter, no animals"
+    },
+    {
+     "name": "deep",
+     "inset": 0.03,
+     "draw": "a cheerful cutaway of the ground deep below the surface, seen side-on: broad clean bands of rock in lilac, peach, cream and coral, glowing warm golden light rising from below, a wide empty horizontal gap in the middle, flat rock floor across the bottom quarter, no map shapes"
+    },
+    {
+     "name": "lodge",
+     "inset": 0.03,
+     "draw": "a light-filled designer mountain lodge living room seen straight on: huge windows with a view of snowy mountains, white walls, pale wood, plants, a low cream sofa at the far left, a big empty white wall at the right, a wide empty polished wooden floor across the bottom third"
+    },
+    {
+     "name": "river",
+     "inset": 0.03,
+     "draw": "a sparkling young mountain river rushing through a sunny valley, seen side-on like a side-scrolling film: clear turquoise water, rounded pale boulders, pine trees, wild flowers, blue sky, the flat water surface across the bottom third"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "title": "How Did a Seashell Climb Mount Everest?",
+ "chapter": "6-fees1-03",
+ "topic": "Mountains, Plateaus and Plains",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "mountains",
+  "plateau",
+  "plains",
+  "terrace farming",
+  "erosion",
+  "sediments"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "3": 0.9,
+  "6": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a grand but gently funny animated explainer, no vocals, 96 BPM, D major. French horn, warm strings, harp, light hotel-lift bossa nova with vibraphone, soft hand drums, wooden flute. 0-14s wide, wondrous, high air; 14-40s cheerful hotel-lift bossa; 40-70s climbing, adventurous; 70-95s flowing like a river, open and bright; 95-112s big, steady, rising; 112-135s peaceful, then one last proud lift upwards."
+ }
+}
