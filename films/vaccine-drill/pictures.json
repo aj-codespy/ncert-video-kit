@@ -1,0 +1,108 @@
+{
+ "palette": "fresh coral as the one hero colour, with sky blue, soft lilac, warm white, butter yellow and navy for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Seven drawings show the same Indian schoolgirl of about twelve: shiny black hair in a neat high ponytail with a coral ribbon, crisp white short-sleeved shirt, slim coral tie, navy knee-length skirt, white knee socks, white sneakers. The eighth drawing is a baby. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "walk",
+     "draw": "the girl walking briskly to the right, seen from the side, one arm swinging forward"
+    },
+    {
+     "name": "lost",
+     "draw": "the girl facing the viewer, knees bent, arms flung out to both sides, head tilted, completely confused"
+    },
+    {
+     "name": "run",
+     "draw": "the girl running to the right at full speed, seen from the side, ponytail flying behind her"
+    },
+    {
+     "name": "ill",
+     "draw": "the girl lying on her back with her head to the left, seen from the side, arms resting at her sides, tired but comfortable"
+    },
+    {
+     "name": "point",
+     "draw": "the girl turned three-quarters to the right, pointing up and to the right with one arm, delighted"
+    },
+    {
+     "name": "proud",
+     "draw": "the girl facing the viewer, standing tall, arms folded, chin up, very sure of herself"
+    },
+    {
+     "name": "kick",
+     "draw": "the girl kicking an invisible football to the right, seen from the side, one leg swung high, arms out for balance"
+    },
+    {
+     "name": "baby",
+     "draw": "a happy chubby Indian baby of about eight months sitting on the floor, facing the viewer, in a soft white romper with small coral stars, tuft of black hair, both hands raised"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "corridor",
+     "inset": 0.03,
+     "draw": "a bright modern school corridor seen straight on: five tall closed doors in soft coral and sky blue along a white wall, big skylights, benches, plants, blank notice boards, a wide shining pale floor across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "the landscaped green lawn of a premium modern school on a sunny morning seen side-on: white and glass school building far behind, flowering trees, blue sky with small clouds, a wide flat strip of clipped grass across the bottom quarter"
+    },
+    {
+     "name": "clinic",
+     "inset": 0.03,
+     "draw": "a cheerful modern children's clinic seen straight on: white and butter-yellow walls, round windows with blue sky, soft toys on low shelves, a mobile of paper clouds, a cushioned bench at the far left, a wide empty pale floor across the bottom quarter, no medical tools"
+    },
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "draw": "a sunny designer bedroom for a school student seen straight on: large window with trees and blue sky, white curtains, a wide low bed with coral and white bedding across the right half, bookshelf, plants, pale wooden floor across the bottom quarter",
+     "lit": true
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "gate",
+     "inset": 0.03,
+     "draw": "the entrance of a fantasy campus inside a living body, seen straight on: a tall rounded archway of glowing pale coral and pearl with wide open double gates, soft pink hills and lilac sky behind, floating golden specks, a wide flat pearly path across the bottom quarter"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a vast airy guard hall inside a living body, seen side-on: rounded pearly pillars, domed ceiling of soft pink and butter-yellow light, big round windows, a coral bell without writing hanging high on the left, empty middle, a wide flat pale floor across the bottom quarter"
+    },
+    {
+     "name": "library",
+     "inset": 0.03,
+     "draw": "a tall glowing library inside a living body, seen straight on: curved white and lilac shelves filled with rows of blank round pastel boxes, ladders, soft golden light from above, a large empty wall panel in the middle, flat pale floor across the bottom quarter"
+    },
+    {
+     "name": "stream",
+     "inset": 0.03,
+     "draw": "the inside of a wide blood vessel imagined as a bright translucent tunnel, seen side-on: smooth pale coral walls full of light, round soft-red discs drifting in the far distance, a calm glowing flat stream bed across the bottom quarter, empty middle"
+    }
+   ]
+  }
+ ]
+}

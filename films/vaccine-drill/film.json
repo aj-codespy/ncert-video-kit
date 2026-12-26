@@ -1,0 +1,26 @@
+{
+ "title": "Your Body Has a Fire Drill",
+ "chapter": "8-hecu1-03",
+ "topic": "Vaccines and Immunity",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "immune system",
+  "pathogens",
+  "immunity",
+  "vaccine",
+  "acquired immunity"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "6": 0.9,
+  "9": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a gentle, friendly animated explainer, no vocals, 100 BPM, F major. Glockenspiel, soft pizzicato strings, clarinet, warm upright bass, hand claps, light brushed drums, school-band recorder. 0-12s tender music box, a small mystery; 12-32s comic, bustling school march; 32-60s curious, tiptoeing, never dark; 60-90s bright, bouncing, a marching band of tiny helpers; 90-108s confident and playful; 108-130s warm lullaby that ends with a smile."
+ }
+}
