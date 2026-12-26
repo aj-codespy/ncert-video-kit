@@ -1,0 +1,25 @@
+{
+ "title": "Your Hand Is Lying to You",
+ "chapter": "6-fecu1-07",
+ "topic": "Temperature and Its Measurement",
+ "language": "en",
+ "voice": "american-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "temperature",
+  "thermometer",
+  "degree Celsius",
+  "clinical thermometer"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "3": 0.9,
+  "9": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a light, comic detective story in an animated explainer, no vocals, 108 BPM, B flat major. Plucked double bass, finger snaps, clarinet, muted trumpet, vibraphone, bright piano, brushed drums. 0-12s happy lazy morning with one suspicious note; 12-45s tiptoeing, playful detective; 45-62s splashing, sunny, surf guitar touch; 62-95s bright and certain, clockwork percussion; 95-110s the clue falls into place; 110-130s cheerful school-morning ending with a neat final stop."
+ }
+}

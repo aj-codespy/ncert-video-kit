@@ -1,0 +1,107 @@
+{
+ "palette": "bright tangerine as the one hero colour, with ice blue, sky blue, warm white, soft peach and navy for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Two people. THE BOY (six drawings): an Indian boy of about eleven, thick wavy black hair neatly cut, white polo shirt with one wide tangerine stripe across the chest, navy joggers, white sneakers. HIS MOTHER (two drawings): an elegant Indian woman of about thirty-eight, glossy shoulder-length black hair, cream silk blouse with sleeves rolled to the elbow, tailored tangerine trousers, white loafers, small gold earrings. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "droop",
+     "draw": "the boy facing the viewer, shoulders dropped, arms hanging, head tilted to one side, acting weak but secretly hopeful"
+    },
+    {
+     "name": "bowls",
+     "draw": "the boy facing the viewer, leaning forward a little, both arms stretched down and wide apart, hands open with palms down, as if dipping each hand into a separate bowl in front of him"
+    },
+    {
+     "name": "puzzled",
+     "draw": "the boy facing the viewer, holding both open hands up in front of his shoulders and looking from one to the other, baffled"
+    },
+    {
+     "name": "jump",
+     "draw": "the boy leaping to the right in mid-air, knees tucked up, both arms thrown high, thrilled"
+    },
+    {
+     "name": "wait",
+     "draw": "the boy facing the viewer, standing very straight, arms folded, one foot tapping, trying to be patient"
+    },
+    {
+     "name": "walk",
+     "draw": "the boy walking to the right, seen from the side, with a slow heavy trudge, arms hanging, shoulders low"
+    },
+    {
+     "name": "motherfeel",
+     "draw": "the mother standing turned to the right, seen from the side, one arm stretched out to the right at shoulder height with a flat open hand as if touching a forehead, the other hand on her hip, concerned"
+    },
+    {
+     "name": "mothersorry",
+     "draw": "the mother facing the viewer, looking down at her own open palm held in front of her chest, the other hand behind her back, embarrassed smile in her posture"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "draw": "a sunny designer bedroom of a schoolboy seen straight on: large window with trees and morning sky, white walls with soft peach panels, a wide low bed with ice-blue bedding at the right, shelves with models and plants, pale wooden floor across the bottom quarter"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a bright designer kitchen seen straight on: white cabinets, pale marble, tangerine pendant lamps, herbs at a wide window, a tap and sink at the far left, a big clear wall in the middle, a wide empty marble island top across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "pool",
+     "inset": 0.03,
+     "draw": "an elegant outdoor swimming pool at a modern clubhouse seen side-on: white loungers, pale umbrellas, palm trees, blue sky, a flat pale stone deck at the left third and sparkling clear blue water filling the rest of the bottom third"
+    },
+    {
+     "name": "school",
+     "inset": 0.03,
+     "draw": "the entrance of a premium modern school on a bright morning seen straight on: wide open white gates, a landscaped path with flower beds, a light glass and stone building with blank walls, blue sky, a wide flat pale path across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "court",
+     "inset": 0.03,
+     "draw": "a playful sunny courtroom like a toy theatre, seen straight on: high white and pale-wood judge's bench in the centre back, a small round witness stand at the left and another at the right, tall arched windows with blue sky, soft peach carpet, a wide clear floor across the bottom quarter"
+    },
+    {
+     "name": "warmsea",
+     "inset": 0.03,
+     "draw": "the inside of a bowl of warm water imagined as a glowing world, seen side-on: soft tangerine and peach light, slow round bubbles, gentle curling currents, smooth white porcelain floor across the bottom quarter, empty middle"
+    },
+    {
+     "name": "icesea",
+     "inset": 0.03,
+     "draw": "the inside of a bowl of ice-cold water imagined as a bright crystal world, seen side-on: pale ice blue and white, big clear floating ice cubes near the top with sunlight shining through, tiny bubbles, smooth white porcelain floor across the bottom quarter, empty middle"
+    },
+    {
+     "name": "skin",
+     "inset": 0.03,
+     "draw": "the inside of a fingertip imagined as a bright pastel control garden, seen side-on: rolling layers of soft peach and pink, rows of small round unlit glass lamps on slim stalks, glowing cream sky, a flat peach floor across the bottom quarter, empty middle"
+    }
+   ]
+  }
+ ]
+}
