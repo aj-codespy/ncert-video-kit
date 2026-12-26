@@ -1,0 +1,107 @@
+{
+ "palette": "bright cherry red as the one hero colour, with sky blue, cream, white, soft lilac and navy for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Two people. THE BOY (six drawings): an Indian boy of about thirteen, stylish thick wavy black hair, royal-blue and white cycling jersey, navy knee-length shorts, white sneakers. THE GIRL (two drawings): an Indian girl of about thirteen, long glossy black hair in a low ponytail, cherry-red cotton dress with a white collar over white leggings, white sneakers. In the three riding drawings ONLY, the rider also wears a neat plain helmet: white for the boy, cherry red for the girl. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "boyride",
+     "draw": "ONLY the upper body of the boy, cut off cleanly at the hips with no legs at all, seen exactly from the side facing right, leaning far forward as if racing on a bicycle, both arms stretched forward and down with closed fists as if gripping a handlebar, very determined, no bicycle drawn"
+    },
+    {
+     "name": "boywave",
+     "draw": "ONLY the upper body of the boy, cut off cleanly at the hips with no legs at all, seen exactly from the side facing right, sitting upright as if riding a bicycle, near arm stretched forward with a closed fist as if holding a handlebar, the other arm waving high, enormous confident smile, no bicycle drawn"
+    },
+    {
+     "name": "girlride",
+     "draw": "ONLY the upper body of the girl, cut off cleanly at the hips with no legs at all, seen exactly from the side facing right, sitting upright and calm as if riding a bicycle, both arms stretched forward and slightly down with closed fists as if holding a handlebar, small happy smile, no bicycle drawn"
+    },
+    {
+     "name": "boyhair",
+     "draw": "the boy standing, turned three-quarters to the left, chin up, both hands smoothing back his hair, delighted with himself"
+    },
+    {
+     "name": "boylick",
+     "draw": "the boy strolling to the left, seen from the side, one fist held in front of his mouth as if holding a cone, eyes closed with pleasure, other arm swinging"
+    },
+    {
+     "name": "boytalk",
+     "draw": "the boy crouching low, seen from the side facing left, one arm stretched out explaining something, eyebrows high, very serious"
+    },
+    {
+     "name": "boyshock",
+     "draw": "the boy standing, facing the viewer, mouth open, both arms hanging out to the sides, knees soft, completely astonished"
+    },
+    {
+     "name": "girlserve",
+     "draw": "the girl standing, turned three-quarters to the left, both arms stretched out at waist height with open palms up, kind mischievous smile"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "start",
+     "inset": 0.03,
+     "draw": "the entrance of a beautiful riverside park on a bright morning seen side-on: white gateposts without writing, flower beds in red and white, a round fountain far behind, tall trees, blue sky, a wide smooth cream cycle path across the bottom quarter"
+    },
+    {
+     "name": "riverpath",
+     "inset": 0.03,
+     "draw": "a perfectly straight smooth cycle path beside a wide calm river, seen exactly side-on like a side-scrolling film: sparkling blue water behind, a low white railing, neat trees at even distances, far hills and white boats, the flat cream path fills the bottom quarter from edge to edge",
+     "blur": 9
+    },
+    {
+     "name": "kiosk",
+     "inset": 0.03,
+     "draw": "an elegant riverside terrace seen side-on: a small white and cherry-red ice cream pavilion with a striped awning and no writing at the far left, round shade umbrellas, flower pots, the river behind, a wide clear cream path across the bottom quarter"
+    },
+    {
+     "name": "party",
+     "inset": 0.03,
+     "draw": "a garden party at a stylish modern white house seen straight on: a wide front door in cherry red at the right, paper lanterns and bunting in the trees, a long empty table with a white cloth far behind, clipped lawn, flat stone path across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "clock",
+     "inset": 0.03,
+     "draw": "the inside of a giant friendly clock seen straight on: a huge blank round white clock face without numbers or hands filling the middle, large slow cream and lilac gear wheels around it, sunny golden light, a wide flat polished floor across the bottom quarter"
+    },
+    {
+     "name": "cakeworld",
+     "inset": 0.03,
+     "draw": "a dreamy world inside a picnic basket seen straight on: high curved walls of woven golden wicker with sun shining through the gaps, soft folds of cherry-red and white checked cloth, a wide flat cushion of white cloth across the bottom quarter, empty middle, no food"
+    },
+    {
+     "name": "track",
+     "inset": 0.03,
+     "draw": "a long bright tabletop model of a road seen side-on: a perfectly straight pale track with six equal low sections in alternating cream and white, tiny toy trees, soft lilac hills and a pale sky behind, the flat track fills the bottom quarter, no writing"
+    },
+    {
+     "name": "wheel",
+     "inset": 0.03,
+     "draw": "a bright fantasy hall inside a giant bicycle wheel seen straight on: slim silver spokes spreading like sun rays from a round hub high in the middle, sky blue and white light between them, a flat smooth cream rim as floor across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

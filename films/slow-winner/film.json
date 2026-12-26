@@ -1,0 +1,27 @@
+{
+ "title": "Twice as Fast, and Still Last",
+ "chapter": "7-gecu1-08",
+ "topic": "Speed, Distance and Time",
+ "language": "en",
+ "voice": "american-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "distance divided by time",
+  "average speed",
+  "total distance",
+  "total time",
+  "uniform motion",
+  "non-uniform motion"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "6": 0.9,
+  "9": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a funny riverside bicycle race in an animated explainer, no vocals, 126 BPM, E major. Acoustic guitar, hand claps, bicycle-bell chimes, walking bass, muted trumpet, whistling, snare brushes. 0-12s sly, a puzzle; 12-35s race start, quick and bright; 35-62s lazy swagger for him, steady happy pulse for her; 62-72s sneaking past, then a door chime; 72-95s clear, clever, ticking; 95-125s warm party ending with a playful last note."
+ }
+}

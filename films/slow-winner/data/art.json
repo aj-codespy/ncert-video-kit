@@ -1,0 +1,87 @@
+{
+ "boyride": [
+  941,
+  830,
+  "webp"
+ ],
+ "boywave": [
+  894,
+  897,
+  "webp"
+ ],
+ "girlride": [
+  819,
+  873,
+  "webp"
+ ],
+ "boyhair": [
+  618,
+  1333,
+  "webp"
+ ],
+ "boylick": [
+  775,
+  1311,
+  "webp"
+ ],
+ "boytalk": [
+  869,
+  1052,
+  "webp"
+ ],
+ "boyshock": [
+  824,
+  1328,
+  "webp"
+ ],
+ "girlserve": [
+  830,
+  1295,
+  "webp"
+ ],
+ "start": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "riverpath": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "riverpath_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "kiosk": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "party": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "clock": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "cakeworld": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "track": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "wheel": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
