@@ -1,0 +1,27 @@
+{
+ "title": "What If the Frogs Went Silent?",
+ "chapter": "8-hecu1-12",
+ "topic": "How Nature Works in Harmony",
+ "language": "en",
+ "voice": "american-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "producers",
+  "consumers",
+  "food chain",
+  "food web",
+  "decomposers",
+  "balance"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 1.0,
+  "8": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated explainer, no vocals, 100 BPM, G major. Plucky pizzicato strings, marimba, clarinet, wooden frog guiro, soft banjo, upright bass, light brushes. 0-13s sleepy and comic, then a sudden hush; 13-40s sunny, bouncing, each new animal adds an instrument; 40-70s instruments drop out one by one, a little wobbly, never sad; 70-90s thoughtful, warm, gentle strings; 90-106s hopeful, growing, instruments come back; 106-130s the whole band together, joyful, clean resolved ending."
+ }
+}

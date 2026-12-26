@@ -1,0 +1,109 @@
+{
+ "palette": "lotus pink as the clear hero colour, buttercup yellow, sky blue, crisp white and warm peach",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "The same Indian boy of about thirteen in all eight drawings: thick neat black hair slightly ruffled on top, smart pyjama set of white cotton with thin sky-blue stripes and a buttoned collar, navy slippers. Polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "sleep",
+     "draw": "lying on his side asleep, seen from the side, head at the left, knees a little bent, one hand under his cheek"
+    },
+    {
+     "name": "grumpy",
+     "draw": "sitting upright with legs stretched out to the right, seen from the side, both hands pressed over his ears, annoyed"
+    },
+    {
+     "name": "wish",
+     "draw": "standing turned three-quarters to the right, both hands clasped under his chin, face lifted, making a wish"
+    },
+    {
+     "name": "swat",
+     "draw": "standing on tiptoe facing the viewer, both arms waving around his head as if at tiny insects, flustered"
+    },
+    {
+     "name": "listen",
+     "draw": "standing turned to the right, leaning forward, one hand cupped behind his ear, very still"
+    },
+    {
+     "name": "walk",
+     "draw": "walking to the right in full stride, seen from the side, arms swinging"
+    },
+    {
+     "name": "shock",
+     "draw": "facing the viewer, leaning back, both hands on his cheeks, elbows out"
+    },
+    {
+     "name": "happy",
+     "draw": "lying back relaxed, seen from the side, head at the left, both hands behind his head, one leg crossed over the other"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "draw": "an airy stylish bedroom at sunrise seen straight on: a very large open window in the centre with pink and gold morning sky and a lotus pond outside, white curtains, plants, a low wide bed with plain white and peach bedding across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "pond",
+     "inset": 0.03,
+     "draw": "a beautiful clean lotus pond on a sunny morning seen side-on: pink lotus flowers and round leaves on clear blue water at the right, a gentle bank of fresh grass at the left, trees far away, blue sky, a flat grassy edge across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "meadow",
+     "inset": 0.03,
+     "draw": "a low close view inside a sunny meadow seen side-on: tall fresh blades of grass and wild flowers like a forest at the left and right edges, blue sky, one flat stone in front, short grass floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "field",
+     "inset": 0.03,
+     "draw": "bright green rice fields seen side-on like a side-scrolling film: neat rows of young rice, a pretty white farmhouse with a red roof, coconut palms, far blue hills, big sky, a flat pale earth path across the bottom quarter, wide empty middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Imaginary worlds, glowing and pastel.",
+   "items": [
+    {
+     "name": "leafworld",
+     "inset": 0.03,
+     "draw": "the inside of a green leaf imagined as a sunny glasshouse seen side-on: rounded pale green see-through rooms with glowing lime and yellow globes, golden sunlight pouring in from above, flat mint floor across the bottom quarter, empty middle"
+    },
+    {
+     "name": "networld",
+     "inset": 0.03,
+     "draw": "a wide round miniature landscape like a toy island seen from a little above under a huge pale pastel sky: a pond, a meadow, a rice field and a few trees as small rounded shapes along the bottom third, soft white and yellow light, the whole middle and top empty"
+    },
+    {
+     "name": "soilworld",
+     "inset": 0.03,
+     "draw": "under the ground imagined as a bright cosy world seen side-on: honey, peach and rose coloured rounded crumbs of earth, thin white roots hanging down from above, a few fallen golden leaves, warm light, flat floor across the bottom quarter, empty middle",
+     "lit": true
+    },
+    {
+     "name": "treetop",
+     "inset": 0.03,
+     "draw": "high in the crown of a tall tree above a sunny green valley seen side-on: one strong smooth branch across the bottom quarter, soft leaves at the edges, the pond tiny far below, big blue sky with round white clouds, wide empty middle"
+    }
+   ]
+  }
+ ]
+}
