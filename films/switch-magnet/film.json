@@ -1,0 +1,26 @@
+{
+ "title": "How Does a Giant Magnet Let Go?",
+ "chapter": "8-hecu1-04",
+ "topic": "Electricity: Magnetic and Heating Effects",
+ "language": "en",
+ "voice": "american-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "electric current",
+  "magnetic field",
+  "coil",
+  "iron core",
+  "electromagnet"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "8": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated explainer, no vocals, 112 BPM, C major. Plucky pizzicato strings, clean muted electric guitar, marimba, clarinet, upright bass, finger snaps, small metal percussion like paper clips and spoons. 0-14s bold and curious, a crane swinging; 14-34s cheeky, stuck, going round in circles; 34-62s discovery, light and tiptoeing; 62-88s building layer upon layer, faster; 88-106s big, bright, triumphant with playful stops; 106-130s warm, proud, gentle landing, clean resolved ending."
+ }
+}

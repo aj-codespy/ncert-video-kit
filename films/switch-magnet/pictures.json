@@ -1,0 +1,109 @@
+{
+ "palette": "sunny yellow as the clear hero colour, bright copper orange, sky blue, clean white, soft lilac and a little navy",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "The same Indian boy of about thirteen in all eight drawings, a young inventor: short neatly styled black hair with a small quiff, crisp white t-shirt under an open cobalt-blue overshirt with rolled sleeves, light grey chinos, bright yellow sneakers. Polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "walk",
+     "draw": "walking to the right in full stride, seen from the side, proud, chest out, arms swinging"
+    },
+    {
+     "name": "shake",
+     "draw": "standing turned three-quarters to the right, knees bent, both fists together in front of him as if shaking something hard, straining"
+    },
+    {
+     "name": "plead",
+     "draw": "standing turned three-quarters to the right, bending forward, both palms pressed together in front of his chest, politely begging"
+    },
+    {
+     "name": "think",
+     "draw": "standing facing the viewer, one hand on his chin, the other arm folded, head tilted"
+    },
+    {
+     "name": "wind",
+     "draw": "standing turned three-quarters to the right, both hands in front of his chest, one circling around the other as if winding thread on a reel, concentrating"
+    },
+    {
+     "name": "press",
+     "draw": "standing turned three-quarters to the right, leaning forward, one arm stretched down with one finger pressing something at waist height, the other hand up in excitement"
+    },
+    {
+     "name": "shock",
+     "draw": "facing the viewer, leaning back, both hands open beside his head, astonished"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy, both fists high, feet off the ground"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "yard",
+     "inset": 0.03,
+     "draw": "a spotless modern steel recycling yard on a sunny day seen side-on: neat stacks of colourful pressed metal cubes, a white and yellow crane tower far in the background, solar roofs, trees, big blue sky with white clouds, very wide empty middle, flat clean pale concrete ground across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "room",
+     "inset": 0.03,
+     "draw": "a bright stylish bedroom and workshop of a young inventor seen straight on: big window with morning sun, white shelves with model rockets, robots and plants, a pegboard with neat tools, a wide clear pale wooden desk top across the bottom quarter"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "an elegant sunny white kitchen seen straight on: a large plain pale-yellow retro refrigerator with a completely empty door standing right of the centre, white cabinets, marble, hanging plants, large window, pale floor across the bottom quarter"
+    },
+    {
+     "name": "fair",
+     "inset": 0.03,
+     "draw": "a grand airy school atrium set up for a science fair seen straight on: glass roof with sunshine, white columns, colourful paper bunting without letters, a few display tables with models at the far sides, plants, a wide clear white table top across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Imaginary worlds, glowing and pastel.",
+   "items": [
+    {
+     "name": "wireworld",
+     "inset": 0.03,
+     "draw": "the inside of a copper wire imagined as a wide bright tunnel seen side-on: glossy peach and rose-gold rounded walls, neat rows of big soft glowing apricot globes along the top and bottom edges, warm white light in the empty middle, a flat smooth floor across the bottom quarter"
+    },
+    {
+     "name": "coilworld",
+     "inset": 0.03,
+     "draw": "standing inside a giant coil seen side-on: huge gleaming copper hoops one after another like the ribs of a sunny glass-roofed station, sky blue light between the hoops, a wide empty middle, flat pale floor across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "ironworld",
+     "inset": 0.03,
+     "draw": "the inside of a piece of iron imagined as a bright pearly hall seen side-on: walls made of many large rounded silver-blue and lilac tiles, soft white light, calm and airy, empty middle, flat pale polished floor across the bottom quarter"
+    },
+    {
+     "name": "airworld",
+     "inset": 0.03,
+     "draw": "an open bright pastel space seen side-on: soft layers of pale yellow, white and sky-blue light like a silk sky, a few tiny floating sparkles, nothing in the middle, a flat pale glossy floor across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}
