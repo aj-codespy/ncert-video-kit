@@ -1,0 +1,29 @@
+{
+ "title": "Why Does a Spoon Turn You Upside Down?",
+ "chapter": "8-hecu1-10",
+ "topic": "Concave and Convex Mirrors",
+ "language": "en",
+ "voice": "british-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "reflection",
+  "plane mirror",
+  "concave mirror",
+  "convex mirror",
+  "inverted",
+  "upright"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "2": 0.9,
+  "8": 0.4,
+  "9": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny comedy of manners at a garden lunch, no vocals, 118 BPM, A major. Light swing: gypsy-jazz guitar, clarinet, pizzicato strings, glockenspiel, brushed snare, and small teaspoon-on-glass tings. 0-12s a polite tiptoe with a ticking clock feel; 12-25s cheeky and puzzled, two short stops; 25-45s neat and bouncing, like table tennis; 45-80s bright wonder, shimmering vibraphone, gently rising; 80-95s quick and determined, then a tiny triumphant fanfare; 95-130s warm garden swing that winks, ending on one clean final chord with a single glass ting."
+ }
+}

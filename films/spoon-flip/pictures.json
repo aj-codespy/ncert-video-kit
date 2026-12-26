@@ -1,0 +1,106 @@
+{
+ "palette": "bright tangerine orange as the hero colour, polished silver, soft cream, clear sky blue, lemon and navy for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "Two people with fixed clothes. THE GIRL: an Indian girl of thirteen, long glossy black hair in a high ponytail with a cream ribbon, a tangerine-orange knee-length kurta with fine white embroidery at the neck, white slim trousers, tan leather sandals, a thin silver bracelet. THE AUNT: a tall elegant Indian woman of about forty, sleek shoulder-length black hair, a sky-blue silk saree with a narrow silver border, a cream blouse, small pearl earrings, silver flat sandals. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish modern clothes. Identical in face, size, hair and clothes in every drawing. All hands are empty. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "peer",
+     "draw": "the girl, seen from the side facing right, one arm raised in front of her with the fingers curled as if holding a spoon upright before her face, leaning in, curious"
+    },
+    {
+     "name": "front",
+     "draw": "the girl, standing perfectly straight and symmetrical, facing the viewer, head level, arms relaxed a little away from her sides"
+    },
+    {
+     "name": "oops",
+     "draw": "the girl, facing the viewer, shoulders up, both hands spread open beside her cheeks, a big shocked leap backwards on one foot"
+    },
+    {
+     "name": "stride",
+     "draw": "the girl, seen from the side walking briskly to the right, long step, arms swinging"
+    },
+    {
+     "name": "closeup",
+     "draw": "the girl, turned three-quarters to the right, bending far forward from the waist, chin pushed out, one finger near the corner of her mouth, as if very close to a mirror"
+    },
+    {
+     "name": "pose",
+     "draw": "the girl, facing the viewer, one hand on her hip, the other arm thrown up, delighted, ready for a photograph"
+    },
+    {
+     "name": "aim",
+     "draw": "the aunt, facing the viewer, both hands raised in front of her chest with fingers curled as if holding a camera, leaning forward a little"
+    },
+    {
+     "name": "beckon",
+     "draw": "the aunt, turned three-quarters to the left, one arm high, waving everyone together, cheerful"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "draw": "an elegant garden lunch on a sunny lawn seen straight on: a white pergola with orange bougainvillea, a modern white villa with big windows far behind, tall trees, bunting, a long table with a white cloth, flowers and glasses running across the bottom quarter, its middle part clear",
+     "blur": 9
+    },
+    {
+     "name": "sunroom",
+     "inset": 0.03,
+     "draw": "a glass-walled designer dining room seen side-on at midday: pale terrazzo floor, a cane sideboard, a tall indoor tree, hanging glass lamps, a wide EMPTY cream wall in the middle, flat floor across the bottom quarter"
+    },
+    {
+     "name": "clinic",
+     "inset": 0.03,
+     "draw": "a cheerful, very modern dentist's room seen straight on: cream and pale-blue walls, a rounded orange reclining chair on the far left, a tall window with trees and sunshine, potted plants, an EMPTY wall in the middle, a slim white counter across the bottom quarter, its top clear, no tools"
+    },
+    {
+     "name": "lane",
+     "inset": 0.03,
+     "draw": "a clean tree-lined residential lane on a bright day seen side-on: modern white houses, orange and yellow flowering trees, a wide gentle bend, smooth pale road across the bottom quarter, no vehicles"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hollow",
+     "inset": 0.03,
+     "draw": "the inside of a giant polished silver spoon bowl imagined as a wide shining valley: smooth silver walls curving up on both sides and leaning inwards like a huge open seashell, soft cream and sky-blue reflections, bright daylight pouring in, a smooth flat silver floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "dome",
+     "inset": 0.03,
+     "draw": "the rounded back of a giant polished silver spoon imagined as a gleaming silver hill under a huge blue sky with white clouds, the hill rising in the middle and falling away on both sides, orange flowers far away around its foot, a flat pale terrace across the bottom quarter"
+    },
+    {
+     "name": "tilehall",
+     "inset": 0.03,
+     "draw": "a bright airy hall seen straight on whose whole far wall is made of hundreds of small square plain mirror tiles in perfectly straight rows, every tile showing only pale sky-blue light, cream arches at the sides, smooth pale floor across the bottom quarter"
+    },
+    {
+     "name": "smileland",
+     "inset": 0.03,
+     "draw": "a cheerful fantasy landscape made of giant clean rounded pearly-white teeth standing side by side like smooth white cliffs, on soft peach-coloured hills, blue sky with little clouds behind, a flat smooth pearly ledge across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}
