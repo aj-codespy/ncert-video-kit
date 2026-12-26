@@ -1,0 +1,99 @@
+{
+ "palette": "deep teal, dark navy, golden yellow, coral, warm cream and sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "about": "The same Indian girl of about twelve in all six drawings: neat black bob with a mint-green clip, white shirt, mint-green pinafore dress, white socks, black shoes. polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish clothes. Identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "give",
+     "draw": "standing turned three-quarters to the right, holding out one banknote-sized plain green paper to the right with one hand, proud"
+    },
+    {
+     "name": "peer",
+     "draw": "bending forward to the right, hands around her eyes, peering into something dark"
+    },
+    {
+     "name": "amazed",
+     "draw": "facing the viewer, hands on her cheeks, amazed"
+    },
+    {
+     "name": "relax",
+     "draw": "lying back comfortably in the air as if in a hammock, hands behind her head, facing right, one leg crossed"
+    },
+    {
+     "name": "run",
+     "draw": "running to the left in panic, looking back over her shoulder to the right"
+    },
+    {
+     "name": "cheer",
+     "draw": "jumping for joy, both arms high"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bank",
+     "inset": 0.03,
+     "draw": "a grand friendly old bank hall seen straight on: marble pillars, brass counters, big round clock with no numbers, tall windows with sun shafts, clear marble floor across the bottom quarter"
+    },
+    {
+     "name": "vault",
+     "inset": 0.03,
+     "draw": "the inside of a huge bank vault at night seen straight on: giant round steel door on the left, walls of small metal lockers, blue shadows, clear floor across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "bakery",
+     "inset": 0.03,
+     "draw": "a charming corner bakery seen straight on in the morning: brick walls, shelves of bread, striped awning, a big empty space in the middle where an oven will stand, clear floor across the bottom quarter"
+    },
+    {
+     "name": "town",
+     "inset": 0.03,
+     "draw": "a lively colourful Indian small-town street seen side-on like a side-scrolling film: shops with blank signs, trees, workshop, school, farm at the end, flat road across the bottom quarter",
+     "blur": 9
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "snow",
+     "inset": 0.03,
+     "draw": "a tall snowy mountain slope seen side-on in bright daylight, falling diagonally from the top left to the bottom right, pine trees far away, blue sky"
+    },
+    {
+     "name": "avalanche",
+     "inset": 0.03,
+     "draw": "a dark stormy snowy slope seen side-on, falling from the top left to the bottom right, ominous violet sky"
+    },
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "draw": "a magical garden seen side-on where small plants grow in neat rows, golden light, hills, a flat lawn across the bottom third, no money"
+    },
+    {
+     "name": "dusk",
+     "inset": 0.03,
+     "draw": "a cosy house front with a garden gate at golden sunset seen straight on, warm windows, flat path across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}
