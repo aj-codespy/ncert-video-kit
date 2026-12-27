@@ -1,5 +1,118 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "sunny yellow and coral red as the two hero colours, with clear sky blue, aqua, cream, white stone and pale oak, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two people, four drawings each. THE CHIEF (top row, four drawings): a tall, elegant Indian woman of about forty-five, sleek black hair in a neat low bun, a crisp cream silk shirt with the sleeves buttoned at the wrist, a sharply tailored sleeveless navy waistcoat with one row of small gold buttons, navy wide-leg trousers, a small coral silk scarf tied at the neck, small gold stud earrings, navy leather low-heeled shoes. THE OFFICER (bottom row, four drawings): a slim, good-looking Indian man of about twenty-five, clean-shaven, thick black hair neatly combed to one side, a pale sky-blue fitted shirt with the sleeves rolled to the elbow, a plain narrow navy tie, navy slim trousers with a tan leather belt, plain white trainers. No badges, no helmets, no letters. Polished, well-groomed and stylish; warm natural skin, big round heads, clean lines. Each of them is identical in face, size, hair and clothes in every drawing. All hands are empty: no cup, pencil, paper, candle, clothes or furniture is drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "sip",
+     "draw": "the chief, turned three-quarters to the right, very upright, one hand raised in front of her chest with thumb and fingers curled as if around the handle of a teacup, the other hand flat below it as if carrying a saucer, chin slightly lifted, unimpressed"
+    },
+    {
+     "name": "stare",
+     "draw": "the chief, turned three-quarters to the right, arms folded, leaning forward from the waist, head tipped to one side, studying somebody a little shorter than herself"
+    },
+    {
+     "name": "place",
+     "draw": "the chief, seen from the side facing right, bending slightly forward, one arm stretched out in front of her and a little down, thumb and two fingers pinched together as if very gently putting a small lid on something, the other hand behind her back"
+    },
+    {
+     "name": "present",
+     "draw": "the chief, facing the viewer, standing tall, both forearms held out in front of her at waist height, palms up, as if handing over something folded and precious, warm and formal"
+    },
+    {
+     "name": "write",
+     "draw": "the officer, turned three-quarters to the left, one forearm held flat in front of his chest as if carrying a writing board, the other hand above it with fingers pinched as if holding a pencil, head bent over it, very diligent"
+    },
+    {
+     "name": "startle",
+     "draw": "the officer, turned three-quarters to the left, jumping backwards off one foot, both arms thrown up in front of him with open hands, shoulders up to his ears"
+    },
+    {
+     "name": "run",
+     "draw": "the officer, seen from the side running to the right with a very long step, elbows bent, body leaning forward"
+    },
+    {
+     "name": "cheer",
+     "draw": "the officer, facing the viewer, one fist high in the air, the other arm bent with a closed fist, up on his toes, delighted"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "station",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the front of an elegant modern fire station on a sunny morning seen straight on: white stone and tall glass, two very wide open coral-red folding doors on the left with the plain shining red front of one fire engine just visible inside, one smaller glass entrance door on the right, young trees with golden flowers, blue sky, a wide clean pale stone forecourt across the bottom quarter, empty middle"
+    },
+    {
+     "name": "office",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a sunny designer interview office seen straight on: tall windows with trees outside on the far left, pale oak shelves with two brass bells on the far right, a wide EMPTY cream wall in the middle, one long pale oak desk running across the bottom quarter from edge to edge, its top completely empty"
+    },
+    {
+     "name": "canteen",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a bright open café kitchen seen straight on: white and sky-blue tiles, a deep white sink with a tall curved brass tap on the far left, a big window onto a garden on the right, hanging glass lamps, two coral stools, an empty uncluttered middle, a wide white marble counter across the bottom quarter, its top completely empty"
+    },
+    {
+     "name": "yard",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a wide sunny training yard behind a modern white building seen straight on: on the right a small round windowless white concrete test house with one heavy closed grey steel door facing the viewer, on the far left a slim white training tower, a low hedge of yellow flowers and a big blue sky with small clouds behind, smooth pale paving across the bottom third, wide empty middle, no fire"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "coatworld",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the inside of one giant long sunny-yellow raincoat imagined as a tall bright tent: soft folds of glowing yellow cloth rising on the left and right like curtains, daylight shining through the cloth, a row of huge round cream buttons standing one above another like windows far behind in the centre, a smooth folded yellow cloth floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "ballroom",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a vast airy ballroom of pale glass and white stone seen straight on: a high arched glass ceiling full of blue sky, soft peach and lilac light, slim white columns on the far left and far right, a very wide smooth pearly empty dance floor across the bottom third, wide empty middle, no furniture"
+    },
+    {
+     "name": "waterworld",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the inside of a drop of very clear water imagined as a calm shining world: luminous aqua and pale turquoise light, broad soft sunbeams from above, big smooth glassy rounded waves like hills on the far left and right, a gently rippled glassy aqua floor across the bottom quarter, wide empty middle, no fish, no plants, no bubbles"
+    },
+    {
+     "name": "emberland",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the top of a thick log imagined as a wide sunny landscape: warm honey-brown wood with deep wavy grain like smooth hills and valleys rising at the left and right, a few glowing soft-orange cracks in the wood, a pale golden bright hazy sky, a flat broad wooden plateau across the bottom quarter, wide empty middle, no flames"
+    }
+   ]
+  }
+ ]
 }

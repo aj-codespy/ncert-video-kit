@@ -1,19 +1,52 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Why Does Water Put Out Fire, When Its Parts Feed It?",
  "chapter": "8-hecu1-08",
- "topic": "",
+ "topic": "What Are the Types of Pure Substances?",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-male",
  "speed": 1.05,
+ "budget": 2,
+ "ending": 6.5,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "An element cannot be broken down into a simpler substance: hydrogen burns, oxygen helps things burn",
+  "In a mixture, each part keeps its own properties",
+  "In a compound, elements join in a fixed ratio and get new properties",
+  "So water cools a fire and keeps air away, and its oxygen is not free to help"
+ ],
+ "mustSay": [
+  "element",
+  "mixture",
+  "compound",
+  "fixed ratio",
+  "new properties",
+  "molecule of water",
+  "hydrogen",
+  "oxygen"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.6,
+  "0": 0.8,
+  "2": 1.0,
+  "6": 0.9,
+  "10": 1.0,
+  "13": 0.8,
+  "17": 0.9,
+  "19": 0.8
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore, no vocals, for two hopeful gases at a job interview in a smart fire station, 112 BPM, D major. Dry, polite comedy: pizzicato strings, bassoon, clarinet, light brushed drums, a small brass band that never quite gets to play, a soft ticking clock. 0-31s eager and a little too confident; 31-65s two short interviews, each ending in an awkward stop; 65-108s tiptoe and disguise, bassoon in a coat; 108-118s the clock, thinner and thinner, then one beat of silence; 118-164s slow and wide, a gentle waltz of glockenspiel, harp and warm strings as partners change; 164-200s a calm showdown, sure of itself; 200-209s easy; 209-223s plain, serious, very quiet; 223-242s the small brass band plays at last, warm and proud, and ends on one clean chord and a single water drop.",
+  "dips": [
+   {
+    "from": "10:Bang",
+    "to": "10:end",
+    "level": 0.2
+   },
+   {
+    "from": "19:Never",
+    "to": "19:end",
+    "level": 0.4
+   }
+  ]
  }
 }
