@@ -51,6 +51,8 @@
   {"on": "6:other", "play": "whoosh", "with": [0.5, 300, 2500], "gain": 0.35, "pan": 0.3},
   {"on": "6:reversed", "play": "snip", "gain": 0.6},
   {"on": "6:back", "play": "whoosh", "with": [0.5, 300, 2500], "gain": 0.35, "pan": -0.3},
+  {"on": "6:Above", "play": "whoosh", "with": [0.5, 300, 2500], "gain": 0.3, "pan": -0.4},
+  {"on": "6:below", "play": "whoosh", "with": [0.5, 300, 2500], "gain": 0.3, "pan": 0.4},
   {"on": "6:Never", "play": "boom", "with": [0.3, 100], "gain": 0.55},
 
   {"on": "7:straight", "play": "whoosh", "with": [0.4, 2000, 400], "gain": 0.3, "pan": -0.4},
@@ -107,6 +109,8 @@
 
   {"on": "14:north", "play": "bell", "with": [880, 1.2], "gain": 0.35},
   {"on": "14:loyal", "play": "ding", "with": [1318], "gain": 0.25},
+  {"on": "14:never", "play": "tick", "gain": 0.3, "times": 3, "every": 0.14},
+  {"on": "14:followed", "play": "whoosh", "with": [0.8, 300, 1200], "gain": 0.2},
   {"on": "14:hiding", "play": "fizz", "with": [1.0], "gain": 0.25},
   {"on": "14:recognised", "play": "rise", "with": [1.0], "gain": 0.25},
   {"on": "14:family", "play": "bell", "with": [659, 2.0], "gain": 0.4},
