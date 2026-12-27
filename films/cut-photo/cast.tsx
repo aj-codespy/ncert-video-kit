@@ -64,9 +64,9 @@ export const Actor: React.FC<{
     const q = cl(specs - 1),
       gx = mix(s[0], f[0], eio(q)),
       gy = mix(s[1], f[1] - 2, eio(q)),
-      ga = mix(s[2], PEOPLE[id].tilt || 0, q),
+      ga = mix(s[2], (PEOPLE[id] as Person).tilt || 0, q),
       gw = mix(s[3], f[2] * 3.6, q);
-    const [sx, sy] = at(id, 0, 0, gh, gx, gy, flip);
+    const [sx, sy] = at(id, x, y, gh, gx, gy, flip);
     glasses = <Specs x={sx} y={sy} w={gw * k} a={(flip ? -ga : ga) + (q > 0 && q < 1 ? sn(t, 0.5) * 3 : 0)} up={1 - q} />;
   }
   return (

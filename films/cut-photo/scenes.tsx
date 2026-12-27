@@ -916,7 +916,7 @@ const S6: React.FC<T> = ({t}) => {
               {IP}
             </Card>
             {t > pin - 0.1 && (
-              <g transform={`translate(560 ${170 + sn(t, 2.2) * 6}) rotate(-5) scale(${popIn(t, pin - 0.1)})`}>
+              <g transform={`translate(520 ${105 + sn(t, 2.2) * 6}) rotate(-5) scale(${popIn(t, pin - 0.1)})`}>
                 <rect x={-190} y={-90} width={380} height={180} rx={10} fill="url(#gPaper)" stroke={INK} strokeWidth={6} />
                 <path d="M-190 -90L0 20L190 -90" stroke="#d9b98a" strokeWidth={6} fill="none" />
                 <rect x={110} y={-76} width={60} height={70} fill={CORAL} stroke={INK} strokeWidth={4} />
@@ -1432,9 +1432,9 @@ const S10: React.FC<T> = ({t}) => {
         </City>
       )}
       {shot === 2 && (
-        <Pop t={t} a={lost} x={720} y={300} s={90} c="#ffffff">
-          none
-        </Pop>
+        <Card t={t} a={lost} x={1250} y={300} s={56} c="#ffffff" r={3}>
+          nobody comes back for it
+        </Card>
       )}
     </g>
   );
@@ -1449,9 +1449,9 @@ const S11: React.FC<T> = ({t}) => {
     notW = wd(11, 'Not'),
     baby = wd(11, 'baby'),
     proto = wd(11, 'protocol');
-  const vl = fly(t, [[L(11) - 0.4, 700, 520, 1.2], [LE(11) + 0.6, 740, 500, 1.28]]);
+  const vl = fly(t, [[L(11) - 0.4, 720, 520, 1.2], [LE(11) + 0.6, 740, 500, 1.26]]);
   const vr = fly(t, [[L(11) - 0.4, 1280, 520, 1.15], [LE(11) + 0.6, 1240, 500, 1.22]]);
-  const DX = 560,
+  const DX = 420,
     DY = 1040,
     DH = 860;
   const [dpx, dpy] = at('dadi_wait', DX, DY, DH, 690, 336);
@@ -1470,7 +1470,7 @@ const S11: React.FC<T> = ({t}) => {
   const cpP = pr(t, sends, one + 0.1, eio);
   const cx = mix(bx, ax, cpP),
     cy = mix(by, ay, cpP) - Math.sin(cpP * Math.PI) * 300;
-  const lorryX = mix(2500, 2150, pr(t, notW, notW + 0.6, eo)) + pr(t, baby + 0.5, baby + 1.4, ei) * 600;
+  const lorryX = mix(2600, 1950, pr(t, notW, notW + 0.6, eo)) + pr(t, baby + 0.5, baby + 1.4, ei) * 800;
   return (
     <g>
       <Paint />
@@ -1485,7 +1485,7 @@ const S11: React.FC<T> = ({t}) => {
       <g clipPath="url(#half11L)">
         <Terrace t={t} v={vl}>
           <Layer v={vl}>
-            <TeaTable t={t} x={230} y={800} s={0.85} />
+            <TeaTable t={t} x={180} y={800} s={0.85} />
             <g transform="translate(250 790)">
               <path d="M-36 36L0 -8L36 36Z" fill="url(#gBrass)" stroke={INK} strokeWidth={4} />
             </g>
@@ -1525,7 +1525,7 @@ const S11: React.FC<T> = ({t}) => {
           {t > notW - 0.2 && (
             <g>
               <Lorry t={t} x={lorryX} y={1000} s={0.9} go={1} flip mood="proud" />
-              <Cross t={t} a={notW + 0.6} b={baby + 1.4} x={1520} y={560} s={90} />
+              <Cross t={t} a={notW + 0.6} b={baby + 1.4} x={lorryX - 300} y={720} s={90} />
             </g>
           )}
         </Suite>
@@ -1568,7 +1568,7 @@ const S12: React.FC<T> = ({t}) => {
   const v = !close
     ? fly(t, [[L(12) - 0.4, 420, 470, 1.35], [arp, 700, 470, 1.2], [first - 0.1, 1000, 520, 1.1]])
     : fly(t, [[first - 0.1, 1300, 620, 1.3], [login, 1440, 640, 1.55], [LE(12) + 0.6, 1460, 640, 1.6]]);
-  const typed = t < login + 0.2 ? '' : t < login + 0.5 ? 'L' : t < crashed - 0.2 ? 'LO' : 'LOG';
+  const typed = t < login + 0.2 ? '' : t < login + 0.6 ? 'L' : 'LO';
   const crash = pr(t, crashed, crashed + 0.15);
   const shake = t > crashed && t < crashed + 0.6 ? Math.sin(t * 80) * 10 * (1 - (t - crashed) / 0.6) : 0;
   const stop = t > crashed ? pr(t, crashed, crashed + 1.2, eo) : 0;
@@ -1597,9 +1597,14 @@ const S12: React.FC<T> = ({t}) => {
           <W x={-300} y={-150} s={44} c="#3ed08a" anchor="start" w={700}>
             {'> SEND:'}
           </W>
-          <W x={-300} y={20} s={150} c="#7dffb0" anchor="start" o={0.18}>
+          <W x={-300} y={20} s={150} c="#7dffb0" anchor="start" o={0.18 * (1 - crash)}>
             LOGIN
           </W>
+          {t > crashed - 0.3 && t < crashed + 0.3 && (
+            <W x={-300 + 210 + Math.sin(t * 90) * 12} y={20 + Math.cos(t * 70) * 8} s={150} c="#ff6b5a" anchor="start" o={0.6}>
+              G
+            </W>
+          )}
           <W x={-300} y={20} s={150} c="#7dffb0" anchor="start">
             {typed}
           </W>
@@ -1725,7 +1730,7 @@ const S13: React.FC<T> = ({t}) => {
         </g>
       )}
       {map && (
-        <Card t={t} a={lostW} b={shim - 0.2} x={500} y={170} s={50} c="#ffffff">
+        <Card t={t} a={lostW} b={shim - 0.2} x={520} y={980} s={50} c="#ffffff">
           one lost, found again
         </Card>
       )}
@@ -1754,7 +1759,7 @@ const S14: React.FC<T> = ({t}) => {
     DTH = 880;
   const [tx, ty] = at('dadi_talk', DTX, DTY, DTH, 64, 262);
   const v1 = fly(t, [[rec - 0.15, 1000, 520, 1.15], [torn, 900, 460, 1.25], [thrown, 860, 430, 1.2], [mumbai, 760, 360, 1.1]]);
-  const v2 = fly(t, [[mumbai - 0.1, 960, 300, 1.2], [arrive, 960, 640, 1.08]]);
+  const v2 = fly(t, [[mumbai - 0.1, 960, 420, 1.15], [arrive - 0.2, 960, 780, 1.1]]);
   const v3 = fly(t, [[arrive - 0.2, 1040, 500, 1.15], [nose, 1020, 480, 1.2], [LE(14) + 7, 980, 520, 1.12]]);
   const VX = 1240,
     VY = 1050,
@@ -1786,7 +1791,7 @@ const S14: React.FC<T> = ({t}) => {
             </Phone>
             {[0, 1, 2, 3, 4].map((i) => {
               const q = ((t - sees) * 0.6 + i * 0.2) % 1;
-              return t < sees ? null : <path key={i} transform={`translate(${400 + i * 70} ${420 - q * 260}) scale(${2.4 * Math.sin(q * Math.PI)})`} d="M0 6C-14 -6 -8 -16 0 -9C8 -16 14 -6 0 6Z" fill="#ff6b8a" stroke={INK} strokeWidth={1.4} />;
+              return t < sees ? null : <path key={i} transform={`translate(${i % 2 ? 780 + i * 30 : 260 + i * 20} ${470 - q * 300}) scale(${2.4 * Math.sin(q * Math.PI)})`} d="M0 6C-14 -6 -8 -16 0 -9C8 -16 14 -6 0 6Z" fill="#ff6b8a" stroke={INK} strokeWidth={1.4} />;
             })}
           </Layer>
           {t > first - 0.1 && (
@@ -1821,7 +1826,7 @@ const S14: React.FC<T> = ({t}) => {
               })}
             {t > torn - 0.2 && t < thrown && <Scissors x={mix(tx - 80, tx - 520, pr(t, torn - 0.2, torn + 0.6, lin))} y={ty - 120} s={0.7} a={180} open={Math.abs(Math.sin(t * 14))} />}
           </Layer>
-          <Card t={t} a={torn} b={mumbai} x={760} y={200} s={52} c={GOLD}>
+          <Card t={t} a={torn} b={mumbai} x={700} y={930} s={52} c={GOLD}>
             her voice, in packets
           </Card>
         </Terrace>
@@ -1843,8 +1848,8 @@ const S14: React.FC<T> = ({t}) => {
       {shot === 3 && (
         <Suite t={t} v={v3}>
           <Layer v={v3}>
-            <Actor t={t} id={t < nose - 0.3 ? 'vir_throw' : 'vir_send'} x={VX} y={VY} gh={VH} mood="happy2" lx={-0.7} ly={-0.3} />
-            {t > nose - 0.3 && (
+            <Actor t={t} id={t < nose + 1.2 ? 'vir_send' : 'vir_throw'} x={VX} y={VY} gh={VH} mood={t < nose + 1.2 ? 'happy2' : 'happy'} lx={-0.7} ly={-0.3} />
+            {t < nose + 1.2 && (
               <Phone id="p14c" x={vpx + 2} y={vpy + 4} w={120} a={-4} glow={0.4}>
                 <ChatScreen t={t} photo={1} name="Dadi">
                   <rect x={60} y={880} width={480} height={150} rx={60} fill="#fff" stroke="#e6d4e8" strokeWidth={4} />
@@ -1878,14 +1883,26 @@ const S14: React.FC<T> = ({t}) => {
                 </svg>
               </g>
               <g clipPath="url(#noseB)">
-                <svg x={10} y={-150} width={300} height={300} viewBox="210 20 220 220">
-                  <Pic id="dadi_talk" x={0} y={0} w={674} />
-                </svg>
+                <rect x={10} y={-150} width={300} height={300} fill="#cfeaf8" />
+                {(() => {
+                  const gh = 1500,
+                    k = gh / 1326;
+                  return (
+                    <g>
+                      <Actor t={t} id="dadi_talk" x={160 - (318 - 337) * k} y={10 + (1328 - 132) * k} gh={gh} mood="happy" specs={2} shadow={0} />
+                      <g transform={`translate(${154} ${10 + 34 * k}) scale(${0.55 * k}) translate(-300 -367)`}>
+                        <path d="M300 345q-22 34 -8 44q8 6 16 0q14 -10 -8 -44" fill="#c27650" stroke="#8a4a30" strokeWidth={4} strokeLinejoin="round" />
+                        <ellipse cx={294} cy={372} rx={5} ry={4} fill="#fff" opacity={0.6} />
+                      </g>
+                    </g>
+                  );
+                })()}
               </g>
               <circle cx={-160} cy={0} r={150} fill="none" stroke={INK} strokeWidth={6} />
               <circle cx={160} cy={0} r={150} fill="none" stroke={INK} strokeWidth={6} />
               <path d="M0 18C-30 -8 -16 -34 0 -18C16 -34 30 -8 0 18Z" fill="#ff6b8a" stroke={INK} strokeWidth={3} transform={`scale(${1.4 + 0.2 * Math.abs(sn(t, 0.8))})`} />
               <Sparks t={t} n={3} x={-200} y={-10} w={80} h={60} r={16} c="#fff3a0" />
+              <Sparks t={t + 0.7} n={3} x={110} y={20} w={80} h={60} r={16} c="#fff3a0" />
             </g>
           )}
           <Recap
