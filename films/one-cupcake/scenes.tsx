@@ -185,12 +185,18 @@ const Sheet: React.FC<{t: number}> = ({t}) => (
     <path d="M856 766Q838 880 852 1006M958 840Q962 930 946 1010M1030 856Q1056 930 1050 1002M790 838Q782 930 790 1012" stroke="#c9c6de" strokeWidth={6} fill="none" strokeLinecap="round" />
   </g>
 );
-const PANES = 'M508 338H802V682H508ZM822 338H1122V682H822Z';
+// the two panes, less the chairs, table and vase that stand inside, in front of the glass
+const PANES =
+  'M508 338H802V702H508ZM822 338H1122V702H822Z' +
+  'M737 703V685L751 663L769 652L777 657L775 672L762 703Z' +
+  'M846 703L835 681L830 659L837 651L848 652L862 664L872 683L878 703Z' +
+  'M901 703V694Q905 680 969 680V665L973 663L960 639L967 626L978 641L986 624L997 630L988 650L1000 643L988 663L992 668V680Q1055 680 1059 694V703Z' +
+  'M1085 703L1090 681L1103 659L1118 651L1129 656L1133 667L1127 689L1123 703Z';
 /** the street outside the window */
 const Outside: React.FC<{id: string; children: any}> = ({id, children}) => (
   <g>
     <clipPath id={id}>
-      <path d={PANES} />
+      <path d={PANES} clipRule="evenodd" />
     </clipPath>
     <g clipPath={`url(#${id})`}>
       {children}
@@ -274,7 +280,7 @@ const S1: React.FC<T> = ({t}) => {
         <Slide t={t} a={win} dir={-1}>
           <Place id="shop" v={vw} d={1}>
             <Outside id="o1">
-              <Small t={t} x={hatX} y={824 - Math.abs(Math.sin(hatX / 34)) * 9} s={1.02} lx={-0.9} ly={0.1} mood={t > wd(1, 'window') ? 'happy2' : 'calm'} />
+              <Small t={t} x={hatX} y={798 - Math.abs(Math.sin(hatX / 34)) * 9} s={1.02} lx={-0.9} ly={0.1} mood={t > wd(1, 'window') ? 'happy2' : 'calm'} />
             </Outside>
             <path d="M560 200L700 200L770 690H520Z" fill="#fff6c0" opacity={0.42 + 0.06 * sn(t, 1.6)} />
             <Stand x={640} y={636} s={0.62} />
@@ -291,7 +297,7 @@ const S1: React.FC<T> = ({t}) => {
         <Slide t={t} a={who}>
           <Place id="shop" v={vq} d={1}>
             <Outside id="o2">
-              <Small t={t} x={870} y={824} s={1.02} lx={cl((400 + walk - 870) / 200, -1, 1)} ly={-0.2} mood="happy2" />
+              <Small t={t} x={870} y={798} s={1.02} lx={cl((400 + walk - 870) / 200, -1, 1)} ly={-0.2} mood="happy2" />
             </Outside>
             <Stand x={640} y={636} s={0.62} />
             <Shade x={440 + walk} y={906} w={130} />
@@ -1412,7 +1418,7 @@ const S10: React.FC<T> = ({t}) => {
               {crew.map(([C, n, c], i) => (
                 <g key={n}>
                   <C t={t} x={[618, 836, 1052, 1290][i]} y={650 - hop(t, wd(10, 'know') + i * 0.1, 30, 0.4)} s={1.06 * popIn(t, but + 0.12 + i * 0.1)} f="joy" l={[-84, -70]} r={[84, -120 + sn(t, 0.45, i * 0.2) * 22]} />
-                  <Txt x={[618, 836, 1052, 1290][i]} y={708} s={i === 3 ? 23 : 34} c={c}>{n}</Txt>
+                  <Txt x={[618, 836, 1052, 1290][i]} y={708} s={i === 3 ? 20 : 34} c={c}>{n}</Txt>
                 </g>
               ))}
               {t > you && (

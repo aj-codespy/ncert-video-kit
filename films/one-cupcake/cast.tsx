@@ -954,11 +954,11 @@ export const Strip: React.FC<{t: number; a: number; b: number; x?: number; s?: n
           if (Math.abs(y) > 800) return null;
           const hot = Math.max(0, 1 - Math.abs(t - c.t - 0.35) / 0.75),
             known = t > c.t - 0.12,
-            fs = Math.min(c.name === 'technology' ? 34 : c.big ? 54 : 44, 268 / (c.name.length * 0.66));
+            fs = Math.min(c.name === 'technology' ? 34 : c.big ? 54 : 44, (c.name.length > 14 ? 205 : 268) / (c.name.length * 0.66));
           return (
             <g key={i} transform={`translate(0 ${y}) scale(${1 + 0.08 * hot})`}>
               {c.big && known && <rect x={-W / 2 + 44} y={-62} width={W - 88} height={104} fill={c.c} opacity={0.16 + 0.16 * hot} />}
-              <Txt x={0} y={-26} s={26} c="#a04a68">{c.role}</Txt>
+              <Txt x={0} y={-26} s={Math.min(26, 420 / c.role.length)} c="#a04a68">{c.role}</Txt>
               {known ? (
                 <Txt x={0} y={24} s={fs} c={c.c || NAVY}>{c.name}</Txt>
               ) : (
