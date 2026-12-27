@@ -1165,11 +1165,11 @@ const S10: React.FC<T> = ({t}) => {
   }
   // the worst door of all: hers
   const v = fly(t, [[ta - 0.2, LX(36) + 200, 760, 1.35], [worst, LX(36) + 120, 770, 1.6], [LE(10) + 0.6, LX(36) + 110, 770, 1.65]]);
-  const [gx, gy] = proj(v, LX(36), FLOOR - 160);
   return (
     <g>
       <Paint />
       <Hall t={t} v={v} open={(n) => (SQ.includes(n) ? 1 : 0)} glow={(n) => (n === 36 ? 0.6 : SQ.includes(n) ? 0.4 : 0)} inside={(n) => (n === 36 ? <CakeIn t={t} /> : null)}>
+        <Shine x={LX(36)} y={FLOOR - 160} n={10} r={850} o={0.5} a={t * 20} />
         <Who t={t} id="tara_panic" x={LX(36) + 300} y={FLOOR + 150 - 40 * (1 - pr(t, ta - 0.2, ta + 0.4, back))} h={TH * 1.6} mood="shock" seed={0.1} sq={t > worst ? 0.02 * sn(t, 0.2) : 0} />
         {/* the warning sign */}
         <g transform={`translate(${LX(36)} ${FLOOR - 400}) scale(${popIn(t, worst - 0.1)}) rotate(${sn(t, 0.9) * 6})`}>
@@ -1179,7 +1179,6 @@ const S10: React.FC<T> = ({t}) => {
           </text>
         </g>
       </Hall>
-      <Shine x={gx} y={gy} n={10} r={1300} o={0.5} a={t * 20} />
       <Motes t={t} n={22} c="#fff1c0" o={0.5} r={3} />
     </g>
   );
