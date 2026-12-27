@@ -1,6 +1,6 @@
 // "How Do You Trap Light Inside a Hair of Glass?"  One scene per line of script.txt.
 import React from 'react';
-import {Confetti, Glow, L, LE, Layer, Motes, Pic, Place, Poof, Pop, Rays, Recap, Shimmer, Spark, Sparks, Txt, back, cl, ei, eio, eo, fly, fontFamily, kf, knock, mix, pr, proj, rnd, sn, wd, type P, type Scene, type View} from '@kit';
+import {ASIA, INDIA, mapXY, Confetti, Glow, L, LE, Layer, Motes, Pic, Place, Poof, Pop, Rays, Recap, Shimmer, Spark, Sparks, Txt, back, cl, ei, eio, eo, fly, fontFamily, kf, knock, mix, pr, proj, rnd, sn, wd, type P, type Scene, type View} from '@kit';
 import {
   AngleArc, Splash, Bubbles, Cable, Card, Cone, Gem, INK, Kid, Lumi, Mango, Mirror, N_DIAMOND, N_GLASS, N_WATER, Normal, Paint, Phone, Photo, Ray, Repeater, RingGem, Small, Soda, Split, SY, Thread, Tick, Torch,
   inside, mixc, along, at, atR, bendLine, brilliant, crit, cut, inOut, lin, outAngle, plen, popIn, tip, trace, tube,
@@ -1122,12 +1122,587 @@ const S10: React.FC<T> = ({t}) => {
   );
 };
 
-const Stub: React.FC<T> = ({t}) => {
-  const v = fly(t, [[0, 960, 540, 1.1]]);
+/* a cable cut open: a tough jacket, steel wires, and a few glass threads in the middle */
+const CableEnd: React.FC<{t: number; x: number; y: number; r: number; lit: number}> = ({t, x, y, r, lit}) => (
+  <g transform={`translate(${x} ${y})`} strokeLinejoin="round">
+    <circle r={r + 10} fill={INK} opacity={0.25} transform="translate(10 14)" />
+    <circle r={r} fill="url(#pNavy)" stroke={INK} strokeWidth={6} />
+    <circle r={r * 0.82} fill="#f3b25a" stroke={INK} strokeWidth={4} />
+    {[...Array(18)].map((_, i) => {
+      const g = (i / 18) * Math.PI * 2;
+      return <circle key={i} cx={Math.cos(g) * r * 0.68} cy={Math.sin(g) * r * 0.68} r={r * 0.11} fill="url(#pSteel)" stroke={INK} strokeWidth={3} />;
+    })}
+    <circle r={r * 0.52} fill="#eaf6fb" stroke={INK} strokeWidth={4} />
+    {[...Array(8)].map((_, i) => {
+      const g = (i / 8) * Math.PI * 2 + 0.3,
+        q = i === 0 ? 0 : 0.3;
+      return (
+        <g key={i}>
+          {lit > 0 && <Glow x={Math.cos(g) * r * q} y={Math.sin(g) * r * q} r={r * 0.22} c="#fff3b0" o={lit * (0.8 + 0.2 * sn(t, 0.6, i * 0.1))} />}
+          <circle cx={Math.cos(g) * r * q} cy={Math.sin(g) * r * q} r={r * 0.07} fill={lit > 0.5 ? '#fffbe0' : '#bfe8f2'} stroke="#4fb6d3" strokeWidth={2.5} />
+        </g>
+      );
+    })}
+    <path d={`M${-r * 0.7} ${-r * 0.5}A${r * 0.86} ${r * 0.86} 0 0 1 ${r * 0.1} ${-r * 0.86}`} stroke="#fff" strokeWidth={r * 0.06} fill="none" opacity={0.5} strokeLinecap="round" />
+  </g>
+);
+
+/* 11  Because each cable holds glass threads as thin as a hair ... The wall of the core is the pool surface again. */
+const S11: React.FC<T> = ({t}) => {
+  const a = L(11) - 0.32,
+    threads = wd(11, 'threads'),
+    hair = wd(11, 'hair'),
+    each = wd(11, 'has') - 0.1,
+    core = wd(11, 'core'),
+    clad = wd(11, 'cladding'),
+    lower = wd(11, 'lower'),
+    wall = wd(11, 'The') - 0.1,
+    pool = wd(11, 'pool');
+  if (t < each) {
+    const v = fly(t, [[a, 960, 520, 1.06], [wd(11, 'holds'), 880, 540, 1.5], [each, 870, 540, 1.6]]);
+    const pop = pr(t, wd(11, 'holds') - 0.2, wd(11, 'holds') + 0.4, back);
+    return (
+      <g>
+        <Paint />
+        <Place id="lab" v={v} d={1}>
+          <Glow x={870} y={532} r={120} c="#bff3ff" o={0.6 + 0.3 * sn(t, 0.8)} />
+        </Place>
+        <Motes t={t} n={24} c="#ffffff" o={0.5} r={3} />
+        {pop > 0 && (
+          <g transform={`translate(760 560) scale(${pop})`}>
+            <CableEnd t={t} x={0} y={0} r={300} lit={pr(t, threads - 0.2, threads + 0.4)} />
+          </g>
+        )}
+        {t > hair - 1 && (
+          <g opacity={pr(t, hair - 1, hair - 0.6)} transform={`translate(1450 560)`}>
+            <rect x={-260} y={-250} width={520} height={500} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={6} />
+            <path d="M-220 -90C-80 -130 60 -40 220 -100" stroke="#3a2418" strokeWidth={46} fill="none" strokeLinecap="round" />
+            <path d="M-220 -98C-80 -138 60 -48 220 -108" stroke="#7a5038" strokeWidth={10} fill="none" strokeLinecap="round" opacity={0.6} />
+            <path d="M-220 90H220" stroke="#4fb6d3" strokeWidth={52} strokeLinecap="round" />
+            <path d="M-220 90H220" stroke="#e6fbff" strokeWidth={40} strokeLinecap="round" />
+            <path d="M-220 90H220" stroke="#fffbe0" strokeWidth={14} strokeLinecap="round" opacity={0.9 + 0.1 * sn(t, 0.5)} />
+            <Txt x={0} y={-170} s={40} c={INK}>
+              a hair
+            </Txt>
+            <Txt x={0} y={190} s={40} c={INK}>
+              a glass thread
+            </Txt>
+          </g>
+        )}
+        <Small x={1880} y={1040}>not to scale</Small>
+      </g>
+    );
+  }
+  if (t < wall) {
+    // one thread, cut across: the core and its cladding
+    const z = kf(t, [[each, 0.6], [each + 0.6, 1]], back);
+    return (
+      <g>
+        <Paint />
+        <Place id="lab" v={fly(t, [[each, 870, 540, 1.6]])} d={1} />
+        <rect width={1920} height={1080} fill="#f4fbff" opacity={0.3} />
+        <Motes t={t} n={30} c="#bff3ff" o={0.6} r={4} />
+        <g transform={`translate(860 560) scale(${z}) rotate(${t * 4})`}>
+          <circle r={400} fill={INK} opacity={0.15} transform="translate(12 16)" />
+          <circle r={390} fill="url(#pClad)" stroke={INK} strokeWidth={8} />
+          <Glow x={0} y={0} r={330} c="#fff6c0" o={pr(t, core - 0.2, core + 0.3)} />
+          <circle r={160} fill="url(#pCore)" stroke="#4fb6d3" strokeWidth={6} />
+          <ellipse cx={-120} cy={-240} rx={90} ry={30} fill="#fff" opacity={0.5} transform="rotate(-35 -120 -240)" />
+        </g>
+        <Card t={t} a={core} x={860} y={560} s={64} c="#fffbe0">
+          core
+        </Card>
+        <Card t={t} a={clad} x={1500} y={330} s={60} c="#bdf0ff">
+          cladding
+        </Card>
+        {t > clad && <path d={`M${1500} 380L${1160} 470`} stroke={INK} strokeWidth={6} strokeLinecap="round" opacity={pr(t, clad, clad + 0.3)} />}
+        <Card t={t} a={lower - 0.1} x={1500} y={460} s={44}>
+          lower n
+        </Card>
+        <Card t={t} a={lower + 0.3} x={860} y={660} s={44}>
+          higher n
+        </Card>
+        <Small x={1880} y={1040}>not to scale</Small>
+      </g>
+    );
+  }
+  // the same thread from the side: its core wall is the pool's surface all over again
+  const YW = 470; // the top wall of the core
+  const c: P[] = [[-200, 600], [2200, 600]];
+  const slide = pr(t, pool - 0.6, pool + 0.3, eo);
+  const th = 62,
+    hx = 900,
+    rayIn: P[] = [[hx + (600 - YW) * Math.tan(th * DEG) * 1.8, YW + (600 - YW) * 1.8], [hx, YW], [hx - (600 - YW) * Math.tan(th * DEG) * 1.8, YW + (600 - YW) * 1.8]];
+  const iv: View = {cx: 960, cy: 540, z: 1};
   return (
     <g>
       <Paint />
-      <Split t={t} v={v} />
+      <Place id="lab" v={fly(t, [[wall, 900, 540, 1.3], [LE(11) + 0.6, 960, 540, 1.2]])} d={0.6} />
+      <rect width={1920} height={1080} fill="#f4fbff" opacity={0.25} />
+      <Thread t={t} c={c} w={260} clad={2.3} />
+      <Ray t={t} pts={rayIn} len={pr(t, wall, wall + 1.2, lin) * 1200} w={8} />
+      <Lumi t={t} x={hx + 30} y={YW + 40} r={26} mood={t > pool ? 'shock' : 'happy2'} tail={0} ly={-1} o={pr(t, wall + 0.6, wall + 0.9)} />
+      {slide > 0 && (
+        <g transform={`translate(${mix(2300, 1460, slide)} ${YW})`}>
+          <clipPath id="s11i">
+            <rect x={-340} y={-230} width={680} height={460} rx={24} />
+          </clipPath>
+          <rect x={-352} y={-242} width={704} height={484} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={6} />
+          <g clipPath="url(#s11i)">
+            <g transform={`scale(0.62) translate(-1100 ${-SY})`}>
+              <Split t={t} v={iv}>
+                <Ray t={t} pts={[[1460, 900], [1100, SY], [740, 900]]} w={10} />
+              </Split>
+            </g>
+          </g>
+        </g>
+      )}
+      <Card t={t} a={pool + 0.2} x={1460} y={YW - 300} s={48} c="#bdf0ff">
+        air = cladding
+      </Card>
+      <Card t={t} a={pool + 0.4} x={1460} y={YW + 300} s={48} c="#fffbe0">
+        water = core
+      </Card>
+    </g>
+  );
+};
+
+/* 12  Light goes in almost along the thread ... It zigzags round it. */
+const S12: React.FC<T> = ({t}) => {
+  const a = L(12) - 0.32,
+    glance = wd(12, 'glancing'),
+    beyond = wd(12, 'beyond'),
+    b1 = wd(12, 'Bounce'),
+    b2 = wd(12, 'Bounce', 2),
+    and = wd(12, 'And') - 0.1,
+    corner = wd(12, 'corner'),
+    zig = wd(12, 'zigzags');
+  if (t < and) {
+    const W = 190,
+      c: P[] = [[-300, 560], [9000, 560]],
+      poly = tube(c, W),
+      tr = trace(poly, 1.5, [-280, 560], [Math.cos(15 * DEG), Math.sin(15 * DEG)], 40),
+      speed = 520,
+      d = Math.max(0, (t - a) * speed),
+      head = along(tr.pts, d);
+    const v0 = fly(t, [[a, 0, 560, 1.15], [and, 0, 560, 1.25]]),
+      v = {...v0, cx: v0.cx + head[0] + 220};
+    // the last bounce on the top wall behind Lumi: it gets the angle marker
+    const mark = tr.hits.filter((h) => h.p[1] < 560 && h.p[0] < head[0] - 60).slice(-1)[0];
+    return (
+      <g>
+        <Paint />
+        <Place id="lab" v={{...v, cx: 960 + Math.sin(t / 6) * 60}} d={0.2} />
+        <rect width={1920} height={1080} fill="#f4fbff" opacity={0.3} />
+        <Layer v={v}>
+          <Thread t={t} c={c} w={W} clad={1.9} />
+          <Ray t={t} pts={tr.pts} len={d} w={7} />
+          {tr.hits.map((h, k) => {
+            const ago = d - plen(tr.pts.slice(0, k + 2));
+            return ago > 0 && ago < 300 ? <Spark key={k} x={h.p[0]} y={h.p[1]} r={50 * Math.sin((ago / 300) * Math.PI)} c="#ffffff" /> : null;
+          })}
+          <Lumi t={t} x={head[0]} y={head[1]} r={30} a={head[2]} mood={t > b1 ? 'laugh' : 'happy2'} />
+          {t > glance && t < and && mark && (
+            <g opacity={pr(t, glance, glance + 0.4)}>
+              <Normal x={mark.p[0]} y={mark.p[1]} p={1} up={0} down={170} />
+              <AngleArc x={mark.p[0]} y={mark.p[1]} r={130} a0={90} a1={90 + mark.inc} c="#ffb23a" />
+            </g>
+          )}
+        </Layer>
+        <Card t={t} a={glance} b={b1} x={960} y={250} s={54}>
+          glancing angle
+        </Card>
+        <Card t={t} a={beyond} b={and} x={960} y={880} s={54} c="#ffd23a">
+          beyond critical
+        </Card>
+        <Pop t={t} a={b1} b={b2} x={1300} y={300} s={90} c="#ffffff">
+          BOUNCE!
+        </Pop>
+        <Pop t={t} a={b2} b={and} x={1450} y={330} s={90} c="#ffd23a">
+          BOUNCE!
+        </Pop>
+        <Small x={1880} y={1040}>not to scale</Small>
+      </g>
+    );
+  }
+  // round a gentle bend
+  const W = 110,
+    c = bendLine(-200, 420, 760, 560, 55, 1200),
+    poly = tube(c, W),
+    tr = trace(poly, 1.5, [-180, 420], [Math.cos(9 * DEG), Math.sin(9 * DEG)], 80),
+    d = Math.max(0, (t - and) * 560),
+    head = along(tr.pts, d);
+  const v = fly(t, [[and, 400, 450, 1.3], [corner, 800, 560, 1.08], [zig, 900, 600, 1.0], [LE(12) + 0.6, 920, 600, 1.0]]);
+  const ghost = bendLine(-200, 420, 760, 560, 55, 300);
+  return (
+    <g>
+      <Paint />
+      <Place id="lab" v={v} d={0.3} />
+      <rect width={1920} height={1080} fill="#f4fbff" opacity={0.3} />
+      <Layer v={v}>
+        <Thread t={t} c={c} w={W} clad={2.3} glow={1} />
+        {t > corner - 0.3 && t < zig + 0.2 && (
+          <g opacity={inOut(t, corner - 0.3, zig + 0.2)}>
+            <path d={ghost.slice(30, 110).map((p, i) => `${i ? 'L' : 'M'}${p[0]} ${p[1]}`).join('')} stroke="#ffffff" strokeWidth={10} strokeDasharray="20 16" fill="none" strokeLinecap="round" />
+            <path d={ghost.slice(30, 110).map((p, i) => `${i ? 'L' : 'M'}${p[0]} ${p[1]}`).join('')} stroke={INK} strokeWidth={3} strokeDasharray="20 16" fill="none" opacity={0.5} />
+          </g>
+        )}
+        <Ray t={t} pts={tr.pts} len={d} w={6} />
+        {tr.hits.map((h, k) => {
+          const ago = d - plen(tr.pts.slice(0, k + 2));
+          return ago > 0 && ago < 260 ? <Spark key={k} x={h.p[0]} y={h.p[1]} r={36 * Math.sin((ago / 260) * Math.PI)} c="#ffffff" /> : null;
+        })}
+        <Lumi t={t} x={head[0]} y={head[1]} r={24} a={head[2]} mood="laugh" />
+      </Layer>
+      <Card t={t} a={wd(12, 'gentle')} b={corner} x={960} y={200} s={54}>
+        a gentle bend
+      </Card>
+      {t > corner && t < zig + 0.2 && (
+        <g transform={`translate(${proj(v, ghost[80][0], ghost[80][1] - 150)[0]} ${proj(v, ghost[80][0], ghost[80][1] - 150)[1]})`}>
+          <circle r={52 * popIn(t, corner)} fill="#e5484d" stroke="#fff" strokeWidth={6} />
+          <path d="M-20 -20L20 20M20 -20L-20 20" stroke="#fff" strokeWidth={11} strokeLinecap="round" transform={`scale(${popIn(t, corner)})`} />
+        </g>
+      )}
+      <Pop t={t} a={zig} x={960} y={160} s={110} c="#ffd23a">
+        ZIGZAG!
+      </Pop>
+    </g>
+  );
+};
+
+/* the coast of southern Asia and East Africa, with cable routes drawn on it (routes simplified) */
+const MAPK = 0.78,
+  MX0 = 1000 - mapXY(75, 15)[0] * MAPK,
+  MY0 = 560 - mapXY(75, 15)[1] * MAPK;
+const mp = (lon: number, lat: number): P => {
+  const [x, y] = mapXY(lon, lat);
+  return [MX0 + x * MAPK, MY0 + y * MAPK];
+};
+const ROUTES: [number, number][][] = [
+  [[72.8, 19.0], [66, 16], [56, 13.5], [45, 12], [43, 13.5], [38, 21], [34, 28], [32.5, 31]],
+  [[80.3, 13.1], [84, 8], [92, 6], [98, 4.5], [103.8, 1.3]],
+  [[72.8, 19.0], [64, 22], [57, 24.5], [56.3, 26.5]],
+  [[103.8, 1.3], [108, 8], [114, 22.3]],
+];
+/* 13  Flash it on and off very fast ... boost it now and then. */
+const S13: React.FC<T> = ({t}) => {
+  const a = L(13) - 0.32,
+    voices = wd(13, 'voices'),
+    between = wd(13, 'between') - 0.1,
+    real = wd(13, 'Real'),
+    so = wd(13, 'so') - 0.1,
+    boost = wd(13, 'boost');
+  if (t < between) {
+    const v = fly(t, [[a, 1200, 620, 1.3], [voices, 900, 640, 1.18], [between, 760, 660, 1.2]]);
+    const run: P[] = smooth([[1330, 860], [1100, 940], [800, 960], [500, 900], [250, 790], [120, 700]], 8);
+    const L1 = plen(run);
+    return (
+      <g>
+        <Paint />
+        <Place id="ship" v={v} d={1}>
+          <Cable pts={run} w={26} />
+          {[...Array(14)].map((_, i) => {
+            const on = '10110010111011'[i] === '1',
+              q = ((t * 520 + i * 70) % L1) / L1,
+              p = along(run, q * L1);
+            return on ? (
+              <g key={i}>
+                <Glow x={p[0]} y={p[1]} r={46} c="#fff3b0" o={0.9} />
+                <circle cx={p[0]} cy={p[1]} r={11} fill="#ffffff" />
+              </g>
+            ) : null;
+          })}
+          {[0, 1, 2, 3].map((i) => {
+            const q = pr(t, voices + i * 0.25, voices + i * 0.25 + 1.6, lin),
+              p = along(run, (0.25 + i * 0.17) * L1);
+            if (q <= 0 || q >= 1) return null;
+            return (
+              <g key={i} transform={`translate(${p[0]} ${p[1] - 40 - q * 260}) scale(${Math.sin(q * Math.PI) * 1.2})`} opacity={Math.sin(q * Math.PI)}>
+                {i % 2 === 0 ? (
+                  <g>
+                    <circle r={44} fill="#ffd23a" stroke={INK} strokeWidth={5} />
+                    <Lumi t={t} x={0} y={0} r={0.01} o={0} />
+                    <path d="M-16 -8v6M16 -8v6M-20 12Q0 30 20 12" stroke={INK} strokeWidth={6} fill="none" strokeLinecap="round" />
+                  </g>
+                ) : (
+                  <g>
+                    <path d="M-50 -34H50Q60 -34 60 -24V16Q60 26 50 26H-10L-30 46L-26 26H-50Q-60 26 -60 16V-24Q-60 -34 -50 -34Z" fill="#fffaf0" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+                    {[-24, 0, 24].map((x) => (
+                      <circle key={x} cx={x} cy={-4} r={7} fill={INK} />
+                    ))}
+                  </g>
+                )}
+              </g>
+            );
+          })}
+        </Place>
+        <Card t={t} a={wd(13, 'on')} b={between} x={760} y={240} s={56}>
+          on, off, on, on...
+        </Card>
+      </g>
+    );
+  }
+  if (t < so) {
+    // the map: cables between continents, and the light growing fainter along the way
+    const v = fly(t, [[between, 1300, 560, 1.2]]);
+    const grow = pr(t, between, between + 1.4, eo),
+      fade = pr(t, real - 0.1, so - 0.2);
+    return (
+      <g>
+        <Paint />
+        <Place id="ship" v={v} d={0.4} />
+        <rect width={1920} height={1080} fill="#dff4fb" opacity={0.78} />
+        <g transform={`translate(${MX0} ${MY0}) scale(${MAPK})`}>
+          <rect x={-470} y={-370} width={1860} height={1420} fill="#9fdcf2" stroke={INK} strokeWidth={4 / MAPK} />
+          <path d={ASIA} fill="#fff4dc" stroke={INK} strokeWidth={3 / MAPK} strokeLinejoin="round" />
+          <path d={INDIA} fill="#ffe3b0" stroke={INK} strokeWidth={2 / MAPK} strokeLinejoin="round" />
+        </g>
+        {ROUTES.map((r, i) => {
+          const pts = r.map(([lo, la]) => mp(lo, la)),
+            Lr = plen(pts),
+            k = cl(grow * 1.6 - i * 0.25);
+          return (
+            <g key={i}>
+              <path d={pts.map((p, j) => `${j ? 'L' : 'M'}${p[0]} ${p[1]}`).join('')} stroke={INK} strokeWidth={12} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={0.3} />
+              <Ray t={t} pts={pts} len={k * Lr} w={5} c="#ffd23a" dots={false} />
+              {[0, 1, 2].map((j) => {
+                const q = ((t * 0.45 + j / 3 + i * 0.2) % 1) * k,
+                  p = along(pts, q * Lr),
+                  dim = 1 - fade * q * 0.85;
+                return <Glow key={j} x={p[0]} y={p[1]} r={34} c="#fff3b0" o={dim} />;
+              })}
+            </g>
+          );
+        })}
+        <circle cx={mp(73.8, 15.5)[0]} cy={mp(73.8, 15.5)[1]} r={12} fill="#ff6f5c" stroke={INK} strokeWidth={4} />
+        <Card t={t} a={between + 0.3} x={mp(73.8, 15.5)[0] + 120} y={mp(73.8, 15.5)[1] + 10} s={40} c="#ffd23a">
+          Goa
+        </Card>
+        <Card t={t} a={between + 0.8} x={mp(32.5, 31)[0] + 40} y={mp(32.5, 31)[1] - 60} s={40}>
+          to London
+        </Card>
+        <Card t={t} a={real} b={so} x={1420} y={210} s={52} c="#ff7a5c" fg="#ffffff">
+          fainter and fainter
+        </Card>
+        <Small x={1880} y={1040}>routes simplified</Small>
+      </g>
+    );
+  }
+  // on the sea floor: a booster box gives the fading flashes a fresh glow
+  const v = fly(t, [[so, 1000, 820, 1.35], [boost, 1060, 840, 1.45], [LE(13) + 0.6, 1080, 840, 1.45]]);
+  const RX = 1000,
+    LC = plen(CABLE),
+    uR = (() => {
+      let best = 0,
+        bd = 1e9;
+      for (let u = 0; u < LC; u += 10) {
+        const p = along(CABLE, u);
+        if (Math.abs(p[0] - RX) < bd) {
+          bd = Math.abs(p[0] - RX);
+          best = u;
+        }
+      }
+      return best;
+    })(),
+    R = along(CABLE, uR);
+  return (
+    <g>
+      <Paint />
+      <Place id="seabed" v={v} d={1}>
+        <School t={t} y={420} n={5} seed={7} />
+        <Cable pts={CABLE} w={34} />
+        {[...Array(12)].map((_, i) => {
+          const u = (t * 300 + i * 140) % LC,
+            p = along(CABLE, u),
+            strong = u < uR ? 1 - (u / uR) * 0.85 : t > boost - 0.4 ? 1 - ((u - uR) / LC) * 0.6 : 0.12;
+          return (
+            <g key={i}>
+              <Glow x={p[0]} y={p[1]} r={50} c="#fff3b0" o={strong} />
+              <circle cx={p[0]} cy={p[1]} r={10} fill="#ffffff" opacity={strong} />
+            </g>
+          );
+        })}
+        <Repeater t={t} x={R[0]} y={R[1]} s={0.9} a={R[2]} zap={t > boost - 0.4 ? 0.6 + 0.4 * Math.abs(sn(t, 0.5)) : 0} />
+        <Shimmer t={t} y0={0} y1={260} n={50} c="#ffffff" o={0.4} />
+      </Place>
+      <Motes t={t} n={30} c="#ffffff" o={0.4} r={3} vy={-18} />
+      <Card t={t} a={wd(13, 'boxes')} x={proj(v, R[0], R[1] - 170)[0]} y={proj(v, R[0], R[1] - 170)[1]} s={50} c="#ffd23a">
+        booster
+      </Card>
+      <Small x={1880} y={1040}>not to scale</Small>
+    </g>
+  );
+};
+
+/* 14  Meher dives once more ... All the way under the sea, the light refused to leave. */
+const S14: React.FC<T> = ({t}) => {
+  const a = L(14) - 0.32,
+    aims = wd(14, 'aims'),
+    edge = wd(14, 'edge'),
+    sits = wd(14, 'sits'),
+    wins = wd(14, 'wins') - 0.1,
+    week = wd(14, 'week') - 0.25,
+    perfect = wd(14, 'perfectly'),
+    all = wd(14, 'All') - 0.1,
+    end = LE(14);
+  // the aim that sends the light out at the very edge of the window, straight into Nani's glasses
+  let lo = 30,
+    hi = GRAZE;
+  for (let k = 0; k < 40; k++) {
+    const m = (lo + hi) / 2,
+      A = aim(m),
+      o = outAngle(m) ?? 90,
+      yAt = SY - (A.hit[0] - NANI_EYE[0]) / Math.tan(o * DEG);
+    if (yAt < NANI_EYE[1]) lo = m;
+    else hi = m;
+  }
+  const TH = (lo + hi) / 2,
+    AT = aim(TH);
+  if (t < wins) {
+    const dive = pr(t, a, aims - 0.2, eio);
+    const v = fly(t, [[a, 1300, 700, 1.3], [aims, 1250, 720, 1.25], [edge, 900, 600, 1.08], [sits, 600, 520, 1.2], [wins, 520, 500, 1.3]]);
+    const th = kf(t, [[aims - 0.1, 60], [edge, TH]]),
+      len = t < aims ? 0 : t < edge ? 0 : pr(t, edge, sits, eio) * 2200;
+    const hitN = t > sits - 0.05;
+    const [EX, EY] = AT.tp;
+    const half = CRIT * DEG;
+    return (
+      <g>
+        <Paint />
+        <Split t={t} v={v} mirror={0.5 * pr(t, aims, edge)} win={[EX - (EY - SY) * Math.tan(half), EX + (EY - SY) * Math.tan(half)]}>
+          <NaniLounge t={t} mood={hitN ? 'laugh' : 'calm'} lx={0.9} flash={hitN ? Math.exp(-(t - sits) * 1.5) : 0} />
+          {t > aims && (
+            <g opacity={pr(t, aims, aims + 0.4) * (1 - pr(t, sits, sits + 0.6) * 0.6)}>
+              <path d={`M${EX - (EY - SY) * Math.tan(half)} ${SY}L${EX} ${EY}L${EX + (EY - SY) * Math.tan(half)} ${SY}`} stroke="#ffffff" strokeWidth={5} strokeDasharray="16 12" fill="none" />
+              <circle cx={EX - (EY - SY) * Math.tan(half)} cy={SY} r={18 + 4 * sn(t, 0.5)} fill="none" stroke="#ffd23a" strokeWidth={6} />
+            </g>
+          )}
+          {t < aims ? (
+            <g>
+              <Kid t={t} id="meher_swim" x={mix(1900, MX + 40, dive)} y={mix(560, 990, dive)} gh={GH * 1.05} a={mix(40, 10, dive)} flip mood="happy2" seed={0.3} />
+              <Splash t={t} a={a + 0.1} x={1800} y={SY} s={0.8} />
+            </g>
+          ) : (
+            <g>
+              <Light t={t} th={th} len={len} id="c14" />
+              <MeherKneel t={t} th={th} mood={hitN ? 'laugh' : 'calm'} />
+            </g>
+          )}
+        </Split>
+        <Card t={t} a={edge} b={sits + 0.4} x={proj(inside(v), EX - (EY - SY) * Math.tan(half), SY - 120)[0]} y={proj(inside(v), EX - (EY - SY) * Math.tan(half), SY - 120)[1]} s={46} c="#ffd23a">
+          the edge
+        </Card>
+        <Pop t={t} a={sits + 0.1} x={proj(inside(v), NANI_EYE[0] + 430, NANI_EYE[1] + 40)[0]} y={proj(inside(v), NANI_EYE[0] + 430, NANI_EYE[1] + 40)[1]} s={80} c="#ffd23a" r={-6}>
+          I SEE IT!
+        </Pop>
+      </g>
+    );
+  }
+  if (t < week) {
+    // the mango, thrown and caught
+    const v = fly(t, [[wins, 700, 700, 1.15], [week, 760, 690, 1.12]]);
+    const q = pr(t, wins + 0.1, wins + 0.9, lin),
+      mx = mix(470, 1150, q),
+      my = mix(740, 650, q) - Math.sin(q * Math.PI) * 330;
+    return (
+      <g>
+        <Paint />
+        <Place id="pool" v={v} d={1}>
+          <Shimmer t={t} y0={840} y1={1100} x0={500} x1={2000} n={50} c="#ffffff" o={0.5} />
+          <SideTable t={t} x={470} y={905} mango={0} />
+          <DeckNani t={t} mood="laugh" />
+          <Kid t={t} id="meher_edge" x={1250} y={948} gh={PGH} mood={q >= 1 ? 'laugh' : 'happy2'} lx={-0.8} ly={-0.6} seed={0.6} />
+          <Mango t={t} x={q >= 1 ? at('meher_edge', 1250, 948, PGH, 800, 330)[0] : mx} y={q >= 1 ? at('meher_edge', 1250, 948, PGH, 800, 330)[1] - 30 : my} s={0.7} a={q * 540} />
+        </Place>
+        <Confetti t={t} a={wins + 0.9} x={1100} y={500} n={70} v={1300} life={2} />
+      </g>
+    );
+  }
+  if (t < all) {
+    // a week later, in London
+    const NX2 = 1000,
+      NY2 = 1050,
+      NH = 860;
+    const hand = at('nani_call', NX2, NY2, NH, 70, 330);
+    const v = fly(t, [[week, 960, 560, 1.08], [perfect, hand[0] + 160, hand[1] + 60, 1.45], [all, hand[0] + 120, hand[1] + 20, 1.55]]);
+    return (
+      <g>
+        <Paint />
+        <Place id="london" v={v} d={1}>
+          <ellipse cx={NX2 + 20} cy={NY2 + 6} rx={220} ry={22} fill="#6b5236" opacity={0.2} />
+          <Kid t={t} id="nani_call" x={NX2} y={NY2} gh={NH} mood={t > perfect ? 'laugh' : 'happy'} lx={-0.8} ly={0.3} seed={0.5} />
+          <Phone x={hand[0] + 10} y={hand[1] - 40} s={0.62} a={-8} id="s14ph">
+            <g transform="translate(-100 -190) scale(0.2)">
+              <Pic id="pool" x={-700} y={-200} w={2112} />
+            </g>
+            <g transform="translate(0 196)">
+              <Kid t={t} id="meher_edge" x={0} y={0} gh={330} mood="laugh" seed={0.6} ly={-0.2} />
+            </g>
+            <Mango t={t} x={-58} y={-30} s={0.36} a={-10} />
+          </Phone>
+        </Place>
+        <Card t={t} a={week + 0.2} b={perfect} x={700} y={180} s={58} c="#ffd23a" r={-3}>
+          a week later
+        </Card>
+        <Motes t={t} n={24} c="#fff0c0" o={0.6} r={3} />
+      </g>
+    );
+  }
+  // and down under the sea, along the glass, the light refuses to leave
+  const W = 170,
+    c: P[] = [[-300, 560], [9000, 560]],
+    poly = tube(c, W),
+    tr = trace(poly, 1.5, [-280, 560], [Math.cos(15 * DEG), Math.sin(15 * DEG)], 40),
+    d = Math.max(0, (t - all) * 480),
+    head = along(tr.pts, d);
+  const pull = pr(t, end - 0.4, end + 2.2, eio);
+  const v0 = fly(t, [[all, 0, 560, 1.4], [end - 0.4, 0, 560, 1.25]]),
+    vf = {...v0, cx: v0.cx + head[0] + 160};
+  const vs = fly(t, [[end, 700, 780, 1.4], [end + 2.6, 960, 600, 1.05], [end + 8, 1000, 600, 1.06]]);
+  return (
+    <g>
+      <Paint />
+      <Place id="seabed" v={vs} d={1}>
+        <School t={t} y={380} n={7} seed={11} />
+        <Cable pts={CABLE} w={34} />
+        {[...Array(12)].map((_, i) => {
+          const p = along(CABLE, (t * 300 + i * 140) % plen(CABLE));
+          return (
+            <g key={i}>
+              <Glow x={p[0]} y={p[1]} r={50} c="#fff3b0" o={0.9} />
+              <circle cx={p[0]} cy={p[1]} r={10} fill="#ffffff" />
+            </g>
+          );
+        })}
+        <Shimmer t={t} y0={0} y1={260} n={60} c="#ffffff" o={0.45} />
+      </Place>
+      <Motes t={t} n={34} c="#ffffff" o={0.45} r={3} vy={-18} />
+      {pull < 1 && (
+        <g>
+          <clipPath id="s14f">
+            <circle cx={960} cy={560} r={mix(1400, 0, pull)} />
+          </clipPath>
+          <g clipPath="url(#s14f)">
+            <Place id="lab" v={{...vf, cx: 960}} d={0.2} />
+            <rect width={1920} height={1080} fill="#eaf8ff" opacity={0.6} />
+            <Layer v={vf}>
+              <Thread t={t} c={c} w={W} clad={2} />
+              <Ray t={t} pts={tr.pts} len={d} w={7} />
+              {tr.hits.map((h, k) => {
+                const ago = d - plen(tr.pts.slice(0, k + 2));
+                return ago > 0 && ago < 300 ? <Spark key={k} x={h.p[0]} y={h.p[1]} r={46 * Math.sin((ago / 300) * Math.PI)} c="#ffffff" /> : null;
+              })}
+              <Lumi t={t} x={head[0]} y={head[1]} r={34} a={head[2]} mood="laugh" arms="wave" />
+            </Layer>
+          </g>
+          <circle cx={960} cy={560} r={mix(1400, 0, pull)} fill="none" stroke="#ffffff" strokeWidth={14} />
+        </g>
+      )}
+      <Recap
+        t={t}
+        a={end + 2.2}
+        rows={['Light bends when it crosses at a slant: refraction.', 'Denser to rarer, it bends away from the normal.', 'Beyond the critical angle (49° for water), none leaves.', 'That is total internal reflection.', 'Diamonds and glass fibres trap light this way.']}
+      />
     </g>
   );
 };
@@ -1144,8 +1719,8 @@ export const SCENES: Scene[] = [
   {C: S8, from: ['#ffd98a', 960, 540]},
   {C: S9, k: 'zoom'},
   {C: S10, from: ['#bdf0ff', 1250, 700]},
-  {C: Stub},
-  {C: Stub},
-  {C: Stub},
-  {C: Stub},
+  {C: S11, from: ['#ffffff', 870, 540]},
+  {C: S12, k: 'zoom'},
+  {C: S13, from: ['#fff3b0', 960, 540]},
+  {C: S14, from: ['#bdf0ff', 1300, 700]},
 ];
