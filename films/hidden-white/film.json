@@ -1,0 +1,33 @@
+{
+ "title": "Which Violet Flower Is Lying?",
+ "chapter": "12-lebo1-04",
+ "topic": "Dominance, Segregation and the Test Cross",
+ "language": "en",
+ "voice": "british-female",
+ "speed": 1.05,
+ "budget": 2,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "allele",
+  "dominant",
+  "recessive",
+  "phenotype",
+  "genotype",
+  "homozygous",
+  "heterozygous",
+  "law of segregation",
+  "test cross"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "7": 0.9,
+  "9": 0.9,
+  "12": 1.1,
+  "16": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a polite detective story in a glasshouse, 104 BPM, F minor to F major. Harpsichord, pizzicato strings, clarinet, soft timpani, vibraphone. 0-30s two innocent faces; 30-80s careful clues, one instrument each; 80-105s a masked ball with one unmasked guest; 105-140s waiting, buds, a slow drum; 140-155s the reveal; 155-210s morning light, honest and warm, a small curtsey."
+ }
+}
