@@ -1,19 +1,58 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Who Should Choose Dinner for Ninety Cousins?",
  "chapter": "7-gees1-09",
- "topic": "",
+ "topic": "From the Rulers to the Ruled: Types of Governments",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-male",
  "speed": 1.05,
+ "budget": 2,
+ "ending": 6,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "One person or a few hold the power: monarchy, dictatorship, oligarchy",
+  "The people hold the power: democracy, direct and representative",
+  "The majority decides, and rules protect the few",
+  "Power is only lent: elected people are accountable"
+ ],
+ "mustSay": [
+  "monarchy",
+  "absolute monarchy",
+  "constitutional monarchy",
+  "dictatorship",
+  "oligarchy",
+  "theocracy",
+  "direct democracy",
+  "representative democracy",
+  "universal adult franchise",
+  "majority",
+  "accountable"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.45,
+  "0": 0.7,
+  "10": 0.7,
+  "13": 0.8,
+  "14": 1.0,
+  "22": 0.7
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny palace comedy about a golden ladle in an animated civics explainer, no vocals, 110 BPM, C major. Harpsichord, pizzicato strings, clarinet, bassoon, light tabla and hand percussion, glockenspiel, a small spoon-on-glass ting as a signature. 0-26s curious and elegant, a small silly surprise, then a hopeful tune for a very small cousin; 26-46s a gracious, slightly too grand palace waltz feel; 46-68s sneaky tiptoe, then a pompous little march that is far too sure of itself; 68-79s smug lounge jazz, very exclusive; 79-91s plain, calm and neutral, then a thoughtful pause; 91-111s joyful and crowded, everybody playing at once, slowly falling asleep; 111-137s neat, clear and hopeful, nine light steps; 137-147s the tune stops, one held low string, careful and tender; 147-178s steady, warm and firm, like a book being opened; 178-187s the palace waltz returns, relaxed; 187-210s busy, light, counting, building; 210-220s a bright happy release; 220-245s warm and quiet, one last little bassoon joke, ending on a single glass ting.",
+  "dips": [
+   {
+    "from": "8:start",
+    "to": "8:religion",
+    "level": 0.5
+   },
+   {
+    "from": "14:start",
+    "to": "15:few",
+    "level": 0.35
+   },
+   {
+    "from": "22:start",
+    "to": "22:end",
+    "level": 0.5
+   }
+  ]
  }
 }

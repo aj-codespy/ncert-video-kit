@@ -1,5 +1,124 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "polished gold as the hero colour, with coral red, royal purple, mustard yellow, cobalt blue, clear sky blue, cream and crisp white",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "TOP ROW: six drawings, the first five of the same person, TIA, the sixth of THE MANAGER. TIA: an Indian girl of eleven, small and slim, glossy black hair in a neat chin-length bob with a white hairband, a coral-red short-sleeved knee-length cotton kurta with a crisp white collar and two large round white buttons, slim white trousers, white sneakers. THE MANAGER: an Indian woman of about fifty-five, tall and calm, elegant short silver hair, a perfectly cut cobalt-blue trouser suit, a white shirt, black loafers. BOTTOM ROW: six drawings, two of LEELA, two of BUNTY, two of THE CHEF. LEELA: a graceful Indian woman of about forty-five, black hair in a low smooth bun, a royal-purple silk saree with a narrow gold border, a gold blouse with elbow-length sleeves, small pearl earrings, gold flat sandals. BUNTY: a stylish slim Indian man of about twenty-five, thick swept-back black hair, clean-shaven, a mustard-yellow velvet blazer over a white T-shirt, slim cream trousers, tan loafers. THE CHEF: a cheerful slim Indian man of about thirty-five, clean-shaven, a tall white chef's hat, a spotless white double-breasted chef's jacket, slim charcoal trousers, a long pale-grey apron, black shoes. In every drawing Tia is much shorter than every adult: the top of her head reaches only their chest. Each person is identical in face, size, hair and clothes in every drawing. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair. All hands are empty: no ladle, crown, pot, tray, rope, watch, chair, cushion, book, ground or furniture drawn. Sitting people are drawn alone, sitting on nothing. Clear gaps between arms and body. No green anywhere on anybody. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "hope",
+     "draw": "Tia sitting upright on nothing, facing the viewer, knees together, both hands folded neatly in her lap, shoulders a little raised, chin up, waiting politely and full of hope"
+    },
+    {
+     "name": "gasp",
+     "draw": "Tia standing, facing the viewer, leaning back on her heels, both hands spread open beside her cheeks, shocked"
+    },
+    {
+     "name": "idea",
+     "draw": "Tia standing, turned three-quarters to the right, one arm raised high with one finger pointing up, the other hand on her hip, she has worked something out"
+    },
+    {
+     "name": "pot",
+     "draw": "Tia seen from the side stepping to the right, both arms stretched forward at waist height with the hands wide apart and the palms facing each other, as if carrying a big round pot"
+    },
+    {
+     "name": "cheer",
+     "draw": "Tia jumping for joy, facing the viewer, both arms thrown high and wide apart, both feet off the ground"
+    },
+    {
+     "name": "judge",
+     "draw": "the manager standing very straight and symmetrical, facing the viewer, one forearm raised with an open flat palm towards the viewer at shoulder height, calm and fair, the other arm relaxed a little away from her side"
+    },
+    {
+     "name": "reign",
+     "draw": "Leela sitting upright on nothing like a queen, facing the viewer, one arm held out to the side with a closed fist at shoulder height as if holding a tall upright staff, the other hand resting on her knee"
+    },
+    {
+     "name": "bell",
+     "draw": "Leela standing, turned three-quarters to the left, one arm raised high above her head with a closed fist as if pulling a bell rope, the other hand held gracefully out to the side, very elegant"
+    },
+    {
+     "name": "sneak",
+     "draw": "Bunty seen from the side tiptoeing to the right with one very long careful step, shoulders up, both closed fists held close together in front of his chest as if hugging something long and precious"
+    },
+    {
+     "name": "boss",
+     "draw": "Bunty sitting on nothing, facing the viewer, legs crossed at the knee, both arms folded over his chest, chin high, extremely pleased with himself"
+    },
+    {
+     "name": "watch",
+     "draw": "the chef standing, facing the viewer, one forearm held up in front of his chest to look at his wrist, the other hand on his hip with the elbow wide, waiting, one foot tapping"
+    },
+    {
+     "name": "serve",
+     "draw": "the chef seen from the side striding to the right, one arm bent up with a flat open palm at shoulder height as if carrying a tray, the other arm behind his back, proud"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the grand dining hall of an elegant Indian lakeside palace hotel seen straight on in golden early-evening daylight: tall white marble arches opening on to a shining blue lake, crystal chandeliers, pale coral curtains, orange trees in white pots at both sides, a wide EMPTY space in the middle, one long table with a plain white cloth running across the bottom quarter, nothing on it"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a bright, spotless, very modern hotel kitchen seen straight on: white and pale-blue tiles, a row of shining copper pans along the top, a big window with sunlight, herbs in pots, steel shelves at the sides, a wide EMPTY tiled wall in the middle, a long clear white marble counter across the bottom quarter, nothing on it"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a sunny lakeside terrace of a white Indian palace hotel seen side-on: at the left a white carved pavilion with a cream daybed, at the right a long turquoise swimming pool in the lower part, white umbrellas, pink bougainvillea, calm blue lake and soft hills far behind, big clear sky, smooth pale stone floor across the bottom quarter"
+    },
+    {
+     "name": "above",
+     "inset": 0.03,
+     "draw": "a large square palace courtyard seen from straight above like a map: one huge smooth plain pale-cream marble floor filling the whole middle, completely EMPTY, no tables, no pattern, flowering trees and coral flower beds only along the outer edges, four small white fountains in the corners"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "gallery",
+     "inset": 0.03,
+     "draw": "a long sunny family gallery in an elegant palace seen straight on: a very wide, completely EMPTY pale-lilac wall with fine white mouldings and no pictures on it, a high-backed gold armchair with a purple cushion standing alone on two low white steps at the far left, tall windows at the far right, white lilies, polished light marble floor across the bottom quarter"
+    },
+    {
+     "name": "balcony",
+     "inset": 0.03,
+     "draw": "a very exclusive private balcony high above everything seen straight on: a curved gold and white balustrade running across the bottom quarter, heavy pink silk curtains with tassels at both sides, a small crystal chandelier, behind it only blue sky and small clouds, tiny palace rooftops and the lake far below, a wide EMPTY middle"
+    },
+    {
+     "name": "dosaland",
+     "inset": 0.03,
+     "draw": "a cheerful fantasy landscape made of food in bright morning sun: smooth golden-brown hills shaped like giant rolled crisp crepes, a calm lake of creamy white coconut sauce, small waterfalls of orange lentil soup, round white steamed rice cakes lying about like soft boulders, blue sky with fluffy clouds, a flat golden crispy path across the bottom quarter, a wide EMPTY sky in the middle"
+    },
+    {
+     "name": "bookhall",
+     "inset": 0.03,
+     "draw": "a high, airy, sunlit library hall in white and pale blue seen straight on: tall curved white shelves with plain books without any writing at both sides, a big round window with blue sky high in the middle, and across the bottom third the gently curved pages of one gigantic open book lying flat like a floor, its pages completely blank, a wide EMPTY space above it"
+    }
+   ]
+  }
+ ]
 }
