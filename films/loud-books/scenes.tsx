@@ -7,6 +7,15 @@ import {
 
 type T = {t: number};
 const lin = (x: number) => x;
+/** where a point pinned to a painted place lands on screen (Place clamps its camera so the painting's edge never shows) */
+const projP = (v: View, x: number, y: number): [number, number] => {
+  const z = Math.max(1.02, v.z),
+    X = 1050 - 960 / z,
+    Y = 588 - 540 / z,
+    cx = 960 + cl(v.cx - 960, -X, X),
+    cy = 540 + cl(v.cy - 540, -Y, Y);
+  return [960 + (x - cx) * z, 540 + (y - cy) * z];
+};
 
 /* the wooden lectern at the front of the inn */
 const Lectern: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => (
@@ -47,7 +56,7 @@ const S0: React.FC<T> = ({t}) => {
     v2 = wd(0, 'all'),
     v3 = wd(0, 'voices');
   const up = mix(0.62, 1, pr(t, loud - 0.25, loud + 0.4, eo));
-  let v = fly(t, [[0, 960, 620, 1.12], [loud, 960, 600, 1.16], [book, 900, 690, 1.62], [itself + 0.8, 905, 690, 1.72], [job - 0.3, 960, 660, 1.45], [job + 0.6, 1120, 640, 1.3], [LE(0) + 0.9, 1130, 600, 1.42]]);
+  let v = fly(t, [[0, 905, 640, 1.5], [loud, 905, 650, 1.42], [book, 900, 690, 1.62], [itself + 0.8, 905, 690, 1.72], [job - 0.3, 960, 660, 1.45], [job + 0.6, 1120, 640, 1.3], [LE(0) + 0.9, 1130, 600, 1.42]]);
   v = knock(v, t, loud, 10);
   v = knock(v, t, v2, 14);
   const AX = 1260,
@@ -71,7 +80,9 @@ const S0: React.FC<T> = ({t}) => {
         {t < job + 0.05 && (
           <g>
             <Glow x={905} y={680} r={260} c="#fff1b0" o={up * (0.5 + 0.15 * sn(t, 1.3))} />
-            <Book t={t} x={905} y={770 - Math.abs(sn(t, 0.9)) * (t > itself - 0.3 && t < job - 0.4 ? 0 : 6)} w={300} open={0} a={-8 + (t > itself && t < job ? sn(t, 0.7) * 4 : 0)} face={t > itself + 0.1 ? 'worry' : t > loud ? 'happy2' : 'calm'} lx={t > itself + 0.1 ? sn(t, 1.4) : 0} />
+            {t < itself && <Rings t={t} x={1060} y={640} a={loud} n={4} />}
+            {t < itself && <Rings t={t} x={750} y={640} a={loud} n={4} dir={-1} />}
+            <Book t={t} x={905} y={770 - Math.abs(sn(t, 0.9)) * (t > itself - 0.3 && t < job - 0.4 ? 0 : 6) - Math.sin(pr(t, loud - 0.05, loud + 0.45) * Math.PI) * 50} w={300} open={0} a={-8 + (t > itself && t < job ? sn(t, 0.7) * 4 : t < loud ? sn(t, 0.45) * 5 : 0)} face={t > itself + 0.1 ? 'worry' : t > loud ? 'happy2' : 'calm'} lx={t > itself + 0.1 ? sn(t, 1.4) : 0} />
             <Bubble t={t} x={1080} y={520} r={80} tx={950} ty={640} kind="dots" p={pr(t, wd(0, 'read') - 0.1, wd(0, 'read') + 0.25, back) * (1 - pr(t, job - 0.5, job - 0.3))} />
           </g>
         )}
@@ -84,7 +95,7 @@ const S0: React.FC<T> = ({t}) => {
         {t > job + 0.05 && <Book t={t} x={bx} y={by} w={mix(220, 200, fly1)} open={mix(0, 1, pr(t, job + 0.3, job + 0.6))} a={mix(-8, -4, fly1)} fy={mix(1, 0.62, fly1)} seed={3} />}
         {t > v1 && <Rings t={t} x={mouth[0] + 30} y={mouth[1]} a={v1} n={3} />}
         {t > v2 && <Rings t={t} x={mouth[0] + 30} y={mouth[1]} a={v2} n={4} c="#ffc08a" />}
-        {kind && <Bubble t={t} x={1480} y={350} r={kind === 'princess' ? 70 : 105} tx={mouth[0] + 70} ty={mouth[1] - 20} kind={kind} jag={kind === 'dragon'} c={kind === 'dragon' ? '#fff0d0' : '#fffaf0'} p={popIn(t, kind === 'dragon' ? v2 : kind === 'princess' ? v3 : v1, 0.3)} />}
+        {kind && <Bubble t={t} x={1480} y={350} r={105} tx={mouth[0] + 70} ty={mouth[1] - 20} kind={kind} jag={kind === 'dragon'} c={kind === 'dragon' ? '#fff0d0' : '#fffaf0'} p={popIn(t, kind === 'dragon' ? v2 : kind === 'princess' ? v3 : v1, 0.3)} />}
       </Inn>
       <Sunny id="s0" x={0.1} o={0.3 * up} />
       <Dim o={0.42 * (1 - up)} />
@@ -146,8 +157,8 @@ const S1: React.FC<T> = ({t}) => {
           <Shafts t={t} x={60} y={80} w={200} a={30} n={2} o={0.2 + 0.1 * day} />
           <Book t={t} x={BX} y={BY} w={BW} open={1 - bookShut} write={t < copied - 0.3 ? 0 : wr} seed={3} />
           {bookShut < 0.1 && <Quill t={t} x={qx} y={qy} s={0.55} a={18 + Math.sin(t * 40) * 4 * (wr > 0 && wr < 1 ? 1 : 0)} />}
-          {t > months - 0.4 && t < only && <Txt x={560} y={520} s={48} c={IVORY}>{['day 1', 'day 9', 'day 30', 'day 61', 'day 97'][Math.min(4, Math.floor((t - months + 0.4) * 2.2))]}</Txt>}
-          {t > rich - 0.2 && <PriceTag t={t} x={470} y={440} s={0.95 * popIn(t, rich - 0.2)} coins={9} />}
+          {t > months - 0.4 && t < only && <Counter x={650} y={560} s={0.6 * popIn(t, months - 0.4)} text={['day 1', 'day 9', 'day 30', 'day 61', 'day 97'][Math.min(4, Math.floor((t - months + 0.4) * 2.2))]} />}
+          {t > rich - 0.2 && <PriceTag t={t} x={470} y={440} s={0.95 * popIn(t, rich - 0.2)} coins={9} str={800} />}
           {t > rich && [...Array(10)].map((_, i) => (t > rich + i * 0.08 ? <CoinIcon key={i} x={180 + (i % 2) * 8} y={740 - i * 14} r={24} /> : null))}
           {/* the town queues for its one book */}
           {t > shared - 0.6 && (
@@ -258,7 +269,7 @@ const S2: React.FC<T> = ({t}) => {
         <Shafts t={t} x={700} y={340} w={160} a={22} n={2} o={0.18} />
         {t < s1 + 0.6 && (
           <g>
-            <PriceTag t={t} x={430} y={230} s={0.9} coins={9} o={1 - pr(t, afford + 0.1, afford + 0.3)} />
+            <PriceTag t={t} x={430} y={230} s={0.9} coins={9} str={900} o={1 - pr(t, afford + 0.1, afford + 0.3)} />
             <g transform={`translate(${520} ${300 + sn(t, 1.1) * 8}) scale(${popIn(t, wd(2, 'everybody')) * (1 + pr(t, afford, afford + 0.15) * 0.4)}) rotate(${sn(t, 1.4) * 10})`} opacity={1 - pr(t, afford + 0.1, afford + 0.25)}>
               <text textAnchor="middle" y={50} fontSize={180} fontWeight={800} fontFamily={fontFamily} fill={SAFF} stroke={INKY} strokeWidth={22} paintOrder="stroke" strokeLinejoin="round">
                 ?
@@ -389,17 +400,17 @@ const S3: React.FC<T> = ({t}) => {
       down = Math.max(0, Math.sin(beat * Math.PI * 2)) ** 2,
       spin = beat * 0.5,
       split = pr(t, L(3) - 0.4, L(3) + 0.5, eio),
-      vl = fly(t, [[L(3) - 0.5, 700, 620, 1.3], [s2, 680, 640, 1.38]]),
-      vr = fly(t, [[L(3) - 0.5, 1200, 620, 1.3], [s2, 1230, 600, 1.38]]);
+      vl = fly(t, [[L(3) - 0.5, 1150, 700, 1.3], [s2, 1170, 690, 1.34]]),
+      vr = fly(t, [[L(3) - 0.5, 800, 700, 1.3], [s2, 780, 690, 1.34]]);
     const X = mix(-20, 960, split);
     return (
       <g>
         <Paint />
         <Place id="workshop" v={vr} d={1}>
           <Shafts t={t} x={160} y={300} w={220} a={22} n={3} o={0.22} />
-          <Press x={1250} y={1060} down={down} spin={spin} sheet={1} t={t} />
+          <Press x={1170} y={1060} s={0.75} down={down} spin={spin} sheet={1} t={t} />
           {[...Array(Math.max(0, Math.floor(beat)))].map((_, i) => (
-            <Sheet key={i} x={1580 + (i % 2) * 6} y={1010 - i * 10} w={120} a={84} seed={i} />
+            <Sheet key={i} x={1400 + (i % 2) * 6} y={1040 - i * 8} w={100} a={84} seed={i} />
           ))}
         </Place>
         <Sunny id="s3r" x={0.2} />
@@ -408,7 +419,7 @@ const S3: React.FC<T> = ({t}) => {
         </clipPath>
         <g clipPath="url(#left3)">
           <Place id="piazza" v={vl} d={1}>
-            <Press x={700} y={1050} down={down} spin={spin} olive oil={t > olive ? 1 : 0.4} t={t} />
+            <Press x={781} y={1060} s={0.75} down={down} spin={spin} olive oil={t > olive ? 1 : 0.4} t={t} />
             <Glow x={300} y={120} r={300} c="#fff6c8" o={0.6} />
           </Place>
         </g>
@@ -419,14 +430,14 @@ const S3: React.FC<T> = ({t}) => {
         <Pop t={t} a={wd(3, 'press', 2) + 0.1} b={s2} x={1440} y={150} s={84} c={SAFF}>
           printing press
         </Pop>
-        <Pop t={t} a={wd(3, 'press', 2) + 0.5} b={s2} x={960} y={920} s={60}>
+        <Pop t={t} a={wd(3, 'press', 2) + 0.5} b={s2} x={960} y={1010} s={60}>
           same push
         </Pop>
       </g>
     );
   }
   if (t < s3) {
-    const v = knock(fly(t, [[s2, 1250, 640, 1.2], [about, 1330, 640, 1.32], [three, 1400, 600, 1.38], [s3, 1420, 600, 1.42]]), t, bible + 0.1, 12);
+    const v = knock(fly(t, [[s2, 1137, 640, 1.1], [about, 1137, 620, 1.12], [three, 1137, 610, 1.15], [s3, 1137, 610, 1.16]]), t, bible + 0.1, 12);
     const run = pr(t, about, three + 0.2, lin),
       n = Math.round(run * 180),
       beat = t * 3.2,
@@ -438,14 +449,14 @@ const S3: React.FC<T> = ({t}) => {
           <Shafts t={t} x={160} y={300} w={220} a={22} n={3} o={0.22} />
           <Press x={1250} y={1060} down={down} spin={beat * 0.5} sheet={1} t={t} />
           <Glow x={1250} y={860} r={220} c="#fff1b0" o={popIn(t, bible) * 0.7} />
-          <Bibles t={t} x={1500} y={1050} n={n} per={18} w={58} />
+          <Bibles t={t} x={1560} y={1050} n={n} per={30} w={58} />
         </Place>
         <Sunny id="s3b" x={0.2} />
-        <Pop t={t} a={bible - 0.05} b={s3} x={760} y={170} s={96} c="#ffb090">
+        <Pop t={t} a={bible - 0.05} b={s3} x={420} y={170} s={96} c="#ffb090">
           the Bible
         </Pop>
-        {t > about && <Counter x={760} y={330} text={`${n}`} sub="copies" />}
-        {t > three - 0.3 && <Calendar t={t} x={480} y={640} s={0.9 * popIn(t, three - 0.3)} pages={['year 1', 'year 2', 'year 3']} p={pr(t, three - 0.2, wd(3, 'years') + 0.3)} />}
+        {t > about && <Counter x={420} y={330} text={`${n}`} sub="copies" />}
+        {t > three - 0.3 && <Calendar t={t} x={420} y={700} s={0.9 * popIn(t, three - 0.3)} pages={['year 1', 'year 2', 'year 3']} p={pr(t, three - 0.2, wd(3, 'years') + 0.3)} />}
       </g>
     );
   }
@@ -493,7 +504,7 @@ const S4: React.FC<T> = ({t}) => {
   const order = [...CITIES].map((c) => [c, Math.hypot(c[1] - 8.27, (c[2] - 50) * 1.4)] as const).sort((a, b) => a[1] - b[1]);
   const pins = pr(t, most, s2 - 0.1, lin);
   if (t < s2) {
-    const v = fly(t, [[L(4) - 0.6, 900, 560, 1.06], [most, 1000, 560, 1.12], [europe, 1260, 640, 1.22], [s2, 1270, 640, 1.26]]);
+    const v = fly(t, [[L(4) - 0.6, 900, 560, 1.06], [most, 1000, 580, 1.1], [europe, 1260, 660, 1.12], [s2, 1270, 660, 1.14]]);
     return (
       <g>
         <Paint />
@@ -535,10 +546,10 @@ const S4: React.FC<T> = ({t}) => {
             </Txt>
           </g>
         </Place>
-        <Pop t={t} a={europe - 0.05} x={1100} y={110} s={76} c={SAFF}>
+        <Pop t={t} a={europe - 0.05} x={1125} y={92} s={72} c={SAFF}>
           presses in Europe
         </Pop>
-        <Point t={t} a={most + 0.2} b={s2} x={proj(v, 1300 + cityXY(8.27, 50, MW, MH)[0], 640 + cityXY(8.27, 50, MW, MH)[1])[0]} y={proj(v, 1300 + cityXY(8.27, 50, MW, MH)[0], 640 + cityXY(8.27, 50, MW, MH)[1])[1]} dx={-260} dy={120} s={40}>
+        <Point t={t} a={most + 0.2} b={s2} x={projP(v, 1300 + cityXY(8.27, 50, MW, MH)[0], 640 + cityXY(8.27, 50, MW, MH)[1])[0]} y={projP(v, 1300 + cityXY(8.27, 50, MW, MH)[0], 640 + cityXY(8.27, 50, MW, MH)[1])[1]} dx={-260} dy={120} s={40}>
           Mainz
         </Point>
       </g>
@@ -603,7 +614,7 @@ const S4: React.FC<T> = ({t}) => {
       </Place>
       <Layer v={v}>
         <Audience t={t} rows={[{y: 1120, s: 0.7, n: 9, x0: 160, x1: 1760}]} f={(i) => ({book: pr(t, cheap + 0.1 + i * 0.07, cheap + 0.4 + i * 0.07), hop: Math.abs(sn(t, 0.6, i * 0.1)) * 8})} seed={3} />
-        <PriceTag t={t} x={960} y={300} s={mix(1.3, 0.001, shrink)} coins={9} o={1 - shrink} />
+        <PriceTag t={t} x={960} y={300} s={mix(1.3, 0.001, shrink)} coins={9} str={600} o={1 - shrink} />
         {t > cheap && <CoinIcon x={960} y={560} r={60 * popIn(t, cheap)} a={sn(t, 1.2) * 10} />}
         {[...Array(8)].map((_, i) => {
           const q = pr(t, cheap - 0.1, cheap + 0.9, lin),
@@ -739,9 +750,9 @@ const S6: React.FC<T> = ({t}) => {
     RX = mix(1335, 960, join);
   const PX = 960,
     PY = 900,
-    AX = 1620,
-    AY = 960,
-    AH = 520,
+    AX = 1290,
+    AY = 1010,
+    AH = 560,
     [bx, by] = at('anselmo_read', AX, AY, AH, ...HOLD.readPalm);
   const q1 = pr(t, mouths - 0.3, into, eio),
     stamp = Math.max(0, Math.sin(cl((t - into + 0.15) / 0.35) * Math.PI)),
@@ -780,7 +791,7 @@ const S6: React.FC<T> = ({t}) => {
         ))}
         {/* the story: from a mouth into the press, out on a sheet, back out of Anselmo's mouth */}
         {t > mouths - 0.4 && t < into + 0.1 && <Bubble t={t} x={mix(mouth[0] + 40, PX - 40, q1)} y={mix(mouth[1] - 160, PY - 280, q1) - Math.sin(q1 * Math.PI) * 120} r={mix(70, 40, q1)} tx={mix(mouth[0], PX - 40, q1)} ty={mix(mouth[1] - 40, PY - 200, q1)} kind="dragon" p={popIn(t, mouths - 0.4)} />}
-        {q2 > 0 && q2 < 1 && <Sheet x={mix(PX, bx, q2)} y={mix(PY - 120, by - 40, q2) - Math.sin(q2 * Math.PI) * 220} w={110} pic={0} lines={3} a={q2 * 360} />}
+        {q2 > 0 && q2 < 1 && <Sheet x={mix(PX + 60, bx, q2)} y={mix(PY - 120, by - 10, q2) - Math.sin(q2 * Math.PI) * 40} w={mix(110, 70, q2)} pic={0} lines={3} a={q2 * 360} />}
         {t > straight - 0.1 && <Bubble t={t} x={AX - 230} y={AY - 620} r={80} tx={amouth[0]} ty={amouth[1]} kind="dragon" p={popIn(t, straight - 0.1) * (1 - pr(t, LE(6) + 0.4, LE(6) + 0.6))} />}
         {[0, 2, 5].map((k, i) => {
           const q = cl(q3 * 1.3 - i * 0.15);
@@ -853,8 +864,8 @@ const S7: React.FC<T> = ({t}) => {
   const swap = grand - 0.1;
   const v =
     t < but - 0.2
-      ? knock(fly(t, [[L(7) - 0.6, 760, 560, 1.18], [gen + 0.6, 800, 560, 1.2], [also, 780, 520, 1.3], [every, 860, 430, 1.25], [same, 880, 430, 1.3], [but - 0.2, 900, 500, 1.2]]), t, loud, 14)
-      : fly(t, [[but - 0.2, 1000, 640, 1.15], [lucia, 1500, 700, 1.5], [follows, 1530, 680, 1.65], [LE(7) + 0.7, 1540, 660, 1.75]]);
+      ? knock(fly(t, [[L(7) - 0.6, 760, 560, 1.18], [gen + 0.6, 800, 560, 1.2], [also, 780, 520, 1.3], [every, 1000, 460, 1.2], [same, 1020, 450, 1.25], [but - 0.2, 1000, 480, 1.2]]), t, loud, 14)
+      : fly(t, [[but - 0.2, 1410, 700, 1.6], [lucia, 1430, 700, 1.62], [follows, 1450, 690, 1.7], [LE(7) + 0.7, 1461, 680, 1.75]]);
   const AX = 700,
     AY = 1010,
     AH = 640,
@@ -867,13 +878,13 @@ const S7: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Inn t={t} v={v} d={1} flick={flick} up={1 + (t > loud && t < loud + 0.6 ? 0.3 : 0)}>
-        {PORTRAIT(t, 620, 330, 'I', popIn(t, every - 0.1))}
-        {PORTRAIT(t, 900, 300, 'II', popIn(t, every + 0.2))}
-        {PORTRAIT(t, 1180, 330, 'III', popIn(t, wd(7, 'Anselmo', 2)))}
-        {t > wd(7, 'exactly') && (
-          <g transform={`translate(900 330) rotate(-8) scale(${popIn(t, wd(7, 'exactly'))})`}>
-            <rect x={-200} y={-46} width={400} height={92} rx={14} fill="none" stroke={VERM} strokeWidth={10} />
-            <text textAnchor="middle" y={22} fontFamily={fontFamily} fontWeight={800} fontSize={62} fill={VERM}>
+        {t < but - 0.2 && PORTRAIT(t, 960, 310, 'I', popIn(t, every - 0.1))}
+        {t < but - 0.2 && PORTRAIT(t, 1200, 280, 'II', popIn(t, every + 0.2))}
+        {t < but - 0.2 && PORTRAIT(t, 1440, 310, 'III', popIn(t, wd(7, 'Anselmo', 2)))}
+        {t > wd(7, 'exactly') && t < but - 0.2 && (
+          <g transform={`translate(1200 330) rotate(-8) scale(${popIn(t, wd(7, 'exactly'))})`}>
+            <rect x={-230} y={-46} width={460} height={92} rx={14} fill={IVORY} fillOpacity={0.85} stroke={VERM} strokeWidth={10} />
+            <text textAnchor="middle" y={20} fontFamily={fontFamily} fontWeight={800} fontSize={56} fill={VERM}>
               IDENTICAL
             </text>
           </g>
@@ -892,9 +903,13 @@ const S7: React.FC<T> = ({t}) => {
         <NameCard x={AX - 250} y={AY - 230} s={0.75} text={t < swap + 0.2 ? 'I' : 'III'} />
         <Poof t={t} a={swap} x={AX} y={AY - 420} r={150} n={9} c="#fff4dc" />
         <Calendar t={t} x={330} y={420} s={0.8 * popIn(t, gen - 0.2) * (1 - pr(t, grand + 0.6, grand + 0.9))} pages={['year 0', 'year 10', 'year 20', 'year 30', 'year 40', 'year 50']} p={pr(t, gen - 0.1, grand)} />
-        <ellipse cx={LX} cy={LY + 2} rx={130} ry={16} fill="#2a0f04" opacity={0.3} />
-        <Kid t={t} id="lucia_follow" x={LX} y={LY} gh={AH} mood={t > frowns ? 'worry' : 'calm'} lx={t > follows && t < frowns ? sn(t, 0.8) * 0.8 : -0.3} ly={0.8} a={sn(t, 3) * 0.6} />
-        <Book t={t} x={lx} y={ly + 4} w={120} open={1} fy={0.7} cover="url(#pRoyal)" a={6} seed={9} />
+        {t > but - 0.2 && (
+          <g>
+            <ellipse cx={LX} cy={LY + 2} rx={130} ry={16} fill="#2a0f04" opacity={0.3} />
+            <Kid t={t} id="lucia_follow" x={LX} y={LY} gh={AH} mood={t > frowns ? 'worry' : 'calm'} lx={t > follows && t < frowns ? sn(t, 0.8) * 0.8 : -0.3} ly={0.8} a={sn(t, 3) * 0.6} />
+            <Book t={t} x={lx} y={ly + 4} w={120} open={1} fy={0.7} cover="url(#pRoyal)" a={6} seed={9} />
+          </g>
+        )}
       </Inn>
       <Layer v={v} d={1.25}>
         <Audience t={t} rows={[{y: 1170, s: 0.7, n: 7, x0: 200, x1: 1300}]} f={(i) => ({lean: t > loud && t < loud + 0.5 ? 0.6 : 0, hop: t > loud && t < loud + 0.4 ? 10 : 0})} seed={17} />
@@ -1009,10 +1024,10 @@ const S8: React.FC<T> = ({t}) => {
             {y: 1010, s: 0.6, n: 8, x0: 120, x1: 1800},
             {y: 1140, s: 0.76, n: 7, x0: 100, x1: 1820},
           ]}
-          f={(i, r) => {
+          f={(i, r, x) => {
             const k = (r * 7 + i * 3) % 24,
               a = wonder - 0.6 + k * ((every - wonder + 0.9) / 24);
-            return {q: t > a ? pr(t, a, a + 0.3) : 0, look: (rnd(i + r * 9) - 0.5) * 1.4};
+            return {q: t > a && x > 190 && x < 1730 ? pr(t, a, a + 0.3) : 0, look: (rnd(i + r * 9) - 0.5) * 1.4};
           }}
           seed={29}
         />
@@ -1230,8 +1245,8 @@ const S11: React.FC<T> = ({t}) => {
     t < s2
       ? fly(t, [[L(11) - 0.6, 960, 560, 1.04], [miller, 960, 470, 1.18], [s2, 960, 460, 1.22]], 0.5)
       : t < s3
-        ? fly(t, [[s2, 960, 640, 1.55], [s3, 960, 630, 1.62]], 0.5)
-        : fly(t, [[s3, 960, 580, 1.08], [exe, 960, 560, 1.12], [LE(11) + 0.7, 960, 560, 1.14]], 0.5);
+        ? fly(t, [[s2, 960, 600, 1.5], [s3, 960, 590, 1.6]], 0.5)
+        : fly(t, [[s3, 960, 640, 1.28], [exe, 960, 620, 1.34], [LE(11) + 0.7, 960, 615, 1.36]], 0.5);
   const narrow = pr(t, exe - 0.2, exe + 1.2, eio);
   const shut = pr(t, exe, exe + 0.8, eio);
   const turn = t > s2 && t < s3 ? ((t - s2) * 0.35) % 1 : 0;
@@ -1259,11 +1274,12 @@ const S11: React.FC<T> = ({t}) => {
         </g>
         <Shafts t={t} x={760} y={140} w={mix(150, 50, narrow)} a={12} n={3} c="#f4f8ff" o={0.24} />
         {/* the small book on the long table */}
-        <Book t={t} x={960} y={690} w={140} open={1 - shut} cover="#7a6a5a" turn={turn} seed={13} />
+        <Glow x={960} y={600} r={260} c="#fff6d0" o={0.45 * pr(t, s2, s2 + 0.8) * (1 - narrow)} />
+        <Book t={t} x={960} y={690} w={210} open={1 - shut} cover="#7a6a5a" turn={turn} seed={13} />
         {t > s2 && t < s3 &&
           [...Array(12)].map((_, i) => {
             const q = ((t - s2) * 0.25 + i / 12) % 1;
-            return <circle key={i} cx={960 + Math.sin(q * 6 + i) * 40 * q} cy={640 - q * 200} r={3 + 3 * (1 - q)} fill="#fff6d0" opacity={Math.sin(q * Math.PI) * pr(t, ideas - 0.5, ideas + 0.5)} />;
+            return <circle key={i} cx={960 + Math.sin(q * 6 + i) * 80 * q} cy={600 - q * 300} r={5 + 6 * (1 - q)} fill="#fff6d0" stroke="#e8c870" strokeWidth={1.5} opacity={Math.sin(q * Math.PI) * pr(t, ideas - 0.5, ideas + 0.5)} />;
           })}
         {shadow(arrested - 0.8, 0)}
         {shadow(twice - 0.6, 1)}
@@ -1415,7 +1431,7 @@ const S12: React.FC<T> = ({t}) => {
         </g>
       </Place>
       {chart > 0 && (
-        <g transform={`translate(960 560) scale(${chart})`}>
+        <g transform={`translate(960 610) scale(${chart * 0.85})`}>
           <rect x={-560} y={-400} width={1120} height={800} rx={20} fill="url(#pWood)" stroke={INKY} strokeWidth={6} />
           <rect x={-536} y={-376} width={1072} height={752} rx={10} fill="#bfe2f2" stroke={INKY} strokeWidth={4} />
           <clipPath id="chart12">
@@ -1444,10 +1460,10 @@ const S12: React.FC<T> = ({t}) => {
       <Pop t={t} a={wd(12, 'missionaries') - 0.1} b={s5 + 0.3} x={1100} y={180} s={70} c={SAFF}>
         a press goes aboard
       </Pop>
-      <Pop t={t} a={goa} x={1350} y={260} s={84} c={SAFF}>
+      <Pop t={t} a={goa} x={860} y={150} s={84} c={SAFF}>
         Goa, India
       </Pop>
-      <Pop t={t} a={goa + 0.3} x={1350} y={360} s={50}>
+      <Pop t={t} a={goa + 0.3} x={1300} y={150} s={64}>
         1556
       </Pop>
     </g>
@@ -1475,7 +1491,7 @@ const S13: React.FC<T> = ({t}) => {
       <Place id="library" v={v} d={1}>
         <Shafts t={t} x={40} y={150} w={240} a={20} n={2} o={0.24} />
         {/* two rows of ten: six, then eight, light up with a book */}
-        {t < s2 + 0.4 &&
+        {t < s2 &&
           [0, 1].map((r) =>
             [...Array(10)].map((_, i) => {
               const lit = (r === 0 ? 6 : 8) > i,
@@ -1491,10 +1507,10 @@ const S13: React.FC<T> = ({t}) => {
               );
             }),
           )}
-        {t > six && t < s2 + 0.4 && <Counter x={520} y={760} s={0.6 * popIn(t, six + 0.4)} text="6 of 10" />}
-        {t > eight && t < s2 + 0.4 && <Counter x={540} y={910} s={0.6 * popIn(t, eight + 0.5)} text="8 of 10" />}
+        {t > six && t < s2 && <Counter x={520} y={760} s={0.6 * popIn(t, six + 0.4)} text="6 of 10" />}
+        {t > eight && t < s2 && <Counter x={540} y={910} s={0.6 * popIn(t, eight + 0.5)} text="8 of 10" />}
         {/* the press grows into a great golden engine */}
-        {t > s2 - 0.2 && t < s3 + 0.4 && (
+        {t > s2 && t < s3 && (
           <g>
             {[[-300, -360, 140, 1], [300, -400, 170, -1], [-360, -40, 110, -1], [360, -60, 120, 1], [0, -620, 120, 1]].map(([dx, dy, r, d], i) => (
               <g key={i} opacity={grow > 0 ? 1 : 0}>
@@ -1577,7 +1593,7 @@ const S14: React.FC<T> = ({t}) => {
             const a = nobody - 0.3 + i * 0.22,
               rise = pr(t, a, a + 0.6, eo),
               pop = pr(t, a + 1.3 + rnd(i) * 0.4, a + 1.6 + rnd(i) * 0.4);
-            return <Thought key={i} t={t} x={300 + rnd(i * 3) * 1350} y={880 + rnd(i * 5) * 120} r={60 + rnd(i) * 30} c={COLORS[i % COLORS.length]} rise={rise} pop={pop} />;
+            return <Thought key={i} t={t} x={320 + rnd(i * 3) * 1240} y={880 + rnd(i * 5) * 120} r={60 + rnd(i) * 30} c={COLORS[i % COLORS.length]} rise={rise} pop={pop} />;
           })}
         </Layer>
         <Pop t={t} a={silent} b={nobody - 0.2} x={960} y={200} s={110} c="#e0f0ff">
