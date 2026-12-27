@@ -1,0 +1,36 @@
+{
+ "title": "Who Is in Charge of This Lamp?",
+ "chapter": "10-jess4-02",
+ "topic": "What makes India a federal country?",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "budget": 1.0,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "federalism",
+  "levels of government",
+  "Constitution",
+  "Union List",
+  "State List",
+  "Concurrent List",
+  "local government",
+  "gram panchayat",
+  "municipality",
+  "municipal corporation"
+ ],
+ "pauses": {
+  "default": 0.6,
+  "0": 0.9,
+  "2": 0.9,
+  "15": 0.9,
+  "17": 1.1
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a funny animated detective journey about one broken street lamp, no vocals, 116 BPM, D major. Pizzicato strings, light tabla and hand percussion, clarinet, marimba, whistling, upright bass. 0-10s tense match point, then a sudden soft gap; 10-32s sly small mystery; 32-85s jaunty night train and a very grand, slightly pompous office; 85-100s gentle comic trouble at home; 100-150s quick, clever, question and answer; 150-185s warm and hopeful, many small instruments joining; 185-200s held breath; 200-235s bright happy ending with one playful last note.",
+  "dips": [
+   {"from": "17:click", "to": "17:light", "level": 0.35}
+  ]
+ }
+}

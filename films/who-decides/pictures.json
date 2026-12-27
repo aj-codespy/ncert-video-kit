@@ -1,0 +1,115 @@
+{
+ "palette": "warm coral as the one hero colour, with clear sky blue, soft violet, cream, white and a little honey yellow",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Six people. TARA (four drawings): an Indian girl of fifteen, glossy black hair in a high ponytail with a coral band, white sports polo shirt with one wide coral stripe across the chest and no writing, coral knee-length sports skirt over white leggings, white trainers. KABIR (two drawings): an Indian boy of sixteen, thick wavy black hair, honey-yellow sports polo shirt, navy knee-length shorts, white trainers. THE GRANDMOTHER (one drawing): a lively, elegant Indian woman of about seventy, silver hair in a neat low bun, soft lilac silk saree with a cream blouse, pearl earrings, white trainers. THE UNION OFFICER (one drawing): an Indian man of about fifty, neat short greying hair, well-cut violet suit, white shirt, no tie. THE STATE OFFICER (one drawing): an Indian woman of about forty, sleek black shoulder-length hair, sky-blue blazer, cream trousers. THE COUNCILLOR (one drawing): an Indian woman of about thirty-five, long black plait over one shoulder, coral kurta with a cream border, cream trousers, flat shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing of the same person. Nobody wears anything green. Hands are always empty: no racket, bag, paper, chair or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "tarahit",
+     "draw": "TARA hitting a high shot, seen three-quarters from the side facing right, right arm stretched straight up with a closed fist as if gripping a racket, left arm out for balance, up on her toes, looking up"
+    },
+    {
+     "name": "taraargue",
+     "draw": "TARA standing, seen three-quarters facing right, one hand on her hip, the other arm stretched forward with an open palm, chin up, demanding"
+    },
+    {
+     "name": "taraidea",
+     "draw": "TARA standing, facing the viewer, one arm raised with one finger pointing up, the other hand on her hip, delighted with her own idea"
+    },
+    {
+     "name": "tararead",
+     "draw": "TARA standing, seen three-quarters facing right, head bent down, both forearms held out in front of her chest with fists a little apart as if holding a small sheet of paper"
+    },
+    {
+     "name": "kabirwin",
+     "draw": "KABIR standing, facing the viewer, feet wide apart, both arms thrown up in a V with closed fists, chest out, celebrating"
+    },
+    {
+     "name": "kabirmiss",
+     "draw": "KABIR diving full length to the left just above the ground, seen from the side, one arm stretched far forward with a closed fist as if gripping a racket, legs flying behind him"
+    },
+    {
+     "name": "gran",
+     "draw": "THE GRANDMOTHER standing upright, facing the viewer, one arm raised high with a flat open palm like a referee stopping play, the other arm relaxed a little away from her side"
+    },
+    {
+     "name": "union",
+     "draw": "THE UNION OFFICER standing, seen three-quarters facing left, one arm bent and held forward with an open palm turned up as if explaining, the other arm relaxed away from his side, very correct"
+    },
+    {
+     "name": "state",
+     "draw": "THE STATE OFFICER standing, seen three-quarters facing left, one arm stretched out and slightly down to the left with a pointing finger, the other hand on her hip, friendly and quick"
+    },
+    {
+     "name": "councillor",
+     "draw": "THE COUNCILLOR walking to the left with a big sure step, seen from the side, one arm swinging forward, the other arm bent with a hand on her forehead as if remembering a bump"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lane",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "one side of a wide, elegant residential lane in an Indian city seen straight on in very bright early light with a soft violet-pink sky: modern white and cream houses with balconies, flowering coral bougainvillea, a round marble fountain with a small stone statue at the far left, clipped round bushes at the far right, smooth pale paving across the whole bottom third, wide EMPTY middle, no street lamp, no vehicles, no writing"
+    },
+    {
+     "name": "across",
+     "inset": 0.03,
+     "draw": "the opposite side of the same elegant lane seen straight on in very bright early light with a soft violet-pink sky: in the exact middle a small, handsome cream civic building with a wide coral double door, three low steps, tall windows and one long completely BLANK cream signboard above the door, flower pots, coral bougainvillea on both sides, smooth pale paving across the bottom quarter, no street lamp, no writing"
+    },
+    {
+     "name": "unionhall",
+     "inset": 0.03,
+     "draw": "a very grand, sunlit government hall seen straight on: tall white columns, pale violet walls, an enormous arched window, a polished marble floor across the bottom quarter, one very wide pale wooden desk standing across the middle distance with nothing on it, two tall plants, no flags, no emblems, no portraits, no writing"
+    },
+    {
+     "name": "statehall",
+     "inset": 0.03,
+     "draw": "a bright, busy-looking modern State government office seen straight on: sky-blue and cream walls, a long low counter at the right with nothing on it, tall windows showing fields and a far canal under a big sky, open cream shelves, hanging glass lamps, wide clear pale floor across the bottom quarter, no flags, no emblems, no portraits, no writing"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "train",
+     "inset": 0.03,
+     "draw": "the inside of a spotless modern railway carriage in brilliant morning sun seen side-on: one very wide panoramic window in the middle with a pale blue EMPTY sky outside, cream and coral upholstered seats at the far left and far right, a slim empty table under the window, luggage rack, smooth pale floor across the bottom quarter"
+    },
+    {
+     "name": "court",
+     "inset": 0.03,
+     "draw": "a fantasy sports arena floating high among sunny white clouds seen straight on from slightly above: an enormous perfectly smooth pale floor, violet on the left melting into sky blue on the right, slim white pillars and long blank violet, blue and coral ribbons far behind, huge blue sky, NO lines on the floor, no net, no scoreboard, wide empty middle"
+    },
+    {
+     "name": "country",
+     "inset": 0.03,
+     "draw": "a broad cheerful landscape like a beautiful table model seen from a little above: on the left a neat small village with fields and a pond, in the middle a pretty town with a clock tower without numbers, on the right a gleaming modern city of white towers, a pale river and a railway joining them, far blue hills, a flat cream terrace across the bottom quarter, no flags, no writing"
+    },
+    {
+     "name": "ward",
+     "inset": 0.03,
+     "draw": "a small, friendly, very stylish city ward office seen straight on: cream walls, coral shelves, a tall window with sun and trees at the left, a wide EMPTY wall in the middle, a low pale wood counter at the right with nothing on it, healthy plants, terrazzo floor across the bottom quarter, no posters, no writing"
+    }
+   ]
+  }
+ ]
+}
