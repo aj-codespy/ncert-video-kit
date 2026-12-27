@@ -675,7 +675,7 @@ const S6: React.FC<T> = ({t}) => {
         {/* the clock runs through an hour */}
         <ClockFace x={1462} y={238} r={52} h={3} m={mins} ring="#7a4a22" />
         {/* the year, on a calendar pinned to the panelling */}
-        <g transform={`translate(770 300) scale(${0.8 * popIn(t, nine - 0.2)})`}>
+        <g transform={`translate(770 300) scale(${0.8 * popIn(t, nine - 0.2) * (1 - pr(t, onto - 0.6, onto - 0.2))})`}>
           <rect x={-90} y={-70} width={180} height={150} rx={10} fill="#fffaf0" stroke={INK} strokeWidth={5} />
           <rect x={-90} y={-70} width={180} height={44} rx={10} fill="#d23a4a" stroke={INK} strokeWidth={5} />
           <Txt x={0} y={46} s={58} c={NAVY}>
@@ -777,8 +777,8 @@ const S7: React.FC<T> = ({t}) => {
             <path d="M-70 -240Q-70 -296 -26 -296Q18 -296 18 -240Z" fill="#9aa8c0" opacity={0.6 * pr(t, wait - 0.2, wait + 0.3)} />
             <circle cx={40} cy={-220} r={10} fill="url(#gGold)" stroke={INK} strokeWidth={3} />
           </g>
-          <rect x={-110} y={-500} width={220} height={40} rx={8} fill="#fffaf0" stroke={INK} strokeWidth={4} />
-          <Txt x={0} y={-470} s={26} c={NAVY}>
+          <rect x={-120} y={-508} width={240} height={50} rx={8} fill="#fffaf0" stroke={INK} strokeWidth={4} />
+          <Txt x={0} y={-471} s={32} c={NAVY}>
             WAITING
           </Txt>
         </g>
@@ -1449,7 +1449,7 @@ const S14: React.FC<T> = ({t}) => {
     MY = 1010,
     MH = 700;
   const v = fly(t, [
-    [L(14) - 0.4, 1380, 660, 1.14],
+    [L(14) - 0.4, 1200, 640, 1.14],
     [tower, 1640, 490, 1.3],
     [reaches, 1580, 470, 1.38],
     [cannot + 0.4, 1580, 445, 1.46],
@@ -1462,8 +1462,10 @@ const S14: React.FC<T> = ({t}) => {
   // she steps up to the tower and reaches: the raised finger stops short of the top bunch
   const step = pr(t, reaches - 0.15, reaches + 0.25, eio);
   const reaching = t > reaches - 0.1;
-  const mx = mix(MX, 1520, step),
-    my = MY - stretch * 26 - Math.sin(step * Math.PI) * 18;
+  const tall = wd(14, 'tall');
+  const walkIn = pr(t, L(14) - 0.2, tall, eo);
+  const mx = mix(mix(1060, MX, walkIn), 1520, step),
+    my = MY - stretch * 26 - Math.sin(step * Math.PI) * 18 - (walkIn < 1 ? Math.abs(Math.sin(t * 7)) * 10 : 0);
   const lean = 7 * stretch;
   const [fx0, fy0] = mAt('meher_think', mx, my, MH, 92, 165, true),
     lr = (lean * Math.PI) / 180,
@@ -1481,7 +1483,7 @@ const S14: React.FC<T> = ({t}) => {
         <Fox t={t} x={1110} y={775} h={110} flip nose={-14 + nose} />
         <GrapeTower t={t} x={1700} y={760} s={0.95 * popIn(t, tower - 0.3, 0.6) + 0.0001} />
         <Shadow x={mx} y={MY + 4} w={330} />
-        <Meher t={t} id={reaching ? 'meher_think' : 'meher_proud'} x={mx} y={my} h={MH} a={lean} sq={stretch * 0.03} mood={t > prob ? 'happy' : t > cannot ? 'cross' : t > reaches ? 'think' : 'calm'} lx={0.8} ly={-0.9} flip={reaching} />
+        <Meher t={t} id={reaching ? 'meher_think' : 'meher_proud'} x={mx} y={my} h={MH} sq={stretch * 0.03} mood={t > prob ? 'happy' : t > cannot ? 'cross' : t > reaches ? 'think' : t > tall ? 'shock' : 'happy'} lx={0.8} ly={t > tall ? -0.9 : 0} flip={reaching} a={lean + (walkIn < 1 ? Math.sin(t * 7) * 1.5 : 0)} />
         {t > cannot && t < prob && (
           <g opacity={pr(t, cannot, cannot + 0.3) * (1 - pr(t, prob - 0.3, prob))} strokeLinecap="round">
             <path d={`M${fx + 6} ${fy - 16}L${1700} ${topY + 44}`} stroke="#fff" strokeWidth={14} strokeDasharray="10 14" />
