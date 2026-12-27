@@ -1038,11 +1038,12 @@ const S7: React.FC<T> = ({t}) => {
         <Paint />
         <World id="fridgeworld" v={v}>
           {t < but && <Kid t={t} id="reach" x={210} y={1700} gh={1240} mood="happy2" lx={0.9} ly={-0.3} />}
-          {[-1, 1].map((d) => (
-            <g key={d} opacity={t < but ? 1 : 0.0}>
-              <Force t={t} x={1210 + d * 330} y={250} a={d > 0 ? 180 : 0} l={150} w={34} c={C.mag} p={pr(t, wd(7, 'clings') - 0.1, wd(7, 'clings') + 0.3, back)} />
-            </g>
-          ))}
+          {/* the pull goes straight into the door, so it is shown as rings, not as arrows from the sides */}
+          {t < but &&
+            [0, 1].map((i) => {
+              const q = pr(t, wd(7, 'clings') - 0.1 + i * 0.28, wd(7, 'clings') + 0.6 + i * 0.28);
+              return q > 0 && q < 1 ? <circle key={i} cx={1210} cy={270} r={330 - 210 * q} fill="none" stroke={C.mag} strokeWidth={12} opacity={0.85 * Math.sin(q * Math.PI)} /> : null;
+            })}
           {f > 0 && <Fric t={t} x={1210} y={330 + 408 + 196 * 1.05} s={1.05} ghost L={[-62, -200]} R={[62, -200]} />}
           <Magnet t={t} x={1210} y={y} s={1.5} mood={f > 0 ? 'shock' : bye > 0.2 ? 'worry' : 'happy2'} ly={f > 0 ? 0.8 : bye > 0.2 ? 0.9 : 0} flap={f > 0 ? 1 : 0.06} />
           {t > but && (
