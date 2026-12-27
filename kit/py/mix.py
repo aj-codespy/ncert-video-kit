@@ -17,6 +17,12 @@ D = T0['length']; N = int(D * SR); LINES = T0['lines']
 rng = np.random.default_rng(5)
 norm = lambda x: ''.join(c for c in unicodedata.normalize('NFC', x.lower()) if unicodedata.category(c)[0] in 'LNM')
 db = lambda a, b: 20 * np.log10(max(1e-9, np.sqrt((a ** 2).mean())) / max(1e-9, np.sqrt((b ** 2).mean())))
+def smooth(x, k):
+    """The average of k neighbours: the same as np.convolve(x, np.ones(k) / k, 'same'), but quick on a four-minute film."""
+    c = np.concatenate([[0], np.cumsum(x, dtype=np.float64)]); n = len(x); i = np.arange(n) + (k - 1) // 2 + 1
+    return (c[np.minimum(i, n)] - c[np.clip(i - k, 0, n)]) / k
+
+
 vo = np.load('work/voice.npy')[:N]; vo = np.pad(vo, (0, N - len(vo)))
 
 
@@ -83,13 +89,44 @@ for c in cues:
         put(when(c['on']) + c.get('plus', 0) + k * c.get('every', .3), SOUNDS[c['play']](*c.get('with', [])), c.get('gain', .5), c.get('pan', 0))
 
 # ---- the music ----
+def longer(m, need):
+    """A piece that is too short plays one of its parts again, joined where it sounds most like itself, and keeps its own ending."""
+    H, F, W, joins = SR // 50, int(1.5 * SR), 200, []                       # looks 50 times a second, compares 4 seconds
+    f = np.fft.rfftfreq(4096, 1 / SR); on = (f > 80) & (f < 2000); note = np.round(12 * np.log2(f[on] / 440)).astype(int) % 12
+    while len(m) < need:
+        mono = np.pad(m.mean(1), (0, 4096)); e = []
+        for s in range(0, len(m), H):
+            a = np.abs(np.fft.rfft(mono[s:s + 4096] * np.hanning(4096)))[on]; e.append(np.bincount(note, a, 12))
+        e = np.array(e); loud = np.sqrt((e ** 2).sum(1, keepdims=True)) + 1e-9
+        e = np.hstack([e / loud, 1.5 * loud / loud.max()])                  # which notes sound, and how loud
+        hi, want = len(e) - 700, (need - len(m)) / H                        # the last 14 s are the ending: they play once
+        want = min(want, hi - 650)                                          # how much to repeat; the first 5 s play once too
+        if want < 250: raise SystemExit(f'The music is only {len(m) / SR:.0f} s long, too short to fill the film. Make or choose a longer piece.')
+        slack, best = min(.04 * need / H, want / 4), (1e9, 0, 0)            # a little longer or shorter is fine: the stretch below hides it
+        for back in range(int(want - slack), int(want + slack)):
+            for j in range(max(back + 250, hi - 400), hi, 25):
+                d = float(((e[j:j + W] - e[j - back:j - back + W]) ** 2).sum())
+                if d < best[0]: best = (d, j, back)
+        _, j, back = best; j, i = j * H, (j - back) * H
+        k = np.linspace(0, np.pi / 2, F)[:, None]
+        m = np.concatenate([m[:j], m[j:j + F] * np.cos(k) + m[i:i + F] * np.sin(k), m[i + F:]]).astype(np.float32); joins.append(j / SR)
+        if len(m) > .95 * need: break
+    return m, joins
+
+
 mu = np.zeros((N, 2), np.float32)
 if os.path.exists('work/music.bin'):
     def music(*f): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', 'work/music.bin', *f, '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-'], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
     m = music(); e = np.sqrt((m[:len(m) // 4800 * 4800].reshape(-1, 4800, 2) ** 2).mean((1, 2)))
     last = np.nonzero(e > .02 * e.max())[0][-1] * .1 + .1
+    joins = []
+    if last < .94 * (D - 1.2) and D > 40:                    # more than the stretch below can hide
+        was = last; m, joins = longer(m[:int(last * SR)], int((D - 1.2) * SR)); last = len(m) / SR
+        print(f'the music is {was:.0f} s long, the film {D:.0f} s: a part of it plays again. Listen to the join at ' + ', '.join(f'{x:.0f} s' for x in joins))
     rate = min(1.06, max(.94, last / (D - 1.2)))             # a small stretch, so the final chord lands at the end of the film
-    m = music('-af', f'atempo={rate:.5f}')[:N]; mu[:len(m)] = m
+    if joins: m = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', '-af', f'atempo={rate:.5f}', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-'], input=m.astype('<f4').tobytes(), capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)[:N]
+    else: m = music('-af', f'atempo={rate:.5f}')[:N]
+    mu[:len(m)] = m
     mu *= .1 / np.sqrt((mu ** 2).mean())
     end = last / rate
     print(f'music plays until {end:.0f} s of {D:.0f} s' + ('   <- it ends early: ask for a longer piece' if end < D - 6 else ''))
@@ -100,13 +137,13 @@ else:
     print('No music yet (work/music.bin): mixing the voice and the sounds only.')
 
 # ---- the balance: the voice always sits at least 8.7 dB above everything else ----
-env = np.convolve(np.abs(vo), np.ones(9600) / 9600, 'same'); talk = np.clip(env / .04, 0, 1)
+env = smooth(np.abs(vo), 9600); talk = np.clip(env / .04, 0, 1)
 bed = mu * (1 - .55 * talk)[:, None] * .62 + fx * (.62 * (1 - .3 * talk))[:, None]
 G = np.ones(N)
 for l in LINES:
     a, b = int(l['a'] * SR), int(l['b'] * SR); r = db(vo[a:b], bed[a:b].mean(1))
     if r < 8.7: G[a:b] = 10 ** ((r - 8.7) / 20)
-k = int(.25 * SR); G = np.convolve(np.pad(G, k, 'edge'), np.ones(k) / k, 'same')[k:-k]; bed = bed * G[:, None]
+k = int(.25 * SR); G = smooth(np.pad(G, k, 'edge'), k)[k:-k]; bed = bed * G[:, None]
 y = vo[:, None] + bed; f = int(1.6 * SR); y[-f:] *= np.linspace(1, 0, f)[:, None]
 y *= 10 ** (-18 / 20) / np.sqrt((y ** 2).mean()); y = np.tanh(y * 1.05) * .95
 os.makedirs('public/audio', exist_ok=True)
