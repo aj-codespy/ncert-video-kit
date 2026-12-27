@@ -22,10 +22,10 @@ export const thump = (t: number, a = 0, per = BEAT) => {
 /* ---- people ---- */
 const tara = {skin: '#d28c5f', brow: '#1c1e32', lips: '#8a3a3a'};
 const PEOPLE = {
-  tara_phone: {face: [252, 164, 26], ...tara},
-  tara_count: {face: [253, 160, 23], ...tara, tilt: 4},
-  tara_chest: {face: [257, 164, 27], ...tara},
-  tara_sleep: {face: [186, 104, 22], ...tara, tilt: -62},
+  tara_phone: {face: [252, 164, 26], ...tara, size: 1.22},
+  tara_count: {face: [253, 160, 23], ...tara, tilt: 4, size: 1.22},
+  tara_chest: {face: [257, 164, 27], ...tara, size: 1.22},
+  tara_sleep: {face: [186, 104, 22], ...tara, tilt: -62, size: 1.15},
 } satisfies Record<string, Person>;
 export const {Kid: Tara, at: taraAt} = makePeople(PEOPLE as Record<keyof typeof PEOPLE, Person>, 'tara_phone');
 const RULER = hOf('tara_phone', 1) / sc('tara_phone', 1); // Tara's standing height in the sheet's own pixels
@@ -445,16 +445,52 @@ export const Tally: React.FC<{x: number; y: number; n: number; s?: number; cols?
 };
 
 /* ---- a framed painting on the wall that jumps with each thump ---- */
-export const Frame: React.FC<{x: number; y: number; w: number; h: number; jump: number; a?: number}> = ({x, y, w, h, jump, a = 0}) => (
-  <g transform={`translate(${x} ${y - jump * 14}) rotate(${a + jump * 4})`}>
-    <path d={`M0 ${-h / 2 - 40}L${-w / 3} ${-h / 2}M0 ${-h / 2 - 40}L${w / 3} ${-h / 2}`} stroke="#8a5a2a" strokeWidth={3} />
-    <circle cy={-h / 2 - 40} r={6} fill="url(#gGold)" />
-    <rect x={-w / 2 - 14} y={-h / 2 - 14} width={w + 28} height={h + 28} rx={6} fill="url(#gGold)" stroke={INK} strokeWidth={4} />
-    <rect x={-w / 2} y={-h / 2} width={w} height={h} fill="#f4dcc0" stroke={INK} strokeWidth={2} />
-    <path d={`M${-w / 2} ${h / 2}L${-w / 6} ${-h / 8}L${w / 10} ${h / 5}L${w / 4} 0L${w / 2} ${h / 2}Z`} fill="#c97a6a" />
-    <circle cx={w / 4} cy={-h / 4} r={w / 9} fill="#ffc94a" />
-  </g>
-);
+export const Frame: React.FC<{x: number; y: number; w: number; h: number; jump: number; a?: number}> = ({x, y, w, h, jump, a = 0}) => {
+  const id = `fr${Math.round(x)}${Math.round(y)}`;
+  return (
+    <g transform={`translate(${x} ${y - jump * 22}) rotate(${a + jump * 5})`}>
+      <defs>
+        <linearGradient id={`${id}s`} x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stopColor="#ffb98a" />
+          <stop offset=".55" stopColor="#ffe2b0" />
+          <stop offset="1" stopColor="#fff4d8" />
+        </linearGradient>
+        <linearGradient id={`${id}w`} x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stopColor="#8fc4e0" />
+          <stop offset="1" stopColor="#4a86b8" />
+        </linearGradient>
+        <clipPath id={`${id}c`}>
+          <rect x={-w / 2} y={-h / 2} width={w} height={h} />
+        </clipPath>
+      </defs>
+      {/* its shadow on the wall stays put while the frame jumps */}
+      <rect x={-w / 2 - 6} y={-h / 2 + jump * 22 + 4} width={w + 40} height={h + 40} rx={8} fill="#5a2a1a" opacity={0.18} />
+      <path d={`M0 ${-h / 2 - 46}L${-w / 3} ${-h / 2 - 16}M0 ${-h / 2 - 46}L${w / 3} ${-h / 2 - 16}`} stroke="#8a5a2a" strokeWidth={3} />
+      <circle cy={-h / 2 - 46} r={7} fill="url(#gGold)" stroke={INK} strokeWidth={2} />
+      <rect x={-w / 2 - 22} y={-h / 2 - 22} width={w + 44} height={h + 44} rx={8} fill="url(#gGold)" stroke={INK} strokeWidth={4} />
+      <rect x={-w / 2 - 12} y={-h / 2 - 12} width={w + 24} height={h + 24} rx={4} fill="none" stroke="#fff2b8" strokeWidth={3} opacity={0.8} />
+      <rect x={-w / 2 - 7} y={-h / 2 - 7} width={w + 14} height={h + 14} fill="#a86a12" />
+      <g clipPath={`url(#${id}c)`}>
+        {/* a little painting: a lake palace at sunset */}
+        <rect x={-w / 2} y={-h / 2} width={w} height={h} fill={`url(#${id}s)`} />
+        <circle cx={w * 0.22} cy={-h * 0.12} r={h * 0.13} fill="#fff3b0" />
+        <path d={`M${-w / 2} ${h * 0.08}Q${-w * 0.25} ${-h * 0.14} 0 ${h * 0.04}T${w / 2} ${-h * 0.02}V${h / 2}H${-w / 2}Z`} fill="#d99a8a" />
+        <path d={`M${-w / 2} ${h * 0.16}Q${-w * 0.1} ${h * 0.02} ${w * 0.2} ${h * 0.12}T${w / 2} ${h * 0.1}V${h / 2}H${-w / 2}Z`} fill="#b87a7a" />
+        <g transform={`translate(${-w * 0.12} ${h * 0.14})`} fill="#fff8ec" stroke={INK} strokeWidth={1.2}>
+          <rect x={-w * 0.16} y={-h * 0.12} width={w * 0.32} height={h * 0.12} />
+          <path d={`M${-w * 0.07} ${-h * 0.12}Q${-w * 0.07} ${-h * 0.3} 0 ${-h * 0.33}Q${w * 0.07} ${-h * 0.3} ${w * 0.07} ${-h * 0.12}Z`} />
+          <path d={`M${-w * 0.15} ${-h * 0.12}V${-h * 0.22}M${w * 0.15} ${-h * 0.12}V${-h * 0.22}`} strokeWidth={2.4} />
+        </g>
+        <rect x={-w / 2} y={h * 0.14} width={w} height={h * 0.36} fill={`url(#${id}w)`} />
+        {[0.2, 0.3, 0.4].map((q) => (
+          <path key={q} d={`M${-w * 0.3 + q * 40} ${h * q}h${w * 0.22}`} stroke="#fff" strokeWidth={2} opacity={0.7} strokeLinecap="round" />
+        ))}
+      </g>
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} fill="none" stroke={INK} strokeWidth={2} />
+      <path d={`M${-w / 2 + 6} ${-h / 2 + 6}L${-w * 0.1} ${-h / 2 + 6}L${-w / 2 + 6} ${h * 0.1}Z`} fill="#fff" opacity={0.25} />
+    </g>
+  );
+};
 
 /* ---- a grand drum on a stand, and the porter's trolley that takes it away ---- */
 export const Drum: React.FC<{x: number; y: number; s?: number; a?: number}> = ({x, y, s = 1, a = 0}) => (
@@ -486,8 +522,8 @@ export const Trolley: React.FC<{x: number; y: number; s?: number; t: number; go?
 /* ---- the complaint form on hotel card, with fields that write themselves (p = 0..1 each) ---- */
 export const Form: React.FC<{x: number; y: number; s?: number; a?: number; fields: [string, string, number][]; head?: number}> = ({x, y, s = 1, a = 0, fields}) => (
   <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`}>
-    <rect x={-334} y={-424} width={680} height={860} rx={14} fill="#3a1018" opacity={0.2} />
-    <rect x={-340} y={-430} width={680} height={860} rx={14} fill="url(#gIvory)" stroke={INK} strokeWidth={5} />
+    <rect x={-334} y={-424} width={680} height={980} rx={14} fill="#3a1018" opacity={0.2} />
+    <rect x={-340} y={-430} width={680} height={980} rx={14} fill="url(#gIvory)" stroke={INK} strokeWidth={5} />
     <rect x={-340} y={-430} width={680} height={120} rx={14} fill={RUBY} stroke={INK} strokeWidth={5} />
     <rect x={-337} y={-330} width={674} height={22} fill={RUBY} />
     <text x={0} y={-352} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={54} fill="#fff6dc">
@@ -514,8 +550,8 @@ export const Stamp: React.FC<{x: number; y: number; p: number; a?: number; s?: n
   const k = mix(2.2, 1, back(cl(p))) * s;
   return (
     <g transform={`translate(${x} ${y}) rotate(${a}) scale(${k})`} opacity={cl(p * 3) * 0.92}>
-      <rect x={-170} y={-62} width={340} height={124} rx={18} fill="none" stroke="#2a7a5a" strokeWidth={12} />
-      <text textAnchor="middle" y={28} fontFamily={fontFamily} fontWeight={800} fontSize={84} fill="#2a7a5a">
+      <rect x={-200} y={-66} width={400} height={132} rx={18} fill="none" stroke="#2a7a5a" strokeWidth={12} />
+      <text textAnchor="middle" y={27} fontFamily={fontFamily} fontWeight={800} fontSize={76} fill="#2a7a5a">
         {word}
       </text>
     </g>
