@@ -52,3 +52,10 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 The geometry is the star and must be exact: compute every triangle and square, never draw by eye. In the dissection the two moving triangles have sides 3, 4, 5 and rotate about real corners (see Chapter 2 of the book: squares a and b side by side, cut from the point a along the base). Barfi pieces are drawn in code with silver leaf and pistachio crumbs. The people comment from the edges and never cover the figure.
+
+## What the painted pictures really show
+
+- Pihu and Aunty have blank faces: draw eyes, brows and mouth. Uncle is painted with eyebrows, nose, moustache and mouth, and only his eyes are missing: draw his eyes and nothing else.
+- `pihu_draw` kneels at an empty cream sheet of paper that is part of the pose: draw her lines on that paper, in its slant.
+- `pihu_cut` holds two empty white trays, left hand high, right hand low.
+- `marble` and `terracotta` are seen from straight above: the stages for squares, trays, cuts and triangles.

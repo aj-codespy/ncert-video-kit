@@ -53,4 +53,10 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 
 ## Notes for the builder
 
-Moti is painted; never bend or stretch him much: raise, lower and tilt him a little with the plank. Give him small eyes and eyebrows from the kit and one flower to chew. Distances on the plank are drawn to scale once (30 m against 0.5 m) in the wide shot: let the camera travel. Say "g = 10 m/s²" in small letters where joules are computed. Friction and the plank's weight are ignored: the plank is called a storybook plank.
+Moti is painted; never bend or stretch him much: raise, lower and tilt him a little with the plank. Give him one flower to chew. Distances on the plank are drawn to scale once (30 m against 0.5 m) in the wide shot: let the camera travel. Say "g = 10 m/s²" in small letters where joules are computed. Friction and the plank's weight are ignored: the plank is called a storybook plank.
+
+## What the painted pictures really show
+
+- Rhea's face is blank in every pose: draw eyes, brows and mouth. In `rhea_push` she is in profile (nose at the right): one eye only, near the nose. `rhea_hang` has two fists: put the end of the plank, or a bar on it, exactly in them.
+- Moti is fully painted: closed eyes and a mouth. Do not draw a second face on him. For a reaction cover one closed eye with a small open eye in skin-coloured lilac, or use his ears, trunk, a snort of dust, a sweat drop.
+- `stairs` climbs from the lower left to the upper right in two flights. `ramp` rises from the lower left to the terrace on the right. `wide` is the place for the long plank; its floor is flat along the whole width.
