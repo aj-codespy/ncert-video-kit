@@ -1,6 +1,6 @@
 // "Why Does an Umbrella Cost More in the Rain?"  One scene per line of script.txt.
 import React from 'react';
-import {Glow, L, LE, Pic, Layer, Motes, Place, Point, Poof, Pop, Rays, Recap, Sparks, Tag, Confetti, cl, ei, eio, eo, fly, kf, knock, mix, pr, rnd, sn, wd, back, type Scene, type View} from '@kit';
+import {Cross, Glow, L, LE, Pic, Layer, Motes, Place, Point, Poof, Pop, Rays, Recap, Sparks, Tag, Confetti, cl, ei, eio, eo, fly, kf, knock, mix, pr, rnd, sn, wd, back, type Scene, type View} from '@kit';
 import {
   Axes, BLUE, Board, Brolly, CEDAR, CHALK, Chalk, ChalkRain, ChalkStick, ChalkSun, ClockHands, Cloudy, Crate, BoxWall, Cup, F, GLine, HANDS, INK, MARI, Meter, Note, PLUM, Paint, PriceTag,
   Puddle, Pup, Queue, RUBY, Shade, ShawlShop, Shutter, Silver, Splashes, SunBurst, Teapot, Tourist, Truck, Underline, Who, at, cross, dLine, gp, lin, popIn, sLine, type GBox,
@@ -55,9 +55,9 @@ const Rack: React.FC<{t: number; x: number; y: number; n: number; s?: number; fl
 const Shop: React.FC<{t: number; v: View; id: string; rain: number; peek?: number; peekX?: number; children?: any}> = ({t, v, id, rain, peek, peekX, children}) => (
   <g>
     <Place id="shop" v={v} d={1}>
+      <rect x={-100} y={-60} width={2120} height={1200} fill="#fff1dc" opacity={0.13} style={{mixBlendMode: 'screen'}} />
+      <Glow x={960} y={560} r={1000} c="#fff6e2" o={0.3} />
       <ShopWindow t={t} id={id} rain={rain} peek={peek} peekX={peekX} />
-      <rect x={-100} y={-60} width={2120} height={1200} fill="#fff1dc" opacity={0.26} style={{mixBlendMode: 'screen'}} />
-      <Glow x={960} y={560} r={1000} c="#fff6e2" o={0.5} />
       {children}
     </Place>
     <Motes t={t} n={30} c="#fff1c4" o={0.45 * (1 - rain * 0.6)} r={3.4} />
@@ -91,7 +91,7 @@ const S0: React.FC<T> = ({t}) => {
     who = wd(0, 'Who');
   if (t < mon) {
     const v = fly(t, [[0, 1000, 330, 1.32], [wd(0, 'shopping'), 980, 520, 1.12], [look, 640, 600, 1.2], [mon, 380, 700, 1.55]]);
-    const cx = kf(t, [[0, -60], [look, 560]], lin),
+    const cx = kf(t, [[0, 120], [look, 560]], lin),
       go = t < look ? 1 : 0,
       lean = pr(t, look, look + 0.5, back) * -16;
     return (
@@ -211,7 +211,7 @@ const S1: React.FC<T> = ({t}) => {
   // Neelam, calm, then the chalk crosses the shop
   const fly0 = hand + 0.1,
     fly1 = hand + 0.85;
-  const v = fly(t, [[there, 1600, 520, 1.45], [rain - 0.2, 1450, 520, 1.3], [hand, 1460, 540, 1.2], [fly0, 1460, 560, 1.15], [fly1, 900, 580, 1.15], [LE(1) + 0.6, 840, 600, 1.3]]);
+  const v = fly(t, [[there, 1420, 470, 1.58], [rain - 0.3, 1400, 480, 1.55], [rain + 0.4, 1100, 500, 1.3], [hand, 1300, 540, 1.25], [fly0, 1300, 560, 1.2], [fly1, 960, 580, 1.15], [LE(1) + 0.6, 900, 600, 1.3]]);
   const kx = 820,
     [cx, cy] = at('kabir_write', kx, 1004, 700, ...HANDS.chalk, true),
     [fx, fy] = at('neelam_tea', NX, NY, NH, ...HANDS.fist),
@@ -271,7 +271,7 @@ const S2: React.FC<T> = ({t}) => {
           : slate(40 + pR * 340, 272 + ul * 10);
   const kh = 640,
     k = (kh / 1360) * 1,
-    kx = tip[0] - (HANDS.chalk[0] - 691 / 2) * k + sn(t, 0.25) * 3,
+    kx = tip[0] - (HANDS.chalk[0] - 691 / 2) * k + sn(t, 0.25) * 3 + pr(t, rain + 1.5, hero - 0.4, back) * 330,
     ky = tip[1] + (1382 - 11 - HANDS.chalk[1]) * k;
   const v = wide
     ? fly(t, [[hero - 0.5, 760, 560, 1.32], [hero + 0.6, 960, 540, 1.04], [LE(2) + 0.6, 1000, 520, 1.1]])
@@ -297,11 +297,11 @@ const S2: React.FC<T> = ({t}) => {
           return <circle key={i} cx={tip[0] + q * 20 - 10} cy={tip[1] + q * 60} r={4 * (1 - q)} fill="#fff" opacity={0.7 * (1 - q)} />;
         })}
         <Who t={t} id="kabir_write" x={kx} y={ky} h={kh} mood={wide ? 'laugh' : t > rain + 1.4 ? 'happy' : 'calm'} lx={-0.9} ly={0.2} />
-        <ChalkStick x={tip[0] + 6} y={tip[1] + 2} a={-50} s={0.5} />
+        <ChalkStick x={tip[0] + 6 + pr(t, rain + 1.5, hero - 0.4, back) * 330} y={tip[1] + 2} a={-50} s={0.5} />
         {wide && (
           <g>
             {[0, 1].map((i) => (
-              <Tourist key={i} t={t} x={mix(1500, 1880 + i * 90, pr(t, hero + 0.6 + i * 0.6, hero + 3 + i * 0.6, lin))} y={1010 - i * 20} s={0.9} seed={40 + i * 3} brolly={1} mood="happy" go={1} />
+              <Tourist key={i} t={t} x={mix(1450, 1950 + i * 120, pr(t, hero + 0.6 + i * 0.6, hero + 3 + i * 0.6, lin))} y={1020 - i * 20} s={1.45} seed={40 + i * 3} brolly={1} mood="happy" go={1} />
             ))}
             <Sparks t={t} n={10} x={kx - 200} y={300} w={400} h={400} seed={2} r={18} />
           </g>
@@ -387,7 +387,7 @@ const S3: React.FC<T> = ({t}) => {
           {[...Array(5)].map((_, i) => {
             const a = cloud + 0.3 + i * 0.15,
               x = mix(250 + i * 150, -300, pr(t, a, a + 2.4, ei));
-            return <Tourist key={i} t={t} x={x} y={990 + (i % 2) * 30} s={0.85} seed={60 + i} go={1} mood="shock" wet={rain} bag={i === 2} />;
+            return <Tourist key={i} t={t} x={x} y={1000 + (i % 2) * 30} s={1.25} seed={60 + i} go={1.6} mood="shock" wet={rain} bag={i === 2} />;
           })}
           <Splashes t={t} y0={900} y1={1080} o={rain} />
         </Place>
@@ -417,7 +417,7 @@ const S3: React.FC<T> = ({t}) => {
   }
   if (t > forty - 0.2) {
     // outside again: forty people in the rain, holding money up
-    const v = knock(fly(t, [[forty - 0.2, 700, 760, 1.5], [want, 760, 700, 1.32], [LE(3) + 0.6, 820, 680, 1.25]], 0.6), t, short, 12);
+    const v = knock(fly(t, [[forty - 0.2, 640, 720, 1.4], [want, 1100, 660, 1.32], [short - 0.3, 900, 640, 1.15], [LE(3) + 0.6, 880, 640, 1.12]], 0.6), t, short, 12);
     return (
       <g>
         <Paint />
@@ -427,10 +427,6 @@ const S3: React.FC<T> = ({t}) => {
           <ColQueue t={t} n={18} seed={23} x0={330} mood="worry" />
           <Shade x={150} y={990} w={120} />
           <Who t={t} id="kabir_swamped" x={150} y={990} h={560} mood="worry" lx={1} a={sn(t, 0.4) * 2} />
-          {[...Array(6)].map((_, i) => {
-            const q = (t * 0.8 + i * 0.17) % 1;
-            return <Note key={i} x={300 + i * 130 + sn(t, 1, i * 0.2) * 20} y={560 - q * 120} a={sn(t, 0.7, i * 0.3) * 30} s={0.8} />;
-          })}
           <Splashes t={t} y0={880} y1={1100} x0={500} x1={1920} o={0.8} />
         </Place>
         <Silver t={t} o={0.75} seed={4} />
@@ -526,7 +522,7 @@ const S4: React.FC<T> = ({t}) => {
     paid = wd(4, 'paid'),
     six = wd(4, 'six'),
     paying = wd(4, 'paying');
-  const v = fly(t, [[L(4) - 0.4, 500, 620, 1.3], [look + 0.3, 700, 600, 1.15], [suit, 1150, 560, 1.32], [paid, 1180, 520, 1.38], [six + 0.5, 1220, 540, 1.4], [paying, 960, 580, 1.12], [LE(4) + 0.6, 940, 590, 1.16]]);
+  const v = fly(t, [[L(4) - 0.4, 520, 560, 1.28], [look + 0.3, 700, 560, 1.15], [suit, 1150, 540, 1.32], [paid, 1180, 520, 1.38], [six + 0.5, 1220, 530, 1.4], [paying, 960, 560, 1.12], [LE(4) + 0.6, 940, 570, 1.16]]);
   const [hx, hy] = at('suri_sell', SUX, SUY, SUH, ...HANDS.sell);
   const flip = pr(t, six - 0.15, six + 0.35);
   const pocket = at('suri_sell', SUX, SUY, SUH, 600, 560);
@@ -544,14 +540,14 @@ const S4: React.FC<T> = ({t}) => {
           const i = 3 - j,
             x = 860 - i * 250,
             pay = t > paying + i * 0.3;
-          return <Tourist key={i} t={t} x={x} y={1000 - (i % 2) * 24} s={1.9} seed={100 + i} wet={1} money={pay ? 0 : 1} arm={t > six ? 0.9 : 0.3} mood={t > six ? 'shock' : 'worry'} look={t > look ? 1 : -0.5} />;
+          return <Tourist key={i} t={t} x={x} y={985 - (i % 2) * 24} s={1.65} seed={100 + i} wet={1} money={pay ? 0 : 1} arm={t > six ? 0.9 : 0.3} mood={t > six ? 'shock' : 'worry'} look={t > look ? 1 : -0.5} />;
         })}
         {[...Array(4)].map((_, i) => {
           const a = paying + i * 0.3,
             q = pr(t, a, a + 0.7, eio);
           if (t < a || q >= 1) return null;
           const x0 = 860 - i * 250 + 100,
-            y0 = 1000 - (i % 2) * 24 - 360;
+            y0 = 985 - (i % 2) * 24 - 320;
           return <Note key={i} x={mix(x0, pocket[0], q)} y={mix(y0, pocket[1], q) - Math.sin(q * Math.PI) * 180} a={q * 540} s={0.9} />;
         })}
         <Splashes t={t} y0={930} y1={1080} o={0.8} />
@@ -571,8 +567,8 @@ const S5: React.FC<T> = ({t}) => {
     umb = wd(5, 'umbrellas'),
     near = wd(5, 'nearest');
   if (t < umb - 0.2) {
-    const vL = fly(t, [[L(5) - 0.4, 1000, 560, 1.12], [umb, 980, 560, 1.18]]),
-      vR = fly(t, [[L(5) - 0.4, 860, 560, 1.14], [umb, 900, 540, 1.2]]);
+    const vL = fly(t, [[L(5) - 0.4, 1000, 560, 1.1], [moved, 1120, 600, 1.32], [umb, 1100, 600, 1.3]]),
+      vR = fly(t, [[L(5) - 0.4, 760, 580, 1.14], [moved, 780, 600, 1.16], [suit + 0.4, 900, 520, 1.36], [umb, 920, 520, 1.38]]);
     const pocket = at('suri_sell', SUX, SUY, SUH, 600, 560),
       [pkx, pky] = [960 + (pocket[0] - vR.cx) * vR.z, 540 + (pocket[1] - vR.cy) * vR.z];
     // the high price: it starts above the queue at the shop window, goes out of the door, through the rain, into the suit
@@ -645,7 +641,7 @@ const S5: React.FC<T> = ({t}) => {
         <Splashes t={t} y0={880} y1={1100} x0={600} x1={1920} o={0.8} />
       </Place>
       <Silver t={t} o={0.7} seed={8} />
-      <Point t={t} a={near} x={520} y={560} dx={150} dy={-220} s={46}>
+      <Point t={t} a={near} x={520} y={520} dx={180} dy={-330} s={46}>
         NEAREST THE DOOR
       </Point>
     </g>
@@ -663,7 +659,7 @@ const onRoad = (u: number): [number, number, number] => {
   return [mix(a[0], b[0], f), mix(a[1], b[1], f), (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI + 180];
 };
 /** a gentle tilt for a truck facing left along the road */
-const tilt = (a: number) => cl((((a % 360) + 540) % 360) - 180, -22, 22);
+const tilt = (a: number) => -cl((((a % 360) + 540) % 360) - 180, -22, 22);
 const S6: React.FC<T> = ({t}) => {
   const five = wd(6, 'five'),
     arrive = wd(6, 'arrive'),
@@ -721,14 +717,14 @@ const S6: React.FC<T> = ({t}) => {
         <Paint />
         <Place id="lawn" v={v} d={1}>
           <Glow x={1600} y={120} r={700} c="#fff6c8" o={0.6} />
-          <Shade x={kx} y={1004} w={140} />
-          <Who t={t} id="kabir_wise" x={kx} y={1000} h={740} mood={t > nobody ? 'worry' : 'happy'} lx={-0.7} />
-          <Brolly x={px - 10} y={py - 6} s={0.55} open={0} a={-80} />
           {[...Array(5)].map((_, i) => {
             const a = tour - 1.2 + i * 0.8,
               x = mix(2200, -300, pr(t, a, a + 5, lin));
-            return <Tourist key={i} t={t} x={x} y={1050 - (i % 2) * 50} s={1.8} seed={140 + i * 2} go={1} corn={i % 2 === 0} shades={i !== 3} mood="happy" look={-1} />;
+            return <Tourist key={i} t={t} x={x} y={950 - (i % 2) * 30} s={1.45} seed={140 + i * 2} go={1} corn={i % 2 === 0} shades={i !== 3} mood="happy" look={-1} />;
           })}
+          <Shade x={kx} y={1004} w={140} />
+          <Who t={t} id="kabir_wise" x={kx} y={1000} h={740} mood={t > nobody ? 'worry' : 'happy'} lx={-0.7} />
+          <Brolly x={px - 10} y={py - 6} s={0.55} open={0} a={-80} />
         </Place>
         <Motes t={t} n={30} o={0.6} />
       </g>
@@ -805,12 +801,31 @@ const S7: React.FC<T> = ({t}) => {
         <Cup t={t} x={cx - 6} y={cy + 4} s={0.5} steam={t > tried ? 1 : 0.3} />
         {pouring && <path d={`M${sx} ${sy}Q${sx + 20} ${(sy + cy) / 2} ${cx - 10} ${cy - 26}`} stroke="#b8692e" strokeWidth={7} fill="none" strokeLinecap="round" />}
         <Teapot x={fx} y={fy} s={ts} a={tilt} />
+        {/* what he tried: one shop, one price */}
+        {t > tried - 0.2 && up <= 0 && (
+          <g transform={`translate(560 ${400 + sn(t, 1.6) * 6}) scale(${popIn(t, tried - 0.2)})`}>
+            {[[-30, 330, 14], [-10, 290, 22]].map(([x, y, r], i) => (
+              <circle key={i} cx={x} cy={y} r={r} fill="#fff" stroke={INK} strokeWidth={5} />
+            ))}
+            <path d="M-170 140Q-220 60 -150 10Q-140 -70 -40 -60Q20 -110 100 -60Q190 -60 180 30Q230 110 140 160Q60 220 -40 180Q-140 210 -170 140Z" fill="#fff" stroke={INK} strokeWidth={6} />
+            <Board x={0} y={200} s={0.42}>
+              <Price t={t} price="300" />
+            </Board>
+          </g>
+        )}
+        {t > one && up <= 0 && <Cross t={t} a={one + 0.1} x={560} y={400} s={70} />}
         {/* the buyers and the sellers come up behind the counter */}
         {up > 0 &&
           [0, 1, 2, 3, 4, 5].map((i) => {
             const left = i < 3,
               x = left ? 150 + i * 230 : 1180 + (i - 3) * 260;
-            return <Tourist key={i} t={t} x={x} y={mix(1500, 900, pr(t, watch + i * 0.12, watch + i * 0.12 + 0.5, back))} s={1.5} seed={170 + i * 3} money={left ? 1 : 0} brolly={left ? 0 : 0.8} mood="happy" look={left ? 1 : -1} />;
+            const yy = mix(1500, 900, pr(t, watch + i * 0.12, watch + i * 0.12 + 0.5, back));
+            return (
+              <g key={i}>
+                <Tourist t={t} x={x} y={yy} s={1.5} seed={170 + i * 3} money={left ? 1 : 0} arm={left ? 0.6 : 0} mood="happy" look={left ? 1 : -1} />
+                {!left && <Crate x={x + 40} y={yy - 160} s={0.9} />}
+              </g>
+            );
           })}
       </Place>
       <Counter t={t} up={up} />
@@ -831,7 +846,7 @@ const S7: React.FC<T> = ({t}) => {
 /* the price gauge: a brass thermometer with an umbrella for a pointer */
 const Gauge: React.FC<{t: number; x: number; y: number; p: number; o?: number}> = ({t, x, y, p, o = 1}) =>
   o <= 0 ? null : (
-    <g opacity={cl(o)} transform={`translate(${x} ${y})`}>
+    <g opacity={cl(o)} transform={`translate(${x} ${y}) scale(0.72)`}>
       <rect x={-70} y={-40} width={140} height={520} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={7} />
       <rect x={-14} y={0} width={28} height={420} rx={14} fill="#e9dccb" />
       <rect x={-14} y={420 - 420 * p} width={28} height={420 * p} rx={14} fill={RUBY} />
@@ -917,7 +932,7 @@ const S8: React.FC<T> = ({t}) => {
           <Splashes t={t} y0={930} y1={1080} o={dear ? 0.8 : 0.5} />
         </Place>
         <Silver t={t} o={dear ? 0.7 : 0.45} seed={12} />
-        <Gauge t={t} x={1770} y={300} p={p} o={popIn(t, L(8) + 0.2)} />
+        <Gauge t={t} x={1790} y={150} p={p} o={popIn(t, L(8) + 0.2)} />
         <Tag t={t} a={L(8)} b={share - 0.4} x={960} y={150} s={58} c={BLUE}>
           BUYERS
         </Tag>
@@ -973,7 +988,7 @@ const S9: React.FC<T> = ({t}) => {
           <Tourist t={t} x={1000} y={1020} s={1.3} seed={230} money={1} arm={0.8} mood="happy" look={-1} wet={0.5} />
         </Place>
         <Silver t={t} o={0.45} seed={14} />
-        <Gauge t={t} x={1770} y={300} p={0.85} />
+        <Gauge t={t} x={1790} y={150} p={0.85} />
         <Tag t={t} a={L(9)} b={shawl - 0.4} x={960} y={150} s={58} c={RUBY}>
           SELLERS
         </Tag>
@@ -987,7 +1002,7 @@ const S9: React.FC<T> = ({t}) => {
         <Paint />
         <Place id="ridge" v={v} d={1}>
           {[0, 1, 2].map((i) => {
-            const [x, y, a] = onRoad(pr(t, trucks - 0.4 - i * 0.7, higher + 1.6 - i * 0.7, lin));
+            const [x, y, a] = onRoad(pr(t, trucks - 0.4 - i * 1.1, higher + 1.6 - i * 1.1, lin));
             return <Truck key={i} t={t} x={x} y={y} s={mix(0.75, 0.3, cl((1120 - y) / 600))} a={tilt(a)} flip />;
           })}
           <Point t={t} a={deh - 0.1} x={1700} y={1010} dx={-260} dy={-60} s={46}>
@@ -995,7 +1010,7 @@ const S9: React.FC<T> = ({t}) => {
           </Point>
         </Place>
         <Motes t={t} n={24} o={0.5} />
-        <Gauge t={t} x={1770} y={300} p={0.85} />
+        <Gauge t={t} x={1790} y={150} p={0.85} />
       </g>
     );
   }
@@ -1113,7 +1128,9 @@ const S10: React.FC<T> = ({t}) => {
               </g>
             );
           })}
+        <Cloudy t={t} x={1700} y={250} s={0.4} mood={settled ? 'laugh' : 'happy'} lx={-0.8} ly={p < 0.5 ? 0.6 : -0.4} bag={false} />
       </Place>
+      <Motes t={t} n={24} o={0.5} />
       <Tag t={t} a={queue - 0.1} b={high - 0.3} x={1500} y={960} s={52} c={BLUE}>
         TOO LOW: QUEUE
       </Tag>
@@ -1187,7 +1204,7 @@ const S11: React.FC<T> = ({t}) => {
           </g>
         )}
         <Cloudy t={t} x={1180} y={250} s={0.42} mood="sly" rain={1} bag={false} lx={-0.5} />
-        <text x={GB.x + GB.w} y={GB.y + GB.h + 110} textAnchor="end" fontFamily={F} fontWeight={800} fontSize={34} fill={INK} opacity={0.8}>
+        <text x={GB.x + GB.w} y={GB.y + 40} textAnchor="end" fontFamily={F} fontWeight={800} fontSize={34} fill={INK} opacity={0.8}>
           NOT TO SCALE
         </text>
       </Place>
@@ -1233,7 +1250,7 @@ const S12: React.FC<T> = ({t}) => {
     umb = wd(12, 'Umbrellas'),
     them = wd(12, 'themselves');
   if (t < umb - 0.2) {
-    const v = fly(t, [[L(12) - 0.4, 960, 540, 1.08], [caps, 1150, 520, 1.25], [nobody, 1100, 600, 1.2], [keep, 820, 560, 1.15], [umb, 900, 560, 1.12]]);
+    const v = fly(t, [[L(12) - 0.4, 960, 540, 1.08], [caps, 1150, 520, 1.25], [nobody, 1100, 600, 1.2], [keep, 920, 560, 1.12], [umb, 940, 560, 1.1]]);
     const rise = kf(t, [[caps - 0.6, 0], [caps + 0.3, 1]], eo),
       capY = mix(80, 330, pr(t, caps - 0.2, caps + 0.4, back)),
       colTop = Math.max(capY + 14, mix(700, 160, rise));
@@ -1347,7 +1364,7 @@ const S13: React.FC<T> = ({t}) => {
       </g>
     );
   }
-  const v = fly(t, [[shawl - 0.2, 600, 600, 1.38], [corner + 0.5, 640, 600, 1.28], [noon, 950, 560, 1.12], [man, 1120, 560, 1.16], [LE(13) + 0.6, 1000, 560, 1.1]]);
+  const v = fly(t, [[shawl - 0.2, 600, 580, 1.38], [corner + 0.5, 640, 560, 1.28], [noon, 950, 540, 1.12], [man, 1120, 540, 1.16], [LE(13) + 0.6, 1000, 540, 1.1]]);
   const walk = pr(t, home - 0.6, LE(13) + 0.6, lin),
     sx = mix(SUX, SUX - 1500, walk);
   return (
@@ -1357,7 +1374,7 @@ const S13: React.FC<T> = ({t}) => {
         <rect x={-100} y={-60} width={2120} height={1200} fill="#c9d8ee" opacity={0.12} />
         <ShawlShop t={t} x={560} y={545} s={0.8} turn={1} umb={1} lit={pr(t, corner - 0.3, corner + 0.3)} />
         {[0, 1].map((i) => (
-          <Tourist key={i} t={t} x={mix(560 + i * 90, 1150 + i * 260, pr(t, corner + i * 0.5, corner + 3 + i * 0.5, lin))} y={1000 + i * 25} s={1.4} seed={250 + i * 3} brolly={popIn(t, corner + i * 0.5)} mood="happy" go={1} />
+          <Tourist key={i} t={t} x={mix(800 + i * 90, 1250 + i * 260, pr(t, corner + i * 0.5, corner + 3 + i * 0.5, lin))} y={1000 + i * 25} s={1.4} seed={250 + i * 3} brolly={popIn(t, corner + i * 0.5)} mood="happy" go={1} />
         ))}
         <Suri t={t} x={sx} mood={t > man ? 'worry' : 'calm'} open={1 - pr(t, man - 0.4, man + 0.2)} walk={walk > 0 ? 1 : 0} />
         <Splashes t={t} y0={930} y1={1080} o={0.5} />
@@ -1393,14 +1410,14 @@ const S14: React.FC<T> = ({t}) => {
     mostly = wd(14, 'Mostly'),
     end = LE(14);
   const v = fly(t, [
-    [L(14) - 0.4, 1000, 640, 1.38],
-    [who + 0.4, 960, 620, 1.42],
-    [looks, 620, 660, 1.36],
+    [L(14) - 0.4, 1000, 590, 1.36],
+    [who + 0.4, 960, 600, 1.4],
+    [looks, 620, 640, 1.36],
     [shawl + 0.2, 560, 560, 1.4],
-    [cloud + 0.3, 1320, 560, 1.32],
-    [you, 1180, 620, 1.3],
+    [cloud + 0.3, 1400, 520, 1.3],
+    [you, 1180, 590, 1.3],
     [all + 0.3, 960, 560, 1.04],
-    [mostly + 0.5, 1260, 560, 1.22],
+    [mostly + 0.5, 1360, 520, 1.22],
     [end + 2.2, 1100, 560, 1.1],
     [end + 7, 1060, 560, 1.12],
   ]);
@@ -1408,7 +1425,7 @@ const S14: React.FC<T> = ({t}) => {
     [px, py] = at('kabir_wise', kx, 1010, 760, ...HANDS.palm),
     sun = pr(t, mostly - 0.2, mostly + 1.2),
     proud = pr(t, mostly, mostly + 0.5, back),
-    cxx = mix(1700, 1300, pr(t, L(14), mostly, lin));
+    cxx = mix(1980, 1740, pr(t, L(14), mostly, lin));
   return (
     <g>
       <Paint />
@@ -1417,7 +1434,7 @@ const S14: React.FC<T> = ({t}) => {
         <Rainbow p={pr(t, mostly + 0.2, mostly + 2)} x={1350} y={820} r={760} />
         <SunBurst t={t} x={1700} y={110} on={sun * 0.8} r={70} />
         {/* the cloud, walking down the Mall Road */}
-        <Cloudy t={t} x={cxx} y={700} s={0.55 + proud * 0.08} go={t < mostly ? 0.8 : 0} mood={t > mostly ? 'laugh' : t > cloud ? 'smug' : 'happy'} lx={-0.4} rain={0.8 * (1 - sun * 0.6)} proud={proud} />
+        <Cloudy t={t} x={cxx} y={660} s={0.5 + proud * 0.08} go={t < mostly ? 0.8 : 0} mood={t > mostly ? 'laugh' : t > cloud ? 'smug' : 'happy'} lx={-0.4} rain={0.8 * (1 - sun * 0.6)} proud={proud} />
         <ShawlShop t={t} x={560} y={545} s={0.8} turn={1} umb={1} lit={pr(t, shawl - 0.2, shawl + 0.3) * (1 - pr(t, cloud, cloud + 0.4))} />
         {/* the short, happy queue */}
         {[0, 1].map((i) => (
@@ -1436,7 +1453,7 @@ const S14: React.FC<T> = ({t}) => {
       <Silver t={t} o={0.45 * (1 - sun * 0.7)} seed={24} />
       <Motes t={t} n={30} o={0.5 * sun} />
       {t > who - 0.1 && t < looks && (
-        <g transform={`translate(1060 ${330 + sn(t, 1.2) * 6}) scale(${popIn(t, who - 0.1)})`}>
+        <g transform={`translate(1180 ${210 + sn(t, 1.2) * 6}) scale(${popIn(t, who - 0.1)})`}>
           <path d="M-90 -60H90Q110 -60 110 -40V30Q110 50 90 50H20L-10 86L-4 50H-90Q-110 50 -110 30V-40Q-110 -60 -90 -60Z" fill="#fff" stroke={INK} strokeWidth={6} />
           <text y={18} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={70} fill={RUBY}>
             WHO?
