@@ -86,7 +86,7 @@ def match(text, near, english=True):
         if k == len(said) - 1 or re.search(r'[.!?।॥]["\'”’)]*$', w):
             s = range(a, k + 1)
             one = [state[q] for q in s if state[q] != 'heard'] == ['other']
-            if state[k] is None and len(s) == 1 or len(s) > 1 and not one and sum(len(x[q]) for q in s if state[q] == 'heard') < .4 * sum(len(x[q]) for q in s):
+            if state[k] != 'heard' and len(s) == 1 or len(s) > 1 and not one and sum(len(x[q]) for q in s if state[q] == 'heard') < .4 * sum(len(x[q]) for q in s):
                 gone.update(s)
             a = k + 1
     runs = []
