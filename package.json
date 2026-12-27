@@ -1,7 +1,7 @@
 {
   "name": "ncert-video-kit",
   "version": "1.0.0",
-  "description": "Turn any NCERT chapter, Classes 1-12, into a short animated lesson for about a dollar.",
+  "description": "Turn an NCERT chapter into an animated lesson of two to four minutes for about a dollar.",
   "type": "module",
   "private": true,
   "license": "MIT",
