@@ -101,9 +101,9 @@ const S0: React.FC<T> = ({t}) => {
       {iris < 1 && (
         <g>
           <Place id="home" v={v} d={1}>
-            <Glow x={300} y={420} r={260} c="#ffd27a" o={0.7 + 0.05 * sn(t, 2)} />
-            <Glow x={1145} y={400} r={240} c="#ffd27a" o={0.65} />
-            <Glow x={30} y={470} r={340} c="#fff0b8" o={pr(t, safe - 0.3, safe + 0.3)} />
+            <Glow x={448} y={638} r={260} c="#ffd27a" o={0.7 + 0.05 * sn(t, 2)} />
+            <Glow x={1722} y={585} r={240} c="#ffd27a" o={0.65} />
+            <Glow x={8} y={550} r={340} c="#fff0b8" o={pr(t, safe - 0.3, safe + 0.3)} />
             <Rays x={10} y={470} n={12} r={700} c="#fff3c4" o={0.35 * pr(t, safe - 0.3, safe + 0.4)} a={t * 4} />
             <GoldBar x={14} y={455} w={34} />
             <GoldBar x={14} y={505} w={34} />
@@ -1411,16 +1411,16 @@ const S14: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="home" v={v} d={1}>
-        <Glow x={300} y={420} r={260} c="#ffd27a" o={0.75 + 0.05 * sn(t, 2)} />
-        <Glow x={1145} y={400} r={240} c="#ffd27a" o={0.7} />
+        <Glow x={448} y={638} r={260} c="#ffd27a" o={0.75 + 0.05 * sn(t, 2)} />
+        <Glow x={1722} y={585} r={240} c="#ffd27a" o={0.7} />
         {/* the sea, remembered, in the window */}
         {mem > 0 && (
           <g opacity={mem * 0.75}>
             <clipPath id="win14">
-              <rect x={578} y={232} width={222} height={190} />
+              <path d="M863 350H927V421H863ZM941 350H1132V421H941ZM1146 350H1204V421H1146ZM863 433H927V630H863ZM941 433H1132V630H941ZM1146 433H1204V630H1146Z" />
             </clipPath>
             <g clipPath="url(#win14)">
-              <Pic id="shore" x={470} y={180} w={440} />
+              <Pic id="shore" x={780} y={345} w={520} />
             </g>
           </g>
         )}
@@ -1451,7 +1451,7 @@ const S14: React.FC<T> = ({t}) => {
               </g>
             </g>
             <clipPath id="arm14">
-              <path d="M-200 -400H2400V1010H492V893H-200Z" />
+              <path d="M-200 -400H2400V914H492V893H-200Z" />
             </clipPath>
             <g clipPath="url(#arm14)">
               <Person t={t} id="naina_table" x={N14.x + 190 + reach * 6} y={N14.y - 50} s={N14.s} mood={t > thinks - 0.1 ? 'happy2' : 'calm'} lx={t > then ? 0.4 : 1} ly={t > then && t < thinks ? -0.4 : 0.3} seed={0.4} />

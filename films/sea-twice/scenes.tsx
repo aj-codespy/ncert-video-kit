@@ -1107,7 +1107,7 @@ const Pole: React.FC<{x: number; y: number; h?: number}> = ({x, y, h = 360}) => 
       <rect key={i} x={-12} y={-(i + 1) * 30} width={24} height={30} fill={i % 2 ? '#ffffff' : '#ffb02e'} />
     ))}
     <path d={`M12 -150H40M12 -300H40`} strokeWidth={5} />
-    <Txt x={58} y={-140} s={28} c={INK}>
+    <Txt x={96} y={-140} s={30} c={INK}>
       1 m
     </Txt>
     <circle cy={-h - 14} r={14} fill={CORAL} />
@@ -1137,14 +1137,14 @@ const S11: React.FC<T> = ({t}) => {
         <Place id="openocean" v={v} d={1}>
           <Pole x={1020} y={860} />
           {/* the sea at the pole: it climbs less than a metre */}
-          <rect x={1006} y={800 - lv} width={28} height={60 + lv} fill="#1f6fa8" opacity={0.6} />
-          <ellipse cx={1020} cy={800 - lv} rx={70 + 6 * sn(t, 1.2)} ry={14} fill="none" stroke="#ffffff" strokeWidth={6} opacity={0.85} />
-          <ellipse cx={1020} cy={800 - lv} rx={110 + 10 * sn(t, 1.6)} ry={22} fill="none" stroke="#ffffff" strokeWidth={4} opacity={0.4} />
+          <rect x={1006} y={848 - lv} width={28} height={12 + lv} fill="#1f6fa8" opacity={0.6} />
+          <ellipse cx={1020} cy={848 - lv} rx={70 + 6 * sn(t, 1.2)} ry={14} fill="none" stroke="#ffffff" strokeWidth={6} opacity={0.85} />
+          <ellipse cx={1020} cy={848 - lv} rx={110 + 10 * sn(t, 1.6)} ry={22} fill="none" stroke="#ffffff" strokeWidth={4} opacity={0.4} />
           {t > less - 0.2 && (
             <g opacity={pr(t, less - 0.2, less + 0.2)} stroke={INK} strokeLinecap="round">
-              <path d={`M1100 800V${800 - lv}`} strokeWidth={14} />
-              <path d={`M1100 800V${800 - lv}`} stroke={GOLD} strokeWidth={7} />
-              <path d="M1086 800H1114" strokeWidth={6} />
+              <path d={`M1078 848V${848 - lv}`} strokeWidth={14} />
+              <path d={`M1078 848V${848 - lv}`} stroke={GOLD} strokeWidth={7} />
+              <path d="M1064 848H1092" strokeWidth={6} />
             </g>
           )}
           {/* a little boat riding the swell */}

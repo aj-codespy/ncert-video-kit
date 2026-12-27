@@ -109,8 +109,8 @@ const PAN: P = [1171, 975],
   PS = 0.75;
 const ON_PAN: P = [1171, 956]; // where a paratha lies on the pan
 const kat = (id: Pose, x: number, y: number, px: number, py: number, gh = KG) => at(id, x, y, gh, px, py);
-/** with reach: the island lets his reaching arm show over its top */
-const NOTCH = 'M-200 952L884 952L892 1006L1130 1006L1130 952L1990 952L2100 1200L-200 1200Z';
+/** with reach: only his reaching arm comes over the top of the island (the part of the picture inside this shape is the arm and nothing else) */
+const ARM_ON_TOP = 'M825 930L1300 930L1300 1068L810 1068L807.5 1004L801.5 992L809.5 967Z';
 const Kitchen: React.FC<{t: number; v: View; heat?: number; children?: any; front?: any; flame?: number; reach?: boolean}> = ({t, v, heat = 1, children, front, flame = 1, reach}) => (
   <g>
     <Place id="kitchen" v={v} d={1}>
@@ -121,8 +121,19 @@ const Kitchen: React.FC<{t: number; v: View; heat?: number; children?: any; fron
       <polygon points="1380,0 1700,0 1300,900 980,900" fill="#fff6d0" opacity={0.18 + 0.04 * sn(t, 4)} />
       {children}
     </Place>
-    <Front id="kitchen" v={v} d={1} clip={reach ? NOTCH : ISLAND} cid={reach ? "isln" : "isl"} />
+    <Front id="kitchen" v={v} d={1} clip={ISLAND} cid="isl" />
     <Place id="kitchen" v={v} d={1} op={0}>
+      {reach && (
+        <g>
+          <Shadow x={945} y={1046} w={250} o={0.16} />
+          <clipPath id="armtop">
+            <path d={ARM_ON_TOP} />
+          </clipPath>
+          <g clipPath="url(#armtop)">
+            <Kid t={t} id="reach" x={AX} y={AY} gh={KG} mood="sly" lx={0.9} ly={0.7} />
+          </g>
+        </g>
+      )}
       <Shadow x={1265} y={1004} w={230} o={0.18} />
       <Hob t={t} x={1265} y={1000} s={0.85} flame={flame} />
       <Pan t={t} x={PAN[0]} y={PAN[1]} s={PS} heat={heat} />
