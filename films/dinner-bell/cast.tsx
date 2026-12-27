@@ -525,8 +525,8 @@ export const Fountain: React.FC<{t: number; x: number; y: number; p: number; s?:
         <g key={d}>
           {[...Array(9)].map((_, i) => {
             const q = ((t * 1.4 + i / 9) % 1) * cl(p * 1.4),
-              X = x + d * 170 * s * q,
-              Y = y - (Math.sin(q * Math.PI) * (Math.abs(d) < 1 ? 120 : 80) - q * 160) * s * p;
+              X = x + d * 220 * s * q,
+              Y = y - (Math.sin(q * Math.PI) * (Math.abs(d) < 1 ? 60 : 40) - q * 200) * s * p;
             return <Drop key={i} x={X} y={Y} r={(10 + 4 * rnd(i + d * 3)) * s * p} o={q > 0.85 ? (1 - q) * 6 : 1} />;
           })}
         </g>

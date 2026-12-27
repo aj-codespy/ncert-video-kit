@@ -52,6 +52,7 @@ const S0: React.FC<T> = ({t}) => {
       <Stage id="dining" v={v}>
         <Bell t={t} x={BX} y={BY} s={0.62} shadow halo={pr(t, din - 0.1, din + 0.5) * (0.85 + 0.15 * sn(t, 1.2))} a={t > din ? sn(t - din, 0.5) * 6 * cl(1 - (t - din) / 2) : 0} />
         <Toffee t={t} id="toffee_sit" x={TX} y={TY} h={H} a={t > beg - 0.3 && t < bark + 1 ? -1.5 : 0} />
+        {t > wd(0, 'dignity') - 0.2 && t < beg && <Sparks t={t} n={7} x={TX - 260} y={TY - 600} w={360} h={200} />}
         {t > beg - 0.5 && t < bark + 1.2 && <Samosa x={sx} y={TY + 50} a={(sx - 900) * 0.6} s={1.6} />}
         {hp > 0 && (
           <g transform={`translate(${hx} ${hy}) scale(${hp * (1 + 0.08 * Math.abs(sn(t, 0.8)))})`} opacity={1 - pr(t, bell, bell + 0.5)}>
@@ -116,8 +117,8 @@ const S1: React.FC<T> = ({t}) => {
           ))}
         {t < ring - 0.4 && <Meher t={t} id="meher_ring" x={mx} y={1040 - bob} h={H} mood="happy2" lx={0.8} />}
         {t < ring - 0.4 && <HeldBell t={t} x={hx} y={hy - 20} s={0.0001} />}
-        <Ding t={t} a={ring + 0.05} x={hx} y={hy + 80} r={170} />
-        <Ding t={t} a={ring + 0.6} x={hx} y={hy + 80} r={150} />
+        <Ding t={t} a={ring + 0.05} x={hx + 30} y={hy + 90} r={130} />
+        <Ding t={t} a={ring + 0.6} x={hx + 30} y={hy + 90} r={115} />
         {/* drool: one drop, all the way down into the bowl */}
         <Drool t={t} a={dro - 0.5} x={ox} y={oy} r={15} fall={TY - oy - 10} />
         <Drool t={t} a={ring + 0.3} x={ox} y={oy} r={11} fall={TY - oy - 10} />
@@ -170,7 +171,7 @@ const S2: React.FC<T> = ({t}) => {
         </g>
         <HeldBell t={t} x={hx} y={hy - 20} s={0.7} a={t > ding ? Math.sin((t - ding) * 9) * 22 * cl(1 - (t - ding) / 2) : -8} ring={t > ding && t < ding + 1.4 ? 1 : 0} />
         <Meher t={t} id="meher_ring" x={1150} y={1040} h={H} mood={t > how ? 'worry' : 'sly'} lx={0.9} ly={0.3} />
-        <Ding t={t} a={ding} x={hx} y={hy + 80} r={260} n={4} />
+        <Ding t={t} a={ding} x={hx + 30} y={hy + 90} r={170} n={4} />
         {/* the ding travels to his ear, then his mouth waters */}
         {t > ding && t < ding + 1.2 && (
           <g opacity={1 - pr(t, ding + 0.9, ding + 1.2)}>
@@ -345,7 +346,7 @@ const S4: React.FC<T> = ({t}) => {
         {t > tests - 0.15 && <Meher t={t} id={t > fount - 0.2 ? 'meher_laugh' : 'meher_ring'} x={MX - 500 * (1 - walkIn)} y={1050} h={H} mood={t > fount - 0.2 ? 'laugh' : 'happy2'} lx={0.8} hop={Math.abs(Math.sin(walkIn * Math.PI * 4)) * 16 * (walkIn < 1 ? 1 : 0)} />}
         <Drool t={t} a={sal - 0.1} x={mx} y={my} r={15} fall={KY - my - 10} />
         <Drool t={t} a={ur + 0.1} x={mx} y={my} r={13} fall={KY - my - 10} />
-        {t > tests - 0.15 && fly1 < 1 && <Biscuit x={bx} y={by + 20} s={1.2} a={fly1 * 540 - 20} />}
+        {t > tests - 0.15 && fly1 < 0.86 && <Biscuit x={bx} y={by + 20} s={1.2} a={fly1 * 540 - 20} />}
         <Fountain t={t} x={mx} y={my + 10} p={fp} s={1.1} />
         {/* a graduation cap he does not need */}
         {cap > 0 && capOff < 1 && (
@@ -415,12 +416,12 @@ const S5: React.FC<T> = ({t}) => {
         {t > note && t < note + 1.2 && <Ding t={t} a={note} x={fb[0]} y={fb[1]} r={110} c="#5d8cf0" />}
       </Stage>
       <Motes t={t} n={30} c="#ffffff" o={0.6} r={4} vx={20} />
-      <Word t={t} a={nothing - 0.2} b={note - 0.3} x={960} y={150} s={60}>
+      <Word t={t} a={nothing - 0.2} b={note - 0.3} x={1300} y={200} s={60}>
         a new sound
       </Word>
       <g opacity={pr(t, neu - 0.2, neu + 0.2)}>
-        <Card t={t} x={960} y={220} s={popIn(t, neu - 0.1) * 0.9} icon="note" label="NS" tone="#8a96a8" a={-4} />
-        <Word t={t} a={neu} x={960} y={470} s={44} c="#5a6678">
+        <Card t={t} x={1180} y={220} s={popIn(t, neu - 0.1) * 0.9} icon="note" label="NS" tone="#8a96a8" a={-4} />
+        <Word t={t} a={neu} x={1180} y={470} s={44} c="#5a6678">
           neutral stimulus
         </Word>
       </g>
@@ -439,7 +440,7 @@ const S6: React.FC<T> = ({t}) => {
     alone = wd(6, 'alone'),
     cs = wd(6, 'stimulus'),
     cr = wd(6, 'response');
-  const v = fly(t, [[L(6) - 0.4, 900, 520, 1.2], [pair + 0.4, 960, 580, 1.06], [again, 1060, 620, 1.1], [met - 0.5, 700, 520, 1.12], [met + 0.3, 380, 400, 1.45], [soon - 0.3, 960, 580, 1.08], [alone + 0.4, 1330, 700, 1.36], [cs - 0.3, 1300, 680, 1.3], [cs + 0.3, 1060, 620, 1.1], [LE(6) + 0.6, 1080, 620, 1.12]]);
+  const v = fly(t, [[L(6) - 0.4, 900, 520, 1.2], [pair + 0.4, 960, 580, 1.06], [again, 1060, 620, 1.1], [met - 0.5, 700, 520, 1.12], [met + 0.3, 560, 460, 1.25], [soon - 0.3, 960, 580, 1.08], [alone + 0.4, 1330, 700, 1.36], [cs - 0.3, 1300, 680, 1.3], [cs + 0.3, 1060, 620, 1.1], [LE(6) + 0.6, 1080, 620, 1.12]]);
   const W = 230,
     SP = 290,
     NOW = 1390,
@@ -569,7 +570,7 @@ const S7: React.FC<T> = ({t}) => {
   const [hx, hy] = mAt('meher_ring', MXh, HY + 10, H, HAND.ring[0], HAND.ring[1]),
     turn = t > seven - 0.1;
   const [ox, oy] = turn ? mouthOf('toffee_turn', HX, HY, H, true) : mouthOf('toffee_sit', HX, HY, H);
-  const bowlX = mix(2100, HX - 220, pr(t, sil - 0.5, sil + 0.6, eo));
+  const bowlX = mix(2100, HX - 330, pr(t, sil - 0.5, sil + 0.6, eo));
   return (
     <g>
       <Paint />
@@ -579,7 +580,7 @@ const S7: React.FC<T> = ({t}) => {
         <HeldBell t={t} x={hx} y={hy - 20} s={0.7} a={swing} ring={ringing ? 1 : 0} />
         <Meher t={t} id="meher_ring" x={MXh} y={HY + 10} h={H} mood={t > seven ? 'happy2' : t > inn ? 'sly' : 'happy'} lx={0.8} />
         {rings.map((r, i) => (
-          <Ding key={i} t={t} a={r} x={hx} y={hy + 80} r={150} c={i > 3 ? '#e8c87a' : '#ffc93a'} />
+          <Ding key={i} t={t} a={r} x={hx + 30} y={hy + 90} r={110} c={i > 3 ? '#e8c87a' : '#ffc93a'} />
         ))}
         {turn ? <Toffee t={t} id="toffee_turn" x={HX + 30} y={HY} h={H} flip sq={pr(t, seven - 0.1, seven + 0.3, back) < 1 ? 0.4 : 0} /> : <Toffee t={t} id="toffee_sit" x={HX} y={HY} h={H} />}
         <Trickle t={t} x={ox} y={oy} on={t > one - 0.2 && t < three + 0.8 ? (t < three - 0.2 ? 1.3 : 0.6) : 0} rate={t < three - 0.2 ? 2.2 : 0.9} fall={HY - oy - 10} />
@@ -652,7 +653,7 @@ const S8: React.FC<T> = ({t}) => {
         ) : (
           <Meher t={t} id="meher_ring" x={MX} y={HY + 10} h={H} mood={t > again ? 'shock' : 'sly'} lx={0.8} />
         )}
-        <Ding t={t} a={rg} x={hx} y={hy + 80} r={180} n={4} />
+        <Ding t={t} a={rg} x={hx + 30} y={hy + 90} r={120} n={4} />
         {sit ? <Toffee t={t} id="toffee_sit" x={TX8} y={HY} h={H} sq={pr(t, again - 0.15, again + 0.2) < 1 ? 0.5 : 0} /> : <Toffee t={t} id="toffee_tilt" x={TX8} y={HY} h={H * 1.02} />}
         <Drool t={t} a={again - 0.2} x={ox} y={oy} r={16} fall={HY - oy - 10} />
         <Drool t={t} a={again + 0.9} x={ox} y={oy} r={13} fall={HY - oy - 10} />
@@ -707,7 +708,6 @@ const S9: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Stage id="dining" v={knock(v, t, l1, 8)}>
-        <Clock x={1835} y={527} s={0.9} h={8} m={0} />
         {/* the after-dinner plate, with the bell lying on it */}
         {plate > 0 && (
           <g transform={`translate(${BX - 60} ${BY}) scale(${plate * 1.3})`}>
@@ -726,10 +726,10 @@ const S9: React.FC<T> = ({t}) => {
         <Toffee t={t} id="toffee_sit" x={TX} y={TY} h={H} sq={t > l1 && t < l1 + 0.3 ? 0.5 : 0} />
         <HeldBell t={t} x={hx} y={hy - 20} s={0.7} a={swing} ring={ring1 ? 1 : ring2 ? 0.3 : 0} />
         <Meher t={t} id="meher_ring" x={MX} y={1040} h={H} mood={t > hardly ? 'worry' : 'happy2'} lx={0.8} />
-        {[0, 1, 2, 3, 4, 5, 6].map((i) => (r1 + i * 0.45 < l1 ? <Ding key={i} t={t} a={r1 + i * 0.45} x={hx} y={hy + 80} r={160} /> : null))}
+        {[0, 1, 2, 3, 4, 5, 6].map((i) => (r1 + i * 0.45 < l1 ? <Ding key={i} t={t} a={r1 + i * 0.45} x={hx + 30} y={hy + 90} r={110} /> : null))}
         {ring2 && <Ding t={t} a={r2} x={hx} y={hy + 80} r={90} c="#c8b8a0" n={2} w={5} />}
         <Drool t={t} a={l1 - 0.5} x={ox} y={oy} r={16} fall={TY - oy - 10} />
-        <Meter t={t} x={TX + 230} y={TY} h={260} level={lvl} />
+        <Meter t={t} x={1270} y={TY} h={250} level={lvl} />
       </Stage>
       <Air t={t} />
       {/* the two orders, as bars: not to scale */}
@@ -855,7 +855,7 @@ const S10: React.FC<T> = ({t}) => {
           </Stage>
           <Motes t={t} n={24} c="#ffffff" o={0.5} r={3.6} vx={18} />
           {cyc > 0 && cyc < 1 && <Cycle t={t} x={mix(-500, 2400, cyc)} y={980} ring={t > bic && t < bic + 0.8 ? 1 : 0} />}
-          <Ding t={t} a={bic} x={mix(-500, 2400, pr(bic, bic - 0.8, bic + 1.4, lin)) + 150} y={900} r={140} />
+          <Ding t={t} a={bic} x={mix(-500, 2400, cyc) + 150} y={914} r={120} />
           {/* three sounds, laid side by side: they look alike */}
           <g opacity={pr(t, alike - 0.3, alike) * (1 - pr(t, cut - 0.2, cut + 0.1))}>
             {['#ffc93a', '#3fd0a0', '#ff8a3a'].map((c, i) => (
@@ -956,7 +956,7 @@ const S11: React.FC<T> = ({t}) => {
           <Meher t={t} id="meher_ring" x={SX} y={SY} h={H} mood="sly" lx={0.5} ly={-0.3} hop={Math.abs(sn(t, 0.7)) * 6} />
         ))}
         {phoneOn && <Phone t={t} x={px + 6} y={py - 50} s={0.62} a={-12} on={pr(t, ping - 0.1, ping + 0.1)} ping={pr(t, app - 0.2, app + 0.2, back)} />}
-        <Ding t={t} a={ping} x={px} y={py - 60} r={130} c="#e8553f" />
+        <Ding t={t} a={ping} x={px - 10} y={py - 60} r={80} c="#e8553f" />
         <Drool t={t} a={wat - 0.1} x={lx} y={ly} r={12} fall={140} />
         {turned ? <Toffee t={t} id="toffee_turn" x={DXs} y={DYs} h={H} sq={pr(t, turns + 0.25, turns + 0.6) < 1 ? 0.35 : 0} /> : <Toffee t={t} id="toffee_sit" x={DXs} y={DYs} h={H} a={t > turns - 0.2 ? 2 : 0} />}
       </Stage>
@@ -994,7 +994,7 @@ const S12: React.FC<T> = ({t}) => {
         <Toffee t={t} id="toffee_turn" x={DXs} y={DYs} h={H} />
         {[...Array(12)].map((_, i) => {
           const a = hund - 1.0 + i * 0.15;
-          return <Ding key={i} t={t} a={a} x={px} y={py - 60} r={90 + rnd(i) * 60} c="#e8553f" n={1} w={6} />;
+          return <Ding key={i} t={t} a={a} x={px - 10} y={py - 60} r={60 + rnd(i) * 30} c="#e8553f" n={1} w={6} />;
         })}
       </Stage>
       <Air t={t} lift={0.1} />
@@ -1033,7 +1033,7 @@ const S12: React.FC<T> = ({t}) => {
           <Pizza x={0} y={0} s={1.7} a={180} stretch={0} />
           {[0, 1, 2].map((i) => {
             const q = (t * 0.6 + i / 3) % 1;
-            return <path key={i} d={`M${(i - 1) * 110} ${-280 - q * 140}q24 -30 0 -60q-24 -30 0 -60`} stroke="#fff" strokeWidth={12} fill="none" strokeLinecap="round" opacity={0.6 * Math.sin(q * Math.PI)} />;
+            return <path key={i} d={`M${(i - 1) * 110} ${-280 - q * 140}q24 -30 0 -60q-24 -30 0 -60`} stroke="#fff" strokeWidth={12} fill="none" strokeLinecap="round" opacity={0.6 * pz * pz * Math.sin(q * Math.PI)} />;
           })}
         </g>
       )}
@@ -1159,7 +1159,7 @@ const S14: React.FC<T> = ({t}) => {
           <Meher t={t} id="meher_ring" x={MX} y={1040 + 300 * (1 - pr(t, rg - 0.6, rg - 0.2, eo))} h={H} mood="sly" lx={0.8} />
         ))}
         {shy && <Bell t={t} x={px + 10} y={py - 2} s={0.55} a={-20} />}
-        <Ding t={t} a={rg} x={hx} y={hy + 80} r={180} />
+        <Ding t={t} a={rg} x={hx + 30} y={hy + 90} r={120} />
         <Drool t={t} a={two} x={ox} y={oy} r={15} fall={TY - oy - 10} />
         <Drool t={t} a={two} x={lx} y={ly} r={12} fall={160} />
         {t > dog && <Sparks t={t} n={10} x={ox - 120} y={oy - 300} w={340} h={200} />}
