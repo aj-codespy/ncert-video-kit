@@ -86,14 +86,14 @@ const S0: React.FC<T> = ({t}) => {
         {t > v2 && <Rings t={t} x={mouth[0] + 30} y={mouth[1]} a={v2} n={4} c="#ffc08a" />}
         {kind && <Bubble t={t} x={1520} y={330} r={kind === 'princess' ? 70 : 105} tx={mouth[0] + 70} ty={mouth[1] - 20} kind={kind} jag={kind === 'dragon'} c={kind === 'dragon' ? '#fff0d0' : '#fffaf0'} p={popIn(t, kind === 'dragon' ? v2 : kind === 'princess' ? v3 : v1, 0.3)} />}
       </Inn>
-      <Sunny id="s0" x={0.1} o={0.42 * up} />
+      <Sunny id="s0" x={0.1} o={0.3 * up} />
       <Dim o={0.42 * (1 - up)} />
       <Layer v={v} d={1.25}>
         <Audience
           t={t}
           rows={[
-            {y: 1112, s: 0.62, n: 8, x0: 330, x1: 1620},
-            {y: 1196, s: 0.86, n: 6, x0: 230, x1: 1700},
+            {y: 1080, s: 0.62, n: 8, x0: 330, x1: 1620},
+            {y: 1170, s: 0.86, n: 6, x0: 230, x1: 1700},
           ]}
           f={(i, row, x) => ({lean: fear * (row === 1 ? 1 : 0.8) * (x > 600 ? 1 : 0.6), hop: t > loud && t < loud + 0.5 ? Math.sin(((t - loud) / 0.5) * Math.PI) * 14 * (1 - row * 0.4) : 0, look: t < job && t > book ? 0 : 0})}
         />
@@ -713,8 +713,8 @@ const S6: React.FC<T> = ({t}) => {
     q2 = pr(t, back2 - 0.3, LE(6) + 0.6, eio);
   const SX = 960,
     SY = 330;
-  const mouth: [number, number] = [520, 620];
-  const ears: [number, number][] = [[1260, 700], [1420, 720], [1560, 700]];
+  const mouth: [number, number] = [560, 760];
+  const ears: [number, number][] = [[1150, 840], [1330, 850], [1500, 840]];
   return (
     <g>
       <Paint />
@@ -728,8 +728,8 @@ const S6: React.FC<T> = ({t}) => {
         <Audience
           t={t}
           rows={[
-            {y: 1030, s: 0.6, n: 5, x0: LX - 300, x1: LX + 300},
-            {y: 1030, s: 0.6, n: 5, x0: RX - 300, x1: RX + 300},
+            {y: 1060, s: 0.82, n: 4, x0: LX - 260, x1: LX + 260},
+            {y: 1060, s: 0.82, n: 4, x0: RX - 260, x1: RX + 260},
           ]}
           f={(i, row) => ({book: row === 1 ? 1 : 0, look: row === 0 ? 0.6 : -0.6, hop: t > into && t < into + 0.4 ? Math.sin(((t - into) / 0.4) * Math.PI) * 10 : 0})}
           seed={11}
@@ -742,7 +742,7 @@ const S6: React.FC<T> = ({t}) => {
         )}
         {t > mouths - 0.6 && t < into + 0.2 && (
           <g>
-            <Bubble t={t} x={mix(mouth[0], SX, q1)} y={mix(mouth[1] - 120, SY, q1) - Math.sin(q1 * Math.PI) * 140} r={mix(80, 40, q1)} tx={mouth[0]} ty={mouth[1]} kind="dragon" p={popIn(t, mouths - 0.6) * (1 - pr(t, into, into + 0.2))} />
+            <Bubble t={t} x={mix(mouth[0], SX, q1)} y={mix(mouth[1] - 120, SY, q1) - Math.sin(q1 * Math.PI) * 140} r={mix(80, 40, q1)} tx={mix(mouth[0], SX, q1) - 40} ty={mix(mouth[1] - 120, SY, q1) - Math.sin(q1 * Math.PI) * 140 + 110} kind="dragon" p={popIn(t, mouths - 0.6) * (1 - pr(t, into, into + 0.2))} />
           </g>
         )}
         {t > back2 - 0.3 &&
@@ -829,7 +829,7 @@ const S7: React.FC<T> = ({t}) => {
         {PORTRAIT(t, 900, 300, 'II', popIn(t, every + 0.2))}
         {PORTRAIT(t, 1180, 330, 'III', popIn(t, wd(7, 'Anselmo', 2)))}
         {t > wd(7, 'exactly') && (
-          <g transform={`translate(900 520) rotate(-8) scale(${popIn(t, wd(7, 'exactly'))})`}>
+          <g transform={`translate(900 330) rotate(-8) scale(${popIn(t, wd(7, 'exactly'))})`}>
             <rect x={-200} y={-46} width={400} height={92} rx={14} fill="none" stroke={VERM} strokeWidth={10} />
             <text textAnchor="middle" y={22} fontFamily={fontFamily} fontWeight={800} fontSize={62} fill={VERM}>
               IDENTICAL
@@ -839,8 +839,8 @@ const S7: React.FC<T> = ({t}) => {
         <ellipse cx={AX} cy={AY + 2} rx={140} ry={16} fill="#2a0f04" opacity={0.3} />
         <Kid t={t} id="anselmo_read" x={AX} y={AY} gh={AH} a={sn(t, 1.2) * 2} mood={t > loud ? 'happy2' : 'calm'} lx={0.5} />
         <Book t={t} x={px} y={py + 4} w={180} open={1} fy={0.62} a={-4} seed={5} />
-        <NameCard x={AX - 210} y={AY - 10} s={0.8} text={t < swap + 0.2 ? 'I' : 'III'} />
-        <Poof t={t} a={swap} x={AX} y={AY - 320} r={260} n={14} c="#fff4dc" />
+        <NameCard x={AX - 230} y={AY - 90} s={0.8} text={t < swap + 0.2 ? 'I' : 'III'} />
+        <Poof t={t} a={swap} x={AX} y={AY - 420} r={150} n={9} c="#fff4dc" />
         <Calendar t={t} x={330} y={420} s={0.8 * popIn(t, gen - 0.2) * (1 - pr(t, grand + 0.6, grand + 0.9))} pages={['year 0', 'year 10', 'year 20', 'year 30', 'year 40', 'year 50']} p={pr(t, gen - 0.1, grand)} />
         <ellipse cx={LX} cy={LY + 2} rx={130} ry={16} fill="#2a0f04" opacity={0.3} />
         <Kid t={t} id="lucia_follow" x={LX} y={LY} gh={AH} mood={t > frowns ? 'worry' : 'calm'} lx={t > follows && t < frowns ? sn(t, 0.8) * 0.8 : -0.3} ly={0.8} a={sn(t, 3) * 0.6} />
@@ -899,7 +899,7 @@ const S8: React.FC<T> = ({t}) => {
           <Book t={t} x={px} y={py + 4} w={120} open={1} fy={0.7} cover="url(#pRoyal)" a={-8} seed={9} />
         </Inn>
         <Layer v={v} d={1.25}>
-          <Audience t={t} rows={[{y: 1170, s: 0.72, n: 8, x0: 160, x1: 1760}]} f={(i, r, x) => ({look: frozen ? (x < 1300 ? 1 : -1) * pr(t, sil - 0.1 + i * 0.04, sil + 0.2 + i * 0.04) : 0, bob: frozen ? 0 : 1, sway: frozen ? 0 : 1})} seed={23} />
+          <Audience t={t} rows={[{y: 1110, s: 0.72, n: 8, x0: 160, x1: 1760}]} f={(i, r, x) => ({look: frozen ? (x < 1300 ? 1 : -1) * pr(t, sil - 0.1 + i * 0.04, sil + 0.2 + i * 0.04) : 0, bob: frozen ? 0 : 1, sway: frozen ? 0 : 1})} seed={23} />
         </Layer>
         <Sunny id="s8" x={0.1} />
         <Pop t={t} a={sil} x={960} y={200} s={110} c="#e0f0ff">
@@ -921,7 +921,7 @@ const S8: React.FC<T> = ({t}) => {
           <g transform={`translate(560 820) scale(${popIn(t, s2, 0.5)})`}>
             <Book t={t} x={0} y={0} w={720} open={1} cover="url(#pRoyal)" seed={9} pic={1} mark={6} />
           </g>
-          <Bubble t={t} x={1420} y={460} r={220} tx={1700} ty={900} kind="monster" p={popIn(t, s2 + 0.3, 0.5)} />
+          <Bubble t={t} x={1420} y={500} r={220} tx={1720} ty={760} kind="monster" p={popIn(t, s2 + 0.3, 0.5)} />
           {/* a reading glass slides over the marked line */}
           <g transform={`translate(${mix(400, 700, glass)} ${mix(500, 650, glass)})`} opacity={popIn(t, check - 0.3)}>
             <circle r={90} fill="#dff4ff" fillOpacity=".35" stroke={INKY} strokeWidth={12} />
@@ -930,16 +930,16 @@ const S8: React.FC<T> = ({t}) => {
             <path d="M64 64L150 150" stroke="url(#pWood)" strokeWidth={18} strokeLinecap="round" />
           </g>
           {t > check + 0.2 && (
-            <g transform={`translate(1420 460) scale(${popIn(t, check + 0.2)})`}>
+            <g transform={`translate(1420 500) scale(${popIn(t, check + 0.2)})`}>
               <path d="M-170 -170L170 170M170 -170L-170 170" stroke={INKY} strokeWidth={54} strokeLinecap="round" />
               <path d="M-170 -170L170 170M170 -170L-170 170" stroke={VERM} strokeWidth={36} strokeLinecap="round" />
             </g>
           )}
         </Layer>
-        <Pop t={t} a={first} x={960} y={150} s={74} c={SAFF}>
+        <Pop t={t} a={first} x={960} y={110} s={70} c={SAFF}>
           for the first time
         </Pop>
-        <Pop t={t} a={check} x={960} y={260} s={96} c="#ffd0b0">
+        <Pop t={t} a={check} x={960} y={990} s={90} c="#ffd0b0">
           someone can check
         </Pop>
       </g>
@@ -1101,7 +1101,7 @@ const S10: React.FC<T> = ({t}) => {
     wrote = wd(10, 'wrote');
   const v =
     t < too - 0.1
-      ? fly(t, [[L(10) - 0.6, 780, 640, 1.55], [grumble, 800, 640, 1.6], [swarm, 1000, 560, 1.1], [corner, 960, 540, 1.04], [too - 0.1, 900, 560, 1.08]])
+      ? fly(t, [[L(10) - 0.6, 860, 640, 1.55], [grumble, 840, 640, 1.6], [swarm, 1000, 560, 1.1], [corner, 960, 540, 1.04], [too - 0.1, 900, 560, 1.08]])
       : fly(t, [[too - 0.1, 760, 640, 1.4], [man, 300, 650, 1.55], [LE(10) + 0.7, 290, 640, 1.62]]);
   const QX = 760,
     QY = 690;
@@ -1115,14 +1115,16 @@ const S10: React.FC<T> = ({t}) => {
         <Shafts t={t} x={40} y={150} w={240} a={20} n={2} o={0.22} />
         {/* the quill's own books, on the other desk */}
         {[...Array(7)].map((_, i) => (
-          <g key={i} transform={`translate(${230 + (i % 2) * 6} ${680 - i * 30})`} strokeLinejoin="round">
+          <g key={i} transform={`translate(${300 + (i % 2) * 6} ${742 - i * 30})`} strokeLinejoin="round">
             <rect x={-80} y={-28} width={160} height={28} rx={4} fill={['url(#pPlum)', 'url(#pRoyal)', '#2f7a5a'][i % 3]} stroke={INKY} strokeWidth={3} />
             <rect x={-74} y={-22} width={6} height={18} fill="url(#pGold)" />
             <rect x={-60} y={-18} width={120} height={8} rx={3} fill="url(#pGold)" opacity=".6" />
           </g>
         ))}
-        <Sheet x={QX - 10} y={QY + 10} w={140} a={-80} lines={6} ink={pr(t, eras, too, lin)} />
-        <Quill t={t} x={QX + 20 + Math.sin(t * 14) * 18 * (t < swarm ? 1 : 0.2)} y={QY - 20 - (t > swarm && t < too ? Math.abs(Math.sin(t * 6)) * 30 : 0)} s={0.8} a={14 + Math.sin(t * 30) * 5} mood={t > man ? 'sour' : t > swarm ? 'worry' : 'sour'} />
+        <g transform={`translate(${QX} ${QY + 30}) scale(1 0.42) rotate(-6)`}>
+          <Sheet x={0} y={0} w={130} lines={8} ink={pr(t, eras, too, lin)} />
+        </g>
+        <Quill t={t} x={QX + Math.sin(t * 14) * 30 * (t < swarm ? 1 : 0.2)} y={QY + 30 - (t > swarm && t < too ? Math.abs(Math.sin(t * 6)) * 30 : 0)} s={0.8} a={14 + Math.sin(t * 30) * 5} mood={t > man ? 'sour' : t > swarm ? 'worry' : 'sour'} />
         {/* books leave the shelves and swarm */}
         {[...Array(30)].map((_, i) => {
           const sx = 1060 + (i % 10) * 85,
@@ -1136,8 +1138,8 @@ const S10: React.FC<T> = ({t}) => {
             cy = 450 + Math.sin(ang * 1.3) * R * 0.45 * (1 + spread * 1.2),
             x = mix(sx, cx, q),
             y = mix(sy, cy, q);
-          if (i === 0 && land > 0) return <FlyBook key={i} t={t} x={mix(x, 230, land)} y={mix(y, 440, land)} w={mix(110, 160, land)} seed={i} mood="smug" />;
-          return <FlyBook key={i} t={t} x={x} y={y} w={90 + rnd(i * 7) * 50} seed={i} a={Math.cos(ang) * 14} mood={i % 4 === 0 ? 'cross' : null} />;
+          if (i === 0 && land > 0) return <FlyBook key={i} t={t} x={mix(x, 300, land)} y={mix(y, 500, land)} w={mix(150, 170, land)} seed={i} mood="smug" />;
+          return <FlyBook key={i} t={t} x={x} y={y} w={130 + rnd(i * 7) * 70} seed={i} a={Math.cos(ang) * 14} mood={i % 4 === 0 ? 'cross' : null} />;
         })}
       </Place>
       <Sunny id="s10" x={0.05} />
@@ -1203,7 +1205,7 @@ const S11: React.FC<T> = ({t}) => {
         </clipPath>
         <g clipPath="url(#win11)" opacity={pr(t, miller - 0.3, miller + 0.6)}>
           <rect x={880} y={380} width={160} height={110} fill="#8fb8a0" opacity=".5" />
-          <MillWheel x={960} y={420} r={70} a={(t - miller) * 18} o={0.75} />
+          <MillWheel x={960} y={420} r={70} a={(t - miller) * 18} o={0.55} />
         </g>
         <Shafts t={t} x={760} y={140} w={mix(150, 50, narrow)} a={12} n={3} c="#f4f8ff" o={0.24} />
         {/* the small book on the long table */}
@@ -1216,7 +1218,7 @@ const S11: React.FC<T> = ({t}) => {
         {shadow(arrested - 0.8, 0)}
         {shadow(twice - 0.6, 1)}
       </Place>
-      <Sunny id="s11" x={0.5} y={0.1} o={mix(0.3, 0.12, narrow)} c="#eef4ff" />
+      <Sunny id="s11" x={0.5} y={0.1} o={mix(0.12, 0.04, narrow)} c="#eef4ff" />
       <Pop t={t} a={miller + 0.1} b={s2} x={960} y={880} s={72} c="#eef4ff">
         Menocchio, a miller
       </Pop>
@@ -1249,14 +1251,14 @@ const S12: React.FC<T> = ({t}) => {
   if (t < s2 || (t > s3 && t < s4)) {
     // the list unrolls down the steps; then the swarm pours past it
     const v = t < s2 ? fly(t, [[L(12) - 0.6, 960, 760, 1.35], [index, 960, 740, 1.4], [s2, 960, 720, 1.3]], 0.6) : fly(t, [[s3, 960, 620, 1.1], [s4, 900, 560, 1.06]], 0.6);
-    const roll = pr(t, index - 0.2, index + 1.4, eo);
+    const roll = pr(t, wd(12, 'kept') - 0.2, index + 1.0, eo);
     const L1 = 700 * roll;
     return (
       <g>
         <Paint />
         <Place id="hall" v={v} d={1}>
           <Shafts t={t} x={760} y={140} w={150} a={12} n={3} c="#f4f8ff" o={0.22} />
-          {t > index - 0.3 && (
+          {(
             <g transform="translate(960 690)">
               <path d={`M-150 0H150V${L1}H-150Z`} fill="url(#pParch)" stroke={INKY} strokeWidth={5} />
               {[...Array(Math.floor(L1 / 60))].map((_, i) => (
@@ -1283,8 +1285,11 @@ const S12: React.FC<T> = ({t}) => {
         <Pop t={t} a={yr} b={s2} x={420} y={200} s={120} c={SAFF}>
           1558
         </Pop>
-        <Pop t={t} a={index} b={s2} x={1250} y={170} s={64} c="#ffe8c0">
-          Index of Prohibited Books
+        <Pop t={t} a={index} b={s2} x={1350} y={150} s={66} c="#ffe8c0">
+          Index of
+        </Pop>
+        <Pop t={t} a={index + 0.4} b={s2} x={1350} y={250} s={66} c="#ffe8c0">
+          Prohibited Books
         </Pop>
         <Pop t={t} a={swarm - 0.1} b={s4} x={960} y={160} s={86} c={SAFF}>
           catch a swarm?
@@ -1294,13 +1299,13 @@ const S12: React.FC<T> = ({t}) => {
   }
   if (t < s3) {
     // the bookstall in the square, and the shutters above it open on watching eyes
-    const v = fly(t, [[s2, 1100, 620, 1.3], [watched, 1080, 540, 1.38], [s3, 1060, 540, 1.4]]);
+    const v = fly(t, [[s2, 1100, 580, 1.28], [watched, 1180, 500, 1.36], [s3, 1190, 500, 1.4]]);
     const open = cl(pr(t, watched - 0.3, watched + 0.2, back));
     return (
       <g>
         <Paint />
         <Place id="piazza" v={v} d={1}>
-          <g transform="translate(1080 900)" strokeLinejoin="round">
+          <g transform="translate(960 800)" strokeLinejoin="round">
             <rect x={-260} y={-10} width={520} height={130} fill="url(#pWood)" stroke={INKY} strokeWidth={5} />
             {[...Array(9)].map((_, i) => (
               <rect key={i} x={-240 + i * 54} y={-56} width={40} height={50} rx={3} fill={COVERS[i % COVERS.length]} stroke={INKY} strokeWidth={3} />
@@ -1311,8 +1316,8 @@ const S12: React.FC<T> = ({t}) => {
             ))}
             <path d="M-260 -150V-10M260 -150V-10" stroke={INKY} strokeWidth={10} />
           </g>
-          {[[900, 450], [1040, 430], [1180, 450], [1320, 430]].map(([x, y], i) => (
-            <g key={i} transform={`translate(${x} ${y})`}>
+          {[[1215, 230], [1402, 230], [1215, 440], [1402, 440]].map(([x, y], i) => (
+            <g key={i} transform={`translate(${x} ${y}) scale(0.62 0.9)`}>
               <rect x={-50} y={-40} width={100} height={80} fill="#2a1a2a" stroke={INKY} strokeWidth={4} />
               {[-1, 1].map((d) => (
                 <ellipse key={d} cx={d * 20} cy={0} rx={16} ry={18 * open} fill="#fff" stroke={INKY} strokeWidth={3} />
@@ -1342,7 +1347,7 @@ const S12: React.FC<T> = ({t}) => {
   const lower = pr(t, s4 + 0.2, s5, eio);
   const chart = pr(t, s5, s5 + 0.5, back);
   const sail = pr(t, s5 + 0.3, goa + 0.2, eio);
-  const route: [number, number][] = [[-2, 300], mapXY(45, -6), mapXY(56, 6), mapXY(66, 13), GOA];
+  const route: [number, number][] = [mapXY(40, -8), mapXY(50, 0), mapXY(58, 10), mapXY(66, 14), GOA];
   const along = (q: number): [number, number] => {
     const k = q * (route.length - 1),
       i = Math.min(route.length - 2, Math.floor(k)),
@@ -1367,26 +1372,23 @@ const S12: React.FC<T> = ({t}) => {
             <rect x={-536} y={-376} width={1072} height={752} rx={10} />
           </clipPath>
           <g clipPath="url(#chart12)">
-            <g transform="translate(-520 -180) scale(1.2)">
+            <g transform="translate(-76 -576)">
               <path d={ASIA} fill="url(#pParch)" stroke="#7a5a30" strokeWidth={2} />
               <path d={INDIA} fill="#f2d49a" stroke="#7a5a30" strokeWidth={1.6} />
               <path d={'M' + route.map((p) => p.join(' ')).join('L')} fill="none" stroke={VERM} strokeWidth={5} strokeDasharray="14 10" strokeDashoffset={-t * 20} opacity={0.9} />
-              <g transform={`translate(${shx} ${shy}) scale(${1 / 1.2})`}>
+              <g transform={`translate(${shx} ${shy}) scale(1.4)`}>
                 <path d="M-30 0H30L22 14H-22Z" fill="#8a5a30" stroke={INKY} strokeWidth={3} />
                 <path d="M0 0V-46L26 -6Z" fill={IVORY} stroke={INKY} strokeWidth={3} />
                 <rect x={-24} y={-14} width={14} height={14} fill="url(#pWood)" stroke={INKY} strokeWidth={2} />
               </g>
               {t > goa - 0.1 && (
-                <g transform={`translate(${GOA[0]} ${GOA[1]}) scale(${popIn(t, goa - 0.1) / 1.2})`}>
+                <g transform={`translate(${GOA[0]} ${GOA[1]}) scale(${popIn(t, goa - 0.1)})`}>
                   <Glow x={0} y={0} r={50} c="#ffb040" />
                   <circle r={12} fill={VERM} stroke={INKY} strokeWidth={4} />
                 </g>
               )}
             </g>
           </g>
-          <Txt x={-420} y={330} s={30} c="#3a4a5a">
-            not to scale
-          </Txt>
         </g>
       )}
       <Pop t={t} a={wd(12, 'missionaries') - 0.1} b={s5 + 0.3} x={1100} y={180} s={70} c={SAFF}>
@@ -1412,11 +1414,11 @@ const S13: React.FC<T> = ({t}) => {
     engine = wd(13, 'engine'),
     many = wd(13, 'Many'),
     french = wd(13, 'French');
-  const s2 = wd(13, 'The') - 0.15,
+  const s2 = wd(13, 'writer') - 0.35,
     s3 = many - 0.2;
   const v = t < s2 ? fly(t, [[L(13) - 0.6, 1300, 500, 1.15], [six, 1150, 620, 1.2], [s2, 1100, 640, 1.22]]) : t < s3 ? knock(fly(t, [[s2, 1200, 650, 1.35], [engine, 1200, 600, 1.15], [s3, 1200, 560, 1.06]]), t, engine, 14) : fly(t, [[s3, 500, 520, 1.25], [french, 420, 480, 1.35], [LE(13) + 0.7, 440, 480, 1.38]]);
   const grow = pr(t, engine - 0.2, engine + 0.8, back);
-  const rib = pr(t, french - 0.2, french + 1.2, eo);
+  const rib = pr(t, wd(13, 'historians'), french + 0.6, eo);
   return (
     <g>
       <Paint />
@@ -1433,12 +1435,14 @@ const S13: React.FC<T> = ({t}) => {
                 y = 850 + r * 150;
               return (
                 <g key={r * 10 + i}>
-                  {on > 0 && <Glow x={x} y={y - 120} r={110} c="#fff0a0" o={on * 0.8} />}
-                  <Folk t={t} x={x} y={y} s={0.5} seed={r * 10 + i + 50} book={on} o={0.45 + 0.55 * Math.max(on, lit ? 0 : 0.6)} />
+                  {on > 0 && <Glow x={x} y={y - 110} r={130} c="#fff0a0" o={on} />}
+                  <Folk t={t} x={x} y={y} s={0.5} seed={r * 10 + i + 50} book={on} hop={on * Math.abs(sn(t, 0.7, i * 0.13)) * 10} o={lit && t > a ? 1 : 0.5} />
                 </g>
               );
             }),
           )}
+        {t > six && t < s2 + 0.4 && <Counter x={520} y={760} s={0.6 * popIn(t, six + 0.4)} text="6 of 10" />}
+        {t > eight && t < s2 + 0.4 && <Counter x={540} y={910} s={0.6 * popIn(t, eight + 0.5)} text="8 of 10" />}
         {/* the press grows into a great golden engine */}
         {t > s2 - 0.2 && t < s3 + 0.4 && (
           <g>
@@ -1512,9 +1516,9 @@ const S14: React.FC<T> = ({t}) => {
           <Audience
             t={t}
             rows={[
-              {y: 1040, s: 0.5, n: 9, x0: 300, x1: 1640},
-              {y: 1112, s: 0.62, n: 8, x0: 330, x1: 1620},
-              {y: 1196, s: 0.86, n: 6, x0: 230, x1: 1700},
+              {y: 1010, s: 0.5, n: 9, x0: 300, x1: 1640},
+              {y: 1080, s: 0.62, n: 8, x0: 330, x1: 1620},
+              {y: 1170, s: 0.86, n: 6, x0: 230, x1: 1700},
             ]}
             f={() => ({book: 1, bob: 0.15, sway: 0})}
             seed={0}
@@ -1552,13 +1556,10 @@ const S14: React.FC<T> = ({t}) => {
         <ellipse cx={AX} cy={AY + 2} rx={200} ry={20} fill="#2a0f04" opacity={0.3} />
         <Kid t={t} id="anselmo_quiet" x={AX} y={AY} gh={AH} mood="calm" lx={0.5} ly={1} a={sn(t, 4) * 0.6} />
         <Book t={t} x={lx} y={ly + 4} w={190} open={1} fy={0.55} a={6} seed={3} turn={turn % 1} />
-        <NameCard x={AX - 330} y={AY - 20} s={0.8} text="IX" />
+        <NameCard x={AX - 330} y={AY - 110} s={0.8} text="IX" />
         <Glow x={lx} y={ly - 40} r={180} c="#fff4c0" o={0.5 + 0.1 * sn(t, 2)} />
       </Inn>
       <Sunny id="s14b" x={0.1} />
-      <Pop t={t} a={wd(14, 'nothing') - 0.1} b={LE(14) + 2} x={760} y={200} s={70} c="#e0f0ff">
-        ...
-      </Pop>
       <Pop t={t} a={page} b={LE(14) + 2} x={760} y={300} s={70} c={SAFF}>
         page three
       </Pop>

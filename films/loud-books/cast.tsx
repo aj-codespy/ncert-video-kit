@@ -322,9 +322,13 @@ export const Folk: React.FC<{t: number; x: number; y: number; s?: number; seed?:
       {rnd(seed * 8.3) > 0.5 && <path d="M-40 -124Q0 -108 40 -124" stroke="#fff4dc" strokeWidth={9} fill="none" strokeLinecap="round" />}
       {book > 0 && (
         <g opacity={cl(book * 2)}>
-          {/* the edges of a book held in front, seen past the head */}
-          <path d={`M-92 ${-150 + 10}l-26 -46l60 -14l18 52Z`} fill={cover || COVERS[Math.floor(rnd(seed * 3.9) * COVERS.length)]} stroke={INKY} strokeWidth={4} strokeLinejoin="round" />
-          <path d={`M92 ${-150 + 10}l26 -46l-60 -14l-18 52Z`} fill={cover || COVERS[Math.floor(rnd(seed * 3.9) * COVERS.length)]} stroke={INKY} strokeWidth={4} strokeLinejoin="round" />
+          {/* the corners of a book held in front, peeking past the head */}
+          {[-1, 1].map((d) => (
+            <g key={d} transform={`scale(${d} 1)`}>
+              <path d="M-50 -150L-98 -168L-92 -204L-44 -186Z" fill={cover || COVERS[Math.floor(rnd(seed * 3.9) * COVERS.length)]} stroke={INKY} strokeWidth={4} strokeLinejoin="round" />
+              <path d="M-50 -156L-90 -171L-86 -198L-46 -183Z" fill="#fff6e0" />
+            </g>
+          ))}
         </g>
       )}
       {/* the head */}
@@ -774,7 +778,7 @@ export const CITIES: [string, number, number][] = [
 /** where a city sits on the board: an equirectangular grid, x from 12 W to 26 E, y from 62 N to 35 N */
 export const cityXY = (lon: number, lat: number, w: number, h: number): P => [((lon + 12) / 38) * w - w / 2, ((62 - lat) / 27) * h - h / 2];
 /** warm daylight laid over a painted room (screen blend): keeps interiors sunny. x,y = where the window is */
-export const Sunny: React.FC<{x?: number; y?: number; o?: number; c?: string; id?: string}> = ({x = 0.15, y = 0.2, o = 0.42, c = '#fff1d6', id = 'sun'}) => (
+export const Sunny: React.FC<{x?: number; y?: number; o?: number; c?: string; id?: string}> = ({x = 0.15, y = 0.2, o = 0.3, c = '#fff1d6', id = 'sun'}) => (
   <g style={{mixBlendMode: 'screen'}} pointerEvents="none">
     <defs>
       <radialGradient id={'sn' + id} cx={x} cy={y} r="1.1">
