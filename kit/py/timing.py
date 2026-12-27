@@ -13,6 +13,7 @@ pauses, speed = film.get('pauses', {}), film.get('speed', 1.05)
 norm = lambda x: ''.join(c for c in unicodedata.normalize('NFC', x.lower()) if unicodedata.category(c)[0] in 'LNM')
 gap = lambda i: pauses.get(str(i), pauses.get('default', .7))
 TAIL = film.get('ending', 5.5)
+WPM = 156                                      # words a minute at speed 1, measured on 36 films (kit/lib.mjs uses the same number)
 
 
 def save(lines, words, length, draft):
@@ -25,7 +26,7 @@ def draft():
     t, lines, words = .5, [], []
     for i, x in enumerate(script):
         ws = x.split()
-        d = len(ws) / 152 * 60
+        d = len(ws) / (WPM * speed) * 60
         total = sum(len(w) + 2 for w in ws)
         at = t
         for w in ws:
@@ -34,7 +35,7 @@ def draft():
             at += d * (len(w) + 2) / total
         lines.append(dict(a=round(t, 3), b=round(t + d, 3), text=x))
         t += d + gap(i)
-    save(lines, words, float(int(t + TAIL)), True)
+    save(lines, words, float(int(t + TAIL + .5)), True)
 
 
 def load(i):
