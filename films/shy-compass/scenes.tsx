@@ -145,7 +145,7 @@ const S0: React.FC<T> = ({t}) => {
   }
   // the lecture room in Copenhagen: the compass looks away
   const look = wd(0, 'looked');
-  const v = fly(t, [[then, 960, 560, 1.04], [wd(0, 'lecture'), 980, 760, 1.25], [look, 960, 900, 1.5], [LE(0) + 0.8, 960, 905, 1.55]]);
+  const v = fly(t, [[then, 960, 560, 1.04], [wd(0, 'lecture'), 980, 760, 1.25], [look - 0.2, 960, 930, 1.5], [LE(0) + 0.8, 965, 940, 1.58]]);
   const a = needle(t, 0, [[look, -32]], 2.2);
   return (
     <g>
@@ -160,6 +160,23 @@ const S0: React.FC<T> = ({t}) => {
       </Place>
       <Sun t={t} />
       <Motes t={t} n={30} c="#ffe6a0" o={0.6} r={3.5} />
+      {/* a round window, close on the compass */}
+      {t > look - 0.6 && (
+        <g transform={`translate(1420 400) scale(${pr(t, look - 0.6, look - 0.2, back)})`}>
+          <circle r={292} fill="#3a1606" opacity={0.18} transform="translate(10 14)" />
+          <circle r={292} fill="#fffaf0" stroke={NAVY} strokeWidth={8} />
+          <clipPath id="win0">
+            <circle r={280} />
+          </clipPath>
+          <g clipPath="url(#win0)">
+            <rect x={-300} y={-300} width={600} height={600} fill="#a0612e" />
+            {[...Array(7)].map((_, i) => (
+              <path key={i} d={`M-300 ${-260 + i * 90}C-100 ${-280 + i * 90} 100 ${-240 + i * 90} 300 ${-260 + i * 90}`} stroke="#c07a40" strokeWidth={8} fill="none" />
+            ))}
+            <Compass t={t} x={0} y={10} r={230} a={a} tilt={0.42} turn={90} mood="calm" look={-1} shy={pr(t, look, look + 0.8) * 0.6} glint={1} />
+          </g>
+        </g>
+      )}
       <Flash t={t} a={then} />
     </g>
   );
@@ -173,7 +190,7 @@ const S1: React.FC<T> = ({t}) => {
     but = wd(1, 'But'),
     hun = wd(1, 'hunch'),
     rel = wd(1, 'related');
-  const v = fly(t, [[L(1) - 0.3, 960, 330, 1.45], [el + 0.6, 960, 400, 1.4], [mg - 0.2, 960, 800, 1.3], [wd(1, 'books') + 0.2, 960, 700, 1.12], [str + 0.3, 960, 620, 1.04], [but + 0.6, 1080, 760, 1.18], [hun, 940, 700, 1.22], [rel + 0.6, 960, 640, 1.1]]);
+  const v = fly(t, [[L(1) - 0.3, 960, 300, 1.45], [mg - 0.45, 960, 330, 1.4], [mg + 0.1, 960, 800, 1.3], [wd(1, 'books') + 0.2, 960, 700, 1.12], [str + 0.3, 960, 620, 1.04], [but + 0.6, 1080, 760, 1.18], [hun, 940, 700, 1.22], [rel + 0.6, 960, 640, 1.1]]);
   const ups = [640, 790, 1130, 1280],
     downs = [560, 720, 1200, 1360];
   const turn = t > str;
@@ -281,7 +298,7 @@ const S2: React.FC<T> = ({t}) => {
     const late = t >= stu;
     const v = late
       ? fly(t, [[stu, 1000, 700, 1.1], [yawn - 0.5, 1200, 640, 1.15], [yawn + 0.2, 1450, 620, 1.5], [LE(2) + 0.8, 1460, 610, 1.55]])
-      : fly(t, [[L(2) - 0.3, 900, 620, 1.04], [wd(2, 'students'), 960, 640, 1.08], [bat - 0.2, 1080, 760, 1.25], [held + 0.4, 1020, 850, 1.45], [cur, 1000, 860, 1.5]]);
+      : fly(t, [[L(2) - 0.3, 1380, 660, 1.4], [wd(2, 'students') + 0.3, 1100, 700, 1.3], [bat - 0.2, 1080, 780, 1.25], [held + 0.4, 1020, 850, 1.45], [cur, 1000, 860, 1.5]]);
     const hy = pr(t, yawn - 0.45, yawn - 0.05, back);
     return (
       <g>
@@ -289,9 +306,8 @@ const S2: React.FC<T> = ({t}) => {
         <Place id="lecture" v={v} d={1}>
           <Candles t={t} />
           {/* students' notebooks on the benches */}
-          {late &&
-            [[700, 760], [1100, 720], [880, 640], [1240, 820]].map(([x, y], i) => (
-              <g key={i} transform={`translate(${x} ${y + Math.abs(sn(t, 0.9, i * 0.3)) * -4}) rotate(${-6 + i * 4})`} opacity={popIn(t, stu + 0.2 + i * 0.12)}>
+          {[[700, 760], [1100, 720], [880, 640], [1240, 820], [1460, 770], [1020, 600]].map(([x, y], i) => (
+              <g key={i} transform={`translate(${x} ${y + (late ? Math.abs(sn(t, 0.9, i * 0.3)) * -4 : 0)}) rotate(${-6 + i * 4})`}>
                 <rect x={-46} y={-14} width={92} height={28} rx={3} fill="#fffaf0" stroke={INKY} strokeWidth={3} />
                 <path d="M0 -14V14M-36 -4H-8M8 -4H36M-36 4H-12M8 4H30" stroke="#8a7a60" strokeWidth={2.5} />
               </g>
@@ -320,7 +336,7 @@ const S2: React.FC<T> = ({t}) => {
       <Place id="lecture" v={{...v, z: v.z * 0.75}} d={0.6} />
       <rect width={1920} height={1080} fill="#fff3d6" opacity={0.25} />
       <g transform={`translate(960 540) scale(${v.z / 1.3}) translate(-960 -540)`}>
-        <g transform={`translate(960 640) scale(2.2) translate(-1150 -975)`}>
+        <g transform={`translate(960 700) scale(2.4) translate(-1050 -975)`}>
           <LectureKit t={t} bat={1} wire={1} low={1} on={on} flow={flow} a={a} mood={t > tw && t < tw + 1.6 ? 'shock' : 'calm'} />
         </g>
       </g>
@@ -636,6 +652,9 @@ const S5: React.FC<T> = ({t}) => {
       <Pop t={t} a={pol} b={LE(5) + 2} x={1450} y={900} s={80} c="#ff9fb0" r={-4}>
         politely
       </Pop>
+      <Card t={t} a={as2} b={pol} x={480} y={300} s={56} c="#fff3c4">
+        ACROSS
+      </Card>
       <Flash t={t} a={as2} d={0.2} />
     </g>
   );
@@ -664,24 +683,48 @@ const S6: React.FC<T> = ({t}) => {
   const up = t < rev + 0.15;
   const a = needle(t, -65, [[top + 0.4, -10], [oth - 0.35, 65], [back2 - 0.45, -65]], 1.1);
   if (t < ab) {
-    const v = fly(t, [[L(6) - 0.3, 960, 540, 1.08], [top, 960, 560, 1.0], [oth, 960, 560, 1.04], [rev, 960, 540, 1.02], [ab, 960, 560, 1.06]]);
+    // the lab: Oersted watches, and a round window shows the compass from above
+    const v = fly(t, [[L(6) - 0.3, 640, 760, 1.35], [top, 600, 780, 1.4], [rev, 620, 770, 1.38], [ab, 640, 760, 1.42]]);
+    const lift = Math.sin(q * Math.PI);
     return (
       <g>
         <Paint />
-        <Place id="lab" v={{cx: 900, cy: 900, z: 1.5}} d={1} />
-        <rect width={1920} height={1080} fill="#fff6e0" opacity={0.35} />
-        <Layer v={v}>
-          <TopRig t={t} x={960} y={600} r={320} a={a} below={q} up={up} lift={Math.sin(q * Math.PI)} mood={t > rev && t < rev + 1.2 ? 'shock' : 'calm'} seed={4} />
-        </Layer>
-        <Card t={t} a={L(6)} b={top} x={440} y={260} s={50} c="#fff3c4">
+        <Place id="lab" v={v} d={1}>
+          <Behind id="b6" y={850}>
+            <Act t={t} id="oersted_think" x={300} y={1240} gh={760} mood={t > oth ? 'shock' : 'calm'} lx={0.8} ly={0.6} />
+          </Behind>
+          {/* on the table: the wire lies flat, and the compass is set down on it */}
+          <Wire d="M200 975H1000" w={6} on={1} flow={t * 140} back={!up} />
+          <Compass t={t} x={mix(560, 600, q)} y={960 - lift * 70} r={62} a={a} tilt={0.42} turn={90} glint={0.8} mood={t > rev && t < rev + 1.2 ? 'shock' : 'calm'} />
+          {q < 0.5 && <Wire d="M300 908H860" w={6} on={1} flow={t * 140} o={1 - q * 2} />}
+        </Place>
+        {/* the round window */}
+        <g transform="translate(1390 520)">
+          <circle r={392} fill="#3a1606" opacity={0.18} transform="translate(10 14)" />
+          <circle r={392} fill="#fffaf0" stroke={NAVY} strokeWidth={8} />
+          <clipPath id="win6">
+            <circle r={380} />
+          </clipPath>
+          <g clipPath="url(#win6)">
+            <rect x={-400} y={-400} width={800} height={800} fill="#f1d9b0" />
+            {[...Array(9)].map((_, i) => (
+              <path key={i} d={`M-400 ${-380 + i * 95}C-100 ${-400 + i * 95} 100 ${-360 + i * 95} 400 ${-380 + i * 95}`} stroke="#d9b47e" strokeWidth={6} fill="none" />
+            ))}
+            <g transform="translate(-960 -560) ">
+              <TopRig t={t} x={960} y={600} r={250} a={a} below={q} up={up} lift={lift} mood={t > rev && t < rev + 1.2 ? 'shock' : 'calm'} seed={4} />
+            </g>
+          </g>
+        </g>
+        <Card t={t} a={L(6)} b={top} x={1390} y={980} s={46} c="#fff3c4">
           WIRE ABOVE
         </Card>
-        <Card t={t} a={top + 0.2} b={ab} x={440} y={260} s={50} c="#fff3c4">
+        <Card t={t} a={top + 0.2} b={ab} x={1390} y={980} s={46} c="#fff3c4">
           WIRE BELOW
         </Card>
-        <Card t={t} a={rev} b={ab} x={1480} y={260} s={50} c="#ffe0c4" r={3}>
+        <Card t={t} a={rev} b={ab} x={560} y={200} s={50} c="#ffe0c4" r={-3}>
           CURRENT REVERSED
         </Card>
+        <Sun t={t} o={0.12} />
         <Motes t={t} n={24} c="#ffffff" o={0.6} r={3.5} />
       </g>
     );
@@ -733,7 +776,7 @@ const S7: React.FC<T> = ({t}) => {
         <ellipse cx={330} cy={906} rx={34} ry={8} fill="#2a4a10" opacity={0.3} />
         <Apple x={330} y={ay} s={1} a={fall * 40} />
         {/* the magnet pulls a nail straight in, and pushes another magnet straight away */}
-        <g opacity={popIn(t, tw - 0.4) * (1 - pr(t, so + 0.2, so + 0.8))}>
+        <g opacity={popIn(t, tw - 0.4) * (1 - pr(t, so - 0.5, so))}>
           <Bar x={780} y={830} w={200} />
           <Nail x={mix(1160, 950, nail)} y={836} s={0.9} a={180} />
           <Dart a={[1180, 770]} b={[980, 770]} p={pr(t, tw, tw + 0.4)} c="#ffffff" w={10} />
@@ -797,7 +840,7 @@ const S8: React.FC<T> = ({t}) => {
             <Wire d="M640 860V520" w={14} on={1} flow={-t * 140} />
           </g>
         </Place>
-        <Card t={t} a={wd(8, 'tree')} x={1300} y={300} s={50} c="#fff3c4">
+        <Card t={t} a={wd(8, 'tree')} x={520} y={240} s={50} c="#fff3c4">
           RINGS OF A TREE
         </Card>
         <Motes t={t} n={26} c="#ffffff" o={0.55} r={3.5} />
@@ -880,9 +923,9 @@ const S9: React.FC<T> = ({t}) => {
         <Card t={t} a={wd(9, 'field')} b={rule - 0.1} x={inX(proj(v, fx - 260, fy + 120)[0])} y={proj(v, fx - 260, fy + 120)[1]} s={44} c="#dbe7ff">
           FIELD
         </Card>
-        <Pop t={t} a={rule} b={st} x={620} y={190} s={66} c="#ffd23a" r={-3}>
+        <Card t={t} a={rule} b={st} x={620} y={180} s={58} c="#ffd23a" r={-3}>
           RIGHT-HAND THUMB RULE
-        </Pop>
+        </Card>
         <Motes t={t} n={22} c="#ffffff" o={0.5} r={3.5} />
       </g>
     );
@@ -955,7 +998,7 @@ const S10: React.FC<T> = ({t}) => {
     // three compasses in front of the wire: the near one turns most
     // they sit along a line 45 degrees round from the wire (towards us and to the right), where the field points 45 degrees east of north;
     // the Earth's field pulls them back towards north, more so the further they are
-    const ds = [150, 270, 390],
+    const ds = [170, 320, 470],
       ang = [40, 27, 14];
     return (
       <g>
@@ -965,7 +1008,7 @@ const S10: React.FC<T> = ({t}) => {
         <Layer v={v}>
           <CardRig t={t} x={960} y={640} k={1} amp={amp}>
             {ds.map((d, i) => (
-              <Compass key={i} t={t} x={d * 0.707} y={-40 + d * 0.707 * 0.36} r={38} a={swing(t, mo + 0.3, ang[i] * 0.5, ang[i], 0.9)} tilt={0.42} glint={0.5} seed={i} mood={i === 0 ? 'shock' : 'calm'} />
+              <Compass key={i} t={t} x={d * 0.707} y={-40 + d * 0.707 * 0.36} r={50} a={swing(t, mo + 0.3, ang[i] * 0.5, ang[i], 0.9)} tilt={0.42} glint={0.5} seed={i} mood={i === 0 ? 'shock' : 'calm'} />
             ))}
           </CardRig>
           {/* the jars on the right: more of them glow for more current */}
@@ -1090,7 +1133,7 @@ const S11: React.FC<T> = ({t}) => {
             })}
           </g>
         </Layer>
-        <Card t={t} a={pg} b={wi} x={640} y={980} s={46} c="#fff8e6" r={-3}>
+        <Card t={t} a={pg} b={wi} x={640} y={110} s={46} c="#fff8e6" r={-3}>
           4 PAGES · LATIN
         </Card>
         <Motes t={t} n={22} c="#ffffff" o={0.5} r={3.5} />
@@ -1176,6 +1219,9 @@ const S12: React.FC<T> = ({t}) => {
               </g>
             ))}
           <BarField t={t} x={CX} y={CY} len={560} h={140} p={pr(t, add, bar, lin)} o={1} />
+          <g opacity={0.5 * pr(t, bar - 0.2, bar + 0.4)}>
+            <Bar x={CX} y={CY} w={600} />
+          </g>
         </Place>
         <Card t={t} a={sol} b={add + 0.4} x={600} y={260} s={56} c="#fff3c4">
           SOLENOID
@@ -1267,10 +1313,10 @@ const S13: React.FC<T> = ({t}) => {
             return <path key={i} d={`M${600 + q * 900} ${200 + i * 30}q30 -20 60 0t60 0t60 0`} stroke="#ffffff" strokeWidth={6} fill="none" strokeLinecap="round" opacity={pr(t, hu - 0.4, hu) * Math.sin(q * Math.PI) * 0.8} />;
           })}
         </Place>
-        <Card t={t} a={mo} b={an} x={inX(proj(v, 1720, 600)[0])} y={proj(v, 1720, 600)[1]} s={42}>
+        <Card t={t} a={mo} b={db - 0.3} x={inX(proj(v, 1720, 600)[0])} y={proj(v, 1720, 600)[1]} s={42}>
           MOTOR
         </Card>
-        <Card t={t} a={lo} b={an} x={inX(proj(v, 1440, 640)[0])} y={proj(v, 1440, 640)[1]} s={42}>
+        <Card t={t} a={lo} b={db - 0.3} x={inX(proj(v, 1440, 640)[0])} y={proj(v, 1440, 640)[1]} s={42}>
           LOUDSPEAKER
         </Card>
         <Card t={t} a={db} b={an} x={inX(proj(v, 225, 290)[0])} y={proj(v, 225, 290)[1]} s={42}>
@@ -1310,7 +1356,11 @@ const S13: React.FC<T> = ({t}) => {
         <path d="M300 690H580L566 712H314Z" fill="url(#pWood)" stroke={INKY} strokeWidth={4} />
         <Compass t={t} x={440} y={676} r={40} a={tw} tilt={0.42} turn={90} glint={1} mood={t > ig + 1.2 ? 'happy' : 'calm'} />
         <Shade x={790} y={1070} w={180} />
-        <Act t={t} id="anaya_turn" x={790} y={1075} gh={820} mood={t > ig ? 'happy2' : 'calm'} lx={-0.8} ly={-0.3} seed={2} />
+        {t < ig ? (
+          <Act t={t} id="anaya_turn" x={790} y={1075} gh={820} mood="calm" lx={-0.8} ly={-0.3} seed={2} />
+        ) : (
+          <Act t={t} id="anaya_thumb" x={790} y={1075} gh={820} mood="happy2" lx={-0.6} seed={2} />
+        )}
       </Place>
       <Card t={t} a={wd(13, 'unit')} b={oe - 0.2} x={1480} y={130} s={46} c="#dbe7ff">
         UNIT OF MAGNETIC FIELD
@@ -1360,7 +1410,7 @@ const S14: React.FC<T> = ({t}) => {
       <Place id="lecture" v={{cx: 960, cy: 880, z: 1.45}} d={1}>
         <Candles t={t} />
       </Place>
-      <rect width={1920} height={1080} fill="#fff1d6" opacity={0.28} />
+      <rect width={1920} height={1080} fill="#fff1d6" opacity={0.1} />
       <Layer v={v}>
         <g transform={`translate(${-pr(t, end, end + 2, eio) * 250} 0)`}>
           {/* the wire above, end to end across the screen, and its rings */}
