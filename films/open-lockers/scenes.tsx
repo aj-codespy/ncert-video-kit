@@ -860,18 +860,674 @@ const S8: React.FC<T> = ({t}) => {
   );
 };
 
-/* placeholders, replaced scene by scene */
-const Hold = (i: number): React.FC<T> => ({t}) => {
-  const v = fly(t, [[L(i) - 0.3, LX(30 + i), 700, 1], [LE(i), LX(34 + i), 700, 1.05]]);
+/* Mrs Rao's portrait, hung over the painting in the study: her drawn face can wink */
+const Portrait: React.FC<{t: number; x: number; y: number; s?: number; wink?: number; mood?: any}> = ({t, x, y, s = 1, wink = 0, mood = 'happy'}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <defs>
+      <clipPath id="portr">
+        <rect x={-86} y={-116} width={172} height={232} rx={8} />
+      </clipPath>
+    </defs>
+    <rect x={-104} y={-134} width={208} height={268} rx={12} fill="url(#oBrass)" stroke={INK} strokeWidth={5} />
+    <rect x={-86} y={-116} width={172} height={232} rx={8} fill="#f7e2c0" />
+    <g clipPath="url(#portr)">
+      <rect x={-86} y={-116} width={172} height={232} fill="url(#oCream)" />
+      <Who t={wink > 0.5 ? 1.25 : t} id="rao_smile" x={2} y={515} h={640} mood={mood} seed={0.9} />
+    </g>
+    <path d="M-86 -116L-30 -116L-86 -40Z" fill="#fff" opacity={0.25} />
+  </g>
+);
+/* a root sign drawn as a path (the font has none) with a number under it */
+const Root: React.FC<{x: number; y: number; s?: number; n: string; c?: string}> = ({x, y, s = 1, n, c = MAG}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <path d={`M-70 -10L-56 -18L-34 30L-6 -56H${30 + n.length * 40}`} stroke={NAVY} strokeWidth={18} fill="none" strokeLinejoin="round" strokeLinecap="round" />
+    <path d={`M-70 -10L-56 -18L-34 30L-6 -56H${30 + n.length * 40}`} stroke={c} strokeWidth={9} fill="none" strokeLinejoin="round" strokeLinecap="round" />
+    <text x={12 + n.length * 20} y={22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={NAVY}>
+      {n}
+    </text>
+  </g>
+);
+
+/* 9  A factor pairs with itself only in a perfect square ... an odd number of factors. */
+const S9: React.FC<T> = ({t}) => {
+  const a = L(9) - 0.32,
+    itself = wd(9, 'itself'),
+    perf = wd(9, 'perfect'),
+    four = wd(9, 'Four'),
+    e81 = wd(9, 'Eighty-one'),
+    n9 = wd(9, 'nine'),
+    lonely = wd(9, 'lonely'),
+    root = wd(9, 'root'),
+    so = wd(9, 'So'),
+    odd = wd(9, 'odd');
+  const v = fly(t, [[a, 1150, 520, 1.12], [perf, 1000, 520, 1.16], [four, 960, 520, 1.2], [e81, 980, 500, 1.1], [lonely, 1020, 520, 1.18], [root + 0.3, 900, 520, 1.12], [so, 560, 470, 1.32], [LE(9) + 0.5, 520, 460, 1.45]]);
+  // which square is floating in the sunbeam
+  const stage = t < four - 0.15 ? 0 : t < e81 - 0.1 ? 1 : 2;
+  const CX = 1060,
+    CY = 520;
+  const rect = pr(t, a, a + 0.8, eo),
+    sq36 = pr(t, perf - 0.1, perf + 0.5, eo);
   return (
     <g>
       <Paint />
-      <Hall t={t} v={v} open={() => 0} />
-      <Txt x={960} y={200} s={60} c={NAVY}>
-        {'scene ' + i}
-      </Txt>
+      <Place id="study" v={v} d={1}>
+        <Beam t={t} x={700} y={120} w={260} l={900} a={-22} o={0.4} />
+        <Portrait t={t} x={427} y={392} s={1.06} wink={t > odd - 0.1 && t < odd + 0.5 ? 1 : 0} mood={t > odd ? 'sly' : 'happy'} />
+        <Glow x={CX} y={CY} r={420} c="#fff6c8" o={0.55} />
+        {stage === 0 && (
+          <g>
+            {/* twelve beads: three by four, a pair of different partners; then thirty-six as six by six */}
+            {sq36 <= 0 ? (
+              <g>
+                <Dots t={t} x={CX} y={CY} rows={3} cols={4} gap={70} p={rect * 12} r={22} />
+                <Txt x={CX} y={CY + 170} s={56} c={NAVY}>3 × 4 = 12</Txt>
+              </g>
+            ) : (
+              <g>
+                <Dots t={t} x={CX} y={CY} rows={6} cols={6} gap={52} p={sq36 * 36} r={18} hi={(i, j) => (t > perf + 0.4 && i === j ? 1 : 0)} />
+                <Txt x={CX} y={CY + 230} s={56} c={NAVY}>6 × 6 = 36</Txt>
+              </g>
+            )}
+          </g>
+        )}
+        {stage === 1 && (
+          <g>
+            <Dots t={t} x={CX} y={CY} rows={2} cols={2} gap={90} p={pr(t, four - 0.15, four + 0.5, lin) * 4} r={30} />
+            <Txt x={CX} y={CY + 170} s={60} c={NAVY}>2 × 2 = 4</Txt>
+          </g>
+        )}
+        {stage === 2 && (
+          <g>
+            <Dots t={t} x={CX} y={CY - 10} rows={9} cols={9} gap={40} p={pr(t, e81 - 0.1, n9 + 0.8, lin) * 81} r={14} hi={(i, j) => (t > lonely - 0.1 && i === 8 ? pr(t, lonely - 0.1 + j * 0.06, lonely + 0.2 + j * 0.06) : 0)} />
+            <Txt x={CX} y={CY + 250} s={56} c={NAVY}>9 × 9 = 81</Txt>
+            {t > lonely && (
+              <g opacity={pr(t, lonely, lonely + 0.4)}>
+                <path d={`M${CX - 170} ${CY + 190}H${CX + 170}`} stroke={MAG} strokeWidth={8} strokeLinecap="round" />
+                <Txt x={CX} y={CY + 186 + 70} s={1} c={NAVY}>{''}</Txt>
+              </g>
+            )}
+          </g>
+        )}
+        {/* the lonely middle factor dances by itself */}
+        {t > lonely && <Stu t={t} n={9} x={CX + 330} y={860 - Math.abs(sn(t, 0.7)) * 14} r={52} arms="hold" feel="happy" seed={9} lean={sn(t, 1.4) * 8} />}
+      </Place>
+      <Motes t={t} n={36} c="#fff1c0" o={0.65} r={3.5} />
+      <Pop t={t} a={perf} b={four - 0.2} x={960} y={140} s={88} c="#ffd04a" edge={NAVY}>
+        PERFECT SQUARE
+      </Pop>
+      {t > root - 0.4 && t < so + 0.2 && (
+        <g transform={`translate(1480 230) scale(${popIn(t, root - 0.4)})`}>
+          <rect x={-250} y={-100} width={500} height={200} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={5} />
+          <Root x={-150} y={10} n="81" />
+          <text x={130} y={34} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={MAG}>
+            = 9
+          </text>
+        </g>
+      )}
+      <Pop t={t} a={root - 0.3} b={so + 0.2} x={1480} y={420} s={60} c="#fff" edge={MAG}>
+        SQUARE ROOT
+      </Pop>
+      <Plaque t={t} a={so + 0.3} x={1250} y={190} s={56} c="#fffaf0" fg={NAVY}>
+        SQUARE = ODD FACTORS
+      </Plaque>
     </g>
   );
 };
 
-export const SCENES: Scene[] = [{C: S0}, {C: S1, k: 'cut'}, {C: S2, from: ['#ffd04a', 960, 540]}, {C: S3, from: ['#ffb02e', 700, 600]}, {C: S4, from: ['#fff1c0', 600, 600]}, {C: S5, from: ['#ffd04a', 400, 500]}, {C: S6, k: 'zoom'}, {C: S7, from: ['#ffd04a', 960, 500]}, {C: S8, k: 'dis'}, ...[9, 10, 11, 12, 13, 14].map((i) => ({C: Hold(i), k: 'dis' as const}))];
+const SQ = [1, 4, 9, 16, 25, 36, 49, 64, 81, 100];
+/* one strip of the corridor, for the four-row view */
+const Strip: React.FC<{t: number; row: number; y: number; h: number; open: (n: number) => number; glow: (n: number) => number; id: string}> = ({t, row, y, h, open, glow, id}) => {
+  const z = 1920 / (25 * PITCH),
+    cx = (LX(row * 25 + 1) + LX(row * 25 + 25)) / 2,
+    cy = 760;
+  const v: View = {cx, cy, z, r: 0};
+  return (
+    <g>
+      <clipPath id={id}>
+        <rect x={0} y={y} width={1920} height={h} />
+      </clipPath>
+      <g clipPath={`url(#${id})`}>
+        <g transform={`translate(0 ${y + h / 2 - 540})`}>
+          <Hall t={t} v={v} open={open} glow={glow} ribbon={36} />
+        </g>
+      </g>
+      <rect x={0} y={y} width={1920} height={h} fill="none" stroke="#fffaf0" strokeWidth={8} />
+    </g>
+  );
+};
+
+/* 10  So just ten doors end up open ... the ten worst doors in the building. */
+const S10: React.FC<T> = ({t}) => {
+  const a = L(10) - 0.32,
+    ten = wd(10, 'ten'),
+    say = [wd(10, 'One'), wd(10, 'four'), wd(10, 'nine'), wd(10, 'sixteen')],
+    on = wd(10, 'on'),
+    hun = wd(10, 'hundred'),
+    Ten = wd(10, 'ten', 2),
+    tt = wd(10, 'times'),
+    ta = wd(10, 'Tara'),
+    worst = wd(10, 'worst');
+  const when = (n: number) => {
+    const i = SQ.indexOf(n);
+    if (i < 0) return 1e9;
+    return i < 4 ? say[i] : mix(on, hun + 0.1, (i - 4) / 5);
+  };
+  const open = (n: number) => (t < when(n) ? 0 : pr(t, when(n), when(n) + 0.4, back)),
+    glow = (n: number) => (SQ.includes(n) && t > when(n) ? 0.5 + 0.3 * sn(t, 1.2, n * 0.1) : 0);
+  const count = SQ.filter((n) => t > when(n)).length;
+  if (t < Ten - 0.2) {
+    const split = pr(t, a + 0.1, ten + 0.4, eio);
+    return (
+      <g>
+        <Paint />
+        <rect width={1920} height={1080} fill="#fffaf0" />
+        {[0, 1, 2, 3].map((r) => (
+          <g key={r} transform={`translate(${(1 - split) * (r % 2 ? 1 : -1) * 1920 * (r ? 1 : 0)} 0)`}>
+            <Strip t={t} row={r} y={r * 270} h={270} open={open} glow={glow} id={'st' + r} />
+          </g>
+        ))}
+        <Motes t={t} n={20} c="#fff1c0" o={0.5} r={3} />
+        {t > say[0] - 0.2 && (
+          <g transform={`translate(1700 135) scale(${popIn(t, say[0] - 0.2)})`}>
+            <rect x={-170} y={-60} width={340} height={120} rx={26} fill="#fffaf0" stroke={INK} strokeWidth={5} />
+            <text y={22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={62} fill={MAG}>
+              {count + ' open'}
+            </text>
+          </g>
+        )}
+        <g transform="translate(120 1046)">
+          <rect x={-90} y={-24} width={180} height={40} rx={12} fill="#fffaf0" opacity={0.9} />
+          <text y={6} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={22} fill={NAVY}>
+            not to scale
+          </text>
+        </g>
+      </g>
+    );
+  }
+  if (t < ta - 0.2) {
+    // ten rows of ten: a hundred lockers, and the ten squares open
+    const g = pr(t, Ten - 0.2, Ten + 0.6, eo);
+    const v = fly(t, [[Ten - 0.2, 960, 560, 0.9], [tt, 960, 560, 1.0], [ta - 0.2, 960, 560, 1.05]]);
+    return (
+      <g>
+        <Paint />
+        <Place id="classroom" v={v} d={0.5} />
+        <rect width={1920} height={1080} fill="#fffaf0" opacity={0.55} />
+        <Layer v={v}>
+          {SQ.map((n) => {
+            const i = n - 1,
+              x = 600 + (i % 10) * 80,
+              y = 205 + Math.floor(i / 10) * 85;
+            return <rect key={'h' + n} x={x - 30} y={y - 8} width={60} height={92} rx={12} fill="#fff07a" opacity={0.9 * popIn(t, Ten + 0.2)} />;
+          })}
+          {[...Array(100)].map((_, i) => {
+            const n = i + 1,
+              r = Math.floor(i / 10),
+              c = i % 10,
+              x = 600 + c * 80,
+              y = 205 + r * 85,
+              s = popIn(t, Ten - 0.2 + i * 0.006, 0.3);
+            return (
+              <g key={n} transform={`translate(${x} ${y + 76}) scale(${0.25 * s})`}>
+                <Locker t={t} n={n} o={SQ.includes(n) ? 1 : 0} glow={SQ.includes(n) ? 0.6 : 0} />
+              </g>
+            );
+          })}
+          {SQ.map((n) => {
+            const i = n - 1;
+            return (
+              <text key={'n' + n} x={600 + (i % 10) * 80 + 6} y={205 + Math.floor(i / 10) * 85 + 48} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={24} fill={MAG} opacity={popIn(t, Ten + 0.3)}>
+                {n}
+              </text>
+            );
+          })}
+          <g opacity={pr(t, tt - 0.6, tt)}>
+            <path d="M560 180H1360" stroke={MAG} strokeWidth={8} strokeLinecap="round" />
+            <path d="M548 190V1060" stroke={MAG} strokeWidth={8} strokeLinecap="round" />
+            <Txt x={960} y={160} s={52} c={MAG}>10</Txt>
+            <Txt x={500} y={640} s={52} c={MAG}>10</Txt>
+          </g>
+        </Layer>
+        <Plaque t={t} a={tt + 0.6} x={1640} y={540} s={58} c="#fffaf0" fg={NAVY}>
+          10 × 10 = 100
+        </Plaque>
+        <Pop t={t} a={Ten} b={ta - 0.25} x={270} y={540} s={72} c="#ffd04a" edge={NAVY}>
+          10 SQUARES
+        </Pop>
+      </g>
+    );
+  }
+  // the worst door of all: hers
+  const v = fly(t, [[ta - 0.2, LX(36) + 200, 760, 1.35], [worst, LX(36) + 120, 770, 1.6], [LE(10) + 0.6, LX(36) + 110, 770, 1.65]]);
+  const [gx, gy] = proj(v, LX(36), FLOOR - 160);
+  return (
+    <g>
+      <Paint />
+      <Hall t={t} v={v} open={(n) => (SQ.includes(n) ? 1 : 0)} glow={(n) => (n === 36 ? 0.6 : SQ.includes(n) ? 0.4 : 0)} inside={(n) => (n === 36 ? <CakeIn t={t} /> : null)}>
+        <Who t={t} id="tara_panic" x={LX(36) + 250} y={FLOOR + 60} h={TH} mood="shock" seed={0.1} sq={t > worst ? 0.02 * sn(t, 0.2) : 0} />
+        {/* the warning sign */}
+        <g transform={`translate(${LX(36)} ${FLOOR - 400}) scale(${popIn(t, worst - 0.1)}) rotate(${sn(t, 0.9) * 6})`}>
+          <path d="M0 -70L64 44H-64Z" fill="#ffd04a" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+          <text y={30} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={70} fill={INK}>
+            !
+          </text>
+        </g>
+      </Hall>
+      <Shine x={gx} y={gy} n={10} r={1300} o={0.5} a={t * 20} />
+      <Motes t={t} n={22} c="#fff1c0" o={0.5} r={3} />
+    </g>
+  );
+};
+
+/* 11  But a square gives her an idea ... The ninth flip is hers alone. */
+const S11: React.FC<T> = ({t}) => {
+  const a = L(11) - 0.32,
+    idea = wd(11, 'idea'),
+    lk = wd(11, 'Locker'),
+    nine = wd(11, 'nine'),
+    eight = wd(11, 'Eight'),
+    bef = wd(11, 'before'),
+    e2 = wd(11, 'Eight', 2),
+    shut = wd(11, 'Shut'),
+    ninth = wd(11, 'ninth'),
+    hers = wd(11, 'hers');
+  const F = [1, 2, 4, 5, 10, 20, 25, 50];
+  const flips = F.map((_, i) => mix(e2 - 0.1, shut - 0.12, i / 7));
+  const nf = flips.filter((f) => t >= f).length;
+  const last = nf ? flips[nf - 1] : -9,
+    o = mix((nf - 1) % 2 === 0 ? 0 : 1, nf % 2, back(cl((t - last) / 0.14))) * (nf ? 1 : 0);
+  const v = knock(fly(t, [[a, 700, 560, 1.12], [idea, 640, 540, 1.25], [lk, 1000, 560, 1.1], [nine, 1100, 560, 1.18], [eight, 1050, 620, 1.1], [e2, 1080, 680, 1.3], [ninth, 1250, 600, 1.22], [LE(11) + 0.5, 1280, 580, 1.28]]), t, eight + 0.3, 14);
+  const lift = pr(t, lk - 0.2, lk + 0.8, eo);
+  const land = pr(t, eight - 0.3, eight + 0.3, ei),
+    LXc = 1220,
+    LYc = mix(820 - lift * 40 + sn(t, 3) * 8, 1000, land);
+  const orbit = t < eight;
+  return (
+    <g>
+      <Paint />
+      <Place id="clocktower" v={v} d={1}>
+        <Beam t={t} x={560} y={-60} w={240} l={1300} a={-10} o={0.25 + 0.25 * pr(t, idea - 0.3, idea + 0.3)} />
+        <Glow x={470} y={460} r={300} c="#fff6c0" o={0.7 * pr(t, idea - 0.3, idea + 0.3)} />
+        <Who t={t} id="tara_count" x={470} y={1040} h={560} flip mood={t > idea ? 'happy' : 'focus'} lx={0.6} seed={0.15} />
+        {t > idea - 0.1 && t < idea + 1.4 && <Sparks t={t} n={8} x={520} y={380} w={160} h={160} seed={3} r={22} />}
+        {/* locker one hundred floats up into the light */}
+        {lift > 0 && (
+          <g transform={`translate(${LXc} ${LYc}) scale(${1.3 * lift})`}>
+            <ellipse cx={0} cy={60} rx={80} ry={14} fill="#5a3010" opacity={0.18} />
+            <Locker t={t} n={100} o={o} face={t > shut ? 'sly' : null} glow={0.4} />
+          </g>
+        )}
+        {/* its nine factors: they circle it, then queue up */}
+        {lift > 0.3 &&
+          [...F, 100].map((n, i) => {
+            const g = (i / 9) * Math.PI * 2 + t * 0.9;
+            const ox = LXc + Math.cos(g) * 330,
+              oy = LYc - 200 + Math.sin(g) * 120;
+            const j = Math.max(0, i - nf),
+              qx = n === 100 ? LXc + 470 : i < nf ? LXc + 140 + (nf - 1 - i) * 38 : LXc - 125 - j * 66,
+              qy = n === 100 ? 1010 : i < nf ? 960 : 1000;
+            const k = pr(t, eight - 0.1 + i * 0.04, eight + 0.6 + i * 0.04, eo);
+            const tap = n !== 100 && i === nf && t > e2 - 0.4;
+            const her = n === 100 ? pr(t, ninth - 0.2, ninth + 0.3) : 0;
+            return (
+              <g key={n}>
+                {her > 0 && <Glow x={qx} y={qy - 80} r={150} c="#ff9ccc" o={her} />}
+                <Stu t={t} n={n} x={mix(ox, qx, k)} y={mix(oy, qy, k)} r={n === 100 ? 40 * (1 + her * 0.25) : 32} o={n !== 100 && i < nf ? 0.85 : 1} c={n === 100 ? (her > 0.5 ? MAG : '#9aa3ad') : undefined} feel={n === 100 ? (her > 0.5 ? 'proud' : 'calm') : nf > i ? 'happy' : 'calm'} arms={tap ? 'tap' : n === 100 && her > 0.5 ? 'up' : 'down'} seed={n} flip={n === 100} />
+              </g>
+            );
+          })}
+      </Place>
+      <Gear x={150} y={1060} r={210} a={-t * 18} teeth={16} />
+      <Motes t={t} n={34} c="#fff1c0" o={0.6} r={3.5} />
+      <Pop t={t} a={idea} b={lk - 0.1} x={560} y={180} s={90} c="#ffd04a" edge={NAVY}>
+        IDEA!
+      </Pop>
+      <Plaque t={t} a={nine} b={bef} x={1250} y={160} s={58} c="#fffaf0" fg={NAVY}>
+        100 HAS 9 FACTORS
+      </Plaque>
+      {t > e2 - 0.2 && t < ninth && (
+        <g transform={`translate(560 180) scale(${popIn(t, e2 - 0.2)})`}>
+          <rect x={-200} y={-62} width={400} height={124} rx={26} fill="#fffaf0" stroke={INK} strokeWidth={5} />
+          <text y={22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={60} fill={t > shut ? MAG : NAVY}>
+            {t > shut ? '8 = SHUT' : nf + ' flips'}
+          </text>
+        </g>
+      )}
+      <Pop t={t} a={hers} x={1300} y={170} s={84} c="#ff9ccc" edge={MAG}>
+        HERS ALONE
+      </Pop>
+    </g>
+  );
+};
+
+/* 12  So the cake moves ... With great dignity. */
+const S12: React.FC<T> = ({t}) => {
+  const a = L(12) - 0.32,
+    ev = wd(12, 'Everyone'),
+    dev = wd(12, 'Dev'),
+    joy = wd(12, 'joy'),
+    aft = wd(12, 'After'),
+    sec = wd(12, 'second'),
+    flip = wd(12, 'flip'),
+    great = wd(12, 'great');
+  if (t < ev - 0.2) {
+    // Tara runs the cake from thirty-six to one hundred
+    const p = pr(t, a, ev - 0.3, (x) => x * x * (3 - 2 * x)),
+      tx = mix(LX(36) + 80, LX(100) - 120, p);
+    const v = fly(t, [[a, 0, 760, 1.05], [ev, 0, 760, 1.0]]);
+    const vv = {...v, cx: tx + 200};
+    const [fx, fy] = handAt('tara_run', tx, FLOOR + 70, TH * 1.05, 1030, 340);
+    return (
+      <g>
+        <Paint />
+        <Hall t={t} v={vv} open={(n) => (n === 36 && p < 0.05 ? 1 - pr(t, a, a + 0.3) : n === 100 && p > 0.9 ? 1 : 0)} ribbon={0}>
+          {[...Array(8)].map((_, i) => (
+            <rect key={i} x={tx - 520 - i * 50} y={FLOOR - 280 + i * 32} width={340} height={8} rx={4} fill="#fff" opacity={0.5 * (1 - p)} />
+          ))}
+          <Who t={t} id="tara_run" x={tx} y={FLOOR + 70 - Math.abs(sn(t, 0.32)) * 22} h={TH * 1.05} mood="worry" seed={0.3} />
+          <g transform={`translate(${fx} ${fy})`}>
+            <CakeBox t={t} s={0.85} swing={sn(t, 0.32) * 10} />
+          </g>
+        </Hall>
+        <g transform={`translate(1640 140) scale(${popIn(t, a + 0.1)})`}>
+          <rect x={-150} y={-60} width={300} height={120} rx={26} fill="#fffaf0" stroke={INK} strokeWidth={5} />
+          <text y={22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={58} fill={MAG}>
+            {'36 to 100'}
+          </text>
+        </g>
+      </g>
+    );
+  }
+  if (t < dev - 0.15) {
+    // everyone is in on it: a wink down the line
+    const v = fly(t, [[ev - 0.2, LX(90), 760, 1.25], [dev, LX(96), 760, 1.3]]);
+    return (
+      <g>
+        <Paint />
+        <Hall t={t} v={v} open={() => 0} ribbon={100}>
+          {[...Array(12)].map((_, i) => {
+            const n = [7, 23, 41, 58, 64, 72, 80, 85, 88, 91, 95, 99][i],
+              x = LX(86) + i * 112,
+              w = t > ev + i * 0.1;
+            return <Stu key={i} t={t} n={n} x={x} y={FLOOR + 50 + (i % 2) * 24} r={38} feel={w ? 'wink' : 'calm'} arms={w ? 'up' : 'down'} seed={n} />;
+          })}
+        </Hall>
+        <Pop t={t} a={wd(12, 'but')} x={960} y={170} s={84} c="#fff" edge={MAG}>
+          SHH!
+        </Pop>
+      </g>
+    );
+  }
+  if (t < aft - 0.15) {
+    // Dev, joyful: a wave of doors from far away
+    const k = pr(t, dev, joy + 0.2, lin),
+      dx = mix(LX(1) - 200, LX(100) + 200, k);
+    const v = fly(t, [[dev - 0.15, LX(30), 700, 0.66], [aft, LX(70), 700, 0.66]]);
+    return (
+      <g>
+        <Paint />
+        <Hall t={t} v={v} open={(n) => (dx > LX(n) + 40 ? pr(t, dev + ((LX(n) + 240) / (LX(100) + 400)) * (joy + 0.2 - dev), dev + ((LX(n) + 240) / (LX(100) + 400)) * (joy + 0.2 - dev) + 0.25, back) : 0)} ribbon={100}>
+          <Who t={t} id="dev_bang" x={dx} y={FLOOR + 50} h={TH * 1.06} mood="laugh" seed={0.8} badge="1" a={5} />
+          {[...Array(6)].map((_, i) => (
+            <rect key={i} x={dx - 600 - i * 70} y={FLOOR - 280 + i * 40} width={460} height={10} rx={5} fill="#fff" opacity={0.55} />
+          ))}
+        </Hall>
+        <Pop t={t} a={wd(12, 'opens')} b={aft - 0.2} x={960} y={160} s={90} c="#ffd04a" edge={NAVY}>
+          BANG BANG BANG!
+        </Pop>
+      </g>
+    );
+  }
+  // student fifty-one walks the whole way, for one door
+  const wx = kf(t, [[aft - 0.15, LX(42)], [flip - 0.2, LX(51) + 86]], lin),
+    bow = pr(t, great - 0.2, great + 0.4, eo) * (1 - pr(t, LE(12) + 0.2, LE(12) + 0.6));
+  const v = fly(t, [[aft - 0.15, 0, 820, 1.55], [LE(12) + 0.5, 0, 820, 1.6]]);
+  const vv = {...v, cx: Math.min(wx, LX(51) + 86) - 60};
+  const k = (q: number) => Math.min(50, q);
+  return (
+    <g>
+      <Paint />
+      <Hall t={t} v={vv} open={(n) => (n === 51 ? doorAt(51, t < flip ? 50 : 51 + cl((t - flip) / 0.35) * 0.35) : isOpen(n, k(50)) ? 1 : 0)} ribbon={100}>
+        <g transform={`translate(${wx} ${FLOOR + 46}) rotate(${-bow * 18}) translate(${-wx} ${-FLOOR - 46})`}>
+          <Stu t={t} n={51} x={wx} y={FLOOR + 46} r={44} go={t < flip - 0.2 ? 0.35 : 0} pace={0.9} feel="proud" arms={t > flip - 0.25 && t < flip + 0.4 ? 'tap' : bow > 0.2 ? 'bow' : 'down'} flip seed={51} />
+          {/* a small top hat */}
+          <g transform={`translate(${wx} ${FLOOR + 46 - 118 * 1.1 + 6 - (t < flip - 0.2 ? Math.abs(Math.sin((t * 0.9 + rnd(51 * 3.3 + 1)) * Math.PI * 2)) * 5 * 0.35 * 1.1 : 0) - Math.abs(sn(t, 1.9, rnd(51))) * 1.5 * 1.1})`}>
+            <rect x={-30} y={-58} width={60} height={56} rx={6} fill="#1b2240" stroke={INK} strokeWidth={4} />
+            <rect x={-30} y={-22} width={60} height={10} fill={MAG} />
+            <rect x={-46} y={-6} width={92} height={12} rx={6} fill="#1b2240" stroke={INK} strokeWidth={4} />
+          </g>
+        </g>
+      </Hall>
+      <Motes t={t} n={22} c="#fff1c0" o={0.5} r={3} />
+      <Plaque t={t} a={sec - 0.2} b={flip - 0.3} x={1300} y={180} s={58} c="#fffaf0" fg={NAVY}>
+        51 × 2 = 102: NO SUCH DOOR
+      </Plaque>
+      <Pop t={t} a={great} x={960} y={170} s={80} c="#fff" edge={NAVY}>
+        DIGNITY.
+      </Pop>
+    </g>
+  );
+};
+
+/* a cobweb that grows in a corner */
+const Web: React.FC<{x: number; y: number; p: number; s?: number}> = ({x, y, p, s = 1}) =>
+  p <= 0 ? null : (
+    <g transform={`translate(${x} ${y}) scale(${s * p})`} stroke="#ffffff" strokeWidth={2} fill="none" opacity={0.9}>
+      {[0, 1, 2, 3, 4].map((i) => (
+        <path key={i} d={`M0 0L${Math.cos((i / 4) * Math.PI * 0.5) * 90} ${Math.sin((i / 4) * Math.PI * 0.5) * 90}`} />
+      ))}
+      {[30, 55, 80].map((r) => (
+        <path key={r} d={[0, 1, 2, 3, 4].map((i, k) => `${k ? 'L' : 'M'}${Math.cos((i / 4) * Math.PI * 0.5) * r} ${Math.sin((i / 4) * Math.PI * 0.5) * r}`).join('')} />
+      ))}
+    </g>
+  );
+
+/* 13  Locker ninety-seven gets two visitors ... But locker one hundred is shut. */
+const S13: React.FC<T> = ({t}) => {
+  const a = L(13) - 0.32,
+    s1 = wd(13, 'one'),
+    s97 = wd(13, 'ninety-seven', 2),
+    prime = wd(13, 'prime'),
+    quiet = wd(13, 'quiet'),
+    by = wd(13, 'By'),
+    nn = wd(13, 'nine'),
+    but = wd(13, 'But'),
+    shut = wd(13, 'shut');
+  if (t < by - 0.15) {
+    const X = LX(97);
+    const v = fly(t, [[a, X + 120, 760, 1.5], [s1, X + 60, 770, 1.6], [s97 - 0.4, X + 40, 780, 1.75], [quiet, X + 20, 790, 1.95], [by, X + 20, 790, 2.0]]);
+    const o = t < s1 ? 0 : t < s97 ? pr(t, s1, s1 + 0.35, back) : 1 - pr(t, s97, s97 + 0.35, back);
+    const lapse = pr(t, s1 + 0.3, s97 - 0.5, lin); // the morning goes by
+    const k = Math.floor(mix(2, 96, lapse));
+    return (
+      <g>
+        <Paint />
+        <Hall t={t} v={v} open={(n) => (n === 97 ? o : isOpen(n, t < s1 ? 0 : t < s97 ? k : 97) ? 1 : 0)} face={(n) => (n === 97 ? (t > quiet ? 'calm' : t > s97 ? 'sly' : t > s1 ? 'shock' : 'calm') : null)} ribbon={100}>
+          <Web x={X - 52} y={FLOOR - 296} p={pr(t, s1 + 0.5, quiet, lin)} s={0.9} />
+          {/* a spider comes down for a look */}
+          {t > quiet - 0.6 && (
+            <g transform={`translate(${X - 6} ${FLOOR - 296})`}>
+              <path d={`M0 0V${60 + pr(t, quiet - 0.6, quiet + 0.6) * 70}`} stroke="#fff" strokeWidth={2} />
+              <g transform={`translate(0 ${66 + pr(t, quiet - 0.6, quiet + 0.6) * 70})`}>
+                {[-1, 1].map((d) => [0, 1, 2].map((j) => <path key={d + '' + j} d={`M0 0q${d * 12} ${-6 + j * 6} ${d * 16} ${4 + j * 6}`} stroke={INK} strokeWidth={2.5} fill="none" />))}
+                <circle r={8} fill="#2a2030" />
+                <circle cx={-3} cy={-2} r={2} fill="#fff" />
+                <circle cx={3} cy={-2} r={2} fill="#fff" />
+              </g>
+            </g>
+          )}
+          {/* Dev: student one */}
+          {t > s1 - 0.9 && t < s1 + 1.0 && <Who t={t} id="dev_bang" x={mix(X - 400, X + 320, pr(t, s1 - 0.9, s1 + 1.0, lin))} y={FLOOR + 50} h={TH * 1.06} mood="grin" seed={0.8} badge="1" />}
+          {/* the morning: everybody else walks by */}
+          {lapse > 0 && lapse < 1 &&
+            [0, 1, 2].map((i) => {
+              const q = (lapse * 9 + i / 3) % 1;
+              return <Stu key={i} t={t} n={Math.min(96, k + i)} x={mix(X + 500, X - 500, q)} y={FLOOR + 60} r={34} go={1} pace={3.5} flip feel="calm" seed={i + k} o={Math.sin(q * Math.PI) * 1.4} />;
+            })}
+          {t > s97 - 0.8 && <Stu t={t} n={97} x={mix(X + 400, X + 92, pr(t, s97 - 0.8, s97 - 0.1, eo))} y={FLOOR + 44} r={40} flip arms={t > s97 - 0.15 && t < s97 + 0.5 ? 'tap' : 'down'} feel="happy" go={t < s97 - 0.1 ? 1 : 0} seed={97} />}
+        </Hall>
+        <Beam t={t} x={mix(300, 1500, lapse)} y={-60} w={200} l={1200} a={mix(30, -30, lapse)} o={0.35} />
+        {lapse > 0 && lapse < 1 && (
+          <g transform="translate(1650 140)">
+            <rect x={-170} y={-60} width={340} height={120} rx={26} fill="#fffaf0" stroke={INK} strokeWidth={5} />
+            <text y={22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={54} fill={NAVY}>
+              {'Student ' + k}
+            </text>
+          </g>
+        )}
+        <Plaque t={t} a={prime} b={by - 0.2} x={1340} y={170} s={60} c="#fffaf0" fg={MAG}>
+          PRIME: 1 × 97
+        </Plaque>
+        <Motes t={t} n={40} c="#fff1c0" o={0.7} r={3.5} vy={-6} />
+      </g>
+    );
+  }
+  // after student ninety-nine: a long pan down the corridor, counting the open doors
+  const p = pr(t, by - 0.15, but, (x) => x),
+    cx = mix(LX(1) + 600, LX(100) - 400, p);
+  const v0 = fly(t, [[by - 0.15, 0, 700, 0.78], [but, 0, 720, 0.85], [LE(13) + 0.5, 0, 760, 1.25]]);
+  const v = {...v0, cx: t < but ? cx : mix(LX(100) - 400, LX(100) + 60, pr(t, but, shut, eo))};
+  const passed = SQ.filter((n) => n < 100 && LX(n) < v.cx + 300).length;
+  return (
+    <g>
+      <Paint />
+      <Hall t={t} v={v} open={(n) => (isOpen(n, 99) ? 1 : 0)} glow={(n) => (isOpen(n, 99) ? 0.5 : 0)} ribbon={100}>
+        <Who t={t} id="tara_watch" x={LX(100) + 210} y={FLOOR + 56} h={TH} mood="hold" lx={-1} seed={0.2} />
+      </Hall>
+      <g transform={`translate(1650 140) scale(${popIn(t, by)})`}>
+        <rect x={-170} y={-60} width={340} height={120} rx={26} fill="#fffaf0" stroke={INK} strokeWidth={5} />
+        <text y={22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={60} fill={MAG}>
+          {passed + ' open'}
+        </text>
+      </g>
+      <Pop t={t} a={shut} x={760} y={200} s={92} c="#ff8a8a" edge={NAVY}>
+        SHUT
+      </Pop>
+      <Motes t={t} n={24} c="#fff1c0" o={0.5} r={3} />
+    </g>
+  );
+};
+
+/* 14  Mrs Rao walks the whole corridor ... to work it out. */
+const S14: React.FC<T> = ({t}) => {
+  const a = L(14) - 0.32,
+    past = wd(14, 'past'),
+    touch = wd(14, 'touch'),
+    c36 = wd(14, 'Thirty-six'),
+    six = wd(14, 'Six'),
+    you = wd(14, 'You'),
+    who = wd(14, 'Who'),
+    inv = wd(14, 'invented'),
+    For = wd(14, 'For'),
+    I = wd(14, 'I'),
+    out = wd(14, 'out');
+  const X = LX(100);
+  const open99 = (n: number) => (n === 100 ? 0 : isOpen(n, 99) ? 1 : 0);
+  if (t < touch - 0.3) {
+    // she walks, past nine open doors
+    const rx = mix(LX(78), X - 150, pr(t, a, touch - 0.3, lin));
+    const v = fly(t, [[a, 0, 780, 1.3], [touch, 0, 790, 1.4]]);
+    return (
+      <g>
+        <Paint />
+        <Hall t={t} v={{...v, cx: rx + 140}} open={open99} glow={(n) => (isOpen(n, 99) && n < 100 ? 0.4 : 0)} ribbon={100}>
+          <Who t={t} id="rao_walk" x={rx} y={FLOOR + 60 - Math.abs(sn(t, 0.55)) * 5} h={TH * 1.08} mood="calm" seed={0.6} badge="100" />
+        </Hall>
+        {/* students watch from the front, close to the camera */}
+        {[0, 1, 2].map((i) => (
+          <Stu key={i} t={t} n={[12, 36, 81][i]} x={300 + i * 640 - ((rx * 1.9) % 640)} y={1220} r={110} feel="wink" seed={i} />
+        ))}
+        <Pop t={t} a={past} b={touch - 0.35} x={960} y={160} s={76} c="#fff" edge={NAVY}>
+          9 OPEN DOORS
+        </Pop>
+      </g>
+    );
+  }
+  if (t < who - 0.2) {
+    // locker one hundred opens: thirty-six candles. Mrs Rao turns to us.
+    const o = pr(t, touch, touch + 0.5, back);
+    const v = fly(t, [[touch - 0.3, X + 40, 830, 2.3], [c36 + 0.6, X + 10, 870, 3.2], [six + 0.4, X + 30, 860, 3.0], [you - 0.1, X + 160, 780, 1.7], [you + 0.4, X + 220, 760, 1.5], [who, X + 230, 750, 1.55]]);
+    const turned = t > six - 0.2;
+    return (
+      <g>
+        <Paint />
+        <Hall t={t} v={v} open={(n) => (n === 100 ? o : open99(n))} inside={(n) => (n === 100 ? <CakeIn t={t} /> : null)} glow={(n) => (n === 100 ? 0.5 : 0)} ribbon={0}>
+          {o > 0 && <Glow x={X - 4} y={FLOOR - 60} r={170} c="#fff2b0" o={0.6 * o} />}
+          {!turned && <Who t={t} id="rao_walk" x={X - 180} y={FLOOR + 60} h={TH * 1.08} mood="happy" seed={0.6} badge="100" />}
+          {turned && <Who t={t} id="rao_smile" x={X + 200} y={FLOOR + 60} h={TH * 1.08} mood={t > you ? 'sly' : 'happy'} lx={t > you ? 0.8 : 0} seed={0.6} badge="100" />}
+          {t > you - 0.1 && <Who t={t} id="tara_panic" x={mix(X + 900, X + 470, pr(t, you - 0.1, you + 0.4, back))} y={FLOOR + 66} h={TH} mood="shock" seed={0.1} />}
+          {/* six rows of six */}
+          {t > six - 0.1 && (
+            <g opacity={pr(t, six - 0.1, six + 0.3) * (1 - pr(t, you + 0.6, you + 1))}>
+              <Plaque t={t} a={six - 0.1} b={you + 1} x={X - 150} y={FLOOR - 160} s={28} c="#fffaf0" fg={MAG}>
+                6 × 6
+              </Plaque>
+            </g>
+          )}
+        </Hall>
+        <Pop t={t} a={c36} b={six - 0.2} x={960} y={150} s={84} c="#ffd04a" edge={NAVY}>
+          36 CANDLES
+        </Pop>
+      </g>
+    );
+  }
+  if (t < For - 0.15) {
+    // who invented Locker Day? The plaque from the morning tells the truth
+    const v = fly(t, [[who - 0.2, LX(58), 360, 1.5], [For, LX(58), 360, 1.62]]);
+    const flipP = pr(t, inv, inv + 0.5, eio);
+    return (
+      <g>
+        <Paint />
+        <Hall t={t} v={v} open={open99} ribbon={100}>
+          <g transform={`translate(${LX(58)} 300)`}>
+            <rect x={-190} y={-62} width={380} height={124} rx={14} fill="url(#oBrass)" stroke={INK} strokeWidth={4} />
+            <rect x={-176} y={-50} width={352} height={100} rx={10} fill="#fff7e2" />
+            <text y={-6} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={NAVY}>
+              LOCKER DAY
+            </text>
+            <g transform={`translate(0 24) scale(1 ${Math.abs(Math.cos(flipP * Math.PI))})`}>
+              <text y={12} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={30} fill={MAG}>
+                {flipP < 0.5 ? 'SINCE ????' : 'BY MRS RAO'}
+              </text>
+            </g>
+          </g>
+          {flipP > 0.5 && <Sparks t={t} n={8} x={LX(58) - 200} y={220} w={400} h={160} seed={5} r={16} />}
+        </Hall>
+        <Motes t={t} n={30} c="#fff1c0" o={0.6} r={3} />
+      </g>
+    );
+  }
+  // thirty-six years: the candles light, one by one
+  const lit = pr(t, I - 0.1, out + 0.2, lin) * 36;
+  const v = fly(t, [[For - 0.15, X + 120, 800, 1.7], [I, X + 10, 870, 3.0], [out + 0.3, X + 10, 872, 3.15], [out + 1.6, X + 110, 770, 1.85], [LE(14) + 6.5, X + 110, 765, 1.8]]);
+  const done = t > out + 0.3;
+  return (
+    <g>
+      <Paint />
+      <Hall t={t} v={v} open={(n) => (n === 100 ? 1 : open99(n))} inside={(n) => (n === 100 ? <CakeIn t={t} lit={lit} /> : null)} glow={(n) => (n === 100 ? 0.4 + lit / 50 : 0)} ribbon={0}>
+        <Glow x={X - 4} y={FLOOR - 90} r={160 + lit * 4} c="#ffe9a0" o={0.35 + lit / 60} />
+        <Who t={t} id="rao_smile" x={X - 230} y={FLOOR + 60} h={TH * 1.08} mood={done ? 'happy' : 'calm'} seed={0.6} badge="100" />
+        <Who t={t} id="tara_watch" x={X + 220} y={FLOOR + 62} h={TH} mood={done ? 'happy' : 'hold'} lx={-1} seed={0.2} />
+        {done && <Stu t={t} n={1} x={X + 390} y={FLOOR + 70} r={36} arms="up" feel="happy" seed={1} up={Math.abs(sn(t, 0.6)) * 18} />}
+        {done && <Stu t={t} n={6} x={X - 400} y={FLOOR + 70} r={36} arms="up" feel="happy" seed={6} up={Math.abs(sn(t, 0.55, 0.3)) * 18} />}
+      </Hall>
+      {done && <Confetti t={t} a={out + 0.3} x={960} y={300} n={90} v={1500} life={4} />}
+      {done && <Confetti t={t} a={out + 2.6} x={600} y={260} n={60} v={1200} life={4} seed={7} />}
+      <Sparks t={t} n={10} x={760} y={200} w={420} h={300} seed={11} r={18} />
+      <Motes t={t} n={40} c="#fff1c0" o={0.7} r={3.5} />
+      {t > out + 1.6 && (
+        <g transform={`translate(960 190) scale(${pr(t, out + 1.6, out + 2.1, eo)})`} opacity={pr(t, out + 1.6, out + 2.1)}>
+          <rect x={-520} y={-136} width={1040} height={272} rx={30} fill="url(#oBrass)" stroke={INK} strokeWidth={5} />
+          <rect x={-504} y={-120} width={1008} height={240} rx={22} fill="#fffaf0" />
+          {['Factors come in pairs.', 'A square root pairs with itself.', 'So only perfect squares stay open.'].map((r, i) => (
+            <text key={i} x={0} y={-48 + i * 70} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={48} fill={i === 1 ? MAG : NAVY} opacity={pr(t, out + 2 + i * 0.45, out + 2.4 + i * 0.45)}>
+              {r}
+            </text>
+          ))}
+        </g>
+      )}
+    </g>
+  );
+};
+
+export const SCENES: Scene[] = [{C: S0}, {C: S1, k: 'cut'}, {C: S2, from: ['#ffd04a', 960, 540]}, {C: S3, from: ['#ffb02e', 700, 600]}, {C: S4, from: ['#fff1c0', 600, 600]}, {C: S5, from: ['#ffd04a', 400, 500]}, {C: S6, k: 'zoom'}, {C: S7, from: ['#ffd04a', 960, 500]}, {C: S8, k: 'dis'}, {C: S9, from: ['#fff1c0', 1060, 520]}, {C: S10, k: 'zoom'}, {C: S11, from: ['#ffd04a', 500, 500]}, {C: S12, k: 'dis'}, {C: S13, from: ['#fff1c0', 960, 540]}, {C: S14, k: 'dis'}];
