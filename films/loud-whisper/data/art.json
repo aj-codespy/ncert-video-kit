@@ -1,1 +1,92 @@
-{}
+{
+ "tarawhisper": [
+  710,
+  1246,
+  "webp"
+ ],
+ "tarashock": [
+  803,
+  1244,
+  "webp"
+ ],
+ "taraup": [
+  701,
+  1333,
+  "webp"
+ ],
+ "taraears": [
+  646,
+  1270,
+  "webp"
+ ],
+ "brother": [
+  608,
+  1168,
+  "webp"
+ ],
+ "uncle": [
+  676,
+  1343,
+  "webp"
+ ],
+ "nanisit": [
+  862,
+  1230,
+  "webp"
+ ],
+ "nanising": [
+  988,
+  1245,
+  "webp"
+ ],
+ "hall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "hall_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "arcade": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bay": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "garden": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "airworld": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "airworld_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "drumland": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "ceiling": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "gumbaz": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
