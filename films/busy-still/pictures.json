@@ -1,0 +1,123 @@
+{
+ "palette": "ruby red velvet and warm polished brass as the hero colours, with ivory, powder blue, soft blush pink and lilac, and navy for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Four people with fixed clothes. THE BOY (the first seven drawings): an Indian boy of seventeen, tall and slim, thick wavy black hair neatly combed, a tailored ivory hotel jacket with a small ruby-red collar and one row of round gold buttons, navy trousers, polished black shoes, no hat. THE AUNT (three drawings): an elegant Indian woman of about forty-five, glossy black hair in a low bun, a ruby-red silk saree with a thin gold border, a cream blouse, small gold earrings, gold flat sandals. THE LADY IN PEARLS (one drawing): a graceful Indian woman of about sixty-five, a short silver-grey bob, a lilac silk saree, three strings of large white pearls. THE DANCER (one drawing): a cheerful Indian man of about thirty-five, short black hair, trimmed beard, a powder-blue bandhgala jacket, white trousers, tan shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair. The same person is identical in face, size, hair and clothes in every drawing. All hands are empty: no furniture, doors, props or bags drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "push",
+     "draw": "the boy, seen from the side facing right, leaning forward with both arms stretched out in front at chest height and palms flat, one leg far back, as if pushing something very heavy"
+    },
+    {
+     "name": "tired",
+     "draw": "the boy, facing the viewer, completely worn out, knees soft, shoulders dropped, both arms hanging loosely away from his sides, head tipped to one side"
+    },
+    {
+     "name": "almost",
+     "draw": "the boy, turned three-quarters to the left, knees half bent and hips pushed back as if just about to sit down, both arms held out to the sides for balance, hopeful"
+    },
+    {
+     "name": "offer",
+     "draw": "the boy, turned three-quarters to the right, standing politely with a slight bow, one arm stretched out in front with the palm up as if handing something over, the other arm behind his back"
+    },
+    {
+     "name": "bell",
+     "draw": "the boy, facing the viewer, one arm raised high above his head with the fingers closed as if holding up a small bell by its handle, the other hand on his hip, a clever confident stance"
+    },
+    {
+     "name": "shock",
+     "draw": "the boy, facing the viewer, standing bolt upright on tiptoe, both arms thrown out to the sides with fingers spread, astonished"
+    },
+    {
+     "name": "sit",
+     "draw": "the boy, turned three-quarters to the left, in a relaxed sitting pose with bent knees, leaning back happily, arms resting low on both sides, feet stretched out in front, with nothing drawn under him"
+    },
+    {
+     "name": "auntphone",
+     "draw": "the aunt, turned three-quarters to the left, one hand raised in front of her face with the fingers curled as if holding a phone, the other hand on her hip, suspicious"
+    },
+    {
+     "name": "auntcome",
+     "draw": "the aunt, seen from the side walking briskly to the left, one arm lifted with an open palm as if asking a question"
+    },
+    {
+     "name": "auntpush",
+     "draw": "the aunt, seen from the side facing right, leaning forward with both arms stretched out in front at chest height and palms flat, one foot far back, as if pushing something very heavy"
+    },
+    {
+     "name": "pearls",
+     "draw": "the lady in pearls, turned three-quarters to the right, very upright and dignified, one finger politely raised, the other arm bent at her waist"
+    },
+    {
+     "name": "dancer",
+     "draw": "the dancer, facing the viewer, in the middle of a happy dance step, one foot lifted, one arm curved up, the other stretched out to the side"
+    }
+   ]
+  },
+  {
+   "name": "hotel",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lobby",
+     "inset": 0.03,
+     "draw": "the grand lobby of a beautiful heritage hotel in India on a bright morning seen straight on: ivory walls, tall arched windows, a brass and crystal chandelier, a curved staircase with a ruby carpet at the far left, a low polished reception desk at the far right, potted palms, flowers, a wide EMPTY ivory wall in the centre, a clear shining marble floor across the bottom quarter, no chairs, no doors in the centre",
+     "blur": 9
+    },
+    {
+     "name": "ballroom",
+     "inset": 0.03,
+     "draw": "a sunny hotel ballroom seen straight on: high blush-pink and ivory walls with tall mirrors, large windows with sheer curtains, three sparkling chandeliers, a small raised stage with a ruby curtain at the far left without instruments, garlands of flowers, a huge empty honey-coloured dance floor across the bottom third"
+    },
+    {
+     "name": "porch",
+     "inset": 0.03,
+     "draw": "the front entrance of an elegant ivory heritage hotel in India seen straight on in bright silver-white daylight: a wide open pair of tall glass street doors between white columns in the centre, brass lanterns, a ruby-red awning without writing, clipped round trees in pots, a glistening pale stone driveway across the bottom quarter with room for a bus"
+    },
+    {
+     "name": "suite",
+     "inset": 0.03,
+     "draw": "a stylish sunlit private office on the top floor of a heritage hotel seen straight on: powder-blue walls, a big round window with a view of palm trees and pale sky, a neat ivory writing desk with fresh flowers at the far right, brass lamp, bookshelves at the far left, a soft pale rug, wide clear floor and empty wall in the middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "cutaway",
+     "inset": 0.03,
+     "draw": "a bright open dolls'-house view of exactly two large empty hotel rooms side by side, of equal size, seen perfectly straight on: the left room with ivory walls and a pale marble floor, the right room with blush-pink walls and a honey-coloured wooden floor, one plain ivory dividing wall exactly in the middle with a wide tall empty arched opening in it at floor level, a brass chandelier high in each room, both floors flat, empty and at the same level across the bottom third"
+    },
+    {
+     "name": "bottle",
+     "inset": 0.03,
+     "draw": "the inside of a giant clear glass water bottle imagined as a bright airy hall seen straight on: curved shining glass walls at the far left and far right, a calm flat surface of sparkling clear blue water across the bottom third, a wide empty space of soft pale-blue misty light above it, a round brass lid closing the ceiling high above"
+    },
+    {
+     "name": "vessel",
+     "inset": 0.03,
+     "draw": "the inside of a giant sealed round glass laboratory vessel imagined as a bright glowing dome seen straight on: smooth curved glass with elegant brass rings and round brass bolts at the edges, warm peach and powder-blue light, a very wide empty glowing middle, a flat pale glass floor across the bottom quarter"
+    },
+    {
+     "name": "factory",
+     "inset": 0.03,
+     "draw": "a spotless modern chemical plant on a sunny morning seen straight on: tall slim ivory towers, round white tanks, neat brass and powder-blue pipes, one low outlet pipe at the far right, far green fields and a huge blue sky behind, a wide empty pale concrete floor across the bottom quarter, no smoke and no writing"
+    }
+   ]
+  }
+ ]
+}

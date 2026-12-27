@@ -1,0 +1,31 @@
+{
+ "title": "Nothing Is Happening. So Why Is He So Tired?",
+ "chapter": "11-kech1-06",
+ "topic": "Dynamic Equilibrium and Le Chatelier's Principle",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 1.35,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "closed system",
+  "reversible",
+  "dynamic equilibrium",
+  "equal rates, not equal amounts",
+  "catalyst",
+  "Le Chatelier's principle"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "5": 0.9,
+  "7": 0.9,
+  "12": 0.9,
+  "17": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a deadpan comedy set in a sunny grand hotel on a rainy morning, no vocals, 112 BPM, F major. Light palm-court band: upright piano, clarinet, pizzicato strings, brushed snare, soft vibraphone, a small brass reception bell. One short dance tune that keeps coming round again. 0-25s poised and sly, too calm; 25-60s the dance tune starts and grows step by step; 60-75s a sudden polite hush, then the tune carries on underneath; 75-115s clear, curious and floating, vibraphone and glassy bells; 115-150s busier, the tune doubled by quick strings; 150-190s a bump, a comic scramble, settling into a new steady pulse; 190-215s warm and clever, forward-moving; 215-235s velvet-soft and satisfied, ending on one clean chord and a single reception bell.",
+  "dips": []
+ }
+}
