@@ -2,24 +2,31 @@
 
   python timing.py            uses the recordings in work/voice
   python timing.py --draft    no recordings: guesses the times from the word count, so scenes can be built for free
+  python timing.py --ok 4,7   a person listened to lines 4 and 7, and every word is there
+
+Stops with an error, after writing its files, when a sentence or two words in a row were not heard.
 """
-import difflib, json, os, re, subprocess, sys, unicodedata, wave
+import json, os, subprocess, sys
 import numpy as np
+from heard import line, norm, split
 
 SR = 24000
 film = json.load(open('film.json', encoding='utf8'))
 script = [l.strip() for l in open('script.txt', encoding='utf8') if l.strip()]
 pauses, speed = film.get('pauses', {}), film.get('speed', 1.05)
-norm = lambda x: ''.join(c for c in unicodedata.normalize('NFC', x.lower()) if unicodedata.category(c)[0] in 'LNM')
 gap = lambda i: pauses.get(str(i), pauses.get('default', .7))
 TAIL = film.get('ending', 5.5)
 WPM = 156                                      # words a minute at speed 1, measured on 36 films (kit/lib.mjs uses the same number)
 
 
-def save(lines, words, length, draft):
+def save(lines, words, length, draft, missing=()):
     os.makedirs('data', exist_ok=True)
-    json.dump(dict(length=length, draft=draft, audio=False, lines=lines, words=words), open('data/timing.json', 'w', encoding='utf8'), ensure_ascii=False)
+    json.dump(dict(length=length, draft=draft, audio=False, **(dict(missing=missing) if missing else {}), lines=lines, words=words), open('data/timing.json', 'w', encoding='utf8'), ensure_ascii=False)
     print(f'{len(lines)} lines, {len(words)} words, film length {length:.0f} s' + (' (draft guess)' if draft else ''))
+
+
+def option(name):
+    return sys.argv[sys.argv.index(name) + 1] if name in sys.argv[:-1] else None
 
 
 def draft():
@@ -63,41 +70,32 @@ def trim(a):
     return a[keep]
 
 
-def match(i, text, near):
-    """Lines up the script's words with the heard ones: the time of every word it caught, and the stretches that sound wrong."""
-    said, odd = [w for w in text.split() if norm(w)], []
-    at = [None] * len(said)
-    ops = difflib.SequenceMatcher(None, [norm(w) for w in said], [w for _, w in near], autojunk=False).get_opcodes()
-    for op, a, b, c, d in ops:
-        if op == 'equal':
-            for k in range(b - a):
-                at[a + k] = near[c + k][0]
-        elif op != 'insert':
-            if op == 'replace':
-                at[a] = near[c][0]
-            x, y = norm(''.join(said[a:b])), ''.join(w for _, w in near[c:d])
-            if len(x) > 4 and not re.search(r'\d', y) and difflib.SequenceMatcher(None, x, y).ratio() < .75:             # numbers and spellings are fine
-                odd.append(f"line {i}: \"{' '.join(said[a:b])}\" was heard as \"{y or 'nothing'}\"")
-    return said, at, odd
+def listen(vo16, lang):
+    """-> hear(from, to): [time, word] in that part of the narration"""
+    if '--heard' in sys.argv:                                                 # npm test: made-up words instead of the model
+        fake = json.load(open(option('--heard'), encoding='utf8'))
+        return lambda a=0, b=1e9: [(t, n) for t, w in fake if a <= t <= b for n in split(w)]
+    from faster_whisper import WhisperModel
+    m = WhisperModel('small.en' if lang == 'en' else 'small', device='cpu', compute_type='int8', cpu_threads=4)
+
+    def hear(a=0, b=None):
+        part = vo16[int(a * 16000):int(b * 16000) if b else None]
+        found = m.transcribe(part, language=lang, beam_size=1, word_timestamps=True, condition_on_previous_text=False)[0]
+        return [(w.start + a, n) for s in found for w in s.words for n in split(w.word)]
+    return hear
 
 
 def spoken_words(lines, vo16):
     """Listens to the narration, then gives every SCRIPT word its time (so numbers and spellings always match the script)."""
-    from faster_whisper import WhisperModel
     lang = film.get('language', 'en')
-    m = WhisperModel('small.en' if lang == 'en' else 'small', device='cpu', compute_type='int8', cpu_threads=4)
-    hear = lambda x, t0: [(w.start + t0, norm(w.word)) for s in m.transcribe(x, language=lang, beam_size=1, word_timestamps=True, condition_on_previous_text=False)[0] for w in s.words if norm(w.word)]
-    heard = hear(vo16, 0)
-    words, odd = [], []
+    hear = listen(vo16, lang)
+    heard = hear()
+    words, odd, missing = [], [], []
     for i, l in enumerate(lines):
         near = [(t, w) for t, w in heard if max(l['a'] - .6, lines[i - 1]['b'] - .1 if i else 0) <= t <= l['b'] + .1]
-        said, at, wrong = match(i, l['text'], near)
-        if wrong or at.count(None) > 2:                                       # it can skip a few words in a long recording: hear this line again by itself
-            t0 = max(0, l['a'] - .15)
-            again = match(i, l['text'], hear(vo16[int(t0 * 16000):int((l['b'] + .2) * 16000)], t0))
-            if again[1].count(None) < at.count(None) or len(again[2]) < len(wrong):
-                said, at, wrong = again
-        odd += wrong
+        said, at, wrong, gone = line(l['text'], near, lambda: hear(max(0, l['a'] - .15), l['b'] + .2), lang == 'en')
+        odd += [f'line {i}: {o}' for o in wrong]
+        missing += [[i, g] for g in gone]
         if at[0] is None:
             at[0] = l['a']
         known = [(k, t) for k, t in enumerate(at) if t is not None] + [(len(said), l['b'])]
@@ -109,7 +107,19 @@ def spoken_words(lines, vo16):
     if odd:
         print('Listen to these places, the voice may be wrong there:')
         print('\n'.join('  ' + o for o in odd))
-    return words
+    return words, missing
+
+
+def report(missing):
+    """The last thing on the screen, and an error: nobody should build scenes on a line with a hole in it."""
+    name = os.path.basename(os.getcwd())
+    print(f'\n✗ {len(missing)} place(s) in the script were NOT SPOKEN. The times are written, but do not build on them yet.\n')
+    for i in sorted({i for i, _ in missing}):
+        print(f'✗ line {i}: not heard: ' + ', '.join(f'"{g}"' for k, g in missing if k == i))
+        print(f'    record work/voice/{i:02d}.wav again' if os.path.exists(f'work/voice/{i:02d}.wav') else f'    npm run film -- voice {name} --redo {i}')
+    print(f'\nThen: npm run film -- time {name}      Again, until nothing is missing.')
+    print(f'Only when a person has listened to a line and every word is there: npm run film -- time {name} --ok <line>')
+    sys.exit(1)
 
 
 def recorded():
@@ -136,7 +146,12 @@ def recorded():
         y = y[:len(vo) - s]
         vo[s:s + len(y)] += y
     np.save('work/voice.npy', vo)
-    save(lines, spoken_words(lines, np.clip(vo[::3] * 2, -1, 1)), length, False)
+    words, missing = spoken_words(lines, np.clip(vo[::3] * 2, -1, 1))
+    ok = {int(x) for x in (option('--ok') or '').split(',') if x.strip().isdigit()}
+    missing = [m for m in missing if m[0] not in ok]
+    save(lines, words, length, False, missing)
+    if missing:
+        report(missing)
 
 
 if __name__ == '__main__':
