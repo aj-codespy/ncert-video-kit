@@ -1,0 +1,128 @@
+{
+ "look": "bright",
+ "palette": "warm cream and crisp white, clear sky blue, soft aqua and pale lilac, with small accents of coral red, honey yellow and royal blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Five people, one family. NANI (four drawings): an elegant Indian woman of seventy, silver hair in a neat low bun, slim and upright, ivory silk saree with a wide royal-blue border, royal-blue blouse, pearl earrings, flat ivory sandals, no glasses. THE BOY (two drawings): an Indian boy of fifteen, tall and slim, neat side-parted black hair, pale-blue linen shirt with the sleeves rolled to the elbow, navy trousers, white trainers. THE GIRL (two drawings): an Indian girl of twelve, glossy black hair in one long side plait, knee-length lilac cotton dress, short white cardigan, white shoes. THE SMALLEST (three drawings): an Indian girl of six, half as tall as Nani, short black bob tucked neatly behind her ears so that both ears show, coral-red party dress with a round white collar, white socks, coral-red shoes. THE GRANDFATHER (one drawing): a cheerful Indian man of seventy-two, neat white hair and white moustache, white shirt, navy trousers, a clean honey-yellow apron. Everyone is polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing of the same person, and the true difference in height between the five people is kept in every drawing. Clothes, hands and faces are spotless. Nobody wears anything green. Hands are always empty: no fork, plate, cake, rope, bag or furniture drawn. Clear gaps between arms and body. Arms stay inside each figure's own space. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "naniask",
+     "draw": "NANI standing, facing the viewer, head tilted a little to one side, one hand on her hip, the other hand held out at waist height with an open palm turned up, asking a polite question"
+    },
+    {
+     "name": "nanilook",
+     "draw": "NANI standing, seen three-quarters facing right, bending forward from the waist, both hands behind her back, head pushed forward, looking very closely at something at chest height"
+    },
+    {
+     "name": "nanipull",
+     "draw": "NANI standing, seen three-quarters facing right, one arm raised in front of her above her head with a closed fist as if pulling a thick cord, the other fist lower on the same line, weight on her back foot"
+    },
+    {
+     "name": "naniwipe",
+     "draw": "NANI standing, facing the viewer, shoulders soft, one finger touching the outer corner of one eye as if wiping away a happy tear, the other hand flat on her heart"
+    },
+    {
+     "name": "boyprim",
+     "draw": "THE BOY standing very straight, facing the viewer, chin up, one hand flat on his chest like a speaker about to begin, the other arm straight and a little away from his side"
+    },
+    {
+     "name": "boypoint",
+     "draw": "THE BOY standing, seen three-quarters facing right, one arm stretched out to the right at shoulder height with a pointing finger, leaning back away from it, the other hand spread on his own chest, innocent"
+    },
+    {
+     "name": "girlsorry",
+     "draw": "THE GIRL standing, facing the viewer, head bowed to one side, one hand on her heart, the other hand hanging open and a little away from her side, very sad and very noble"
+    },
+    {
+     "name": "girlpoint",
+     "draw": "THE GIRL standing, seen three-quarters facing left, one arm stretched out to the left at shoulder height with a pointing finger, up on her toes, the other fist on her hip"
+    },
+    {
+     "name": "tinyclean",
+     "draw": "THE SMALLEST standing, facing the viewer, both arms bent, both open palms held up beside her shoulders to show how clean they are, feet together"
+    },
+    {
+     "name": "tinyreach",
+     "draw": "THE SMALLEST standing on tiptoe, seen from the side facing right, one arm stretched up and forward as high as it goes with open fingers, the other arm out behind her for balance, head tipped back"
+    },
+    {
+     "name": "tinybrave",
+     "draw": "THE SMALLEST taking one big step forward towards the viewer, chin up, chest out, both fists at her sides a little away from her dress, very brave"
+    },
+    {
+     "name": "grandpa",
+     "draw": "THE GRANDFATHER standing, facing the viewer, both forearms held out in front of him at waist height, wide apart, palms up as if carrying a large flat tray, chest out, extremely proud"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All light and airy: cream, white, pale sky-blue and soft aqua, with healthy plants. Keep strong red, strong yellow and royal blue out of the painting, because the moving things in front use those colours. All four scenes belong to the same elegant white lake house on one sunny afternoon, with the same white window frames, pale oak floors and blue lake outside.",
+   "items": [
+    {
+     "name": "dining",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the dining room seen straight on: a long table with a smooth white tablecloth runs across the whole bottom quarter, its top completely EMPTY, no chairs in front; behind it a wide EMPTY cream wall in the middle; at the right a tall open window without curtains, blue lake and sky outside; at the left a white doorway to a bright hall, a tall indoor plant and a few plain white and pale-blue balloons"
+    },
+    {
+     "name": "house",
+     "inset": 0.03,
+     "draw": "the outside of the white lake house seen from its garden: the house with big windows and a long veranda stands at the left, a wide flat EMPTY sunny lawn runs across the whole bottom third, flower beds, a white garden table far away, and at the right a small wooden jetty on a huge blue lake with soft hills behind"
+    },
+    {
+     "name": "veranda",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a long covered veranda seen straight on: slim white pillars and a low white railing across the middle, behind it the wide sparkling blue lake, hills and a big sky, hanging ferns at the top, one white cane armchair at the far left, one potted palm at the far right, pale stone floor across the bottom third, wide EMPTY middle"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a modern cream and pale-aqua kitchen seen straight on: a white marble worktop along the left half with a window above it and its top completely EMPTY; at the right one tall cream cupboard without doors, with one very wide, deep, EMPTY shelf at chest height and neat plain white jars on the shelves above; clear pale tiled floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All light and airy: cream, white, pale sky-blue and soft aqua, with healthy plants. Keep strong red, strong yellow and royal blue out of the painting, because the moving things in front use those colours. No writing on any sign, book, board or building.",
+   "items": [
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a retired teacher's sunny study seen straight on: tall white bookshelves full of plain-coloured books at both sides, a wide EMPTY cream wall in the middle, a pale wooden desk with a white lamp and very neat piles of plain exercise books at the left, one comfortable armchair at the right, a round window with the lake in it high up, clear oak floor across the bottom quarter"
+    },
+    {
+     "name": "stage",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a small, beautiful open-air theatre in full sunshine seen straight on: a wide smooth pale wooden stage floor across the bottom third, completely EMPTY, a tall slim white arch around it, no curtain, behind the arch blue sky, white clouds and the tops of trees, white lamps along the front edge of the stage"
+    },
+    {
+     "name": "workshop",
+     "inset": 0.03,
+     "draw": "a bright, tidy toymaker's workshop seen straight on: a long thick pale wooden workbench across the whole bottom quarter with its top completely EMPTY, behind it a big window wall with sky and trees, at the left a tall rack of neat wooden tools, at the right shelves with plain wooden wheels and gears, a wide EMPTY middle"
+    },
+    {
+     "name": "town",
+     "inset": 0.03,
+     "draw": "a clean, elegant Indian town street seen side-on on a sunny afternoon like a side-scrolling film: cream and pale-blue modern buildings with completely BLANK signs, trees in blossom, one white bench at the far left, one small neat white building with three steps and a blue lamp at the far right, wide pavement in the middle, a smooth pale road across the bottom quarter, no vehicles"
+    }
+   ]
+  }
+ ]
+}
