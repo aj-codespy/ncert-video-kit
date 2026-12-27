@@ -1,19 +1,46 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "How Did an Empty Circle Make Every Number Bigger?",
  "chapter": "11-keks1-06",
- "topic": "",
+ "topic": "Mathematics in India",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-female",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 6,
+ "concepts": [
+  "Place value: a digit is worth ten times more for each place it moves to the left",
+  "Zero as a place holder: a sign for an empty place",
+  "Zero as a number: the answer to a number minus itself, with rules of its own",
+  "Why a zero added changes nothing, but a zero written at the end makes a whole number ten times bigger"
+ ],
+ "mustSay": [
+  "place value",
+  "place holder",
+  "digit",
+  "zero",
+  "Aryabhata",
+  "Brahmagupta",
+  "shunya",
+  "ten times"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.55,
+  "0": 0.9,
+  "3": 0.9,
+  "7": 0.8,
+  "13": 0.9,
+  "15": 1.0,
+  "17": 0.9,
+  "19": 0.8,
+  "21": 0.9
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore, no vocals, for a sunny, dry comedy about a very polite dinner plate at a grand birthday lunch, 112 BPM, G major. Small elegant chamber band: plucked sitar and santoor, pizzicato strings, clarinet, light tabla, upright bass, celesta, tiny china-and-spoon tings. 0-10s one held note and a sly question; 10-35s a pompous little brass march for nine proud digits, with one shy ting for the plate; 35-65s busy lunch swing that stumbles, then three clear rising steps, each fuller than the last; 65-90s confident, then comically too much, everything piling up; 90-105s a small brave tiptoe that lands on one bright chord; 105-130s wide, warm and old, santoor and soft drum, sunlit stone; 130-165s quiet puzzled searching, long gaps between notes; 165-190s calm discovery, one clear bell; 190-215s sly stepping rhythm, one sudden full stop; 215-240s bright and growing, each phrase one step higher; 240-260s warm birthday waltz, ending on one soft clean china ting.",
+  "dips": [
+   {"from": "13:left", "to": "13:end", "level": 0.35},
+   {"from": "15:answer", "to": "15:end", "level": 0.4},
+   {"from": "17:suddenly", "to": "17:end", "level": 0.4}
+  ]
  }
 }

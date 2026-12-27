@@ -1,5 +1,131 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "porcelain white and clear sky blue as the hero colours, with marigold yellow, coral, polished brass, fresh leaf green for plants, and navy only for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "shadows": true,
+   "rows": 2,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three people with fixed clothes, six drawings in the top row and six in the bottom row, evenly spaced. IRA (the six drawings of the top row): an Indian girl of seventeen, long glossy black hair in one thick side braid over her left shoulder with a small marigold-yellow ribbon, a sky-blue knee-length silk kurta with a narrow gold border at the neck and short sleeves, white slim trousers, flat gold sandals, one thin gold bangle on her right wrist. THE CHEF (three drawings): a tall, trim, handsome Indian man of forty-five, neat short black hair greying at the sides, a trimmed black moustache, a tall spotless white chef's hat, a crisp white double-breasted chef's jacket with long sleeves and brass buttons, a coral neckerchief, navy trousers, polished black shoes. GREAT-GRANDMOTHER (three drawings): a small, elegant, lively Indian woman of one hundred, snow-white hair in a neat low bun with a marigold flower, soft fine wrinkles, a cream silk saree with a wide coral border, a coral blouse with elbow-length sleeves, pearl earrings, a fine pearl necklace, round thin gold glasses frames with clear empty lenses, flat gold sandals. Everyone is polished, well-groomed and good-looking; warm natural Indian skin, big round head, neat hair, clean elegant clothes. The same person is identical in face, size, hair, clothes and shoes in every drawing. Nobody wears anything green. All hands are empty: no plate, spoon, tray, bowl, cake, chair, table, number or board drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "irahang",
+     "draw": "IRA standing on tiptoe, seen from the side facing right, both arms stretched up in front of her above her head with fingers curled as if hanging something on a high rail, looking up at her hands"
+    },
+    {
+     "name": "irathink",
+     "draw": "IRA standing, turned three-quarters to the right, head tilted, one hand under her chin, the other arm folded across her waist, puzzled"
+    },
+    {
+     "name": "irashock",
+     "draw": "IRA facing the viewer, a little jump backwards with one foot off the ground, both open hands beside her cheeks, shoulders up, braid flying"
+    },
+    {
+     "name": "irapoint",
+     "draw": "IRA standing, turned three-quarters to the left, one arm stretched straight out to the left at shoulder height with a pointing finger, the other hand on her hip, she has had an idea"
+    },
+    {
+     "name": "iraplates",
+     "draw": "IRA facing the viewer, both arms raised out to the sides at head height with palms open and fingers curled as if holding up one dinner plate in each hand, proud and happy"
+    },
+    {
+     "name": "irarun",
+     "draw": "IRA seen from the side running to the right, long step, arms swinging, braid flying behind her"
+    },
+    {
+     "name": "chefpeer",
+     "draw": "THE CHEF standing, turned three-quarters to the left, leaning forward from the waist, one flat hand above his eyes as if looking at something far away, the other hand on his back"
+    },
+    {
+     "name": "chefserve",
+     "draw": "THE CHEF seen from the side striding to the left, back very straight, chin high, both forearms held out in front of him at chest height with palms up as if carrying a wide tray, very proud"
+    },
+    {
+     "name": "chefcrawl",
+     "draw": "THE CHEF on his hands and knees seen from the side facing left, back low, head down close to the floor and turned as if looking under a low table, one arm stretched forward, his tall hat still on"
+    },
+    {
+     "name": "granask",
+     "draw": "GREAT-GRANDMOTHER sitting upright with bent knees, turned three-quarters to the right, one arm raised with one finger up as if asking for one more, the other hand in her lap, charming and determined, with nothing drawn under her"
+    },
+    {
+     "name": "grandoubt",
+     "draw": "GREAT-GRANDMOTHER sitting with bent knees, facing the viewer, head bent down, one hand in front of her chest with finger and thumb together as if holding up a small spoon and studying it, the other hand flat in the air, with nothing drawn under her"
+    },
+    {
+     "name": "grancheer",
+     "draw": "GREAT-GRANDMOTHER standing, facing the viewer, both arms thrown up in the air, one knee lifted in a small dance step, delighted"
+    }
+   ]
+  },
+  {
+   "name": "house",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four belong to the same elegant modern Indian country house on the same sunny day: white walls, sky-blue details, brass lamps, marigold garlands. Every sign, board, screen, clock and picture frame is completely blank.",
+   "items": [
+    {
+     "name": "dining",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a grand airy dining hall seen straight on at midday: tall arched windows with garden light on the far left and far right, marigold garlands along the high ceiling, brass lamps, a few round tables with white cloths and empty tops at the far left and far right edges only, one very wide completely EMPTY white wall in the centre, pale marble floor across the bottom quarter, clear and empty"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a sunny professional kitchen seen straight on: white tiles, sky-blue cupboards, polished brass pans hanging in a row at the far left, bowls of fruit and fresh herbs at the far right, one very wide rectangular serving hatch open in the centre of the back wall through which a bright white dining hall is seen small and far away, one long clean pale counter with an EMPTY top across the bottom quarter"
+    },
+    {
+     "name": "stairhall",
+     "inset": 0.03,
+     "draw": "an elegant entrance hall seen straight on in morning light: a wide curved white staircase with a brass handrail on the right side, a white grand piano with its lid closed and an EMPTY flat top on the left side, a tall window with trees behind, potted palms, a round sky-blue carpet, shiny pale floor across the bottom quarter, wide empty space in the middle"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a wide sunny lawn seen straight on behind an elegant white country house at the far left: beyond a low white fence a neat EMPTY cricket ground with a small white pavilion and tall trees, big blue sky with small clouds, a string of marigold garlands across the top, flat bright grass across the bottom third, clear and empty, no wickets, no scoreboard"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Every wall, slab, sign and frame is completely blank: no writing, no carved signs, no statues.",
+   "items": [
+    {
+     "name": "terraces",
+     "inset": 0.03,
+     "draw": "a dreamlike sunny landscape of exactly three huge flat-topped platforms side by side like giant steps, seen exactly straight on: on the RIGHT a low plain small garden step, in the MIDDLE a platform clearly higher with flowers and a brass railing, on the LEFT the highest and grandest platform like a palace terrace with white arches and marigold garlands, all three flat tops EMPTY, blue sky with small clouds, pale stone path across the bottom fifth"
+    },
+    {
+     "name": "courtyard",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "a peaceful sunlit courtyard of learning in ancient India seen straight on and slightly from above: carved pale sandstone pillars and a shaded veranda at the back, a flowering tree at the far left, bundles of plain palm leaves tied with string on a low stone shelf at the far right, a potted tulsi plant, and in the centre one very wide low wooden board on the ground covered with smooth EMPTY golden sand, warm bright morning light"
+    },
+    {
+     "name": "gallery",
+     "inset": 0.03,
+     "draw": "a bright modern museum hall seen straight on: white walls, a glass roof with blue sky, three wide EMPTY pale stone display stands side by side in the middle with soft light on them, a big arched opening at the far right with green trees outside, a bench at the far left, smooth pale floor across the bottom quarter"
+    },
+    {
+     "name": "hillfort",
+     "inset": 0.03,
+     "draw": "a tall golden sandstone cliff on a bright morning seen from the path at its foot: a small old rock-cut stone temple with a plain pillared porch standing at the left, one wide smooth EMPTY stone wall beside it in the centre, long ramparts high above with blue sky, and a garden with rows of marigold and white flowers across the bottom third"
+    }
+   ]
+  }
+ ]
 }
