@@ -956,8 +956,8 @@ const S8: React.FC<T> = ({t}) => {
               })}
             </g>
           )}
-          {!last && q1 < 1 && <Sun t={t} x={ax} y={ay} r={84} mood={q1 > 0.35 && q1 < 0.7 ? 'laugh' : 'happy2'} lx={0.5} ly={0.4} shades={q1 > 0.3 ? pr(q1, 0.3, 0.36, back) : 0} />}
-          {!last && winter > 0 && <Sun t={t} x={bx} y={by} r={66} mood={q2 > 0.62 ? 'worry' : 'calm'} lx={q2 < 0.35 ? 0.4 : Math.sin(((q2 - 0.35) / 0.27) * Math.PI * 2) * -1} ly={0.1} />}
+          {!last && t < dusk + 0.5 && <Sun t={t} x={ax} y={ay + pr(t, dusk + 0.1, dusk + 0.5, ei) * 130} r={84} mood={q1 > 0.35 && q1 < 0.7 ? 'laugh' : 'happy2'} lx={0.5} ly={0.4} shades={q1 > 0.3 ? pr(q1, 0.3, 0.36, back) : 0} />}
+          {!last && winter > 0 && <Sun t={t} x={bx} y={by + (1 - pr(t, dec, dec + 0.35, eo)) * 110} r={66} mood={q2 > 0.62 ? 'worry' : 'calm'} lx={q2 < 0.35 ? 0.4 : Math.sin(((q2 - 0.35) / 0.27) * Math.PI * 2) * -1} ly={0.1} />}
         </g>
         <Flap t={t} x={200 + ((t * 80) % 1700)} y={420 + sn(t, 3) * 30} c="#fff" />
         <Flap t={t + 0.4} x={120 + ((t * 80) % 1700)} y={460 + sn(t, 3, 0.2) * 30} c="#fff" s={0.8} />
@@ -971,8 +971,8 @@ const S8: React.FC<T> = ({t}) => {
         )}
         {t > dec + 0.12 && !last && (
           <g transform={`translate(960 1052) scale(${popIn(t, dec + 0.12)}) translate(-960 -1052)`}>
-            <Shade id="shiver" x={960} y={1052} gh={400} kx={mix(-1.6, 1.6, q2)} ky={-0.05} o={0.26 * winter} />
-            <Act t={t} id="shiver" x={960} y={1052} gh={400} mood={q2 > 0.62 ? 'shock' : 'calm'} lx={q2 > 0.6 ? 0.5 : -0.3} ly={0} a={sn(t, 0.16) * 0.8} since={dec} />
+            <Shade id="shiver" x={960} y={1052} gh={340} kx={mix(-1.6, 1.6, q2)} ky={-0.05} o={0.26 * winter} />
+            <Act t={t} id="shiver" x={960} y={1052} gh={340} mood={q2 > 0.62 ? 'shock' : 'calm'} lx={q2 > 0.6 ? 0.5 : -0.3} ly={0} a={sn(t, 0.16) * 0.8} since={dec} />
           </g>
         )}
         {last && (
@@ -1160,7 +1160,7 @@ const S9: React.FC<T> = ({t}) => {
           <Split
             p={1}
             left={
-              <Roof t={t} v={lv} heat={1 - mild} sunX={420}>
+              <Roof t={t} v={lv} heat={1 - mild} sunX={815}>
                 <rect width={1920} height={1080} fill="#fff1d6" opacity={0.48 * mild} />
               </Roof>
             }
@@ -1330,7 +1330,7 @@ const S10: React.FC<T> = ({t}) => {
               <Act t={t} id="cosy" x={1240} y={1012} gh={PG} mood={t > sw ? 'happy2' : 'sly'} lx={-0.9} ly={0} since={sw} />
               <Stopwatch t={t} x={850} y={300} r={138} v={secs} c={TEAL} p={popIn(t, park + 0.45)} a={sn(t, 1.4) * 3} />
             </Layer>
-            <Card text="still not melting" x={1500} y={190} s={60} p={popIn(t, count + 0.5)} a={3} />
+            <Card text="still not melting" x={1500} y={190} s={60} p={popIn(t, count + 0.5) * (1 - pr(t, LE(10) + 1.8, LE(10) + 2.05))} a={3} />
           </Park>
         </Iris>
       </Iris>

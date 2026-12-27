@@ -935,7 +935,7 @@ export const Page: React.FC<{t: number; x: number; y: number; s?: number; text: 
     ))}
     <g transform={`translate(0 34) scale(1 ${turn})`}>
       <g stroke="none">
-        <Txt x={0} y={text.length > 5 ? 16 : 28} s={text.length > 5 ? 37 : 78} c={INKY}>
+        <Txt x={0} y={text.length > 5 ? 16 : 28} s={text.length > 7 ? 32 : text.length > 5 ? 37 : 78} c={INKY}>
           {text}
         </Txt>
       </g>
