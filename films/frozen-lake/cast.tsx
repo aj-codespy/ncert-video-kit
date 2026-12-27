@@ -8,7 +8,7 @@ const skin = '#cf8a5b',
   brow = '#1d1418';
 /** Tara is painted at a different scale in each pose: k says how much to shrink each pose so that her head stays one size */
 const POSE = {tara_explain: 1, tara_lower: 0.93, tara_feed: 0.67, tara_sit: 0.64} as const;
-const S = 0.86;
+const S = 1.22;
 const PEOPLE = {
   tara_explain: {face: [322, 210, 36], skin, brow, size: S},
   tara_lower: {face: [386, 254, 34], skin, brow, size: S / 0.93, tilt: 6},
@@ -304,18 +304,39 @@ export const Skater: React.FC<{t: number; x: number; y: number; s?: number; c?: 
     lean = Math.sin(ph) * 8,
     leg = Math.sin(ph) * 10,
     sc = ['#ffd23a', '#ffffff', '#2fb5a8', '#ff7aa2'][Math.floor(rnd(seed * 3) * 4)],
-    hat = ['#7a4dc0', '#e74c3c', '#ffd23a', '#2a74d0'][Math.floor(rnd(seed * 5) * 4)];
+    hat = ['#7a4dc0', '#e74c3c', '#ffd23a', '#2a74d0'][Math.floor(rnd(seed * 5) * 4)],
+    sk = ['#c98458', '#a8693f', '#e0a477', '#8a5434'][Math.floor(rnd(seed * 7) * 4)],
+    hair = rnd(seed * 9) > 0.5 ? '#2a1a14' : '#4a2c1c',
+    la = `M-7 -40L${-19} ${-30 + Math.sin(ph) * 3}`,
+    ra = `M7 -40L19 ${-32 - Math.sin(ph) * 3}`;
   return (
-    <g opacity={o} transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`} stroke={INK} strokeWidth={2.2} strokeLinejoin="round" strokeLinecap="round">
-      <ellipse cy={1} rx={16} ry={3} fill="#1d3550" opacity={0.2} stroke="none" />
+    <g opacity={o} transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`} strokeLinejoin="round" strokeLinecap="round">
+      <ellipse cy={1} rx={18} ry={3.5} fill="#1d3550" opacity={0.22} />
       <g transform={`rotate(${lean})`}>
-        <path d={`M-2 -24L${-6 + leg * 0.4} -2M2 -24L${8 - leg * 0.6} -3`} stroke="#2b3550" strokeWidth={5} />
-        <path d={`M${-12 + leg * 0.4} -1H${0 + leg * 0.4}M${2 - leg * 0.6} -1H${14 - leg * 0.6}`} stroke="#9aa7b0" strokeWidth={2} />
-        <path d="M-9 -24L-7 -46Q0 -50 7 -46L9 -24Z" fill={c} />
-        <path d={`M-7 -42L${-20} ${-36 + Math.sin(ph) * 3}M7 -42L20 ${-38 - Math.sin(ph) * 3}`} stroke={c} strokeWidth={4.5} />
-        <path d={`M-6 -46H6L${-14 - Math.sin(ph * 2) * 2} -40`} stroke={sc} strokeWidth={4} fill="none" />
-        <circle cy={-55} r={8} fill="#c98458" />
-        <path d="M-8 -57Q0 -70 8 -57Z" fill={hat} />
+        {/* legs in dark trousers, white boots on silver blades */}
+        <path d={`M-3 -22L${-6 + leg * 0.4} -5M3 -22L${8 - leg * 0.6} -6`} stroke={INK} strokeWidth={8} />
+        <path d={`M-3 -22L${-6 + leg * 0.4} -5M3 -22L${8 - leg * 0.6} -6`} stroke="#34405e" strokeWidth={5} />
+        <path d={`M${-10 + leg * 0.4} -6h8v-4h-6zM${4 - leg * 0.6} -7h8v-4h-6z`} fill="#ffffff" stroke={INK} strokeWidth={1.6} />
+        <path d={`M${-12 + leg * 0.4} -1H${1 + leg * 0.4}M${2 - leg * 0.6} -2H${15 - leg * 0.6}`} stroke="#b8c6d0" strokeWidth={2.2} />
+        {/* puffy coat, lit from the upper left */}
+        <path d="M-10 -21Q-12 -36 -8 -45Q0 -50 8 -45Q12 -36 10 -21Q0 -18 -10 -21Z" fill={c} stroke={INK} strokeWidth={2} />
+        <path d="M-7 -24Q-9 -36 -5 -43" stroke="#ffffff" strokeWidth={3} fill="none" opacity={0.35} />
+        <path d="M-10 -31Q0 -28 10 -31" stroke={INK} strokeWidth={1.2} fill="none" opacity={0.35} />
+        {/* arms out for balance, with mittens */}
+        <path d={`${la}${ra}`} stroke={INK} strokeWidth={7} />
+        <path d={`${la}${ra}`} stroke={c} strokeWidth={4.4} />
+        <circle cx={-19} cy={-30 + Math.sin(ph) * 3} r={3.4} fill={sc} stroke={INK} strokeWidth={1.4} />
+        <circle cx={19} cy={-32 - Math.sin(ph) * 3} r={3.4} fill={sc} stroke={INK} strokeWidth={1.4} />
+        {/* scarf with a tail that flies */}
+        <path d={`M-7 -45Q0 -41 7 -45M-5 -44L${-13 - Math.sin(ph * 2) * 2} -37`} stroke={INK} strokeWidth={6} fill="none" />
+        <path d={`M-7 -45Q0 -41 7 -45M-5 -44L${-13 - Math.sin(ph * 2) * 2} -37`} stroke={sc} strokeWidth={3.6} fill="none" />
+        {/* head, hair and a bobble hat */}
+        <circle cy={-53} r={8} fill={sk} stroke={INK} strokeWidth={1.8} />
+        <path d="M-8 -52Q-9 -46 -6 -44M8 -52Q9 -46 6 -44" stroke={hair} strokeWidth={2.4} fill="none" />
+        <path d="M-9 -55Q0 -70 9 -55Z" fill={hat} stroke={INK} strokeWidth={1.8} />
+        <path d="M-9.5 -55.5H9.5" stroke="#ffffff" strokeWidth={2.4} opacity={0.8} />
+        <circle cy={-66} r={3.4} fill="#ffffff" stroke={INK} strokeWidth={1.4} />
+        <circle cx={-3} cy={-52} r={1.6} fill="#ff9a8a" opacity={0.8} />
       </g>
     </g>
   );
@@ -407,15 +428,17 @@ export const Word: React.FC<{x: number; y: number; s: number; c?: string; childr
 );
 
 /** an invitation envelope with a gold seal */
-export const Envelope: React.FC<{x: number; y: number; s?: number; a?: number; open?: number}> = ({x, y, s = 1, a = 0}) => (
+export const Envelope: React.FC<{x: number; y: number; s?: number; a?: number; open?: number; name?: string}> = ({x, y, s = 1, a = 0, name = 'SULTAN'}) => (
   <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
     <rect x={-120} y={-78} width={240} height={156} rx={10} fill="url(#pCard)" />
     <path d="M-120 -72L0 18L120 -72" fill="none" />
     <circle cx={0} cy={16} r={22} fill="#c0392b" />
     <path d="M-8 10l8 12l8 -12" stroke="#ffd9a0" strokeWidth={3} fill="none" />
-    <Word x={0} y={66} s={30} c="#8e2a4a">
-      SULTAN
-    </Word>
+    {name && (
+      <Word x={0} y={66} s={30} c="#8e2a4a">
+        {name}
+      </Word>
+    )}
   </g>
 );
 
@@ -568,11 +591,8 @@ export const Bottle: React.FC<{t: number; x: number; y: number; s?: number; burs
     <ellipse cy={6} rx={84} ry={12} fill="#1d3550" opacity={0.2} stroke="none" />
     <path d="M-70 0V-230Q-70 -280 -30 -300V-340H30V-300Q70 -280 70 -230V0Z" fill="url(#pMango)" />
     <path d="M-70 -200H70V-90H-70Z" fill="#fffaf0" />
-    <Word x={0} y={-160} s={30} c="#e07a0a">
+    <Word x={0} y={-131} s={38} c="#e07a0a">
       MANGO
-    </Word>
-    <Word x={0} y={-118} s={22} c={INK} w={700}>
-      100% juice
     </Word>
     <rect x={-54} y={-280} width={14} height={240} rx={7} fill="#fff" opacity={0.5} stroke="none" />
     {burst > 0 && (
@@ -598,7 +618,7 @@ export const Reserved: React.FC<{x: number; y: number; s?: number; a?: number}> 
     <ellipse cy={4} rx={130} ry={12} fill="#0d2a4a" opacity={0.25} />
     <path d="M-110 0L-96 -150H96L110 0Z" fill="url(#pCard)" stroke={INK} strokeWidth={5} />
     <path d="M-86 -130H86" stroke="#c9a040" strokeWidth={4} />
-    <Word x={0} y={-80} s={36} c="#8e2a4a">
+    <Word x={0} y={-80} s={30} c="#8e2a4a">
       RESERVED
     </Word>
     <Word x={0} y={-30} s={30} c={INK} w={700}>
