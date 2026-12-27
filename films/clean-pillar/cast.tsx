@@ -529,8 +529,8 @@ export const Bird: React.FC<{t: number; x: number; y: number; s?: number; hop?: 
 export const Stool: React.FC<{x: number; y: number; top: number; w?: number}> = ({x, y, top, w = 300}) => (
   <g transform={`translate(${x} ${y})`} stroke={INK} strokeWidth={5} strokeLinejoin="round">
     <ellipse cx={0} cy={0} rx={w * 0.6} ry={14} fill="#3a2410" opacity={0.2} stroke="none" />
-    <path d={`M${-w * 0.36} 0L${-w * 0.2} ${-top}M${w * 0.36} 0L${w * 0.2} ${-top}`} stroke="#8a98a5" strokeWidth={14} />
-    <path d={`M${-w * 0.3} ${-top * 0.3}H${w * 0.3}`} stroke="#8a98a5" strokeWidth={10} />
+    <path d={`M${-w * 0.36} 0L${-w * 0.2} ${-top}M${w * 0.36} 0L${w * 0.2} ${-top}`} stroke="#5d6b78" strokeWidth={14} />
+    <path d={`M${-w * 0.3} ${-top * 0.3}H${w * 0.3}`} stroke="#5d6b78" strokeWidth={10} />
     <rect x={-w / 2} y={-top - 34} width={w} height={40} rx={18} fill="#f4f7fa" />
     <rect x={-w / 2 + 14} y={-top - 28} width={w * 0.6} height={8} rx={4} fill="#fff" stroke="none" />
   </g>
