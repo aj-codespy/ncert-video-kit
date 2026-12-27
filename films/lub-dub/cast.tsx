@@ -376,7 +376,7 @@ export const Jug: React.FC<{x: number; y: number; s?: number; fill: number; labe
       <path key={q} d={`M-50 ${-170 * q}h${q === 0.5 ? 30 : 18}`} stroke={INK} strokeWidth={3} />
     ))}
     {label && (
-      <text x={0} y={-62} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={44} fill="#fff" stroke={INK} strokeWidth={8} paintOrder="stroke">
+      <text x={0} y={-60} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={64} fill="#fff" stroke={INK} strokeWidth={8} paintOrder="stroke">
         {label}
       </text>
     )}
@@ -501,7 +501,7 @@ export const Form: React.FC<{x: number; y: number; s?: number; a?: number; field
             {k}
           </text>
           <path d="M0 96H580" stroke="#c9a77a" strokeWidth={3} />
-          <text x={0} y={80} fontFamily={fontFamily} fontWeight={800} fontSize={52} fill="#1d2a5a" fontStyle="italic">
+          <text x={0} y={80} fontFamily={fontFamily} fontWeight={800} fontSize={44} fill="#1d2a5a" fontStyle="italic">
             {v.slice(0, n)}
           </text>
         </g>
@@ -509,9 +509,9 @@ export const Form: React.FC<{x: number; y: number; s?: number; a?: number; field
     })}
   </g>
 );
-export const Stamp: React.FC<{x: number; y: number; p: number; a?: number; word?: string}> = ({x, y, p, a = -14, word = 'NOTED'}) => {
+export const Stamp: React.FC<{x: number; y: number; p: number; a?: number; s?: number; word?: string}> = ({x, y, p, a = -14, s = 1, word = 'NOTED'}) => {
   if (p <= 0) return null;
-  const k = mix(2.2, 1, back(cl(p)));
+  const k = mix(2.2, 1, back(cl(p))) * s;
   return (
     <g transform={`translate(${x} ${y}) rotate(${a}) scale(${k})`} opacity={cl(p * 3) * 0.92}>
       <rect x={-170} y={-62} width={340} height={124} rx={18} fill="none" stroke="#2a7a5a" strokeWidth={12} />
