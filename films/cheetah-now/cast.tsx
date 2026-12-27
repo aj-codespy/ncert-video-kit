@@ -223,7 +223,7 @@ export const Ticket: React.FC<{t: number; x: number; y: number; s?: number; a?: 
       <W x={-96} y={96} s={30} c="#c22a26">
         LIMIT 30
       </W>
-      <W x={104} y={96} s={30} c={NAVY}>
+      <W x={100} y={96} s={28} c={NAVY}>
         ₹2000
       </W>
       {gold > 0 && (

@@ -220,7 +220,7 @@ const S2: React.FC<T> = ({t}) => {
   const v = shots(t, [
     [0, fly(t, [[L(2) - 0.4, 960, 640, 1.08], [sev, 900, 650, 1.18]])],
     [wd(2, 'This') - 0.1, fly(t, [[wd(2, 'This') - 0.1, 840, 470, 1.42], [st - 0.4, 880, 460, 1.5]])],
-    [st - 0.4, fly(t, [[st - 0.4, 1080, 600, 1.3], [resp, 1100, 590, 1.36], [LE(2) + 0.7, 1080, 580, 1.42]])],
+    [st - 0.4, fly(t, [[st - 0.4, 1020, 600, 1.26], [resp, 1200, 560, 1.46], [mov - 0.4, 1210, 560, 1.5], [mov + 0.3, 980, 560, 1.3], [LE(2) + 0.7, 970, 560, 1.32]])],
   ]);
   const MX = 560,
     MY = 1010,
@@ -328,6 +328,11 @@ const S3: React.FC<T> = ({t}) => {
           ))}
           <rect x={30} y={30} width={1860} height={1020} rx={24} fill="none" stroke="#fff" strokeWidth={14} opacity={0.85} />
           {shot === 0 && <Slider t={t} x={960} y={930} w={1100} at3={0.75} glow={pr(t, inst - 0.1, inst + 0.3)} />}
+          {shot === 0 &&
+            (() => {
+              const [fx, fy] = pin(v, LXp + 40, 975 - H / 2 - lift);
+              return <Finder t={t} x={fx} y={fy} w={H * 2.9 * v.z} h={H * 1.35 * v.z} p={fade(t, wd(3, 'photo') - 0.1, so - 0.1, 0.3)} stamp="07:00:03" />;
+            })()}
           {shot === 0 && t > noth && t < noth + 1.2 && (
             <g>
               <path d={`M${nx + 20} ${ny}h${tryGo * 260}`} stroke="#fff" strokeWidth={14} strokeDasharray="22 14" strokeLinecap="round" />
@@ -689,6 +694,19 @@ const S7: React.FC<T> = ({t}) => {
         <g>
           <MacroBack t={t} v={v} />
           <Macro t={t} px={px} gap={gap} bLabel={bLab} zoomTag={cl(zt)} />
+          {gap * px > 320 && t > d1 - 0.6 &&
+            (() => {
+              const H = 150,
+                k = H / 536,
+                q = ((t - d1 + 0.6) / 1.3) % 1,
+                nose = AX + 40 + q * (gap * px - 40),
+                o = cl(Math.min(q * 6, (1 - q) * 6)) * pr(t, d1 - 0.6, d1 - 0.2);
+              return (
+                <g opacity={o * 0.9}>
+                  <Laila t={t} pose="run" x={nose - 605 * k} y={768} h={H} lift={gallop(t, H) * 0.5} a={sn(t, 0.95) * 2} shadow={0.18} breathe={0} />
+                </g>
+              );
+            })()}
           {stage >= 1 && (
             <Span x0={AX} x1={AX + gap * px} y={940} p={pr(t, (stage === 1 ? d1 : stage === 2 ? hun : tho) - 0.1, (stage === 1 ? d1 : stage === 2 ? hun : tho) + 0.5)} label={dShow ? dist : ''} s={50} up={false} />
           )}
@@ -704,7 +722,7 @@ const S7: React.FC<T> = ({t}) => {
       ) : (
         <g>
           <Place id="road" v={v} d={1}>
-            <Tape x0={X0} y={1010} px={PX} to={70} />
+            <Tape x0={X0} y={1010} px={PX} to={68} />
             <Laila t={t} pose="sit" x={1180} y={1000} h={460} open={0.85} look={-1} />
           </Place>
           <g transform={`translate(${pin(v, 820, 0)[0]} 330) scale(${popIn(t, still)}) rotate(-4)`}>
@@ -771,7 +789,7 @@ const S8: React.FC<T> = ({t}) => {
           return (
             <g key={i}>
               {p > 0 && <path d={`M${x} ${y + cw * 0.3}V${LINE24}`} stroke={ROSE} strokeWidth={6} strokeDasharray="10 8" opacity={p} />}
-              <Photo t={t} id={'g8' + i} x={x} y={fy + fw * 0.35} w={fw * 0.86} fs={Math.max(26, fw * 0.17)} stamp={stamps[i]} pos={0.5 + [0.4, 0.04, 0.004, 0][i]} p={popIn(t, when[i] - 0.45)} />
+              <Photo t={t} id={'g8' + i} x={x} y={fy + fw * 0.35} w={fw * 0.86} fs={Math.max(26, fw * 0.17)} stamp={i < 2 ? stamps[i] : undefined} pos={0.5 + [0.4, 0.04, 0.004, 0][i]} p={popIn(t, when[i] - 0.45)} />
               <NumCard x={x} y={y} w={cw} txt={s} c={ROSE} p={p} />
             </g>
           );
@@ -833,6 +851,12 @@ const S9: React.FC<T> = ({t}) => {
                 {p > 0 && <path d={`M${x} ${y - cw * 0.3}V${LINE24}`} stroke={TEAL} strokeWidth={6} strokeDasharray="10 8" opacity={p} />}
                 <Photo t={t} id={'g9' + i} x={x} y={fy - fw * 0.5} w={fw * 0.8} fs={Math.max(28, fw * 0.17)} stamp={st} pos={0.46 - i * 0.03} p={popIn(t, i ? a - 0.9 : so + 0.5)} />
                 <NumCard x={x} y={y} w={cw} txt={s} c={TEAL} p={p} />
+                {t > cl9 - 0.2 &&
+                  [0, 1].map((j) => {
+                    const q = ((t - cl9 + 0.2) * 0.9 + j * 0.5) % 1,
+                      yy = mix(y - cw * 0.3 - 10, LINE24 + 14, q);
+                    return <path key={j} d={`M${x - 22} ${yy + 14}L${x} ${yy - 6}L${x + 22} ${yy + 14}`} stroke={TEAL} strokeWidth={9} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={Math.sin(q * Math.PI) * pr(t, cl9 - 0.2, cl9 + 0.2)} />;
+                  })}
               </g>
             );
           })}
@@ -1037,7 +1061,7 @@ const S11: React.FC<T> = ({t}) => {
               return <circle key={i} cx={1290 + q * (260 + i * 160)} cy={600 - Math.sin(q * Math.PI) * 30} r={14} fill={[ROSE, GOLDC, TEAL][i]} stroke="#fff" strokeWidth={4} opacity={1 - fly2} />;
             })}
             <ZArrow x={1020 + fly2 * 1300} y={600 - fly2 * 60} s={1.05} a={-2 - fly2 * 4} />
-            <Books x={800} y={950} s={0.62} n={2} />
+            <Books x={810} y={950} s={0.8} n={2} />
             <Laila t={t} pose="lie" x={470} y={958} h={280} flip open={fade(t, zen, 1e9, 0.4) * (t > hd ? 1 : 0.72)} look={t > hd ? 1 : 0.5} />
             {fly2 > 0 && [0, 1, 2].map((i) => <path key={i} d={`M${700 + fly2 * 1300 - i * 30} ${590 + i * 14}h${-120 - i * 40}`} stroke="#fff" strokeWidth={6} strokeLinecap="round" opacity={0.7 * (1 - fly2)} />)}
           </Place>
@@ -1062,7 +1086,7 @@ const S12: React.FC<T> = ({t}) => {
     e8 = wd(12, 'Eight'),
     der = wd(12, 'derivative'),
     th = wd(12, 'three'),
-    e3 = wd(12, 'eight'),
+    e3 = wd(12, 'eight', 2), // "eight threes" (the first "Eight" is the rule)
     tw = wd(12, 'twenty');
   const shot = at(t, [th - 0.3]);
   const v = shots(t, [
@@ -1113,7 +1137,7 @@ const S12: React.FC<T> = ({t}) => {
             <Term x={300} a={wd(12, 'time', 3)}>t</Term>
           </g>
           {t > der - 0.2 && (
-            <g transform={`translate(560 125) scale(${0.82 * popIn(t, der - 0.1)}) rotate(-4)`}>
+            <g transform={`translate(640 232) scale(${0.72 * popIn(t, der - 0.1)}) rotate(-4)`}>
               <rect x={-220} y={-56} width={440} height={112} rx={56} fill={NAVY} stroke="#fff" strokeWidth={6} />
               <W x={0} y={20} s={56} c={GOLDC}>
                 derivative
@@ -1128,7 +1152,7 @@ const S12: React.FC<T> = ({t}) => {
         {shot === 1 &&
           [0, 1, 2].map((g) =>
             [...Array(8)].map((_, i) => {
-              const a = (g === 0 ? th : e3) + g * 0.55 + i * 0.05;
+              const a = e3 + g * 0.4 + i * 0.04;
               const x = 760 + g * 330 + (i % 4) * 62,
                 y = 770 + Math.floor(i / 4) * 52;
               return t > a ? <Paw key={g * 8 + i} x={x} y={y} s={0.85 * popIn(t, a, 0.2)} c={[SAFFRON, ROSE, TEAL][g]} a={-8 + i * 3} /> : null;
@@ -1140,7 +1164,7 @@ const S12: React.FC<T> = ({t}) => {
           {[0, 1, 2].map((g) => {
             const [x] = pin(v, 853 + g * 330, 0);
             return (
-              <g key={g} transform={`translate(${x} ${pin(v, 0, 700)[1]}) scale(${popIn(t, e3 + g * 0.55 + 0.4)})`}>
+              <g key={g} transform={`translate(${x} ${pin(v, 0, 700)[1]}) scale(${popIn(t, e3 + g * 0.4 + 0.35)})`}>
                 <circle r={48} fill={[SAFFRON, ROSE, TEAL][g]} stroke="#fff" strokeWidth={6} />
                 <W x={0} y={18} s={50} c="#fff">
                   {`${(g + 1) * 8}`}
@@ -1169,7 +1193,7 @@ const S13: React.FC<T> = ({t}) => {
   const v = shots(t, [
     [0, fly(t, [[L(13) - 0.4, 960, 560, 1.15], [e86, 960, 560, 1.22]])],
     [tk - 0.3, fly(t, [[tk - 0.3, 760, 600, 1.3], [lk - 0.2, 780, 600, 1.36]])],
-    [lk - 0.2, fly(t, [[lk - 0.2, 1260, 620, 1.36], [of - 0.3, 1240, 620, 1.42], [of + 0.4, 1020, 640, 1.22], [LE(13) + 0.7, 980, 650, 1.26]])],
+    [lk - 0.2, fly(t, [[lk - 0.2, 1080, 670, 1.18], [of - 0.3, 1060, 660, 1.24], [of + 0.4, 1000, 640, 1.22], [LE(13) + 0.7, 980, 650, 1.26]])],
   ]);
   const spin = kf(t, [[tm, 0], [e86, 360 * 2 + 120], [e86 + 0.6, 360 * 2 + 104]], eio);
   const push = pr(t, of, hats + 0.3, eo);
@@ -1192,7 +1216,7 @@ const S13: React.FC<T> = ({t}) => {
             <Readout x={1450} y={560} w={520} h={150} s={84} unit="km/h" p={popIn(t, e86)} c="#7dffb0">
               86.4
             </Readout>
-            <Laila t={t} pose="sit" x={1660} y={1010} h={330} open={t > e86 ? 1 : 0.7} look={t > e86 ? -0.2 : -1} />
+            <Laila t={t} pose="sit" x={1580} y={1010} h={330} open={t > e86 ? 1 : 0.7} look={t > e86 ? -0.2 : -1} />
           </g>
         )}
         {shot >= 1 && <Meera t={t} id="meera_open" x={560} y={1010} gh={780} mood={shot === 2 ? 'sly' : 'happy'} lx={0.6} />}
