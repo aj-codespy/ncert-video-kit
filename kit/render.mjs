@@ -114,21 +114,33 @@ async function again(job, tries = 6) {
 
 /** a finished film can be 100 MB: after a dropped connection it goes on where it stopped */
 async function fetchFilm(c, renderId, out) {
-  const tmp = out + '.part',
+  const tmp = `${out}.${renderId}.part`, // named after the render: a later try goes on from here
     size = () => (fs.existsSync(tmp) ? fs.statSync(tmp).size : 0);
-  fs.rmSync(tmp, {force: true});
   for (let i = 0, whole = Infinity; size() < whole; i++) {
-    if (i === 12) stop(`The film is rendered but did not arrive. Get it later:  npm run film -- fetch ${path.basename(out, '.mp4')} ${renderId}`);
+    if (i === 40) stop(`The film is rendered but did not arrive. Get it later:  npm run film -- fetch ${path.basename(out, '.mp4')} ${renderId}`);
+    const quiet = new AbortController();
+    let timer;
+    const alive = () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => quiet.abort(new Error('nothing came for 40 seconds')), 40000);
+    };
     try {
+      alive();
       const url = await c.L.presignUrl({region: c.region, bucketName: c.bucketName, objectKey: `renders/${renderId}/out.mp4`, expiresInSeconds: 3600});
       const have = size(),
-        res = await fetch(url, {headers: {Range: `bytes=${have}-`}, signal: AbortSignal.timeout(300000)});
+        res = await fetch(url, {headers: {Range: `bytes=${have}-`}, signal: quiet.signal});
+      if (res.status === 416) break; // every byte is already here
       if (!res.ok) throw new Error('status ' + res.status);
       whole = have + Number(res.headers.get('content-length'));
-      for await (const part of res.body) fs.appendFileSync(tmp, part);
+      for await (const part of res.body) {
+        alive();
+        fs.appendFileSync(tmp, part);
+      }
     } catch (e) {
       console.log(`! download stopped (${e.message}), going on from ${Math.round(size() / 1e6)} MB`);
       await new Promise((r) => setTimeout(r, 4000));
+    } finally {
+      clearTimeout(timer);
     }
   }
   fs.renameSync(tmp, out);
