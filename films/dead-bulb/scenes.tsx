@@ -1375,7 +1375,7 @@ const S12: React.FC<T> = ({t}) => {
         )}
         {t > sw + 0.4 && (
           <g>
-            <Shadow x={700} y={1066} w={260} />
+            <Shadow x={700} y={1066} w={260} o={0.28 * pr(t, sw + 0.4, sw + 0.8)} />
             <Actor t={t} id={t > other ? 'rohan_slump' : 'rohan_proud'} x={700} y={1066} h={640} mood={t > other ? 'worry' : t > blaze ? 'grin' : 'calm'} ly={-0.8} lx={-0.6} sq={GOLDL} seed={0.3} o={pr(t, sw + 0.4, sw + 0.8)} />
           </g>
         )}
@@ -1571,7 +1571,7 @@ const S14: React.FC<T> = ({t}) => {
 
 export const SCENES: Scene[] = [
   {C: S0},
-  {C: S1, from: ['#fff3c8', 960, 540]},
+  {C: S1, from: ['#fff3c8', 1500, 120]},
   {C: S2, k: 'dis'},
   {C: S3, from: ['#ffd9a0', 960, 560]},
   {C: S4, from: ['#ffd23a', 330, 800]},
