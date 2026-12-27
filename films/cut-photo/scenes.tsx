@@ -275,7 +275,7 @@ const S1: React.FC<T> = ({t}) => {
                 </Phone>
                 {/* a thought: first! */}
                 {t > wish && (
-                  <Bubble x={DWX + 470} y={250} w={300} h={210} tail={[-150, 90]} s={popIn(t, wish)}>
+                  <Bubble x={DWX + 470} y={250} w={300} h={210} tail={[-150, 90]} s={popIn(t, wish) * (1 + [wd(1, 'baby'), wd(1, 'family')].reduce((n, w) => n + (t > w ? Math.exp(-(t - w) * 4) * Math.sin((t - w) * 18) * 0.1 : 0), 0))}>
                     <circle cx={-60} cy={0} r={62} fill="url(#gSaff)" stroke={INK} strokeWidth={5} />
                     <path d="M-84 50L-100 110L-60 90L-20 110L-36 50Z" fill={CORAL} stroke={INK} strokeWidth={4} />
                     <W x={-60} y={22} s={60} c="#fff">
@@ -721,12 +721,12 @@ const S5: React.FC<T> = ({t}) => {
       <Suite t={t} v={shot === 0 ? v : {...v, cx: 700, cy: 420, z: 1.5 + 0.05 * sn(t, 6)}}>
         {shot === 0 && (
           <Layer v={v}>
+            {t > vand && <Rays x={hx} y={hy - 200} n={14} r={500} c="#fff2b0" o={0.35 * popIn(t, vand)} a={t * 10} />}
             <Actor t={t} id="vir_send" x={VX} y={VY} gh={VH} flip mood={t > vand ? 'shock' : 'happy2'} lx={0.8} ly={-0.3} />
             <Phone id="p5" x={hx - 2} y={hy + 4} w={120} a={4}>
               <ChatScreen t={t} photo={1} name="Dadi" />
             </Phone>
             {t > vand - 0.3 && <Scissors x={hx + 90 + sn(t, 0.7) * 10} y={hy - 300} s={0.9 * popIn(t, vand - 0.3)} a={120 + sn(t, 1.3) * 8} open={snip} />}
-            {t > vand && <Rays x={hx} y={hy - 200} n={14} r={500} c="#fff2b0" o={0.35 * popIn(t, vand)} a={t * 10} />}
           </Layer>
         )}
       </Suite>
@@ -899,7 +899,7 @@ const S6: React.FC<T> = ({t}) => {
             </Phone>
             {[
               [270, 640, '192.168.1.31', every + 0.1],
-              [1437, 380, '192.168.1.40', every + 0.5],
+              [1520, 300, '192.168.1.40', every + 0.5],
               [vpx - 60, vpy - 270, '192.168.1.25', every + 0.9],
             ].map(([x, y, s, a], i) => (
               <Card key={i} t={t} a={a as number} x={x as number} y={y as number} s={46} c="#ffffff" r={(i - 1) * 3}>
@@ -926,7 +926,7 @@ const S6: React.FC<T> = ({t}) => {
               {IP}
             </Card>
             {t > pin - 0.1 && (
-              <g transform={`translate(520 ${105 + sn(t, 2.2) * 6}) rotate(-5) scale(${popIn(t, pin - 0.1)})`}>
+              <g transform={`translate(560 ${122 + sn(t, 2.2) * 6}) rotate(-5) scale(${popIn(t, pin - 0.1)})`}>
                 <rect x={-190} y={-90} width={380} height={180} rx={10} fill="url(#gPaper)" stroke={INK} strokeWidth={6} />
                 <path d="M-190 -90L0 20L190 -90" stroke="#d9b98a" strokeWidth={6} fill="none" />
                 <rect x={110} y={-76} width={60} height={70} fill={CORAL} stroke={INK} strokeWidth={4} />
@@ -935,7 +935,7 @@ const S6: React.FC<T> = ({t}) => {
                 </W>
               </g>
             )}
-            {t > plenty && <Sparks t={t} n={5} x={380} y={60} w={360} h={220} r={22} c="#fff3a0" />}
+            {t > plenty && <Sparks t={t} n={5} x={380} y={20} w={360} h={220} r={22} c="#fff3a0" />}
           </Layer>
         </Terrace>
       )}
@@ -1104,7 +1104,7 @@ const S8: React.FC<T> = ({t}) => {
       const [x, y] = road.at(u);
       out.push(
         <g key={seed + i} transform={`translate(${x} ${y}) scale(${1 / k})`}>
-          <Tile x={0} y={0} s={46} c={(i * 5 + seed) % C6} r={(i * 3 + seed) % R8} a={sn(t, 1, i * 0.3) * 10} edge={1} />
+          <Tile x={0} y={0} s={62} c={(i * 5 + seed) % C6} r={(i * 3 + seed) % R8} a={sn(t, 1, i * 0.3) * 10} edge={1} />
         </g>,
       );
     }
@@ -1126,7 +1126,7 @@ const S8: React.FC<T> = ({t}) => {
             const sc = pr(t, need, need + 0.6, ei);
             return (
               <g key={'cv' + i} transform={`translate(${x + sc * (rnd(i) - 0.5) * 120} ${y + sc * (rnd(i * 3) - 0.5) * 120}) scale(${(1 - sc) / k})`}>
-                <Tile x={0} y={0} s={40} c={(i * 5) % C6} r={(i * 3) % R8} a={sn(t, 1, i * 0.3) * 6} edge={1} />
+                <Tile x={0} y={0} s={66} c={(i * 5) % C6} r={(i * 3) % R8} a={sn(t, 1, i * 0.3) * 6} edge={1} />
               </g>
             );
           })}
@@ -1354,7 +1354,7 @@ const S10: React.FC<T> = ({t}) => {
   const shot = t < every - 0.1 ? 0 : t < inet - 0.1 ? 1 : 2;
   const [hx, hy] = holeXY(EAR);
   // the lonely piece hops from junction to junction; its countdown drops at each one
-  const hopT = [every - 0.1, count + 0.2, too + 0.1, wd(10, 'many') + 0.1, junc + 0.3];
+  const hopT = [every - 0.1, wd(10, 'carries') + 0.2, count + 0.4, too, junc + 0.2];
   let k = 0;
   for (let i = 0; i < hopT.length; i++) if (t >= hopT[i]) k = i;
   const q = pr(t, hopT[k], hopT[k] + 0.45, eio);

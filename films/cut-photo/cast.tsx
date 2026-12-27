@@ -679,8 +679,20 @@ export const TeaTable: React.FC<{t: number; x: number; y: number; s?: number; ph
     )}
     {part !== 'back' && (
       <>
-        <path d="M-230 0Q-236 120 -190 170Q-100 140 -40 176Q20 140 80 178Q150 140 196 168Q236 120 230 0Q120 52 0 50Q-120 52 -230 0Z" fill="url(#gPaper)" stroke={INK} strokeWidth={5} />
-        <path d="M-214 120Q-100 150 0 150Q110 150 214 118" stroke="#e8b85a" strokeWidth={8} fill="none" />
+        {part === 'front' ? (
+          <>
+            {/* a long cloth to the floor, so whoever stands behind the table is truly behind it */}
+            <ellipse cy={300} rx={250} ry={22} fill="#5a3a6a" opacity={0.2} />
+            <path d="M-230 0Q-242 150 -232 290Q-170 278 -116 296Q-58 280 0 298Q58 280 116 296Q170 278 232 290Q242 150 230 0Q120 52 0 50Q-120 52 -230 0Z" fill="url(#gPaper)" stroke={INK} strokeWidth={5} />
+            <path d="M-120 60Q-128 170 -110 284M110 60Q128 170 116 284" stroke="#e6cfa2" strokeWidth={5} fill="none" opacity={0.7} />
+            <path d="M-234 240Q-110 262 0 262Q112 262 234 240" stroke="#e8b85a" strokeWidth={8} fill="none" />
+          </>
+        ) : (
+          <>
+            <path d="M-230 0Q-236 120 -190 170Q-100 140 -40 176Q20 140 80 178Q150 140 196 168Q236 120 230 0Q120 52 0 50Q-120 52 -230 0Z" fill="url(#gPaper)" stroke={INK} strokeWidth={5} />
+            <path d="M-214 120Q-100 150 0 150Q110 150 214 118" stroke="#e8b85a" strokeWidth={8} fill="none" />
+          </>
+        )}
         <g transform="translate(150 22)">
           <ellipse cy={18} rx={58} ry={14} fill="#fff" stroke={INK} strokeWidth={4} />
           <path d="M-34 -30Q-34 14 0 16Q34 14 34 -30Z" fill="#fff" stroke={INK} strokeWidth={4} />
