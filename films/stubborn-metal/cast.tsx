@@ -725,14 +725,6 @@ export const Medal: React.FC<{t: number; x: number; y: number; s?: number; turn?
         <circle r={120} fill="url(#pBrass)" stroke={INK} strokeWidth={7} />
         <circle r={96} fill="none" stroke="#9a5e12" strokeWidth={5} />
         <circle r={86} fill="none" stroke="#fff4c0" strokeWidth={3} strokeDasharray="4 10" />
-        {/* a laurel and a star: no name, no portrait */}
-        {[-1, 1].map((d) => (
-          <g key={d}>
-            {[0, 1, 2, 3, 4].map((i) => (
-              <ellipse key={i} cx={d * (46 + i * 2)} cy={40 - i * 22} rx={9} ry={18} fill="#c8862a" transform={`rotate(${d * (30 - i * 12)} ${d * (46 + i * 2)} ${40 - i * 22})`} />
-            ))}
-          </g>
-        ))}
         <path d="M0 -40L11 -12L40 -12L17 6L26 34L0 17L-26 34L-17 6L-40 -12L-11 -12Z" fill="#fff4c0" stroke="#9a5e12" strokeWidth={3} />
         <path d="M-80 -60Q-50 -100 0 -104" stroke="#fff" strokeWidth={9} fill="none" opacity={0.7} strokeLinecap="round" />
       </g>
