@@ -1,0 +1,102 @@
+{
+ "sprinkle": [
+  701,
+  1198,
+  "webp"
+ ],
+ "call": [
+  797,
+  1330,
+  "webp"
+ ],
+ "gasp": [
+  565,
+  1163,
+  "webp"
+ ],
+ "offer": [
+  399,
+  1207,
+  "webp"
+ ],
+ "welcome": [
+  758,
+  1264,
+  "webp"
+ ],
+ "halt": [
+  652,
+  1325,
+  "webp"
+ ],
+ "hold": [
+  997,
+  1323,
+  "webp"
+ ],
+ "bored": [
+  393,
+  1325,
+  "webp"
+ ],
+ "kitchen": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "kitchen_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "spa": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "spa_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "courtyard": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "courtyard_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "pantry": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "pantry_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "celltown": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "cellhall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "saltsea": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "pickleworld": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
