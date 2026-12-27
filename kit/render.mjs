@@ -2,13 +2,48 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
-import {ROOT, read, py, stop, wallet, pool} from './lib.mjs';
+import {ROOT, read, py, stop, wallet, pool, freeMB} from './lib.mjs';
 import {withFilm} from './webpack.mjs';
 
 const ENTRY = path.join(ROOT, 'src/index.tsx');
 const QUALITY = {codec: 'h264', crf: 21, imageFormat: 'jpeg', jpegQuality: 90, pixelFormat: 'yuv420p'};
 // films are 4K (3840x2160) unless film.json says "size": "1080p". Scenes are always written for a 1920x1080 screen
 const big = (film) => film.conf.size !== '1080p';
+/** AWS renders a film in parts, one Lambda function each, and Remotion refuses more than 200 of them.
+ *  4K parts are 60 frames; a film longer than about three minutes gets longer parts instead of more of them. */
+export const framesPerPart = (frames, fourK) => Math.max(fourK ? 60 : 120, Math.ceil(frames / 180));
+// the bundler's cache grows by hundreds of megabytes a film: do without it when the disk is nearly full
+const enableCaching = () => freeMB() > 6000;
+const room = (film) => freeMB(film.dir) < 700 && stop('Less than 700 MB of disk space is left. Make room first (npm run film -- tidy).');
+
+/** Two cloud jobs at once from one computer, no more: three uploads at the same time failed. The others wait here. */
+const SLOTS = path.join(ROOT, 'node_modules/.cache/ncert-cloud');
+export async function slot(max = 2, wait = 5000, dir = SLOTS) {
+  fs.mkdirSync(dir, {recursive: true});
+  const alive = (pid) => {
+    try {
+      process.kill(pid, 0);
+      return true;
+    } catch (e) {
+      return e.code === 'EPERM';
+    }
+  };
+  for (let said = false; ; ) {
+    for (let i = 0; i < max; i++) {
+      const f = path.join(dir, String(i));
+      try {
+        if (!alive(+fs.readFileSync(f, 'utf8'))) fs.rmSync(f); // left behind by a job that was stopped
+      } catch {}
+      try {
+        fs.writeFileSync(f, String(process.pid), {flag: 'wx'});
+        return () => fs.rmSync(f, {force: true});
+      } catch {}
+    }
+    if (!said) console.log(`${max} cloud jobs are running already. Waiting for one to finish ...`);
+    said = true;
+    await new Promise((r) => setTimeout(r, wait));
+  }
+}
 const pub = (film) => {
   fs.mkdirSync(film.at('public/audio'), {recursive: true});
   return film.at('public');
@@ -21,7 +56,7 @@ async function local(film) {
   const browserExecutable = process.env.CHROME || null,
     chromeMode = browserExecutable && !/shell/.test(browserExecutable) ? 'chrome-for-testing' : 'headless-shell';
   await r.ensureBrowser({browserExecutable, chromeMode});
-  const serveUrl = await bundle({entryPoint: ENTRY, publicDir: pub(film), webpackOverride: withFilm(film.name)});
+  const serveUrl = await bundle({entryPoint: ENTRY, publicDir: pub(film), webpackOverride: withFilm(film.name), enableCaching: enableCaching()});
   const composition = await r.selectComposition({serveUrl, id: 'Film', browserExecutable, chromeMode});
   return {r, serveUrl, composition, chrome: {browserExecutable, chromeMode}, clean: () => fs.rmSync(serveUrl, {recursive: true, force: true})};
 }
@@ -34,6 +69,8 @@ async function cloud(film) {
     stop('Cloud rendering needs one more package:  npm install --no-save @remotion/lambda@4.0.536   (see docs/CLOUD.md)');
   }
   const region = process.env.AWS_REGION || stop('Set AWS_REGION in .env (see docs/CLOUD.md).');
+  room(film);
+  const free = await slot();
   const fns = (await L.getFunctions({region, compatibleOnly: true}))
     .filter((f) => f.memorySizeInMb >= 3000)
     .sort((a, b) => b.timeoutInSeconds - a.timeoutInSeconds);
@@ -53,10 +90,14 @@ async function cloud(film) {
     bucketName,
     region,
     siteName,
-    options: {publicDir: pub(film), webpackOverride: withFilm(film.name)},
+    options: {publicDir: pub(film), webpackOverride: withFilm(film.name), enableCaching: enableCaching()},
   });
   // the uploaded site can be read by anyone who has its address, so it is always removed afterwards
-  return {L, region, functionName, bucketName, serveUrl, clean: () => L.deleteSite({bucketName, siteName, region})};
+  const clean = async () => {
+    free();
+    await L.deleteSite({bucketName, siteName, region});
+  };
+  return {L, region, functionName, bucketName, serveUrl, clean};
 }
 
 /** a finished film can be 100 MB: after a dropped connection it goes on where it stopped */
@@ -89,7 +130,7 @@ export async function fetchLater(film, renderId) {
   await fetchFilm({L, region, bucketName}, renderId, film.at('out', film.name + '.mp4'));
   console.log('✓ films/' + film.name + '/out/' + film.name + '.mp4');
 }
-async function cloudPart(c, film, out, extra = {}) {
+async function cloudPart(c, film, out, frames, extra = {}) {
   const {renderId} = await c.L.renderMediaOnLambda({
     region: c.region,
     functionName: c.functionName,
@@ -97,7 +138,7 @@ async function cloudPart(c, film, out, extra = {}) {
     composition: 'Film',
     ...QUALITY,
     scale: big(film) ? 2 : 1,
-    framesPerLambda: big(film) ? 60 : 120,
+    framesPerLambda: framesPerPart(frames, big(film)),
     concurrencyPerLambda: 1,
     maxRetries: 2,
     privacy: 'private',
@@ -186,12 +227,13 @@ export async function render(film, {inCloud, from, to} = {}) {
     const c = await cloud(film);
     let cost = 0;
     try {
-      cost = await cloudPart(c, film, out, range);
+      cost = await cloudPart(c, film, out, range.frameRange ? range.frameRange[1] - range.frameRange[0] + 1 : Math.round(T.length * 60), range);
     } finally {
       await c.clean();
     }
     spent(film, 'cloud render', cost);
   } else {
+    room(film);
     const l = await local(film);
     let shown = 0;
     try {
@@ -234,7 +276,7 @@ export async function patch(film, ranges) {
   try {
     await Promise.all(
       parts.map(async ([a, b]) => {
-        sum += await cloudPart(c, film, film.at('work/parts', a + '.mp4'), {
+        sum += await cloudPart(c, film, film.at('work/parts', a + '.mp4'), (b - a) * 60, {
           scale: wide / 1920,
           muted: true,
           frameRange: [a * 60, Math.min(Math.round(b * 60), Math.round(T.length * 60)) - 1],
