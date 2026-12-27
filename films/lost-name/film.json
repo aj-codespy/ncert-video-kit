@@ -1,0 +1,44 @@
+{
+ "title": "Where Did Her Name Go?",
+ "chapter": "11-kepy1-06",
+ "topic": "Memory and Forgetting",
+ "language": "en",
+ "voice": "indian-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "encoding",
+  "storage",
+  "retrieval",
+  "sensory memory",
+  "short-term memory",
+  "long-term memory",
+  "stage model",
+  "trace decay",
+  "interference",
+  "retrieval failure",
+  "retrieval cue",
+  "elaborative rehearsal",
+  "mnemonics"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "2": 0.9,
+  "12": 1.0,
+  "14": 1.1,
+  "18": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore for an elegant, funny detective story at a sunny daytime party and inside a grand hotel, no vocals, 112 BPM, F major. Light jazz: brushed drums, double bass, vibraphone, clarinet, muted trumpet, pizzicato strings, and small brass desk-bell dings. 0-35s polite party swing with an awkward stumble; 35-90s tiptoeing curiosity, revolving-door bustle, a lift gliding up; 90-150s sly detective walk, a ticking clock slowly more urgent; 150-162s comic slip, then a sudden hush; 162-185s soft rain on vibraphone, warm and tender, opening wide; 185-230s happy full swing and applause, ending on one playful wink and a single desk-bell ding.",
+  "dips": [
+   {
+    "from": "14:lock",
+    "to": "15:hills",
+    "level": 0.35
+   }
+  ]
+ }
+}

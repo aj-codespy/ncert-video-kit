@@ -1,0 +1,115 @@
+{
+ "palette": "rich emerald green as the one hero colour, with pearl white, silver, polished brass gold, clear sky blue and soft peach for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "magenta",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Four people with fixed clothes. THE BOY (five drawings): a tall Indian boy of seventeen, stylish thick wavy black hair, an emerald-green velvet bandhgala jacket with small gold buttons, slim white trousers, tan leather loafers. THE LADY (three drawings): an elegant Indian woman of about fifty, glossy black hair in a low bun with one silver streak, a flowing shimmering silver-grey silk saree with a pearl-white border, a navy-blue blouse, small pearl earrings, silver sandals. THE GRANDMOTHER (one drawing): a small, upright, stylish Indian woman of about seventy-five, neat white hair in a short bob, round gold-rimmed glasses, an ivory silk saree with a wide gold border, a gold blouse, gold flat sandals. THE WAITER (one drawing): a slim Indian man of about twenty-two, neat short black hair, crisp white shirt, black waistcoat, sky-blue bow tie, black trousers, polished black shoes, a small blank brass badge on the waistcoat. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean elegant clothes. Each person is identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "polite",
+     "draw": "the boy standing stiffly, facing the viewer, shoulders slightly raised, both hands held open at waist height, as if being friendly to somebody he does not recognise"
+    },
+    {
+     "name": "seek",
+     "draw": "the boy walking to the right on tiptoe, seen from the side, leaning forward, one hand flat above his eyes as if searching, the other arm stretched out behind him"
+    },
+    {
+     "name": "call",
+     "draw": "the boy turned three-quarters to the right, leaning forward, both hands cupped on the two sides of his mouth, shouting down a long corridor"
+    },
+    {
+     "name": "soaked",
+     "draw": "the boy facing the viewer in shock, shoulders up to his ears, both arms stiff and spread wide with fingers stretched, knees bent inwards, hair flat and wet against his head"
+    },
+    {
+     "name": "onstage",
+     "draw": "the boy standing proudly, turned three-quarters to the right, one fist held near his chin as if holding a microphone, the other arm swept out wide to present somebody"
+    },
+    {
+     "name": "hug",
+     "draw": "the lady stepping to the left, turned three-quarters to the left, both arms thrown wide open for an enormous hug, full of joy"
+    },
+    {
+     "name": "sing",
+     "draw": "the lady facing the viewer, head tipped back, one hand on her heart, the other arm flung high into the air, singing with all her strength"
+    },
+    {
+     "name": "whisper",
+     "draw": "the lady seen from the side facing left, leaning forward from the waist, one hand raised beside her mouth to whisper a secret, the other hand low and open"
+    },
+    {
+     "name": "gran",
+     "draw": "the grandmother turned three-quarters to the left, chin up, one arm stretched straight forward with a closed fist as if handing over a microphone, the other hand on her hip, not accepting any excuse"
+    },
+    {
+     "name": "waiter",
+     "draw": "the waiter turned three-quarters to the right, very straight back, one arm bent with the flat open palm at shoulder height as if carrying a tray, the other arm folded behind his back"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "party",
+     "inset": 0.03,
+     "draw": "an elegant daytime party in a tall glass garden pavilion seen straight on: white arches, huge windows with sunny trees behind, emerald velvet sofas at the sides, brass lamps, white flowers in tall vases, small high tables far behind, a wide EMPTY pale marble floor across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "stage",
+     "inset": 0.03,
+     "draw": "a small elegant stage at the end of the same glass garden pavilion seen straight on: a low pearl-white platform across the bottom quarter, long emerald curtains tied back at both sides, a big arch of white flowers and leaves, sunlight pouring from high windows, the middle of the stage EMPTY"
+    },
+    {
+     "name": "hills",
+     "inset": 0.03,
+     "draw": "a beautiful high meadow in green hills seen straight on: soft mountain ridges one behind the other, one large friendly pearl-grey cloud in a bright sky, wild flowers, a few tall pine trees at the sides, a wide EMPTY flat strip of short grass across the bottom quarter"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a sunny marble terrace beside the glass garden pavilion seen side-on: white balustrade, clipped trees in emerald pots, a slim white fountain far behind, blue sky with small clouds, a long narrow white serving counter far at the left with nothing on it, wide EMPTY pale stone floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lobby",
+     "inset": 0.03,
+     "draw": "the enormous bright lobby of a fantasy grand hotel seen straight on: a tall revolving glass door in the far middle with daylight streaming through it, white columns, brass rails, curved balconies, emerald carpet edges, a huge skylight, a very wide EMPTY shining white floor across the bottom quarter"
+    },
+    {
+     "name": "desk",
+     "inset": 0.03,
+     "draw": "the reception of the same bright fantasy grand hotel seen straight on: a long low emerald and brass reception counter with a clear top across the bottom quarter, behind it a wide pearl-white wall covered with neat rows of small empty key hooks and pigeonholes, tall windows at both sides, fresh flowers"
+    },
+    {
+     "name": "corridor",
+     "inset": 0.03,
+     "draw": "an endless sunny corridor of the same fantasy grand hotel seen straight down its length: identical closed emerald doors with brass handles and blank round brass plates along both white walls, shrinking to a tiny bright point in the far middle, skylights above, a long pearl-white carpet with a brass edge down the middle"
+    },
+    {
+     "name": "suite",
+     "inset": 0.03,
+     "draw": "a dreamy bedroom of the same grand hotel seen straight on where the weather is indoors: a soft glowing pearl-grey cloud floating under a high white ceiling, sky-blue walls that fade into open sky, a round window, a small emerald sofa at the far left, a wide EMPTY floor of soft short grass across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}
