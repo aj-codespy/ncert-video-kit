@@ -102,8 +102,8 @@ Chapter 16 was read whole on the NCERT site (`textbook/pdf/kebo116.pdf`, Reprint
 | Then urine is concentrated; drink plenty, ADH falls, and the doors shut | 16.5, p. 212: more body fluid suppresses ADH. Guyton ch. 28: high ADH, little and concentrated; low ADH, plenty and dilute |
 | Ninety-nine per cent comes home; about one and a half litres leave as urine | 16.2, p. 209. Worked out: 178.5 / 180 = 99.2 per cent. 16.6, p. 213 says 1 to 1.5 litres a day |
 | "Nothing has changed": the kidney keeps the inside of the body steady | Chapter opening and Summary, p. 214: ionic and acid-base balance. Our own way of saying it |
-| Almost half a litre since the film began | Worked out: line 20 starts about 3 min 45 s in; 3.75 x 125 ml = 470 ml. **Check again against the real length** |
-| All but a teaspoon | Worked out: 1,500 ml / 1,440 = 1.04 ml a minute; x 3.75 = 3.9 ml. A teaspoon is 5 ml |
+| Almost half a litre since the film began | Worked out on the real length: "half a litre" is spoken at 3 min 50 s; 3.84 x 125 ml = 480 ml |
+| All but a teaspoon | Worked out: 1,500 ml / 1,440 = 1.04 ml a minute; x 3.84 = 4.0 ml. A teaspoon is 5 ml |
 | The same plasma about 60 times a day (on screen only) | Guyton ch. 26. 180 / 3 = 60 |
 | There are two of him: two kidneys | 16.1, p. 206: a pair of kidneys |
 | Rajma is Hindi for kidney bean | Not in the chapter. Wiktionary, *rajma*, from Hindi राजमा; Wikipedia, *Kidney bean*. Kidneys are bean shaped: 16.1, p. 206 |
@@ -121,28 +121,28 @@ People (one sheet, 11 drawings). **Naina:** `tidy`, `shock`, `doubt`, `note`. **
 
 | Place | Lines |
 |---|---|
-| `salon` (and `salon_blur`) | 0, 1, 2, 5, 8, 9, 17, 19, 21 |
-| `facade` | 0, 2, 4, 8, 18, 21 |
-| `garden` | 0, 6, 9, 10, 11, 12, 13, 18, 20 |
-| `roof` | 6, 7, 10, 16, 17, 18, 20 |
-| `gatehall` | 3, 4, 5, 7, 20 |
-| `bend` | 8, 9, 10, 11, 12 |
-| `deep` | 12, 13, 14, 15, 18 |
-| `duct` | 15, 16, 17, 18 |
+| `salon` (and `salon_blur`) | 0, 1, 2, 5, 8, 9, 12, 14, 17, 18, 19, 21 |
+| `facade` | 0, 2, 4, 8, 18, 20, 21 |
+| `garden` | 0, 2, 3, 8, 9, 11, 12, 13, 14, 18, 20 |
+| `roof` | 6, 7, 10, 16, 17, 20 |
+| `gatehall` | 3, 4, 5, 7 |
+| `bend` | 8, 9, 10, 11 |
+| `deep` | 3, 12, 13, 14, 15 |
+| `duct` | 15, 16, 17 |
 
 | Pose | Lines |
 |---|---|
-| `proud` | 0, 5, 14, 18, 19 |
-| `present` | 1, 2, 9, 14, 19, 21 |
-| `list` | 8, 11, 18 |
-| `lever` | 4, 17, 20 |
-| `tidy` | 1, 2 |
+| `proud` | 0, 2, 5, 14, 18, 19, 20 |
+| `present` | 1, 2, 8, 9, 14, 17, 21 |
+| `list` | 8, 11 |
+| `lever` | 4, 17 |
+| `tidy` | 1, 2, 7, 10, 17, 19 |
 | `shock` | 0, 7, 12, 17 |
-| `doubt` | 2, 9, 13, 16 |
+| `doubt` | 2, 9, 13 |
 | `note` | 17 |
-| `inspect` | 1, 7, 19 |
+| `inspect` | 1 (the portrait), 19 |
 | `tea` | 7, 19 |
-| `uncle` | 5, 19 |
+| `uncle` | 5, 17, 19, 21 |
 
 Drawn in code, one design each, used everywhere: the **laddu** (round, golden, with a very composed face), the **grey sock**, the **piano's** eyelids, the **grille** of the gate, a big brass **lever**, the round glass **tank** with a water level, the **water** (sky blue), **salt** (white cubes with tiny serious faces), **sugar** (golden, laddu-coloured), **urea** (lemon-yellow puffs), **acid** (tiny orange sparks), **red cells** (red discs), **proteins** (big lilac knots), the **staff** (small round porters in kidney-bean red with white gloves, set into the tunnel wall), little round **doors**, the **list**, the **note**, the wall **clock**, cushions, keys, water cans, teacup.
 
@@ -156,6 +156,15 @@ Kept: the butler, because the whole tubule, the salty medulla and the message fr
 ## Shot plan
 
 Two or three shots for each line. **Bold** is the spoken word that starts the shot. The wall clock runs from four to seven through the whole film and is always somewhere in the villa.
+
+Where the finished film differs from this plan:
+
+- **3** The number rolls up to 1,000,000. **5** The `proud` butler stands beside the sofa. **7** The bubble has no second visitor, and the timer is a clock.
+- **10** The tank rises on `roof` only; the garden does not turn greener. **11** The sock is not crossed out: the list simply does not have it.
+- **12** The desks stand in `salon_blur`, not on the bank: the exam joke reads faster in a room. **13** The glass is held up inside `deep`; the bubble of `doubt` shows the pipe for nothing.
+- **14** `present` shows salt on the lawn first, then `deep`. A dashed outline in the pause shows where the last channel will come. **16** `doubt` takes no notes.
+- **18** The cans walk home over the lawn; the ticked list hangs beside `proud`. **19** The drop from the tear walks off by itself. The floor is tidy, the shelves are as before.
+- **20** No run back through the places: the bottle empties the way it filled. `lever` is not in this line. **21** Both butlers stay to the end.
 
 - **0** On **new** `salon`, seen from low by the skirting board, still full of things drawn in code: a wave rolls through and takes them. On **garden** `facade`, straight on: the wave bursts out of the open gateway, down the steps, and the channel fills. On **Cushions** the camera rides beside them, **keys**, **rubbish**, and on **laddu** the laddu passes very close, upright, dignified. On **pleased** `garden` from above, all of it drifting, `proud` on the steps, bone dry. On **Who** a snap to `shock`. *Joke: he wipes one drop from his white glove.*
 - **1** On **did** her pose sinks; `salon`, an hour ago on the clock: she signs a card held out by `present`. On **seven** the clock hand jumps forward to seven and trembles. On **notices** `inspect` fills a photo frame on the wall, and the eyes in the photo move to a speck of dust. On **picking** a slow pan along a mountain of things to `tidy` at its foot, holding one paperclip. On **drawer** one drawer slides open, spotless, with a glow and a tiny choir. *Joke: the paperclip has its own dustbin.*
