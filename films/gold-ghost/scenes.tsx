@@ -562,7 +562,7 @@ const S5: React.FC<T> = ({t}) => {
     so = wd(5, 'So') - 0.35,
     hide = wd(5, 'hiding');
   if (t < said) {
-    const v = fly(t, [[L(5) - 0.4, 560, 560, 1.2], [prof - 0.3, 900, 600, 1.25], [said, 960, 620, 1.3]]);
+    const v = fly(t, [[L(5) - 0.4, 560, 560, 1.2], [prof - 0.3, 880, 565, 1.15], [said, 930, 570, 1.18]]);
     const run = pr(t, L(5) - 0.3, L(5) + 0.9, eo);
     return (
       <g>
@@ -573,7 +573,7 @@ const S5: React.FC<T> = ({t}) => {
           <Man t={t} id="marsden_jump" x={mix(-300, 480, run)} y={1060 - Math.sin(run * Math.PI) * 120} gh={860} mood="happy2" lx={0.8} a={-8 * (1 - run)} />
         </Set>
         <Motes t={t} n={30} c="#fff2c4" o={0.55} r={3.5} />
-        <Point t={t} a={prof - 0.2} x={1060} y={330} dx={300} dy={-150} s={46}>
+        <Point t={t} a={prof - 0.2} x={1160} y={410} dx={330} dy={-190} s={46}>
           Ernest Rutherford
         </Point>
       </g>

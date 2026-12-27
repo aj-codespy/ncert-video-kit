@@ -1095,12 +1095,12 @@ const LiftShaft: React.FC<{t: number; floor?: number; light?: number}> = ({t, fl
     <rect x={LIFT_X - 46} y={-200} width={92} height={1104} rx={20} fill="#dff3ff" opacity={0.45} stroke="#4f7fb8" strokeWidth={5} />
     <rect x={LIFT_X - 34} y={-200} width={12} height={1100} fill="#fff" opacity={0.7} />
     <g transform={`translate(${LIFT_X} 640)`}>
-      <rect x={-70} y={-34} width={140} height={58} rx={12} fill="#1f2a4a" stroke={INK} strokeWidth={5} />
+      <rect x={-76} y={-34} width={180} height={58} rx={12} fill="#1f2a4a" stroke={INK} strokeWidth={5} />
       <path d="M-46 8L-32 -18L-18 8Z" fill={MINT} />
       <text x={22} y={10} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={MINT}>
         {`${floor}`}
       </text>
-      <text x={46} y={10} fontFamily={fontFamily} fontWeight={800} fontSize={18} fill="#9fb3d8">
+      <text x={46} y={10} fontFamily={fontFamily} fontWeight={800} fontSize={24} fill="#9fb3d8">
         /99
       </text>
     </g>

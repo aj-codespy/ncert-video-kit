@@ -413,7 +413,7 @@ const S2: React.FC<T> = ({t}) => {
       <Point t={t} a={su} b={ne - 0.1} x={proj(v2, mx + 30, fy - 230)[0]} y={proj(v2, mx + 30, fy - 300)[1]} dx={230} dy={-130} s={40}>
         sugar + milk
       </Point>
-      <Pop t={t} a={cd - 0.05} x={1300} y={980} s={100} c="#bfe6ff" edge="#1f4a7a" r={-3}>
+      <Pop t={t} a={cd - 0.05} x={1460} y={965} s={88} c="#bfe6ff" edge="#1f4a7a" r={-3}>
         colder than ice?
       </Pop>
       <Ask t={t} a={on} x={proj(v2, 1760, fy - 560)[0]} y={proj(v2, 1760, fy - 560)[1]} s={100} />

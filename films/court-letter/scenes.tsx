@@ -359,7 +359,7 @@ const S3: React.FC<T> = ({t}) => {
             <Rays x={0} y={0} c="#fff1a8" o={0.4} a={t * 20} r={360} />
             <Glow x={0} y={0} r={300} c="#ffe48a" o={0.9} />
             <circle r={110} fill="url(#pBrass)" stroke={INK} strokeWidth={6} />
-            <Txt x={0} y={20} s={56} c="#5a3a00">
+            <Txt x={0} y={17} s={48} c="#5a3a00">
               POWER
             </Txt>
           </g>

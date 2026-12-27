@@ -845,7 +845,7 @@ export const Turnstile: React.FC<{t: number; x: number; y: number; s: number; n:
     </Txt>
     {badge > 0 && (
       <g transform={`translate(0 -60) scale(${badge})`}>
-        <rect x={-66} y={-22} width={132} height={44} rx={22} fill="#ffd84a" stroke={WARM} strokeWidth={4} />
+        <rect x={-80} y={-22} width={160} height={44} rx={22} fill="#ffd84a" stroke={WARM} strokeWidth={4} />
         <Txt x={0} y={9} s={18} c={WARM}>
           COLLIGATIVE
         </Txt>

@@ -1045,7 +1045,7 @@ const Medal: React.FC<{t: number; a: number; x: number; y: number; kind: number;
   if (t < a) return null;
   const k = pr(t, a, a + 0.4, back);
   return (
-    <g transform={`translate(${x} ${y + sn(t, 3, kind * 0.3) * 6}) scale(${k})`} strokeLinejoin="round">
+    <g transform={`translate(${x} ${y + sn(t, 3, kind * 0.3) * 6}) scale(${k * 0.92})`} strokeLinejoin="round">
       <path d="M0 -150V-120" stroke={INK} strokeWidth={5} />
       {[...Array(18)].map((_, i) => (
         <circle key={i} cx={Math.cos((i / 18) * Math.PI * 2) * 112} cy={Math.sin((i / 18) * Math.PI * 2) * 112} r={20} fill={i % 2 ? '#ffb020' : '#ff8a10'} stroke="#b0500a" strokeWidth={3} />
@@ -1153,12 +1153,12 @@ const S10: React.FC<T> = ({t}) => {
             <Steam t={t} x={905} y={870} n={4} h={220} w={26} o={0.5} />
             {t > brk - 0.1 && t < brk + 1.2 && <Sparks t={t} n={10} x={760} y={700} w={300} h={200} r={22} c="#ffffff" />}
           </Layer>
-          <Pop t={t} a={civil - 0.1} x={960} y={110} s={92} c="#ffffff" edge="#7d1630">
+          <Pop t={t} a={civil - 0.1} x={960} y={82} s={84} c="#ffffff" edge="#7d1630">
             civil disobedience
           </Pop>
-          <Medal t={t} a={openly - 0.1} x={480} y={330} kind={0} label="OPENLY" />
-          <Medal t={t} a={viol - 0.15} x={960} y={330} kind={1} label="NO VIOLENCE" />
-          <Medal t={t} a={price - 0.25} x={1440} y={330} kind={2} label="PAY THE PRICE" />
+          <Medal t={t} a={openly - 0.1} x={480} y={264} kind={0} label="OPENLY" />
+          <Medal t={t} a={viol - 0.15} x={960} y={264} kind={1} label="NO VIOLENCE" />
+          <Medal t={t} a={price - 0.25} x={1440} y={264} kind={2} label="PAY THE PRICE" />
           <Motes t={t} n={30} c="#fff3e0" o={0.5} r={3} />
         </g>
       )}

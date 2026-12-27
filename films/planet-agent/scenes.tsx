@@ -168,7 +168,7 @@ const S0: React.FC<T> = ({t}) => {
           <Ira t={t} id="ira_stand" x={1660} y={1110} gh={720} mood={t > th + 0.4 ? 'sly' : 'sour'} lx={-0.7} a={0} />
         </Layer>
       )}
-      <Pop t={t} a={wd(0, 'fourteen')} b={th - 0.15} x={1440} y={300} s={96} c={MINT}>
+      <Pop t={t} a={wd(0, 'fourteen')} b={th - 0.15} x={1270} y={300} s={96} c={MINT}>
         14
       </Pop>
     </g>
@@ -422,7 +422,7 @@ const S3: React.FC<T> = ({t}) => {
   const vo = fly(t, [[opens - 0.4, 960, 600, 1.12], [opens + 0.3, 960, 560, 1.28], [care, 980, 560, 1.34], [puz - 0.5, 1000, 560, 1.4]]);
   const crack = pr(t, opens + 0.1, care + 0.3, (x) => x * x) * 0.5 + sn(t, 0.3) * 0.02 * pr(t, care, care + 0.5);
   const into = pr(t, puz - 0.55, puz + 0.25, ei);
-  const v = knock(fly(t, [[puz - 0.2, 900, 560, 1.4], [puz + 0.8, 900, 600, 1.08], [hot, 920, 580, 1.1], [four, 960, 560, 1.08], [melt - 0.3, 1250, 800, 1.36], [LE(3) + 0.7, 1300, 820, 1.46]]), t, hot + 0.2, 18);
+  const v = knock(fly(t, [[puz - 0.2, 900, 560, 1.4], [puz + 0.8, 900, 600, 1.08], [hot, 920, 580, 1.1], [four, 960, 560, 1.08], [melt - 0.3, 1240, 740, 1.28], [LE(3) + 0.7, 1280, 750, 1.34]]), t, hot + 0.2, 18);
   const venusRead = kf(t, [[puz + 0.4, 22], [hot, 560]]);
   const venusTag = Math.min(450, venusRead);
   const burst = pr(t, hot, hot + 0.9, eo);
@@ -567,7 +567,7 @@ const S4: React.FC<T> = ({t}) => {
     green = wd(4, 'greenhouse');
   const shotB = t > wrap - 0.4,
     shotC = t > green - 0.75;
-  const va = fly(t, [[L(4) - 0.6, 1150, 800, 1.42], [air, 1000, 600, 1.2], [wrap - 0.4, 960, 380, 1.3]]);
+  const va = fly(t, [[L(4) - 0.6, 1120, 730, 1.26], [air, 1000, 600, 1.2], [wrap - 0.4, 960, 380, 1.3]]);
   const vb = knock(fly(t, [[wrap - 0.4, 960, 300, 1.3], [wrap + 0.6, 960, 560, 1.04], [sun, 940, 560, 1.06], [gas, 980, 520, 1.1], [green, 1000, 520, 1.16]]), t, gas + 0.8, 8);
   const vc = fly(t, [[green - 0.75, 1200, 560, 1.4], [green + 0.3, 1200, 560, 1.12], [LE(4) + 0.7, 1180, 560, 1.06]]);
   // sunbeams (yellow) come down through the bank; packets of heat (orange) rise, and once the gas holds them, bounce between bank and ground

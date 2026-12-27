@@ -1523,7 +1523,7 @@ const S14: React.FC<T> = ({t}) => {
       <g transform={`translate(1700 190) scale(${popIn(t, ten - 0.2) * (1 - pr(t, clear, clear + 0.3))})`}>
         <Clock x={0} y={0} r={88} h={19 + 50 / 60} />
       </g>
-      <Pop t={t} a={exactly} b={brought - 0.2} x={960} y={160} s={100} c={GOLD}>
+      <Pop t={t} a={exactly} b={brought - 0.2} x={1250} y={140} s={84} c={GOLD}>
         exactly on time
       </Pop>
       <Confetti t={t} a={cake + 0.1} x={960} y={420} n={90} v={1600} life={3.6} />
