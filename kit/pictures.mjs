@@ -11,6 +11,9 @@ const RICH =
 // "look": "bright" in pictures.json: the same care, in daylight. Use it for most films
 const BRIGHT =
   'Premium 2D animated-feature background painting for a cheerful science film: clean stylised shapes with NO outlines, richly detailed and deep, with a clear foreground, middle ground and far background. HIGH-KEY, BRIGHT AND SUNLIT: generous morning or midday daylight, light walls and pale floors, big blue skies, fresh saturated cheerful colours, soft light-coloured shadows, airy and open. Elegant, contemporary, well-kept, upper-middle-class taste wherever people live, study or shop: designer furniture, large windows, healthy plants, beautiful materials. Many small thoughtful details to discover. NEVER dark, gloomy, brown, dusty, shabby, foggy or night-time; no vignette; never plain, never clip art, not photographic. ';
+// the cast of a bright film, unless "about" says otherwise
+const CAST =
+  ' Unless described otherwise, everybody is Indian, well groomed, good-looking and at ease, in clean, stylish, contemporary clothes that fit well. Somebody who appears more than once is identical every time: the same face, hair, height, clothes and shoes. ';
 const KEYS = {green: ['pure green #00FF00', 'green'], magenta: ['pure magenta #FF00FF', 'magenta, pink or purple']};
 const flat = (k) =>
   ` Background: one perfectly flat, uniform, ${KEYS[k][0]} everywhere, including the gaps between arms and body and between legs. No shadows, glow, floor or reflections on the background. Nothing in the picture itself is ${KEYS[k][1]}. Every item is complete, sharp-edged, and separated from its neighbours and from the picture edge by a wide empty gap. No text, no letters, no dividing lines.`;
@@ -24,7 +27,7 @@ export function prompt(p, s) {
     list = s.items.map((x, i) => `${i + 1}: ${x.draw}`).join('; ') + '.';
   if (s.kind === 'people')
     return (
-      `${style}A character sheet of exactly ${n} separate full-body figures side by side in ${s.rows > 1 ? s.rows + ' rows' : 'one row'}, all drawn at the same scale. ${s.about || ''} ${list}${BLANK}${flat(s.key || 'green')}` +
+      `${style}A character sheet of exactly ${n} separate full-body figures side by side in ${s.rows > 1 ? s.rows + ' rows' : 'one row'}, all drawn at the same scale. ${s.about || ''}${p.look === 'bright' ? CAST : ''} ${list}${BLANK}${flat(s.key || 'green')}` +
       (s.refs?.length ? " Match the reference picture's drawing style exactly. Do not copy its people." : '')
     );
   if (s.kind === 'props')
@@ -70,7 +73,7 @@ export async function pictures(film, {dry, redo} = {}) {
       const out = path.join(raw, s.name + '.png');
       if (made(out) && redo !== s.name) return console.log(`✓ ${s.name}: already made (add --redo ${s.name} to make it again)`);
       const size = s.size || (s.kind === 'places' ? '4K' : '2K'),
-        hold = size === '4K' ? 0.3 : 0.2;
+        hold = size === '4K' ? 0.2 : 0.15; // a sheet costs 0.13 to 0.17
       if (!money.hold(hold, s.name)) return;
       let cost = 0;
       try {

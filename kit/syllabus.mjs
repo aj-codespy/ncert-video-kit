@@ -1,11 +1,56 @@
 // Looking through the syllabus, and the pages people can browse on GitHub.
 import fs from 'node:fs';
 import path from 'node:path';
+import {spawnSync} from 'node:child_process';
 import {ROOT, read, allChapters, stop} from './lib.mjs';
 
 const VIDEOS = path.join(ROOT, 'syllabus/videos.json');
 export const videos = () => read(VIDEOS);
 const mark = (v) => ({made: '🎬 ', making: '🛠 '})[v?.status] || '';
+
+/** every film in films/, and those that only exist on another branch this copy knows about: [{film, title, chapter, topic, where}] */
+export function allFilms() {
+  const git = (...a) => spawnSync('git', a, {cwd: ROOT, encoding: 'utf8', maxBuffer: 1e8}).stdout || '';
+  const out = new Map(),
+    add = (film, text, where) => {
+      try {
+        const {title, chapter, topic} = JSON.parse(text);
+        if (chapter) out.set(film, {film, title, chapter, topic, where});
+      } catch {}
+    };
+  for (const d of fs.readdirSync(path.join(ROOT, 'films')).filter((x) => !/^(_|zz-)/.test(x))) {
+    const f = path.join(ROOT, 'films', d, 'film.json');
+    if (fs.existsSync(f)) add(d, fs.readFileSync(f, 'utf8'), '');
+  }
+  for (const ref of git('for-each-ref', '--format=%(refname:short)', 'refs/remotes', 'refs/heads').split('\n').filter(Boolean))
+    for (const p of git('ls-tree', '-r', '--name-only', ref, '--', 'films').split('\n')) {
+      const m = p.match(/^films\/([^_/][^/]*)\/film\.json$/);
+      if (m && !out.has(m[1])) add(m[1], git('show', `${ref}:${p}`), ref);
+    }
+  return [...out.values()];
+}
+export const filmsOn = (id) => allFilms().filter((f) => f.chapter === id);
+
+/** chapters somebody has already filmed or started. "taken class 7", "taken light" */
+export function taken(words = []) {
+  const w = words.join(' ').toLowerCase(),
+    cls = +(w.match(/class (\d+)/) || [])[1] || null,
+    q = w.replace(/class \d+/, '').trim(),
+    by = new Map(allChapters().map((c) => [c.id, c])),
+    v = videos();
+  const rows = [
+    ...allFilms(),
+    ...Object.entries(v)
+      .filter(([, x]) => !x.film)
+      .map(([chapter, x]) => ({chapter, title: x.title, where: 'listed in syllabus/videos.json'})),
+  ]
+    .map((f) => ({...f, c: by.get(f.chapter)}))
+    .filter((f) => f.c && (!cls || f.c.class === cls) && (!q || `${f.title} ${f.topic || ''} ${f.c.title} ${f.c.book.subject}`.toLowerCase().includes(q)))
+    .sort((a, b) => a.chapter.localeCompare(b.chapter, 'en', {numeric: true}));
+  for (const f of rows)
+    console.log(`${f.chapter.padEnd(14)} Class ${String(f.c.class).padEnd(2)} ${f.c.book.subject}: ${f.c.title}\n${' '.repeat(15)}"${f.title}"${f.topic ? `, topic: ${f.topic}` : ''}${f.film ? `  [${f.film}${f.where ? ` on ${f.where}` : ''}]` : `  [${f.where}]`}`);
+  console.log(`${rows.length} film(s). Run git fetch first to see the newest branches. An open pull request from somebody else's copy is not listed here: look at those too.`);
+}
 
 export function find(words) {
   const w = words.join(' ').toLowerCase().split(/\s+/).filter(Boolean),
@@ -40,6 +85,7 @@ export function show(id) {
   if (!c.topics.length) console.log('  (NCERT prints no topic list for this chapter: read it and choose the idea)');
   const v = videos()[id];
   if (v) console.log(`Film: ${v.title} (${v.status})`);
+  filmsOn(id).forEach((f) => console.log(`Film: ${f.title} [${f.film}${f.where ? ' on ' + f.where : ''}]${f.topic ? ', topic: ' + f.topic : ''}`));
 }
 
 /** writes syllabus/browse/class-XX.md and the table in syllabus/README.md */

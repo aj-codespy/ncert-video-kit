@@ -4,15 +4,20 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
-import {ROOT, read, write, open, allChapters} from './lib.mjs';
-import {browse, videos} from './syllabus.mjs';
+import {ROOT, read, write, open, allChapters, estimate} from './lib.mjs';
+import {browse, videos, allFilms} from './syllabus.mjs';
 import {checkScript} from './check-script.mjs';
 import {checkScenes} from './check-scenes.mjs';
-import {plan} from './pictures.mjs';
+import {plan, prompt} from './pictures.mjs';
+import {sections, facts} from './brief.mjs';
+import {card, bucket} from './card.mjs';
+import {framesPerPart, slot} from './render.mjs';
+import {direction} from './voice.mjs';
 
 const run = (...a) => spawnSync('node', ['kit/film.mjs', ...a], {cwd: ROOT, encoding: 'utf8'});
-// films that have reached the scene step
-const made = fs.readdirSync(path.join(ROOT, 'films')).filter((f) => !/^(_|zz-)/.test(f) && fs.existsSync(path.join(ROOT, 'films', f, 'scenes.tsx')));
+// films that have reached the scene step. FILMS=warm-cola,spoon-flip npm test  looks at those only
+const only = process.env.FILMS?.split(',');
+const made = fs.readdirSync(path.join(ROOT, 'films')).filter((f) => !/^(_|zz-)/.test(f) && fs.existsSync(path.join(ROOT, 'films', f, 'scenes.tsx')) && (!only || only.includes(f)));
 const scratch = (name, fn) => async () => {
   const dir = path.join(ROOT, 'films', name);
   fs.rmSync(dir, {recursive: true, force: true});
@@ -56,6 +61,12 @@ for (const name of made) {
       film.lines,
       'the timing is older than the script',
     );
+    const T = read(film.at('data/timing.json')),
+      e = estimate(film).seconds;
+    if (!T.draft) assert.ok(Math.abs(e - T.length) < 12, `the length was guessed as ${e.toFixed(0)} s and is ${T.length} s`);
+    const {card: c} = card(film);
+    assert.ok(c.title && c.subject && c.book && c.chapter && c.tags.length > 3, 'the library card is incomplete');
+    assert.match(c.bucket, /^ncert-class-\d+-[^\s]+$/);
   });
   test(`${name}: every scene runs`, async () => assert.deepEqual((await checkScenes(open(name))).problems, []));
 }
@@ -123,3 +134,148 @@ for (const [key, hex, blob] of [
       for (const m of c.stdout.matchAll(/leftover edge colour ([\d.]+)/g)) assert.ok(+m[1] < 8, c.stdout);
     }),
   );
+
+// ---- films of up to four minutes ----
+// 24 lines, 600 words, with a question or a "but" in every second line
+const LONG = Array.from({length: 24}, (_, i) =>
+  i % 2
+    ? 'But the river has moved again, and the map in your hand is wrong. She folds it, laughs, and starts to draw a new one.'
+    : 'Every year the slow brown water eats one bank and builds the other. So where does all that soil go when you are not looking?',
+);
+test(
+  'a four-minute film of 600 words is accepted, timed and checked',
+  scratch('zz-long4', async (dir) => {
+    run('new', '7-gecu1-10', 'zz-long4');
+    fs.writeFileSync(path.join(dir, 'script.txt'), LONG.join('\n') + '\n');
+    const conf = read(path.join(dir, 'film.json'));
+    write(path.join(dir, 'film.json'), {...conf, concepts: ['a', 'b'], mustSay: ['river'], budget: 1.5});
+    const film = open('zz-long4'),
+      {bad, facts: f} = checkScript(film);
+    assert.deepEqual(bad, []);
+    assert.equal(f.words, 600);
+    const t = run('time', 'zz-long4', '--draft');
+    assert.equal(t.status, 0, t.stderr);
+    const T = read(path.join(dir, 'data/timing.json'));
+    assert.ok(T.length > 230 && T.length < 270, `${T.length} s`);
+    assert.ok(Math.abs(T.length - estimate(film).seconds) < 2, 'the two guesses of the length differ');
+    assert.deepEqual((await checkScenes(film)).problems, []);
+  }),
+);
+
+test('a film far over four minutes, or with five concepts, is stopped', () => {
+  const film = {conf: {chapter: '7-gecu1-10', mustSay: ['river'], concepts: ['1', '2', '3', '4', '5']}, lines: [...LONG, ...LONG.slice(0, 6)], at: () => '/nowhere'};
+  const {bad} = checkScript(film);
+  assert.ok(bad.some((b) => /Four minutes is the limit/.test(b)));
+  assert.ok(bad.some((b) => /5 concepts/.test(b)));
+});
+
+test('cloud parts: never more than 200 functions, and nothing changes for films of three minutes', () => {
+  for (const four of [true, false]) for (let s = 1; s <= 300; s++) assert.ok(Math.ceil((s * 60) / framesPerPart(s * 60, four)) <= 200, `${s} s`);
+  assert.equal(framesPerPart(120 * 60, true), 60);
+  assert.equal(framesPerPart(180 * 60, true), 60);
+  assert.equal(framesPerPart(240 * 60, true), 80);
+});
+
+test(
+  'cloud jobs: a third one waits for a free place',
+  scratch('zz-slot', async (dir) => {
+    const a = await slot(2, 20, dir),
+      b = await slot(2, 20, dir);
+    let third = false;
+    const c = slot(2, 20, dir).then((free) => ((third = true), free));
+    await new Promise((r) => setTimeout(r, 80));
+    assert.equal(third, false);
+    a();
+    (await c)();
+    b();
+    fs.writeFileSync(path.join(dir, '0'), '99999999'); // a job that was stopped leaves its place behind
+    (await slot(1, 20, dir))();
+  }),
+);
+
+test(
+  'music that is too short is played on to the end of the film',
+  scratch('zz-short-music', (dir) => {
+    run('new', '7-gecu1-10', 'zz-short-music');
+    fs.writeFileSync(path.join(dir, 'script.txt'), LONG.slice(0, 9).join('\n') + '\n');
+    run('time', 'zz-short-music', '--draft');
+    const f = path.join(dir, 'data/timing.json'),
+      T = read(f);
+    write(f, {...T, draft: false});
+    // a hum instead of a voice, saved the way the time step saves it
+    const n = T.length * 48000,
+      v = new Float32Array(n).map((_, i) => 0.15 * Math.sin(i / 40));
+    const head = `{'descr': '<f4', 'fortran_order': False, 'shape': (${n},), }`,
+      pad = head.padEnd(Math.ceil((head.length + 11) / 64) * 64 - 11) + '\n',
+      len = Buffer.from([pad.length & 255, pad.length >> 8]);
+    fs.mkdirSync(path.join(dir, 'work'), {recursive: true});
+    fs.writeFileSync(path.join(dir, 'work/voice.npy'), Buffer.concat([Buffer.from('934e554d50590100', 'hex'), len, Buffer.from(pad, 'latin1'), Buffer.from(v.buffer)]));
+    spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'sine=f=330:d=55,tremolo=f=2:d=0.8', '-f', 'mp3', path.join(dir, 'work/music.bin')]);
+    const m = run('mix', 'zz-short-music');
+    assert.equal(m.status, 0, m.stdout + m.stderr);
+    assert.match(m.stdout, /plays again/);
+    const end = +m.stdout.match(/music plays until (\d+) s/)[1];
+    assert.ok(Math.abs(end - T.length) <= 6, `music ends at ${end} s of ${T.length} s`);
+  }),
+);
+
+// ---- scripts, cards and languages ----
+const fake = (lines, conf = {}) => ({conf: {chapter: '7-gecu1-10', mustSay: ['x'], ...conf}, lines, at: () => '/nowhere'});
+const tips = (...a) => checkScript(fake(...a)).tip.join('\n');
+test('script check: a slow opening, a flat middle, hard words and a long quotation are noticed', () => {
+  const long = 'On a perfectly ordinary Tuesday morning in the middle of a rather long and rainy July you wake up.',
+    flat = Array(8).fill('The tree is tall and green and it stands beside the road for you.');
+  assert.match(tips([long, 'Why?']), /first sentence has/);
+  assert.match(tips(['You wake up.', ...flat]), /Nothing turns for about/);
+  assert.doesNotMatch(tips(['You wake up.', ...flat.map((l, i) => (i % 2 ? 'But why? ' : '') + l)]), /Nothing turns/);
+  assert.match(tips(['Extraordinary refrigerator communication, unfortunately. Immediately elephants investigate photography.']), /Long words/);
+  const en = allChapters().find((c) => c.book.subject === 'English').id;
+  assert.match(tips(['She said "one two three four five six seven eight nine ten" and left.'], {chapter: en}), /quotation of 10 words/);
+});
+
+test('Hindi: sentences end at the danda, and every word gets a time', scratch('zz-hindi', (dir) => {
+  const id = allChapters().find((c) => c.book.subject === 'Hindi').id;
+  run('new', id, 'zz-hindi');
+  fs.writeFileSync(path.join(dir, 'script.txt'), 'यह पतंग उड़ती नहीं। क्यों?\nलेकिन हवा तो है।\n');
+  write(path.join(dir, 'film.json'), {...read(path.join(dir, 'film.json')), language: 'hi', mustSay: ['पतंग']});
+  const r = checkScript(open('zz-hindi'));
+  assert.deepEqual(r.bad, []);
+  assert.equal(r.facts['short sentences'], '100%');
+  assert.match(r.tip.join(), /No finished film/);
+  assert.equal(run('time', 'zz-hindi', '--draft').status, 0);
+  assert.deepEqual(read(path.join(dir, 'data/timing.json')).words.map((w) => w[1]), ['यह', 'पतंग', 'उड़ती', 'नहीं।', 'क्यों?', 'लेकिन', 'हवा', 'तो', 'है।']);
+  assert.match(direction('British man', 'hi'), /Hindi/);
+  assert.doesNotMatch(direction('British man', 'hi'), /British/);
+}));
+
+test('signs that the font does not have are named', scratch('zz-signs', async (dir) => {
+  run('new', '7-gecu1-10', 'zz-signs');
+  fs.writeFileSync(path.join(dir, 'script.txt'), 'It costs ₹5 & “more” – हाँ.\n');
+  run('time', 'zz-signs', '--draft');
+  assert.deepEqual((await checkScenes(open('zz-signs'))).signs.filter((c) => !/\p{M}/u.test(c)).sort(), ['ह', '₹'].sort());
+}));
+
+test('the brief is read in both ways of writing it', () => {
+  const md = '# Brief\n\n**The one idea.** After this film a student can explain why.\n\n## 2. The wrong idea it fixes\n\nThat it cannot.\n\n## The facts, checked\n\n| Says | Where |\n|---|---|\n| a | b |\n|  |  |\n| c |  |\n';
+  const b = sections(md);
+  assert.equal(b['the wrong idea it fixes'], 'That it cannot.');
+  assert.deepEqual(facts(b), [['a', 'b'], ['c', '']]);
+});
+
+test('library card: bucket names and a finished film', () => {
+  assert.equal(bucket(8, 'Science'), 'ncert-class-8-science');
+  assert.equal(bucket(3, 'The World Around Us'), 'ncert-class-3-the-world-around-us');
+  const {card: c, missing} = card(open('torch-chain'));
+  assert.deepEqual(missing, []);
+  assert.match(c.concept, /^Why a circuit must be a complete loop/);
+  const r = run('card', 'torch-chain', '--json');
+  assert.deepEqual(JSON.parse(r.stdout), c);
+});
+
+test('new films are bright, with an Indian cast, and a chapter that is taken is announced', () => {
+  const p = read(path.join(ROOT, 'films/_starter/pictures.json'));
+  assert.equal(read(path.join(ROOT, 'films/_starter/film.json')).look, 'bright');
+  assert.match(prompt(p, {kind: 'people', name: 'p', items: [{name: 'a', draw: 'a girl'}]}), /everybody is Indian/);
+  assert.match(prompt(p, {kind: 'places', name: 'p', items: Array(4).fill({name: 'a', draw: 'a room'})}), /SUNLIT/);
+  assert.ok(allFilms().some((f) => f.film === 'torch-chain' && f.chapter === '7-gecu1-03'));
+});

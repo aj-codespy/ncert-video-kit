@@ -3,7 +3,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
-import {ROOT, open, read, write, stop, py, wallet, allChapters} from './lib.mjs';
+import {ROOT, open, read, write, stop, py, wallet, allChapters, freeMB} from './lib.mjs';
+import {filmsOn, taken} from './syllabus.mjs';
 
 const HELP = `
 npm run film -- <step> ...
@@ -12,6 +13,7 @@ npm run film -- <step> ...
     find class 7 light            search the syllabus (Classes 1-12)
     show 7-gecu1-11               one chapter and its topics
     new 7-gecu1-11 my-film        start a film for that chapter (free)
+    taken [class 7]               chapters that already have a film, here or on another branch
 
   Make it (each step says what it spent)
     script   my-film              check the script
@@ -34,7 +36,9 @@ npm run film -- <step> ...
     listen   my-film              is every word clear over the music?
 
     status   my-film              what is done and what comes next
+    card     my-film [--json]     the library card: class, subject, chapter, concept, mistake, tags, bucket (free)
     done     my-film              mark the chapter as made in the syllabus
+    tidy     [my-film]            free disk space; never touches sheets, voice or music
 `;
 
 const argv = process.argv.slice(2),
@@ -90,6 +94,7 @@ function start(id, slug) {
   if (!/^[a-z0-9][a-z0-9-]{1,40}$/.test(slug || '')) stop('Give the film a short name in small letters and dashes, e.g. why-iron-rusts');
   const dir = path.join(ROOT, 'films', slug);
   if (fs.existsSync(dir)) stop(`films/${slug} already exists.`);
+  const others = filmsOn(id);
   fs.cpSync(path.join(ROOT, 'films/_starter'), dir, {recursive: true});
   const conf = read(path.join(dir, 'film.json'));
   write(path.join(dir, 'film.json'), {...conf, chapter: id});
@@ -113,6 +118,8 @@ function start(id, slug) {
   console.log(
     `✓ films/${slug}\n\nNext: read the chapter (${c.book.page}), fill in films/${slug}/brief.md, then write films/${slug}/script.txt.\nHow to do both well: docs/CONCEPT.md`,
   );
+  if (others.length)
+    console.log(`\n! This chapter already has ${others.map((x) => `"${x.title}" (${x.film}${x.where ? `, on ${x.where}` : ''}${x.topic ? `, topic: ${x.topic}` : ''})`).join('; ')}.\n  Go on only if your film teaches a different idea from it.`);
 }
 
 const steps = {
@@ -147,13 +154,14 @@ const steps = {
   mix: () => py(open(name), 'mix.py'),
   listen: () => py(open(name), 'listen.py'),
   check: async () => {
-    const {problems, frames, pictures = []} = await (await import('./check-scenes.mjs')).checkScenes(open(name));
+    const {problems, frames, pictures = [], signs = []} = await (await import('./check-scenes.mjs')).checkScenes(open(name));
     problems.forEach((p) => console.log('✗ ' + p));
     if (problems.length) process.exitCode = 1;
     else console.log(`✓ ${frames} moments checked, no crashes and no broken numbers. Now look at real frames: npm run film -- look ${name}`);
     if (pictures.length) console.log('Pictures on screen: ' + pictures.map((p) => `${p.id} ${p.seconds}s/${p.scenes}`).join(', ') + '  (seconds/scenes)');
     const weak = pictures.filter((p) => p.seconds < 3);
     if (weak.length) console.log('? Hardly used: ' + weak.map((p) => p.id).join(', ') + '. They are paid for: give each one a real moment.');
+    if (signs.length) console.log('? The kit\'s font does not have these signs: ' + signs.join(' ') + '  Each computer draws them in some other font, or as empty boxes. See "Lettering" in docs/SCENES.md.');
   },
   preview: () => {
     open(name);
@@ -171,6 +179,22 @@ const steps = {
   },
   fetch: async () => (await import('./render.mjs')).fetchLater(open(name), rest[0] || stop('Which render?')),
   patch: async () => (await import('./render.mjs')).patch(open(name), rest.length ? rest : stop('Which seconds? e.g. 24-32 40-54')),
+  taken: () => taken([name, ...rest].filter(Boolean)),
+  card: async () => {
+    const {card, asText} = await import('./card.mjs');
+    const {card: d, missing} = card(open(name));
+    if (!flags.json) console.log(asText(d) + '\n');
+    console.log(JSON.stringify(d, null, 1));
+    missing.forEach((m) => console.error('? missing ' + m));
+  },
+  tidy: () => {
+    const before = freeMB(),
+      f = name ? open(name) : null;
+    const gone = [path.join(ROOT, 'node_modules/.cache/webpack'), ...(f ? ['work/stills', 'work/parts'].map((p) => f.at(p)) : [])];
+    if (f && fs.existsSync(f.at('out'))) gone.push(...fs.readdirSync(f.at('out')).filter((x) => x.endsWith('.part')).map((x) => f.at('out', x)));
+    gone.forEach((p) => fs.rmSync(p, {recursive: true, force: true}));
+    console.log(`✓ ${Math.max(0, Math.round(freeMB() - before))} MB freed, ${(freeMB() / 1000).toFixed(1)} GB left. Sheets, voice, music and finished films were not touched.`);
+  },
   done: async () => {
     const f = open(name);
     if (!f.conf.chapter) stop('film.json has no "chapter".');
