@@ -1095,7 +1095,7 @@ const S10: React.FC<T> = ({t}) => {
           </g>
         )}
         {t > t34 - 0.2 &&
-          RAYS.filter((g) => g < 0 && fromF1(g)[0] > 200 && fromF1(g)[0] < 1600).slice(0, 4).map((g, i) => {
+          RAYS.filter((g) => g < 0 && fromF1(g)[0] > 400 && fromF1(g)[0] < 1600).slice(0, 4).map((g, i) => {
             const P = fromF1(g);
             return (
               <g key={i} transform={`translate(${P[0]} ${P[1] + (P[1] < EL.y ? 56 : -56)}) scale(${popIn(t, t34 - 0.2 + i * 0.12)})`}>
