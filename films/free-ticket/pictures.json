@@ -1,0 +1,124 @@
+{
+ "palette": "soft lilac as the hero colour, with lemon yellow, coral pink, warm cream, clear sky blue, polished silver, and navy only for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Four people with fixed clothes, six drawings in the top row and six in the bottom row. THE GIRL (the six drawings of the top row): an Indian girl of fifteen, long glossy wavy black hair worn loose with a thin silver hairband, a cropped lilac jacket with long sleeves over a simple white knee-length dress, shiny silver flat ankle boots, a thin silver bracelet. THE FRIEND (two drawings): an Indian girl of fifteen, straight black hair in a neat shoulder-length bob, a lemon-yellow knee-length party dress with short sleeves, a small white flower behind one ear, white flat shoes. THE AUNT (two drawings): an elegant Indian woman of about forty, sleek black hair in a low bun, a spotless white double-breasted baker's jacket with rolled sleeves, a coral-pink silk scarf tied at the neck, cream trousers, tan leather shoes, no hat, no apron. THE GRANDFATHER (two drawings): a tall slim elegant Indian man of about seventy, neat silver hair, trimmed silver moustache, thin round gold glasses, a sand-coloured linen blazer over a white shirt, cream trousers, and on his feet the same shiny silver flat ankle boots as the girl. Everyone is polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean elegant modern clothes. The same person is identical in face, size, hair, clothes and shoes in every drawing. Nobody wears anything green. All hands are empty: no ticket, phone, paper, spoon, chair, table, cake or bag drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "girlticket",
+     "draw": "THE GIRL standing on tiptoe, turned three-quarters to the right, one arm stretched high up in front of her with finger and thumb pinched together as if holding up a small ticket, looking up at that hand, the other arm out a little for balance, thrilled"
+    },
+    {
+     "name": "girlthink",
+     "draw": "THE GIRL standing, turned three-quarters to the right, weight on one leg, one hand on her chin, the other forearm held out in front at waist height with an open palm turned up, thinking hard"
+    },
+    {
+     "name": "girlcheer",
+     "draw": "THE GIRL dancing at a concert, facing the viewer, both arms thrown up high, one knee lifted, hair flying"
+    },
+    {
+     "name": "girlrun",
+     "draw": "THE GIRL running fast to the right, seen from the side, very long step, leaning forward, one arm reaching out in front, the other bent behind her, hair and jacket flying back"
+    },
+    {
+     "name": "girlread",
+     "draw": "THE GIRL standing, turned three-quarters to the right, head bent down a little, both forearms held out in front of her chest with the fists a little apart as if holding a long narrow strip of paper"
+    },
+    {
+     "name": "girlsit",
+     "draw": "THE GIRL in a relaxed upright sitting pose with bent knees, turned three-quarters to the right, one hand raised in front of her chin with the fingers curled as if holding a soup spoon, the other hand resting flat at waist height, with nothing drawn under her"
+    },
+    {
+     "name": "friendblow",
+     "draw": "THE FRIEND seen from the side facing right, bending forward from the waist with both hands clasped behind her back, chin pushed forward, blowing out candles"
+    },
+    {
+     "name": "friendwave",
+     "draw": "THE FRIEND facing the viewer, bouncing on her toes, one arm stretched high and waving, the other arm opened wide to the side to welcome somebody"
+    },
+    {
+     "name": "auntbusy",
+     "draw": "THE AUNT walking briskly to the left, seen three-quarters from the side, both forearms held out in front of her with the palms up as if carrying a wide tray, in a cheerful hurry"
+    },
+    {
+     "name": "auntweigh",
+     "draw": "THE AUNT standing, facing the viewer, both arms bent and held out wide to the sides with flat open palms turned up at shoulder height, one hand a little higher than the other, like a pair of weighing scales"
+    },
+    {
+     "name": "grandask",
+     "draw": "THE GRANDFATHER standing, turned three-quarters to the left, bowing forward very slightly, one hand held out in front with an open palm turned up, the other arm behind his back, politely interested"
+    },
+    {
+     "name": "granddance",
+     "draw": "THE GRANDFATHER dancing at a concert, facing the viewer, both arms thrown up high, one knee lifted so that his silver boot is clearly seen, completely happy"
+    }
+   ]
+  },
+  {
+   "name": "evening",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a bright, elegant teenage girl's bedroom in a high city apartment seen straight on in late-afternoon sunshine: tall open glass balcony doors on the right with a sunny modern city skyline and blue sky outside, pale lilac and cream walls, a neat low bed with cream cushions at the far left, a slim white side table with an EMPTY top, a tall plant, a wide EMPTY wall in the centre, clear pale wooden floor across the bottom quarter, no clock, no posters, no shoes"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a glittering modern concert hall seen from the front edge of the stage, looking straight out at the audience seats: one front row of pale lilac velvet seats facing us across the lower third with one seat exactly in the centre, a clear pale floor in front of it across the bottom fifth, softer rows of seats rising far behind, curved cream and lilac balconies full of small sparkling lamps, broad beams of white, lemon and coral light, floating silver confetti, everything luminous and pastel, all seats EMPTY, no instruments, no screens"
+    },
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an elegant garden restaurant in very bright golden-pink early-evening light seen straight on: white pergola with lemon-yellow flowers, strings of round glass lamps, a pale stone villa far behind, a peach and sky-blue sky, tall trees, a long table with a white cloth to the floor running across the bottom third, small flower vases and glasses at its two ends only, the middle of the table EMPTY, no cake, no candles, no bowls"
+    },
+    {
+     "name": "bakery",
+     "inset": 0.03,
+     "draw": "a premium artisan bakery kitchen seen straight on in bright daylight: glossy white tiles, polished brass rails and lamps, one large cream oven with a round glass window at the far left, high arched windows with sunshine, open shelves with plain loaves at the far right, flour drifting in the light, a wide EMPTY white wall in the centre, a long clear white marble counter across the bottom quarter with nothing on it"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "arches",
+     "inset": 0.03,
+     "draw": "a dreamlike airy terrace high among white clouds seen exactly straight on: a long pale cream colonnade with three large identical EMPTY round arches standing side by side in the middle, blue sky and soft clouds behind them, thin lilac and lemon flowers climbing the columns, a wide smooth pale stone floor across the bottom third, no doors, no furniture"
+    },
+    {
+     "name": "avenue",
+     "inset": 0.03,
+     "draw": "a clean elegant city avenue seen exactly side-on like a side-scrolling film on a bright late afternoon: cream and pastel modern buildings with balconies, plain shop fronts with striped awnings and blank signs, flowering trees, a smooth pale road across the bottom quarter, no vehicles, no writing"
+    },
+    {
+     "name": "plot",
+     "inset": 0.03,
+     "draw": "one large open flat piece of EMPTY land between friendly modern apartment houses seen straight on on a sunny morning: short soft grass and pale earth, a low white fence at the back, big shady trees at the far left and far right, blue sky with little clouds, the whole middle and bottom half completely EMPTY, no playground, no cars, no benches"
+    },
+    {
+     "name": "overview",
+     "inset": 0.03,
+     "draw": "a wide cheerful bird's-eye view over an invented toy-like countryside on a sparkling morning: a compact pastel city with small rooftops in the middle, a shining river with bridges, golden and green farm fields, a small factory with a clean chimney, a little harbour, blue hills far away under a big blue sky, seen from high up and slightly tilted, no map outline, no borders, no writing"
+    }
+   ]
+  }
+ ]
+}

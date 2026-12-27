@@ -1,13 +1,19 @@
 {
  "title": "What Does a Free Ticket Cost?",
  "chapter": "9-iest1-08",
- "topic": "Scarcity and Opportunity Cost",
+ "topic": "Scarcity of resources, opportunity cost and the need for making choice",
  "language": "en",
  "voice": "american-female",
  "speed": 1.05,
  "budget": 2,
  "ending": 7.5,
  "look": "bright",
+ "concepts": [
+  "Scarcity: wants have no limit, time and money do, so we must choose",
+  "Opportunity cost: the value of the next best choice given up, counted once",
+  "What to produce, how to produce, for whom to produce",
+  "Trade-off: every answer gives something up"
+ ],
  "mustSay": [
   "scarcity",
   "opportunity cost",
