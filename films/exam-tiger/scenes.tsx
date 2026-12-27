@@ -1237,7 +1237,7 @@ const Board: React.FC<{t: number; x: number; y: number; bars: [number, number][]
                 <path d={i % 2 && told > 0.5 ? 'M-7 6Q0 13 7 6' : 'M-6 8H6'} fill="none" strokeLinecap="round" />
               </g>
             ))}
-          {i % 2 === 1 && told > 0.5 && (i < 2 || k > 0.01) && <Heart t={t} x={cx} y={200 - h - 150} r={26} rate={2.2} mood="happy" />}
+          
         </g>
       );
     })}
@@ -1325,10 +1325,10 @@ const S10: React.FC<T> = ({t}) => {
           crowd={popIn(t, wd(10, 'students') - 0.1, 0.4)}
           told={pr(t, told, told + 0.3)}
           bars={[
-            [200, b1],
-            [330, b1],
-            [200, b2],
-            [330, b2],
+            [170, b1],
+            [280, b1],
+            [170, b2],
+            [280, b2],
           ]}
         />
         {stack > 0 &&
