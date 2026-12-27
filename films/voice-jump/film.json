@@ -1,19 +1,52 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Why Did His Voice Jump in the Middle of the Speech?",
  "chapter": "7-gecu1-06",
- "topic": "",
+ "topic": "Growing With Age: The Teenage Years",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-male",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 5.5,
+ "concepts": [
+  "puberty",
+  "hormones",
+  "changes at different ages",
+  "looking after yourself"
+ ],
+ "mustSay": [
+  "voice box",
+  "hormones",
+  "puberty",
+  "growth spurt",
+  "pimple",
+  "moods",
+  "adolescence",
+  "doctor"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.5,
+  "7": 0.7,
+  "17": 1.1
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a warm, dry school comedy about a boy, a retired stationmaster and a very hopeful pigeon, no vocals, 108 BPM, F major. Clarinet, pizzicato strings, bansuri, soft tabla, upright bass, glockenspiel, brushed snare that sometimes sounds like a small train. 0-16s a neat, proud little march that slips once; 16-42s curious, tiptoe, a polite clock; 42-71s soft and round, a slow waltz in a big room; 71-97s a toy train sets off, bright and wide; 97-128s busy and cheeky, one small surprise after another, never mocking; 128-140s gentle, two friends, a little unsure; 140-164s warm station fanfare, proud and moved; 164-171s quiet evening, then one silent second; 171-189s calm, sure, a steady groove begins; 189-202s the march from the start returns, relaxed, with room to breathe; 202-215s simple, kind and clear; 215-239s morning light, tender, ending on the opening tune with one small upward clarinet step and a clean chord.",
+  "dips": [
+   {
+    "from": "17:can",
+    "to": "17:end",
+    "level": 0.35
+   },
+   {
+    "from": "20:jumps",
+    "to": "20:breathes",
+    "level": 0.4
+   },
+   {
+    "from": "21:parent",
+    "to": "21:end",
+    "level": 0.4
+   }
+  ]
  }
 }

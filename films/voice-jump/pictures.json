@@ -1,5 +1,131 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "marigold yellow as the one hero colour, with clear sky blue, soft coral, crisp white, pale lilac, warm cream and navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Five people with fixed everyday clothes, twelve figures: six in the top row, six in the bottom row. VEER (all six drawings of the top row): a cheerful, neat Indian boy of twelve, short glossy black hair with a side parting, a marigold-yellow buttoned overshirt with sleeves to the wrist over a plain white T-shirt, navy full-length trousers, white sneakers. NANA (first two drawings of the bottom row): a tall, upright, elegant Indian grandfather of about seventy, neat silver hair, a trim silver moustache, a cream long-sleeved shirt, a navy waistcoat with a thin gold watch chain, grey trousers, polished brown shoes. MASI (third in the bottom row): a calm, friendly Indian woman of about forty, black hair in a neat chin-length bob, a pale lilac long loose kurta, ivory trousers, tan flat shoes. TANVI (fourth in the bottom row): an easygoing Indian girl of twelve, black hair in one long plait over her shoulder, a coral-red loose knee-length kurta, white trousers, tan sandals. JAI (last two drawings of the bottom row): a friendly Indian boy of twelve with curly black hair, a sky-blue loose hooded sweatshirt, stone-coloured full-length trousers, coral sneakers. All three children are the same age, look like ordinary children of twelve, and are fully and loosely dressed. Polished, well-groomed, warm natural skin, big round head, neat hair, clean modern clothes. Each person is identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags, phones, microphones or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film. Nobody wears green.",
+   "items": [
+    {
+     "name": "speak",
+     "draw": "Veer turned three-quarters to the right, standing tall, one arm stretched out in front of him with the palm up, the other hand flat on his chest, giving a speech with great confidence"
+    },
+    {
+     "name": "startled",
+     "draw": "Veer facing the viewer, leaning back on his heels, shoulders up, the fingertips of one hand at the side of his neck, the other hand spread open beside him, very surprised by a sound"
+    },
+    {
+     "name": "walk",
+     "draw": "Veer seen from the side walking briskly to the right, long step, arms swinging, chin up"
+    },
+    {
+     "name": "count",
+     "draw": "Veer facing the viewer, head tilted to one side, one hand held up in front of his chest with three fingers spread, the first finger of the other hand touching them, counting"
+    },
+    {
+     "name": "sit",
+     "draw": "Veer sitting cross-legged facing the viewer, both elbows on his knees, chin resting on both fists, thinking, completely awake"
+    },
+    {
+     "name": "ready",
+     "draw": "Veer standing perfectly straight and symmetrical, facing the viewer, head level, feet a little apart, both hands resting on his hips, calm and quietly sure of himself"
+    },
+    {
+     "name": "nanasignal",
+     "draw": "Nana standing very straight, facing the viewer, one arm raised straight up as if holding up a signal flag, the other arm held close along his side, very dignified"
+    },
+    {
+     "name": "nanashow",
+     "draw": "Nana seen from the side facing right, leaning forward from the waist, one arm stretched out in front of him pointing at something on a table, the other hand behind his back, delighted"
+    },
+    {
+     "name": "masi",
+     "draw": "Masi turned three-quarters to the left, standing at ease, one hand open in front of her with the palm up, explaining something kindly, the other hand relaxed at her side"
+    },
+    {
+     "name": "tanvi",
+     "draw": "Tanvi facing the viewer, shoulders lifted in an easy friendly shrug, both hands open at waist height with the palms up"
+    },
+    {
+     "name": "jai",
+     "draw": "Jai turned three-quarters to the left, one hand behind his head, the other arm hanging, looking up at something high above him, a little worried"
+    },
+    {
+     "name": "jaiwave",
+     "draw": "Jai turned three-quarters to the left, up on the tips of his toes, one arm high in the air, waving good morning to somebody far away, full of joy"
+    }
+   ]
+  },
+  {
+   "name": "home",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a beautiful modern school auditorium in full daylight seen straight on from the seats: a wide light-wood stage across the bottom quarter, completely clear, soft cream curtains drawn aside at both edges, a very tall open window with a broad white window ledge on the left, trees and blue sky outside, pale walls with wooden panels, a wide EMPTY pale wall in the middle, no lectern, no microphone, no chairs",
+     "blur": 9
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "the bright, elegant sitting room of a retired gentleman seen straight on in the morning: cream walls, a long low light-wood table running across the bottom quarter with a completely clear top, tall windows with a garden on the right, a marigold-yellow armchair at the far left, shelves with a few plain books and brass objects, potted plants, a wide EMPTY wall in the middle, no clocks, no pictures on the wall",
+     "blur": 9
+    },
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "draw": "a tidy modern boy's bedroom seen side-on on a clear evening: walls of soft pale lilac-blue, a low bed with white and sky-blue bedding on the right, a big window in the middle with a broad white window ledge and a light violet-blue evening sky, a small white desk on the left, a warm lamp glowing, pale wooden floor across the bottom quarter, everything clearly visible, light and calm, not dark",
+     "lit": true
+    },
+    {
+     "name": "yard",
+     "inset": 0.03,
+     "draw": "the wide sunny courtyard of an excellent modern Indian school seen side-on: cream and white two-storey building with a row of round arches behind, a low white wall with a broad flat top running along the middle distance, big flowering trees with yellow blossoms, blue sky, smooth pale paving across the bottom quarter, wide EMPTY middle, no signs, no vehicles"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "cabin",
+     "inset": 0.03,
+     "draw": "the inside of a bright railway signal cabin high up in the sky seen straight on: huge windows all round with blue sky and small white clouds, a row of tall polished levers with coral, yellow and sky-blue handles standing at the far left, cream wooden walls, a wide EMPTY middle, clean pale wooden floor across the bottom quarter, no writing on anything"
+    },
+    {
+     "name": "buzzroom",
+     "inset": 0.03,
+     "draw": "a cosy round music room imagined as a soft tunnel: smooth curved glowing coral and peach walls like the inside of a seashell, warm daylight falling in from a round opening high above, a round light opening low in the middle of the back wall, wide EMPTY middle, a soft smooth pale-peach floor across the bottom quarter, no furniture, no people",
+     "blur": 9
+    },
+    {
+     "name": "line",
+     "inset": 0.03,
+     "draw": "a wide pastel toy landscape under a big blue sky seen from the side: soft rounded hills in cream, lilac, pale yellow and light blue, small round trees, one smooth broad empty coral-pink track bed running level from the left edge to the right edge across the bottom quarter, no rails, no trains, no buildings, wide open middle"
+    },
+    {
+     "name": "station",
+     "inset": 0.03,
+     "draw": "a magnificent bright railway station hall seen straight on: a high arched glass roof with blue sky and sunshine, slim white columns at both sides, one very large plain navy board, completely blank, hanging high in the middle, several empty platforms and tracks running away to a sunny horizon, a clean pale stone platform across the bottom quarter, no trains, no people, no clocks, no writing on anything"
+    }
+   ]
+  }
+ ]
 }
