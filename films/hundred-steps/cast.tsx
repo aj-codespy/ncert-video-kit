@@ -111,19 +111,26 @@ export const Paint: React.FC = () => (
 );
 
 /* ---------- a honey-wood desk drawn in front of whoever leans on it. x,y = the front edge of its top; w wide; h down to the floor ---------- */
-export const Desk: React.FC<{x: number; y: number; w: number; h: number; d?: number; children?: any}> = ({x, y, w, h, d = 0.12, children}) => {
-  const D = w * d;
+export const Desk: React.FC<{x: number; y: number; w: number; h: number; d?: number; children?: any}> = ({x, y, w, h, d = 0.1, children}) => {
+  const D = w * d,
+    th = w * 0.06, // thickness of the top
+    lw = w * 0.07; // leg width
   return (
-    <g strokeLinejoin="round">
-      <ellipse cx={x + w / 2} cy={y + h} rx={w * 0.58} ry={w * 0.05} fill="#6a4a8a" opacity={0.25} />
-      <path d={`M${x + D * 0.6} ${y - D}H${x + w + D * 0.6}L${x + w} ${y}H${x}Z`} fill="url(#hWoodTop)" stroke={INK} strokeWidth={w * 0.008} />
+    <g strokeLinejoin="round" stroke={INK} strokeWidth={w * 0.007}>
+      <ellipse cx={x + w / 2} cy={y + h} rx={w * 0.6} ry={w * 0.05} fill="#6a4a8a" opacity={0.22} stroke="none" />
+      {/* the back legs, in shade */}
+      <rect x={x + D * 0.6 + w * 0.05} y={y - D} width={lw * 0.8} height={h + D * 0.4} fill="#8a5424" />
+      <rect x={x + w + D * 0.6 - w * 0.05 - lw * 0.8} y={y - D} width={lw * 0.8} height={h + D * 0.4} fill="#8a5424" />
+      <path d={`M${x + D * 0.6} ${y - D}H${x + w + D * 0.6}L${x + w} ${y}H${x}Z`} fill="url(#hWoodTop)" />
       {children}
-      <rect x={x} y={y} width={w} height={w * 0.05} fill="#b8783a" stroke={INK} strokeWidth={w * 0.008} />
-      <rect x={x + w * 0.02} y={y + w * 0.05} width={w * 0.96} height={h - w * 0.05} fill="url(#hWood)" stroke={INK} strokeWidth={w * 0.008} />
-      {[0, 1].map((i) => (
-        <rect key={i} x={x + w * (0.08 + i * 0.46)} y={y + w * 0.1} width={w * 0.38} height={h - w * 0.2} rx={w * 0.02} fill="none" stroke="#8a5424" strokeWidth={w * 0.006} opacity={0.7} />
-      ))}
-      <rect x={x + w * 0.04} y={y + w * 0.012} width={w * 0.92} height={w * 0.012} rx={3} fill="#fff" opacity={0.3} />
+      <rect x={x} y={y} width={w} height={th} rx={w * 0.01} fill="#c88a46" />
+      <rect x={x + w * 0.04} y={y + th} width={w * 0.92} height={w * 0.14} fill="url(#hWood)" />
+      <rect x={x + w * 0.36} y={y + th + w * 0.035} width={w * 0.28} height={w * 0.07} rx={w * 0.012} fill="#d9a05a" />
+      <circle cx={x + w * 0.5} cy={y + th + w * 0.07} r={w * 0.012} fill="url(#hGold)" />
+      {/* the front legs */}
+      <path d={`M${x + w * 0.04} ${y + th}h${lw}l${-lw * 0.12} ${h - th}h${-lw * 0.76}Z`} fill="url(#hWood)" />
+      <path d={`M${x + w * 0.96} ${y + th}h${-lw}l${lw * 0.12} ${h - th}h${lw * 0.76}Z`} fill="url(#hWood)" />
+      <rect x={x + w * 0.05} y={y + w * 0.008} width={w * 0.9} height={w * 0.012} rx={3} fill="#fff" opacity={0.35} stroke="none" />
     </g>
   );
 };
@@ -133,7 +140,7 @@ export const Chalk: React.FC<{t: number; a: number; d?: number; x: number; y: nu
   t, a, d = 0.6, x, y, s, c = CHALK, anchor = 'start', o = 1, w, children,
 }) => {
   if (t < a || o <= 0) return null;
-  const W = w ?? children.length * s * 0.6,
+  const W = Math.max(w ?? 0, children.length * s * 0.7),
     x0 = anchor === 'start' ? x : anchor === 'middle' ? x - W / 2 : x - W,
     p = pr(t, a, a + d, lin),
     id = `ch${Math.round(x * 7 + y * 3 + a * 100)}`;
@@ -142,7 +149,7 @@ export const Chalk: React.FC<{t: number; a: number; d?: number; x: number; y: nu
       <clipPath id={id}>
         <rect x={x0 - s * 0.3} y={y - s * 1.2} width={(W + s * 0.6) * p} height={s * 1.6} />
       </clipPath>
-      <text clipPath={`url(#${id})`} x={x} y={y} textAnchor={anchor} fontFamily={fontFamily} fontWeight={700} fontSize={s} fill={c} opacity={0.94} style={{letterSpacing: s * 0.02}}>
+      <text clipPath={p < 1 ? `url(#${id})` : undefined} x={x} y={y} textAnchor={anchor} fontFamily={fontFamily} fontWeight={700} fontSize={s} fill={c} opacity={0.94} style={{letterSpacing: s * 0.02}}>
         {children}
       </text>
       {p > 0 && p < 1 && <circle cx={x0 + W * p} cy={y - s * 0.3} r={s * 0.1} fill="#fff" opacity={0.9} />}
