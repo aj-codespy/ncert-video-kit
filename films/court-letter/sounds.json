@@ -1,1 +1,884 @@
-[]
+[
+{
+"on": "0:morning",
+"play": "wind",
+"with": [
+2.5
+],
+"gain": 0.12
+},
+{
+"on": "0:1979",
+"play": "pop",
+"with": [
+520
+],
+"gain": 0.45,
+"pan": 0.3
+},
+{
+"on": "0:lawyer",
+"play": "whoosh",
+"with": [
+0.6,
+400,
+2000
+],
+"gain": 0.35,
+"pan": -0.3
+},
+{
+"on": "0:newspaper",
+"play": "creak",
+"plus": 0.2,
+"gain": 0.3,
+"pan": -0.2
+},
+{
+"on": "0:forgotten",
+"play": "rise",
+"with": [
+1.0
+],
+"gain": 0.25
+},
+{
+"on": "1:Bihar",
+"play": "whoosh",
+"with": [
+0.8,
+300,
+1200
+],
+"gain": 0.25
+},
+{
+"on": "1:never",
+"play": "pop",
+"with": [
+400,
+0.1
+],
+"gain": 0.3,
+"times": 8,
+"every": 0.09
+},
+{
+"on": "1:still",
+"play": "tick",
+"gain": 0.3,
+"times": 14,
+"every": 0.22
+},
+{
+"on": "1:longer",
+"play": "rise",
+"with": [
+2.0
+],
+"gain": 0.22
+},
+{
+"on": "1:longest",
+"play": "ding",
+"with": [
+440
+],
+"gain": 0.3,
+"pan": -0.3
+},
+{
+"on": "2:poor",
+"play": "ding",
+"with": [
+660
+],
+"gain": 0.2,
+"pan": -0.4
+},
+{
+"on": "2:lawyer",
+"play": "pop",
+"with": [
+300
+],
+"gain": 0.35,
+"pan": -0.2
+},
+{
+"on": "2:keeping",
+"play": "boom",
+"with": [
+0.4,
+90
+],
+"gain": 0.6
+},
+{
+"on": "2:government",
+"play": "pop",
+"with": [
+360
+],
+"gain": 0.35,
+"pan": 0.2
+},
+{
+"on": "2:So",
+"play": "whoosh",
+"with": [
+0.7,
+300,
+1500
+],
+"gain": 0.35,
+"pan": 0.2
+},
+{
+"on": "2:complain",
+"play": "boom",
+"plus": 0.55,
+"with": [
+0.25,
+140
+],
+"gain": 0.4,
+"pan": 0.3
+},
+{
+"on": "2:complaint",
+"play": "boom",
+"plus": 0.55,
+"with": [
+0.25,
+140
+],
+"gain": 0.4,
+"pan": 0.3
+},
+{
+"on": "2:government#2",
+"play": "pop",
+"with": [
+260,
+0.25
+],
+"gain": 0.5
+},
+{
+"on": "3:power",
+"play": "bell",
+"with": [
+587,
+1.4
+],
+"gain": 0.35
+},
+{
+"on": "3:split",
+"play": "crack",
+"gain": 0.45
+},
+{
+"on": "3:three",
+"play": "boom",
+"with": [
+0.35,
+80
+],
+"gain": 0.5,
+"pan": -0.4
+},
+{
+"on": "3:three",
+"play": "boom",
+"plus": 0.28,
+"with": [
+0.35,
+80
+],
+"gain": 0.5
+},
+{
+"on": "3:three",
+"play": "boom",
+"plus": 0.56,
+"with": [
+0.35,
+80
+],
+"gain": 0.5,
+"pan": 0.4
+},
+{
+"on": "3:legislature",
+"play": "ding",
+"with": [
+784
+],
+"gain": 0.3,
+"pan": -0.4
+},
+{
+"on": "3:carries",
+"play": "tick",
+"gain": 0.25,
+"times": 8,
+"every": 0.25
+},
+{
+"on": "3:executive",
+"play": "ding",
+"with": [
+880
+],
+"gain": 0.3
+},
+{
+"on": "3:both",
+"play": "pop",
+"with": [
+330
+],
+"gain": 0.35,
+"pan": -0.3
+},
+{
+"on": "3:sides",
+"play": "pop",
+"with": [
+392
+],
+"gain": 0.35,
+"pan": 0.3
+},
+{
+"on": "3:judiciary",
+"play": "bell",
+"with": [
+988,
+1.2
+],
+"gain": 0.35,
+"pan": 0.4
+},
+{
+"on": "4:apart",
+"play": "whoosh",
+"with": [
+0.8,
+200,
+900
+],
+"gain": 0.35,
+"pan": 0.4
+},
+{
+"on": "4:referee",
+"play": "tick",
+"gain": 0.4,
+"times": 3,
+"every": 0.12
+},
+{
+"on": "4:play",
+"play": "pop",
+"with": [
+300,
+0.2
+],
+"gain": 0.4,
+"pan": -0.2
+},
+{
+"on": "4:teams",
+"play": "splat",
+"gain": 0.3,
+"pan": 0.1
+},
+{
+"on": "4:teams",
+"play": "ding",
+"plus": 0.2,
+"with": [
+523
+],
+"gain": 0.3
+},
+{
+"on": "4:orders",
+"play": "whoosh",
+"with": [
+0.6,
+500,
+1500
+],
+"gain": 0.3,
+"pan": 0.3
+},
+{
+"on": "4:minister",
+"play": "boom",
+"with": [
+0.2,
+200
+],
+"gain": 0.35,
+"pan": 0.1
+},
+{
+"on": "4:independent",
+"play": "bell",
+"with": [
+784,
+1.4
+],
+"gain": 0.35
+},
+{
+"on": "5:staircase",
+"play": "pop",
+"with": [
+300,
+0.08
+],
+"gain": 0.25,
+"times": 10,
+"every": 0.07
+},
+{
+"on": "5:District",
+"play": "pop",
+"with": [
+440
+],
+"gain": 0.4,
+"pan": -0.3
+},
+{
+"on": "5:home",
+"play": "pop",
+"with": [
+520
+],
+"gain": 0.3,
+"pan": -0.4
+},
+{
+"on": "5:High",
+"play": "pop",
+"with": [
+587
+],
+"gain": 0.4
+},
+{
+"on": "5:Supreme",
+"play": "bell",
+"with": [
+880,
+1.3
+],
+"gain": 0.4,
+"pan": 0.4
+},
+{
+"on": "5:Delhi",
+"play": "whoosh",
+"plus": -0.4,
+"with": [
+0.6,
+400,
+1800
+],
+"gain": 0.25,
+"pan": -0.3
+},
+{
+"on": "5:Lost",
+"play": "boom",
+"with": [
+0.2,
+160
+],
+"gain": 0.3
+},
+{
+"on": "5:climb",
+"play": "pop",
+"with": [
+400,
+0.1
+],
+"gain": 0.3,
+"times": 6,
+"every": 0.18
+},
+{
+"on": "6:judge",
+"play": "pop",
+"with": [
+392
+],
+"gain": 0.3,
+"pan": -0.3
+},
+{
+"on": "6:minister",
+"play": "pop",
+"with": [
+440
+],
+"gain": 0.3,
+"pan": 0.3
+},
+{
+"on": "6:law",
+"play": "pop",
+"with": [
+494
+],
+"gain": 0.3
+},
+{
+"on": "6:book",
+"play": "rise",
+"with": [
+1.0
+],
+"gain": 0.25
+},
+{
+"on": "6:Constitution",
+"play": "bell",
+"with": [
+659,
+1.8
+],
+"gain": 0.4
+},
+{
+"on": "6:breaks",
+"play": "crack",
+"gain": 0.35,
+"pan": -0.3
+},
+{
+"on": "6:cancel",
+"play": "snip",
+"gain": 0.5,
+"pan": -0.3
+},
+{
+"on": "7:name",
+"play": "whoosh",
+"with": [
+0.8,
+800,
+300
+],
+"gain": 0.3
+},
+{
+"on": "7:Equality",
+"play": "ding",
+"with": [
+659
+],
+"gain": 0.35,
+"pan": -0.4
+},
+{
+"on": "7:Freedom",
+"play": "ding",
+"with": [
+784
+],
+"gain": 0.35
+},
+{
+"on": "7:Life",
+"play": "ding",
+"with": [
+988
+],
+"gain": 0.35,
+"pan": 0.4
+},
+{
+"on": "7:fundamental",
+"play": "bell",
+"with": [
+523,
+1.2
+],
+"gain": 0.3
+},
+{
+"on": "7:taken",
+"play": "whoosh",
+"with": [
+0.5,
+600,
+2400
+],
+"gain": 0.35,
+"pan": 0.4
+},
+{
+"on": "7:straight",
+"play": "rise",
+"with": [
+1.0
+],
+"gain": 0.3
+},
+{
+"on": "7:stairs",
+"play": "bell",
+"with": [
+1175,
+1.2
+],
+"gain": 0.4,
+"pan": 0.4
+},
+{
+"on": "8:climb",
+"play": "shiver",
+"with": [
+1.2
+],
+"gain": 0.15
+},
+{
+"on": "8:lawyer",
+"play": "tick",
+"gain": 0.2,
+"times": 10,
+"every": 0.18
+},
+{
+"on": "8:Kapila",
+"play": "ding",
+"with": [
+587
+],
+"gain": 0.3,
+"pan": -0.3
+},
+{
+"on": "8:hired",
+"play": "pop",
+"with": [
+660
+],
+"gain": 0.3
+},
+{
+"on": "8:Supreme",
+"play": "rise",
+"with": [
+1.6
+],
+"gain": 0.22
+},
+{
+"on": "9:rule",
+"play": "creak",
+"gain": 0.25
+},
+{
+"on": "9:said",
+"play": "whoosh",
+"with": [
+0.6,
+1200,
+300
+],
+"gain": 0.35
+},
+{
+"on": "9:not",
+"play": "boom",
+"plus": 0.2,
+"with": [
+0.25,
+120
+],
+"gain": 0.3
+},
+{
+"on": "9:did",
+"play": "fizz",
+"with": [
+0.6
+],
+"gain": 0.3
+},
+{
+"on": "9:listened",
+"play": "bell",
+"with": [
+659,
+1.6
+],
+"gain": 0.35
+},
+{
+"on": "10:ordered",
+"play": "whoosh",
+"with": [
+0.6,
+300,
+2000
+],
+"gain": 0.4
+},
+{
+"on": "10:free",
+"play": "creak",
+"gain": 0.5
+},
+{
+"on": "10:free",
+"play": "bell",
+"plus": 0.3,
+"with": [
+784,
+1.6
+],
+"gain": 0.4
+},
+{
+"on": "10:whole",
+"play": "pop",
+"with": [
+600,
+0.08
+],
+"gain": 0.25,
+"times": 10,
+"every": 0.07
+},
+{
+"on": "10:forty",
+"play": "tick",
+"gain": 0.25,
+"times": 8,
+"every": 0.12
+},
+{
+"on": "10:walked",
+"play": "ding",
+"with": [
+988
+],
+"gain": 0.3,
+"pan": 0.3
+},
+{
+"on": "11:public",
+"play": "pop",
+"with": [
+440
+],
+"gain": 0.35,
+"pan": -0.2
+},
+{
+"on": "11:interest",
+"play": "pop",
+"with": [
+523
+],
+"gain": 0.35
+},
+{
+"on": "11:litigation",
+"play": "pop",
+"with": [
+587
+],
+"gain": 0.35,
+"pan": 0.2
+},
+{
+"on": "11:PIL",
+"play": "bell",
+"with": [
+880,
+1.2
+],
+"gain": 0.4
+},
+{
+"on": "11:knock",
+"play": "boom",
+"with": [
+0.15,
+180
+],
+"gain": 0.6,
+"times": 3,
+"every": 0.28
+},
+{
+"on": "11:knock#2",
+"play": "boom",
+"with": [
+0.15,
+180
+],
+"gain": 0.6,
+"times": 3,
+"every": 0.28
+},
+{
+"on": "12:dirty",
+"play": "blub",
+"gain": 0.35,
+"pan": 0.2
+},
+{
+"on": "12:river",
+"play": "whoosh",
+"plus": 0.1,
+"with": [
+1.4,
+200,
+1200
+],
+"gain": 0.3,
+"pan": 0.3
+},
+{
+"on": "12:Taj",
+"play": "wind",
+"with": [
+1.5
+],
+"gain": 0.2,
+"pan": 0.4
+},
+{
+"on": "12:air",
+"play": "whoosh",
+"plus": 0.2,
+"with": [
+1.0,
+300,
+1500
+],
+"gain": 0.3,
+"pan": 0.4
+},
+{
+"on": "12:women",
+"play": "pop",
+"with": [
+440
+],
+"gain": 0.3,
+"pan": -0.2
+},
+{
+"on": "12:safe",
+"play": "ding",
+"with": [
+784
+],
+"gain": 0.35
+},
+{
+"on": "13:magic",
+"play": "fizz",
+"with": [
+0.8
+],
+"gain": 0.3
+},
+{
+"on": "13:millions",
+"play": "pop",
+"with": [
+300,
+0.08
+],
+"gain": 0.25,
+"times": 12,
+"every": 0.12
+},
+{
+"on": "13:door",
+"play": "creak",
+"gain": 0.4
+},
+{
+"on": "13:door",
+"play": "rise",
+"plus": 0.1,
+"with": [
+0.8
+],
+"gain": 0.25
+},
+{
+"on": "13:important",
+"play": "ding",
+"with": [
+659
+],
+"gain": 0.3
+},
+{
+"on": "14:morning",
+"play": "wind",
+"with": [
+2.0
+],
+"gain": 0.12
+},
+{
+"on": "14:read",
+"play": "pop",
+"with": [
+400,
+0.12
+],
+"gain": 0.25,
+"times": 4,
+"every": 0.15
+},
+{
+"on": "14:decided",
+"play": "bell",
+"with": [
+587,
+1.4
+],
+"gain": 0.35
+},
+{
+"on": "14:business",
+"play": "whoosh",
+"plus": 0.8,
+"with": [
+0.8,
+400,
+1800
+],
+"gain": 0.35,
+"pan": -0.3
+},
+{
+"on": "14:business",
+"play": "bell",
+"plus": 2.5,
+"with": [
+880,
+2.0
+],
+"gain": 0.3
+}
+]
