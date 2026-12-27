@@ -81,6 +81,7 @@ const Gallery: React.FC<{
 }> = ({t, v, spot, aim = [PX, PY, 250], carpet = 0, ropes = 0, sign = 0, plate = 0, lines, shown = 0, children, front}) => (
   <g>
     <Place id="gallery" v={v} d={1}>
+      <rect x={-200} y={-200} width={2400} height={1500} fill="#fff8ec" opacity={0.12} />
       {/* sunlight through the tall windows */}
       <g style={{mixBlendMode: 'screen'}} opacity={0.35 + 0.05 * sn(t, 5)}>
         <path d="M-60 300L80 260L700 1100L300 1100Z" fill="#fff1c0" opacity={0.35} />
@@ -152,7 +153,7 @@ const S1: React.FC<T> = ({t}) => {
   const shot2 = tara2 - 0.3;
   const v = t < shot2 ? fly(t, [[L(1) - 0.4, 1260, 620, 1.36], [insp - 0.2, 1230, 620, 1.32], [insp + 0.9, 760, 640, 1.22], [gal, 820, 600, 1.16], [gal + 1.1, 960, 560, 1.04], [who, 1080, 600, 1.12], [who + 1, 1240, 600, 1.34], [shot2, 1260, 610, 1.36]]) : fly(t, [[shot2, 560, 520, 1.5], [just, 640, 540, 1.38], [yrs + 0.4, 760, 560, 1.28], [LE(1) + 0.8, 780, 560, 1.3]]);
   const walk = pr(t, insp - 0.6, insp + 0.9, eo),
-    tx = mix(-120, 330, walk),
+    tx = mix(-160, 220, walk),
     worry = t > who,
     G = 640;
   const [hx, hy] = at('tara_stand', tx, 1062, G, 568, 282);
@@ -264,9 +265,17 @@ const S2: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="citadel" v={v} d={1}>
         <g opacity={1 - plan * 0.25}>
-          {ring(cit, CIT, '#fff2a0', st)}
+          {ring(wd(2, 'high'), CIT, '#fff2a0', st)}
           {ring(low, LOW, '#9fd4ff', st)}
         </g>
+        {/* birds over the river */}
+        {[...Array(6)].map((_, i) => {
+          const q = ((t - L(2)) * 0.05 + rnd(i * 3)) % 1,
+            bx = 2000 - q * 2200,
+            by = 150 + rnd(i) * 160 + sn(t, 2.5, i * 0.3) * 14,
+            f = Math.sin(t * 9 + i) * 10;
+          return <path key={i} d={`M${bx - 18} ${by - f}Q${bx - 8} ${by - 6} ${bx} ${by}Q${bx + 8} ${by - 6} ${bx + 18} ${by - f}`} stroke="#4a3a40" strokeWidth={4} fill="none" strokeLinecap="round" />;
+        })}
         {/* the river glitters */}
         {[...Array(12)].map((_, i) => (
           <path key={i} d={`M${880 + rnd(i) * 900} ${430 + rnd(i * 3) * 60}h${30 + rnd(i * 5) * 40}`} stroke="#fff" strokeWidth={4} strokeLinecap="round" opacity={0.6 * Math.abs(sn(t, 1.6 + rnd(i), rnd(i * 7)))} />
@@ -345,9 +354,16 @@ const S3: React.FC<T> = ({t}) => {
         )}
         {/* every house is joined to the street drain */}
         {pipes > 0 &&
-          [640, 1060, 1500, 1790].map((x, i) => (
-            <path key={i} d={`M${x} 700V${mix(700, 960, pr(pipes, i * 0.12, i * 0.12 + 0.5))}`} stroke={LAPIS} strokeWidth={16} strokeDasharray="26 10" strokeDashoffset={-t * 60} strokeLinecap="round" opacity={0.95} />
-          ))}
+          [640, 1060, 1500, 1790].map((x, i) => {
+            const y2 = mix(700, 960, pr(pipes, i * 0.12, i * 0.12 + 0.5));
+            return (
+              <g key={i}>
+                <path d={`M${x} 700V${y2}`} stroke={INK} strokeWidth={34} strokeLinecap="round" />
+                <path d={`M${x} 700V${y2}`} stroke="#c0743f" strokeWidth={26} strokeLinecap="round" />
+                <path d={`M${x} 704V${y2 - 4}`} stroke={LAPIS} strokeWidth={12} strokeDasharray="20 10" strokeDashoffset={-t * 60} strokeLinecap="round" />
+              </g>
+            );
+          })}
         <Actor t={t} id="tara_crouch" x={TX} y={790} gh={TG} mood={t > lift ? 'happy2' : 'calm'} lx={0.6} ly={0.8} sw={120} seed={0.4} />
       </Place>
       <Pop t={t} a={mort - 0.1} b={lift - 0.2} x={1220} y={1000} s={64} c="#fff3d6">
@@ -420,7 +436,7 @@ const S4: React.FC<T> = ({t}) => {
           </Place>
           <Layer v={v1}>
             <g transform="translate(820 180) scale(0.86)">
-              <Plan t={t} c={1} s={pr(t, st - 0.2, st + 1.1)} d={pr(t, dr - 0.1, dr + 1.0)} h={pr(t, hs, hs + 1.6, lin)} />
+              <Plan t={t} c={1} s={pr(t, wd(4, 'order') - 0.2, st + 0.8)} d={pr(t, dr - 0.1, dr + 1.0)} h={pr(t, hs, hs + 1.6, lin)} />
             </g>
             <Actor t={t} id="tara_point" x={520} y={1150} gh={900} flip mood={t > st ? 'happy2' : 'calm'} lx={0.9} ly={0} seed={0.6} />
           </Layer>
@@ -434,9 +450,9 @@ const S4: React.FC<T> = ({t}) => {
       )}
       {gal && (
         <g>
-          <Gallery t={t} v={v2} spot={1} aim={[mix(PX, 640, swing), mix(PY, 1060, swing), mix(250, 210, swing)]} carpet={1} ropes={1} sign={1}>
+          <Gallery t={t} v={v2} spot={1} aim={[mix(PX, 770, swing), mix(PY, 1060, swing), mix(250, 210, swing)]} carpet={1} ropes={1} sign={1}>
             <Reserved t={t} p={1} />
-            <Actor t={t} id="sethi_worry" x={660} y={1070} gh={640} a={sn(t, 0.45) * 1.4} />
+            <Actor t={t} id="sethi_worry" x={770} y={1074} gh={640} a={sn(t, 0.45) * 1.4} />
           </Gallery>
           {/* Mr Sethi's own order of work */}
           <g transform={`translate(1360 420) scale(${popIn(t, mr + 0.3)}) rotate(${3 + sn(t, 4) * 1})`}>
@@ -476,7 +492,7 @@ const S5: React.FC<T> = ({t}) => {
     sett = wd(5, 'settlement'),
     some = wd(5, 'Somebody'),
     agr = wd(5, 'agreed');
-  const v = knock(fly(t, [[L(5) - 0.4, 900, 600, 1.16], [bricks + 0.3, 880, 680, 1.3], [thick, 860, 760, 1.55], [four + 1, 880, 740, 1.45], [moh - 0.4, 960, 560, 1.04], [some, 960, 560, 1.04], [some + 0.8, 960, 640, 1.2], [LE(5) + 0.8, 960, 660, 1.24]]), t, bricks + 0.45, 18);
+  const v = knock(fly(t, [[L(5) - 0.4, 900, 600, 1.16], [bricks + 0.3, 880, 680, 1.3], [thick, 800, 800, 1.45], [four + 1, 820, 790, 1.4], [moh - 0.4, 960, 560, 1.04], [some, 960, 560, 1.04], [some + 0.8, 960, 640, 1.2], [LE(5) + 0.8, 960, 660, 1.24]]), t, bricks + 0.45, 18);
   const fall = pr(t, bricks - 0.1, bricks + 0.45, ei),
     BX = 740,
     BY = 960,
@@ -485,7 +501,7 @@ const S5: React.FC<T> = ({t}) => {
     dots = kf(t, [[moh, 0], [moh + 0.2, 0.1], [har, 0.1], [har + 0.2, 0.18], [sett, 0.2], [sett + 1.5, 1]]),
     row = some + 0.2;
   const arrow = (a: number, x1: number, y1: number, x2: number, y2: number, label: string, lx: number, ly: number, c: string) => {
-    const p = pr(t, a - 0.1, a + 0.4);
+    const p = pr(t, a - 0.1, a + 0.4) * (1 - pr(t, moh - 0.6, moh - 0.3));
     if (p <= 0) return null;
     return (
       <g opacity={p}>
@@ -518,11 +534,16 @@ const S5: React.FC<T> = ({t}) => {
         )}
         {/* the same shape, everywhere: a row of bricks that all agree */}
         {t > row &&
-          [...Array(7)].map((_, i) => {
-            const a = row + i * 0.12,
+          [...Array(13)].map((_, i) => {
+            const top = i >= 7,
+              k = top ? i - 7 : i,
+              a = row + i * 0.11,
               d = pr(t, a, a + 0.35, ei),
-              nod = t > agr ? Math.abs(Math.sin((t - agr) * 5)) * 16 * cl(1.5 - (t - agr) * 0.6) : 0;
-            return <Brick key={i} x={330 + i * 210} y={mix(-100, 1000, d) - nod} u={40} a={(1 - d) * (i % 2 ? 20 : -20)} />;
+              u = 44,
+              y0 = top ? 1010 - u : 1010,
+              x = 300 + k * 214 + (top ? 107 : 0),
+              nod = t > agr ? Math.abs(Math.sin((t - agr) * 5 + k * 0.4)) * 14 * cl(1.5 - (t - agr) * 0.6) : 0;
+            return <Brick key={i} x={x} y={mix(-100, y0, d) - nod} u={u} a={(1 - d) * (i % 2 ? 20 : -20)} />;
           })}
         <Actor t={t} id="tara_point" x={300} y={1010} gh={620} flip mood={t > twice ? 'happy2' : 'calm'} lx={0.9} ly={0.4} o={1 - pr(t, some - 0.3, some)} seed={0.5} />
       </Place>
@@ -550,7 +571,7 @@ const S6: React.FC<T> = ({t}) => {
     ch = wd(6, 'chair');
   const v = fly(t, [[L(6) - 0.4, 960, 500, 1.04], [pal, 960, 560, 1.12], [noth, 960, 640, 1.24], [ch + 0.6, 960, 680, 1.36], [LE(6) + 0.8, 960, 690, 1.4]]);
   const ghost = (kind: 'throne' | 'chest' | 'chair', word: number, x: number, s: number) => {
-    const o = pr(t, word - 0.9, word - 0.3) * (1 - pr(t, word + 0.25, word + 0.35));
+    const o = pr(t, word - 1.3, word - 0.6) * (1 - pr(t, word + 0.25, word + 0.35));
     return (
       <g key={kind}>
         <Ghost kind={kind} x={x} y={980 + sn(t, 1.4) * 6} s={s * 1.3 * (1 + 0.15 * pr(t, word + 0.1, word + 0.3))} o={o} />
@@ -565,7 +586,7 @@ const S6: React.FC<T> = ({t}) => {
         <Motes t={t} n={18} c="#fff3c8" o={0.55} r={3.4} seed={2} />
         {/* a museum label for the building */}
         {t > pal - 0.2 && (
-          <g transform={`translate(560 960) scale(${popIn(t, pal - 0.2)})`} stroke={INK} strokeWidth={4}>
+          <g transform={`translate(680 960) scale(${popIn(t, pal - 0.2)})`} stroke={INK} strokeWidth={4}>
             <rect x={-8} y={-200} width={16} height={200} fill="url(#gBrassH)" />
             <ellipse cy={-4} rx={44} ry={12} fill="url(#gBrass)" />
             <g transform={`rotate(${sn(t, 3) * 2} 0 -250)`}>
@@ -590,6 +611,7 @@ const S6: React.FC<T> = ({t}) => {
           </g>
         ))}
         <Actor t={t} id="sethi_worry" x={1420} y={1010} gh={560} a={sn(t, 0.5) * 1.2} />
+        <Actor t={t} id="tara_think" x={330} y={1020} gh={560} mood={t > noth ? 'sly' : 'calm'} lx={0.8} ly={0.2} seed={0.9} />
       </Place>
       <Pop t={t} a={where} b={pal - 0.2} x={960} y={160} s={96} c="#ffe9a8">
         where is he?
@@ -616,7 +638,7 @@ const S7: React.FC<T> = ({t}) => {
     no = wd(7, 'no'),
     gold2 = wd(7, 'gold', 2);
   const v = fly(t, [[L(7) - 0.4, 1160, 560, 1.18], [tomb, 1120, 540, 1.2], [but, 1000, 600, 1.12], [pots - 0.4, 860, 760, 1.36], [prec + 0.4, 900, 740, 1.32], [mr, 1100, 600, 1.16], [no, 1180, 560, 1.22], [LE(7) + 0.8, 1160, 580, 1.2]]);
-  const worry = t > mr;
+  const worry = (t > wd(7, 'modest') && t < gold - 0.3) || t > no;
   const bub1 = pr(t, wd(7, 'grand') - 0.1, wd(7, 'grand') + 0.4, back) * (1 - pr(t, but - 0.2, but + 0.1));
   const bub2 = pr(t, gold - 0.4, gold + 0.1, back) * (1 - pr(t, gold2 + 0.9, gold2 + 1.2));
   const sag = pr(t, no, gold2 + 0.6, ei);
@@ -684,7 +706,7 @@ const S8: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="archive" v={v} d={1}>
-        <rect x={-200} y={-200} width={2400} height={1500} fill="#fff8e8" opacity={0.16} />
+        <rect x={-200} y={-200} width={2400} height={1500} fill="#fff8e8" opacity={0.26} />
         <Glow x={330} y={620} r={260 + 10 * sn(t, 1.3)} c="#ffe8a8" o={0.6} />
         <Glow x={1300} y={570} r={240 + 10 * sn(t, 1.1)} c="#ffe8a8" o={0.6} />
         <Motes t={t} n={18} c="#fff3c8" o={0.5} r={3} seed={7} />
@@ -744,7 +766,7 @@ const S9: React.FC<T> = ({t}) => {
     nob = wd(9, 'nobody'),
     read = wd(9, 'read');
   const v = fly(t, [[L(9) - 0.4, 1060, 600, 1.2], [seals, 1060, 640, 1.5], [lng - 0.3, 1080, 640, 1.55], [lng + 0.4, 1000, 600, 1.3], [LE(9) + 0.8, 980, 600, 1.34]]);
-  const sealIn = pr(t, seals - 0.3, seals + 0.5, back),
+  const sealIn = pr(t, L(9) + 0.2, L(9) + 1.0, back),
     cloud = pr(t, four - 0.2, four + 1.2) * (1 - pr(t, rtl + 0.6, rtl + 1.1)),
     sweep = pr(t, rtl - 0.1, rtl + 1.1, lin),
     strip = pr(t, lng - 0.1, tw + 0.2, lin),
@@ -777,6 +799,7 @@ const S9: React.FC<T> = ({t}) => {
           if (x < -40 || x > 1960 || y < -40 || y > 1120) return null;
           return <Glyph key={i} i={i * 7 + (i % 3)} x={x} y={y} s={30} c="#6a4a2a" w={0.17} />;
         })}
+      {t > seals - 0.2 && <Glow x={sealX} y={sealY} r={420} c="#fff1a8" o={pr(t, seals - 0.2, seals + 0.3) * (1 - pr(t, seals + 0.8, seals + 1.6))} />}
       {sealIn > 0 && (
         <g transform={`translate(0 ${(1 - sealIn) * 400}) `}>
           <Seal t={t} x={sealX} y={sealY} S={S * sealIn} a={sn(t, 5) * 1.5} signs={6} q={qs} light={t > rtl - 0.1 && t < rtl + 1.1 ? sweep : -1} />
@@ -848,7 +871,7 @@ const S10: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="archive" v={v} d={1}>
-        <rect x={-200} y={-200} width={2400} height={1500} fill="#fff8e8" opacity={0.16} />
+        <rect x={-200} y={-200} width={2400} height={1500} fill="#fff8e8" opacity={0.26} />
         <Glow x={1300} y={570} r={250} c="#ffe8a8" o={0.6} />
         {/* the case board on an easel */}
         <g stroke={INK} strokeWidth={5}>
@@ -920,9 +943,10 @@ const S11: React.FC<T> = ({t}) => {
     pots = wd(11, 'Pots'),
     sh = wd(11, 'shopkeeper');
   const close = t < pots - 0.3;
-  const v = close ? fly(t, [[L(11) - 0.4, 780, 600, 1.22], [cub, 780, 640, 1.42], [dbl + 1, 800, 640, 1.44]]) : fly(t, [[pots - 0.3, 900, 700, 1.3], [pots + 1.2, 960, 640, 1.1], [LE(11) + 0.8, 960, 620, 1.06]]);
-  const xs = [330, 560, 830, 1150, 1530];
-  const side = (n: number) => 72 * Math.cbrt(n);
+  const v = close ? fly(t, [[L(11) - 0.4, 820, 600, 1.3], [cub, 790, 640, 1.55], [dbl + 1, 800, 630, 1.58]]) : fly(t, [[pots - 0.3, 900, 700, 1.3], [pots + 1.2, 960, 640, 1.1], [LE(11) + 0.8, 960, 620, 1.06]]);
+  const xs = [586, 642, 710, 794, 897],
+    CY = 716;
+  const side = (n: number) => 41 * Math.cbrt(n);
   const row = (a: number, y: number, kind: number) => {
     const p = pr(t, a - 0.1, a + 0.7, eo);
     return [...Array(5)].map((_, i) => {
@@ -941,10 +965,51 @@ const S11: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="market" v={v} d={1}>
+        <rect x={-200} y={-200} width={2400} height={1500} fill="#fff8ec" opacity={0.14} />
         <Motes t={t} n={16} c="#fff3c8" o={0.5} r={3} seed={11} />
         {/* the painted balance catches the light */}
         <Glow x={700} y={610} r={170} c="#fff1a8" o={pr(t, wts - 0.2, wts + 0.4) * (0.7 + 0.15 * sn(t, 1.1))} />
-        <Glint t={t} x={700} y={560} r={22} per={1.7} />
+        <Glint t={t} x={700} y={560} r={16} per={1.7} />
+        {close &&
+          W.map((n, i) => {
+            const a = times[i] - 0.25,
+              d = pr(t, a, a + 0.3, ei);
+            if (t < a) return null;
+            return (
+              <g key={n}>
+                <Cube x={xs[i]} y={mix(300, CY, d)} s={side(n)} />
+                <Poof t={t} a={a + 0.3} x={xs[i]} y={CY} r={40} n={8} c="#f3e0c0" />
+                <g transform={`translate(${xs[i] + 6} ${CY + 30}) scale(${popIn(t, a + 0.25)})`}>
+                  <rect x={-19} y={-17} width={38} height={34} rx={8} fill={IVORY} stroke={INK} strokeWidth={2.5} />
+                  <text y={10} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={27} fill={NAVY}>
+                    {n}
+                  </text>
+                </g>
+              </g>
+            );
+          })}
+        {/* each double the last */}
+        {close &&
+          t > dbl - 0.3 &&
+          [0, 1, 2, 3].map((i) => {
+            const p = pr(t, dbl - 0.3 + i * 0.15, dbl + 0.1 + i * 0.15);
+            const x1 = xs[i],
+              x2 = xs[i + 1],
+              top = CY - side(W[i + 1]) - 34,
+              mx = (x1 + x2) / 2;
+            return (
+              <g key={i} opacity={p}>
+                <path d={`M${x1} ${top + 14}Q${mx} ${top - 40} ${mix(x1, x2, p)} ${top + 14}`} stroke={NAVY} strokeWidth={7} fill="none" strokeLinecap="round" />
+                <path d={`M${x1} ${top + 14}Q${mx} ${top - 40} ${mix(x1, x2, p)} ${top + 14}`} stroke={GOLD} strokeWidth={3.5} fill="none" strokeLinecap="round" />
+                <g transform={`translate(${mx} ${top - 44}) scale(${popIn(t, dbl - 0.2 + i * 0.15)})`}>
+                  <circle r={21} fill={GOLD} stroke={NAVY} strokeWidth={3} />
+                  <text y={9} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={25} fill={NAVY}>
+                    ×2
+                  </text>
+                </g>
+              </g>
+            );
+          })}
         {!close && (
           <g>
             {row(pots, 850, 0)}
@@ -954,48 +1019,6 @@ const S11: React.FC<T> = ({t}) => {
         )}
         {!close && <Actor t={t} id="tara_crouch" x={380} y={1050} gh={620} mood={t > sh ? 'happy2' : 'calm'} lx={0.9} ly={0.4} sw={130} />}
       </Place>
-      {close && (
-        <g>
-          {/* a polished wooden counter top, close up */}
-          <path d="M-20 900H1940V1100H-20Z" fill="#9a5a2e" />
-          <path d="M-20 880H1940V910H-20Z" fill="#c98a52" stroke={INK} strokeWidth={4} />
-          {[...Array(6)].map((_, i) => (
-            <path key={i} d={`M-20 ${940 + i * 26}Q960 ${930 + i * 26 + sn(i, 3) * 6} 1940 ${944 + i * 26}`} stroke="#7e4522" strokeWidth={3} fill="none" opacity={0.6} />
-          ))}
-          {W.map((n, i) => {
-            const a = times[i] - 0.25,
-              d = pr(t, a, a + 0.3, ei);
-            if (t < a) return null;
-            return (
-              <g key={n}>
-                <Cube x={xs[i]} y={mix(-200, 890, d)} s={side(n)} n={n} />
-                <Poof t={t} a={a + 0.3} x={xs[i]} y={890} r={90} n={8} c="#f3e0c0" />
-              </g>
-            );
-          })}
-          {/* each double the last */}
-          {t > dbl - 0.3 &&
-            [0, 1, 2, 3].map((i) => {
-              const p = pr(t, dbl - 0.3 + i * 0.15, dbl + 0.1 + i * 0.15);
-              const x1 = xs[i],
-                x2 = xs[i + 1],
-                top = 890 - side(W[i + 1]) - 80,
-                mx = (x1 + x2) / 2;
-              return (
-                <g key={i} opacity={p}>
-                  <path d={`M${x1} ${top + 30}Q${mx} ${top - 90} ${mix(x1, x2, p)} ${top + 30}`} stroke={NAVY} strokeWidth={14} fill="none" strokeLinecap="round" />
-                  <path d={`M${x1} ${top + 30}Q${mx} ${top - 90} ${mix(x1, x2, p)} ${top + 30}`} stroke={GOLD} strokeWidth={7} fill="none" strokeLinecap="round" />
-                  <g transform={`translate(${mx} ${top - 70}) scale(${popIn(t, dbl - 0.2 + i * 0.15)})`}>
-                    <circle r={44} fill={GOLD} stroke={NAVY} strokeWidth={5} />
-                    <text y={18} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={50} fill={NAVY}>
-                      ×2
-                    </text>
-                  </g>
-                </g>
-              );
-            })}
-        </g>
-      )}
       <Pop t={t} a={cub} b={times[0] - 0.2} x={760} y={170} s={84} c="#f3e6cf">
         little stone cubes
       </Pop>
@@ -1081,6 +1104,9 @@ const S12: React.FC<T> = ({t}) => {
       </Pop>
       <Pop t={t} a={cen - 0.2} b={hist - 0.2} x={960} y={150} s={90} c={GOLD}>
         for centuries
+      </Pop>
+      <Pop t={t} a={hist} b={no - 0.15} x={960} y={540} s={110} c="#ffe9a8">
+        who decided?
       </Pop>
       {card(0, no, 'no rulers', (
         <g>
@@ -1170,8 +1196,9 @@ const S13: React.FC<T> = ({t}) => {
         {/* the cover is lifted, as if by hands we cannot see, and put back */}
         <rect x={CX - 36} y={CY - 18} width={72} height={36} fill="#5a3422" opacity={up > 0.05 ? 0.85 : 0} />
         <g transform={`translate(${CX + up * 90} ${CY - Math.sin(up * Math.PI) * 120 - up * 10}) rotate(${up * 14})`}>
-          <rect x={-38} y={-20} width={76} height={40} rx={5} fill="url(#gBrickF)" stroke={INK} strokeWidth={3} />
-          <path d="M-28 -12H10" stroke="#ffcfa6" strokeWidth={4} strokeLinecap="round" />
+          <rect x={-38} y={-20} width={76} height={40} rx={5} fill="#e9bf90" stroke="#8a5a3a" strokeWidth={3} />
+          <rect x={-38} y={8} width={76} height={12} rx={4} fill="#c99568" />
+          <path d="M-28 -12H10" stroke="#fbe2c0" strokeWidth={4} strokeLinecap="round" />
         </g>
         {t > cleared && t < cleared + 1 && <Poof t={t} a={cleared} x={CX} y={CY} r={60} n={8} c="#e8c8a0" />}
         {/* their work, all along the street */}

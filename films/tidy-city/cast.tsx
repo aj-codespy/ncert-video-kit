@@ -324,7 +324,7 @@ export const Plan: React.FC<{t: number; c?: number; s?: number; d?: number; h?: 
         ))}
       </g>
       {/* streets: wide pale bands at right angles */}
-      <g stroke="#ecd3a2" strokeLinecap="butt" fill="none">
+      <g stroke="#dcb27a" strokeLinecap="butt" fill="none">
         {VS.map((x, i) => (
           <path key={'v' + i} d={`M${x} 40V${mix(40, 740, cl(s * 1.5 - i * 0.2))}`} strokeWidth={46} />
         ))}
@@ -374,22 +374,23 @@ export const Plan: React.FC<{t: number; c?: number; s?: number; d?: number; h?: 
           </g>
         );
       })}
-      {lines > 0 && (
-        <g stroke={BRASS} strokeWidth={7} fill="none" strokeLinecap="round" opacity={0.95}>
-          {VS.map((x, i) => (
-            <path key={'v' + i} d={`M${x} 40V${mix(40, 740, cl(lines * 1.6 - i * 0.2))}`} />
-          ))}
-          {HS.map((y, i) => (
-            <path key={'h' + i} d={`M350 ${y}H${mix(350, 1180, cl(lines * 1.6 - i * 0.3))}`} />
-          ))}
-        </g>
-      )}
+      {lines > 0 &&
+        [NAVY, '#ffb300'].map((col, k) => (
+          <g key={k} stroke={col} strokeWidth={k ? 9 : 17} fill="none" strokeLinecap="round">
+            {VS.map((x, i) => (
+              <path key={'v' + i} d={`M${x} 40V${mix(40, 740, cl(lines * 1.6 - i * 0.2))}`} />
+            ))}
+            {HS.map((y, i) => (
+              <path key={'h' + i} d={`M350 ${y}H${mix(350, 1180, cl(lines * 1.6 - i * 0.3))}`} />
+            ))}
+          </g>
+        ))}
       {ang > 0 &&
         VS.flatMap((x, i) =>
           HS.map((y, j) => {
             const p = pr(ang, (i * 2 + j) * 0.1, (i * 2 + j) * 0.1 + 0.4, back);
             return (
-              <path key={i + '-' + j} transform={`translate(${x + 23} ${y + 23}) scale(${p})`} d="M0 34V0H34" stroke={VELVET} strokeWidth={7} fill="none" strokeLinejoin="round" />
+              <path key={i + '-' + j} transform={`translate(${x + 26} ${y + 26}) scale(${p})`} d="M0 54V0H54" stroke={VELVET} strokeWidth={11} fill="none" strokeLinejoin="round" />
             );
           }),
         )}
@@ -679,7 +680,7 @@ export const Statue: React.FC<{t: number; x: number; y: number; s: number; up?: 
       <path d="M-34 -200V-226H34V-200Z" fill="#dccbaa" />
       <ellipse cx={0} cy={-290} rx={62} ry={74} fill="url(#gStone)" />
       <path d="M-62 -296H62" stroke="#b9a17c" strokeWidth={10} />
-      <ellipse cx={0} cy={-314} rx={14} ry={9} fill="#e9dcc0" />
+      <ellipse cx={0} cy={-300} rx={12} ry={8} fill="#e2b048" />
       {/* half-shut eyes, beard */}
       <path d="M-40 -282q14 -8 26 0M14 -282q14 -8 26 0" stroke="#6e5a40" strokeWidth={4} fill="none" strokeLinecap="round" />
       <path d="M-38 -276q12 7 24 0M14 -276q12 7 24 0" stroke="#4a3a28" strokeWidth={6} fill="none" strokeLinecap="round" />
