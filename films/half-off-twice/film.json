@@ -1,7 +1,13 @@
 {
  "title": "Why Isn't Fifty Percent Off, Twice, Free?",
  "chapter": "8-hegp2-01",
- "topic": "Percentages and Repeated Discounts",
+ "topic": "Using Percentages",
+ "concepts": [
+  "A percentage is always of something: percent of what?",
+  "Each discount is taken from what is left, so discounts multiply",
+  "The order of the discounts does not matter",
+  "Up and down by the same percent does not bring you back"
+ ],
  "language": "en",
  "voice": "british-female",
  "speed": 1.05,

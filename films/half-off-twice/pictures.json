@@ -1,0 +1,138 @@
+{
+ "palette": "warm coral and ivory as the hero colours, polished brass, clear sky blue, lemon yellow, with small accents of lilac and navy",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced. Six people with fixed clothes. THE GIRL (the first six drawings): an Indian girl of thirteen, slim, glossy black shoulder-length hair with a side parting and a small brass clip, an open coral-pink blazer with the sleeves pushed up to the elbow, a plain white T-shirt, cream straight trousers, spotless white sneakers. THE CASHIER (two drawings): an Indian man of twenty-eight, slim, neat short black hair, a short trimmed beard, a crisp white shirt with the sleeves rolled to the elbow, a fitted navy waistcoat, navy trousers, tan leather shoes, no badge. THE MANAGER (three drawings): an Indian man of fifty, tall, thick silver hair combed back, clean-shaven, a slim charcoal-grey suit, a white shirt, a coral-pink tie, black polished shoes. THE GRANDMOTHER (one drawing): a graceful Indian woman of seventy, silver hair in a neat bun, a lilac silk saree with a slim brass-gold border, an ivory blouse, small pearl earrings, flat gold sandals. THE UNCLE (one drawing): a stylish Indian man of forty, wavy black hair, a sky-blue linen blazer, a white open-collar shirt, sand-coloured trousers, tan loafers. THE YOUNG WOMAN (one drawing): a stylish Indian woman of twenty-six, long wavy dark-brown hair, a lemon-yellow knee-length kurta, slim white trousers, tan flat shoes. Everyone is polished, well-groomed and good-looking, with warm natural skin, a big round head and clean elegant clothes that fit well. The same person is identical in face, size, hair and clothes in every drawing. All hands are empty: no props, bags, furniture or ladder drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "stride",
+     "draw": "the girl, seen from the side walking happily to the right with a long step, both arms stretched forward at waist height with closed fists as if pushing a big trolley"
+    },
+    {
+     "name": "hold",
+     "draw": "the girl standing, turned three-quarters to the right, both arms stretched forward at chest height, hands wide apart with palms facing each other and fingers curled, as if holding something round and wide between them"
+    },
+    {
+     "name": "proud",
+     "draw": "the girl standing, facing the viewer, chin up, one hand on her hip, the other arm raised to the side with an open upturned palm, completely sure of herself"
+    },
+    {
+     "name": "stunned",
+     "draw": "the girl, turned three-quarters to the right, leaning back on her heels, both arms stiff and spread low behind her, fingers wide open, as if she has just heard terrible news"
+    },
+    {
+     "name": "point",
+     "draw": "the girl standing, turned three-quarters to the right, leaning forward a little, one arm raised and pointing up to the right with one finger, the other hand open at her side, explaining"
+    },
+    {
+     "name": "lounge",
+     "draw": "the girl lying back comfortably as if in an invisible hammock, seen from the side with her head at the left and her feet at the right, back gently curved, both hands behind her head, ankles crossed, no hammock drawn"
+    },
+    {
+     "name": "scan",
+     "draw": "the cashier standing, turned three-quarters to the left, one arm stretched forward and down with curled fingers as if holding a small scanner, the other hand open and polite, leaning forward a little"
+    },
+    {
+     "name": "folded",
+     "draw": "the cashier standing, turned three-quarters to the left, arms folded, leaning back a little, head tilted, amused"
+    },
+    {
+     "name": "offer",
+     "draw": "the manager standing, turned three-quarters to the left, very polite, one arm stretched forward with an open upturned palm, the other hand on his tie"
+    },
+    {
+     "name": "sum",
+     "draw": "the manager, turned three-quarters to the left, bent forward over an invisible desk, one hand raised in front of him with fingers pinched as if holding a pen, the other hand on his forehead"
+    },
+    {
+     "name": "climb",
+     "draw": "the manager, seen exactly from the side facing right, climbing an invisible ladder on tiptoe: one knee raised high, both arms reaching up in front of him with closed fists, trying to make no noise, no ladder drawn"
+    },
+    {
+     "name": "granny",
+     "draw": "the grandmother standing, turned three-quarters to the left, one hand cupped beside her cheek to shout, the other arm waving high"
+    },
+    {
+     "name": "uncle",
+     "draw": "the uncle standing, turned three-quarters to the left, leaning far to one side with a stretched neck to see past the person in front of him, one hand on his hip"
+    },
+    {
+     "name": "cheer",
+     "draw": "the young woman, facing the viewer, a small jump with both arms thrown up high, delighted"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four belong to the same very expensive modern Indian department store: ivory marble, polished brass, coral accents, a glass roof. Every sign, label, screen and price tag is completely blank.",
+   "items": [
+    {
+     "name": "front",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the front of the grand department store seen straight on from the street on a sunny morning: ivory stone and brass, tall glass double doors closed in the centre, one very large completely BLANK ivory sign board above the doors, big shop windows with flowers on both sides, coral awnings, clipped trees in pots, blue sky, a wide clear pale pavement across the bottom quarter"
+    },
+    {
+     "name": "store",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the great hall inside the store seen straight on: a high curved glass roof full of sky, two floors of brass-railed balconies, marble columns, elegant display islands with vases, cushions and glass boxes at the far left and far right, tall indoor trees, a wide EMPTY shining marble aisle through the middle and across the bottom third"
+    },
+    {
+     "name": "counter",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the sales counter of the store seen straight on: one very long ivory marble counter with a brass edge running from the left edge to the right edge across the bottom third, its top completely EMPTY, no till, behind it a calm wide pale-coral wall with nothing on it, tall windows and flowers only at the far left and far right"
+    },
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the garden-living floor of the store under a sunny glass roof seen side-on: a big indoor garden with palms, orange trees and climbing flowers, two strong slim white posts standing far apart in the middle with nothing hung between them, pale wooden floor across the bottom quarter, elegant outdoor lamps and cushions at the sides"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four belong to the same very expensive modern Indian department store: ivory marble, polished brass, coral accents. Every sign, label, screen, clock and price tag is completely blank.",
+   "items": [
+    {
+     "name": "ribbons",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the ribbon and gift-wrapping room of the store seen straight on: one very long smooth white cutting table running from the left edge to the right edge across the bottom third, its top completely EMPTY, a wide plain ivory wall in the middle, tall shelves full of coloured ribbon rolls only at the far left and far right, a row of high sunny windows along the top"
+    },
+    {
+     "name": "atrium",
+     "inset": 0.03,
+     "draw": "a very tall sunny atrium inside the store seen straight on, like a cutaway: a wide plain smooth ivory wall with nothing on it fills the middle from top to bottom, slim brass columns beside it, many floors of balconies with plants at the far left and far right, sky through the glass roof at the very top, a strip of marble floor along the bottom edge"
+    },
+    {
+     "name": "cafe",
+     "inset": 0.03,
+     "draw": "the rooftop cafe of the store on a bright day seen straight on: one large round white marble table in the centre foreground, its top completely EMPTY and seen a little from above, a round tiled pizza oven at the far left, flowering climbers on white arches at the far right, a very big open blue sky with small clouds filling the upper half, white city rooftops far away"
+    },
+    {
+     "name": "lamps",
+     "inset": 0.03,
+     "draw": "the lighting department of the store in daylight seen straight on: many elegant round glass, paper and brass lamps hanging at different heights along the top and at the sides, all softly glowing, a very wide EMPTY pale sky-blue wall in the middle, big windows at the far left, pale marble floor across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}
