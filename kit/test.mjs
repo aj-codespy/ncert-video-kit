@@ -371,3 +371,79 @@ test('the list of next films: real chapters of Classes 7 to 12, one or more link
     assert.ok(c.class === f.class && f.class >= 7 && f.concepts.length && f.mistake, `${f.title} is incomplete`);
   }
 });
+
+// made-up heard words: no model, no recording of a voice, no money
+const listenTo = (text, heard, again = heard) => {
+  const code = `import json,sys;sys.path.insert(0,'kit/py');from heard import line,split
+a=json.load(sys.stdin);h=lambda t:[(i,n) for i,w in enumerate(t.split()) for n in split(w)]
+print(json.dumps([line(t,h(x),lambda:h(y))[2:] for t,x,y in a]))`;
+  const r = spawnSync('python3', ['-c', code], {cwd: ROOT, encoding: 'utf8', input: JSON.stringify([[text, heard, again]]), env: {...process.env, PYTHONDONTWRITEBYTECODE: '1'}});
+  assert.equal(r.status, 0, r.stderr);
+  const [[notes, missing]] = JSON.parse(r.stdout);
+  return {notes, missing};
+};
+
+test('narration: a sentence that was not spoken is found, a misheard word is only a note', () => {
+  const missing = (...a) => listenTo(...a).missing;
+  assert.deepEqual(missing('So who wins? The horse is quicker.', 'so who wins'), ['The horse is quicker.']);
+  assert.deepEqual(missing('She lets go. The horse relaxes.', 'she lets go her'), ['The horse relaxes.'], 'one stray word does not hide it');
+  assert.deepEqual(missing('It costs twenty rupees. The horse is quicker.', 'it costs ₹20'), ['The horse is quicker.'], 'nor does a number');
+  assert.deepEqual(missing('Is it fast? Yes. It is.', 'is it fast it is'), ['Yes.'], 'a sentence of one word');
+  assert.deepEqual(missing('He walked out of the big room.', 'he walked the big room'), ['out of'], 'two words in a row');
+  // the model skips words in a long recording: what it hears the second time is there
+  assert.deepEqual(missing('So who wins? The horse is quicker.', 'so who wins', 'so who wins the horse is quicker'), []);
+  // one word misheard: a note
+  assert.deepEqual(listenTo('Papa tosses, she waits.', 'papa doses she waits'), {notes: ['"tosses," was heard as "doses"'], missing: []});
+  assert.deepEqual(missing('Look at it. He sits.', 'look at it he blorb'), [], 'also in a sentence of two words');
+  // the same thing written in another way
+  for (const [say, heard] of [
+    ['Forty per cent of them left.', '40% of them left'],
+    ['It runs at sixty kilometres per hour today.', 'it runs at 60 km/h today'],
+    ['Three times minus two is minus six.', '3 x -2 is -6'],
+    ['In eighteen fifty seven it began.', 'in 1857 it began'],
+    ['Well-known H2O is here.', 'well known h 2 o is here'],
+  ])
+    assert.deepEqual(missing(say, heard), [], say);
+});
+
+test(
+  'time stops with an error, and nothing can be built or rendered, when the narrator left a sentence out',
+  scratch('zz-gap', async (dir) => {
+    run('new', '7-gecu1-10', 'zz-gap');
+    const [a, b] = ['Two carts roll down the hill together.', 'So who wins the race? The horse is quicker.'];
+    fs.writeFileSync(path.join(dir, 'script.txt'), `${a}\n${b}\n`);
+    fs.mkdirSync(path.join(dir, 'work/voice'), {recursive: true});
+    for (const i of ['00', '01']) spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'sine=300:r=24000:d=3', '-ac', '1', '-f', 's16le', path.join(dir, `work/voice/${i}.pcm`)]);
+    const hears = (first, second) => {
+      const at = (text, t) => text.split(' ').map((w, k) => [t + k * 0.2, w]);
+      write(path.join(dir, 'work/heard.json'), [...at(first, 0.6), ...at(second, 5)]);
+      return run('time', 'zz-gap', '--heard', 'work/heard.json');
+    };
+    fs.writeFileSync(path.join(dir, 'work/heard.json'), '[]');
+    run('time', 'zz-gap', '--heard', 'work/heard.json');
+    const start = read(path.join(dir, 'data/timing.json')).lines[1].a;
+    assert.ok(start > 2 && start < 5, `line 1 starts at ${start}`);
+    let t = hears(a, 'so who wins the race');
+    assert.equal(t.status, 1);
+    assert.match(t.stdout, /✗ line 1: not heard: "The horse is quicker\."/);
+    assert.match(t.stdout, /npm run film -- voice zz-gap --redo 1\n/);
+    assert.doesNotMatch(t.stdout, /line 0/);
+    // its files are written, and everything after it knows
+    const T = read(path.join(dir, 'data/timing.json'));
+    assert.deepEqual(T.missing, [[1, 'The horse is quicker.']]);
+    assert.equal(T.words.length, 16); // also the missing ones have a time
+    assert.match(run('status', 'zz-gap').stdout, /· words timed: NOT SPOKEN in line 1/);
+    assert.match((await checkScenes(open('zz-gap'))).problems.join(), /Line 1: the narrator does not say "The horse is quicker\."/);
+    const r = run('render', 'zz-gap');
+    assert.equal(r.status, 1);
+    assert.match(r.stderr, /does not say: "The horse is quicker\." \(line 1\)/);
+    // a person listened, and it is there after all
+    t = run('time', 'zz-gap', '--heard', 'work/heard.json', '--ok', '1');
+    assert.equal(t.status, 0, t.stdout + t.stderr);
+    assert.equal(read(path.join(dir, 'data/timing.json')).missing, undefined);
+    // recorded again, only one word misheard: a note, no error
+    t = hears(a, 'so who wins the race the house is quicker');
+    assert.equal(t.status, 0, t.stdout + t.stderr);
+    assert.doesNotMatch(t.stdout, /✗/);
+  }),
+);

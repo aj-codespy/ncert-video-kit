@@ -83,7 +83,7 @@ This is how we make them in numbers. Writing and building need no key, so any nu
 |---|---|---|---|
 | **1. Write** | One cloud session per film | `new`, read the chapter, `brief.md`, `script.txt`, `pictures.json`. `script` and `pictures --dry` must pass. `time <name> --draft` gives a first length | the brief, script, `film.json`, `pictures.json` |
 | **Stop** | A person | Reads the script and the picture list, and says yes | |
-| **2. Buy** | The one person with the key | `pictures`, look at the sheets, `cut`, `grid`; `voice`, listen, `time`; `music` | `public/art/`, `data/` |
+| **2. Buy** | The one person with the key | `pictures`, look at the sheets, `cut`, `grid`; `voice`, `time`, and again until `time` ends without a ✗; listen; `music` | `public/art/`, `data/` |
 | **3. Build** | The same cloud session | `git pull`, then `cast.tsx`, `scenes.tsx`, `sounds.json`. `check`, `look`, fix, again | the scenes and the list of sounds |
 | **4. Finish** | The person with the key | `git pull`, `mix`, `listen`, watch it with sound, `render` | `public/audio/mix.m4a` |
 
@@ -114,6 +114,7 @@ What to know about it:
 - [ ] Somebody who did not write it approved the script **before** anything was bought
 - [ ] Every claim has its own row in the facts table, with a source that was opened
 - [ ] No line, passage or picture from a textbook
+- [ ] Every sentence of the script is spoken: `time` ended without a ✗
 - [ ] The first five seconds stop you, and the last line means more than the first
 - [ ] Bright: `look` prints 150 or more (about 8 films in 10; the others are dark for a reason)
 - [ ] The same person and the same things look the same in every scene; no picture is "hardly used"
@@ -140,6 +141,7 @@ It gives title, class, subject, book, chapter, topic, concept, the common mistak
 | `Skipped ...: it could pass this film's budget` | Look at `data/spend.json`. Ask before you raise `"budget"` |
 | `cut` finds the wrong number of items | Two figures touch. See `work/check/parts.jpg`, then `pictures <film> --redo <sheet>` |
 | Clothes or faces change between poses | They were on two sheets, or `about` was vague. One sheet, exact clothes |
+| `✗ line 16: not heard: "..."` | The narrator skipped a sentence. Run the command it prints, then `time`, until nothing is missing. Only then go on: [VOICES.md](VOICES.md#when-the-narrator-leaves-something-out) |
 | A line is misread | `voice <film> --redo <line>`, then `time` and `mix` again. Still wrong? Change the word |
 | `Line 4 does not say "..."` | The script changed after the scenes were written. Fix the word in `wd(...)` |
 | `script.txt has changed since the time step` | `voice`, then `time`. Only the changed lines are paid for |

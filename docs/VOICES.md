@@ -38,6 +38,27 @@ So for a Hindi or Sanskrit chapter today:
 - To try a Hindi film: write **two lines**, run `voices`, and have a native speaker listen before you buy the rest. That costs about ten cents.
 - The most reliable narration is a person: save the recordings as `work/voice/00.wav`, `01.wav` ... and the kit uses them.
 
+## When the narrator leaves something out
+
+**The voice sometimes skips the last short sentence of a line, and its own transcript says that it spoke it.** So `voice` can finish without a complaint while "The horse is quicker." was never said. In one film the missing sentence was the answer to the whole question.
+
+`time` finds this, because it listens to the recording with a second model. When a whole sentence, or two or more words in a row, was not heard, it stops with an error:
+
+```
+✗ line 16: not heard: "The horse is quicker."
+    npm run film -- voice my-film --redo 16
+```
+
+1. Record that line again (about 2 cents) and run `time` again.
+2. **Repeat until nothing is missing, before anybody builds scenes, makes the music or mixes.** A new recording has a new length, so every time after it moves.
+3. Missing three times? Change the sentence, or join it to the one before it.
+
+The place stays marked in `data/timing.json` until then: `status` and `check` show it, and `render` refuses.
+
+The listening model can be wrong too, mostly with names and Hindi words. If **a person** has listened to the line and every word is there, `time my-film --ok 16` accepts it. An AI assistant that cannot hear must not use `--ok`.
+
+"Listen to these places" is the softer list: single words that sounded like another word. Many are only a different spelling ("Meera", "mira"). Listen to each one, and record the line again if a student would hear the wrong word.
+
 ## Timing
 
 `time` trims silences, evens out the pace and loudness, and finds when every word is spoken. In `film.json`: `"speed"` (1.05 is lively), `"pauses"` (seconds after each line: `{"default": 0.7, "3": 1.1}`; give the big question a longer one) and `"ending"` (seconds of picture after the last word).

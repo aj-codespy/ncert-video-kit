@@ -30,7 +30,8 @@
 - Write down the second where you first thought of something else. That scene needs work.
 
 **The sound**
-- `listen` first: it says which words cannot be made out over the music. It cannot hear a flat joke, a strange stress or a jump in accent. Use headphones, then a phone speaker.
+- `time` must have ended without a ✗: no sentence is missing from the narration ([VOICES.md](VOICES.md#when-the-narrator-leaves-something-out)). Then follow the script with your finger while you listen, once.
+- `listen` next: it says which words cannot be made out over the music. It cannot hear a flat joke, a strange stress or a jump in accent. Use headphones, then a phone speaker.
 - If `mix` repeated a part of the music, listen to the second it named.
 - Every sound belongs to something you see. If one annoys you the second time, it will annoy a class.
 

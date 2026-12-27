@@ -23,7 +23,7 @@ npm run film -- <step> ...
     cut      my-film              cut the sheets into clean pictures
     grid     my-film              pictures with a pixel grid, for placing faces and props
     voice    my-film [--redo 4]   record the narration
-    time     my-film [--draft]    find when every word is spoken  (--draft guesses, free, no voice needed)
+    time     my-film [--draft]    find when every word is spoken, stop if a sentence is missing  (--draft guesses, free, no voice needed)
     music    my-film              make the music
     mix      my-film              voice + music + sound effects
 
@@ -52,7 +52,7 @@ for (let i = 0; i < argv.length; i++) {
     continue;
   }
   const k = argv[i].slice(2);
-  flags[k] = ['redo', 'at', 'part', 'text'].includes(k) && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[++i] : true;
+  flags[k] = ['redo', 'at', 'part', 'text', 'ok', 'heard'].includes(k) && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[++i] : true;
 }
 const [step, name, ...rest] = args;
 const has = (f, p) => fs.existsSync(f.at(p));
@@ -79,7 +79,7 @@ function status(film) {
       'narration recorded',
       film.lines.every((_, i) => ['pcm', 'wav'].some((e) => has(film, `work/voice/${String(i).padStart(2, '0')}.${e}`))) || !!(T && !T.draft && same),
     ],
-    ['time', 'words timed', !!(T && !T.draft && same)],
+    ['time', T?.missing ? `words timed: NOT SPOKEN in line ${[...new Set(T.missing.map((m) => m[0]))].join(', ')}, record it again with voice --redo` : 'words timed', !!(T && !T.draft && same && !T.missing)],
     ['music', 'music made', has(film, 'work/music.bin') || (!!T?.audio && !has(film, 'work/voice'))],
     ['mix', 'sound mixed', !!T?.audio],
     ['render', 'film rendered', has(film, `out/${film.name}.mp4`)],
@@ -153,7 +153,7 @@ const steps = {
   },
   grid: () => py(open(name), 'grid.py'),
   voice: async () => (await import('./voice.mjs')).voice(open(name), {redo: flags.redo}),
-  time: () => py(open(name), 'timing.py', ...(flags.draft ? ['--draft'] : [])),
+  time: () => py(open(name), 'timing.py', ...(flags.draft ? ['--draft'] : []), ...['ok', 'heard'].flatMap((k) => (typeof flags[k] === 'string' ? ['--' + k, flags[k]] : []))),
   music: async () => (await import('./music.mjs')).music(open(name), {redo: flags.redo}),
   mix: () => py(open(name), 'mix.py'),
   listen: () => py(open(name), 'listen.py'),
