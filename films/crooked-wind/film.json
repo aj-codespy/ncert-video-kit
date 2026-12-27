@@ -1,19 +1,51 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Why Can't the Wind Walk in a Straight Line?",
  "chapter": "11-kegy2-09",
- "topic": "",
+ "topic": "Forces affecting velocity and direction of Wind",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-male",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 7.5,
+ "concepts": [
+  "pressure gradient",
+  "Coriolis effect",
+  "geostrophic wind and friction",
+  "pressure belts and trade winds"
+ ],
+ "mustSay": [
+  "pressure gradient",
+  "isobars",
+  "Coriolis effect",
+  "friction",
+  "geostrophic wind",
+  "belts",
+  "trade wind",
+  "equator"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.6,
+  "0": 0.9,
+  "2": 0.8,
+  "5": 0.9,
+  "6": 0.9,
+  "7": 0.8,
+  "9": 0.8,
+  "12": 0.9,
+  "14": 1.0,
+  "16": 1.0,
+  "17": 1.0,
+  "18": 0.9,
+  "20": 0.9
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny, dry travel comedy about a proud courier who never arrives where he promised, no vocals, 112 BPM, G major. Bansuri flute as the wind, plucked sarod, light dholak and hand percussion, pizzicato strings, upright bass, glockenspiel, whistling. 0-20s a stately little wedding march that trips over its own feet; 20-55s confident marching courier theme; 55-65s one comic stop, then an innocent shrug; 65-105s a merry-go-round waltz feel, curious and bright, turning; 105-145s high, smooth, gliding flute over long strings, getting further and further away; 145-165s quiet and thoughtful, a clock ticking; 165-195s the idea arrives, rising and determined; 195-225s wedding band joyful, two themes meeting, a swell of soft rain; 225-245s warm and sly, ending on one small flute phrase that bends upward and lands.",
+  "dips": [
+   {"from": "6:annoyingly", "to": "6:end", "level": 0.4},
+   {"from": "14:will", "to": "14:end", "level": 0.35},
+   {"from": "16:mistake", "to": "16:end", "level": 0.4},
+   {"from": "21:wind", "to": "21:end", "level": 0.45}
+  ]
  }
 }

@@ -1,5 +1,111 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "raspberry pink as the one hero colour, with turquoise, warm sandstone cream, clear sky blue, soft gold and navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "about": "Three people with fixed clothes. KAVYA (five drawings): a tall Indian girl of seventeen, long glossy black hair in one high neat ponytail with a white ribbon, a cobalt-blue silk knee-length kurta with a fine silver border at neck and cuffs, slim white trousers, flat tan leather sandals, small silver earrings, a thin silver bracelet on her left wrist. THE GROOM, her brother (two drawings): a tall handsome Indian man of about twenty-seven, thick neatly combed black hair, BAREHEADED with no hat and no turban, a short trimmed beard, an ivory silk knee-length sherwani with a fine gold collar and gold buttons, slim ivory trousers, polished tan leather shoes. THE BRIDE (one drawing): a graceful Indian woman of about twenty-six, black hair in a low bun, a coral-red silk lehenga with a broad gold border, a matching coral blouse with elbow-length sleeves, a sheer gold dupatta over one shoulder, a small gold necklace, gold flat sandals. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, no flowers, no phone, no map, no furniture drawn. Clear gaps between arms and body. Nobody wears anything green. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "kavsend",
+     "draw": "Kavya seen from the side facing right, leaning forward on her front foot, both arms stretched out and slightly up in front of her with open hands, as if she has just let go of something light, the back heel lifted"
+    },
+    {
+     "name": "kavshock",
+     "draw": "Kavya facing the viewer, shoulders up to her ears, both hands spread wide open at the height of her cheeks, knees bent, one foot off the floor, astonished"
+    },
+    {
+     "name": "kavpoint",
+     "draw": "Kavya turned three-quarters to the right, standing tall, her right arm stretched up high and pointing at something above her, the other hand on her hip, chin up, sure of herself"
+    },
+    {
+     "name": "kavrun",
+     "draw": "Kavya seen from the side running to the right with a very long step, one arm held up in front of her with a flat open palm as if balancing a hat box, the other arm swinging back, ponytail flying"
+    },
+    {
+     "name": "kavhips",
+     "draw": "Kavya turned three-quarters to the left, standing with her weight on one leg, arms folded across her chest, head tilted to one side, chin tucked in, patient and not believing a word"
+    },
+    {
+     "name": "groomreach",
+     "draw": "the groom seen from the side facing left, on tiptoe, leaning far forward, both arms stretched out in front of him with open hands to catch something that is flying towards him"
+    },
+    {
+     "name": "groomproud",
+     "draw": "the groom facing the viewer, standing very straight and proud, chest out, feet apart, one hand on his hip, the other hand holding the edge of his collar, bareheaded, head level"
+    },
+    {
+     "name": "bride",
+     "draw": "the bride turned three-quarters to the left, laughing, both arms raised with open hands to catch something falling from the sky, skirt swinging"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a grand sunny rooftop terrace of an elegant heritage palace hotel in a desert city in Rajasthan, seen straight on: carved pale sandstone arches at the far left and far right with raspberry-pink silk curtains tied back, big brass pots with bougainvillea, and between them a wide open view over hundreds of pretty flat-roofed sky-blue houses to a great sandstone hill far away, a huge clear blue sky, wide empty middle, a smooth pale stone floor across the bottom quarter, no furniture"
+    },
+    {
+     "name": "island",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "a luxurious wedding deck on a tiny tropical coral island seen straight on: a slim white open pavilion with flowing white curtains and coral flowers standing on the right third, tall coconut palms far left, a turquoise lagoon and white sandbank behind, an enormous bright sky with small white clouds filling the upper two thirds, wide empty middle, smooth pale wooden deck across the bottom quarter, no chairs"
+    },
+    {
+     "name": "savanna",
+     "inset": 0.03,
+     "draw": "a wide golden savanna in Kenya on a bright morning seen side-on: scattered flat-topped acacia trees, soft rolling hills and one far-away blue mountain, tall pale grass, an elegant white canvas safari lodge tent with a wooden deck very far away on the right, a huge clear blue sky, no animals, wide empty middle, flat short grass and pale earth across the bottom quarter"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a palace garden on a sunny afternoon seen straight on: a very wide flat perfectly mown bright lawn, a low cream palace with arches far behind, tall shady trees and pink flowering bushes at the far left and far right, strings of small pennants between the trees, blue sky, a large completely empty flat grass circle in the middle, a pale stone path across the bottom quarter, no furniture and no rides"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "highway",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "high in the open sky about two kilometres above a golden desert, seen side-on: long thin perfectly straight horizontal bands of soft white and pale peach cloud like the lanes of a wide road, one above the other, brilliant blue sky above, and far below a tiny landscape of smooth golden dunes in hazy sunshine along the bottom, wide empty middle, no birds, no aircraft"
+    },
+    {
+     "name": "cloudtower",
+     "inset": 0.03,
+     "draw": "an open turquoise tropical ocean seen from high above the water, bright sunshine: two gigantic billowing pure white towering clouds stand at the far left and far right and rise out of the top of the picture, a tall bright column of open blue sky between them, silver sparkles on a calm sea across the bottom quarter, wide empty middle, no land, no ships"
+    },
+    {
+     "name": "lakeside",
+     "inset": 0.03,
+     "draw": "a stylish modern hotel terrace beside a large calm blue lake in a mild flowery highland city in south-west China, seen straight on: steep blue-green hills across the water, cherry blossom and camellias in white pots at both sides, one slim traditional pavilion with a curved roof far away on the shore, clear soft morning light, big pale blue sky, wide empty middle, smooth light grey stone floor across the bottom quarter, no furniture, no lettering"
+    },
+    {
+     "name": "mountains",
+     "inset": 0.03,
+     "draw": "a sunny high meadow in the Himalaya seen side-on: a row of brilliant white snow peaks under a deep clear blue sky, a small elegant stone lodge with big windows far away on the left, short grass with tiny pink and yellow flowers, a few pale rocks at the sides, no animals, wide empty middle, flat meadow across the bottom quarter"
+    }
+   ]
+  }
+ ]
 }
