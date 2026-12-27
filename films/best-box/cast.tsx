@@ -468,7 +468,7 @@ export const Lantern: React.FC<{t: number; x: number; y: number; s?: number; tex
       <path key={q} d={`M${q} 76v${34 + (q ? 0 : 10)}`} stroke="#ffcf3a" strokeWidth={4} />
     ))}
     {text && (
-      <text y={12} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={32} fill="#7a1408">
+      <text y={12} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill="#7a1408">
         {text}
       </text>
     )}
