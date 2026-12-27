@@ -68,8 +68,12 @@ export async function pictures(film, {dry, redo} = {}) {
     return console.log(`${p.sheets.length} sheet(s). Nothing was sent or spent.`);
   }
   fs.mkdirSync(raw, {recursive: true});
-  await Promise.all(
-    p.sheets.map(async (s) => {
+  // on a slow connection ONE_AT_A_TIME=1 asks for one sheet after the other: a big answer that is cut off is lost
+  const buy = async (list, f) => {
+    if (!process.env.ONE_AT_A_TIME) return Promise.all(list.map(f));
+    for (const s of list) await f(s);
+  };
+  await buy(p.sheets, async (s) => {
       const out = path.join(raw, s.name + '.png');
       if (made(out) && redo !== s.name) return console.log(`✓ ${s.name}: already made (add --redo ${s.name} to make it again)`);
       const size = s.size || (s.kind === 'places' ? '4K' : '2K'),
@@ -89,7 +93,7 @@ export async function pictures(film, {dry, redo} = {}) {
           modalities: ['image', 'text'],
           image_config: {aspect_ratio: '16:9', image_size: size},
           messages: [{role: 'user', content: [{type: 'text', text: prompt(p, s)}, ...refs]}],
-        });
+        }, process.env.ONE_AT_A_TIME ? 1500000 : undefined);
         const d = await r.json();
         // some answers leave the price out or say 0: then it is worked out from the size of the answer
         const u = d.usage || {};
@@ -107,7 +111,6 @@ export async function pictures(film, {dry, redo} = {}) {
       } finally {
         money.pay(hold, 'pictures: ' + s.name, cost);
       }
-    }),
-  );
+  });
   console.log(`Spent on this film so far: $${money.total().toFixed(2)}`);
 }
