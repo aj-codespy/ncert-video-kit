@@ -572,8 +572,15 @@ export const Router: React.FC<{t: number; x: number; y: number; s?: number; mood
     <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round">
       <Glow x={0} y={-230} r={320} c="#ffe9a0" o={0.55 + 0.1 * sn(t, 1.1)} />
       <ellipse rx={120} ry={22} fill="#3b1830" opacity={0.25} />
-      <path d="M-90 0L-70 -200H70L90 0Z" fill="url(#gPaper)" stroke={INK} strokeWidth={6} />
-      <path d="M-62 -40H62M-66 -90H66M-69 -140H69" stroke="#e0b66a" strokeWidth={6} />
+      <rect x={-110} y={-36} width={220} height={36} rx={10} fill="url(#gPlum)" stroke={INK} strokeWidth={6} />
+      <path d="M-80 -36L-56 -210H56L80 -36Z" fill="url(#gTower)" stroke={INK} strokeWidth={6} />
+      <path d="M-40 -46L-28 -200" stroke="#fff" strokeWidth={10} opacity={0.5} strokeLinecap="round" />
+      {[-70, -120, -170].map((y, i) => (
+        <rect key={i} x={-74 + i * 6} y={y - 9} width={148 - i * 12} height={18} rx={6} fill="url(#gBrass)" stroke={INK} strokeWidth={4} />
+      ))}
+      {[0, 1, 2].map((i) => (
+        <circle key={i} cx={-30 + i * 30} cy={-95} r={9} fill={['#ff6b5a', '#ffd23a', '#3ed08a'][i]} stroke={INK} strokeWidth={3} opacity={0.5 + 0.5 * Math.abs(sn(t, 0.6, i * 0.3))} />
+      ))}
       <g transform={`translate(0 ${-300 + hum})`}>
         <path d="M-110 70Q-120 -70 0 -90Q120 -70 110 70Z" fill="url(#gTower)" stroke={INK} strokeWidth={6} />
         <path d="M-120 -64Q0 -150 120 -64L100 -40Q0 -110 -100 -40Z" fill="url(#gPlum)" stroke={INK} strokeWidth={6} />

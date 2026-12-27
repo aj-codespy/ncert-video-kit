@@ -133,8 +133,8 @@ const S0: React.FC<T> = ({t}) => {
   if (t > purp - 0.1) {
     for (let i = 0; i < 70; i++) {
       const u = ((t - purp) * 0.35 + rnd(i)) % 1;
-      const x = mix(1300, 2100, u) + (rnd(i * 3) - 0.5) * 300,
-        y = mix(360, -120, u) + (rnd(i * 5) - 0.5) * 200;
+      const x = mix(1560, 2200, u) + (rnd(i * 3) - 0.5) * 260,
+        y = mix(160, -160, u) + (rnd(i * 5) - 0.5) * 200;
       stream.push(<Tile key={i} x={x} y={y} s={30 + rnd(i * 2) * 22} c={i % 12} r={(i * 5) % 16} cols={12} rows={16} a={t * 90 * (rnd(i) - 0.5)} edge={0.7} />);
     }
   }
@@ -156,7 +156,8 @@ const S0: React.FC<T> = ({t}) => {
               <path d={`M${hx - 30} ${hy - 190}l20 16l-14 20l24 14l-14 22l22 16l-12 24l20 20`} stroke="#fff" strokeWidth={10} fill="none" strokeLinejoin="round" opacity={1 - pr(t, torn + 0.1, torn + 0.35)} />
             )}
             {tiles}
-            <Confetti t={t} a={threw + 0.1} x={1240} y={300} n={60} v={1300} g={300} life={2.4} seed={3} />
+            <Confetti t={t} a={threw + 0.1} x={1560} y={150} n={40} v={1100} g={300} life={2.4} seed={3} />
+            <Confetti t={t} a={threw + 0.1} x={920} y={150} n={40} v={1100} g={300} life={2.4} seed={7} />
             {stream}
           </Layer>
           <Pop t={t} a={thou} b={threw - 0.1} x={640} y={930} s={96} c={GOLD}>
@@ -356,14 +357,14 @@ const S2: React.FC<T> = ({t}) => {
         {/* the photo travels whole along an old line before the booking */}
         {t < booked && (
           <g>
-            <path d="M120 760Q960 420 1820 760" stroke={INK} strokeWidth={7} fill="none" opacity={0.6} />
-            <path d="M120 760Q960 420 1820 760" stroke="#c9a46a" strokeWidth={4} fill="none" />
+            <path d="M120 760Q960 420 1820 760" stroke={INK} strokeWidth={14} fill="none" opacity={0.8} />
+            <path d="M120 760Q960 420 1820 760" stroke="#e0a030" strokeWidth={8} fill="none" />
             {(() => {
               const u = pr(t, old, whole + 0.6, lin),
                 x = mix(120, 1820, u),
                 y = 760 - 4 * u * (1 - u) * 340 * 1;
               return (
-                <g transform={`translate(${x} ${y - 70}) rotate(${(u - 0.5) * -40})`}>
+                <g transform={`translate(${x} ${y - 100}) rotate(${(u - 0.5) * -40}) scale(1.5)`}>
                   <rect x={-58} y={-74} width={116} height={148} fill="#fff" stroke={INK} strokeWidth={4} />
                   <Photo x={-50} y={-66} w={100} />
                   <path d="M0 74V70" stroke={INK} strokeWidth={4} />
@@ -503,7 +504,7 @@ const S3: React.FC<T> = ({t}) => {
           return <circle key={i} cx={cx - 70 * cs - q * 60} cy={cy - 30 * cs - q * 30} r={(8 + q * 16) * cs * 1.4} fill="#fff" opacity={0.7 * (1 - q)} />;
         })}
       {t > not1 + 0.2 && t < now + 0.3 && (
-        <Bubble x={cx + 40} y={cy - 210 * cs} w={180} h={100} tail={[-40, 50]} s={popIn(t, not1 + 0.2) * cs * 1.5}>
+        <Bubble x={cx + 150 * cs} y={cy - 230 * cs} w={180} h={100} tail={[-70, 50]} s={popIn(t, not1 + 0.2) * cs * 1.5}>
           {[0, 1, 2].map((i) => (
             <circle key={i} cx={-40 + i * 40} cy={0} r={11} fill={INK} opacity={0.3 + 0.7 * ((Math.floor(t * 3) % 3) >= i ? 1 : 0)} />
           ))}
@@ -583,13 +584,13 @@ const S4: React.FC<T> = ({t}) => {
     turns = wd(4, 'turns'),
     starts = wd(4, 'starts');
   const open = 1 - pr(t, share - 0.2, share + 0.5, eio);
-  const uL = kf(t, [[enorm - 0.6, -0.05], [down - 0.1, 0.62], [down + 0.3, 0.64], [turns + 0.9, 0.64], [LE(4) + 1.5, 0.3]], eio);
+  const uL = kf(t, [[enorm - 1.2, 0.0], [enorm + 0.6, 0.22], [down - 0.1, 0.62], [down + 0.3, 0.64], [turns + 0.9, 0.64], [LE(4) + 1.5, 0.3]], eio);
   const [lx, ly, la, ls] = onRoad(NEAR, uL);
   const flipP = pr(t, turns - 0.1, turns + 1.0, eio),
     sx = Math.cos(flipP * Math.PI);
   const v =
     t < blocks
-      ? fly(t, [[L(4) - 0.4, 980, 560, 1.1], [enorm, 900, 640, 1.2], [blocks, lx + 100, ly - 160, 1.3]])
+      ? fly(t, [[L(4) - 0.4, 980, 560, 1.1], [enorm - 0.6, 700, 600, 1.12], [enorm + 0.4, 600, 600, 1.15], [blocks, lx + 100, ly - 160, 1.2]])
       : t < bridge
         ? fly(t, [[blocks, lx + 100, ly - 160, 1.3], [bridge, lx + 200, ly - 160, 1.25]])
         : fly(t, [[bridge, 1320, 700, 1.02], [down + 0.6, 1340, 710, 1.08], [turns + 1, 1200, 680, 1.04], [LE(4) + 0.6, 1000, 640, 1.0]]);
@@ -616,12 +617,17 @@ const S4: React.FC<T> = ({t}) => {
           <g>
             <defs>
               <linearGradient id="gHole" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0" stopColor="#4f7f3c" />
-                <stop offset="1" stopColor="#a9d77c" />
+                <stop offset="0" stopColor="#24401f" />
+                <stop offset=".5" stopColor="#4f7f3c" />
+                <stop offset="1" stopColor="#8cc46a" />
               </linearGradient>
             </defs>
             <path d={`M1590 ${770 - 10 * gapP}L1625 800L1606 830L1650 848L1630 885L1668 ${905 + 30 * gapP}L1735 ${925 + 30 * gapP}L1712 880L1748 858L1722 822L1752 790L1700 ${775 - 10 * gapP}Z`} fill="url(#gHole)" stroke={INK} strokeWidth={5} transform={`translate(1670 850) scale(${0.3 + 0.7 * gapP}) translate(-1670 -850)`} />
             <path d="M1590 770L1625 800L1606 830L1650 848L1630 885L1668 905" stroke="#9aa2a8" strokeWidth={14} fill="none" strokeLinejoin="round" opacity={gapP} />
+            <path d="M1590 770L1625 800L1606 830L1650 848L1630 885L1668 905" stroke={INK} strokeWidth={3} fill="none" strokeLinejoin="round" opacity={gapP} transform="translate(-8 0)" />
+            <g stroke={INK} strokeWidth={3} fill="none" opacity={gapP}>
+              <path d="M1600 800l-50 -14l-30 10M1640 870l-60 20l-40 -6M1740 830l50 -20l30 6M1720 900l60 14" />
+            </g>
             <g transform={`translate(1670 ${840 + gapP * 300}) rotate(${gapP * 50})`} opacity={1 - pr(t, down + 0.3, down + 0.8)}>
               <path d="M-70 -24L60 -36L80 12L-60 30Z" fill="#9aa2a8" stroke={INK} strokeWidth={4} />
             </g>
@@ -644,7 +650,7 @@ const S4: React.FC<T> = ({t}) => {
             </g>
           );
         })}
-        {t > enorm - 0.7 && (
+        {t > enorm - 1.2 && (
           <g transform={`rotate(${la * 0.8} ${lx} ${ly})`}>
             <g transform={`translate(${lx} ${ly}) scale(${sx} 1) translate(${-lx} ${-ly})`}>
               <Lorry t={t} x={lx} y={ly} s={ls * 0.78} go={t > down - 0.1 && t < turns ? 0 : 1} mood={t > down ? 'sad' : 'proud'} sq={t > down && t < down + 0.4 ? Math.sin((t - down) * 20) : 0} />
@@ -971,9 +977,9 @@ const S7: React.FC<T> = ({t}) => {
         ? fly(t, [[junc, 1040, 640, 1.1], [reads, 1070, 660, 1.16], [best, 1020, 700, 1.04], [never - 0.1, 1020, 700, 1.06]])
         : fly(t, [[never - 0.1, 1060, 520, 1.6], [LE(7) + 0.6, 1050, 500, 1.7]]);
   // the lost piece that asks for the way
-  const lostU = pr(t, L(7) - 0.3, way, eo);
-  const [lx, ly] = ROAD_IN.at(lostU * 0.62);
-  const rOn = popIn(t, router - 0.2, 0.5);
+  const lostU = pr(t, L(7) - 0.3, way, eo) * 0.62 + pr(t, junc, reads - 0.6, eio) * 0.38;
+  const [lx, ly] = ROAD_IN.at(lostU);
+  const rOn = popIn(t, junc + 0.2, 0.5);
   // pieces arriving one after another; each is sent left, right or straight; the left road jams at "best"
   const items = [];
   for (let k = 0; k < 14; k++) {
@@ -1020,10 +1026,10 @@ const S7: React.FC<T> = ({t}) => {
               </g>
             );
           })}
-        {t < junc + 0.6 && (
+        {t < reads - 0.5 && (
           <g>
-            <Tile t={t} x={lx} y={ly} s={120} c={2} r={2} a={sn(t, 0.8) * 12 + (t > not - 0.2 && t < not + 0.6 ? Math.sin((t - not) * 30) * 10 : 0)} eyes={sn(t, 1.1)} />
-            {t > way - 0.2 && (
+            <Tile t={t} x={lx} y={ly} s={120} c={3} r={4} a={sn(t, 0.8) * 12 + (t > not - 0.2 && t < not + 0.6 ? Math.sin((t - not) * 30) * 10 : 0)} eyes={sn(t, 1.1)} />
+            {t > way - 0.2 && t < junc && (
               <W x={lx + 110} y={ly - 110} s={110 * popIn(t, way - 0.2)} c={CORAL} edge="#fff">
                 ?
               </W>
@@ -1109,6 +1115,17 @@ const S8: React.FC<T> = ({t}) => {
         <Trail d={R1.d} total={R1.total} p={pr(t, need, delhi + 0.4)} c={SKY} w={5 / v.z} />
         <Trail d={R2.d} total={R2.total} p={pr(t, delhi + 0.2, chen + 1.2)} c={SAFF} w={5 / v.z} />
         <Trail d={R3.d} total={R3.total} p={pr(t, ear - 0.3, LE(8) + 1)} c={CORAL} w={5 / v.z} />
+        {t < need + 0.6 &&
+          [...Array(9)].map((_, i) => {
+            const u = cl((t - L(8) + 0.4) * 0.16 - i * 0.025),
+              [x, y] = [mix(CITY.Mumbai[0], CITY.Shimla[0], u), mix(CITY.Mumbai[1], CITY.Shimla[1], u)];
+            const sc = pr(t, need, need + 0.6, ei);
+            return (
+              <g key={'cv' + i} transform={`translate(${x + sc * (rnd(i) - 0.5) * 120} ${y + sc * (rnd(i * 3) - 0.5) * 120}) scale(${(1 - sc) / k})`}>
+                <Tile x={0} y={0} s={40} c={(i * 5) % C6} r={(i * 3) % R8} a={sn(t, 1, i * 0.3) * 6} edge={1} />
+              </g>
+            );
+          })}
         {flowA(R1, need, 10, 0.32, 0)}
         {flowA(R2, delhi + 0.1, 10, 0.24, 3)}
         <Pin p={CITY.Mumbai} k={k} name="Mumbai" c={SKY} side={-1} />
@@ -1127,7 +1144,7 @@ const S8: React.FC<T> = ({t}) => {
           </g>
         )}
       </SkyMap>
-      <Card t={t} a={nob} b={need} x={960} y={160} s={58} c="#ffffff">
+      <Card t={t} a={nob} b={need} x={1240} y={980} s={58} c="#ffffff">
         nobody believes this
       </Card>
       <Card t={t} a={ear} b={pk - 0.1} x={1400} y={980} s={48} c="#ffffff">
@@ -1136,7 +1153,7 @@ const S8: React.FC<T> = ({t}) => {
       <Pop t={t} a={pk} x={960} y={150} s={110} c={GOLD}>
         packet switching
       </Pop>
-      <W x={80} y={1040} s={30} c={NAVY} anchor="start" edge="#fff" w={700}>
+      <W x={80} y={1040} s={36} c={NAVY} anchor="start" edge="#fff" w={700}>
         routes are examples
       </W>
     </g>
@@ -1187,8 +1204,8 @@ const Arm: React.FC<{bx: number; by: number; x: number; y: number; grip?: number
     d = Math.min(L1 + L2 - 1, Math.hypot(dx, dy)),
     a = Math.atan2(dy, dx),
     b = Math.acos((L1 * L1 + d * d - L2 * L2) / (2 * L1 * d)),
-    ex = bx + Math.cos(a - b) * L1,
-    ey = by + Math.sin(a - b) * L1;
+    ex = bx + Math.cos(a + b) * L1,
+    ey = by + Math.sin(a + b) * L1;
   return (
     <g strokeLinecap="round" strokeLinejoin="round">
       <ellipse cx={bx} cy={by + 30} rx={90} ry={18} fill="#3b1830" opacity={0.2} />
@@ -1238,13 +1255,13 @@ const S9: React.FC<T> = ({t}) => {
     handY = t < fillStart ? BELT_Y - 60 : mix(BELT_Y - 40, target[1] + 40, sm(cl(phase * 1.6)));
   // the jumbled stream on the belt, moving right towards the wall
   const belt = [];
-  for (let k = 0; k < 10; k++) {
-    const x = ((t - L(9)) * 130 + k * 95) % 1000 + 40;
+  for (let k = 0; k < 7; k++) {
+    const x = ((t - L(9)) * 130 + k * 150) % 1050 + 20;
     const n = [900, 1, 1213, 44, 2055, 377, 1630, 8, 1049, 612, 1777, 230][k];
     belt.push(
       <g key={k}>
-        <Tile x={x} y={BELT_Y - 34} s={64} c={(k * 5) % C6} r={(k * 3 + 1) % R8} a={(rnd(k) - 0.5) * 12} />
-        <g transform={`translate(${x + 30} ${BELT_Y - 70})`}>
+        <Tile x={x} y={BELT_Y - 48} s={90} c={(k * 5) % C6} r={(k * 3 + 1) % R8} a={(rnd(k) - 0.5) * 12} />
+        <g transform={`translate(${x + 20} ${BELT_Y - 100}) scale(1.2)`}>
           <path d="M0 0L10 -12H84V12H10Z" fill="url(#gKraft)" stroke={INK} strokeWidth={3} />
           <W x={48} y={8} s={20} c={INK}>
             {String(n)}
@@ -1253,7 +1270,8 @@ const S9: React.FC<T> = ({t}) => {
       </g>,
     );
   }
-  const flipT = back2 - 0.3;
+  const flipT = jig - 0.1,
+    ans = wd(9, 'answers');
   return (
     <g>
       <Paint />
@@ -1295,9 +1313,9 @@ const S9: React.FC<T> = ({t}) => {
                   {(() => {
                     const i = 27,
                       [x, y] = holeXY(i),
-                      f = pr(t, flipT, flipT + 0.7, eio),
-                      bk = Math.sin(f * Math.PI);
-                    return <Tile x={mix(x, x - 340, bk)} y={mix(y, y - 80, bk)} s={mix(HOLE - 4, 200, bk)} c={i % C6} r={Math.floor(i / C6)} back={f < 1 ? cl(f * 2) * (f < 0.5 ? 1 : 2 - f * 2) : 0} num={NUM(i)} />;
+                      out = pr(t, flipT, flipT + 0.5, back),
+                      f = pr(t, ans - 0.1, ans + 0.5, eio);
+                    return <Tile x={mix(x, x - 420, out)} y={mix(y, y + 40, out)} s={mix(HOLE - 4, 230, out)} c={i % C6} r={Math.floor(i / C6)} back={f} num={NUM(i)} a={out * -6} />;
                   })()}
                 </g>
               )}
@@ -1470,7 +1488,6 @@ const S11: React.FC<T> = ({t}) => {
   const cpP = pr(t, sends, one + 0.1, eio);
   const cx = mix(bx, ax, cpP),
     cy = mix(by, ay, cpP) - Math.sin(cpP * Math.PI) * 300;
-  const lorryX = mix(2600, 1950, pr(t, notW, notW + 0.6, eo)) + pr(t, baby + 0.5, baby + 1.4, ei) * 800;
   return (
     <g>
       <Paint />
@@ -1522,11 +1539,19 @@ const S11: React.FC<T> = ({t}) => {
               </Phone>
             )}
           </Layer>
-          {t > notW - 0.2 && (
-            <g>
-              <Lorry t={t} x={lorryX} y={1000} s={0.9} go={1} flip mood="proud" />
-              <Cross t={t} a={notW + 0.6} b={baby + 1.4} x={lorryX - 300} y={720} s={90} />
-            </g>
+          {t > notW - 0.2 && t < baby + 1.2 && (
+            <Layer v={vr}>
+              {(() => {
+                const up = pr(t, notW - 0.2, notW + 0.4, back) * (1 - pr(t, baby + 0.3, baby + 1.0, ei));
+                return (
+                  <g transform={`translate(${vpx + 30} ${vpy - 80 - up * 120}) scale(${0.15 + up * 0.5}) rotate(${sn(t, 0.3) * 4})`}>
+                    <rect x={-150} y={-190} width={300} height={380} fill="#fff" stroke={INK} strokeWidth={6} />
+                    <Photo x={-130} y={-170} w={260} />
+                  </g>
+                );
+              })()}
+              <Cross t={t} a={wd(11, 'whole')} b={baby + 1.0} x={vpx + 30} y={vpy - 200} s={70} />
+            </Layer>
           )}
         </Suite>
       </g>
@@ -1586,6 +1611,20 @@ const S12: React.FC<T> = ({t}) => {
             ))}
           </g>
         ))}
+        {/* a line from the big machines to the terminal, with packets on it */}
+        {t > arp - 0.4 && (
+          <g>
+            <path d="M990 360Q1250 260 1480 600" stroke={INK} strokeWidth={12} fill="none" />
+            <path d="M990 360Q1250 260 1480 600" stroke="#ffd23a" strokeWidth={6} fill="none" strokeDasharray={`${1000 * pr(t, arp - 0.4, arp + 0.4)} 2000`} />
+            {[0, 1, 2, 3].map((i) => {
+              const u = ((t - arp) * 0.5 + i / 4) % 1;
+              if (t < arp + 0.4) return null;
+              const x = (1 - u) * (1 - u) * 990 + 2 * u * (1 - u) * 1250 + u * u * 1480,
+                y = (1 - u) * (1 - u) * 360 + 2 * u * (1 - u) * 260 + u * u * 600;
+              return <Tile key={i} x={x} y={y} s={44} c={(i * 2) % C6} r={(i * 3 + 1) % R8} a={sn(t, 1, i * 0.3) * 10} />;
+            })}
+          </g>
+        )}
         {[...Array(16)].map((_, i) => (
           <circle key={i} cx={800 + (i % 8) * 24} cy={490 + Math.floor(i / 8) * 26} r={6} fill={['#ff5a4a', '#ffd23a', '#3ed08a', '#4aa8de'][i % 4]} opacity={t > crashed ? 0.2 : Math.floor(t * 3 + rnd(i) * 3) % 2 ? 1 : 0.3} />
         ))}
