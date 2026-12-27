@@ -1,10 +1,12 @@
-import React from 'react';
-import {AbsoluteFill, Audio, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import React, {useLayoutEffect, useRef} from 'react';
+import {AbsoluteFill, Audio, continueRender, delayRender, getInputProps, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import timing from '@film/data/timing.json';
 import conf from '@film/film.json';
 import {SCENES} from '@film/scenes';
 import {cl, L} from '@kit';
+import {measure} from './kit/fit';
 
+const FIT = !!getInputProps().fit; // npm run film -- fit
 const BRIGHT = (conf as {look?: string}).look === 'bright';
 
 /** A scene starts just before its line is spoken, on an exact frame. */
@@ -17,6 +19,21 @@ const grow = (p: number) => {
 
 export const Film: React.FC = () => {
   const t = useCurrentFrame() / useVideoConfig().fps;
+  const svg = useRef<SVGSVGElement>(null);
+  useLayoutEffect(() => {
+    if (!FIT) return;
+    const h = delayRender('fit');
+    const wait = requestAnimationFrame(() =>
+      document.fonts.ready.then(() => measure(svg.current!)).then((m) => {
+        console.log('FIT ' + JSON.stringify({t, ...m}));
+        continueRender(h);
+      }),
+    );
+    return () => {
+      cancelAnimationFrame(wait);
+      continueRender(h);
+    };
+  }, [t]);
   let i = 0;
   START.forEach((s: number, k: number) => {
     if (t >= s) i = k;
@@ -32,7 +49,7 @@ export const Film: React.FC = () => {
 
   return (
     <AbsoluteFill style={{background: BRIGHT ? '#eaf6fb' : '#07202b'}}>
-      <svg viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+      <svg ref={svg} viewBox="0 0 1920 1080" width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
         {changing && Prev && (
           <g>
             <Prev t={t} />

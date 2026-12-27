@@ -81,8 +81,9 @@ def listen(vo16, lang):
 
     def hear(a=0, b=None):
         part = vo16[int(a * 16000):int(b * 16000) if b else None]
-        found = m.transcribe(part, language=lang, beam_size=1, word_timestamps=True, suppress_tokens=[-1, *digits], condition_on_previous_text=False)[0]
-        return [(w.start + a, n) for s in found for w in s.words for n in split(w.word)]
+        ways = [[-1, *digits], [-1]] if b else [[-1, *digits]]                    # one line by itself: both ways, because without digits it sometimes gives up at a number
+        found = [m.transcribe(part, language=lang, beam_size=1, word_timestamps=True, suppress_tokens=x, condition_on_previous_text=False)[0] for x in ways]
+        return max(([(w.start + a, n) for s in f for w in s.words for n in split(w.word)] for f in found), key=len)
     return hear
 
 

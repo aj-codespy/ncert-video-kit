@@ -49,9 +49,9 @@ const pub = (film) => {
   return film.at('public');
 };
 
-const PATIENCE = {timeoutInMilliseconds: 120000}; // a slow or busy computer needs more than the usual 30 seconds to load the film
+export const PATIENCE = {timeoutInMilliseconds: 120000}; // a slow or busy computer needs more than the usual 30 seconds to load the film
 
-async function local(film) {
+export async function local(film) {
   const {bundle} = await import('@remotion/bundler');
   const r = await import('@remotion/renderer');
   // CHROME=/path/to/chrome uses a browser you already have instead of downloading one

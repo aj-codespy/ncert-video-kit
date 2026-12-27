@@ -31,6 +31,7 @@ npm run film -- <step> ...
     check    my-film              run every scene without rendering
     preview  my-film              open it in the browser
     look     my-film [--at 3,9.5] contact sheets of real frames  [--cloud] [--full]
+    fit      my-film              finds words and heads that are cut off, covered, too small, or wider than their card
     render   my-film [--part 0-10] the finished mp4  [--cloud]
     patch    my-film 24-32        re-render only those seconds (cloud)
     fetch    my-film <render>     download a cloud render again if the connection dropped
@@ -177,6 +178,7 @@ const steps = {
       inCloud: flags.cloud,
       full: flags.full,
     }),
+  fit: async () => (await import('./fit.mjs')).fit(open(name)),
   render: async () => {
     const [from, to] = typeof flags.part === 'string' ? flags.part.split('-').map(Number) : [];
     await (await import('./render.mjs')).render(open(name), {inCloud: flags.cloud, from, to});
