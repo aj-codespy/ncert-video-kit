@@ -1,0 +1,1270 @@
+[
+ {
+  "class": 7,
+  "subject": "Mathematics",
+  "chapter": "7-gegp2-02",
+  "chapterTitle": "Operations with Integers",
+  "title": "Why Do Two Minuses Make a Plus?",
+  "concepts": [
+   "multiplying integers",
+   "rules of signs",
+   "multiplying versus adding"
+  ],
+  "story": "A film star is afraid of a small dog, so he walks backwards and the film is played in reverse, and he looks brave.",
+  "mistake": "Two minuses always make a plus, even in adding.",
+  "status": "in progress",
+  "film": "rewind-hero"
+ },
+ {
+  "class": 7,
+  "subject": "Science",
+  "chapter": "7-gecu1-06",
+  "chapterTitle": "Adolescence: A Stage of Growth and Change",
+  "title": "Why Did His Voice Jump in the Middle of the Speech?",
+  "concepts": [
+   "puberty",
+   "hormones",
+   "changes at different ages",
+   "looking after yourself"
+  ],
+  "story": "A boy's voice squeaks on stage, so he asks three grown-up relatives for the date his will settle, and each remembers a different age.",
+  "mistake": "Everyone changes at the same age, and being early or late means something is wrong.",
+  "status": "idea"
+ },
+ {
+  "class": 7,
+  "subject": "Social Science",
+  "chapter": "7-gees1-09",
+  "chapterTitle": "From the Rulers to the Ruled: Types of Governments",
+  "title": "Who Should Choose Dinner for Ninety Cousins?",
+  "concepts": [
+   "monarchy",
+   "oligarchy",
+   "democracy",
+   "who holds power"
+  ],
+  "story": "A wedding house tries one ruler, then a small rich committee, then a vote, and the menu changes each time.",
+  "mistake": "Democracy just means that everybody gets what they want.",
+  "status": "idea"
+ },
+ {
+  "class": 7,
+  "subject": "English",
+  "chapter": "7-gepr1-06",
+  "chapterTitle": "Say the Right Thing",
+  "title": "How Can 'Fine' Mean Three Different Things?",
+  "concepts": [
+   "tone",
+   "polite requests",
+   "choosing words for the listener"
+  ],
+  "story": "A new hotel robot takes every polite sentence word for word, until a girl teaches it to hear the tone.",
+  "mistake": "The words alone carry the whole meaning.",
+  "status": "idea"
+ },
+ {
+  "class": 7,
+  "subject": "Hindi",
+  "chapter": "7-ghml1-06",
+  "chapterTitle": "गिरिधर कविराय की कुंडलिया",
+  "title": "The Poem That Must End on Its First Word",
+  "concepts": [
+   "the kundaliya form",
+   "doha and rola",
+   "repetition with a purpose"
+  ],
+  "story": "A boy has to finish a wedding toast shaped like a circle, and the word he started with is 'crocodile'.",
+  "mistake": "Verse is only rhyme at the end of a line.",
+  "status": "idea"
+ },
+ {
+  "class": 7,
+  "subject": "Sanskrit",
+  "chapter": "7-gsde1-06",
+  "chapterTitle": "क्रीडाम वयं श्‍लोकान्त्याक्षरीम्",
+  "title": "How Did Dadi Win Every Round of Antakshari?",
+  "concepts": [
+   "the last sound of a verse",
+   "syllables",
+   "reciting in rhythm"
+  ],
+  "story": "On a long car ride Dadi wins with shlokas, because she plans the last sound and not the first.",
+  "mistake": "The last letter you write is always the last sound you hear.",
+  "status": "idea"
+ },
+ {
+  "class": 7,
+  "subject": "Arts",
+  "chapter": "7-gekr1-02",
+  "chapterTitle": "Say More without Speech: Mime",
+  "title": "How Do You Build a Wall Out of Nothing?",
+  "concepts": [
+   "mime",
+   "use the object, do not become it",
+   "size and weight",
+   "exaggeration"
+  ],
+  "story": "The set is stuck in traffic, so a boy mimes a whole palace escape while a narrator tries to keep quiet.",
+  "mistake": "In mime your body turns into the object.",
+  "status": "in progress",
+  "film": "nothing-wall"
+ },
+ {
+  "class": 7,
+  "subject": "Physical Education and Well Being",
+  "chapter": "7-geky1-03",
+  "chapterTitle": "Fundamental Skills of Sports: Badminton",
+  "title": "How Does the Slower Player Win Every Rally?",
+  "concepts": [
+   "grip",
+   "high and drop shots",
+   "returning to the middle"
+  ],
+  "story": "A fast girl loses to her calm aunt, who hardly runs, and finds out who has been moving whom.",
+  "mistake": "Badminton is won by hitting hardest.",
+  "status": "idea"
+ },
+ {
+  "class": 7,
+  "subject": "Vocational Education",
+  "chapter": "7-gekb1-03",
+  "chapterTitle": "Tie and Dye",
+  "title": "How Does a Knot Paint a Circle?",
+  "concepts": [
+   "resist dyeing",
+   "folds and patterns",
+   "order of colours"
+  ],
+  "story": "An hour before the show a girl's plain dupatta has to become a sky full of moons, and all she has is thread.",
+  "mistake": "The pattern is painted on after the cloth is dyed.",
+  "status": "idea"
+ },
+ {
+  "class": 8,
+  "subject": "Mathematics",
+  "chapter": "8-hegp2-01",
+  "chapterTitle": "Fractions in Disguise",
+  "title": "Why Isn't Fifty Percent Off, Twice, Free?",
+  "concepts": [
+   "percent of what",
+   "discounts one after another",
+   "percentage up and down"
+  ],
+  "story": "A girl fills a trolley because fifty percent off, twice, must be free, and the till disagrees.",
+  "mistake": "Percentages can always be added.",
+  "status": "in progress",
+  "film": "half-off-twice",
+  "alsoInProgress": [
+   {
+    "chapter": "8-hegp1-07",
+    "film": "fair-mix",
+    "title": "How One Plus Sign Ruined the Party"
+   }
+  ]
+ },
+ {
+  "class": 8,
+  "subject": "Science",
+  "chapter": "8-hecu1-08",
+  "chapterTitle": "Nature of Matter: Elements, Compounds, and Mixtures",
+  "title": "Why Does Water Put Out Fire, When Its Parts Feed It?",
+  "concepts": [
+   "elements",
+   "compounds",
+   "mixtures",
+   "new properties"
+  ],
+  "story": "Two hot-headed gases join a fire brigade, and nobody will hire them until they arrive as one.",
+  "mistake": "A compound behaves like the things it is made from.",
+  "status": "idea"
+ },
+ {
+  "class": 8,
+  "subject": "Social Science",
+  "chapter": "8-hees2-04",
+  "chapterTitle": "The Role of the Judiciary in Our Society",
+  "title": "What If the Referee Worked for One Team?",
+  "concepts": [
+   "an independent judiciary",
+   "levels of courts",
+   "the right to appeal"
+  ],
+  "story": "A cricket final is umpired by the captain's uncle, and the losing side invents an appeal, then a higher appeal.",
+  "mistake": "Judges take orders from the government.",
+  "status": "idea"
+ },
+ {
+  "class": 8,
+  "subject": "English",
+  "chapter": "8-hepr1-07",
+  "chapterTitle": "The Case of the Fifth Word",
+  "title": "How Does a Story Hide the Answer in Front of You?",
+  "concepts": [
+   "clues",
+   "false trails",
+   "inference"
+  ],
+  "story": "A writer keeps losing to her own reader, a ten-year-old who guesses every ending by page three.",
+  "mistake": "A good mystery keeps the important clue secret.",
+  "status": "idea"
+ },
+ {
+  "class": 8,
+  "subject": "Hindi",
+  "chapter": "8-hhml1-05",
+  "chapterTitle": "कबीर के दोहे",
+  "title": "How Do Two Lines Beat a Forty-Minute Speech?",
+  "concepts": [
+   "the doha form",
+   "metaphor",
+   "saying more with less"
+  ],
+  "story": "A chief guest will not stop talking, and a girl is given two lines to win the hall back.",
+  "mistake": "Short poems are simple poems.",
+  "status": "idea"
+ },
+ {
+  "class": 8,
+  "subject": "Sanskrit",
+  "chapter": "8-hsde1-13",
+  "chapterTitle": "वर्णोच्चारण-शिक्षा १",
+  "title": "Why Can't a Puppet Say Papa?",
+  "concepts": [
+   "places of articulation",
+   "the order of the varnamala",
+   "what touches what"
+  ],
+  "story": "A puppet king can greet Kaka, Chacha and Dada, but not Papa, because his ventriloquist's lips must not move.",
+  "mistake": "The order of the alphabet is only a list to learn.",
+  "status": "in progress",
+  "film": "puppet-papa"
+ },
+ {
+  "class": 8,
+  "subject": "Arts",
+  "chapter": "8-hekr1-15",
+  "chapterTitle": "Elements and Principles of Visual Art and Design",
+  "title": "Why Does Everyone Look at the Red Umbrella First?",
+  "concepts": [
+   "contrast",
+   "emphasis",
+   "balance"
+  ],
+  "story": "A painter's portrait of a duchess has a problem: nobody can stop looking at a tiny umbrella behind her.",
+  "mistake": "The biggest thing in a picture is what people see first.",
+  "status": "idea"
+ },
+ {
+  "class": 8,
+  "subject": "Physical Education and Well Being",
+  "chapter": "8-heky1-03",
+  "chapterTitle": "Fundamental Skills of Sports – Athletics",
+  "title": "Why Did the Four Fastest Runners Lose the Relay?",
+  "concepts": [
+   "sprinting",
+   "baton exchange",
+   "timing together"
+  ],
+  "story": "Four stars lose to four friends, because a baton cannot run by itself.",
+  "mistake": "The fastest runners always make the fastest team.",
+  "status": "idea"
+ },
+ {
+  "class": 8,
+  "subject": "Vocational Education",
+  "chapter": "8-hekb1-01",
+  "chapterTitle": "Hydroponics: Growing Plants without Soil",
+  "title": "Can a Lettuce Live without Soil?",
+  "concepts": [
+   "what roots need",
+   "nutrient solution",
+   "air and light"
+  ],
+  "story": "A lettuce moves into a flat on the twentieth floor and calls down for everything that soil used to bring.",
+  "mistake": "Plants eat soil.",
+  "status": "idea"
+ },
+ {
+  "class": 9,
+  "subject": "Mathematics",
+  "chapter": "9-iemh1-07",
+  "chapterTitle": "The Mathematics of Maybe: Introduction to Probability",
+  "title": "Five Heads in a Row. Is Tails Due?",
+  "concepts": [
+   "probability from 0 to 1",
+   "equally likely outcomes",
+   "theoretical and experimental probability",
+   "independent tosses"
+  ],
+  "story": "A coin has given her brother the last gulab jamun five days running, so on day six she comes with a silver fork and a victory speech.",
+  "mistake": "After many heads, tails is due.",
+  "status": "in progress",
+  "film": "maybe-machine"
+ },
+ {
+  "class": 9,
+  "subject": "Science",
+  "chapter": "9-iesc1-02",
+  "chapterTitle": "Cell: The Building Block of Life",
+  "title": "Who Put Water in the Salad?",
+  "concepts": [
+   "cell membrane",
+   "osmosis",
+   "hypotonic, isotonic, hypertonic",
+   "cell wall"
+  ],
+  "story": "Two slices of one cucumber go to a spa, and one comes out looking like his own grandfather.",
+  "mistake": "Salt pulls the water out.",
+  "status": "in progress",
+  "film": "salad-puddle",
+  "alsoInProgress": [
+   {
+    "chapter": "9-iesc1-10",
+    "film": "loud-whisper",
+    "title": "Nani Heard That"
+   }
+  ]
+ },
+ {
+  "class": 9,
+  "subject": "Social Science",
+  "chapter": "9-iest1-08",
+  "chapterTitle": "Building Blocks in Economics: The Problem of Choice",
+  "title": "What Does a Free Ticket Cost?",
+  "concepts": [
+   "scarcity",
+   "opportunity cost",
+   "what, how and for whom to produce"
+  ],
+  "story": "One free evening, three invitations, and a receipt that prints what you give up.",
+  "mistake": "Something with no price costs nothing.",
+  "status": "in progress",
+  "film": "free-ticket"
+ },
+ {
+  "class": 9,
+  "subject": "English",
+  "chapter": "9-iebe1-01",
+  "chapterTitle": "How I Taught My Grandmother to Read",
+  "title": "Who Is Telling You This, and What Did They Miss?",
+  "concepts": [
+   "narrator",
+   "point of view",
+   "what a narrator cannot know"
+  ],
+  "story": "One broken vase is described by a boy, by a cat, and at last by the vase.",
+  "mistake": "'I' in a story is always the author, and always right.",
+  "status": "idea"
+ },
+ {
+  "class": 9,
+  "subject": "Hindi",
+  "chapter": "9-ihga1-06",
+  "chapterTitle": "रीढ़ की हड्‌डी",
+  "title": "How Does a Whole Drama Fit into One Room?",
+  "concepts": [
+   "the one-act play",
+   "dialogue",
+   "stage directions"
+  ],
+  "story": "A director loses every set but one sofa, and finds that the sofa is enough.",
+  "mistake": "A play is a story with the names written at the side.",
+  "status": "idea"
+ },
+ {
+  "class": 9,
+  "subject": "Sanskrit",
+  "chapter": "9-ihsh1-11",
+  "chapterTitle": "वर्णोच्चारण-शिक्षा २",
+  "title": "What Is Different about Ka and Ga, If Nothing Moves?",
+  "concepts": [
+   "voiced and unvoiced sounds",
+   "light and strong breath",
+   "effort in the mouth"
+  ],
+  "story": "Four brothers live at the same address in the mouth, and a candle and a hand on the throat tell them apart.",
+  "mistake": "If the tongue is in the same place, the sound is the same.",
+  "status": "idea"
+ },
+ {
+  "class": 9,
+  "subject": "Arts",
+  "chapter": "9-iemr1-11",
+  "chapterTitle": "Dance as Visual Storytelling",
+  "title": "How Do Two Hands Tell You a Lion Is Coming?",
+  "concepts": [
+   "hand gestures",
+   "facial expression",
+   "telling a story in dance"
+  ],
+  "story": "A dancer must warn a noisy party about a lion, and the music is too loud for words.",
+  "mistake": "Dance steps are only decoration.",
+  "status": "idea"
+ },
+ {
+  "class": 9,
+  "subject": "Physical Education and Well Being",
+  "chapter": "9-iehp1-08",
+  "chapterTitle": "First Aid",
+  "title": "Why Can Doing Less Be the Best First Aid?",
+  "concepts": [
+   "keep the place safe",
+   "call for help",
+   "what not to do"
+  ],
+  "story": "Five eager uncles rush to help one twisted ankle, and a calm girl has to rescue it from them.",
+  "mistake": "A good helper must do something at once.",
+  "status": "idea"
+ },
+ {
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "9-iekv1-02",
+  "chapterTitle": "Rooftop Gardening",
+  "title": "Can a Rooftop Feed a Birthday Party?",
+  "concepts": [
+   "light and load",
+   "containers and soil mix",
+   "planning by season"
+  ],
+  "story": "A girl promises her guests lunch from the roof, and checks the calendar one month too late.",
+  "mistake": "Any pot in any sun will do.",
+  "status": "idea"
+ },
+ {
+  "class": 10,
+  "subject": "Mathematics",
+  "chapter": "10-jemh1-09",
+  "chapterTitle": "Some Applications of Trigonometry",
+  "title": "How Do You Measure a Tower without Leaving the Ground?",
+  "concepts": [
+   "angle of elevation",
+   "tan of an angle",
+   "choosing the right triangle"
+  ],
+  "story": "A tailor must cut a banner to fit a clock tower, and he is terrified of ladders.",
+  "mistake": "If you walk half the distance, the angle doubles.",
+  "status": "idea"
+ },
+ {
+  "class": 10,
+  "subject": "Science",
+  "chapter": "10-jesc1-10",
+  "chapterTitle": "The Human Eye and the Colourful World",
+  "title": "The Sun That Was Not There",
+  "concepts": [
+   "the eye",
+   "dispersion",
+   "scattering",
+   "atmospheric refraction"
+  ],
+  "story": "Tara has one picture left in her grandmother's old camera, and the evening sky will not keep still.",
+  "mistake": "The sky is blue because it reflects the sea, and the Sun is where you see it.",
+  "status": "in progress",
+  "film": "evening-red"
+ },
+ {
+  "class": 10,
+  "subject": "History",
+  "chapter": "10-jess3-03",
+  "chapterTitle": "The Making of a Global World",
+  "title": "Is Your Samosa Really Indian?",
+  "concepts": [
+   "silk routes",
+   "food that travelled",
+   "conquest and disease",
+   "silver and trade"
+  ],
+  "story": "A samosa asks for a stamp that says one hundred percent Indian, and its ingredients have a history.",
+  "mistake": "The world became global only with planes and phones.",
+  "status": "in progress",
+  "film": "samosa-passport"
+ },
+ {
+  "class": 10,
+  "subject": "Geography",
+  "chapter": "10-jess1-03",
+  "chapterTitle": "Water Resources",
+  "title": "Who Does a River Belong To?",
+  "concepts": [
+   "dams and their costs",
+   "sharing water",
+   "rainwater harvesting"
+  ],
+  "story": "One river is invited to a meeting about itself by a city, a farmer and a village about to go under.",
+  "mistake": "A dam only gives, and takes nothing.",
+  "status": "idea"
+ },
+ {
+  "class": 10,
+  "subject": "Political Science",
+  "chapter": "10-jess4-02",
+  "chapterTitle": "Federalism",
+  "title": "Who Is in Charge of This Lamp?",
+  "concepts": [
+   "Union, State and local government",
+   "division of powers",
+   "the Constitution decides who does what"
+  ],
+  "story": "A street lamp goes out at match point with the shuttlecock still up, and two cousins go looking for whoever is in charge.",
+  "mistake": "The biggest office is the boss of all the others.",
+  "status": "in progress",
+  "film": "who-decides"
+ },
+ {
+  "class": 10,
+  "subject": "Economics",
+  "chapter": "10-jess2-05",
+  "chapterTitle": "Consumer Rights",
+  "title": "What Can You Do When the New Phone Is a Brick?",
+  "concepts": [
+   "consumer rights",
+   "the right to be informed",
+   "redress"
+  ],
+  "story": "A man opens a beautiful box, finds a brick, and learns that his best weapon is a small piece of paper.",
+  "mistake": "Once you have paid, it is your problem.",
+  "status": "idea"
+ },
+ {
+  "class": 10,
+  "subject": "English",
+  "chapter": "10-jewe2-03",
+  "chapterTitle": "Two Stories about Flying",
+  "title": "Who Is Hiding in This Sentence?",
+  "concepts": [
+   "active voice",
+   "passive voice",
+   "when to leave the doer out"
+  ],
+  "story": "Three children explain an eaten birthday cake to a grandmother who taught English for forty years.",
+  "mistake": "The passive is always wrong, or always more correct.",
+  "status": "in progress",
+  "film": "by-whom"
+ },
+ {
+  "class": 10,
+  "subject": "Hindi",
+  "chapter": "10-jhsp1-08",
+  "chapterTitle": "बड़े भाई साहब",
+  "title": "Why Is a Very Serious Man So Funny?",
+  "concepts": [
+   "irony",
+   "voice of the narrator",
+   "the gap between words and deeds"
+  ],
+  "story": "An uncle gives a long lecture on wasting time, and the clock behind him is the only one who notices.",
+  "mistake": "Humour needs jokes.",
+  "status": "idea"
+ },
+ {
+  "class": 10,
+  "subject": "Sanskrit",
+  "chapter": "10-jhva1-03",
+  "chapterTitle": "सन्धि",
+  "title": "What Happens When Two Vowels Shake Hands?",
+  "concepts": [
+   "sandhi",
+   "vowel changes",
+   "finding the two words again"
+  ],
+  "story": "Two words arrive at a very small door together, and only one new sound comes out on the other side.",
+  "mistake": "Joining words is only writing them without a space.",
+  "status": "idea"
+ },
+ {
+  "class": 10,
+  "subject": "Health and Physical Education",
+  "chapter": "10-jehp1-09",
+  "chapterTitle": "Dietary Considerations and Food Quality",
+  "title": "What Is the Front of the Packet Not Telling You?",
+  "concepts": [
+   "balanced diet",
+   "reading a label",
+   "food quality"
+  ],
+  "story": "A box with a mountain, a cow and an athlete on it is asked to turn around.",
+  "mistake": "If the packet says healthy, it is.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Mathematics",
+  "chapter": "11-kemh1-06",
+  "chapterTitle": "Permutations and Combinations",
+  "title": "How Many Ways Can Seven Relatives Sit without a Fight?",
+  "concepts": [
+   "counting principle",
+   "permutations",
+   "combinations"
+  ],
+  "story": "A wedding planner has seven chairs, one long quarrel, and more seating plans than minutes.",
+  "mistake": "Order always matters, or never does.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Physics",
+  "chapter": "11-keph1-06",
+  "chapterTitle": "System of Particles and Rotational Motion",
+  "title": "How Did One Finger Beat a Strongman?",
+  "concepts": [
+   "torque",
+   "principle of moments",
+   "angular momentum"
+  ],
+  "story": "A girl with an ice cream beats a strongman in three rounds, and then the door says Pull.",
+  "mistake": "The bigger force always wins.",
+  "status": "in progress",
+  "film": "one-finger"
+ },
+ {
+  "class": 11,
+  "subject": "Chemistry",
+  "chapter": "11-kech1-06",
+  "chapterTitle": "Equilibrium",
+  "title": "Nothing Is Happening. So Why Is He So Tired?",
+  "concepts": [
+   "dynamic equilibrium",
+   "equal rates, not equal amounts",
+   "Le Chatelier's principle",
+   "catalyst"
+  ],
+  "story": "A hotel boy may sit down as soon as nothing is happening, and the board says that nothing is, but his arms know better.",
+  "mistake": "A reaction stops at equilibrium, and both sides must be equal.",
+  "status": "in progress",
+  "film": "busy-still"
+ },
+ {
+  "class": 11,
+  "subject": "Biology",
+  "chapter": "11-kebo1-16",
+  "chapterTitle": "Excretory Products and their Elimination",
+  "title": "Why Does Your Kidney Throw Everything Out First?",
+  "concepts": [
+   "filtration",
+   "reabsorption",
+   "concentrating urine"
+  ],
+  "story": "A very strict butler empties the whole house onto the lawn, and carries back only what the family needs.",
+  "mistake": "The kidney picks out only the waste.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "History",
+  "chapter": "11-kehs1-01",
+  "chapterTitle": "Writing and City Life",
+  "title": "Was the First Writing a Poem or a Bill?",
+  "concepts": [
+   "writing and record keeping",
+   "city life",
+   "trade and temples"
+  ],
+  "story": "A proud poet travels to the first cities to meet the first writer, and finds a man counting sheep.",
+  "mistake": "Writing was invented to tell stories.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Geography",
+  "chapter": "11-kegy2-09",
+  "chapterTitle": "Atmospheric Circulation and Weather Systems",
+  "title": "Why Can't the Wind Walk in a Straight Line?",
+  "concepts": [
+   "pressure gradient",
+   "Coriolis effect",
+   "pressure belts"
+  ],
+  "story": "A parcel of air sets off for the point straight ahead, and is annoyed to arrive somewhere else.",
+  "mistake": "Wind blows straight from high pressure to low.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Political Science",
+  "chapter": "11-keps1-02",
+  "chapterTitle": "Freedom",
+  "title": "Are You Freer When There Are No Rules?",
+  "concepts": [
+   "absence of constraints",
+   "room to develop",
+   "the harm principle"
+  ],
+  "story": "A teenager wins a day with no rules at all, in a city where everybody else has won it too.",
+  "mistake": "Freedom means that nobody stops you.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Economics",
+  "chapter": "11-kest1-05",
+  "chapterTitle": "Measures of Central Tendency",
+  "title": "How Did One Billionaire Make the Whole Bus Rich?",
+  "concepts": [
+   "mean",
+   "median",
+   "mode",
+   "extreme values"
+  ],
+  "story": "A billionaire gets on a bus, the average passenger becomes a millionaire, and nobody can pay for tea.",
+  "mistake": "The average is what a normal person has.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "English",
+  "chapter": "11-kehb1-07",
+  "chapterTitle": "The Ailing Planet: the Green Movement’s Role",
+  "title": "How Do You Make a Whole Planet Feel Personal?",
+  "concepts": [
+   "argument",
+   "metaphor",
+   "evidence in an essay"
+  ],
+  "story": "A student's speech about the Earth sends the hall to sleep, until the Earth comes in as a patient.",
+  "mistake": "A strong argument is a long list of facts.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Hindi",
+  "chapter": "11-kham1-04",
+  "chapterTitle": "कथा-पटकथा",
+  "title": "How Do You Film the Words 'He Was Sad'?",
+  "concepts": [
+   "story and screenplay",
+   "scene headings",
+   "showing, not telling"
+  ],
+  "story": "A writer hands over a beautiful sentence, and the cameraman asks him where to point the camera.",
+  "mistake": "A screenplay is the story with more dialogue.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Sanskrit",
+  "chapter": "11-klss1-01",
+  "chapterTitle": "संस्‍कृत भाषा: उद्भव एवं विकास",
+  "title": "Why Do Matar, Mater and Mother Sound Like Cousins?",
+  "concepts": [
+   "language families",
+   "Vedic and classical Sanskrit",
+   "how languages change"
+  ],
+  "story": "At a very large family dinner, words from far-off countries notice that they have the same nose.",
+  "mistake": "Every similar word was simply borrowed.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Accountancy",
+  "chapter": "11-keac1-03",
+  "chapterTitle": "Recording of Transactions - I",
+  "title": "Who Emptied the Cash Box?",
+  "concepts": [
+   "accounting equation",
+   "debit and credit",
+   "double entry",
+   "drawings"
+  ],
+  "story": "She opens a cafe on Sunday, the cash box is nearly empty, and the thief's footprints look oddly like her own new shoes.",
+  "mistake": "Debit is bad and credit is good, and money spent is money lost.",
+  "status": "in progress",
+  "film": "balance-twins"
+ },
+ {
+  "class": 11,
+  "subject": "Biotechnology",
+  "chapter": "11-kebt1-04",
+  "chapterTitle": "Enzymes and Bioenergetics",
+  "title": "Why Won't the Jelly Set When Pineapple Is Invited?",
+  "concepts": [
+   "enzymes",
+   "active site",
+   "what heat does to an enzyme"
+  ],
+  "story": "A chef's jelly collapses at every party, and only fresh pineapple is on all the guest lists.",
+  "mistake": "An enzyme is used up as it works.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Business Studies",
+  "chapter": "11-kebs1-02",
+  "chapterTitle": "Forms of Business Organisation",
+  "title": "Who Pays When the Cupcake Shop Goes Broke?",
+  "concepts": [
+   "sole proprietor",
+   "partnership",
+   "company",
+   "limited liability"
+  ],
+  "story": "Three friends share one failed cupcake shop three times, and each time the bill knocks on another door.",
+  "mistake": "A business and its owner are always two separate people.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Computer Science",
+  "chapter": "11-kecs1-02",
+  "chapterTitle": "Encoding Schemes and Number System",
+  "title": "Why Did Dadi's Secret Arrive as Nonsense?",
+  "concepts": [
+   "encoding",
+   "ASCII, ISCII and Unicode",
+   "binary"
+  ],
+  "story": "A secret laddoo recipe arrives as gibberish, because the right numbers met the wrong list.",
+  "mistake": "A garbled message is a damaged message.",
+  "status": "in progress",
+  "film": "dadi-secret"
+ },
+ {
+  "class": 11,
+  "subject": "Creative Writing and Translation",
+  "chapter": "11-khsr1-04",
+  "chapterTitle": "Translation",
+  "title": "What Happens to a Joke at the Border?",
+  "concepts": [
+   "meaning and word",
+   "idiom",
+   "choosing what to keep"
+  ],
+  "story": "A comedian's best line dies in five languages, until his translator stops translating the words.",
+  "mistake": "Translation means swapping words one by one.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Fine Art",
+  "chapter": "11-kefa1-07",
+  "chapterTitle": "Indian Bronze Sculpture",
+  "title": "Why Must the Wax Vanish before the Statue Can Exist?",
+  "concepts": [
+   "lost-wax casting",
+   "mould and metal",
+   "hollow and solid bronze"
+  ],
+  "story": "A proud wax dancer finds out what happens to her on Tuesday, and why it makes her last.",
+  "mistake": "Bronze statues are carved.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Health and Physical Education",
+  "chapter": "11-kehp1-08",
+  "chapterTitle": "Health Related Physical Fitness",
+  "title": "Are You Fit If You Can Only Do One Thing?",
+  "concepts": [
+   "strength",
+   "endurance",
+   "flexibility",
+   "balanced training"
+  ],
+  "story": "A weightlifter, a runner and a yoga teacher get stuck in one lift with one very high button.",
+  "mistake": "Fit means strong.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Home Science",
+  "chapter": "11-kehe1-05",
+  "chapterTitle": "Fabrics Around Us",
+  "title": "Why Does the Linen Suit Crumple before the Wedding?",
+  "concepts": [
+   "fibres",
+   "yarn and weave",
+   "absorbing water",
+   "finishes"
+  ],
+  "story": "Three guests in linen, silk and polyester race through heat and rain to one front gate.",
+  "mistake": "Expensive cloth is better for everything.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Informatics Practices",
+  "chapter": "11-keip1-08",
+  "chapterTitle": "Introduction to Structured Query Language (SQL)",
+  "title": "How Do You Find One Guest in Ten Thousand with One Sentence?",
+  "concepts": [
+   "tables",
+   "SELECT and WHERE",
+   "exact conditions"
+  ],
+  "story": "A palace has ten thousand guests and one missing shoe, and the clerk will only answer precise questions.",
+  "mistake": "The computer knows what you meant.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Knowledge Traditions and Practices of India",
+  "chapter": "11-keks1-06",
+  "chapterTitle": "Mathematics in India",
+  "title": "How Did an Empty Circle Make Every Number Bigger?",
+  "concepts": [
+   "zero",
+   "place value",
+   "Indian mathematicians"
+  ],
+  "story": "Nine proud digits throw nothing out of the club, and then nobody can write one hundred and seven.",
+  "mistake": "Zero means nothing, so it does nothing.",
+  "status": "idea"
+ },
+ {
+  "class": 11,
+  "subject": "Psychology",
+  "chapter": "11-kepy1-06",
+  "chapterTitle": "Human Memory",
+  "title": "Where Did Her Name Go?",
+  "concepts": [
+   "getting a memory in",
+   "keeping it",
+   "finding it again",
+   "cues"
+  ],
+  "story": "A woman hugs him like family, and he has three minutes to find her name before he must say it into a microphone.",
+  "mistake": "A forgotten thing has been wiped out.",
+  "status": "in progress",
+  "film": "lost-name"
+ },
+ {
+  "class": 11,
+  "subject": "Sociology",
+  "chapter": "11-kesy1-04",
+  "chapterTitle": "Culture and Socialisation",
+  "title": "Who Taught You to Stand in a Queue?",
+  "concepts": [
+   "socialisation",
+   "norms",
+   "culture is learned"
+  ],
+  "story": "A man with no idea of the rules goes to an elegant dinner, and shows everyone how many there are.",
+  "mistake": "The way we behave is simply natural.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Mathematics",
+  "chapter": "12-lemh2-07",
+  "chapterTitle": "Probability",
+  "title": "Is Great-Grandfather a Fake?",
+  "concepts": [
+   "conditional probability",
+   "Bayes' theorem",
+   "the size of the honest crowd"
+  ],
+  "story": "A detector that is right nine times in ten calls Great-Grandfather's portrait a fake, an hour before Grandmother comes to see it.",
+  "mistake": "If nine in ten fakes get a beep, then nine in ten beeps are fakes.",
+  "status": "in progress",
+  "film": "positive-test"
+ },
+ {
+  "class": 12,
+  "subject": "Physics",
+  "chapter": "12-leph1-06",
+  "chapterTitle": "Electromagnetic Induction",
+  "title": "Why Does a Magnet Do Nothing Until You Move It?",
+  "concepts": [
+   "magnetic flux",
+   "Faraday's law",
+   "Lenz's law",
+   "the AC generator"
+  ],
+  "story": "The lights die ten minutes before Grandma's party, and all a boy has is a magnet, a coil and one small bulb.",
+  "mistake": "A strong magnet makes a current just by being there.",
+  "status": "in progress",
+  "film": "moving-magnet"
+ },
+ {
+  "class": 12,
+  "subject": "Chemistry",
+  "chapter": "12-lech1-03",
+  "chapterTitle": "Chemical Kinetics",
+  "title": "Why Hasn't Your Homework Caught Fire?",
+  "concepts": [
+   "activation energy",
+   "effective collisions",
+   "temperature",
+   "catalyst"
+  ],
+  "story": "A student waits for his homework to burn, and the molecules, like him, cannot get over the hill.",
+  "mistake": "A reaction that gives out energy must start by itself.",
+  "status": "in progress",
+  "film": "homework-fire"
+ },
+ {
+  "class": 12,
+  "subject": "Biology",
+  "chapter": "12-lebo1-04",
+  "chapterTitle": "Principles of Inheritance and Variation",
+  "title": "Which Violet Flower Is Lying?",
+  "concepts": [
+   "alleles and dominance",
+   "segregation",
+   "test cross"
+  ],
+  "story": "A seed seller must find out which of two violet plants is hiding white, and calls the only honest guest.",
+  "mistake": "A hidden allele fades or mixes away.",
+  "status": "in progress",
+  "film": "hidden-white"
+ },
+ {
+  "class": 12,
+  "subject": "History",
+  "chapter": "12-lehs2-01",
+  "chapterTitle": "Through the Eyes of Travellers",
+  "title": "Can You Trust a Traveller Who Is Always Surprised?",
+  "concepts": [
+   "travel accounts as sources",
+   "bias",
+   "comparing evidence"
+  ],
+  "story": "Two guests describe the same grand house in letters home, and the butler reads both.",
+  "mistake": "An eyewitness tells you exactly how it was.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Geography",
+  "chapter": "12-legy2-02",
+  "chapterTitle": "Human Settlements",
+  "title": "Why Did This Village Grow in One Long Line?",
+  "concepts": [
+   "types of rural settlement",
+   "water, land and safety",
+   "how towns grow"
+  ],
+  "story": "A postman is given three villages on one morning, and each was shaped by something he can see from his bicycle.",
+  "mistake": "Villages grow anywhere, by chance.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Political Science",
+  "chapter": "12-leps1-05",
+  "chapterTitle": "Security in the Contemporary World",
+  "title": "Can a Country Be Safe When Its People Are Not?",
+  "concepts": [
+   "traditional security",
+   "human security",
+   "threats without borders"
+  ],
+  "story": "A king buys the highest wall in the world, and is defeated by a cough.",
+  "mistake": "Security means an army.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Economics",
+  "chapter": "12-leec1-03",
+  "chapterTitle": "Money and Banking",
+  "title": "How Does One Deposit Turn into Five without a Printing Press?",
+  "concepts": [
+   "deposits and loans",
+   "reserves",
+   "money creation"
+  ],
+  "story": "One hundred-rupee note is followed through a town for a week, and it seems to be everywhere at once.",
+  "mistake": "A bank keeps your money in a box with your name on it.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "English",
+  "chapter": "12-lefl1-07",
+  "chapterTitle": "The Interview",
+  "title": "How Do You Ask a Question Nobody Can Answer with 'Yes'?",
+  "concepts": [
+   "open and closed questions",
+   "listening",
+   "follow-up questions"
+  ],
+  "story": "A young reporter gets ten minutes with a great actress, and spends nine of them collecting the word yes.",
+  "mistake": "Good interviewers have the best list of questions.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Hindi",
+  "chapter": "12-kham1-08",
+  "chapterTitle": "कैसे बनता है रेडियो नाटक",
+  "title": "How Do You Show a Storm to Someone with Closed Eyes?",
+  "concepts": [
+   "radio drama",
+   "sound effects",
+   "dialogue that carries action"
+  ],
+  "story": "A film director is given a radio studio, a tray of peas and one evening to sink a ship.",
+  "mistake": "Radio drama is a stage play without the picture.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Sanskrit",
+  "chapter": "12-lhsk2-11",
+  "chapterTitle": "कथं शब्दानुशासनं कर्तव्यम्",
+  "title": "Would You Learn Every Word, or One Good Rule?",
+  "concepts": [
+   "why grammar exists",
+   "general rules and exceptions",
+   "economy"
+  ],
+  "story": "One student sets out to list every correct word, and his friend goes to lunch with a rule.",
+  "mistake": "Grammar is a list of mistakes.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Accountancy",
+  "chapter": "12-leac2-06",
+  "chapterTitle": "Cash Flow Statement",
+  "title": "How Can a Shop Make a Profit and Have No Money?",
+  "concepts": [
+   "profit and cash",
+   "operating, investing and financing",
+   "cash flow statement"
+  ],
+  "story": "A shopkeeper celebrates his best year ever, and then his card is refused for the cake.",
+  "mistake": "Profit is the money in the bank.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Biotechnology",
+  "chapter": "12-lebt1-01",
+  "chapterTitle": "An Overview of Recombinant DNA Technology",
+  "title": "How Do You Get a Bacterium to Make Insulin?",
+  "concepts": [
+   "cutting and joining DNA",
+   "vectors",
+   "host cells"
+  ],
+  "story": "A tiny factory that has only ever made more of itself is handed one page of a human recipe.",
+  "mistake": "The bacterium turns partly human.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Business Studies",
+  "chapter": "12-lebs1-02",
+  "chapterTitle": "Principles of Management",
+  "title": "Three Bosses and One Horse",
+  "concepts": [
+   "unity of command",
+   "order",
+   "division of work",
+   "work study"
+  ],
+  "story": "At a wedding the best worker gets three orders about one horse, and every boss is right.",
+  "mistake": "A mess at work means that somebody is lazy.",
+  "status": "in progress",
+  "film": "three-bosses"
+ },
+ {
+  "class": 12,
+  "subject": "Computer Science",
+  "chapter": "12-lecs1-03",
+  "chapterTitle": "Stack",
+  "title": "Why Does Undo Always Know What You Did Last?",
+  "concepts": [
+   "stack",
+   "push and pop",
+   "last in, first out"
+  ],
+  "story": "A pile of plates in a very grand kitchen explains a button, by refusing to be pulled from the middle.",
+  "mistake": "The computer searches everything you did.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Creative Writing and Translation",
+  "chapter": "12-khsr2-04",
+  "chapterTitle": "Editing",
+  "title": "How Does Throwing Half of It Away Make a Story Better?",
+  "concepts": [
+   "editing",
+   "cutting",
+   "clarity"
+  ],
+  "story": "A writer pays by the word to send her novel, and it improves with every bill.",
+  "mistake": "Editing means fixing the spelling.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Fine Art",
+  "chapter": "12-lefa1-03",
+  "chapterTitle": "The Mughal School of Miniature Painting",
+  "title": "How Many Painters Fit into One Tiny Painting?",
+  "concepts": [
+   "the court workshop",
+   "drawing, colour and portrait",
+   "a mix of styles"
+  ],
+  "story": "A guest asks who painted a picture the size of a hand, and a whole room stands up.",
+  "mistake": "One great painting means one great painter.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Home Science",
+  "chapter": "12-lehe1-05",
+  "chapterTitle": "Food Quality and Food Safety",
+  "title": "Why Did the Most Beautiful Biryani Make Everyone Ill?",
+  "concepts": [
+   "food hazards",
+   "temperature and time",
+   "hygiene in the kitchen"
+  ],
+  "story": "The best-looking dish at the wedding is guilty, and the plain dal has been trying to say so all evening.",
+  "mistake": "Bad food always looks or smells bad.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Informatics Practices",
+  "chapter": "12-leip1-04",
+  "chapterTitle": "Plotting Data using Matplotlib",
+  "title": "How Can True Numbers Make a Lying Chart?",
+  "concepts": [
+   "choosing a chart",
+   "axes and scale",
+   "labels"
+  ],
+  "story": "A salesman turns a rise of one percent into a mountain, and a girl asks to see the bottom of it.",
+  "mistake": "If the numbers are right, the chart is honest.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Psychology",
+  "chapter": "12-lepy1-07",
+  "chapterTitle": "Social Influence and Group Processes",
+  "title": "Why Did Nobody Say the Soup Was Terrible?",
+  "concepts": [
+   "conformity",
+   "group pressure",
+   "one voice of dissent"
+  ],
+  "story": "Twelve elegant guests praise a terrible soup, one after the other, and the spoon reaches a child.",
+  "mistake": "Only weak people follow the group.",
+  "status": "idea"
+ },
+ {
+  "class": 12,
+  "subject": "Sociology",
+  "chapter": "12-lesy1-04",
+  "chapterTitle": "The Market as a Social Institution",
+  "title": "What Else Is Sold at the Weekly Market?",
+  "concepts": [
+   "markets as social places",
+   "networks and trust",
+   "who trades with whom"
+  ],
+  "story": "A tourist comes to buy one mango, and goes home with three pieces of news and a wedding invitation.",
+  "mistake": "A market is only about price.",
+  "status": "idea"
+ }
+]
