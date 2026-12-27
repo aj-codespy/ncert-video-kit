@@ -219,7 +219,7 @@ const S1: React.FC<T> = ({t}) => {
               <g>
                 <Shadow x={1400} y={1040} w={300} />
                 {t > wd(1, 'You') && t < wd(1, 'From') ? (
-                  <Mehra t={t} id="mehra_point" x={1420} y={1040} gh={GH} flip a={14 + sn(t, 0.7) * 1.5} />
+                  <Mehra t={t} id="mehra_point" x={1460} y={1040} gh={GH} flip a={4 + sn(t, 0.7) * 1.5} />
                 ) : (
                   <Mehra t={t} id="mehra_peek" x={1400} y={1040} gh={GH} a={sn(t, 3) * 0.6} />
                 )}
@@ -337,7 +337,7 @@ const S2: React.FC<T> = ({t}) => {
             <ellipse cx={X2 + 600} cy={B2 + 6} rx={700} ry={30} fill="#7a6aa0" opacity={0.18 * cl(nCols / 30)} />
             {[...Array(nCols)].map((_, i) => {
               const a = i < 3 ? [col, wd(2, 'two'), wd(2, 'three')][i] : up + (hund - up) * Math.sqrt((i - 2) / 97),
-                g = pr(t, a, a + 0.3, back);
+                g = pr(t, a, a + (i < 3 ? 0.3 : 0.12), back);
               return <Column key={i} x={X2 + i * U2} y={B2} w={U2 - 1} n={(i + 1) * g} u={U2} c="blue" lines={i < 12} />;
             })}
             {[0, 1, 2].map((i) =>
@@ -411,7 +411,7 @@ const S3: React.FC<T> = ({t}) => {
     across = pr(t, lay - 0.3, top + 0.1, eio),
     settle = pr(t, zip, zip + 0.6, eo);
   const dx = mix(1400, 0, across),
-    dy = mix(0, -520, lift) * (1 - across) + mix(-150, -30, across) * (across >= 1 ? 1 - settle : 1) + (across >= 1 ? -30 * (1 - settle) : 0);
+    dy = mix(0, -420, lift) * (1 - across) + mix(-150, -30, across) * (across >= 1 ? 1 - settle : 1) + (across >= 1 ? -30 * (1 - settle) : 0);
   const zipX = mix(SX0 - 40, SX0 + 12 * CW + GAPW + 40, pr(t, zip, zip + 0.9, lin));
   const v = knock(
     fly(t, [[L(3) - 0.4, 1300, 520, 0.62], [build + 0.6, 1600, 560, 0.6], [down, 1500, 360, 0.6], [top, 960, 560, 0.86], [zip + 0.5, 960, 590, 0.92], [one, 860, 560, 1.04], [two - 0.3, 880, 560, 1.04], [hund - 0.6, 960, 600, 1.02], [LE(3) + 0.7, 1000, 600, 1.08]]),
@@ -448,7 +448,7 @@ const S3: React.FC<T> = ({t}) => {
         {/* the numbers on the columns */}
         {t > build &&
           SLOTS.map((i, k) => (
-            <text key={k} x={slotX(k) + CW / 2} y={BASE + 52} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill={NAVY}>
+            <text key={k} x={slotX(k) + CW / 2} y={BASE + 56} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={46} fill={NAVY}>
               {i}
             </text>
           ))}
@@ -688,7 +688,7 @@ const S5: React.FC<T> = ({t}) => {
           </g>
         )}
         {asleep ? (
-          <Sleeper t={t} x={1340} y={1050} />
+          <Sleeper t={t} x={1460} y={1050} />
         ) : (
           <g>
             <Shadow x={MX} y={MY} w={330} />
@@ -726,7 +726,7 @@ const S6: React.FC<T> = ({t}) => {
     drop = pr(t, twin - 0.2, fits + 0.2, eo),
     cy = AB - (210 * AU) / 2;
   const v = knock(
-    fly(t, [[L(6) - 0.4, 1250, 440, 1.5], [fits, 1150, 470, 1.4], [fits + 0.5, 960, 600, 0.92], [wd(6, 'Seven'), 640, 620, 1.3], [ten, 760, 620, 1.12], [wd(6, 'eleven'), 1220, 620, 1.25], [nn, 960, 620, 1.0], [how, 980, 640, 1.1], [LE(6) + 0.7, 980, 640, 1.16]], 0.8),
+    fly(t, [[L(6) - 0.4, 1250, 440, 1.5], [fits, 1150, 470, 1.4], [fits + 0.5, 960, 600, 0.92], [wd(6, 'Seven'), 760, 620, 1.15], [ten, 800, 620, 1.08], [wd(6, 'eleven'), 1220, 620, 1.25], [nn, 960, 620, 1.0], [how, 980, 640, 1.1], [LE(6) + 0.7, 980, 640, 1.16]], 0.8),
     t,
     fits + 0.2,
     10,
@@ -762,10 +762,10 @@ const S6: React.FC<T> = ({t}) => {
               {210 - n}
             </text>
           ))}
-        <Card t={t} a={ten} b={how} x={apX(0) + 150} y={AB - 210 * AU - 105} s={52}>
+        <Card t={t} a={ten} b={how} x={apX(2) + AW / 2} y={AB - 210 * AU - 100} s={52}>
           7 + 203 = 210
         </Card>
-        <Card t={t} a={nn} b={how} x={apX(9) - 60} y={AB - 210 * AU - 120} s={52}>
+        <Card t={t} a={nn} b={how} x={apX(7) + AW / 2} y={AB - 210 * AU - 100} s={52}>
           11 + 199 = 210
         </Card>
         {/* how many? a question mark bounces across the gap, where the columns are hidden */}
@@ -1132,8 +1132,9 @@ const S10: React.FC<T> = ({t}) => {
         <Shadow x={ZX} y={ZY} w={260} />
         <Zoya t={t} id="zoya_draw" x={ZX + sn(t, 1.3) * 6} y={ZY} gh={ZG} mood={t > two2 ? 'happy' : 'calm'} lx={0.7} ly={-0.3} />
         <rect x={hx - 5} y={hy - 4} width={10} height={28} rx={4} fill="#fffdf2" stroke={INK} strokeWidth={2} transform={`rotate(30 ${hx} ${hy})`} />
-        <Shadow x={1580} y={1060} w={300} />
-        <Mehra t={t} id="mehra_peek" x={1580} y={1060} gh={GH} sag={pr(t, two2, two2 + 0.6)} a={-pr(t, two2, two2 + 0.6) * 2} />
+        {/* he steps in from the right as the hops finish */}
+        <Shadow x={1580 + 260 * (1 - pr(t, threes - 0.6, threes + 0.4, eo))} y={1060} w={300} o={0.28 * pr(t, threes - 0.6, threes + 0.4)} />
+        <Mehra t={t} id="mehra_peek" x={1580 + 260 * (1 - pr(t, threes - 0.6, threes + 0.4, eo))} o={t < threes - 0.6 ? 0 : 1} y={1060} gh={GH} sag={pr(t, two2, two2 + 0.6)} a={-pr(t, two2, two2 + 0.6) * 2} />
       </Place>
       <Motes t={t} n={26} c="#fff2c0" o={0.55} r={3.5} />
       <Confetti t={t} a={two2 + 0.1} x={1195} y={580} n={36} v={800} life={1.6} />
@@ -1534,17 +1535,23 @@ const S14: React.FC<T> = ({t}) => {
         <g>
           <Place id="desks" v={v3} d={1}>
             <Class t={t} skip={[ZSEAT, 23, 24]} write={t < together ? 1 : 0} down={down} />
+            {/* the two front-left pupils: Mr Mehra's desk comes in front of them, so they fade as it arrives */}
+            <g opacity={1 - pr(t, then - 0.3, then + 0.2)}>
+              {[23, 24].map((i) => (
+                <Student key={i} t={t} x={SEATS[i].x} y={SEATS[i].y} s={SEATS[i].s} seed={i + 1} down={down(i)} write={t < together ? 1 : 0} />
+              ))}
+            </g>
             {/* the pens drop all at once */}
             {SEATS.map((p, i) => {
-              if (i === ZSEAT || i === 23 || i === 24 || t < together - 0.2) return null;
+              if (i === ZSEAT || ((i === 23 || i === 24) && t > then + 0.2) || t < together - 0.2) return null;
               const q = drop(i);
               return <Pen key={i} x={p.x + 34 * p.s} y={p.y - mix(70, 8, q) * p.s} l={70 * p.s} a={mix(-60, 6, q)} />;
             })}
             {t > five &&
               SEATS.map((p, i) =>
-                i === ZSEAT || i === 23 || i === 24 || p.s < 0.9 ? null : (
+                i === ZSEAT || p.s < 0.9 ? null : (
                   <g key={i} opacity={1 - pr(t, then, then + 0.4)} transform={`translate(${p.x - 10 * p.s} ${p.y + 2}) scale(${popIn(t, five + rnd(i) * 0.4) * p.s * 0.8})`}>
-                    <rect x={-70} y={-22} width={140} height={44} rx={8} fill="#fffaf0" stroke={NAVY} strokeWidth={3} />
+                    <rect x={-88} y={-24} width={176} height={48} rx={8} fill="#fffaf0" stroke={NAVY} strokeWidth={3} />
                     <text y={14} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={NAVY}>
                       500,500
                     </text>
