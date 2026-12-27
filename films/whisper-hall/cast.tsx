@@ -40,7 +40,7 @@ export const popIn = (t: number, a: number, d = 0.35) => (t < a ? 0 : pr(t, a, a
 // the painted size of every pose, in its own pixels (data/art.json)
 const NAT: Record<Who, [number, number]> = {nani_sit: [906, 1368], nani_wag: [863, 1378], nani_whisper: [912, 1344], tara_think: [750, 1418], tara_whisper: [648, 1404], tara_kneel: [932, 1114], neel_listen: [778, 1348]};
 export const GOLDR = '#f3c64a';
-export const Cameo: React.FC<{t: number; id: Who; x: number; y: number; r: number; mood?: Mood; shut?: number; lx?: number; ring?: string; o?: number; flip?: boolean; zoom?: number}> = ({t, id, x, y, r, mood = 'calm', shut = 0, lx = 0, ring = GOLDR, o = 1, flip, zoom = 1}) => {
+export const Cameo: React.FC<{t: number; id: Who; x: number; y: number; r: number; mood?: Mood; shut?: number; lx?: number; ly?: number; ring?: string; o?: number; flip?: boolean; zoom?: number}> = ({t, id, x, y, r, mood = 'calm', shut = 0, lx = 0, ly = 0, ring = GOLDR, o = 1, flip, zoom = 1}) => {
   if (o <= 0 || r <= 0) return null;
   const f = PEOPLE[id].face,
     [W, H] = NAT[id],
@@ -56,7 +56,7 @@ export const Cameo: React.FC<{t: number; id: Who; x: number; y: number; r: numbe
       <circle r={r} fill="#fff4dc" />
       <g clipPath={`url(#${cid})`}>
         <Glow x={0} y={0} r={r * 1.3} c="#ffe3a6" />
-        <Kid t={t} id={id} x={(flip ? 1 : -1) * (f[0] - W / 2) * k} y={(H - f[1]) * k + r * 0.12} gh={gh} mood={mood} shut={shut} lx={lx} flip={flip} />
+        <Kid t={t} id={id} x={(flip ? 1 : -1) * (f[0] - W / 2) * k} y={(H - f[1]) * k + r * 0.12} gh={gh} mood={mood} shut={shut} lx={lx} ly={ly} flip={flip} />
       </g>
       <circle r={r} fill="none" stroke={INK} strokeWidth={4} />
     </g>
@@ -198,7 +198,7 @@ export const Whisp: React.FC<{t: number; pts: P[]; s: number; len?: number; r?: 
   const L = plen(pts),
     head = Math.min(s, L),
     n = 22,
-    tail: P[] = [...Array(n + 1)].map((_, i) => {
+    tail: P[] = [...Array(n + 1)].map((_, i): P => {
       const u = head - (len * i) / n;
       const [x, y, a] = along(pts, u),
         w = Math.sin(u * 0.05 - t * 14) * r * 0.5 * (i / n + 0.2),
@@ -375,31 +375,29 @@ export const Dancer: React.FC<{t: number; x: number; y: number; s?: number; c?: 
 /** a five-tier birthday cake; crack splits it (0..1) */
 export const Cake: React.FC<{x: number; y: number; s?: number; crack?: number}> = ({x, y, s = 1, crack = 0}) => {
   const half = (d: number) => (
-    <g transform={`translate(${d * crack * 40} ${crack * crack * 30}) rotate(${d * crack * 14})`} clipPath={`url(#cake${d > 0 ? 'R' : 'L'})`}>
+    <g transform={`translate(${d * crack * 46} ${crack * crack * 30}) rotate(${d * crack * 16} 0 0)`}>
       {[0, 1, 2, 3, 4].map((i) => {
         const w = 120 - i * 20,
-          h = 30;
+          h = 30,
+          x0 = d < 0 ? -w / 2 : 0;
         return (
           <g key={i}>
-            <rect x={-w / 2} y={-h * (i + 1)} width={w} height={h} rx={6} fill="url(#pCake)" stroke={INK} strokeWidth={3.5} />
-            <path d={`M${-w / 2} ${-h * (i + 1) + 6}${[...Array(6)].map((_, j) => `q${w / 12} 12 ${w / 6} 0`).join('')}`} fill="none" stroke={ROSE} strokeWidth={4} />
+            <path d={d < 0 ? `M0 ${-h * i}H${x0 + 6}Q${x0} ${-h * i} ${x0} ${-h * i - 6}V${-h * (i + 1) + 6}Q${x0} ${-h * (i + 1)} ${x0 + 6} ${-h * (i + 1)}H0` : `M0 ${-h * i}H${w / 2 - 6}Q${w / 2} ${-h * i} ${w / 2} ${-h * i - 6}V${-h * (i + 1) + 6}Q${w / 2} ${-h * (i + 1)} ${w / 2 - 6} ${-h * (i + 1)}H0`} fill="url(#pCake)" stroke={INK} strokeWidth={3.5} strokeLinejoin="round" />
+            <path d={`M${x0} ${-h * (i + 1) + 6}${[...Array(3)].map(() => `q${w / 12} 12 ${w / 6} 0`).join('')}`} fill="none" stroke={ROSE} strokeWidth={4} />
+            {crack > 0.02 && <path d={`M0 ${-h * i}l${d * 5} ${-h * 0.3}l${-d * 6} ${-h * 0.4}L0 ${-h * (i + 1)}`} fill="none" stroke={INK} strokeWidth={3} />}
           </g>
         );
       })}
-      <rect x={-3} y={-186} width={6} height={30} fill="#fff" stroke={INK} strokeWidth={2} />
-      <path d="M0 -204q8 10 0 16q-8 -6 0 -16Z" fill={MARI} />
+      {d > 0 && (
+        <g>
+          <rect x={-3} y={-186} width={6} height={36} fill="#fff" stroke={INK} strokeWidth={2} />
+          <path d="M0 -206q8 10 0 16q-8 -6 0 -16Z" fill={MARI} />
+        </g>
+      )}
     </g>
   );
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <defs>
-        <clipPath id="cakeL">
-          <path d="M-200 -260H4L-6 -120L6 -60L-4 20H-200Z" />
-        </clipPath>
-        <clipPath id="cakeR">
-          <path d="M200 -260H4L-6 -120L6 -60L-4 20H200Z" />
-        </clipPath>
-      </defs>
       <ellipse cy={2} rx={80} ry={10} fill="#5a2a2a" opacity=".25" />
       {half(-1)}
       {half(1)}

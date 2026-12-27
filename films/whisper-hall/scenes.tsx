@@ -97,7 +97,7 @@ const naniMouth = (id: Who, x: number, y: number, gh: number, flip = false): P =
 const taraMouth = (x: number, y: number, gh: number, flip = false): P => at('tara_whisper', x, y, gh, 500, 252, flip);
 const neelEar = (x: number, y: number, gh: number, flip = false): P => at('neel_listen', x, y, gh, 520, 240, flip);
 const neelMouth = (x: number, y: number, gh: number, flip = false): P => at('neel_listen', x, y, gh, 345, 300, flip);
-const neelPalm = (x: number, y: number, gh: number, flip = false): P => at('neel_listen', x, y, gh, 92, 520, flip);
+const neelPalm = (x: number, y: number, gh: number, flip = false): P => at('neel_listen', x, y, gh, 112, 548, flip);
 /* a whisper's time on its path: it moves at v pixels a second from moment a */
 const go = (t: number, a: number, v = 900) => (t - a) * v;
 
@@ -155,29 +155,61 @@ const S1: React.FC<T> = ({t}) => {
     cake = wd(1, 'cake'),
     song = wd(1, 'song'),
     ev = wd(1, 'everything');
-  const v = fly(t, [[L(1) - 0.4, 520, 520, 1.3], [oval, 900, 560, 1.12], [tara - 0.3, 1060, 600, 1.06], [tara + 0.4, 780, 620, 1.1], [ev - 0.25, 820, 610, 1.12], [ev + 0.35, 1600, 790, 1.6], [LE(1) + 0.6, 1610, 800, 1.6]]);
+  const v = fly(t, [[L(1) - 0.4, 640, 460, 1.3], [oval, 900, 560, 1.12], [tara - 0.3, 1060, 600, 1.06], [tara + 0.4, 720, 560, 1.1], [ev - 0.25, 760, 560, 1.12], [ev + 0.35, 1600, 790, 1.6], [LE(1) + 0.6, 1610, 800, 1.6]]);
   const walk = pr(t, tara - 0.2, tara + 1.2, eo),
     tx = mix(-160, 640, walk),
     bob = Math.abs(Math.sin(walk * Math.PI * 4)) * 14 * (1 - walk);
   const nani = t > ev + 0.3;
+  // first the old hotel from its lawn, then in through the doors
+  const into = oval - 0.5,
+    pin = pr(t, into, into + 0.7, ei);
+  const vL = fly(t, [[L(1) - 0.4, 960, 560, 1.08], [into, 960, 500, 1.3], [into + 0.7, 960, 470, 1.6]]);
+  const [dx, dy] = proj(vL, 960, 470);
   return (
     <g>
       <Paint />
+      {pin < 1 && (
+        <g>
+          <Place id="lawn" v={vL} d={1}>
+            {[[58, 240], [114, 250], [166, 255], [208, 240], [278, 255], [334, 280], [1037, 255], [1100, 240], [1188, 250], [1240, 238], [930, 285], [985, 275]].map(([x, y], i) => (
+              <Glow key={i} x={x * 1.5} y={y * 1.5} r={36 + 9 * sn(t, 1.3, i / 6)} c="#ffd98a" o={0.75} />
+            ))}
+            <Glow x={960} y={480} r={260 + 20 * sn(t, 1.7)} c="#fff0c0" o={0.7} />
+            <Balloon t={t} x={760 + (t - L(1)) * 30} y={360} ch="8" seed={1} s={0.7} />
+            <Balloon t={t} x={900 + (t - L(1)) * 30} y={380} ch="1" seed={2} s={0.7} />
+          </Place>
+          <Motes t={t} n={26} c="#fff2c0" r={3.4} o={0.6} seed={9} />
+          <Pop t={t} a={L(1) + 0.3} b={into} x={960} y={150} s={80} c="#fff4d8" edge={PLUM}>
+            THE BIRTHDAY DINNER
+          </Pop>
+        </g>
+      )}
+      <Iris id="i1" x={dx} y={dy} p={pr(t, into + 0.2, into + 0.9, ei)}>
       <HallSet t={t} v={v}>
         {/* the oval of the room drawn on the floor */}
         <path d={elPath({x: 960, y: 985, a: 900, b: 80}, pr(t, oval - 0.2, oval + 1.2, eio), Math.PI / 2)} fill="none" stroke="#fff3c0" strokeWidth={8} strokeDasharray="26 18" opacity={0.9 * (1 - pr(t, tara, tara + 1))} />
+        <Balloon t={t} x={mix(420, 1250, pr(t, L(1) - 0.4, LE(1), lin))} y={250 - pr(t, L(1), LE(1), lin) * 60} ch="8" seed={1} s={0.8} />
+        <Balloon t={t} x={mix(560, 1390, pr(t, L(1) - 0.4, LE(1), lin))} y={280 - pr(t, L(1), LE(1), lin) * 60} ch="1" seed={2} s={0.8} />
         <Actor t={t} id="nani_sit" x={1650} y={985} gh={330} mood={nani ? 'sly' : 'calm'} shut={nani ? 0 : 0.6} lx={-0.6} />
         <TeaTable t={t} x={1500} y={985} s={0.44} />
         {nani && <Glow x={at('nani_sit', 1650, 985, 330, 552, 232)[0]} y={at('nani_sit', 1650, 985, 330, 552, 232)[1]} r={40 + 10 * sn(t, 0.4)} c="#fff6b0" />}
         {t > tara - 0.3 && <Actor t={t} id="tara_think" x={tx} y={1040 - bob} gh={560} mood={t > ev - 0.4 ? 'worry' : 'happy2'} lx={0.3} a={(1 - walk) * 4 * Math.sin(walk * 25)} />}
         {/* the plan, above her head */}
+        {t > sev - 0.4 && (
+          <g transform={`translate(640 330) scale(${popIn(t, sev - 0.4)})`}>
+            <path d="M-470 -170Q-490 -230 -400 -240Q-360 -300 -260 -270Q-180 -330 -60 -280Q40 -330 140 -270Q260 -320 330 -250Q480 -250 470 -150Q520 -60 440 10Q470 110 340 120Q260 170 140 130Q20 180 -100 130Q-240 170 -320 110Q-470 120 -460 20Q-540 -60 -470 -170Z" fill="#fffaf0" stroke={INK} strokeWidth={6} opacity={0.96} />
+            <circle cx={-40} cy={200} r={26} fill="#fffaf0" stroke={INK} strokeWidth={5} />
+            <circle cx={-10} cy={262} r={14} fill="#fffaf0" stroke={INK} strokeWidth={4} />
+          </g>
+        )}
         {t > sev - 0.1 &&
           [...Array(7)].map((_, i) => (
-            <Dancer key={i} t={t} x={250 + i * 62} y={420 + (t < sev + i * 0.08 ? 400 : 0)} s={0.42 * popIn(t, sev + i * 0.08)} c={[CORAL, ROYAL, ROSE, MARI, PLUM, CORAL, ROYAL][i]} up={Math.abs(sn(t, 0.5, i / 7)) * 16} seed={i} />
+            <Dancer key={i} t={t} x={250 + i * 52} y={420} s={0.5 * popIn(t, sev + i * 0.08)} c={[CORAL, ROYAL, ROSE, MARI, PLUM, CORAL, ROYAL][i]} up={Math.abs(sn(t, 0.5, i / 7)) * 16} seed={i} />
           ))}
-        {t > cake - 0.1 && <Cake x={830} y={430} s={1.0 * popIn(t, cake - 0.1)} />}
-        {t > song - 0.1 && [0, 1, 2].map((i) => <Note key={i} x={1010 + i * 60} y={360 + sn(t, 1.2, i / 3) * 16} s={1.3 * popIn(t, song - 0.1 + i * 0.1)} c={[PLUM, ROSE, ROYAL][i]} a={sn(t, 1.5, i / 3) * 10} />)}
+        {t > cake - 0.1 && <Cake x={720} y={420} s={1.15 * popIn(t, cake - 0.1)} />}
+        {t > song - 0.1 && [0, 1, 2].map((i) => <Note key={i} x={880 + i * 62} y={360 + sn(t, 1.2, i / 3) * 16} s={1.5 * popIn(t, song - 0.1 + i * 0.1)} c={[PLUM, ROSE, ROYAL][i]} a={sn(t, 1.5, i / 3) * 10} />)}
       </HallSet>
+      </Iris>
       <Pop t={t} a={wd(1, 'surprise') - 0.1} b={sev - 0.1} x={640} y={250} s={84} c="#fff4d8" edge={CORAL} r={-3}>
         THE SURPRISE
       </Pop>
@@ -315,7 +347,7 @@ const S3: React.FC<T> = ({t}) => {
         </Bubble>
         {[...Array(7)].map((_, i) => {
           const f = pr(t, bh + 0.1 + i * 0.07, bh + 0.6 + i * 0.07, eo);
-          return <Dancer key={i} t={t} x={170 + i * 260} y={1060 + f * 30} s={1.15} c={[CORAL, ROYAL, ROSE, MARI, PLUM, CORAL, ROYAL][i]} up={(1 - f) * Math.abs(sn(t, 0.5, i / 7)) * 40} flat={f} seed={i} />;
+          return <Dancer key={i} t={t} x={[150, 290, 430, 1450, 1590, 1730, 1860][i] - (i === 6 ? 60 : 0)} y={1040 + f * 20} s={1.0} c={[CORAL, ROYAL, ROSE, MARI, PLUM, CORAL, ROYAL][i]} up={(1 - f) * Math.abs(sn(t, 0.5, i / 7)) * 40} flat={f} seed={i} />;
         })}
       </g>
     );
@@ -374,12 +406,12 @@ const S4: React.FC<T> = ({t}) => {
     TX = 560,
     AX = 1660,
     GH = 420;
-  const v = fly(t, [[L(4) - 0.4, 960, 600, 1.06], [test, 700, 700, 1.3], [tara, 560, 730, 1.5], [noth + 0.4, 600, 720, 1.42], [nani, 1450, 740, 1.4], [ans + 0.6, 1520, 740, 1.42], [ears + 0.3, 1000, 640, 1.1], [room - 0.2, 960, 560, 1.03], [LE(4) + 0.6, 960, 550, 1.05]]);
+  const v = fly(t, [[L(4) - 0.4, 820, 720, 1.3], [test, 640, 740, 1.42], [tara, 560, 730, 1.5], [noth + 0.4, 600, 720, 1.42], [nani, 1450, 740, 1.4], [ans + 0.6, 1520, 740, 1.42], [ears + 0.3, 1000, 700, 1.18], [room - 0.2, 960, 640, 1.12], [LE(4) + 0.6, 960, 620, 1.14]]);
   const nm = neelMouth(NX, GY, GH, true),
     ne = at('nani_whisper', AX, GY, GH * 0.98, 552, 232),
     nmouth = naniMouth('nani_whisper', AX, GY, GH * 0.98);
-  const p1 = arc3(nm, [mix(nm[0], ne[0], 0.45), 330], [ne[0], ne[1] - 6]),
-    p2 = arc3([nmouth[0] - 30, nmouth[1]], [mix(nm[0], ne[0], 0.55), 380], [nm[0] + 20, nm[1] - 30]);
+  const p1 = arc3(nm, [mix(nm[0], ne[0], 0.45), 560], [ne[0], ne[1] - 6]),
+    p2 = arc3([nmouth[0] - 30, nmouth[1]], [mix(nm[0], ne[0], 0.55), 600], [nm[0] + 20, nm[1] - 30]);
   const pulse = t > room - 0.1 ? Math.sin(cl((t - room + 0.1) / 1.4) * Math.PI) : 0;
   const bracket = (x0: number, x1: number, y: number, label: string, c: string, a: number) => {
     const p = pr(t, a, a + 0.6, eo);
@@ -387,7 +419,7 @@ const S4: React.FC<T> = ({t}) => {
       <g>
         <path d={`M${x0} ${y - 22}V${y}H${mix(x0, x1, p)}V${y - 22 * (p > 0.99 ? 1 : 0)}`} fill="none" stroke={INK} strokeWidth={12} strokeLinejoin="round" strokeLinecap="round" />
         <path d={`M${x0} ${y - 22}V${y}H${mix(x0, x1, p)}V${y - 22 * (p > 0.99 ? 1 : 0)}`} fill="none" stroke={c} strokeWidth={6} strokeLinejoin="round" strokeLinecap="round" />
-        <g transform={`translate(${(x0 + x1) / 2} ${y + 50}) scale(${popIn(t, a + 0.4)})`}>
+        <g transform={`translate(${(x0 + x1) / 2} ${y - 60}) scale(${popIn(t, a + 0.4)})`}>
           <rect x={-label.length * 17 - 24} y={-34} width={label.length * 34 + 48} height={64} rx={32} fill="#fffaf0" stroke={c} strokeWidth={5} />
           <Txt x={0} y={14} s={44} c={NAVY}>
             {label}
@@ -406,8 +438,8 @@ const S4: React.FC<T> = ({t}) => {
         <Actor t={t} id="nani_whisper" x={AX} y={GY} gh={GH * 0.98} mood="sly" lx={-0.5} />
         {t > test && <Whisp t={t} pts={p1} s={go(t, test, 650)} r={18} o={1 - pr(t, test + 2.6, test + 3)} />}
         {t > ans - 0.2 && <Whisp t={t} pts={p2} s={go(t, ans - 0.2, 750)} r={18} c="#ffc0d4" mood="joy" o={1 - pr(t, ans + 2.2, ans + 2.6)} />}
-        {bracket(NX, TX, 1055, '3 steps', CORAL, tara - 0.1)}
-        {bracket(NX, AX, 1135, '30 m', ROYAL, nani - 0.1)}
+        {bracket(NX, TX, 540, '3 steps', CORAL, tara - 0.1)}
+        {bracket(NX, AX, 440, '30 m', ROYAL, nani - 0.1)}
         {t > noth && t < nani && (
           <Txt x={TX + 40} y={560} s={110} c={PLUM} o={pr(t, noth, noth + 0.3)}>
             ?
@@ -514,6 +546,7 @@ const S5: React.FC<T> = ({t}) => {
             focus
           </Point>
         </Place>
+        <Cameo t={t} id="tara_think" x={1600} y={860 + sn(t, 2.4) * 6} r={90 * popIn(t, dive + 0.6)} mood={t > foci ? 'happy2' : t > ell ? 'shock' : 'worry'} lx={-0.7} ly={-0.4} />
         <Pop t={t} a={circ} b={ell - 0.2} x={960} y={130} s={80} c="#fff4d8" edge={ROSE}>
           NOT A CIRCLE...
         </Pop>
@@ -552,7 +585,7 @@ const S6: React.FC<T> = ({t}) => {
   const Pp: P = t < lap ? P0 : elPt(gg, PE as any);
   const traced = t < lap ? 0 : cl((gg + Math.PI / 2) / (Math.PI * 2));
   const showThread = t > thr - 0.1;
-  const v = knock(fly(t, [[L(6) - 0.4, 960, 570, 1.16], [pins, 960, 560, 1.25], [tie, 760, 560, 1.4], [pull, 900, 480, 1.3], [gogo, 960, 560, 1.12], [two - 0.3, 960, 640, 1.08], [LE(6) + 0.6, 960, 640, 1.12]]), t, pins + 0.25, 9);
+  const v = knock(fly(t, [[L(6) - 0.4, 960, 570, 1.16], [pins, 960, 560, 1.25], [tie, 760, 580, 1.36], [pull, 920, 560, 1.18], [gogo, 960, 580, 1.1], [two - 0.3, 960, 640, 1.08], [LE(6) + 0.6, 960, 640, 1.12]]), t, pins + 0.25, 9);
   const d1 = Math.hypot(Pp[0] - A[0], Pp[1] - A[1]),
     d2 = Math.hypot(Pp[0] - B[0], Pp[1] - B[1]),
     tot = 2 * PE.a,
@@ -566,6 +599,10 @@ const S6: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="plan" v={v} d={1}>
         <Glow x={260} y={140} r={500} c="#fff2c0" o={0.6} />
+        <path d={elPath(PE)} fill="none" stroke={ROYAL} strokeWidth={4} strokeDasharray="12 12" opacity={0.45 * (1 - pr(t, gogo, gogo + 1))} />
+        {[A, B].map(([x, y], i) => (
+          <circle key={'g' + i} cx={x} cy={y} r={18} fill={CORAL} stroke={INK} strokeWidth={4} opacity={1 - pr(t, pins - 0.3, pins)} />
+        ))}
         {traced > 0 && (
           <g>
             <path d={elPath(PE, traced, -Math.PI / 2)} fill="none" stroke={NAVY} strokeWidth={9} strokeLinecap="round" />
@@ -582,7 +619,7 @@ const S6: React.FC<T> = ({t}) => {
         )}
         {t > tie && [A, B].map(([x, y], i) => <circle key={i} cx={x + 10} cy={y + 12} r={12 * popIn(t, tie + i * 0.25)} fill="none" stroke={i ? ROYAL : CORAL} strokeWidth={6} />)}
         {[A, B].map(([x, y], i) => (t > pins - 0.3 + i * 0.18 ? <PinTop key={i} x={x} y={y} r={24} drop={1 - pr(t, pins - 0.3 + i * 0.18, pins + i * 0.18, ei)} /> : null))}
-        {showThread && <Pencil t={t} x={Pp[0]} y={Pp[1]} s={0.85} a={22 + sn(t, 1.1) * 4} mood={t > same ? 'joy' : t > wan && t < wan + 1.5 ? 'dizzy' : 'calm'} />}
+        {showThread && <Pencil t={t} x={Pp[0]} y={Pp[1]} s={0.66} a={22 + sn(t, 1.1) * 4} mood={t > same ? 'joy' : t > wan && t < wan + 1.5 ? 'dizzy' : 'calm'} />}
         {/* the two pieces, laid end to end: one grows as the other shrinks */}
         {bars > 0 && (
           <g opacity={bars} transform={`translate(0 ${(1 - bars) * 40})`}>
@@ -593,6 +630,7 @@ const S6: React.FC<T> = ({t}) => {
           </g>
         )}
       </Place>
+      <Cameo t={t} id="tara_think" x={1660} y={840 + sn(t, 2.4) * 6} r={86} mood={t > same ? 'happy2' : t > wan && t < wan + 1.5 ? 'shock' : 'calm'} lx={-0.6} />
       <Pop t={t} a={same - 0.05} x={960} y={140} s={92} c={GOLD} edge={NAVY}>
         SAME LENGTH
       </Pop>
@@ -661,6 +699,7 @@ const S7: React.FC<T> = ({t}) => {
             <circle cx={Pp[0]} cy={Pp[1]} r={20} fill={GOLD} stroke={INK} strokeWidth={5} />
             {t > num - 0.3 &&
               [[f1, d1, CORAL], [f2, d2, ROYAL]].map(([f, d, c]: any, i) => {
+                if (d < 7) return null;
                 const mx = (f[0] + Pp[0]) / 2,
                   my = (f[1] + Pp[1]) / 2 + (Pp[1] < e.y ? 50 : -50);
                 return (
@@ -698,6 +737,10 @@ const S7: React.FC<T> = ({t}) => {
         )}
       </Floor>
       {bk > 0 && <Book x={300} y={360} s={bk} />}
+      {showP && (() => {
+        const [X, Y] = proj(v, Pp[0], Pp[1]);
+        return <Cameo t={t} id="tara_think" x={X} y={Y + (Y < 540 ? 86 : -86)} r={56} mood="happy2" lx={X < 960 ? 0.6 : -0.6} />;
+      })()}
       {card > 0 && t < maj + 0.2 && (
         <g transform={`translate(960 150) scale(${card})`}>
           <rect x={-330} y={-62} width={660} height={124} rx={62} fill="#fffaf0" stroke={INK} strokeWidth={6} />
@@ -756,7 +799,7 @@ const S8: React.FC<T> = ({t}) => {
     const v =
       shot === 1
         ? fly(t, [[oth - 0.2, 600, 820, 1.4], [chair - 0.2, 900, 820, 1.32], [chair + 0.5, 960, 760, 1.2], [neel, 960, 760, 1.22]])
-        : fly(t, [[nani - 0.2, 980, 820, 1.5], [pin - 0.2, 1040, 880, 1.6], [LE(8) + 0.6, 1020, 840, 1.55]]);
+        : fly(t, [[nani - 0.2, 960, 620, 1.3], [pin - 0.2, 1010, 700, 1.36], [LE(8) + 0.6, 1000, 680, 1.34]]);
     const xUnder = at('nani_sit', 960, 1030, NANI_GH, 470, 1330);
     const cush = at('nani_sit', 960, 1030, NANI_GH, 560, 1020);
     const peek = pr(t, pin - 0.35, pin + 0.1, back);
@@ -888,13 +931,13 @@ const S9: React.FC<T> = ({t}) => {
   const dive = wh - 0.3;
   if (t < dive) {
     const cush = at('nani_sit', 960, 1030, NANI_GH, 560, 1020);
-    const v = fly(t, [[L(9) - 0.4, 1040, 860, 1.55], [dive, 1040, 900, 1.6]]);
+    const v = fly(t, [[L(9) - 0.4, 900, 720, 1.25], [dive, 980, 760, 1.36]]);
     return (
       <g>
         <Paint />
         <ChairSet t={t} v={v}>
-          <TeaTable t={t} x={560} y={1030} s={1.5} />
-          <Actor t={t} id="nani_sit" x={960} y={1030} gh={NANI_GH} mood="sly" lx={0.5} ly={0.5} />
+          <Actor t={t} id="nani_sit" x={960} y={1030} gh={NANI_GH} mood="sly" lx={-0.3} ly={0.6} />
+          <Actor t={t} id="tara_kneel" x={520} y={1050} gh={700} mood={t > why ? 'worry' : 'calm'} lx={0.6} ly={0.4} />
           <clipPath id="cushion9">
             <rect x={cush[0] - 20} y={cush[1]} width={200} height={300} />
           </clipPath>
@@ -923,7 +966,7 @@ const S9: React.FC<T> = ({t}) => {
         {t > leav && <FocusRays t={t} s={s} />}
         <HallMarks t={t} nani={{mood: arrive > 0 ? 'laugh' : 'calm'}} />
         {arrive > 0 && <Glow x={F2[0]} y={F2[1]} r={120 + 60 * arrive + 10 * sn(t, 0.3)} c="#fff6b0" />}
-        {t > wh && t < spr + 1 && <Whisp t={t} pts={arc3([F1[0] + 40, F1[1] - 120], [F1[0] + 60, F1[1] - 40], F1)} s={go(t, wh, 300)} r={20} />}
+        {t > wh && t < leav && <Whisp t={t} pts={arc3([F1[0] + 40, F1[1] - 120], [F1[0] + 60, F1[1] - 40], [F1[0] + 30, F1[1] - 30 - Math.abs(sn(t, 0.6)) * 30])} s={go(t, wh, 300)} r={22} />}
       </Floor>
       <Pop t={t} a={habit - 0.05} b={oth + 1.2} x={960} y={130} s={80} c="#fff4d8" edge={PLUM}>
         THE ELLIPSE HABIT
@@ -956,12 +999,12 @@ const S10: React.FC<T> = ({t}) => {
         <ChairSet t={t} v={v} glow={glow}>
           <TeaTable t={t} x={560} y={1030} s={1.5} />
           <Actor t={t} id="nani_sit" x={960} y={1030} gh={NANI_GH} mood="happy2" shut={0.45} lx={-0.4} />
-          {[...Array(12)].map((_, i) => {
-            const g = (i / 12) * Math.PI * 2,
+          {[...Array(9)].map((_, i) => {
+            const g = -Math.PI * 0.62 + (i / 8) * Math.PI * 1.1,
               st: P = [E[0] + Math.cos(g) * 1100, E[1] + Math.sin(g) * 650],
-              q = ((t - cut) * 0.9 + 0) % 1,
-              k = eo(q);
-            return <path key={i} d={`M${mix(st[0], E[0], k * 0.75)} ${mix(st[1], E[1], k * 0.75)}L${mix(st[0], E[0], k)} ${mix(st[1], E[1], k)}`} stroke={i % 2 ? MINT : GOLD} strokeWidth={10} strokeLinecap="round" opacity={0.9 * Math.sin(q * Math.PI)} />;
+              q = ((t - cut) * 0.9 + i * 0.04) % 1,
+              k = eo(q) * 0.93;
+            return <path key={i} d={`M${mix(st[0], E[0], k * 0.7)} ${mix(st[1], E[1], k * 0.7)}L${mix(st[0], E[0], k)} ${mix(st[1], E[1], k)}`} stroke={i % 2 ? MINT : GOLD} strokeWidth={10} strokeLinecap="round" opacity={0.9 * Math.sin(q * Math.PI)} />;
           })}
           <Glow x={E[0]} y={E[1]} r={(90 + 30 * sn(t, 0.25)) * pr(t, ear - 0.3, ear + 0.2, back)} c="#fff8c0" />
           {t > ear && <Sparks t={t} n={12} x={E[0] - 70} y={E[1] - 70} w={140} h={140} c="#fffbe0" />}
@@ -995,10 +1038,10 @@ const S10: React.FC<T> = ({t}) => {
           </g>
         )}
         {t > t34 - 0.2 &&
-          RAYS.filter((_, i) => i % 3 === 0).map((g, i) => {
+          RAYS.filter((g) => fromF1(g)[0] > 450 && fromF1(g)[0] < 1450).slice(0, 4).map((g, i) => {
             const P = fromF1(g);
             return (
-              <g key={i} transform={`translate(${P[0]} ${P[1] + (P[1] < EL.y ? -50 : 50)}) scale(${popIn(t, t34 - 0.2 + i * 0.12)})`}>
+              <g key={i} transform={`translate(${P[0]} ${P[1] + (P[1] < EL.y ? 56 : -56)}) scale(${popIn(t, t34 - 0.2 + i * 0.12)})`}>
                 <rect x={-80} y={-32} width={160} height={64} rx={32} fill="#fffaf0" stroke={ROYAL} strokeWidth={5} />
                 <Txt x={0} y={16} s={44} c={NAVY}>
                   34 m
@@ -1014,7 +1057,8 @@ const S10: React.FC<T> = ({t}) => {
           <Clock x={0} y={0} r={80} f={cl((t - tenth) / 1.2) * 0.1 * 10 > 1 ? 1 : cl((t - tenth) / 1.2)} label="0.1 s" />
         </g>
       )}
-      <Txt x={960} y={1050} s={30} c={NAVY} o={0.85}>
+      <rect x={330} y={1000} width={1260} height={56} rx={28} fill="#fffaf0" opacity={0.85} />
+      <Txt x={960} y={1039} s={32} c={NAVY}>
         simplified: real halls also need the right ceiling, and a crowd scatters sound
       </Txt>
     </g>
@@ -1113,9 +1157,9 @@ const S12: React.FC<T> = ({t}) => {
   const E0 = 15 / 17;
   // the slider: from the hall, down to a circle, and back
   const e = t < zero - 0.3 ? E0 : t < hall - 0.3 ? mix(E0, 0, pr(t, zero - 0.3, zero + 1.1, eio)) : mix(0, E0, pr(t, hall - 0.3, hall + 0.9, eio));
-  const A = 470,
+  const A = 400,
     cx = 960,
-    cy = 600,
+    cy = 540,
     B = A * Math.sqrt(1 - e * e),
     C = A * e;
   const stretch = how < t ? 1 + 0.06 * Math.sin(cl((t - how) / 1.2) * Math.PI * 3) * (1 - cl((t - how) / 1.2)) : 1;
@@ -1157,19 +1201,25 @@ const S12: React.FC<T> = ({t}) => {
             </Txt>
           </g>
         )}
-        {t > half - 0.3 && t < sev && <Txt x={cx - 260} y={cy + 106} s={40} c={NAVY} o={pr(t, half - 0.3, half)}>half the major axis</Txt>}
+        {t > half - 0.3 && t < sev && (
+          <Txt x={cx + A / 2} y={cy + 106} s={40} c={NAVY} o={pr(t, half - 0.3, half)}>
+            half the major axis
+          </Txt>
+        )}
+        <Cameo t={t} id="nani_sit" x={1500} y={860} r={78} mood={t > rug ? 'laugh' : 'sly'} lx={-0.6} />
+        <Cameo t={t} id="tara_think" x={420} y={860} r={78} mood={t > zero && t < hall ? 'shock' : 'happy2'} lx={0.6} />
         {/* the slider */}
         {t > zero - 0.5 && (
           <g opacity={pr(t, zero - 0.5, zero)}>
-            <rect x={560} y={940} width={800} height={20} rx={10} fill="#f3e2c0" stroke={INK} strokeWidth={4} />
-            <circle cx={560 + 800 * e} cy={950} r={28} fill={GOLD} stroke={INK} strokeWidth={5} />
-            <Txt x={560} y={915} s={42} c={NAVY}>
+            <rect x={640} y={975} width={640} height={20} rx={10} fill="#f3e2c0" stroke={INK} strokeWidth={4} />
+            <circle cx={640 + 640 * e} cy={985} r={28} fill={GOLD} stroke={INK} strokeWidth={5} />
+            <Txt x={600} y={1000} s={42} c={NAVY}>
               0
             </Txt>
-            <Txt x={1360} y={915} s={42} c={NAVY}>
+            <Txt x={1320} y={1000} s={42} c={NAVY}>
               1
             </Txt>
-            <Txt x={560 + 800 * e} y={1010} s={44} c={NAVY}>
+            <Txt x={640 + 640 * e} y={950} s={44} c={NAVY}>
               {`e = ${e.toFixed(2)}`}
             </Txt>
           </g>
@@ -1280,8 +1330,7 @@ const S13: React.FC<T> = ({t}) => {
    14  So Tara moves the dessert table, and the bhangra is a total surprise. Later, on the old spot, she whispers, I know your trick. From thirty metres away, through the band, Nani whispers back. I chose this chair in nineteen eighty-five.
    ====================================================================== */
 const S14: React.FC<T> = ({t}) => {
-  const mov = wd(14, 'moves'),
-    bh = wd(14, 'bhangra'),
+  const bh = wd(14, 'bhangra'),
     sur = wd(14, 'surprise'),
     later = wd(14, 'Later'),
     know = wd(14, 'know'),
@@ -1300,7 +1349,6 @@ const S14: React.FC<T> = ({t}) => {
           ))}
         </Place>
         <Layer v={v}>
-          {t > mov - 0.2 && t < bh && <Cake x={960} y={880} s={1.6} />}
           {[...Array(7)].map((_, i) => {
             const on = t > bh - 0.4;
             return on ? <Dancer key={i} t={t} x={260 + i * 230} y={960 + (i % 2) * 40} s={1.5 * popIn(t, bh - 0.4 + i * 0.06)} c={[CORAL, ROYAL, ROSE, MARI, PLUM, CORAL, ROYAL][i]} up={Math.abs(sn(t, 0.55, i / 7)) * 70} seed={i} /> : null;
@@ -1357,7 +1405,7 @@ const S14: React.FC<T> = ({t}) => {
         {t > e85 - 0.2 && (
           <g>
             <Glow x={plate[0]} y={plate[1]} r={110} c="#ffe9a0" o={pr(t, e85 - 0.2, e85 + 0.3)} />
-            <Plate x={plate[0]} y={plate[1]} s={0.55 * popIn(t, e85 - 0.2)} text="1985" shine={((t - e85) * 0.5) % 1.6} />
+            <Plate x={plate[0]} y={plate[1]} s={0.72 * popIn(t, e85 - 0.2)} text="1985" shine={((t - e85) * 0.5) % 1.6} />
           </g>
         )}
         {t > back2 && <Whisp t={t} pts={home} s={go(t, back2, 700)} r={22} c="#ffc0d4" mood="joy" />}
@@ -1366,7 +1414,7 @@ const S14: React.FC<T> = ({t}) => {
       <Bubble t={t} a={chose - 0.4} b={LE(14) + 1.9} x={1430} y={300} tx={mth[0] + 40} ty={mth[1]} s={58} whisper>
         I chose this chair in 1985.
       </Bubble>
-      <Recap t={t} a={LE(14) + 2.1} rows={['Ellipse: distances to the 2 foci add up', 'That sum = the major axis = 2a', 'Focus, wall, focus: always the same length', 'Eccentricity e = c / a, and 0 is a circle']} />
+      <Recap t={t} a={LE(14) + 2.1} rows={['Ellipse: distances to the 2 foci add up', 'That sum = the major axis = 2a', 'Focus, wall, focus: always the same length', 'Eccentricity e = c / a, and 0 is a circle', 'The Sun sits at one focus of our orbit']} />
     </g>
   );
 };
