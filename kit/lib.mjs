@@ -43,6 +43,32 @@ export function open(name) {
 /** true when a file is there and is not an empty leftover */
 export const made = (f) => fs.existsSync(f) && fs.statSync(f).size > 0;
 
+/** megabytes left on the disk that holds this folder */
+export const freeMB = (dir = ROOT) => {
+  const d = fs.statfsSync(dir);
+  return (d.bavail * d.bsize) / 1e6;
+};
+
+/** How long a film will be and what it will cost, before anything is bought. Measured on 36 finished films (110 to 225 s). */
+export function estimate(film, sheets) {
+  const speed = film.conf.speed ?? 1.05,
+    pauses = film.conf.pauses || {},
+    words = film.lines.map((l) => l.split(/\s+/).filter(Boolean).length);
+  let t = 0.5;
+  const starts = words.map((w, i) => {
+    const a = t;
+    t += (w / (WPM * speed)) * 60 + (pauses[i] ?? pauses.default ?? 0.7);
+    return a;
+  });
+  const n = words.reduce((a, b) => a + b, 0),
+    seconds = t + (film.conf.ending ?? 5.5),
+    n3 = sheets ?? 3;
+  const cost = {pictures: n3 * 0.14, voice: n * 0.0006, music: 0.1, 'cloud render': seconds * 0.0018};
+  return {seconds, starts, words: n, sheets: n3, cost, total: Object.values(cost).reduce((a, b) => a + b, 0)};
+}
+/** words a minute while the narrator is speaking, at "speed": 1 (kit/py/timing.py uses the same number) */
+export const WPM = 156;
+
 /** money spent on this film so far, with a hard cap from film.json ("budget", in US dollars) */
 export function wallet(film) {
   const f = film.at('data/spend.json');
@@ -53,8 +79,7 @@ export function wallet(film) {
     total: () => load().reduce((a, b) => a + b.cost, 0),
     hold(x, what) {
       // a full disk loses what was just paid for, so look before paying
-      const d = fs.statfsSync(film.dir);
-      if (d.bavail * d.bsize < 7e8) stop(`Less than 700 MB of disk space is left. Make room first; ${what} was not bought.`);
+      if (freeMB(film.dir) < 700) stop(`Less than 700 MB of disk space is left. Make room first; ${what} was not bought.`);
       if (this.total() + held + x > cap) {
         console.log(
           `! Skipped ${what}: it could pass this film's budget of $${cap} ($${this.total().toFixed(2)} spent). Raise "budget" in film.json to allow it.`,
