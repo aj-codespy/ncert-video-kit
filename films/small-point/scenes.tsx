@@ -107,12 +107,12 @@ const S1: React.FC<T> = ({t}) => {
     [marble - 0.2, 980, 690, 1.3],
     [chand, 960, 380, 1.4],
     [car + 0.3, 960, 360, 1.45],
-    [thou - 0.1, 980, 640, 1.2],
-    [printer, 900, 600, 1.18],
+    [thou - 0.1, 980, 590, 1.18],
+    [printer, 900, 580, 1.16],
     [dot + 0.2, 760, 560, 1.4],
     [smile + 0.2, 820, 600, 1.3],
-    [harm, 760, 640, 1.3],
-    [LE(1) + 0.6, 620, 740, 1.55],
+    [harm, 760, 620, 1.3],
+    [LE(1) + 0.6, 640, 570, 1.4],
   ]);
   const bow = t < tea,
     BX = 960,
@@ -180,7 +180,7 @@ const S1: React.FC<T> = ({t}) => {
         {t > harm - 0.1 && <Dot t={t} x={gx} y={gy + 2 - Math.abs(sn(t, 0.7)) * 4 * pr(t, dot3, dot3 + 0.3)} r={15 * popIn(t, harm - 0.1)} mood={t > dot3 ? 'worry' : 'calm'} lx={0.6} ly={-0.4} />}
         <Motes t={t} n={34} c="#fff3c0" o={0.6} r={3} />
       </Set>
-      <Card t={t} a={dot + 0.1} b={only + 0.3} x={600} y={300} s={56} text="no dot!" fg="#c8323c" r={-4} />
+      <Card t={t} a={dot + 0.1} b={only + 0.3} x={820} y={170} s={56} text="no dot!" fg="#c8323c" r={-4} />
     </g>
   );
 };
@@ -239,7 +239,7 @@ const S2: React.FC<T> = ({t}) => {
           <Guest key={i} t={t} ch="0" x={x} y={Y} h={H * popIn(t, without + 0.45 + i * 0.1)} col="teal" seed={i + 7} lx={-0.5} go={t > join - 0.1 && t < join + 0.9 ? 1 : 0} mood={t > two && t < join ? 'shock' : t > lakh ? 'laugh' : 'calm'} bag={false} />
         ))}
         {t > two && t < join + 0.4 && after.map((x, i) => <circle key={i} cx={x} cy={Y - 130} r={110} fill="none" stroke={GOLD} strokeWidth={8} strokeDasharray="20 14" opacity={fade(t, two, join + 0.2)} />)}
-        {dotGone < 1 && <Dot t={t} x={dx} y={dy} r={40 * popIn(t, without + 0.4)} mood={t > point - 0.4 ? 'shock' : 'happy'} legs={dotGone === 0} a={dotGone * 540} />}
+        {dotGone < 1 && <Dot t={t} x={dx} y={dy} r={50 * popIn(t, without + 0.4)} mood={t > point - 0.4 ? 'shock' : 'happy'} legs={dotGone === 0} a={dotGone * 540} />}
         {t > whole && (
           <g opacity={fade(t, whole, LE(2) + 2)}>
             <path d={`M340 ${Y + 18}V${Y + 34}H${after[1] + 70}V${Y + 18}`} fill="none" stroke={GOLD} strokeWidth={10} strokeLinejoin="round" strokeDasharray={`${pr(t, whole, whole + 0.6) * 1100} 2000`} />
@@ -327,13 +327,10 @@ const S3: React.FC<T> = ({t}) => {
         {t > point - 0.2 && <g transform={`translate(0 ${dropY - 1046})`}><Desk x={1770} y={1046} s={0.95} o={t < land ? 1 : 0} /></g>}
         {t > land && <Poof t={t} a={land} x={1770} y={1040} r={170} n={12} c="#fff3d8" />}
         {t > land + 0.3 && <Dot t={t} x={1770} y={1046 - 133 * 0.95 - 30 - Math.abs(Math.sin((t - land - 0.3) * 5)) * 30 * Math.exp(-(t - land - 0.3) * 2)} r={30 * popIn(t, land + 0.3)} mood={t > thou ? 'laugh' : 'happy'} lx={-0.7} />}
-        {t > ten - 0.05 &&
-          [0, 1, 2].map((i) => (
-            <Ten key={i} t={t} a={ten + i * 0.22} x={(ROOMS[i].x + ROOMS[i + 1].x) / 2} y={1046 - ROOMS[i + 1].h * 0.55 - 40} s={44} />
-          ))}
         <Motes t={t} n={24} c="#fff0b8" o={0.5} r={3} />
       </Set>
-      <Txt x={1640} y={150} s={34} c="#6b4a3a" o={t > each ? 0.9 : 0}>
+      <Ten t={t} a={ten} x={1420} y={260} s={64} text="×10 each" />
+      <Txt x={1420} y={360} s={34} c="#6b4a3a" o={t > ten ? 0.9 : 0}>
         not to scale
       </Txt>
     </g>
@@ -504,13 +501,13 @@ const S5: React.FC<T> = ({t}) => {
     [zoya + 0.2, DESKX - 640, 600, 1.06],
     [other + 0.2, DESKX - 500, 610, 1.08],
     [there + 0.3, rx(-2), 640, 1.3],
-    [smaller + 0.4, rx(-2.4), 760, 1.5],
+    [smaller + 0.4, rx(-2.1), 740, 1.4],
     [rupee - 0.3, rx(-2), 640, 1.15],
     [rupee + 0.9, rx(-1.6), 600, 1.05],
     [tenth2, rx(-1.6), 600, 1.08],
     [LE(5) + 0.6, rx(-1.6), 600, 1.12],
   ]);
-  const BX = DESKX - 520,
+  const BX = DESKX - 400,
     [hx, hy] = at('bhalla_smile', BX, FY, 800, 905, 430),
     ZX = DESKX - 1300 + 250 * pr(t, zoya - 0.4, zoya + 0.3, eo);
   const cx = rx(-1.6),
@@ -578,7 +575,7 @@ const S5: React.FC<T> = ({t}) => {
         )}
         <Motes t={t} n={28} c="#fff3c8" o={0.5} r={3} />
       </Hall>
-      <Card t={t} a={small} b={zoya - 0.1} x={760} y={200} s={60} text="small change!" tail={-100} />
+      <Card t={t} a={small} b={zoya - 0.1} x={1380} y={240} s={60} text="small change!" tail={-160} />
       <Card t={t} a={tenth} b={tenth2 - 0.2} x={1420} y={240} s={84} text="0.1" fg={PLUM} />
       <Card t={t} a={paise} b={tenth2 - 0.2} x={1420} y={400} s={58} text="10 paise" />
       <Card t={t} a={hund} x={1440} y={260} s={84} text="0.01" fg={PLUM} />
@@ -729,11 +726,11 @@ const S7: React.FC<T> = ({t}) => {
           </g>
         )}
         <Motes t={t} n={26} c="#fff0b8" o={0.55} r={3} />
+        <Card t={t} a={disc - 0.1} b={bows - 0.1} x={900} y={250} s={56} text="a discount?" tail={-150} />
+        <Card t={t} a={five - 0.1} b={make - 0.1} x={1000} y={230} s={66} text="0.25 off" tail={120} />
+        <Card t={t} a={three - 0.1} b={agrees} x={860} y={250} s={80} text="0.3" fg={PLUM} tail={-90} />
+        <Card t={t} a={once} b={much - 0.1} x={1010} y={190} s={60} text="at once!" tail={140} />
       </Set>
-      <Card t={t} a={disc - 0.1} b={bows - 0.1} x={600} y={240} s={60} text="a discount?" tail={60} />
-      <Card t={t} a={five - 0.1} b={make - 0.1} x={1240} y={210} s={80} text="0.25 off" tail={-60} />
-      <Card t={t} a={three - 0.1} b={agrees} x={620} y={220} s={92} text="0.3" fg={PLUM} tail={40} />
-      <Card t={t} a={once} b={much - 0.1} x={1240} y={210} s={70} text="at once!" tail={-60} />
     </g>
   );
 };
@@ -808,13 +805,9 @@ const S8: React.FC<T> = ({t}) => {
             </g>
           ))}
           {t > compare && <Hop x0={250} y0={595} x1={250 + 800 * sweep} y1={595} bend={0} p={1} w={10} />}
-          <Ten t={t} a={decide} x={BCOL[2]} y={392} s={46} text="3 > 2" c={PLUM} />
+          <Ten t={t} a={decide} x={620} y={392} s={40} text="3 > 2" c={PLUM} />
         </g>
-        <Who t={t} id="zoya_point" x={1460} y={1062} h={900} flip mood={t < more ? 'shut' : t > decide ? 'smug' : 'calm'} lx={0.6} ly={-0.4} seed={0.8} />
-        {t < more + 0.4 && [0, 1, 2].map((i) => {
-          const q = cl((t - sighs - i * 0.15) / 1.2);
-          return q > 0 && q < 1 ? <ellipse key={i} cx={1470 - q * 110} cy={520 - q * 30 + i * 10} rx={18 + q * 20} ry={10 + q * 8} fill="#ffffff" opacity={(1 - q) * 0.8} /> : null;
-        })}
+        <Who t={t} id="zoya_point" x={1460} y={1062} h={900} flip sq={t > sighs && t < more ? 0.025 * Math.sin(pr(t, sighs, more) * Math.PI) : 0} mood={t < more ? 'shut' : t > decide ? 'smug' : 'calm'} lx={0.6} ly={-0.4} seed={0.8} />
         <Motes t={t} n={22} c="#fff0b8" o={0.5} r={3} />
       </Set>
       <Card t={t} a={wd(8, 'uncle')} b={more + 0.3} x={1180} y={240} s={62} text="you gave more!" tail={120} />
@@ -867,7 +860,7 @@ const S9: React.FC<T> = ({t}) => {
         {t > thirty - 0.2 && (
           <g>
             <Stack x={330} y={1050} n={30 * st} r={60} h={14} />
-            <Stack x={1790} y={1050} n={(t > twenty ? 25 : 0) * pr(t, twenty - 0.2, twenty + 1, eo)} r={60} h={14} />
+            <Stack x={1745} y={1050} n={(t > twenty ? 25 : 0) * pr(t, twenty - 0.2, twenty + 1, eo)} r={60} h={14} />
           </g>
         )}
         <Motes t={t} n={26} c="#fff3c0" o={0.55} r={3} />
@@ -1166,8 +1159,8 @@ const S12: React.FC<T> = ({t}) => {
             )}
           </g>
         )}
-        <Dot t={t} x={t < much ? 1330 : mix(1330, 820, pr(t, much - 0.3, much + 0.4, eo)) + bump} y={t < much ? 1030 : 1030} r={52 * popIn(t, L(12) + 0.1)} legs mood={t < always + 0.5 ? 'happy' : t < over ? 'worry' : t > anyway ? 'laugh' : t > comma ? 'shock' : 'happy'} lx={t > much ? 0.7 : -0.5} a={t > anyway ? sn(t, 0.8) * 8 : 0} />
-        {t > much - 0.2 && <CommaGuy t={t} x={cx - 180 - bump} y={1000} r={52} mood={t > anyway ? 'happy' : t > comma && t < job ? 'shock' : 'calm'} a={t > anyway ? -sn(t, 0.8) * 8 : -6} />}
+        <Dot t={t} x={t < much ? 1330 : mix(1330, 820, pr(t, much - 0.3, much + 0.4, eo)) + bump} y={mix(930, 1010, pr(t, much - 0.3, much + 0.4, eo))} r={52 * popIn(t, L(12) + 0.1)} legs mood={t < always + 0.5 ? 'happy' : t < over ? 'worry' : t > anyway ? 'laugh' : t > comma ? 'shock' : 'happy'} lx={t > much ? 0.7 : -0.5} a={t > anyway ? sn(t, 0.8) * 8 : 0} />
+        {t > much - 0.2 && <CommaGuy t={t} x={cx - 180 - bump} y={985} r={52} mood={t > anyway ? 'happy' : t > comma && t < job ? 'shock' : 'calm'} a={t > anyway ? -sn(t, 0.8) * 8 : -6} />}
         {t > comma && <Poof t={t} a={comma} x={920} y={1010} r={80} n={8} c="#fff6d8" />}
         <Motes t={t} n={30} c="#ffe9a8" o={0.6} r={3} />
       </Set>
@@ -1204,7 +1197,7 @@ const S13: React.FC<T> = ({t}) => {
         fly(t, [
           [L(13) - 0.3, 700, 600, 1.15],
           [changed + 0.3, 640, 620, 1.22],
-          [printer, 1100, 600, 1.12],
+          [printer, 1100, 570, 1.12],
           [big - 0.2, 1240, 640, 1.35],
           [gold + 0.3, 1240, 640, 1.42],
           [brings, 760, 640, 1.12],
@@ -1352,7 +1345,7 @@ const S14: React.FC<T> = ({t}) => {
             </g>
             <g transform={`translate(${BX} ${BY}) scale(.8) translate(${-BX} ${-BY})`}>
             {['7', '0', '0', '0', '0'].map((d, i) => {
-              const x = DX(i) + (i >= dpos ? 46 : 0);
+              const x = DX(i) + 46 * cl(i - dpos + 1);
               return (
                 <text key={i} x={x} y={BY + 80} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={88} fill={NAVY}>
                   {d}
@@ -1362,7 +1355,7 @@ const S14: React.FC<T> = ({t}) => {
             <g>
               {showMove && <Hop x0={DX(3) - 8} y0={BY + 2} x1={DX(2) - 8} y1={BY + 2} bend={-50} p={hop1} w={7} />}
               {showMove && <Hop x0={DX(2) - 8} y0={BY + 2} x1={DX(1) - 8} y1={BY + 2} bend={-50} p={hop2} w={7} />}
-              <circle cx={DX(dpos) - 7} cy={BY + 62 - (Math.sin(hop1 * Math.PI) + Math.sin(hop2 * Math.PI)) * 50} r={20} fill="url(#gGold)" stroke={INK} strokeWidth={4} />
+              <circle cx={DX(dpos) - 7} cy={BY + 62 - (Math.sin(hop1 * Math.PI) + Math.sin(hop2 * Math.PI)) * 80} r={20} fill="url(#gGold)" stroke={INK} strokeWidth={4} />
               <Gleam t={t} x={DX(dpos) - 22} y={BY + 52} r={26} a={seven} per={1.6} />
             </g>
             </g>
