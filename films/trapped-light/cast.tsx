@@ -18,13 +18,13 @@ export const outAngle = (a: number, n = N_WATER) => {
 const skin = '#d4905f',
   brow = '#1e1a22';
 const PEOPLE = {
-  meher_swim: {face: [990, 170, 27], skin, brow, mouth: false, size: 1.05, tilt: -4},
-  meher_float: {face: [372, 168, 33], skin, brow, size: 1.2, tilt: -30},
-  meher_aim: {face: [376, 152, 33], skin, brow, size: 1.18, tilt: -6},
-  meher_edge: {face: [455, 192, 47], skin, brow, size: 1.55},
-  nani_sip: {face: [633, 184, 43], skin: '#dc9e70', brow: '#8d8d96', lips: '#b8455a', size: 1.25, tilt: -3},
-  nani_ring: {face: [362, 184, 56], skin: '#e3a578', brow: '#8d8d96', lips: '#b8455a', size: 1.3},
-  nani_call: {face: [484, 176, 49], skin: '#e0a274', brow: '#8d8d96', lips: '#b8455a', size: 1.4, tilt: 4},
+  meher_swim: {face: [990, 170, 27], skin, brow, mouth: false, size: 1.2, tilt: -4},
+  meher_float: {face: [372, 168, 33], skin, brow, size: 1.45, tilt: -30},
+  meher_aim: {face: [376, 152, 33], skin, brow, size: 1.4, tilt: -6},
+  meher_edge: {face: [455, 192, 47], skin, brow, size: 1.7},
+  nani_sip: {face: [633, 184, 43], skin: '#dc9e70', brow: '#8d8d96', lips: '#b8455a', size: 1.45, tilt: -3},
+  nani_ring: {face: [362, 184, 56], skin: '#e3a578', brow: '#8d8d96', lips: '#b8455a', size: 1.5},
+  nani_call: {face: [484, 176, 49], skin: '#e0a274', brow: '#8d8d96', lips: '#b8455a', size: 1.55, tilt: 4},
 } satisfies Record<string, Person>;
 export type Who = keyof typeof PEOPLE;
 export const {Kid, at} = makePeople(PEOPLE as Record<Who, Person>, 'nani_ring');
@@ -62,6 +62,15 @@ export const Paint: React.FC = () => (
       <stop offset=".35" stopColor="#dfe9f2" />
       <stop offset=".7" stopColor="#a8bccd" />
       <stop offset="1" stopColor="#eef5fb" />
+    </linearGradient>
+    <linearGradient id="pChrome" x1="0" x2=".35" y1="0" y2="1">
+      <stop offset="0" stopColor="#ffffff" />
+      <stop offset=".18" stopColor="#b9c9d8" />
+      <stop offset=".34" stopColor="#f4f9fd" />
+      <stop offset=".52" stopColor="#8ea4b9" />
+      <stop offset=".7" stopColor="#eef5fb" />
+      <stop offset=".86" stopColor="#a7bbcd" />
+      <stop offset="1" stopColor="#ffffff" />
     </linearGradient>
     <radialGradient id="pMango" cx=".35" cy=".3" r=".85">
       <stop offset="0" stopColor="#fff3a0" />
@@ -310,12 +319,12 @@ export const Torch: React.FC<{t: number; x: number; y: number; a: number; s?: nu
     <path d="M-110 -9H-50" stroke="#fff" strokeWidth={4} strokeLinecap="round" opacity={0.7} />
     {on > 0.05 && <Glow x={16} y={0} r={70} c="#fff3b0" o={on} />}
     {tag > 0 && (
-      <g transform={`translate(-84 14) rotate(${70 + sn(t, 0.9) * 22})`} opacity={cl(tag)}>
-        <path d="M0 0L0 26" stroke={INK} strokeWidth={2.5} />
-        <g transform="translate(0 26) rotate(-90)">
-          <rect x={-6} y={-20} width={88} height={40} rx={8} fill="#fffaf0" stroke={INK} strokeWidth={3.5} />
-          <circle cx={4} cy={0} r={5} fill="none" stroke={INK} strokeWidth={2.5} />
-          <text x={46} y={10} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={28} fill="#e0463c">
+      <g transform={`translate(-84 14) rotate(${70 + sn(t, 0.9) * 22}) scale(${0.95 / s})`} opacity={cl(tag)}>
+        <path d="M0 0L0 22" stroke={INK} strokeWidth={3} />
+        <g transform="translate(0 22) rotate(-90)">
+          <rect x={-8} y={-23} width={104} height={46} rx={10} fill="#fffaf0" stroke={INK} strokeWidth={4} />
+          <circle cx={3} cy={0} r={4.5} fill="none" stroke={INK} strokeWidth={2.5} />
+          <text x={54} y={12} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={33} fill="#e0463c">
             NEW
           </text>
         </g>
