@@ -218,6 +218,14 @@ test(
     assert.match(m.stdout, /plays again/);
     const end = +m.stdout.match(/music plays until (\d+) s/)[1];
     assert.ok(Math.abs(end - T.length) <= 6, `music ends at ${end} s of ${T.length} s`);
+    // a scene that opens in a quiet moment has no whoosh and pop; the others keep theirs
+    assert.doesNotMatch(m.stdout, /opens quietly/);
+    const film = path.join(dir, 'film.json'),
+      conf = read(film);
+    write(film, {...conf, music: {...conf.music, dips: [{from: '3:start', to: '4:end', level: 0.3}]}});
+    const q = run('mix', 'zz-short-music');
+    assert.equal(q.status, 0, q.stdout + q.stderr);
+    assert.deepEqual(q.stdout.match(/line \d+ opens quietly/g), ['line 3 opens quietly', 'line 4 opens quietly']);
   }),
 );
 
