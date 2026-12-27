@@ -1,0 +1,30 @@
+{
+ "title": "Why Do Two Minuses Make a Plus?",
+ "chapter": "7-gegp2-02",
+ "topic": "Multiplying Integers",
+ "language": "en",
+ "voice": "american-male",
+ "speed": 1.05,
+ "budget": 2,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "integers",
+  "minus two",
+  "same signs",
+  "different signs",
+  "multiply",
+  "adding"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "3": 0.9,
+  "5": 1.1,
+  "9": 1.0,
+  "15": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a film shoot with a hero who is afraid of a very small dog, 118 BPM, D major. Mock-heroic brass, silent-film piano, snare, clapperboard hits, some phrases played as if backwards. 0-30s big hero theme that trips; 30-50s nine failed takes, each shorter; 50-70s rewind: the hero theme runs backwards and suddenly sounds splendid; 70-120s clean ticking logic; 120-165s busy comic set; 165-205s red-carpet finish, one shy last note."
+ }
+}
