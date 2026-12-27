@@ -418,7 +418,7 @@ const S3: React.FC<T> = ({t}) => {
     d1: P = [Math.sin(th2 * DEG), Math.cos(th2 * DEG)],
     w: P = [Math.cos(th1 * DEG), -Math.sin(th1 * DEG)],
     V = 270,
-    tau = Math.min(t - so, ref2 - so + 0.4),
+    tau = Math.min(t - so, wd(3, 'That') - so),
     mid: P = [820 - d0[0] * V * 2.0, SY - d0[1] * V * 2.0];
   const row = [0, 1, 2, 3, 4, 5].map((i) => {
     const o = (i - 2.5) * 90,
@@ -1119,7 +1119,7 @@ const S10: React.FC<T> = ({t}) => {
         <Shimmer t={t} y0={0} y1={260} n={50} c="#ffffff" o={0.4} />
       </Place>
       <Motes t={t} n={30} c="#ffffff" o={0.4} r={3} vy={-18} />
-      <Card t={t} a={wd(10, 'straight')} b={LE(10) + 1} x={proj(v, 1150, 520)[0]} y={proj(v, 1150, 520)[1]} s={50}>
+      <Card t={t} a={wd(10, 'straight')} b={LE(10) + 1} x={1400} y={210} s={54}>
         straight lines
       </Card>
     </g>
