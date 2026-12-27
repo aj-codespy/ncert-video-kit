@@ -1,0 +1,30 @@
+{
+ "title": "Is Your Samosa Really Indian?",
+ "chapter": "10-jess3-03",
+ "topic": "Food, Trade and Conquest: How the World Became Connected",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 2,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "silk routes",
+  "America",
+  "smallpox",
+  "immunity",
+  "silver",
+  "Ireland"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "6": 0.9,
+  "7": 1.2,
+  "10": 1.2,
+  "15": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a samosa in a passport office and the long story in its file, 106 BPM, D minor to D major. Harmonium, sitar plucks, muted brass, typewriter and rubber-stamp percussion, sea-shanty accordion. 0-35s dry office comedy; 35-65s caravans and sails, opening up; 65-100s jokes stop: low strings and one bell, respectful; 100-130s quiet, honest; 130-165s the comedy comes back gently; 165-215s warm and proud, ending on one stamp."
+ }
+}
