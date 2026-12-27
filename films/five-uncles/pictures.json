@@ -1,5 +1,141 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "clear sky blue, coral red, sunny yellow, crisp white, cream, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced, wide gaps between them. TOP ROW: four drawings of RIYA, then three of ARJUN. BOTTOM ROW: UNCLE LIFT, UNCLE PULL, UNCLE LUNCH, UNCLE PHONE, two drawings of UNCLE LOUD, then THE DOCTOR. The people and their fixed clothes, one strong colour each. RIYA: an Indian girl of fourteen, slim, glossy black hair in one long thick plait over her shoulder, a coral-red short-sleeved polo shirt with a white collar, slim white trousers, white sneakers. ARJUN: an Indian boy of twelve, a little shorter than Riya, short wavy black hair, a sunny-yellow short-sleeved polo shirt with a white collar, white trousers that end above the ankle, short white socks, white low sneakers; both his ankles are clearly visible and look normal. UNCLE LIFT: an Indian man of about forty-five, very broad shoulders, strong arms, short black hair, a cobalt-blue polo shirt, white trousers, white sneakers. UNCLE PULL: a tall slim Indian man of about fifty, black hair with grey at the temples combed back, a white shirt with the sleeves rolled to the elbow under a violet sleeveless cricket sweater, cream trousers, tan loafers. UNCLE LUNCH: a cheerful Indian man of about fifty-five, thick silver hair, a tangerine-orange knee-length linen kurta, slim white trousers, tan sandals. UNCLE PHONE: a stylish slim Indian man of about forty, a neat side parting, a navy-blue blazer over a pale-pink shirt, white trousers, brown loafers. UNCLE LOUD: an Indian man of about sixty, tall and upright, short white hair, a raspberry-red cricket blazer with white edges over a white shirt, white trousers, white sneakers. THE DOCTOR: an elegant Indian woman of about forty, black hair in a low smooth bun, a long white doctor's coat over a pale sky-blue blouse, navy trousers, navy flat shoes. Everyone is polished, well-groomed and good-looking, with warm natural skin, a big round head, neat hair and clean elegant clothes that fit well. All men are clean-shaven. Nobody wears glasses, a hat, a helmet or leg pads. The same person is identical in face, size, hair and clothes in every drawing. All hands are empty: no bat, ball, phone, plate, cushion, chair, bandage or ground drawn. Everybody looks healthy. Clear gaps between arms and body. No green anywhere on anybody. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "leave",
+     "draw": "Riya in a batting position seen from the front, body turned three-quarters to the left, knees a little bent, both fists held one above the other high beside her right shoulder as if lifting a cricket bat out of the way, head turned to the left, calm, no bat drawn"
+    },
+    {
+     "name": "walk",
+     "draw": "Riya seen from the side walking calmly to the right, a medium step, back straight, arms swinging a little"
+    },
+    {
+     "name": "point",
+     "draw": "Riya standing, turned three-quarters to the right, one arm stretched straight out to the right at shoulder height with one finger pointing, the other hand on her hip, very clear and calm"
+    },
+    {
+     "name": "sitby",
+     "draw": "Riya sitting on the ground, on nothing, turned three-quarters to the left, legs folded to one side, one hand resting on the ground, the other hand open in front of her, talking kindly"
+    },
+    {
+     "name": "run",
+     "draw": "Arjun seen from the side running to the right at full speed, long step, one arm forward, one arm back, both fists closed"
+    },
+    {
+     "name": "down",
+     "draw": "Arjun sitting on the ground, on nothing, seen from the side facing right, one leg stretched out flat to the right with the toes pointing up, the other knee bent, leaning back on both straight arms behind him"
+    },
+    {
+     "name": "umpire",
+     "draw": "Arjun sitting as if on an invisible chair, seen from the front, back straight, both arms stretched out sideways at shoulder height, perfectly level, one foot flat on the ground, the other leg stretched forward and a little to the side with the heel resting on nothing"
+    },
+    {
+     "name": "lift",
+     "draw": "Uncle Lift standing, turned three-quarters to the right, knees slightly bent, both forearms held out in front of him at waist height with open palms facing up, as if carrying a big pile"
+    },
+    {
+     "name": "pull",
+     "draw": "Uncle Pull turned three-quarters to the right, bending far forward from the waist with straight legs, both arms stretched forward and down, both hands curled as if to take hold of something small near his knees"
+    },
+    {
+     "name": "lunch",
+     "draw": "Uncle Lunch standing, turned three-quarters to the left, both hands held out in front of his chest side by side with open palms facing up, as if offering a wide plate, chest forward, proud"
+    },
+    {
+     "name": "phone",
+     "draw": "Uncle Phone standing, turned three-quarters to the right, one curled hand held against his ear as if holding a telephone, the other arm raised with an open hand, busy explaining"
+    },
+    {
+     "name": "loud",
+     "draw": "Uncle Loud standing, facing the viewer, leaning back a little, both hands cupped beside his mouth as if shouting across a field"
+    },
+    {
+     "name": "bowl",
+     "draw": "Uncle Loud seen from the side facing left in a big happy stride, one straight arm raised high above his head with an open hand, the other arm stretched forward, as if waving or bowling a ball"
+    },
+    {
+     "name": "doctor",
+     "draw": "the doctor standing, turned three-quarters to the left, one arm raised with an open upturned palm at shoulder height, showing something, the other arm relaxed a little away from her side"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four belong to the same elegant modern family home in north India on one clear, sunny winter day in full daylight. No chairs, no cricket stumps, no machines and no vehicles in any scene.",
+   "items": [
+    {
+     "name": "field",
+     "inset": 0.03,
+     "draw": "a wide family lawn on a sunny winter morning seen straight on: short, evenly mown bright-green grass, a long pale straw-coloured cricket pitch strip without any stumps lying across the lower middle from left to right, an elegant white two-storey villa with a long veranda far behind, tall trees, white and yellow chrysanthemum beds only at the far left and far right, a clear blue sky, a wide completely EMPTY lawn across the bottom third",
+     "blur": 9
+    },
+    {
+     "name": "grass",
+     "inset": 0.03,
+     "draw": "the same lawn seen from ground level, as low as an ankle: a smooth EMPTY strip of short sunny grass across the bottom third, a white boundary rope curving far behind it, soft trees and the white villa small in the distance, a huge clear blue sky, small white clouds",
+     "blur": 9
+    },
+    {
+     "name": "veranda",
+     "inset": 0.03,
+     "draw": "the deep white veranda of the villa seen straight on: a long lunch table with a white cloth, glass jugs, flowers and covered dishes standing against the back wall, tall open doors, blue-and-white floor tiles, potted palms only at the far left and far right, warm sunlight, a wide EMPTY tiled floor across the bottom third",
+     "blur": 9
+    },
+    {
+     "name": "gate",
+     "inset": 0.03,
+     "draw": "the front of the same villa garden seen from inside: a tall wide-open white iron gate exactly in the centre between two white pillars with bougainvillea, a clean sunny tree-lined residential street outside it without any vehicles, a wide EMPTY pale paved driveway across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four are in full bright daylight colours. Every wall, panel and surface is completely blank.",
+   "items": [
+    {
+     "name": "clinic",
+     "inset": 0.03,
+     "draw": "a bright modern hospital room seen straight on: cream and pale sky-blue walls, a big window with trees and sunshine at the far left, a white bed with a smooth pale-blue cover standing sideways at the far right, a large plain EMPTY softly glowing white light panel on the middle of the wall, potted plants, a wide EMPTY pale floor across the bottom third, no signs, no crosses, no symbols"
+    },
+    {
+     "name": "board",
+     "inset": 0.03,
+     "draw": "a big old-fashioned cricket scoreboard wall standing on a sunny lawn, seen straight on: one very large plain EMPTY white-painted wooden wall with a thin navy frame and a small navy roof fills almost the whole picture, no numbers, no letters, no lines on it, blue sky above, a narrow strip of short green grass along the bottom, a yellow flower bed only at the far left and far right"
+    },
+    {
+     "name": "inside",
+     "inset": 0.03,
+     "draw": "the inside of an ankle imagined as a glowing pastel landscape: one tall smooth rounded ivory-white cliff on the far left and one on the far right, soft peach and pink rolling hills behind them, warm pale golden light everywhere, a wide EMPTY gap in the middle between the two cliffs, a smooth flat peach-coloured ground across the bottom quarter, clean, friendly and dreamlike",
+     "blur": 9
+    },
+    {
+     "name": "city",
+     "inset": 0.03,
+     "draw": "a cheerful view over the rooftops of a big modern Indian city on a clear bright day, seen straight on: elegant white, cream and pastel apartment houses with many balconies and windows along the bottom half, small roof gardens, a huge EMPTY clear blue sky with a few white clouds across the upper half, no signs, no antennas in the middle"
+    }
+   ]
+  }
+ ]
 }
