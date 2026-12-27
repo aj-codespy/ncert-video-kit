@@ -300,14 +300,14 @@ const S2: React.FC<T> = ({t}) => {
           <Strand t={t} pa={PR} n={14} r={11} on={0} reveal={hang} seed={5} />
           {hang < 1 && hang > 0 && <path d={`M${fx} ${fy}q-30 60 -10 120`} stroke="#2d5a2a" strokeWidth={4} fill="none" />}
           <Shadow x={rx} y={ry} w={240} />
-          <Actor o={1 - pr(t, line + 0.3, line + 0.7)} t={t} id="rohan_reach" x={rx} y={ry - Math.abs(Math.sin(t * 5)) * 6 * (hang > 0 && hang < 1 ? 1 : 0)} h={640} mood={hang >= 1 ? 'smug' : 'focus'} lx={0.6} ly={-0.5} seed={0.2} />
+          <Actor o={t < line + 0.4 ? 1 : 0} t={t} id="rohan_reach" x={rx} y={ry - Math.abs(Math.sin(t * 5)) * 6 * (hang > 0 && hang < 1 ? 1 : 0)} h={640} mood={hang >= 1 ? 'smug' : 'focus'} lx={0.6} ly={-0.5} seed={0.2} />
           <Ladder t={t} pa={PI} gap={40} n={12} r={10} on={0} reveal={rails} rungs={rung} seed={6} />
           <Shadow x={ix} y={1040} w={240} />
           <Actor t={t} id="ishaan_join" x={ix} y={1040} h={640} mood="focus" lx={0.5} ly={0.6} seed={0.6} />
-          {t > line + 0.4 && (
+          {t >= line + 0.4 && (
             <g>
-              <Shadow x={560} y={1060} w={230} />
-              <Actor t={t} id="rohan_proud" x={560} y={1060} h={600} mood={t > all ? 'smug' : 'happy'} lx={0.8} sq={GOLDL} o={pr(t, line + 0.4, line + 0.8)} a={sn(t, 1.4) * 1.5} seed={0.4} />
+              <Shadow x={kf(t, [[line + 0.4, rx], [line + 1.6, 560]])} y={1060} w={230} />
+              <Actor t={t} id="rohan_proud" x={kf(t, [[line + 0.4, rx], [line + 1.6, 560]])} y={1060 - (t < line + 1.6 ? Math.abs(Math.sin(t * 6)) * 6 : 0)} h={600} mood={t > all ? 'smug' : 'happy'} lx={t < line + 1.6 ? -0.8 : 0.8} sq={GOLDL} a={sn(t, 1.4) * 1.5} seed={0.4} />
             </g>
           )}
         </Lawn>
@@ -485,7 +485,7 @@ const S3: React.FC<T> = ({t}) => {
           <Card t={t} a={comp} b={like - 0.2} x={960} y={140} s={62}>
             a complete loop
           </Card>
-          <Card t={t} a={wd(3, 'procession')} b={bulb - 0.3} x={560} y={960} s={52} c="#fffaf0" bg={PINK}>
+          <Card t={t} a={wd(3, 'procession')} b={bulb - 0.3} x={560} y={860} s={52} c="#fffaf0" bg={PINK}>
             the procession = the current
           </Card>
           <Note t={t} a={like} b={LE(3) + 1}>
@@ -792,7 +792,7 @@ const S6: React.FC<T> = ({t}) => {
       {!street && (
         <g transform={`translate(${mx} ${my}) rotate(${sn(t, 0.4) * 12}) scale(2)`}>
           {[-1, 1].map((d) => (
-            <ellipse key={d} cx={d * 16} cy={-4} rx={18} ry={10 + 8 * Math.abs(Math.sin(t * 28))} fill="#f4e6c8" stroke="#7a5a3a" strokeWidth={2.5} />
+            <ellipse key={d} cx={d * 16} cy={-4} rx={18} ry={10 + 8 * Math.abs(Math.sin(t * 28))} fill="#d9b382" stroke="#5a3a1a" strokeWidth={2.5} />
           ))}
           <ellipse rx={6} ry={14} fill="#a07a50" stroke="#5a3a1a" strokeWidth={2} />
           <path d="M-3 -12q-6 -12 -12 -14M3 -12q6 -12 12 -14" stroke="#5a3a1a" strokeWidth={2} fill="none" />
@@ -1269,11 +1269,11 @@ const S11: React.FC<T> = ({t}) => {
         <g opacity={glare}>
           <defs>
             <linearGradient id="glr" x1="1" x2="0" y1="0" y2="0">
-              <stop offset="0" stopColor="#ff5d8f" stopOpacity=".5" />
+              <stop offset="0" stopColor="#ff5d8f" stopOpacity=".38" />
               <stop offset="1" stopColor="#ff5d8f" stopOpacity="0" />
             </linearGradient>
           </defs>
-          <rect x={1100} y={0} width={820} height={1080} fill="url(#glr)" />
+          <rect x={1400} y={0} width={520} height={1080} fill="url(#glr)" />
         </g>
       )}
       <Card t={t} a={test - 0.2} b={ph - 0.2} x={1200} y={330} s={64} c="#fffaf0" bg={PINK}>
@@ -1400,9 +1400,9 @@ const S13: React.FC<T> = ({t}) => {
           <Stage t={t} v={sv} a={1} b={0}>
             <Flash t={t} x={230} y={1075} s={0.95} pops={pops} />
             <Shadow x={760} y={1076} w={270} />
-            <Actor t={t} id="rohan_proud" x={760} y={1080} h={650} mood={t > rohan ? 'sheepish' : 'grin'} lx={t > hmm ? 0.2 : -0.6} ly={t > rohan ? -0.6 : 0} sq={GOLDL} seed={0.3} />
+            <Actor t={t} id="rohan_proud" x={760} y={1080} h={650} a={sn(t, 2.1) * 1.6} mood={t > rohan ? 'sheepish' : 'grin'} lx={t > hmm ? 0.2 : -0.6} ly={t > rohan ? -0.6 : 0} sq={GOLDL} seed={0.3} />
             <Shadow x={1080} y={1076} w={250} />
-            <Actor t={t} id="ishaan_think" x={1080} y={1080} h={650} mood={t > hmm ? 'shock' : t > br ? 'happy' : 'calm'} lx={-0.9} ly={-0.1} seed={0.6} />
+            <Actor t={t} id="ishaan_think" x={1080} y={1080} h={650} a={t > rohan ? -3 * pr(t, rohan, rohan + 0.6) : 0} mood={t > hmm ? 'shock' : t > br ? 'happy' : 'calm'} lx={-0.9} ly={-0.1} seed={0.6} />
             {t < br && (
               <g opacity={pr(t, L(13), L(13) + 0.3) * (1 - pr(t, br - 0.3, br))}>
                 <path d={`M${880 + sn(t, 0.6) * 10} 470L640 340`} stroke={PINK} strokeWidth={14} strokeLinecap="round" />
@@ -1413,7 +1413,7 @@ const S13: React.FC<T> = ({t}) => {
           <Card t={t} a={L(13) + 0.1} b={half - 0.1} x={1380} y={480} s={56} c="#fffaf0" bg={NAVY}>
             the dead bulb is in here
           </Card>
-          <Card t={t} a={half} b={br - 0.1} x={1300} y={720} s={64} c={NAVY} bg="#fff3c8">
+          <Card t={t} a={half} b={br - 0.1} x={560} y={170} s={64} c={NAVY} bg="#fff3c8">
             200 to check? now 100
           </Card>
           <Hmm t={t} x={830} y={300} p={pr(t, hmm - 0.1, hmm + 0.9, lin) * 3} s={2.2} />
@@ -1483,12 +1483,12 @@ const S14: React.FC<T> = ({t}) => {
     still = wd(14, 'still'),
     nob = wd(14, 'Nobody'),
     idea = wd(14, 'whole');
-  const hx = kf(t, [[L(14) - 0.4, -1100], [under + 0.6, 2900]], lin);
+  const hx = kf(t, [[L(14) - 0.4, -1100], [under + 0.2, 2900]], lin);
   const [dx, dy] = along(PC, ((DEADC + 0.5) / NC) * PC.len);
   const v = fly(t, [
     [L(14) - 0.4, 960, 700, 1.04],
-    [under, 900, 680, 1.05],
-    [under + 0.8, 380, 450, 1.35],
+    [under + 0.2, 900, 680, 1.05],
+    [under + 1.0, 380, 450, 1.35],
     [joined + 1, 330, 460, 1.3],
     [right, 1200, 420, 1.1],
     [still, dx + 10, dy + 60, 1.55],
@@ -1511,7 +1511,7 @@ const S14: React.FC<T> = ({t}) => {
         <circle cx={dx + 5} cy={dy + 30} r={36 + 3 * sn(t, 0.6)} fill="none" stroke={NAVY} strokeWidth={4} strokeDasharray="10 8" opacity={pr(t, still - 0.2, still + 0.2) * (1 - pr(t, nob + 0.4, nob + 0.9))} />
         <circle cx={dx + 5} cy={dy + 30} r={90 * swallow + 1} fill="url(#gHalo)" opacity={swallow} />
         {/* the couple's horse, seen low: the camera stays below the saddle */}
-        {t < under + 0.8 && <Actor t={t} id="horse_walk" x={hx} y={1186 - Math.abs(Math.sin(t * 3)) * 8} h={1200} flip seed={0.7} />}
+        {t < under + 0.25 && <Actor t={t} id="horse_walk" x={hx} y={985 - Math.abs(Math.sin(t * 3)) * 8} h={1200} flip seed={0.7} />}
       </Garden>
       <Confetti t={t} a={idea + 0.2} x={1300} y={300} n={70} v={1300} life={3.6} />
       <Recap
