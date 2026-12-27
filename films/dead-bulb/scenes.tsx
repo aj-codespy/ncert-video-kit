@@ -56,7 +56,7 @@ const NA = 30,
   NB = 22,
   NC = 24;
 const DEADB = 19; // the bulb that dies in Rohan's second string (number 98 of its hundred: the third from the far end)
-const DEADC = 9; // the bulb that dies in Ishaan's top string
+const DEADC = 19; // the bulb that dies in Ishaan's top string
 
 type GateState = {
   a?: number; // brightness of A (0 off, 1 full)
@@ -790,7 +790,7 @@ const S6: React.FC<T> = ({t}) => {
         </Garden>
       )}
       {!street && (
-        <g transform={`translate(${mx} ${my}) rotate(${sn(t, 0.4) * 12})`}>
+        <g transform={`translate(${mx} ${my}) rotate(${sn(t, 0.4) * 12}) scale(2)`}>
           {[-1, 1].map((d) => (
             <ellipse key={d} cx={d * 16} cy={-4} rx={18} ry={10 + 8 * Math.abs(Math.sin(t * 28))} fill="#f4e6c8" stroke="#7a5a3a" strokeWidth={2.5} />
           ))}
@@ -799,7 +799,7 @@ const S6: React.FC<T> = ({t}) => {
         </g>
       )}
       {!street && (
-        <Pop t={t} a={best} x={1320} y={200} s={84} c={GOLDL} r={-3}>
+        <Pop t={t} a={best} x={1540} y={640} s={84} c={GOLDL} r={-3}>
           trying its best
         </Pop>
       )}
@@ -1091,13 +1091,13 @@ const S9: React.FC<T> = ({t}) => {
 
 
 /* 10  That same minute, one of Ishaan's bulbs dies too. ... One dark dot in a wall of light. */
-const RUNGS = [360, 600, 840, 1080, 1320, 1560];
+const RUNGS = [500, 720, 940, 1160, 1380, 1600];
 const BROKE = 2;
 const S10: React.FC<T> = ({t}) => {
   const dies = wd(10, 'dies'),
     its = wd(10, 'Its'),
     takes = wd(10, 'takes'),
-    one = wd(10, 'One') - 0.3,
+    one = wd(10, 'One', 2) - 0.3,
     wall = wd(10, 'wall');
   const ladder = t > its - 0.2 && t < one;
   const [dx, dy] = along(PC, ((DEADC + 0.5) / NC) * PC.len);
@@ -1106,7 +1106,7 @@ const S10: React.FC<T> = ({t}) => {
   const lv = fly(t, [[its - 0.2, 960, 540, 1.12], [takes, 960, 540, 1.0], [one, 1000, 540, 1.04]]);
   const TOP = 380,
     BOT = 720,
-    X0 = 160;
+    X0 = 330;
   // each dancer goes along the top wire, down its own bridge, and back along the bottom wire
   const flowing = [...Array(54)].map((_, i) => {
     const ok = RUNGS.filter((_, k) => k !== BROKE),
@@ -1137,9 +1137,9 @@ const S10: React.FC<T> = ({t}) => {
             <g fill="none" strokeLinecap="round">
               {[TOP, BOT].map((y) => (
                 <g key={y}>
-                  <path d={`M${X0 - 40} ${y}H1640`} stroke="#5a2408" strokeWidth={56} />
-                  <path d={`M${X0 - 40} ${y}H1640`} stroke="url(#gCopper)" strokeWidth={48} />
-                  <path d={`M${X0 - 40} ${y}H1640`} stroke="#ffe9c0" strokeWidth={30} opacity={0.85} />
+                  <path d={`M${X0 - 40} ${y}H1680`} stroke="#5a2408" strokeWidth={56} />
+                  <path d={`M${X0 - 40} ${y}H1680`} stroke="url(#gCopper)" strokeWidth={48} />
+                  <path d={`M${X0 - 40} ${y}H1680`} stroke="#ffe9c0" strokeWidth={30} opacity={0.85} />
                 </g>
               ))}
               {RUNGS.map((x, k) => (
@@ -1175,7 +1175,7 @@ const S10: React.FC<T> = ({t}) => {
       )}
       {t >= one && (
         <Garden t={t} v={wv} s={{a: 0, b: 0, deadB: true, c: 1, d: 1, deadC: true}}>
-          <circle cx={dx + 5} cy={dy + 30} r={40 + 4 * sn(t, 0.6)} fill="none" stroke={NAVY} strokeWidth={5} strokeDasharray="10 8" opacity={pr(t, one + 0.3, one + 0.6) * (1 - pr(t, wall, wall + 0.5))} />
+          <circle cx={dx + 5} cy={dy + 30} r={40 + 4 * sn(t, 0.6)} fill="none" stroke={NAVY} strokeWidth={5} strokeDasharray="10 8" opacity={pr(t, one + 0.3, one + 0.6)} />
         </Garden>
       )}
       <Note t={t} a={L(10) + 0.3} b={its - 0.2}>
@@ -1266,8 +1266,14 @@ const S11: React.FC<T> = ({t}) => {
       </Stage>
       {/* the bride's look: a rani-pink glare from beyond the frame */}
       {glare > 0 && (
-        <g opacity={glare} style={{mixBlendMode: 'screen'}}>
-          <polygon points={`2000,${200 + sn(t, 3) * 20} 2000,${560} ${960 + (700 - v.cx) * v.z},${540 + (520 - v.cy) * v.z}`} fill="#ff7aa6" opacity={0.35} />
+        <g opacity={glare}>
+          <defs>
+            <linearGradient id="glr" x1="1" x2="0" y1="0" y2="0">
+              <stop offset="0" stopColor="#ff5d8f" stopOpacity=".5" />
+              <stop offset="1" stopColor="#ff5d8f" stopOpacity="0" />
+            </linearGradient>
+          </defs>
+          <rect x={1100} y={0} width={820} height={1080} fill="url(#glr)" />
         </g>
       )}
       <Card t={t} a={test - 0.2} b={ph - 0.2} x={1200} y={330} s={64} c="#fffaf0" bg={PINK}>
@@ -1312,6 +1318,7 @@ const S12: React.FC<T> = ({t}) => {
       <Paint />
       <Garden t={t} v={v} s={{a: pw, b: pw, deadB: true, c: 1, d: 1, openJ: t < puts ? open : 1}}>
         <Supply t={t} x={330} y={1010} s={0.6} on={lever} plug={1} />
+        {t > other - 0.1 && <path d={dOf(PB)} transform="translate(0 40)" stroke={NAVY} strokeWidth={6} strokeDasharray="14 12" fill="none" opacity={pr(t, other - 0.1, other + 0.3)} />}
         {/* after the change: B gets its own lead from the supply */}
         {t > puts + 1.2 && <path d={`M${330 + 126 * 0.6 * 0.5} ${1010 - 60 * 0.6}Q260 820 ${J[0] + 12} ${J[1] + 30}`} stroke="#2d5a2a" strokeWidth={6} fill="none" opacity={pr(t, puts + 1.2, puts + 1.6)} />}
         {t < puts + 0.4 && (
@@ -1354,7 +1361,7 @@ const S12: React.FC<T> = ({t}) => {
       <Pop t={t} a={blaze + 0.4} b={other - 0.2} x={1200} y={300} s={96} c={GOLDL}>
         blazes!
       </Pop>
-      <Card t={t} a={other} x={1250} y={330} s={60} c="#fffaf0" bg={NAVY}>
+      <Card t={t} a={other} x={1450} y={200} s={64} c="#fffaf0" bg={NAVY}>
         stays dark
       </Card>
     </g>
@@ -1362,7 +1369,7 @@ const S12: React.FC<T> = ({t}) => {
 };
 
 /* 13  So the dead bulb is in that one. Half the search, and bright photos. ... He started at the wrong end. */
-const TER = mkPath([[1560, 905], [250, 905]]); // the dark string laid on the terrace floor, plug end on the right
+const TER = mkPath([[1660, 905], [300, 905]]); // the dark string laid on the terrace floor, plug end on the right
 const S13: React.FC<T> = ({t}) => {
   const half = wd(13, 'Half'),
     br = wd(13, 'bright'),
@@ -1398,12 +1405,12 @@ const S13: React.FC<T> = ({t}) => {
             <Actor t={t} id="ishaan_think" x={1080} y={1080} h={650} mood={t > hmm ? 'shock' : t > br ? 'happy' : 'calm'} lx={-0.9} ly={-0.1} seed={0.6} />
             {t < br && (
               <g opacity={pr(t, L(13), L(13) + 0.3) * (1 - pr(t, br - 0.3, br))}>
-                <path d={`M640 ${520 + sn(t, 0.6) * 10}L560 360`} stroke={PINK} strokeWidth={14} strokeLinecap="round" />
-                <path d={`M560 330L536 380L590 372Z`} fill={PINK} />
+                <path d={`M${880 + sn(t, 0.6) * 10} 470L640 340`} stroke={PINK} strokeWidth={14} strokeLinecap="round" />
+                <path d="M612 322L636 372L668 336Z" fill={PINK} />
               </g>
             )}
           </Stage>
-          <Card t={t} a={L(13) + 0.1} b={half - 0.1} x={760} y={720} s={56} c="#fffaf0" bg={NAVY}>
+          <Card t={t} a={L(13) + 0.1} b={half - 0.1} x={1380} y={480} s={56} c="#fffaf0" bg={NAVY}>
             the dead bulb is in here
           </Card>
           <Card t={t} a={half} b={br - 0.1} x={1300} y={720} s={64} c={NAVY} bg="#fff3c8">
@@ -1416,8 +1423,8 @@ const S13: React.FC<T> = ({t}) => {
       {terrace && (
         <g>
           <Place id="terrace" v={tv} d={1}>
-            <Supply t={t} x={1700} y={960} s={0.55} on={0} plug={0} />
-            <path d="M1610 935Q1590 905 1560 905" stroke="#1a2a14" strokeWidth={6} fill="none" />
+            <Supply t={t} x={1830} y={960} s={0.55} on={0} plug={0} />
+            <path d="M1735 935Q1700 905 1660 905" stroke="#1a2a14" strokeWidth={6} fill="none" />
             <Strand t={t} pa={TER} n={NB} r={13} on={0} seed={15} dead={[DEADB]} />
             {[...Array(NB)].map((_, i) => {
               const [x, y] = along(TER, ((i + 0.5) / NB) * TER.len);
@@ -1455,7 +1462,7 @@ const S13: React.FC<T> = ({t}) => {
               </Txt>
             </g>
           )}
-          <Card t={t} a={wrong} x={760} y={330} s={60} c={NAVY} bg="#fff3c8">
+          <Card t={t} a={wrong} x={640} y={190} s={60} c={NAVY} bg="#fff3c8">
             3rd from the other end
           </Card>
           <Note t={t} a={next + 0.3}>
@@ -1501,9 +1508,10 @@ const S14: React.FC<T> = ({t}) => {
             <circle cx={p[0]} cy={p[1]} r={34} fill="none" stroke="#fff" strokeWidth={6} />
           </g>
         ))}
-        <circle cx={dx + 5} cy={dy + 30} r={70 * swallow + 1} fill="url(#gHalo)" opacity={swallow} />
+        <circle cx={dx + 5} cy={dy + 30} r={36 + 3 * sn(t, 0.6)} fill="none" stroke={NAVY} strokeWidth={4} strokeDasharray="10 8" opacity={pr(t, still - 0.2, still + 0.2) * (1 - pr(t, nob + 0.4, nob + 0.9))} />
+        <circle cx={dx + 5} cy={dy + 30} r={90 * swallow + 1} fill="url(#gHalo)" opacity={swallow} />
         {/* the couple's horse, seen low: the camera stays below the saddle */}
-        {t < under + 0.8 && <Actor t={t} id="horse_walk" x={hx} y={1086 - Math.abs(Math.sin(t * 3)) * 10} h={1200} flip seed={0.7} />}
+        {t < under + 0.8 && <Actor t={t} id="horse_walk" x={hx} y={1186 - Math.abs(Math.sin(t * 3)) * 8} h={1200} flip seed={0.7} />}
       </Garden>
       <Confetti t={t} a={idea + 0.2} x={1300} y={300} n={70} v={1300} life={3.6} />
       <Recap

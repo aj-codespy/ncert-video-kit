@@ -202,7 +202,7 @@ export const Actor: React.FC<{
             </g>
           )}
           {chew > 0 && (
-            <g transform={`translate(${62 + sn(t, 0.6) * 2} ${612 + Math.abs(sn(t, 0.55)) * 5}) rotate(${-20 + sn(t, 0.55) * 8}) scale(${chew})`}>
+            <g transform={`translate(${62 + sn(t, 0.6) * 2} ${612 + Math.abs(sn(t, 0.55)) * 5}) rotate(${-20 + sn(t, 0.55) * 8}) scale(${chew * 1.7})`}>
               <path d="M4 -4L40 -26" stroke="#3f8a2a" strokeWidth={6} strokeLinecap="round" />
               <ellipse cx={30} cy={-34} rx={14} ry={7} fill="#4fa53a" stroke="#255a18" strokeWidth={2} transform="rotate(-30 30 -34)" />
               {[...Array(12)].map((_, i) => (
