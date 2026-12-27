@@ -1,5 +1,129 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "clear sky blue, warm coral red, sunny yellow, crisp white, fresh leaf green for lawns and trees, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "rows": 2,
+   "size": "4K",
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Exactly six figures in the top row and exactly six in the bottom row, evenly spaced. Two school relay teams of Indian students aged thirteen, with fixed clothes. TEAM CORAL wears a coral-red short-sleeved sports T-shirt with one broad white stripe down each side, navy knee-length running shorts, white ankle socks and white running shoes. TEAM YELLOW wears the same outfit with a sunny-yellow T-shirt instead of the coral-red one. THE CAPTAIN (the first four drawings), team coral: a tall girl with long glossy black hair in a high ponytail and a white headband. THE PARTNER (the next three drawings), team coral: a tall boy with short, neat, wavy black hair and a white wristband on his left wrist. A PAIR (one drawing of two people standing shoulder to shoulder and touching, counted as one figure), team coral: a girl with a chin-length black bob and a tall boy with a very short haircut. THE FIRST FRIEND (one drawing), team yellow: a boy with thick curly black hair. THE SECOND FRIEND (one drawing), team yellow: a girl with one long black plait tied with a white ribbon. THE THIRD FRIEND (one drawing), team yellow: a girl with short straight black hair, a side parting and round navy glasses. THE FOURTH FRIEND (one drawing), team yellow: a boy with side-parted straight black hair and a navy wristband. All of them are equally fit, healthy, well-groomed and good-looking, with warm natural skin, a big round head and neat hair. The same person is identical in face, size, hair and clothes in every drawing. No numbers, badges or logos on the clothes. All hands are empty: no baton, tape, paper, plates or starting blocks drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "set",
+     "draw": "the captain, seen exactly from the side facing right, in the set position of a sprint start: both hands on the ground shoulder-width apart, arms straight, both knees off the ground, front knee bent at a right angle, rear leg a little straighter, hips raised slightly higher than her shoulders, head relaxed and looking down"
+    },
+    {
+     "name": "sum",
+     "draw": "the captain standing, facing the viewer, one hand on her chin, thinking hard, the other forearm raised in front of her with the fingers curled as if holding up a sheet of paper"
+    },
+    {
+     "name": "pass",
+     "draw": "the captain, seen from the side sprinting at full speed to the right, a long stride with one knee high, looking straight ahead, one arm stretched far forward at chest height with the fingers closed as if holding a short stick, the other arm bent behind her"
+    },
+    {
+     "name": "handback",
+     "draw": "the captain, seen from the side walking tall to the right, looking straight ahead, one arm stretched straight behind her at waist height with an open upturned palm, calm and sure of herself"
+    },
+    {
+     "name": "polite",
+     "draw": "the partner standing quite still with his feet together, turned three-quarters to the left, both hands held out in front of him at waist height with the palms up, making a small polite bow"
+    },
+    {
+     "name": "fly",
+     "draw": "the partner, seen from the side sprinting at full speed to the right, a long stride, body leaning forward, looking straight ahead, one arm stretched straight back behind him at shoulder height with the hand open, the other arm bent in front of him"
+    },
+    {
+     "name": "peek",
+     "draw": "the partner, seen from the side jogging to the right but with his head turned right round to look back to the left over his shoulder, body twisted and a little off balance, one arm stretched back with spread fingers"
+    },
+    {
+     "name": "pair",
+     "draw": "the pair, facing the viewer, standing shoulder to shoulder and very close together, the girl with folded arms, the boy with one hand on his hip, relaxed and confident"
+    },
+    {
+     "name": "frpass",
+     "draw": "the first friend, seen from the side sprinting at full speed to the right, a long stride with one knee high, looking straight ahead, one arm stretched far forward at chest height with the fingers closed as if holding a short stick, the other arm bent behind him"
+    },
+    {
+     "name": "frfly",
+     "draw": "the second friend, seen from the side sprinting at full speed to the right, her plait flying behind her, body leaning forward, looking straight ahead, one arm stretched straight back behind her at shoulder height with the hand open, the other arm bent in front of her"
+    },
+    {
+     "name": "frtape",
+     "draw": "the third friend, turned three-quarters to the right, down on one knee, leaning forward, both hands pressing flat on the ground in front of her as if smoothing down a strip of tape, looking up kindly to the right"
+    },
+    {
+     "name": "frpoint",
+     "draw": "the fourth friend standing, turned three-quarters to the right, one arm raised and pointing up to the right with one finger, the other hand open at his side, explaining cheerfully"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "stadium",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an elegant modern school athletics ground seen exactly side-on on a sunny morning: a smooth sky-blue running track with thin white lane lines running straight across the whole bottom third from left to right, behind it a bright lawn, a white stand with an airy curved roof and empty seats, rows of plain coral, yellow and white pennants, tall trees, a big blue sky, a wide EMPTY middle"
+    },
+    {
+     "name": "lanes",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a very low close view, just above the ground, of the same sky-blue running track seen side-on: a broad smooth blue lane with crisp white edges fills the bottom half, completely clear, and behind it a soft strip of lawn, white fence posts, flowering bushes and a bright sky"
+    },
+    {
+     "name": "practice",
+     "inset": 0.03,
+     "draw": "a quiet training straight beside a school garden in warm golden late-afternoon light, seen side-on: the end of a sky-blue track with white lane lines across the bottom third, a low white wall, big flowering trees with coral and yellow blossom, a white wooden bench at the far left, long soft light-blue shadows, a wide EMPTY middle"
+    },
+    {
+     "name": "canteen",
+     "inset": 0.03,
+     "draw": "a beautiful bright school dining hall seen side-on at midday: a long white-and-pale-wood serving counter with gleaming steel dishes and warm lamps on the right half, tall arched windows with garden light, hanging plants, long tables far behind, a pale terrazzo floor across the bottom quarter completely clear from left to right"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "campus",
+     "inset": 0.03,
+     "draw": "a sunny modern school campus seen from straight above, exactly like a map: in the middle one very large, completely plain, smooth and EMPTY light-green lawn that fills most of the picture, and only around the edges the round tops of trees, white roofs with roof gardens, a small blue pool and pale paths"
+    },
+    {
+     "name": "clubroom",
+     "inset": 0.03,
+     "draw": "a cheerful, stylish school sports room seen straight on: a wide EMPTY cream wall in the middle with nothing on it, a tall window with garden sunshine on the left, white lockers with coral and yellow doors on the right, a pale wooden bench, a shelf with plain folded towels and plain silver cups, a smooth pale wooden floor across the bottom quarter"
+    },
+    {
+     "name": "paperland",
+     "inset": 0.03,
+     "draw": "a playful landscape made of giant sheets of clean white squared paper: smooth paper hills with a faint pale-blue grid, a giant coral pencil lying far away like a fallen tree, a giant yellow ruler with no marks as a bridge, paper clouds in a bright blue sky, a wide EMPTY sheet of squared paper standing upright in the middle, a flat paper floor across the bottom quarter"
+    },
+    {
+     "name": "skyway",
+     "inset": 0.03,
+     "draw": "a joyful fantasy road through the sky seen side-on: one smooth broad sky-blue ribbon with white edges runs level across the bottom third from the left edge to the right edge, with soft long white clouds stretched by speed, pale coral and yellow light far away, small floating green islands with trees, a wide EMPTY bright sky in the middle"
+    }
+   ]
+  }
+ ]
 }
