@@ -9,12 +9,12 @@ export const IVORY = '#fff8e8';
 export const ROYAL = '#2a4fd0';
 
 const bh = {skin: '#cd885b', brow: '#d7d6dc', mouth: false, size: 1.15};
-const mi = {skin: '#d38e5e', brow: '#2a1d1d', lips: '#8a2f3a', size: 0.95};
+const mi = {skin: '#d38e5e', brow: '#2a1d1d', lips: '#8a2f3a', size: 1.12};
 const PEOPLE = {
   bhaskar_grand: {face: [700, 240, 40], ...bh},
   bhaskar_mind: {face: [494, 252, 31], ...bh, tilt: 10},
   bhaskar_nervous: {face: [270, 250, 38], ...bh},
-  bhaskar_bow: {face: [270, 266, 27], ...bh, tilt: -14, size: 1.0},
+  bhaskar_bow: {face: [270, 266, 27], ...bh, tilt: -14, size: 1.25},
   mira_sit: {face: [466, 206, 31], ...mi, tilt: 6},
   mira_stand: {face: [300, 194, 40], ...mi},
   mira_reveal: {face: [502, 188, 35], ...mi},
@@ -75,6 +75,14 @@ export const Paint: React.FC = () => (
         <stop offset="1" stopColor={c} />
       </radialGradient>
     ))}
+    <filter id="fLift" colorInterpolationFilters="sRGB" x="0" y="0" width="1" height="1">
+      <feComponentTransfer>
+        <feFuncR type="gamma" amplitude="1" exponent="0.52" offset="0" />
+        <feFuncG type="gamma" amplitude="1" exponent="0.52" offset="0" />
+        <feFuncB type="gamma" amplitude="1" exponent="0.55" offset="0" />
+      </feComponentTransfer>
+      <feColorMatrix type="saturate" values="1.3" />
+    </filter>
     <radialGradient id="pBeam" cx=".5" cy="0" r="1">
       <stop offset="0" stopColor="#fffbe6" stopOpacity=".85" />
       <stop offset=".7" stopColor="#fff2c0" stopOpacity=".35" />
@@ -96,7 +104,8 @@ export const Box: React.FC<{t: number; x: number; y: number; s?: number; lift?: 
 }) => {
   if (o <= 0 || s <= 0) return null;
   const w = BW,
-    h = BH;
+    h = BH,
+    ly = tilt ? Math.min(lift, 4) : lift;
   return (
     <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s * (1 + sq * 0.18)} ${s * (1 - sq * 0.22)})`} opacity={o} strokeLinejoin="round">
       {glow > 0 && <Glow x={0} y={-h * 0.6} r={w * 1.6} c="#ffe48a" o={glow} />}
@@ -125,7 +134,7 @@ export const Box: React.FC<{t: number; x: number; y: number; s?: number; lift?: 
           ?
         </Txt>
       )}
-      <g transform={`translate(${-w / 2 - 8} ${-h - lift}) rotate(${tilt} 0 0)`}>
+      <g transform={`translate(${-w / 2 - 8} ${-h - ly}) rotate(${tilt} 0 0)`}>
         <rect x={0} y={-30} width={w + 16} height={34} rx={8} fill="url(#pBoxTop)" stroke={NAVY} strokeWidth={5} />
         <rect x={10} y={-24} width={w - 4} height={7} rx={3.5} fill="#fff" opacity={0.6} />
         <path d={`M${w / 2 - 6} -30q14 -24 28 0`} fill="none" stroke={NAVY} strokeWidth={9} strokeLinecap="round" />
@@ -286,8 +295,13 @@ export const Beam: React.FC<{x1: number; y1: number; x2: number; y2: number; w?:
   );
 
 /* ---- the poster in the lobby, on a gold easel; it stands on its feet at 0,0 ---- */
-export const Poster: React.FC<{t: number; x: number; y: number; s?: number; n: number; flip?: number; duo?: boolean}> = ({t, x, y, s = 1, n, flip = 1, duo}) => {
-  const tw = sn(t, 1.3) * 6;
+export const Poster: React.FC<{t: number; x: number; y: number; s?: number; n: number; flip?: number; duo?: boolean; twirl?: number; stamp?: number}> = ({t, x, y, s = 1, n, flip = 1, duo, twirl = 0, stamp = 1}) => {
+  const tw = sn(t, 1.3) * 6 + Math.sin(t * 11) * 16 * twirl;
+  // marquee bulbs round the board, chasing
+  const bulbs: [number, number][] = [];
+  for (let i = 0; i < 10; i++) bulbs.push([-240 + i * 53.3, -860], [240 - i * 53.3, -280]);
+  for (let i = 1; i < 11; i++) bulbs.push([240, -860 + i * 52.7], [-240, -280 - i * 52.7]);
+  const chase = Math.floor(t * 7);
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round">
       <ellipse cy={6} rx={300} ry={26} fill="#5a3318" opacity=".25" />
@@ -299,6 +313,15 @@ export const Poster: React.FC<{t: number; x: number; y: number; s?: number; n: n
         <rect x={-222} y={-842} width={444} height={544} rx={10} fill="none" stroke={ROYAL} strokeWidth={12} />
         <rect x={-206} y={-826} width={412} height={512} rx={6} fill="none" stroke={GOLD} strokeWidth={4} />
       </g>
+      {bulbs.map(([bx, by], i) => {
+        const on = (i + chase) % 3 === 0;
+        return (
+          <g key={i}>
+            {on && <circle cx={bx} cy={by} r={22} fill="#fff4c0" opacity={0.55} />}
+            <circle cx={bx} cy={by} r={10} fill={on ? '#fffbe6' : '#e8b84a'} stroke="#8d5a12" strokeWidth={3} />
+          </g>
+        );
+      })}
       <Txt x={0} y={-770} s={36} c={RUBY}>
         THE GREAT
       </Txt>
@@ -311,7 +334,7 @@ export const Poster: React.FC<{t: number; x: number; y: number; s?: number; n: n
         </Txt>
       )}
       {/* the famous moustache */}
-      <g transform={`translate(0 ${duo ? -585 : -605}) rotate(${tw * 0.3})`}>
+      <g transform={`translate(0 ${duo ? -585 : -605}) rotate(${tw * 0.3}) scale(${1 + twirl * 0.12})`}>
         <path d={`M0 -14C-40 -40 -90 -40 -120 -6C-140 18 -168 8 -172 ${-16 + tw}C-160 24 -110 40 -70 26C-40 16 -16 6 0 6C16 6 40 16 70 26C110 40 160 24 172 ${-16 - tw}C168 8 140 18 120 -6C90 -40 40 -40 0 -14Z`} fill="#e8e8ee" stroke={NAVY} strokeWidth={6} />
         <path d="M-30 -18C-60 -30 -96 -26 -116 -4M30 -18C60 -30 96 -26 116 -4" stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" />
       </g>
@@ -340,7 +363,7 @@ export const Poster: React.FC<{t: number; x: number; y: number; s?: number; n: n
           PARTIES
         </Txt>
       </g>
-      <g transform="translate(0 -318) rotate(-4)">
+      <g transform={`translate(0 -318) rotate(${-4 + (1 - stamp) * 30}) scale(${mix(3, 1, stamp)})`} opacity={cl(stamp * 3)}>
         <rect x={-150} y={-26} width={300} height={52} rx={8} fill="none" stroke={RUBY} strokeWidth={6} />
         <Txt x={0} y={11} s={30} c={RUBY}>
           {duo ? 'NOW TWO!' : 'NEVER CAUGHT'}
