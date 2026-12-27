@@ -11,14 +11,25 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "The factors of a number",
+  "Factors come in pairs",
+  "Only perfect squares have an odd number of factors",
+  "The square root is the factor paired with itself"
+ ],
+ "mustSay": [
+  "factors",
+  "perfect square",
+  "square root",
+  "odd number",
+  "prime"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Bright, mischievous school-caper instrumental for an animated film: pizzicato strings, marimba, bansuri, tabla and light brass at 112 BPM in D major. Nervous ticking energy at the start, a playful counting groove in the middle, a sudden hush at the surprise, a quick, clever build as the plan comes together, then a warm, tender finish. No vocals.",
   "dips": []
  }
 }

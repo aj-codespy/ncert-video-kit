@@ -1,0 +1,106 @@
+{
+ "palette": "golden savanna, sunrise apricot, rose pink, royal navy, saffron, ivory marble and warm teak; clear morning sunshine over Madhya Pradesh grassland",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One woman and one cheetah, drawn in the same style and at the same scale. MEERA: an Indian woman of about thirty-five, a wildlife traffic inspector, tall and composed, glossy black hair in a neat low bun, small gold stud earrings, a tailored royal navy blue trouser suit with gold buttons, a crisp white shirt, a saffron silk scarf knotted at the neck, polished tan leather boots. LAILA: a sleek, elegant adult cheetah with a golden-apricot coat, crisp black spots, black tear lines from the eyes, a long spotted tail with a white tip, wearing one rose-pink silk scarf loosely knotted round her neck; she has the dignified, slightly superior bearing of a senior barrister. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "meera_show",
+     "draw": "Meera standing side-on facing right, her right arm held straight out in front at chest height with the palm flat and up as if presenting a photograph, her left hand resting on her hip"
+    },
+    {
+     "name": "meera_point",
+     "draw": "Meera in three-quarter view facing right, her right arm raised with the index finger pointing up and to the right, her left hand held behind her back, calm and certain"
+    },
+    {
+     "name": "meera_think",
+     "draw": "Meera standing facing the viewer, her right hand raised to her chin in thought, her left forearm resting across her waist, eyebrows patient"
+    },
+    {
+     "name": "meera_open",
+     "draw": "Meera standing facing the viewer, both arms held a little out from her sides with open palms turned forward, a quiet gesture of case closed"
+    },
+    {
+     "name": "laila_run",
+     "draw": "Laila the cheetah at full sprint, side-on facing right, body stretched long and low, front legs reaching far forward and back legs stretched far behind, all four paws off the ground, tail out straight behind, scarf streaming back"
+    },
+    {
+     "name": "laila_sit",
+     "draw": "Laila the cheetah sitting upright on her haunches, side-on facing left, chin raised, chest out, her right front paw lifted a little as if making a point in court"
+    },
+    {
+     "name": "laila_lie",
+     "draw": "Laila the cheetah lying down facing the viewer, her chin resting on her crossed front paws, tail curled round her, looking sideways, deeply unimpressed"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "road",
+     "inset": 0.03,
+     "draw": "a smooth sandy track through golden grassland at a luxury wildlife reserve seen side-on in clear morning sun, acacia trees and low blue hills far behind, a slim grey metal camera pole at the far left edge, EMPTY flat track across the bottom third running the whole width"
+    },
+    {
+     "name": "lodge",
+     "inset": 0.03,
+     "draw": "the wide shaded teak verandah of a luxury safari lodge seen straight on, cream sofas with saffron cushions, brass lanterns, carved wooden pillars, sunlit grassland beyond the railing, EMPTY polished floor across the middle and bottom"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "the grand entrance hall of a luxury safari lodge seen straight on, warm teak panelling, a tall arched window of morning light on the right, potted palms, a large EMPTY ivory wall in the centre waiting for one picture, polished stone floor"
+    },
+    {
+     "name": "grass",
+     "inset": 0.03,
+     "draw": "an extremely wide view of open golden grassland seen side-on under a huge pale blue morning sky, a few flat-topped trees very far away, EMPTY flat ground across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "studio",
+     "inset": 0.03,
+     "draw": "a bright modern photo studio seen straight on, a long white glowing light table across the middle, white walls, big skylights, warm wooden floor, EMPTY wall above the table"
+    },
+    {
+     "name": "gallery",
+     "inset": 0.03,
+     "draw": "a very long sunlit marble gallery corridor seen side-on, a row of tall empty gilded picture frames hung along the back wall from left to right, soft daylight from high windows, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "greek",
+     "inset": 0.03,
+     "draw": "an ancient Greek marble colonnade on a hill seen side-on in bright Mediterranean sunshine, white columns, olive trees in terracotta pots, deep blue sea far below, EMPTY stone terrace across the bottom third"
+    },
+    {
+     "name": "dawn",
+     "inset": 0.03,
+     "draw": "a golden sunrise sky over a flat grassland horizon, soft apricot and rose clouds, a low glowing sun, the horizon line low in the picture, EMPTY sky across the top two thirds"
+    }
+   ]
+  }
+ ]
+}

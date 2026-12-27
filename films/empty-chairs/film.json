@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Mendeleev's periodic law: properties repeat in order of atomic weight",
+  "Similar elements share a group",
+  "Gaps that predicted gallium and germanium",
+  "The modern periodic law: atomic number puts iodine after tellurium"
+ ],
+ "mustSay": [
+  "atomic weight",
+  "periodic",
+  "eka aluminium",
+  "eka silicon",
+  "atomic number",
+  "modern periodic law"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Elegant, witty chamber waltz for an animated film about a grand dinner: pizzicato strings, celesta, clarinet, harp and a soft piano at 104 BPM in D major. Tidy and playful while the seats are planned, a held breath at the empty chairs, cheeky and bouncy as the French guest objects, rising and triumphant as the chairs fill, then a warm, tender close. No vocals.",
   "dips": []
  }
 }

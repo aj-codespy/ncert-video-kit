@@ -1,0 +1,106 @@
+{
+ "palette": "sunlit ivory and honey wood, royal blue, mustard gold, coral, warm marigold and chalkboard slate; bright hill-school sunshine",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One teacher and one student, drawn in the same style and at the same scale. MR MEHRA: a dapper Indian mathematics teacher in his forties, neat salt-and-pepper hair, a trim moustache, round gold-rimmed glasses, heavy sleepy eyelids, a crisp ivory shirt with rolled cuffs, a mustard-gold waistcoat, navy trousers, polished brown shoes. ZOYA: a calm, clever Indian girl of fifteen, a long glossy black braid with a coral ribbon, a royal blue school blazer with gold piping over a crisp white shirt, a maroon pleated skirt, white socks, black shoes. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "mehra_sleep",
+     "draw": "Mr Mehra side-on facing right, bent forward from the waist, both forearms folded flat in front of him at waist height as if on a desk, his cheek resting on his arms, eyes shut, blissful"
+    },
+    {
+     "name": "mehra_peek",
+     "draw": "Mr Mehra standing facing the viewer, arms folded across his chest, one eye open and one eye shut, one eyebrow raised, deeply suspicious"
+    },
+    {
+     "name": "mehra_point",
+     "draw": "Mr Mehra side-on facing right, right arm stretched forward and up with the index finger pointing, left hand on his hip, chin up, a smug little smile"
+    },
+    {
+     "name": "mehra_teach",
+     "draw": "Mr Mehra standing facing the viewer, right hand raised to shoulder height with finger and thumb pinched together as if holding a piece of chalk, left palm open towards the viewer, warm and enthusiastic"
+    },
+    {
+     "name": "zoya_done",
+     "draw": "Zoya standing facing the viewer, arms loosely folded, weight on one leg, a calm, polite half-smile, completely unbothered"
+    },
+    {
+     "name": "zoya_draw",
+     "draw": "Zoya side-on facing right, right arm reaching forward and up with finger and thumb pinched as if writing high on a board, left hand relaxed at her side, concentrating"
+    },
+    {
+     "name": "zoya_sleep",
+     "draw": "Zoya side-on facing left, bent forward from the waist, both forearms folded flat in front of her at waist height as if on a desk, her cheek resting on her arms, eyes shut, peaceful"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "classroom",
+     "inset": 0.03,
+     "draw": "the front of an elegant sunlit hill-school classroom seen straight on: a huge clean deep blue-grey chalkboard filling the middle of the back wall, honey-wood panelling, tall arched windows with pine hills and blue sky, a wooden teacher's desk at the right edge, EMPTY polished wooden floor across the bottom third"
+    },
+    {
+     "name": "desks",
+     "inset": 0.03,
+     "draw": "rows of handsome empty wooden school desks seen from the front of a bright classroom, tall windows pouring sunlight across them, brass lamps, framed maps, no papers, EMPTY aisle down the middle"
+    },
+    {
+     "name": "corridor",
+     "inset": 0.03,
+     "draw": "a long sunny school corridor of cream stone arches seen side-on, a large round brass clock on the wall, potted geraniums, sunlight in stripes on the floor, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "wedding",
+     "inset": 0.03,
+     "draw": "a grand white Indian house next door at a warm festive evening, covered in strings of golden fairy lights and marigold garlands, a decorated gate, lanterns glowing, deep blue sky, EMPTY lit lawn across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "tiles",
+     "inset": 0.03,
+     "draw": "an endless bright playful space of glossy pale ivory floor and soft sky-blue haze, a few large smooth coloured cubes resting far in the distance, warm sunlight, a vast EMPTY middle"
+    },
+    {
+     "name": "stairs",
+     "inset": 0.03,
+     "draw": "a grand sunlit stone staircase of very many steps seen side-on, climbing from the lower left to the upper right, carved balustrade, pine trees and blue sky behind, EMPTY steps"
+    },
+    {
+     "name": "oldschool",
+     "inset": 0.03,
+     "draw": "a sunny village schoolroom in eighteenth-century Germany seen side-on: whitewashed walls, dark wooden beams, a teacher's high wooden desk, plain benches, small slates in a pile, sunlight through leaded windows, EMPTY wooden floor across the bottom third"
+    },
+    {
+     "name": "oldtown",
+     "inset": 0.03,
+     "draw": "a cheerful old German town square in the eighteenth century seen straight on, tall half-timbered houses painted cream, ochre and rose, a church spire, cobblestones, bright blue sky, EMPTY cobbled square across the bottom third"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "palette": "imperial plum, gold, ivory, Neva blue, rose and candle amber; crisp winter sunshine",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two men of the eighteen-seventies, drawn in the same style and at the same scale. DMITRI: a tall, energetic Russian chemist of about thirty-five with a long, full, flowing chestnut-brown beard and thick wavy shoulder-length hair, bright blue eyes, a deep plum velvet frock coat, a gold brocade waistcoat, a crisp ivory shirt and a burgundy silk cravat, polished black boots. LECOQ: a neat, dapper French chemist of about forty with short dark combed hair and a trim curled moustache, a royal blue tailcoat, an ivory waistcoat, a crimson bow tie, dove-grey trousers and shining shoes. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "dmitri_host",
+     "draw": "Dmitri facing the viewer, standing tall and smiling, both arms spread wide in welcome like a proud host, palms open"
+    },
+    {
+     "name": "dmitri_place",
+     "draw": "Dmitri side-on facing right, leaning forward over an unseen table, right hand reaching forward and low with fingers together as if setting down a card, left hand tucked behind his back"
+    },
+    {
+     "name": "dmitri_point",
+     "draw": "Dmitri side-on facing right, standing very upright and certain, right arm stretched straight out pointing at something at waist height, left hand on his hip"
+    },
+    {
+     "name": "dmitri_write",
+     "draw": "Dmitri side-on facing right, bent over an unseen high writing desk, right hand forward at chest height with fingers pinched as if writing, left hand stroking his beard, frowning with concentration"
+    },
+    {
+     "name": "dmitri_doubt",
+     "draw": "Dmitri facing the viewer, arms folded across his chest, one eyebrow raised, chin lifted, very sure of himself"
+    },
+    {
+     "name": "lecoq_show",
+     "draw": "Lecoq side-on facing left, proud, right palm held up and forward at chest height, open and flat as if showing something tiny and precious, left hand on his waistcoat"
+    },
+    {
+     "name": "lecoq_huff",
+     "draw": "Lecoq facing the viewer, offended and indignant, both hands raised at shoulder height with palms open, chin up, eyebrows high, moustache bristling"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a grand, bright imperial banquet hall seen side-on: tall windows full of winter sunshine, crystal chandeliers, plum and gold walls, one very long table with an ivory cloth and a long row of EMPTY gilded chairs, EMPTY polished parquet floor across the bottom third"
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a rich, sunlit nineteenth-century scholar's study seen straight on: tall bookcases, a big carved desk at one side, a globe, a window with a snowy sunlit city beyond, EMPTY warm wooden floor and wall in the middle"
+    },
+    {
+     "name": "lab",
+     "inset": 0.03,
+     "draw": "an elegant bright Paris laboratory of the eighteen-seventies seen side-on: tall arched windows over Paris rooftops, gleaming brass instruments and glass flasks along a marble bench at the back, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "quay",
+     "inset": 0.03,
+     "draw": "a sunny winter river embankment in Saint Petersburg seen side-on: pastel yellow, pink and blue palaces, a golden spire, sparkling blue river, crisp snow on the railings, EMPTY granite pavement across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "cloth",
+     "inset": 0.03,
+     "draw": "a huge banquet tablecloth seen straight down from above: ivory damask with a faint woven pattern, gold edge, a few rose petals near the corners, the whole middle EMPTY and flat"
+    },
+    {
+     "name": "town",
+     "inset": 0.03,
+     "draw": "a sunny old German mountain town seen side-on: half-timbered houses, a church tower, pine-covered hills and the wooden headframe of a silver mine on the hillside, blue sky, EMPTY cobbled square across the bottom third"
+    },
+    {
+     "name": "salon",
+     "inset": 0.03,
+     "draw": "a glittering, airy ballroom at golden hour seen straight on: tall mirrors, sheer curtains lifting in the breeze, sunbeams full of floating light, rose and gold walls, EMPTY middle and floor"
+    },
+    {
+     "name": "school",
+     "inset": 0.03,
+     "draw": "a bright, modern, premium Indian school chemistry lab seen straight on: white benches, sunlit windows with neem trees outside, a huge EMPTY pale wall across the middle, polished floor"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "palette": "royal blue, gold, ruby red, ivory, rose pink and warm sunlight; a festive five-star hotel ballroom by day",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One stage magician and one girl, drawn in the same style and at the same scale. BHASKAR: a tall, theatrical Indian stage magician of about fifty with a neat silver moustache, a midnight-blue velvet sherwani with gold embroidery and gold buttons, a ruby-red silk turban with a small gold brooch, ivory churidar trousers and polished gold-trimmed shoes. MIRA: a calm, sharp Indian girl of thirteen with a glossy black ponytail and a ruby-red hair band, a rose-pink silk kurta with gold border, ivory trousers and white sneakers. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "bhaskar_grand",
+     "draw": "Bhaskar standing facing the viewer, both arms flung wide and high in a grand showman's welcome, palms open, chin up, proud smile"
+    },
+    {
+     "name": "bhaskar_mind",
+     "draw": "Bhaskar side-on facing right, eyes closed, the fingertips of his right hand pressed to his temple, his left hand stretched forward with fingers spread as if sensing a thought"
+    },
+    {
+     "name": "bhaskar_nervous",
+     "draw": "Bhaskar facing the viewer, both hands clasped together at his chest, eyebrows raised, a small worried smile"
+    },
+    {
+     "name": "bhaskar_bow",
+     "draw": "Bhaskar side-on facing left, bowing very low from the waist, his right hand holding his turban on his head, his left arm sweeping out behind him"
+    },
+    {
+     "name": "mira_sit",
+     "draw": "Mira sitting on a chair side-on facing right, leaning forward, both empty hands resting on her lap as if writing on her knee, eyes narrowed in thought"
+    },
+    {
+     "name": "mira_stand",
+     "draw": "Mira standing facing the viewer, her right hand raised flat at shoulder height as if volunteering, her left hand on her hip, calm half-smile"
+    },
+    {
+     "name": "mira_reveal",
+     "draw": "Mira standing side-on facing left, her right arm stretched straight out pointing with one finger, her left hand open at her side, a confident smile"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "ballroom",
+     "inset": 0.03,
+     "draw": "a vast five-star hotel ballroom at a sunny afternoon birthday party seen straight on from the back of the room: tall windows full of daylight, crystal chandeliers, ivory and gold walls, round tables with white cloths and rose centrepieces, a small stage far away, EMPTY polished floor across the bottom third"
+    },
+    {
+     "name": "stage",
+     "inset": 0.03,
+     "draw": "a small elegant ballroom stage seen straight on: ruby-red velvet curtains with gold tassels, warm spotlights, a gold-trimmed magician's table at the far right, EMPTY stage floor across the middle and bottom"
+    },
+    {
+     "name": "seats",
+     "inset": 0.03,
+     "draw": "the front row of a sunlit hotel ballroom seen side-on: a line of gold chiavari chairs with ivory cushions, a round table with white cloth, glasses and a birthday cake, tall sunny windows behind, EMPTY chairs and EMPTY space on the left half"
+    },
+    {
+     "name": "lobby",
+     "inset": 0.03,
+     "draw": "a grand sunlit marble hotel lobby seen side-on: tall arched windows, brass lamps, huge flower arrangements in ivory and pink, a sweeping staircase on the right, EMPTY marble floor across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "tabletop",
+     "inset": 0.03,
+     "draw": "a giant close view of a magician's table top seen straight on: smooth bright royal-blue velvet cloth with a thin gold border, soft spotlight glow, the blurred warm lights of a ballroom far behind, EMPTY velvet across the whole middle"
+    },
+    {
+     "name": "page",
+     "inset": 0.03,
+     "draw": "a huge open blank notebook seen from straight above, lying on a polished walnut table, cream pages with faint pale blue lines, warm lamp light from the upper left, EMPTY pages filling most of the picture"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a hotel garden lawn on a bright sunny afternoon seen side-on: strings of paper lanterns and marigold garlands between trees, a fountain, a lit pavilion far away, EMPTY lawn across the bottom third"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a hotel rooftop terrace in bright afternoon sun seen side-on: ivory balustrade, potted bougainvillea, brass lanterns, a city skyline and a big blue sky beyond, EMPTY terrace floor across the bottom third"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "palette": "marigold, rani pink, royal blue, ivory marble, warm gold fairy lights and deep festive night blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two brothers and one horse, drawn in the same style and at one scale. ROHAN: a confident, dashing Indian man of twenty-five, slicked-back black hair, a short neat beard, a royal blue silk bandhgala jacket with gold buttons, cream trousers, tan leather mojaris. ISHAAN: a calm, thoughtful Indian man of twenty-two, soft curly hair, round gold-rimmed glasses, a mustard-yellow silk kurta under a rani-pink Nehru waistcoat, white churidar, maroon mojaris. THE HORSE: a tall, gentle white Marwari wedding horse with inward-curving ears, a rani-pink and gold embroidered harness, a gold headpiece with a pink plume and an ornate red and gold saddle with nobody on it. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "rohan_proud",
+     "draw": "Rohan standing facing the viewer, chest out, arms folded, a big pleased grin"
+    },
+    {
+     "name": "rohan_reach",
+     "draw": "Rohan side-on facing right on tiptoe, both arms raised high above his head with empty hands, as if hanging something on a high pole"
+    },
+    {
+     "name": "rohan_slump",
+     "draw": "Rohan facing the viewer, both hands clutching his head, mouth open in dismay"
+    },
+    {
+     "name": "rohan_crouch",
+     "draw": "Rohan crouching side-on facing right, peering closely at his empty right hand held up near his face, left hand on his knee"
+    },
+    {
+     "name": "ishaan_think",
+     "draw": "Ishaan standing three-quarter facing left, one hand on his chin, the other arm across his waist, eyebrows raised, thinking"
+    },
+    {
+     "name": "ishaan_join",
+     "draw": "Ishaan side-on facing right, both empty hands held forward together at chest height as if joining two wires, focused"
+    },
+    {
+     "name": "horse_walk",
+     "draw": "the white horse side-on facing right, walking calmly, one front hoof lifted, head slightly lowered, ears relaxed"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "the sunlit lawn of a pink sandstone palace hotel seen side-on in the afternoon: a row of tall bare brass poles along the top, carved arches and bougainvillea behind, blue sky, EMPTY golden-cream carpeted floor across the bottom third, no lights"
+    },
+    {
+     "name": "gate",
+     "inset": 0.03,
+     "draw": "a grand wedding garden at a glowing golden sunset seen straight on: a tall marigold and rose arch in the middle at the end of a white marble path, a palace lit warm gold behind, brass lanterns, a peach and rose-pink sky, bare brass poles on both sides with no lights on them, EMPTY marble floor across the bottom third"
+    },
+    {
+     "name": "stage",
+     "inset": 0.03,
+     "draw": "an elegant wedding stage at a warm festive evening seen straight on: an ivory and gold carved backdrop, heaps of pink roses and marigolds, two gold armchairs, chandeliers, warm light, EMPTY marble floor in front"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a quiet marble palace rooftop terrace on a fresh bright morning seen side-on: a carved balustrade, potted bougainvillea, brass lanterns, a sunny city far below, pale blue sky, EMPTY floor across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "wire",
+     "inset": 0.03,
+     "draw": "the inside of an enormous glowing copper tunnel seen straight on, warm orange and gold light, smooth curving walls disappearing into a bright far end, EMPTY middle"
+    },
+    {
+     "name": "parade",
+     "inset": 0.03,
+     "draw": "a festive old-city street at a warm evening seen side-on: pastel haveli facades with lit balconies, hanging paper lanterns, flower petals on the stones, EMPTY cobbled road across the bottom third"
+    },
+    {
+     "name": "arches",
+     "inset": 0.03,
+     "draw": "a long palace hall seen straight on with a wall of many identical tall carved arched doorways side by side, golden light pouring through each, polished floor, EMPTY middle"
+    },
+    {
+     "name": "dressing",
+     "inset": 0.03,
+     "draw": "a luxurious palace dressing room seen side-on in afternoon light: a tall gold-framed mirror, a carved wooden folding screen, a velvet ottoman, silk outfits on a brass rail, EMPTY floor across the bottom third"
+    }
+   ]
+  }
+ ]
+}

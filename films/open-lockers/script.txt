@@ -1,0 +1,15 @@
+Tara has hidden a cake in locker thirty-six. Thirty-six candles, one for each year Mrs Rao has run this school. Today is her last day. Unfortunately, it is also Locker Day.
+What is Locker Day? A tradition nobody remembers starting. A hundred lockers, all shut. Student one walks the corridor and opens every door. Bang, bang, bang. A hundred times.
+Student two flips every second door. Student three, every third. Open if shut, shut if open. And so on, to student ninety-nine. Which doors end up open? Nobody knows. Nobody has ever asked.
+Then Mrs Rao comes last, as number one hundred. Tara wants her to open that door herself. But if locker thirty-six is already open, she will see it from the far end.
+Dev, student one, is practising on a cupboard. He is very good at bang. Tara needs the future of a hundred doors, in ten minutes.
+She starts small. Locker twelve. Who touches it? Only students whose number goes exactly into twelve. One, two, three, four, six and twelve. Its factors.
+Six touches. Open, shut, open, shut, open, shut. Each touch flips the door, so an even number of factors leaves it shut. An odd number leaves it open.
+Now, factors come in pairs that multiply to make the number. One and twelve. Two and six. Three and four. Every factor has a partner, so the count is even. Every door should end up shut. Tara relaxes.
+But then she tries thirty-six. One and thirty-six. Two and eighteen. Three and twelve. Four and nine. And six. With six. Six is its own partner. Student six comes only once. Nine factors. Odd. Wide open. Tara stops relaxing.
+A factor pairs with itself only in a perfect square. Four is two times two. Eighty-one is nine times nine. That lonely middle factor is the square root. So only a perfect square has an odd number of factors.
+So just ten doors end up open. One, four, nine, sixteen, on to one hundred. Ten squares, because ten times ten is a hundred. Tara has hidden a cake behind one of the ten worst doors in the building.
+But a square gives her an idea. Locker one hundred has nine factors. Eight of those students come before Mrs Rao. Eight flips. Shut. The ninth flip is hers alone.
+So the cake moves. Everyone is in on it but her. Dev opens a hundred doors with joy. After student fifty, nobody has a second door, so each one walks the whole corridor to flip one. With great dignity.
+Locker ninety-seven gets two visitors. Student one, and student ninety-seven. It is prime. It has had a very quiet morning. By student ninety-nine, nine doors stand open. But locker one hundred is shut.
+Mrs Rao walks the whole corridor, past nine open doors, to touch one. Thirty-six candles. Six times six, she says. You tried thirty-six first. Who do you think invented Locker Day? For thirty-six years, I have waited for one of you to work it out.

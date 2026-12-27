@@ -1,0 +1,106 @@
+{
+ "palette": "royal blue, crimson, saffron, magenta, cream and gold; sunlit club lawns and bright blue sky",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "A girl, her grandmother and one boy, drawn in the same style at one scale. MIRA: a sporty Indian girl of fourteen with a high glossy ponytail tied with a white band, a royal blue football shirt with white collar and white number 10, white shorts, royal blue socks to the knee, coral-orange football boots. DADI: her elegant Indian grandmother of about seventy, slim and upright, silver hair in a neat low bun, small gold-rimmed glasses, a saffron and magenta silk kurta with gold border, cream trousers, a cream pashmina over one shoulder, white sneakers. BOY: one smug, tall Indian boy of fifteen with a sharp side-parted haircut, a crimson football shirt with gold collar, black shorts, crimson socks, white boots. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Nobody holds anything. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "mira_stand",
+     "draw": "Mira standing facing the viewer, weight on one leg, hands on hips, frowning in determination, right foot slightly forward and raised a little as if resting on a ball"
+    },
+    {
+     "name": "mira_kick",
+     "draw": "Mira side-on facing right, mid-kick: planted left leg, right leg swinging forward low across her body, arms flung wide for balance, eyes down on an imaginary ball"
+    },
+    {
+     "name": "mira_oops",
+     "draw": "Mira facing the viewer, both hands clapped on top of her head, mouth open in a guilty wince, shoulders up"
+    },
+    {
+     "name": "mira_cheer",
+     "draw": "Mira facing the viewer, leaping with both fists punched up in the air, knees bent, mouth wide open in a shout of joy"
+    },
+    {
+     "name": "dadi_talk",
+     "draw": "Dadi standing three-quarter view facing left, one hand raised with forefinger up as if making a point, the other hand resting on her hip, calm knowing smile"
+    },
+    {
+     "name": "dadi_blow",
+     "draw": "Dadi side-on facing right, lips pursed blowing hard, both hands raised close in front of her mouth with fingertips pinched together as if each holds the corner of a sheet, empty hands"
+    },
+    {
+     "name": "boy_wall",
+     "draw": "the boy standing facing the viewer, feet apart, arms folded across his chest, chin raised, eyes half closed, a very smug smile"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "pitch",
+     "inset": 0.03,
+     "draw": "a lush sunlit football pitch at an elegant private sports club seen side-on, white painted lines, a white goal with net at the far right, a cream colonial clubhouse and rain trees behind, blue sky, EMPTY grass across the bottom third"
+    },
+    {
+     "name": "goal",
+     "inset": 0.03,
+     "draw": "a football goal seen straight on from about twenty metres away, crisp white posts and net, neatly striped grass, a low hedge and flowering bougainvillea behind, EMPTY grass in front of the goal across the lower half"
+    },
+    {
+     "name": "pool",
+     "inset": 0.03,
+     "draw": "a sparkling blue club swimming pool seen side-on, white loungers and striped umbrellas, palm trees and a cream clubhouse behind, bright sun, EMPTY water across the middle"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a club lawn set for a child's birthday party on a golden sunny afternoon seen side-on, strings of fairy lights, balloons, a long white table with a tablecloth and an EMPTY space in its middle, lanterns, EMPTY grass across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hangar",
+     "inset": 0.03,
+     "draw": "a vast spotless white aircraft hangar seen side-on, sunlight pouring through the open doors, one huge white aeroplane wing on yellow stands, polished floor, EMPTY space across the left half"
+    },
+    {
+     "name": "sky",
+     "inset": 0.03,
+     "draw": "a wide bright blue sky with soft sculpted white clouds seen side-on, a sunlit city far below at the bottom edge, EMPTY sky across the middle"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "the shaded veranda of a cream colonial sports clubhouse seen straight on, white wicker chairs, a small table with a brass tea tray, ceiling fans, potted palms, the pitch glowing in sunshine beyond the arches, EMPTY floor in the middle"
+    },
+    {
+     "name": "stands",
+     "inset": 0.03,
+     "draw": "a small elegant school stadium stand seen straight on, rows of empty royal blue and crimson seats, colourful bunting and flags, bright afternoon sun, EMPTY grass strip across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

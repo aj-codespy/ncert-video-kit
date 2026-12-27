@@ -1,0 +1,106 @@
+{
+ "palette": "Himalayan blue, marigold, ruby red, plum, cream and warm cedar wood; rinsed hill-station sunlight between bright clouds",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One boy, one woman and one man, drawn in the same style and at one scale. KABIR: a lively Indian boy of fourteen with thick wavy black hair, a glossy ruby-red rain jacket worn open over a crisp white T-shirt, navy chinos rolled at the ankle, white sneakers. NEELAM: his aunt, an elegant, calm Indian woman of fifty-five with a silver bob and small gold earrings, a magenta silk kurta, ivory palazzo trousers, a deep plum Kashmiri shawl with a gold border over one shoulder, thin gold reading glasses. MR SURI: a dapper Indian man of forty with slicked black hair and a thin moustache, a sharp cream three-piece suit, a maroon bow tie, polished tan shoes. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "kabir_point",
+     "draw": "Kabir side-on facing right, outraged, right arm stretched straight forward with the index finger pointing accusingly, left hand on his hip, chin up"
+    },
+    {
+     "name": "kabir_write",
+     "draw": "Kabir side-on facing right, right arm raised to head height with the fingers pinched together as if writing on a wall, left hand relaxed at his side, proud smile"
+    },
+    {
+     "name": "kabir_swamped",
+     "draw": "Kabir facing the viewer, both arms thrown up high with open empty hands, eyes wide, mouth open in panic, leaning back a little"
+    },
+    {
+     "name": "kabir_slump",
+     "draw": "Kabir sitting on the ground facing the viewer, knees up, both elbows on his knees and his chin in both hands, gloomy"
+    },
+    {
+     "name": "kabir_wise",
+     "draw": "Kabir three-quarter facing left, relaxed and confident, left hand open and held out to the side, palm up, as if presenting a crowd, right hand in his trouser pocket, a knowing half-smile"
+    },
+    {
+     "name": "neelam_tea",
+     "draw": "Neelam standing side-on facing left, calm and amused, right hand raised to chest height with fingers curled as if holding a teacup handle, left hand flat underneath as if holding a saucer, eyebrows slightly raised"
+    },
+    {
+     "name": "suri_sell",
+     "draw": "Mr Suri side-on facing left, leaning forward like a salesman, left arm stretched forward with the hand closed in a loose fist as if holding something up, right hand open beside his face, a big charming grin"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "shop",
+     "inset": 0.03,
+     "draw": "the inside of an elegant old umbrella boutique in a hill station seen straight on: cedar wood panelling, brass fittings, bright open umbrellas of many colours hanging from the ceiling, a polished wooden counter on the right, a big bright window, EMPTY wooden floor across the bottom third"
+    },
+    {
+     "name": "mall",
+     "inset": 0.03,
+     "draw": "a wide hill-station promenade seen side-on: cream and red colonial shop fronts with balconies, black iron lamp posts and railings, misty blue mountains beyond, bright sky with white clouds, EMPTY wet paved walkway across the bottom third"
+    },
+    {
+     "name": "cafe",
+     "inset": 0.03,
+     "draw": "a sunny tea terrace on a hillside seen side-on: white cane chairs and small round tables at the edges, potted geraniums, a carved wooden railing, a deep blue valley far below, EMPTY stone floor across the middle"
+    },
+    {
+     "name": "ridge",
+     "inset": 0.03,
+     "draw": "a winding mountain road seen side-on, climbing from the lower left to a hill town on the upper right, tall deodar trees, terraced slopes, sunlit clouds in the valley below, EMPTY road"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "stock",
+     "inset": 0.03,
+     "draw": "a tidy, sunlit stockroom seen straight on: tall empty cedar wood shelves from floor to ceiling, a high round window, a wooden ladder at one side, EMPTY polished floor across the bottom third"
+    },
+    {
+     "name": "stand",
+     "inset": 0.03,
+     "draw": "a very long covered colonnade beside a hill-station bus stand seen side-on: red tin roof on white pillars, flower boxes, the road running beside it, mountains behind, EMPTY pavement along the whole width"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a bright public garden on a hill in strong sunshine seen side-on: neat flower beds of marigolds and roses, a white bandstand far away, blue sky, EMPTY gravel path across the bottom third"
+    },
+    {
+     "name": "sky",
+     "inset": 0.03,
+     "draw": "a huge bright sky over a hill valley with big soft sculpted white clouds, sunbeams, the red rooftops of a hill town just peeking in at the bottom edge"
+    }
+   ]
+  }
+ ]
+}

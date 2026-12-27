@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "An electric current makes a magnetic field",
+  "The field lines round a straight wire are rings",
+  "The right-hand thumb rule gives the direction",
+  "A coil with a current acts like a bar magnet"
+ ],
+ "mustSay": [
+  "magnetic field",
+  "current",
+  "field lines",
+  "right-hand thumb rule",
+  "solenoid",
+  "electromagnet"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Witty, tiptoeing chamber comedy instrumental for an animated film: pizzicato strings, celesta, bassoon, harpsichord and soft tabla at 96 BPM in D major. Prim and smug at first, a held breath and a curious swirl when the needle turns, bright and quickening as the discovery spreads, then a warm, tender close. No vocals.",
   "dips": []
  }
 }

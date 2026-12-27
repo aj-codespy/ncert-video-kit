@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Credit is money now, paid back later",
+  "Collateral and the terms of credit",
+  "Risk and support decide whether credit helps",
+  "Formal and informal credit, and the debt trap"
+ ],
+ "mustSay": [
+  "credit",
+  "collateral",
+  "terms of credit",
+  "interest",
+  "debt trap",
+  "formal sector"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Warm, witty Indian family comedy instrumental for an animated film: santoor, bansuri, tabla, pizzicato strings and light piano at 104 BPM in D major. Brisk and sparkling for the sister's busy month, slowing to a gentle, uneasy minor colour when the crop fails and the debt grows, then a tender, hopeful lift as the family steps in, ending on a cheeky little flourish. No vocals.",
   "dips": []
  }
 }

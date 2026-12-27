@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "A current needs a complete loop",
+  "Resistors in series add up and carry the same current",
+  "Ohm's law",
+  "Resistors in parallel share the voltage and lower the total resistance"
+ ],
+ "mustSay": [
+  "current",
+  "resistance",
+  "Ohm's law",
+  "series circuit",
+  "parallel circuit",
+  "potential difference"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Bright, cheeky Indian wedding comedy instrumental for an animated film: shehnai, dhol, pizzicato strings, brass and a glittering celesta at 108 BPM in D major. Confident and strutting at first, a sudden hush when the lights go out, a curious ticking middle, a rising triumphant dhol build as the strings blaze again, then a warm, gentle finish. No vocals.",
   "dips": []
  }
 }

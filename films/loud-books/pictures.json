@@ -1,0 +1,106 @@
+{
+ "palette": "Venetian vermilion, saffron gold, royal blue, plum velvet, ivory parchment and warm lamplight; sunny Italian stone",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One man and one girl from a wealthy Italian town in the fifteen hundreds, drawn in the same style and at the same scale. ANSELMO: the town's reader, a tall, theatrical man of about fifty with a grand, glossy dark brown beard, bushy expressive eyebrows; a deep plum velvet doublet embroidered with gold, puffed sleeves slashed with crimson silk, a white linen collar, a crimson velvet cap with one cream feather, burgundy hose and soft tan leather shoes. LUCIA: a sharp, curious merchant's daughter of fifteen with thick dark brown hair in a long braid tied with a coral ribbon, a saffron-gold silk gown with royal blue velvet sleeves and a small gold pendant, soft red shoes. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "anselmo_read",
+     "draw": "Anselmo standing side-on facing right, reading aloud with great drama: his left hand held out flat, palm up, at chest height as if a book rests on it, his right arm raised high with fingers spread, chin up, mouth open mid-word"
+    },
+    {
+     "name": "anselmo_sing",
+     "draw": "Anselmo facing the viewer, singing joyfully, both arms flung wide and open, palms up, mouth wide open, one foot lifted in a little dance step"
+    },
+    {
+     "name": "anselmo_shock",
+     "draw": "Anselmo side-on facing left, recoiling in alarm, both open hands raised beside his face, eyebrows high, leaning back"
+    },
+    {
+     "name": "anselmo_quiet",
+     "draw": "Anselmo sitting on a low bench, side-on facing right, calm and absorbed, head bowed, both hands together in his lap palms up as if holding an open book, a small private smile"
+    },
+    {
+     "name": "lucia_follow",
+     "draw": "Lucia sitting on a stool, side-on facing left, both hands in her lap palms up as if holding an open book, looking down at it, a small doubtful frown"
+    },
+    {
+     "name": "lucia_point",
+     "draw": "Lucia standing side-on facing left, confident, right arm stretched forward with the index finger pointing, left hand open palm up at waist height as if holding a page, eyebrows raised"
+    },
+    {
+     "name": "lucia_read",
+     "draw": "Lucia standing facing the viewer, both hands open palm up at chest height as if holding a book, eyes down, delighted and quietly amazed"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "inn",
+     "inset": 0.03,
+     "draw": "the grand hall of an elegant Italian inn in warm golden late-afternoon light seen side-on: tall windows pouring sunshine, carved wooden beams, many brass lanterns and candles glowing gold, long polished tables and benches, painted plaster walls in vermilion and cream, EMPTY wooden floor and tables across the bottom third"
+    },
+    {
+     "name": "scriptorium",
+     "inset": 0.03,
+     "draw": "a sunlit monastery copying room seen side-on: tall arched windows pouring light, slanted wooden writing desks, inkpots and quills, shelves of thick leather-bound books, warm stone walls, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "workshop",
+     "inset": 0.03,
+     "draw": "a bright early printing workshop in a timbered German house seen side-on: a big wooden screw press in the background, wooden cases of tiny metal letters, sheets of paper drying on lines across the ceiling, sunbeams, EMPTY floor in front"
+    },
+    {
+     "name": "piazza",
+     "inset": 0.03,
+     "draw": "a lively Italian town square in golden late-afternoon sunshine seen straight on: arcades, painted palazzo fronts, strings of lanterns, a stone well, a tavern doorway glowing gold, EMPTY paved square across the bottom half"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "harbour",
+     "inset": 0.03,
+     "draw": "a sunny Venetian harbour seen side-on: tall sailing ships with white sails, wooden crates stacked on the stone quay, blue water, domes and bell towers behind, EMPTY quay across the bottom third"
+    },
+    {
+     "name": "square",
+     "inset": 0.03,
+     "draw": "a bright German town square in morning sunshine seen straight on: tall half-timbered houses with steep roofs, a big Gothic church with a heavy wooden door in the middle, EMPTY cobbled square across the bottom third"
+    },
+    {
+     "name": "library",
+     "inset": 0.03,
+     "draw": "a rich private library in a palazzo seen side-on: floor-to-ceiling walnut shelves full of books, a rolling ladder, a painted ceiling, a tall window with sunlight, EMPTY marble floor across the bottom third"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a tall, solemn stone hall in daylight seen straight on: high plain windows with shafts of pale sunlight, a long empty wooden table on a raised step, cool grey and cream stone, EMPTY floor across the bottom half"
+    }
+   ]
+  }
+ ]
+}

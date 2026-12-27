@@ -11,14 +11,25 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Most liquids contract and get denser as they cool",
+  "Convection mixes a cooling lake",
+  "Water is densest at four degrees Celsius",
+  "Ice floats and slows heat loss by conduction"
+ ],
+ "mustSay": [
+  "thermal expansion",
+  "convection",
+  "anomalous expansion",
+  "densest",
+  "conduction"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Crisp, playful Himalayan winter comedy instrumental for an animated film: celesta, pizzicato strings, santoor, soft bansuri and brushed tabla at 96 BPM in D major. Light and skating at first, a slow uneasy chill as the lake cools, a sparkling turn when the thermometer stops at four, then a warm, glowing New Year finish. No vocals.",
   "dips": []
  }
 }

@@ -1,0 +1,15 @@
+One bulb died at eight o'clock. So why did two hundred go dark? The groom had just arrived on a white horse. The horse took it very well.
+That afternoon, the bride gave her two brothers one job. Lights. Rohan takes the left of the lawn, Ishaan the right. Ten minutes, says Rohan. Hmm, says Ishaan.
+Rohan runs one wire from bulb to bulb, in a single line. Ishaan lays two long wires, and gives every bulb its own little bridge between them. It takes him all afternoon. So Rohan finishes first and changes outfit twice.
+But both need the same thing. Electric current is a flow of charge, and it flows only round a complete loop, out of the supply and back. Like a wedding procession that must dance all the way round. A bulb glows while the procession passes through.
+At seven, Rohan switches on. But his string is too short, so he joins a second one to the end. And the whole side gets dimmer. More bulbs, less light. How?
+In a single line, the procession squeezes through every bulb in turn. Each adds its resistance to the total. Twice the resistance, same supply, half the current. That is Ohm's law. Potential difference equals current times resistance.
+And in a series circuit, the current is the same in every bulb. So every bulb gets half. Rohan's side now looks like a power cut that is trying its best.
+Ishaan adds a second string too, but side by side. His first string does not even flicker. Each gets the whole voltage of the supply. That is a parallel circuit.
+Now the strange part. Ishaan added bulbs, and his total resistance went down. Each new bridge is one more way through. Give a procession more gates, and it gets through faster, though every gate is just as narrow.
+Then, eight o'clock. The horse. In Rohan's line, one tiny filament snaps. One gap in the only path, and the procession stops everywhere. The same current in every bulb, and now it is zero.
+That same minute, one of Ishaan's bulbs dies too. Its little bridge is broken, so the procession takes all the others. One dark dot in a wall of light.
+Rohan faces two hundred dark bulbs. Which one would you test first? The photographer wants the family on the left, now. The bride looks at Rohan. Rohan looks at the horse.
+Ishaan pulls out the join and puts Rohan's two strings side by side. Now each has its own path and the full voltage. One string blazes again. The other stays dark.
+So the dead bulb is in that one. Half the search, and bright photos. Rohan, for the first time in his life, says hmm. Next morning, with the power off, he tests them one by one. Number ninety-eight. He started at the wrong end.
+At midnight, the couple ride away on that same white horse, under two strings of lights, side by side, joined at both ends. On the right, one bulb is still dark. Nobody notices. That was the whole idea.

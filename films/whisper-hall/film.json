@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "An ellipse is every point whose distances from two foci add up to the same number",
+  "The sum equals the major axis",
+  "Sound from one focus reflects to the other focus",
+  "Eccentricity is c divided by a"
+ ],
+ "mustSay": [
+  "ellipse",
+  "foci",
+  "focus",
+  "major axis",
+  "eccentricity",
+  "centre"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Elegant, mischievous Indian ballroom comedy instrumental for an animated film: sitar, santoor, pizzicato strings, soft tabla, celesta and muted trumpet at 104 BPM in D major. Sly tiptoeing suspense as the secrets leak, a curious music-box sparkle when the two pins and thread appear, a glowing rising swell as the whole wall carries the whisper, then a warm cheeky bhangra-flavoured finish. No vocals.",
   "dips": []
  }
 }

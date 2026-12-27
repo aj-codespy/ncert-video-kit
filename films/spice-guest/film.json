@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Trade guarded by forts, then won by war and deals",
+  "Diwani: the right to collect land revenue",
+  "Revenue pays for an army that takes more land",
+  "Subsidiary alliance and doctrine of lapse"
+ ],
+ "mustSay": [
+  "East India Company",
+  "Plassey",
+  "Buxar",
+  "diwani",
+  "subsidiary alliance",
+  "doctrine of lapse"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Elegant, sly Indian period comedy instrumental for an animated history film: harpsichord, sitar, tabla, pizzicato strings and shehnai at 96 BPM in D minor. Courtly and polite at first, sneaking and cunning in the middle as the plan grows, falling to a slow, quiet, sorrowful passage for the famine and the revolt, then a warm, hopeful, dignified close. No vocals.",
   "dips": []
  }
 }

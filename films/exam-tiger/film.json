@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "The adrenal medulla releases adrenaline and noradrenaline",
+  "Emergency hormones prepare the body for fight or flight",
+  "Catecholamines break down glycogen to raise blood glucose",
+  "The same alarm can be used as fuel"
+ ],
+ "mustSay": [
+  "adrenal medulla",
+  "adrenaline",
+  "noradrenaline",
+  "catecholamines",
+  "emergency hormones",
+  "glycogen"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Playful, tense-then-triumphant Indian school comedy instrumental for an animated film: pizzicato strings, tabla, bansuri, marimba and a soft brass section at 112 BPM in D minor moving to D major. A ticking, prowling pulse at first, quick and curious in the middle, a warm brave lift when she picks up her pencil, then a light confident finish. No vocals.",
   "dips": []
  }
 }

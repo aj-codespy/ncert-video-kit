@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Balanced forces cancel; an unbalanced force changes motion",
+  "Inertia: objects resist a change in motion",
+  "Newton's first law of motion",
+  "More mass, more inertia"
+ ],
+ "mustSay": [
+  "balanced",
+  "unbalanced force",
+  "friction",
+  "inertia",
+  "Newton's first law of motion",
+  "mass"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Elegant, mischievous Rajasthani palace comedy instrumental for an animated film: sarangi, santoor, pizzicato strings, harp, dholak and light celesta at 96 BPM in D major. Poised and formal at first, a nervous ticking pulse as eight o'clock comes closer, curious and bouncy in the middle, a held breath before the pull, then a grand, warm, triumphant finish with a sly last note. No vocals.",
   "dips": []
  }
 }

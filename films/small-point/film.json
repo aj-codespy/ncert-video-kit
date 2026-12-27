@@ -11,14 +11,25 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "The decimal point fixes the place value of every digit",
+  "Each place is ten times the one to its right",
+  "Tenths and hundredths as parts of a whole",
+  "Comparing decimals from the left"
+ ],
+ "mustSay": [
+  "decimal point",
+  "place value",
+  "tenth",
+  "hundredth",
+  "number line"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Elegant, mischievous palace hotel comedy instrumental for an animated film: harpsichord, sitar, pizzicato strings, soft tabla and clarinet at 104 BPM in D major. Polite and grand at first, tiptoeing and puzzled in the middle, quick and bright when the answer clicks, a grand flourish near the end, then a dry little final pluck. No vocals.",
   "dips": []
  }
 }

@@ -1,0 +1,106 @@
+{
+ "palette": "crisp navy and white, maroon and gold, glowing tiger orange, coral, honey wood and warm sandstone; golden morning sunshine",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One girl and one tiger, drawn in the same style. TANVI: a bright Indian girl of sixteen with long glossy black hair in a neat high ponytail tied with a coral scrunchie, small gold stud earrings, a crisp white shirt with a maroon and gold striped tie, a navy blue blazer with a small gold crest, navy blue pleated trousers and spotless white sneakers. THE TIGER: a big, plump, charming Bengal tiger with glowing orange fur, neat black stripes, a cream belly, huge friendly amber eyes, soft round cheeks and a small coral silk bow tie; never fierce, never showing teeth, more like a polite house guest. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "tanvi_write",
+     "draw": "Tanvi sitting on a plain white stool, side-on facing right, leaning over an unseen desk, right hand low and forward with fingers pinched as if writing, left hand flat in front of her, calm and focused"
+    },
+    {
+     "name": "tanvi_panic",
+     "draw": "Tanvi sitting on a plain white stool, facing the viewer, eyes very wide, both hands pressed to the sides of her head, shoulders up near her ears, comically alarmed"
+    },
+    {
+     "name": "tanvi_think",
+     "draw": "Tanvi standing facing the viewer, head tilted, right hand on her chin, left arm folded across her waist, thinking hard"
+    },
+    {
+     "name": "tanvi_fight",
+     "draw": "Tanvi sitting on a plain white stool, side-on facing right, leaning forward with determination, right fist raised high in front of her as if gripping a sword, left hand flat on her knee, eyebrows set"
+    },
+    {
+     "name": "tanvi_smile",
+     "draw": "Tanvi standing facing the viewer, relaxed and confident, a warm smile, right hand raised at shoulder height in a small friendly wave, left hand at her side"
+    },
+    {
+     "name": "tiger_sit",
+     "draw": "the tiger sitting upright like a well-behaved guest, facing the viewer, front paws neatly together, tail curled round its feet, a polite closed-mouth smile"
+    },
+    {
+     "name": "tiger_leap",
+     "draw": "the tiger side-on facing left, in mid leap with all four paws off the ground, front paws stretched forward, tail up, eyes delighted and mouth closed in a cheeky grin, playful not fierce"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a grand, sunlit examination hall of an elegant Indian school seen side-on: tall arched windows with golden morning light, cream walls, a large wall clock, rows of empty polished wooden desks far at the back, EMPTY honey-coloured wooden floor across the bottom third"
+    },
+    {
+     "name": "corridor",
+     "inset": 0.03,
+     "draw": "a long airy school corridor seen side-on: a row of white arches open to a sunny courtyard with bougainvillea, a terracotta tiled floor, potted palms, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "library",
+     "inset": 0.03,
+     "draw": "a warm, luxurious two-storey wooden library seen straight on: tall shelves of colourful books, a spiral staircase at one side, brass lamps, a big skylight, EMPTY carpeted floor across the bottom third"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "the wide sunny lawn of a heritage school seen side-on at noon: a sandstone building with a clock tower, flowering gulmohar trees in red bloom, a clear blue sky, EMPTY sunlit stone path across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "body",
+     "inset": 0.03,
+     "draw": "a playful, clean, stylised view inside the human body seen side-on: soft glowing coral and rose tunnels, smooth curved walls, gentle light, like a bright science museum ride, EMPTY open middle"
+    },
+    {
+     "name": "jungle",
+     "inset": 0.03,
+     "draw": "a bright, sunny Indian forest seen side-on with ancient sandstone ruins of a palace, a still lake, tall golden grass and sal trees with warm autumn leaves, EMPTY clearing in the middle and bottom"
+    },
+    {
+     "name": "track",
+     "inset": 0.03,
+     "draw": "a gleaming sunlit athletics stadium seen side-on: a terracotta red running track with white lanes, colourful empty seats rising behind, flags, blue sky, EMPTY track across the bottom third"
+    },
+    {
+     "name": "museum",
+     "inset": 0.03,
+     "draw": "a grand, sunlit museum gallery seen straight on: marble floor, a huge ancient bronze bell on a stone plinth at one side, old carved stone wheels and clay pots in glass cases, EMPTY marble floor in the middle"
+    }
+   ]
+  }
+ ]
+}

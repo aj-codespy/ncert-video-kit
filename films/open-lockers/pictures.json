@@ -1,0 +1,106 @@
+{
+ "palette": "royal blue, magenta silk, marigold, coral, warm sandstone, cream and polished teak; bright Indian morning sunshine",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three people, drawn in the same style and at one scale. TARA: a quick, bright Indian girl of fourteen, slim, with a high glossy black ponytail tied with a marigold ribbon, a crisp white school shirt with rolled sleeves, a royal blue pleated skirt, a coral cardigan tied round her waist, white socks and polished maroon shoes. DEV: a cheerful, energetic Indian boy of fourteen, a little taller than Tara, with neat wavy hair, a crisp white school shirt, a royal blue tie, navy trousers and bright orange sneakers. MRS RAO: a dignified, elegant Indian headmistress of about sixty, silver hair in a neat low bun, small gold-rimmed glasses, a rich magenta silk saree with a wide gold border, a gold watch and small pearl earrings. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "tara_panic",
+     "draw": "Tara standing facing the viewer, both palms pressed to her cheeks, eyes wide, panicked"
+    },
+    {
+     "name": "tara_count",
+     "draw": "Tara three-quarter view facing right, one hand raised with the index finger up as if counting, the other hand on her hip, frowning in concentration"
+    },
+    {
+     "name": "tara_run",
+     "draw": "Tara side-on facing right, running fast, both arms pumping, ponytail flying behind her, empty hands"
+    },
+    {
+     "name": "tara_watch",
+     "draw": "Tara side-on facing left, leaning forward on tiptoe, both hands clasped tightly under her chin, watching anxiously"
+    },
+    {
+     "name": "dev_bang",
+     "draw": "Dev side-on facing right, mid-stride, his right arm swung wide out to the side as if flinging a door open, left fist raised high in joy, mouth open in a grin, empty hands"
+    },
+    {
+     "name": "rao_walk",
+     "draw": "Mrs Rao side-on facing right, walking slowly and calmly, both hands clasped behind her back, chin up"
+    },
+    {
+     "name": "rao_smile",
+     "draw": "Mrs Rao facing the viewer, both hands resting together at her waist, head slightly tilted, a warm, knowing smile"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "corridor",
+     "inset": 0.03,
+     "draw": "a long, sunlit heritage school corridor seen straight on from the side: tall arched windows high on the wall, polished chequered stone floor, carved wooden ceiling beams, and a wide EMPTY plain cream wall across the middle and lower half along the whole width"
+    },
+    {
+     "name": "gate",
+     "inset": 0.03,
+     "draw": "the grand sandstone front of an old, elegant Indian school with a clock tower, seen straight on in bright morning sun: marigold garlands on the arches, palm trees, a neat lawn, EMPTY paved forecourt across the bottom third"
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a headmistress's warm, elegant study seen side-on: tall teak bookshelves, a big window with sunlight, a polished desk at the far right, brass lamp, rich rug, EMPTY floor across the left and middle"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a sunny school lawn seen side-on, set for a farewell party: a white and saffron canopy, strings of marigolds, round tables with white cloths far to the right, EMPTY grass across the bottom third and middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "ballroom",
+     "inset": 0.03,
+     "draw": "a grand, empty ballroom seen side-on in warm golden evening light: crystal chandeliers, tall mirrors, a gleaming parquet floor, EMPTY dance floor across the whole bottom half"
+    },
+    {
+     "name": "classroom",
+     "inset": 0.03,
+     "draw": "a bright, airy, modern classroom seen straight on: a huge EMPTY pale ivory writing board filling the middle of the wall, wooden desks in front at the bottom edge, sunlight from big windows on the right"
+    },
+    {
+     "name": "pantry",
+     "inset": 0.03,
+     "draw": "a sunny, elegant school pantry seen side-on: a row of tall wooden cupboards with brass handles along the back wall, copper pots, potted herbs on the windowsill, EMPTY tiled floor across the bottom third"
+    },
+    {
+     "name": "clocktower",
+     "inset": 0.03,
+     "draw": "inside a sunlit old clock tower seen side-on: huge brass gears and a giant round clock face seen from behind with no numbers, warm beams of light, EMPTY wooden floor and space across the middle"
+    }
+   ]
+  }
+ ]
+}

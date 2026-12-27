@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Pairing a neutral sound with an unconditioned stimulus makes a conditioned stimulus",
+  "Extinction and spontaneous recovery",
+  "Generalisation and discrimination",
+  "Delayed and backward conditioning"
+ ],
+ "mustSay": [
+  "unconditioned stimulus",
+  "conditioned stimulus",
+  "conditioned response",
+  "extinction",
+  "spontaneous recovery",
+  "generalisation"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Warm, dry-witted domestic comedy instrumental for an animated film: pizzicato strings, bansuri, celesta, light tabla and a small brass bell motif at 96 BPM in F major. Dignified and pompous for the dog at first, curious and ticking through the experiments, a sly hush before the phone pings, then a gentle, smug finish on the bell. No vocals.",
   "dips": []
  }
 }

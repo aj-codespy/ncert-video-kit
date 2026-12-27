@@ -1,0 +1,106 @@
+{
+ "palette": "crimson, saffron, royal blue, gold, cream felt and golden steppe grass; huge clear Central Asian sky",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One young man and one horse, drawn in the same style. BOLAD: a handsome, cheerful Mongol courier of about twenty-five with a round face, warm golden-brown skin, rosy cheeks and two neat black braids; a knee-length crimson silk deel robe with a wide gold brocade border, a saffron-orange silk sash, a royal blue felt hat with a cream fur brim and a gold top, polished tan leather riding boots. THE HORSE: a small, sturdy, glossy chestnut steppe horse with a thick cream mane and tail, a red leather saddle with gold studs and a royal blue saddle cloth. Both hands of the rider are always empty and open: anything he holds is drawn later. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "bolad_gallop",
+     "draw": "Bolad riding the chestnut horse at full gallop, side-on facing right, all four hooves off the ground, Bolad leaning low over the mane, his left hand on the reins, his right hand pressed flat on his chest, braids flying back, grinning with determination"
+    },
+    {
+     "name": "bolad_reach",
+     "draw": "Bolad riding the chestnut horse at a gallop, side-on facing right, leaning far out to the right of the saddle, his right arm stretched straight forward at shoulder height with the fingers open as if passing something on, his left hand on the reins"
+    },
+    {
+     "name": "bolad_proud",
+     "draw": "Bolad standing on foot, three-quarter view facing right, chest out, his right arm raised high with the open palm facing forward as if showing a badge, his left fist on his hip, very proud"
+    },
+    {
+     "name": "bolad_tired",
+     "draw": "Bolad sitting on the ground facing the viewer, legs stretched out, hat pushed back, exhausted but smiling, his right hand raised in a lazy wave, his left hand flat on the ground behind him"
+    },
+    {
+     "name": "bolad_home",
+     "draw": "Bolad sitting cross-legged facing the viewer, hat off beside him, both hands cupped together in front of his chest as if holding a warm bowl, eyes half closed, blissfully happy"
+    },
+    {
+     "name": "horse_tired",
+     "draw": "the chestnut horse alone, saddled, no rider, side-on facing left, standing with its head hanging low, ears drooping, one back hoof resting, tongue just showing, comically worn out"
+    },
+    {
+     "name": "horse_fresh",
+     "draw": "the chestnut horse alone, saddled, no rider, side-on facing right, prancing with one front hoof raised high, neck arched, ears forward, mane tossing, full of energy"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "court",
+     "inset": 0.03,
+     "draw": "the sunlit throne hall of a Mongol palace seen straight on: tall red lacquered pillars, hanging silk banners in gold and crimson, rich carpets, a carved golden throne at the back, bright daylight through high windows, EMPTY carpeted floor across the bottom third"
+    },
+    {
+     "name": "steppe",
+     "inset": 0.03,
+     "draw": "a vast rolling golden-green steppe seen side-on under an enormous bright blue sky with tall white clouds, a dirt road running straight to the horizon, far blue hills, EMPTY flat road and grass across the bottom third"
+    },
+    {
+     "name": "station",
+     "inset": 0.03,
+     "draw": "a neat relay station on the open steppe seen side-on: three round white felt tents with red painted doors, a long wooden hitching rail, a water trough, blue banners on poles, bright morning sun, EMPTY packed earth across the bottom third"
+    },
+    {
+     "name": "pass",
+     "inset": 0.03,
+     "draw": "a high mountain pass seen side-on: a stone road curving between snowy peaks, prayer stones, deep blue sky, crisp sunlight on the snow, EMPTY snowy road across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "desert",
+     "inset": 0.03,
+     "draw": "golden sand dunes seen side-on under a hot pale blue sky, a line of distant rock cliffs, the faint track of a caravan road, EMPTY smooth sand across the bottom third"
+    },
+    {
+     "name": "bazaar",
+     "inset": 0.03,
+     "draw": "a grand covered bazaar of a Silk Road city seen straight on: brick arches, piles of bright silk bolts, copper pots, baskets of saffron and dried apricots, shafts of sunlight, EMPTY stone walkway across the bottom third"
+    },
+    {
+     "name": "city",
+     "inset": 0.03,
+     "draw": "a great walled Central Asian city of blue-tiled domes and tall minarets seen from far away across a dry plain, under a bright sky, EMPTY plain across the bottom half"
+    },
+    {
+     "name": "camp",
+     "inset": 0.03,
+     "draw": "an enormous army camp on a wide plain beside a broad shining river seen side-on: hundreds of round white tents, tall banners of horse hair on poles, frost sparkling on the ground, a clear cold blue morning sky, EMPTY frosty ground across the bottom third"
+    }
+   ]
+  }
+ ]
+}

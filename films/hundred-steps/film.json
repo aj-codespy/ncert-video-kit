@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "An arithmetic progression and its common difference",
+  "Counting the terms from the first term, the last term and the step",
+  "The sum is half of two copies laid head to tail",
+  "Sum of n terms from the first term and the common difference"
+ ],
+ "mustSay": [
+  "arithmetic progression",
+  "common difference",
+  "sum",
+  "number of terms",
+  "first term",
+  "last term"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Sleepy, sly school comedy instrumental for an animated film: celesta, pizzicato strings, soft clarinet, tabla brushes and a muted trumpet at 92 BPM in F major. Drowsy and yawning at first, quickening into nimble, clever counting patterns as the puzzles get harder, a hushed curious turn for the old story, then a gentle, contented lullaby finish. No vocals.",
   "dips": []
  }
 }

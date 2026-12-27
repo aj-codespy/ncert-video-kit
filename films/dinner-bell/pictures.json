@@ -1,0 +1,106 @@
+{
+ "palette": "warm brass gold, marigold, coral, royal blue, ivory and honey wood; bright home light and a glowing festive evening",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One girl and one dog, drawn in the same style. MEHER: a confident Indian girl of fifteen with long glossy black hair in a high ponytail tied with a coral scrunchie, a marigold-yellow cotton kurta with fine white embroidery at the neck, crisp white palazzo trousers, small gold stud earrings, coral flat sandals. TOFFEE: a large, plump, very dignified golden retriever with a creamy golden coat, a calm noble face, a royal blue velvet collar with a small round brass tag. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "meher_laugh",
+     "draw": "Meher standing facing the viewer, laughing with her head thrown back, her left hand on her stomach, her right arm stretched out to the right, pointing with one finger"
+    },
+    {
+     "name": "meher_ring",
+     "draw": "Meher standing side-on facing right, her right arm raised forward at shoulder height with the hand loosely closed as if holding a small handle, her left hand on her hip, smiling"
+    },
+    {
+     "name": "meher_flute",
+     "draw": "Meher standing side-on facing right, both hands raised together beside her mouth, fingers spread as if playing a small flute held sideways, eyes closed, cheeks soft"
+    },
+    {
+     "name": "meher_phone",
+     "draw": "Meher standing facing the viewer, her right hand held at chest height palm up as if holding a phone, her left hand pressed to her cheek, eyes wide, mouth open in surprise"
+    },
+    {
+     "name": "toffee_sit",
+     "draw": "Toffee the dog sitting upright side-on facing left, chest out, chin raised, eyes half closed, extremely dignified, tail curled neatly round his paws"
+    },
+    {
+     "name": "toffee_tilt",
+     "draw": "Toffee the dog sitting facing the viewer, head tilted to one side, both ears up, puzzled and polite"
+    },
+    {
+     "name": "toffee_turn",
+     "draw": "Toffee the dog sitting side-on facing right, his head turned back over his shoulder towards the viewer, one eyebrow raised, unimpressed"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "dining",
+     "inset": 0.03,
+     "draw": "an elegant Indian dining room in the golden hour before dinner seen side-on: a long honey-wood table, brass lamps already glowing, marigold garlands, tall windows onto a bright apricot sky, EMPTY polished floor across the bottom third"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a bright modern Indian kitchen seen straight on: white marble counters, copper pots, a pressure cooker on the hob, morning sun through a big window, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a sunlit living room of a grand old bungalow seen side-on: a tall carved grandfather clock on the right, ivory sofa, colourful rugs, French windows, EMPTY marble floor across the bottom third"
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a teenager's bright bedroom study seen side-on: a white desk by a big window, shelves of books and plants in coral pots, fairy lights, EMPTY floor across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lab",
+     "inset": 0.03,
+     "draw": "a sunny, elegant laboratory of about 1900 seen side-on: tall arched windows, polished wooden benches, brass instruments and glass jars, a big brass bell and a metronome on a shelf, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "draw": "the lush sunny lawn of a white bungalow seen side-on: bougainvillea, a stone birdbath, a swing, blue sky, EMPTY grass across the bottom third"
+    },
+    {
+     "name": "lane",
+     "inset": 0.03,
+     "draw": "a leafy upmarket Indian lane seen side-on on a bright morning: white bungalows, flowering trees, a small temple with a brass bell at the far end, EMPTY road across the bottom third"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a rooftop terrace at a bright golden sunset seen side-on: strings of glowing lights, potted bougainvillea, a sunny city skyline under a pink and apricot sky, EMPTY tiled floor across the bottom third"
+    }
+   ]
+  }
+ ]
+}

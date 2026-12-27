@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Average speed is distance over time between two moments",
+  "Shrinking the gap from both sides: left and right hand limits",
+  "Instantaneous speed is the limit of average speeds",
+  "The derivative gives speed as a rule of time"
+ ],
+ "mustSay": [
+  "average speed",
+  "left hand limit",
+  "right hand limit",
+  "limit",
+  "instantaneous speed",
+  "derivative"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Sly, sunlit courtroom-caper instrumental for an animated film: pizzicato strings, marimba, bansuri, light tabla and muted trumpet at 108 BPM in D major. Brisk and cheeky at the chase, dry and tiptoeing through the argument, a ticking, tightening build as the numbers close in from both sides, then a warm, gently triumphant finish. No vocals.",
   "dips": []
  }
 }

@@ -11,14 +11,25 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Fluid pressure pushes on every side",
+  "Bernoulli's principle: faster flow, lower pressure",
+  "Dynamic lift on a wing",
+  "Spin and the Magnus effect"
+ ],
+ "mustSay": [
+  "pressure",
+  "fluid",
+  "Bernoulli's principle",
+  "dynamic lift",
+  "Magnus effect"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Bouncy, sunny Indian sports comedy instrumental for an animated film: pizzicato strings, dhol, tabla, bansuri, plucked guitar and brass stabs at 112 BPM in D major. Smug and strutting for the wall at first, curious and light in the middle, a slow swelling build as the ball bends, then a bright, cheeky finish. No vocals.",
   "dips": []
  }
 }

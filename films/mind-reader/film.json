@@ -11,14 +11,25 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "A letter stands for any number",
+  "Following a trick step by step as an algebraic expression",
+  "Simplifying an expression so the number cancels",
+  "Building a trick that gives the number back"
+ ],
+ "mustSay": [
+  "letter",
+  "algebraic expression",
+  "simplified",
+  "algebra",
+  "whole number"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Sly, sparkling Indian magic-show comedy instrumental for an animated film: santoor, pizzicato strings, celesta, tabla and a muted trumpet at 104 BPM in D minor. Grand and mysterious at first, light and ticking like a puzzle being solved in the middle, a tense hush before the big reveal that bursts into warm D major applause, then a sly little finish. No vocals.",
   "dips": []
  }
 }

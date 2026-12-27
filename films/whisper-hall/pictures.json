@@ -1,0 +1,106 @@
+{
+ "palette": "ivory and gold ballroom, rose pink, plum, coral, marigold and royal blue; blazing chandeliers on a warm festive evening",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three family members drawn in the same style and at one scale. NANI: a tiny, elegant Indian grandmother of eighty-one with silver hair in a neat bun, gold-rimmed round spectacles, pearl earrings, a deep plum Banarasi silk sari with a wide gold border, seated in her own tall gilded armchair upholstered in rose-pink velvet (the chair is part of her in every drawing). TARA: a confident Indian girl of fifteen with a long glossy braid, a coral-pink silk anarkali kurta with fine gold embroidery, an ivory dupatta, ivory churidar and gold juttis. NEEL: her cheerful round-faced cousin of twelve with curly hair and round glasses, a royal blue velvet bandhgala kurta with gold buttons, cream churidar, tan juttis. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "nani_sit",
+     "draw": "Nani sitting very upright in her gilded rose-velvet armchair, side-on facing left, both hands folded on her lap, eyes half closed, serene and innocent"
+    },
+    {
+     "name": "nani_wag",
+     "draw": "Nani sitting in her gilded rose-velvet armchair, facing the viewer, right hand raised with the index finger wagging no, left hand resting on the armrest, one eyebrow raised over her spectacles"
+    },
+    {
+     "name": "nani_whisper",
+     "draw": "Nani sitting in her gilded rose-velvet armchair, side-on facing left, leaning slightly forward, right hand cupped beside her mouth as if whispering, left hand on the armrest, a sly small smile"
+    },
+    {
+     "name": "tara_think",
+     "draw": "Tara standing facing the viewer, left hand on her hip, right hand raised palm up at shoulder height, frowning, puzzled"
+    },
+    {
+     "name": "tara_whisper",
+     "draw": "Tara standing side-on facing right, leaning forward, right hand cupped beside her mouth as if whispering a secret, left hand behind her back"
+    },
+    {
+     "name": "tara_kneel",
+     "draw": "Tara kneeling on one knee, side-on facing right, both hands low and forward close together with open empty fingers, as if pulling something along the floor, concentrating"
+    },
+    {
+     "name": "neel_listen",
+     "draw": "Neel standing side-on facing left, leaning in, left hand cupped behind his ear, right hand held open at waist height palm up and empty, eyes wide"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a long oval heritage hotel ballroom seen side-on on a warm festive evening: ivory and gold walls that curve round at both the left and right ends, three crystal chandeliers blazing, tall arched mirrors, marigold garlands, EMPTY polished cream marble floor across the bottom third"
+    },
+    {
+     "name": "table",
+     "inset": 0.03,
+     "draw": "the left end of the ballroom on a festive evening seen straight on: a long dessert table with a white silk cloth and towering pastel sweets and fruit on the left half, a curving gold-panelled wall behind, fairy lights, EMPTY marble floor on the right half"
+    },
+    {
+     "name": "chair",
+     "inset": 0.03,
+     "draw": "the curved right end of the ballroom seen straight on on a festive evening: rose silk drapes, a tall gilded mirror, brass lamps and potted palms at both sides, a soft rug, a wide EMPTY space in the middle of the floor"
+    },
+    {
+     "name": "door",
+     "inset": 0.03,
+     "draw": "the grand entrance of the ballroom seen straight on: tall carved double doors standing open onto a glowing corridor, marigold torans, brass lanterns, EMPTY marble floor in front"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "above",
+     "inset": 0.03,
+     "draw": "a view straight down from the ceiling onto an oval ballroom floor of cream marble with a thin gold inlaid border following the oval, warm light, nothing on the floor, the oval filling most of the picture"
+    },
+    {
+     "name": "plan",
+     "inset": 0.03,
+     "draw": "a view straight down onto a large antique drafting table: a wide sheet of plain cream paper filling the middle, brass lamp light, a few brass instruments at the edges only, EMPTY paper"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "the hotel's manicured garden lawn seen side-on on a warm festive evening, strings of glowing lanterns between palm trees, a lit palace facade far behind, EMPTY flat lawn across the bottom half"
+    },
+    {
+     "name": "sky",
+     "inset": 0.03,
+     "draw": "the hotel's rooftop terrace at sunset seen side-on, a brass telescope at the far right, a vast glowing pink, gold and deep blue sky with a few bright planets and the first stars, EMPTY sky across most of the picture"
+    }
+   ]
+  }
+ ]
+}
