@@ -1,7 +1,7 @@
 // Makes the picture sheets listed in pictures.json. Never more than three sheets per film.
 import fs from 'node:fs';
 import path from 'node:path';
-import {made, ROOT, read, stop, wallet, models, openrouter} from './lib.mjs';
+import {made, ROOT, read, stop, wallet, models, openrouter, pool} from './lib.mjs';
 
 const STYLE =
   'Bold flat geometric motion-graphics illustration for a smart science explainer: big simple rounded shapes, crisp hard-edged light and shadow shapes with smooth gradients inside them, NO outlines and NO black contour lines anywhere, very little detail. Not clip art, not realistic, no texture. ';
@@ -68,8 +68,8 @@ export async function pictures(film, {dry, redo} = {}) {
     return console.log(`${p.sheets.length} sheet(s). Nothing was sent or spent.`);
   }
   fs.mkdirSync(raw, {recursive: true});
-  await Promise.all(
-    p.sheets.map(async (s) => {
+  // the answers are big (a 4K sheet is about 25 MB): on a slow connection set PICTURES_AT_ONCE=1
+  await pool(p.sheets, +process.env.PICTURES_AT_ONCE || 3, async (s) => {
       const out = path.join(raw, s.name + '.png');
       if (made(out) && redo !== s.name) return console.log(`✓ ${s.name}: already made (add --redo ${s.name} to make it again)`);
       const size = s.size || (s.kind === 'places' ? '4K' : '2K'),
@@ -107,7 +107,6 @@ export async function pictures(film, {dry, redo} = {}) {
       } finally {
         money.pay(hold, 'pictures: ' + s.name, cost);
       }
-    }),
-  );
+  });
   console.log(`Spent on this film so far: $${money.total().toFixed(2)}`);
 }
