@@ -1,5 +1,126 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "bright coral red as the one hero colour, used sparingly, with soft lilac, clean white, clear sky blue, lemon yellow and small navy accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Six figures in the top row and six in the bottom row. Four people with fixed clothes. MIRA (four drawings): a tall slim Indian girl of fifteen, sleek chin-length black bob with a straight fringe, a lemon-yellow linen shirt with rolled sleeves worn open over a white top, wide navy trousers, white sneakers. ROHAN (three drawings): her brother, a lively Indian boy of thirteen, shorter than Mira, thick wavy black hair, a sky-blue polo shirt with a white collar and no writing, white knee-length shorts, navy trainers. PAPA (three drawings): their father, a tall elegant Indian man of about forty-five, neat black hair with a little grey at the temples, a short trimmed beard, a soft lilac linen shirt, cream trousers with a slim brown belt, tan leather loafers. AUNT LEELA (two drawings): Papa's elder sister, a tall, upright, very stylish Indian woman of about fifty-five, silver-grey hair in a smooth low bun, a deep purple silk saree with a narrow gold border, a gold blouse, pearl earrings, gold flat sandals. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. Nobody wears spectacles. Hands are always empty: no notebook, pen, paper, bat, bag, box or furniture drawn. Clear gaps between arms and body. No green anywhere on the people. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "write",
+     "draw": "MIRA turned three-quarters to the right, one forearm held flat in front of her chest with the palm up as if a notebook lies on it, the other hand just above it with thumb and finger together as if holding a pen, head up, listening sharply"
+    },
+    {
+     "name": "peer",
+     "draw": "MIRA seen from the side facing right, bending far forward from the waist, one hand on her knee, the other hand in front of her face with the fingers curled as if holding a magnifying glass, looking down like a detective"
+    },
+    {
+     "name": "tear",
+     "draw": "MIRA facing the viewer, shoulders up to her ears, both fists close together in front of her chest as if tearing a sheet of paper, one knee bent inwards, terribly embarrassed"
+    },
+    {
+     "name": "read",
+     "draw": "MIRA turned three-quarters to the left, standing like an actor on a stage, one hand raised in front of her at shoulder height with the fingers curled as if holding up a sheet of paper, the other arm flung wide open to the side"
+    },
+    {
+     "name": "swear",
+     "draw": "ROHAN facing the viewer, very straight, one hand raised beside his shoulder with the open palm forward as if swearing to tell the truth, the other arm bent and hidden behind his back"
+    },
+    {
+     "name": "swing",
+     "draw": "ROHAN seen from the side facing right in a cricket batting stance, knees bent, weight forward, both fists close together in front of his hips as if gripping the handle of a bat, elbows out, chin up, watching a ball fly far away"
+    },
+    {
+     "name": "point",
+     "draw": "ROHAN turned three-quarters to the left, leaning backwards with one foot off the ground, one arm stretched out to the left pointing accusingly, the other hand spread open beside his cheek"
+    },
+    {
+     "name": "stern",
+     "draw": "PAPA facing the viewer, feet apart, one hand on his hip, the other arm raised with one finger pointing up, laying down the law"
+    },
+    {
+     "name": "push",
+     "draw": "PAPA seen from the side facing left, on the tips of his toes like a cartoon burglar, knees bent, back curved, one arm stretched out to the left at waist height with a single finger about to push something very gently, the other hand raised behind him for balance"
+    },
+    {
+     "name": "sit",
+     "draw": "PAPA turned three-quarters to the right, sinking down as if onto a chair that is not drawn, knees bent, body leaning back, one hand pressed to his forehead, the other hand hanging down limp"
+    },
+    {
+     "name": "laugh",
+     "draw": "AUNT LEELA turned three-quarters to the right, leaning back a little and laughing heartily, one hand on her heart, the other hand lifted with the palm open"
+    },
+    {
+     "name": "present",
+     "draw": "AUNT LEELA turned three-quarters to the left, perfectly upright, chin high, both arms stretched out in front of her at waist height with the palms up and a little apart as if presenting a precious tall gift"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "salon",
+     "inset": 0.03,
+     "blur": 9,
+     "lit": true,
+     "draw": "an elegant modern Indian living room on a sunny afternoon seen exactly straight on: a very tall window at the far left with sunlight pouring in, a wide EMPTY soft lilac-white wall in the middle, at the far right a white bookshelf with plain spines and a low cream sofa, a big plant, a hanging glass lamp, a pale polished wooden floor across the bottom quarter, completely clear. No table, no curtain and no vase anywhere"
+    },
+    {
+     "name": "verandah",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a graceful wide garden verandah laid for afternoon tea seen straight on: slim white columns, a sunny lawn with flowering coral and lemon-yellow trees far behind, hanging plants, cane chairs far back, a wide EMPTY space in the middle, a long tea table with a crisp white cloth running across the whole bottom quarter, its top completely clear"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a bright stylish entrance hall of a modern home seen straight on: a tall white double front door standing wide open in the centre with a sunny garden path and flowers outside, a curved white staircase at the right, a round mirror showing only pale light, a pale stone floor with a simple geometric pattern across the bottom quarter, completely clear"
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a beautiful small attic study with a sloping white ceiling seen straight on: a round window with sky and treetops, shelves of books with completely blank spines, pinned blank paper cards on a string, a wide EMPTY pale wall in the middle, a long pale wooden writing desk across the whole bottom quarter with its top completely clear"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "stadium",
+     "inset": 0.03,
+     "draw": "a boy's daydream of a gigantic sunny cricket ground seen from the middle of the pitch: huge curved white stands far away filled only with thousands of tiny soft coloured dots, plain blank flags, blue sky with small clouds, tall floodlights, smooth bright grass, a pale EMPTY pitch strip running across the bottom quarter. No scoreboard writing"
+    },
+    {
+     "name": "jungle",
+     "inset": 0.03,
+     "draw": "a cat's daydream of a living room as a sunlit jungle seen from very low near the ground: enormous sofa legs like tree trunks, giant house-plant leaves arching overhead, a carpet with fringes as tall as grass, golden sunbeams, far away a tall window like a waterfall of light, a wide EMPTY clearing in the middle, a flat pale floor across the bottom quarter"
+    },
+    {
+     "name": "dollhouse",
+     "inset": 0.03,
+     "draw": "a tall elegant white modern house seen exactly from the front with its whole front wall taken away like an open doll's house, floating among small sunny clouds: exactly four large EMPTY rooms, two above and two below, all of the same size, the lower left a living room with a tall window at its left and a wide bare lilac-white wall, the lower right a kitchen, the upper left an attic study, the upper right a bedroom, thin white floors between them"
+    },
+    {
+     "name": "pages",
+     "inset": 0.03,
+     "draw": "a dreamlike bright landscape made of paper: rolling hills of stacked white and cream blank pages, a winding river of soft blue ink, tall fountain pens standing like slim towers far away, small origami birds in a clear blue sky, a wide EMPTY sky in the middle, one huge smooth blank white sheet lying flat across the whole bottom quarter"
+    }
+   ]
+  }
+ ]
 }

@@ -1,19 +1,51 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Who Is Telling You This, and What Did They Miss?",
  "chapter": "9-iebe1-01",
- "topic": "",
+ "topic": "Narrators and point of view",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-male",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 6,
+ "concepts": [
+  "A first-person narrator is inside the story and tells only what that one person knows",
+  "Change the teller and the point of view changes; the author makes up the I and is not always the I",
+  "A third-person narrator stands outside: close to one person, or omniscient",
+  "An unreliable narrator can be wrong without knowing it, and the reader can see more"
+ ],
+ "mustSay": [
+  "narrator",
+  "first person",
+  "point of view",
+  "author",
+  "third person",
+  "omniscient narrator",
+  "unreliable narrators"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.55,
+  "0": 0.8,
+  "2": 0.8,
+  "5": 0.9,
+  "12": 0.8,
+  "13": 1.0,
+  "15": 0.8,
+  "17": 0.9
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for an elegant, very funny animated whodunit about a broken vase, no vocals, 108 BPM, G minor to G major. Pizzicato strings, clarinet, harpsichord, light marimba, upright bass, brushed drums, small hand percussion. 0-6s a glittering harp, then one sudden stop; 6-28s a polite detective waltz with a ticking clock; 28-60s sly and light, tiptoe pizzicato; 60-75s a mock-heroic jungle hunt with hand drums; 75-114s curious and bright, clarinet and marimba in conversation; 114-138s wide and floating, then a quick domino run; 138-150s suspicious, low strings and one clarinet; 150-161s thinner and thinner, then silence; 161-183s a proud, tender little violin waltz; 183-193s playful, a wink; 193-212s a grand entrance, held breath, harp again; 212-226s warm and clear; 226-240s the detective waltz whole and sunny, one last tiptoe note.",
+  "dips": [
+   {
+    "from": "13:looks",
+    "to": "13:end",
+    "level": 0.25
+   },
+   {
+    "from": "17:So",
+    "to": "17:end",
+    "level": 0.35
+   }
+  ]
  }
 }
