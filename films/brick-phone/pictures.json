@@ -1,5 +1,126 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "clear sky blue and crisp white as the hero colours, with butter yellow, soft violet, cobalt blue, pale oak wood and polished silver for accents, without any red, orange or brick colour",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "about": "Five people with fixed clothes, twelve drawings: six in the top row and six in the bottom row. THE MAN (the first five drawings of the top row): a handsome Indian man of about thirty, thick wavy black hair neatly cut, clean shaven, a cobalt-blue knitted polo shirt with short sleeves, cream slim trousers, clean white leather sneakers, a thin silver wristwatch. THE GRANDMOTHER (the last drawing of the top row and the first of the bottom row): an elegant, upright Indian woman of eighty, silver-white hair in a smooth low bun, a soft-violet silk saree with a narrow silver border over a white blouse, small pearl earrings, silver flat sandals, thin round silver glasses. THE SHOPKEEPER (three drawings in the bottom row): a dignified Indian man of about fifty, neat short black hair with grey at the sides, trimmed grey moustache, a crisp white shirt with the sleeves rolled to the elbow, a butter-yellow waistcoat, dark navy trousers, polished black shoes. THE PRESIDENT (one drawing, the fifth of the bottom row): a calm, distinguished Indian woman of about fifty-five, dark hair with one silver streak in a neat bun, a plain dark-navy blazer over a white silk saree, simple black shoes. THE MEMBER (one drawing, the last of the bottom row): a slim, thoughtful Indian man of about sixty, neat white hair, clean shaven, a pale-grey three-piece suit, white shirt, navy tie, black shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean elegant modern clothes. The same person is identical in face, size, hair, clothes and shoes in every drawing. Nobody wears anything green, red or orange. All hands are empty: no phone, box, brick, paper, bag, chair or table drawn. Clear gaps between arms and body and between all figures. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "manopen",
+     "draw": "THE MAN standing, turned three-quarters to the right, head bent down, both forearms held out in front at waist height, hands a little apart with palms facing each other as if holding a box from both sides, expectant"
+    },
+    {
+     "name": "manphoto",
+     "draw": "THE MAN facing the viewer, knees slightly bent, leaning back a little, both hands raised in front of his chest with fingers curled and a gap between them as if holding a phone sideways to take a photograph, his face not covered"
+    },
+    {
+     "name": "manrun",
+     "draw": "THE MAN running to the right, seen from the side, long step, leaning forward, one arm bent close to his side as if carrying something heavy under it, the other arm swinging back"
+    },
+    {
+     "name": "manask",
+     "draw": "THE MAN standing upright, turned three-quarters to the right, one arm stretched forward with an open palm turned up, the other hand flat on his chest, polite but firm"
+    },
+    {
+     "name": "mansink",
+     "draw": "THE MAN standing, facing the viewer, shoulders dropped, head tilted to one side, both arms hanging a little away from his body with the palms turned forward, helpless"
+    },
+    {
+     "name": "granlook",
+     "draw": "THE GRANDMOTHER turned three-quarters to the left, leaning forward slightly from the waist, one hand at the side of her glasses with finger and thumb on the frame, the other arm stretched forward and down with one pointing finger"
+    },
+    {
+     "name": "granhold",
+     "draw": "THE GRANDMOTHER standing proudly upright, facing the viewer, both forearms held out in front at waist height with the palms turned up side by side, as if carrying a round tin"
+    },
+    {
+     "name": "shopsign",
+     "draw": "THE SHOPKEEPER standing, turned three-quarters to the left, one arm stretched high up to the left with a pointing finger, the other hand on his hip, very sure of himself"
+    },
+    {
+     "name": "shopshock",
+     "draw": "THE SHOPKEEPER facing the viewer, knees bent, both hands spread open beside his cheeks, shoulders up, completely surprised"
+    },
+    {
+     "name": "shopgift",
+     "draw": "THE SHOPKEEPER standing, turned three-quarters to the left, head bowed a little, one forearm held out in front at waist height with the palm up as if carrying a small box, the other hand raised beside his shoulder with finger and thumb pinched together as if holding up a small piece of paper"
+    },
+    {
+     "name": "president",
+     "draw": "THE PRESIDENT standing upright, turned three-quarters to the left, one hand held in front of her chest with finger and thumb together as if holding a sheet of paper by its edge, head bent towards it, the other hand resting flat at waist height"
+    },
+    {
+     "name": "member",
+     "draw": "THE MEMBER standing upright, turned three-quarters to the right, leaning a little to the side as if listening closely, one hand cupped behind his ear, the other hand resting flat at waist height"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "home",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a bright elegant modern family apartment seen straight on in the morning: white and sky-blue walls, a tall white front door, closed, at the far right, big windows with trees and blue sky at the far left, a pale oak floor, a light grey sofa far left, a tall plant, silver lamps, a low pale oak table with an EMPTY top running across the bottom quarter, a wide EMPTY white wall in the centre, no television, no pictures, no clock"
+    },
+    {
+     "name": "shop",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the inside of a premium phone shop seen straight on in bright daylight: white and pale oak, curved glass showcases at the far left and far right with small plain dark blank rectangles of phones, sky-blue light panels, a wide EMPTY white wall in the centre, a long clean white sales counter with one small closed drawer on its right side running across the bottom third, its top EMPTY, no writing, no logos, no fan"
+    },
+    {
+     "name": "party",
+     "inset": 0.03,
+     "draw": "an elegant roof terrace dressed for a birthday on a sunny late afternoon seen straight on: white canopy with soft violet and white flowers, pale blue and butter-yellow balloons at the two sides, a modern city and blue sky far behind, a long table with a white cloth to the floor across the bottom third, glasses and flowers only at its two ends, the middle of the table EMPTY, a wide EMPTY space behind the table, no people, no cake, no banner"
+    },
+    {
+     "name": "hearing",
+     "inset": 0.03,
+     "draw": "a modern, friendly public hearing room seen straight on, full of daylight: pale oak panels, white walls, tall windows with trees at both sides, a long raised pale oak bench with a plain front across the middle distance, three EMPTY high-backed sky-blue chairs behind it, two small plain oak desks standing apart at the lower left and lower right, clear pale floor in the bottom quarter, no flags, no emblems, no writing, no scales, no pictures"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "the outside of a smart phone shop on a clean, sunny city street seen exactly straight on: a cream and white building, one very large shop window filling the middle of the picture with an EMPTY white display shelf inside and nothing on it, a glass door at the right of the window, a plain blank sky-blue awning above, flowering trees at the far left and far right, a wide clean pale pavement across the bottom quarter, no vehicles, no writing"
+    },
+    {
+     "name": "terraces",
+     "inset": 0.03,
+     "draw": "a wide sunny white hillside seen straight on with exactly three broad flat stone terraces, one above the other like three giant steps, joined by one wide staircase in the middle: on the lowest terrace a small friendly white civic building at the left, on the middle terrace a larger one at the right, on the highest terrace a grand white building with columns in the centre, violet flowers and round trees, huge blue sky, a clear pale path across the bottom quarter, no flags, no emblems, no writing"
+    },
+    {
+     "name": "inbox",
+     "inset": 0.03,
+     "draw": "the inside of a giant open cardboard box imagined as a bright room: smooth thick white cardboard walls left, right and behind, gently folded corners, a soft pale-blue lining, the top open to a sunny blue sky with little clouds, sheets of thin white wrapping paper like snow drifts in the two back corners, a wide smooth white floor across the bottom third, completely EMPTY in the middle"
+    },
+    {
+     "name": "balance",
+     "inset": 0.03,
+     "draw": "a vast bright hall in the clouds seen straight on: a wide circular floor of polished white stone with a thin silver ring, two tall slim silver columns at the far left and far right, pale sky-blue air, soft white clouds and broad sunbeams behind, the whole middle completely EMPTY from the floor to the top, nothing hanging, no scales, no people"
+    }
+   ]
+  }
+ ]
 }

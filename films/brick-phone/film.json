@@ -1,19 +1,55 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "What Can You Do When the New Phone Is a Brick?",
  "chapter": "10-jess2-05",
- "topic": "",
+ "topic": "Consumer Rights",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-male",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 7,
+ "concepts": [
+  "Consumer rights: paying does not end the seller's responsibility",
+  "The right to be informed, and the bill that keeps the promise in writing",
+  "The right to be heard: the shop first, then the National Consumer Helpline",
+  "The right to seek redressal: district, state and national commissions, which decide on proof"
+ ],
+ "mustSay": [
+  "consumer",
+  "Consumer Protection Act",
+  "right to be informed",
+  "redressal",
+  "consumer awareness",
+  "unfair trade practice",
+  "National Consumer Helpline",
+  "consumer commission",
+  "District, state, national"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.55,
+  "0": 0.9,
+  "6": 0.9,
+  "15": 1.0,
+  "16": 0.9
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore, no vocals, for a dry, kind comedy about a man, his grandmother and a brick, 108 BPM, F major. Bassoon and clarinet as a polite duet, upright bass, brushed drums, vibraphone, plucked mandolin, a soft paper rustle and a small desk bell as percussion, one low woodblock knock for the brick. 0-14s an elegant unboxing that stops dead; 14-52s hurried tiptoe, too cheerful, slightly out of tune birthday waltz; 52-100s the melody finds its feet, bright and clear, six small steps upwards; 100-138s a confident walk with two short stops where a door stays shut; 138-165s dignified and careful, light strings; 165-185s almost silent, one held note, a slow tick, then a surprised warm laugh in the clarinet; 185-212s generous and calm; 212-240s the birthday waltz again, now in tune, ending on one clean chord, a woodblock knock and the desk bell.",
+  "dips": [
+   {
+    "from": "6:Where",
+    "to": "6:end",
+    "level": 0.4
+   },
+   {
+    "from": "15:How",
+    "to": "16:end",
+    "level": 0.45
+   },
+   {
+    "from": "18:proof",
+    "to": "18:end",
+    "level": 0.55
+   }
+  ]
  }
 }
