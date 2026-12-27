@@ -880,7 +880,513 @@ const S9: React.FC<T> = ({t}) => {
   );
 };
 
-const Hold: React.FC<T> = ({t}) => <S4 t={t} />;
+/* 10  A number line climbs from zero to one in ten steps ... looking up. */
+const STEPS: [number, number, number][] = [
+  // [unused, top of the step, where someone stands]
+  [0, 1068, 330],
+  [0, 1000, 478],
+  [0, 945, 626],
+  [0, 880, 774],
+  [0, 828, 922],
+  [0, 778, 1070],
+  [0, 728, 1218],
+  [0, 688, 1366],
+  [0, 645, 1514],
+  [0, 615, 1662],
+  [0, 578, 1810],
+];
+const S10: React.FC<T> = ({t}) => {
+  const climbs = wd(10, 'climbs'),
+    steps = wd(10, 'steps'),
+    zero2 = wd(10, 'zero', 2),
+    third = wd(10, 'third'),
+    zero3 = wd(10, 'zero', 3),
+    halfway = wd(10, 'halfway'),
+    second = wd(10, 'second'),
+    third2 = wd(10, 'third', 2),
+    looking = wd(10, 'looking');
+  const v = fly(t, [
+    [L(10) - 0.3, 600, 860, 1.4],
+    [climbs + 0.3, 700, 800, 1.3],
+    [steps, 1010, 680, 1.06],
+    [zero2, 700, 780, 1.25],
+    [third + 0.3, 720, 780, 1.3],
+    [zero3 + 0.2, 760, 700, 1.15],
+    [halfway + 0.4, 760, 680, 1.12],
+    [looking, 700, 780, 1.4],
+    [LE(10) + 0.6, 700, 790, 1.44],
+  ]);
+  const tickAt = (k: number) => mix(climbs - 0.2, steps + 0.1, k / 10);
+  // 0.3 hops from the floor to the third step
+  const hopT = [zero2 - 0.1, zero2 + 0.6, third - 0.6, third - 0.05];
+  const stepOf = t < hopT[0] ? 0 : t < hopT[1] ? 1 : t < hopT[2] ? 2 : 3;
+  const hp = (i: number) => pr(t, hopT[i] - 0.35, hopT[i], eio);
+  let ax = STEPS[0][2],
+    ay = STEPS[0][1],
+    up = 0;
+  for (let i = 0; i < 4; i++) {
+    const q = hp(i);
+    if (q > 0) {
+      const a = STEPS[i][1],
+        b2 = STEPS[i + 1 > 3 ? 3 : i + 1][1];
+      if (i < 3) {
+        ax = mix(STEPS[i][2], STEPS[i + 1][2], q);
+        ay = mix(a, b2, q);
+        up = Math.sin(q * Math.PI) * 70;
+      }
+    }
+  }
+  void stepOf;
+  const bx = mix(-200, STEPS[2][2] - 60, pr(t, zero3 - 0.6, zero3 + 0.4, eo)),
+    block = popIn(t, halfway, 0.4),
+    onBlock = pr(t, halfway + 0.3, halfway + 0.7, eio),
+    rise = (STEPS[2][1] - STEPS[3][1]) / 2;
+  return (
+    <g>
+      <Paint />
+      <Set id="steps" v={v}>
+        {STEPS.map(([x, y], k) => {
+          const o = pr(t, tickAt(k), tickAt(k) + 0.25, back);
+          const hl = (k === 3 && t > third - 0.1) || ((k === 2 || k === 3) && t > halfway && t < third2 + 0.6);
+          return o <= 0 ? null : (
+            <g key={k} transform={`translate(${STEPS[k][2]} ${y + (k === 0 ? -10 : 24)}) scale(${o})`}>
+              <rect x={-46} y={-22} width={92} height={42} rx={12} fill={hl ? '#fff2a0' : '#fffaf0'} stroke={GOLD} strokeWidth={5} />
+              <text textAnchor="middle" y={12} fontFamily={fontFamily} fontWeight={800} fontSize={32} fill={NAVY}>
+                {k === 0 ? '0' : k === 10 ? '1' : '0.' + k}
+              </text>
+            </g>
+          );
+        })}
+        {t > climbs && <path d={'M' + STEPS.map(([, y, x]) => `${x} ${y}`).join('L')} fill="none" stroke={GOLD} strokeWidth={8} strokeLinecap="round" strokeDasharray={`${pr(t, climbs - 0.2, steps + 0.1, lin) * 1700} 3000`} opacity={0.9} />}
+        {t > halfway - 0.1 && (
+          <g transform={`translate(${STEPS[2][2] - 60} ${STEPS[2][1]}) scale(1 ${block})`} stroke={INK} strokeWidth={4}>
+            <rect x={-80} y={-rise} width={160} height={rise} rx={6} fill="url(#gGoldV)" />
+          </g>
+        )}
+        <Guest t={t} ch="0.3" x={ax} y={ay} h={76} col="royal" seed={21} up={up} bag={false} mood={t > looking ? 'smug' : t > third ? 'happy' : 'calm'} lx={t > looking ? -0.5 : 0.4} ly={t > looking ? 0.6 : 0} />
+        {t > zero3 - 0.6 && (
+          <Guest t={t} ch="0.25" x={bx} y={STEPS[2][1] - rise * onBlock * block} h={70} col="rose" seed={22} up={Math.sin(onBlock * Math.PI) * 30} bag={false} go={t < zero3 + 0.4 ? 1 : 0} mood={t > looking ? 'worry' : 'calm'} lx={t > looking ? 0.6 : -0.4} ly={t > looking ? -0.9 : 0} />
+        )}
+        <Motes t={t} n={22} c="#ffffff" o={0.6} r={3} vy={-8} />
+      </Set>
+      {t > halfway - 0.2 && (
+        <g opacity={fade(t, halfway - 0.2, 1e9)} transform={`translate(0 ${(1 - pr(t, halfway - 0.2, halfway + 0.3, eo)) * -60})`}>
+          <rect x={300} y={90} width={1320} height={150} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={5} opacity={0.94} />
+          <path d="M380 160H1540" stroke={NAVY} strokeWidth={8} strokeLinecap="round" />
+          {[...Array(11)].map((_, k) => (
+            <g key={k}>
+              <path d={`M${380 + k * 116} 140V180`} stroke={NAVY} strokeWidth={k % 10 ? 5 : 8} />
+              {(k === 0 || k === 10 || k === 2 || k === 3) && (
+                <text x={380 + k * 116} y={226} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={30} fill={NAVY}>
+                  {k === 0 ? '0' : k === 10 ? '1' : '0.' + k}
+                </text>
+              )}
+            </g>
+          ))}
+          <circle cx={380 + 3 * 116} cy={160} r={18} fill={ROYAL} stroke="#fff" strokeWidth={5} />
+          <circle cx={380 + 2.5 * 116} cy={160} r={16 * popIn(t, halfway + 0.2)} fill={ROSE} stroke="#fff" strokeWidth={5} />
+          <text x={380 + 2.5 * 116} y={122} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={30} fill={PLUM} opacity={pr(t, halfway + 0.2, halfway + 0.5)}>
+            0.25
+          </text>
+        </g>
+      )}
+    </g>
+  );
+};
+
+/* 11  So what is the discount? ... Seven hundred rupees. */
+const Note: React.FC<{x: number; y: number; a?: number; o?: number}> = ({x, y, a = 0, o = 1}) =>
+  o <= 0 ? null : (
+    <g opacity={cl(o)} transform={`translate(${x} ${y}) rotate(${a})`} stroke={INK} strokeWidth={3} strokeLinejoin="round">
+      <rect x={-110} y={-52} width={220} height={104} rx={8} fill="#f2a7c3" />
+      <rect x={-98} y={-40} width={196} height={80} rx={6} fill="none" stroke="#c45a87" strokeWidth={3} />
+      <circle cx={52} cy={0} r={26} fill="#f8cfe0" stroke="#c45a87" strokeWidth={3} />
+      <text x={-30} y={14} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={38} fill="#7a1f4a" stroke="none">
+        ₹100
+      </text>
+    </g>
+  );
+const S11: React.FC<T> = ({t}) => {
+  const disc = wd(11, 'discount'),
+    tenth = wd(11, 'tenth'),
+    hund = wd(11, 'hundred'),
+    three = wd(11, 'three'),
+    hund2 = wd(11, 'hundred', 2),
+    lines = wd(11, 'lines'),
+    dots = wd(11, 'dots'),
+    guests = wd(11, 'guests'),
+    seven = wd(11, 'seven');
+  const v = fly(t, [
+    [L(11) - 0.3, 1000, 600, 1.1],
+    [tenth, 1000, 640, 1.2],
+    [hund2 + 0.2, 980, 620, 1.18],
+    [lines, 1060, 600, 1.2],
+    [dots + 0.3, 1000, 560, 1.42],
+    [seven, 1000, 560, 1.45],
+    [LE(11) + 0.6, 1080, 580, 1.32],
+  ]);
+  const fan = pr(t, tenth - 0.3, tenth + 0.4, eo),
+    out = pr(t, three + 0.1, hund2 + 0.1, eo),
+    nap = pr(t, lines - 0.4, lines + 0.3, eo),
+    line = pr(t, dots - 0.1, dots + 0.7, eio),
+    ans = pr(t, seven - 0.2, seven + 0.6, lin);
+  const NX = 980,
+    NY = 560;
+  const row = (y: number, txt: string, c: string, reveal = 1) => (
+    <g>
+      <clipPath id={`nr${y}`}>
+        <rect x={NX - 240} y={NY + y - 70} width={520 * reveal} height={90} />
+      </clipPath>
+      <text x={NX + 40} y={NY + y} textAnchor="end" fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={c} clipPath={`url(#nr${y})`}>
+        {txt.split('.')[0]}
+      </text>
+      <text x={NX + 76} y={NY + y} fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={c} clipPath={`url(#nr${y})`}>
+        {txt.split('.')[1]}
+      </text>
+    </g>
+  );
+  return (
+    <g>
+      <Paint />
+      <Set id="lounge" v={v}>
+        <Shafts t={t} x={700} y={-60} n={4} a={30} o={0.2} />
+        <Who t={t} id="kapoor_sit" x={430} y={1050} h={860} mood={t > seven ? 'smug' : 'calm'} lx={0.8} ly={0.1} seed={0.3} />
+        <Cup t={t} x={430 + 109 * 0.573 + 0} y={1050 - 740 * 0.573 + 6} s={0.62} />
+        <Who t={t} id="bhalla_smile" x={1560} y={1056} h={900} mood={t > seven ? 'worry' : t > lines ? 'calm' : 'happy'} lx={-0.8} ly={0.2} seed={0.6} />
+        {t > seven && [0, 1].map((i) => <path key={i} d={`M${1600 + i * 30} ${330 + ((t * 50 + i * 25) % 60)}q7 10 0 14q-7 -4 0 -14`} fill="#bfe6ff" stroke="#6aa6c8" strokeWidth={1.5} />)}
+        {nap < 1 &&
+          [...Array(10)].map((_, i) => {
+            const ang = (i - 4.5) * 9 * fan,
+              goOut = i >= 7 ? out : 0;
+            return <Note key={i} x={NX + Math.sin((ang * Math.PI) / 180) * 260 + goOut * 420} y={NY + 260 - Math.cos((ang * Math.PI) / 180) * 260 + 60 - goOut * 80} a={ang + goOut * 12} o={(1 - nap) * pr(t, disc - 0.2, disc + 0.2)} />;
+          })}
+        {nap > 0 && (
+          <g opacity={nap} transform={`translate(${NX} ${NY}) scale(${0.8 + 0.2 * nap}) rotate(${-2 + sn(t, 4) * 0.5}) translate(${-NX} ${-NY})`}>
+            <rect x={NX - 300} y={NY - 250} width={600} height={500} rx={10} fill="#3b1d2a" opacity={0.15} transform="translate(12 14)" />
+            <path d={`M${NX - 300} ${NY - 250}H${NX + 300}V${NY + 250}H${NX - 300}Z`} fill="#ffffff" stroke={INK} strokeWidth={4} />
+            <path d={`M${NX - 280} ${NY - 230}H${NX + 280}V${NY + 230}H${NX - 280}Z`} fill="none" stroke={ROSE} strokeWidth={4} strokeDasharray="4 10" />
+            <path d={`M${NX + 300} ${NY + 150}L${NX + 200} ${NY + 250}`} stroke="#e8dccb" strokeWidth={4} />
+            {row(-120, '1,000.00', NAVY)}
+            {row(-20, '300.00', NAVY)}
+            <text x={NX - 220} y={NY - 22} fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={NAVY}>
+              -
+            </text>
+            <path d={`M${NX - 200} ${NY + 22}H${NX + 230}`} stroke={NAVY} strokeWidth={6} />
+            {row(110, '700.00', '#b07a10', ans)}
+            <path d={`M${NX + 58} ${NY - 200}V${NY - 200 + 360 * line}`} stroke={GOLD} strokeWidth={6} strokeDasharray="6 12" strokeLinecap="round" />
+            {[-120, -20].map((y) => <circle key={y} cx={NX + 58} cy={NY + y - 6} r={9} fill={NAVY} opacity={1 - pr(t, dots - 0.3, dots)} />)}
+            {[-120, -20, 110].map((y, i) => (
+              <Dot key={y} t={t} x={NX + 58} y={NY + y - 8 + (1 - pr(t, dots - 0.3 + i * 0.25, dots + i * 0.25, back)) * -40} r={12 * (i < 2 ? popIn(t, dots - 0.3 + i * 0.25) : popIn(t, seven))} mood={i === 2 ? 'happy' : 'calm'} lx={0.5} />
+            ))}
+          </g>
+        )}
+        <Motes t={t} n={24} c="#fff0b8" o={0.55} r={3} />
+      </Set>
+      <Card t={t} a={tenth} b={three - 0.1} x={1000} y={170} s={64} text="1000 ÷ 10 = 100" />
+      <Card t={t} a={three} b={lines - 0.3} x={1000} y={170} s={64} text="3 tenths = 300" fg={PLUM} />
+      <Card t={t} a={guests} b={seven - 0.2} x={1000} y={130} s={52} text="dots in a line" />
+      <Card t={t} a={seven + 0.3} x={1000} y={130} s={70} text="₹700" fg="#b07a10" />
+    </g>
+  );
+};
+
+/* 12  But the dot was not always a dot ... The dot does the job anyway. */
+const CommaGuy: React.FC<{t: number; x: number; y: number; r: number; mood?: 'calm' | 'happy' | 'shock'; a?: number}> = ({t, x, y, r, mood = 'calm', a = 0}) => (
+  <g transform={`translate(${x} ${y}) rotate(${a}) scale(${r / 50})`}>
+    <path d="M-50 0A50 50 0 1 1 46 20Q34 78 -18 112Q-10 70 -26 42Q-50 28 -50 0Z" fill="url(#gPlum)" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+    <ellipse cx={-18} cy={-24} rx={14} ry={7} fill="#fff" opacity={0.5} transform="rotate(-30 -18 -24)" />
+    {[-1, 1].map((d) => (
+      <g key={d}>
+        <ellipse cx={d * 15} cy={-4} rx={9} ry={mood === 'shock' ? 13 : 11} fill="#fff" stroke={INK} strokeWidth={2} />
+        <circle cx={d * 15 + 2} cy={-3} r={4.5} fill={INK} />
+      </g>
+    ))}
+    {mood === 'shock' ? <ellipse cy={22} rx={6} ry={8} fill="#2a0f18" /> : <path d="M-12 18Q0 30 12 18" stroke="#fff" strokeWidth={4} fill="none" strokeLinecap="round" />}
+  </g>
+);
+const S12: React.FC<T> = ({t}) => {
+  const always = wd(12, 'always'),
+    over = wd(12, 'over'),
+    dam = wd(12, 'damascus'),
+    stroke = wd(12, 'stroke'),
+    caught = wd(12, 'caught'),
+    four = wd(12, 'four'),
+    much = wd(12, 'much'),
+    comma = wd(12, 'comma'),
+    anyway = wd(12, 'anyway'),
+    job = wd(12, 'job');
+  const v = fly(t, [
+    [L(12) - 0.3, 960, 560, 1.02],
+    [over, 960, 600, 1.12],
+    [dam, 900, 560, 1.25],
+    [stroke, 860, 540, 1.32],
+    [caught + 0.4, 900, 560, 1.22],
+    [much, 960, 620, 1.1],
+    [comma + 0.3, 920, 740, 1.3],
+    [LE(12) + 0.6, 920, 750, 1.36],
+  ]);
+  const unroll = pr(t, over - 0.2, over + 0.8, eo),
+    sk = pr(t, stroke - 0.3, stroke + 0.1, eo),
+    morph = pr(t, caught - 0.2, caught + 0.4, eio),
+    year = Math.round(mix(952, 1600, pr(t, four - 0.4, four + 0.9, eio)) / (t > four + 0.9 ? 100 : 1)) * (t > four + 0.9 ? 100 : 1),
+    bump = t > comma ? Math.exp(-(t - comma) * 3) * Math.sin((t - comma) * 14) * 10 : 0,
+    cx = mix(1700, 1180, pr(t, much - 0.2, comma - 0.05, eo));
+  const SX = 860,
+    SY = 470;
+  return (
+    <g>
+      <Paint />
+      <Set id="study" v={v}>
+        {[[620, 280], [400, 260], [1270, 260]].map(([x, y], i) => (
+          <Glow key={i} x={x + [20, 0, 0][i]} y={y - 70 + [0, 160, 160][i] * 0} r={70 + 10 * sn(t, 1.6, i * 0.3)} c="#ffd98a" o={0.6} />
+        ))}
+        {unroll > 0 && t < much + 0.4 && (
+          <g opacity={1 - pr(t, much, much + 0.4)} transform={`translate(${SX} ${SY})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
+            <rect x={-330 * unroll} y={-170} width={660 * unroll} height={360} fill="url(#gParch)" />
+            {[-1, 1].map((d) => (
+              <g key={d} transform={`translate(${d * 330 * unroll} 0)`}>
+                <rect x={-22} y={-190} width={44} height={380} rx={20} fill="url(#gWood)" />
+                <ellipse cx={0} cy={-190} rx={28} ry={10} fill="url(#gGoldV)" />
+                <ellipse cx={0} cy={190} rx={28} ry={10} fill="url(#gGoldV)" />
+              </g>
+            ))}
+            {unroll > 0.95 && (
+              <g stroke="none">
+                {['3', '4', '5'].map((d, i) => (
+                  <text key={i} x={-130 + i * 130} y={60} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={130} fill="#5a3418" opacity={pr(t, over + 0.8 + i * 0.15, over + 1.1 + i * 0.15)}>
+                    {d}
+                  </text>
+                ))}
+                <path d={`M${-8} ${-70}L${8} ${-70 - 60 * sk}`} stroke="#a0281e" strokeWidth={14 * (1 - morph)} strokeLinecap="round" opacity={sk * (1 - morph)} />
+                {morph > 0 && <Dot t={t} x={mix(0, 65, morph)} y={mix(-100, 44, morph)} r={18} mood="happy" />}
+                <text x={0} y={140} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill="#7a5030" opacity={pr(t, stroke, stroke + 0.3)}>
+                  = 34.5
+                </text>
+              </g>
+            )}
+          </g>
+        )}
+        <Dot t={t} x={t < much ? 1330 : mix(1330, 820, pr(t, much - 0.3, much + 0.4, eo)) + bump} y={t < much ? 1030 : 1030} r={52 * popIn(t, L(12) + 0.1)} legs mood={t < always + 0.5 ? 'happy' : t < over ? 'worry' : t > anyway ? 'laugh' : t > comma ? 'shock' : 'happy'} lx={t > much ? 0.7 : -0.5} a={t > anyway ? sn(t, 0.8) * 8 : 0} />
+        {t > much - 0.2 && <CommaGuy t={t} x={cx - 180 - bump} y={1000} r={52} mood={t > anyway ? 'happy' : t > comma && t < job ? 'shock' : 'calm'} a={t > anyway ? -sn(t, 0.8) * 8 : -6} />}
+        {t > comma && <Poof t={t} a={comma} x={920} y={1010} r={80} n={8} c="#fff6d8" />}
+        <Motes t={t} n={30} c="#ffe9a8" o={0.6} r={3} />
+      </Set>
+      <Card t={t} a={dam - 0.2} b={caught - 0.3} x={1440} y={200} s={52} text="Damascus, about 952" />
+      {t > four - 0.4 && t < much && (
+        <g transform={`translate(1440 220) scale(${popIn(t, four - 0.4)}) rotate(${sn(t, 2) * 2})`} stroke={INK} strokeWidth={5}>
+          <rect x={-150} y={-80} width={300} height={170} rx={18} fill="#fffaf0" />
+          <rect x={-150} y={-80} width={300} height={50} rx={18} fill={PLUM} />
+          <text y={60} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={72} fill={NAVY} stroke="none">
+            {String(year)}
+          </text>
+        </g>
+      )}
+      <Card t={t} a={comma} x={700} y={300} s={78} text="34,5" fg={PLUM} />
+      <Card t={t} a={comma + 0.4} x={1220} y={300} s={78} text="34.5" fg={NAVY} />
+    </g>
+  );
+};
+
+/* 13  Mr Bhalla is a changed man ... But nobody told the printer where. */
+const S13: React.FC<T> = ({t}) => {
+  const changed = wd(13, 'changed'),
+    printer = wd(13, 'printer'),
+    big = wd(13, 'big'),
+    bold = wd(13, 'bold'),
+    gold = wd(13, 'gold'),
+    brings = wd(13, 'brings'),
+    bowing = wd(13, 'bowing'),
+    nobody = wd(13, 'nobody'),
+    where = wd(13, 'where');
+  const v = knock(
+    knock(
+      knock(
+        fly(t, [
+          [L(13) - 0.3, 700, 600, 1.15],
+          [changed + 0.3, 640, 620, 1.22],
+          [printer, 1100, 600, 1.12],
+          [big - 0.2, 1240, 640, 1.35],
+          [gold + 0.3, 1240, 640, 1.42],
+          [brings, 760, 640, 1.12],
+          [bowing + 0.4, 640, 640, 1.18],
+          [nobody, 1100, 560, 1.15],
+          [where, 1260, 470, 1.5],
+          [LE(13) + 0.6, 1270, 460, 1.55],
+        ]),
+        t,
+        big,
+        10,
+      ),
+      t,
+      bold,
+      13,
+    ),
+    t,
+    gold,
+    16,
+  );
+  const stamps = [big, bold, gold],
+    dotR = stamps.reduce((r, a, i) => (t > a ? [26, 40, 56][i] : r), 0),
+    slide = pr(t, printer + 0.2, big - 0.2, eo),
+    press = Math.max(...stamps.map((a) => (t > a - 0.15 && t < a + 0.2 ? Math.sin(((t - a + 0.15) / 0.35) * Math.PI) : 0)));
+  const bowX = mix(1050, 560, pr(t, brings - 0.2, bowing + 0.4, eio)),
+    [tx, ty] = at('bhalla_bow', bowX, 1040, 900, 70, 600),
+    wink = t > where ? (Math.sin((t - where) * 3) > 0.6 ? 1 : 0) : 0;
+  return (
+    <g>
+      <Paint />
+      <Set id="press" v={v}>
+        <Shafts t={t} x={1300} y={150} n={3} a={40} o={0.25} w={120} />
+        <g transform={`translate(0 ${press * 22})`}>
+          <rect x={1210} y={545} width={300} height={40} rx={8} fill="url(#gGoldV)" stroke={INK} strokeWidth={4} opacity={0.9} />
+        </g>
+        {t < brings && (
+          <g transform={`translate(${mix(1080, 1260, slide)} 715) skewX(-28) scale(1 .42)`}>
+            <rect x={-150} y={-90} width={300} height={180} rx={6} fill="#ffffff" stroke={INK} strokeWidth={4} />
+            <rect x={-150} y={-90} width={300} height={36} fill={PLUM} />
+            {dotR > 0 && <circle cx={0} cy={30} r={dotR} fill="url(#gGold)" stroke={INK} strokeWidth={4} />}
+          </g>
+        )}
+        {stamps.map((a, i) => t > a && <Poof key={i} t={t} a={a} x={1260} y={712} r={90 + i * 20} n={10} c="#ffe9a0" />)}
+        {stamps.map((a, i) => [0, 1, 2].map((j) => <Gleam key={i * 3 + j} t={t} x={1220 + j * 40} y={690 - j * 10} r={22} a={a + j * 0.05} per={30} />))}
+        <g transform={`translate(1463 500)`}>
+          <circle r={26} fill={t > where ? '#fff3a0' : '#d9c48a'} stroke={INK} strokeWidth={4} />
+          {t > nobody && (
+            <g>
+              <Glow x={0} y={0} r={70} c="#fff0a0" o={0.6} />
+              {wink ? <path d="M-12 2Q0 -8 12 2" stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" /> : <circle cx={0} cy={0} r={9} fill={INK} />}
+            </g>
+          )}
+        </g>
+        {[0, 1].map((i) => (
+          <g key={i} transform={`translate(${[1560, 1648][i]} ${[640, 760][i]}) rotate(${(t * 60 * (i ? -1 : 1)) % 360})`}>
+            <circle r={10} fill="url(#gGold)" stroke={INK} strokeWidth={3} />
+          </g>
+        ))}
+        <Who t={t} id="bhalla_smile" x={560} y={1040} h={900} o={t < brings - 0.1 ? 1 : 0} mood={t > big ? 'laugh' : 'happy'} lx={t > printer ? 0.8 : 0} seed={0.4} />
+        {t < brings - 0.1 && [0, 1, 2, 3, 4].map((i) => <Gleam key={i} t={t} x={[380, 740, 420, 700, 560][i]} y={[300, 340, 620, 580, 180][i]} r={30} a={changed + i * 0.15} per={1.8} />)}
+        {t >= brings - 0.1 && (
+          <g>
+            <Who t={t} id="bhalla_bow" x={bowX} y={1040 - Math.abs(Math.sin(t * 5)) * 8 * (t < bowing + 0.4 ? 1 : 0)} h={900} seed={0.4} />
+            <g transform={`translate(${tx} ${ty - 6})`} stroke={INK} strokeWidth={3}>
+              <ellipse cx={0} cy={0} rx={90} ry={16} fill="url(#gSilver)" />
+              <path d="M-50 -6L-20 -40H60L36 -6Z" fill="#ffffff" />
+              <circle cx={14} cy={-22} r={9} fill="url(#gGold)" />
+            </g>
+          </g>
+        )}
+        <Motes t={t} n={26} c="#fff0b8" o={0.55} r={3} />
+      </Set>
+      <Big t={t} a={big} b={brings - 0.2} x={760} y={200} s={92} text="BIG" c={SAFF} r={-6} />
+      <Big t={t} a={bold} b={brings - 0.2} x={1000} y={200} s={92} text="BOLD" c={PLUM} r={3} />
+      <Big t={t} a={gold} b={brings - 0.2} x={1280} y={200} s={92} text="GOLD" c="#c98a0a" r={-3} />
+    </g>
+  );
+};
+
+/* 14  Mrs Kapoor reads it. Seven rupees ... It is only a dot, she says. */
+const S14: React.FC<T> = ({t}) => {
+  const reads = wd(14, 'reads'),
+    seven = wd(14, 'seven'),
+    moved = wd(14, 'moved'),
+    two = wd(14, 'two'),
+    rooms = wd(14, 'rooms'),
+    left = wd(14, 'left'),
+    gulp = wd(14, 'gulp'),
+    pays = wd(14, 'pays'),
+    stands = wd(14, 'stands'),
+    only = wd(14, 'only');
+  const v = fly(t, [
+    [L(14) - 0.3, 980, 620, 1.1],
+    [reads + 0.2, 1050, 600, 1.2],
+    [seven - 0.1, 1250, 560, 1.5],
+    [left + 0.3, 1250, 560, 1.52],
+    [left + 0.9, 1000, 620, 1.12],
+    [pays + 0.3, 1050, 620, 1.12],
+    [stands + 0.3, 1100, 600, 1.12],
+    [only, 1000, 560, 1.22],
+    [LE(14) + 1.2, 1020, 560, 1.2],
+    [LE(14) + 6, 1060, 580, 1.12],
+  ]);
+  const standing = t > stands,
+    tilt = kf(t, [[gulp - 0.5, 0], [gulp - 0.1, -70], [gulp + 0.4, -70], [gulp + 0.8, 0]]),
+    [hx, hy] = [109 * 0.573, -740 * 0.573];
+  // the bill on Mr Bhalla's tray: 7 0 0 0 0 with the gold dot hopping two rooms left
+  const BX = 1290,
+    BY = 500,
+    fall = pr(t, stands - 0.05, stands + 1.1, ei),
+    hop1 = pr(t, two - 0.25, two + 0.15, eio),
+    hop2 = pr(t, rooms - 0.25, rooms + 0.15, eio),
+    pos = mix(mix(3, 2, hop1), 1, hop2),
+    showMove = t > moved - 0.6 && t < left + 0.8,
+    dpos = showMove ? pos : 1,
+    note = pr(t, pays - 0.3, pays + 0.3, eo);
+  const DX = (i: number) => BX - 108 + i * 60;
+  return (
+    <g>
+      <Paint />
+      <Set id="lounge" v={v}>
+        <Shafts t={t} x={1150} y={-60} n={4} a={32} o={0.2} w={110} />
+        <Trolley />
+        <Who t={t} id="kapoor_sit" x={KX} y={KY} h={KH} o={standing ? 0 : 1} mood={t > gulp - 0.5 && t < gulp + 0.5 ? 'shut' : t > seven ? 'smug' : 'calm'} lx={0.8} ly={0.2} />
+        {!standing && <Cup t={t} x={KX + hx} y={KY + hy + 6} s={0.62} tilt={tilt} tea={1 - pr(t, gulp - 0.1, gulp + 0.4)} steam={1 - pr(t, gulp, gulp + 0.4)} />}
+        {standing && <Cup t={t} x={1110} y={TROLLEY_Y + 4} s={0.55} tea={0} steam={0} />}
+        <Who t={t} id="kapoor_stand" x={KX + 20} y={KY} h={890} flip o={standing ? 1 : 0} mood={t > only ? 'smug' : 'sly'} lx={0.6} seed={0.2} />
+        <Who t={t} id="bhalla_bow" x={1560} y={1056} h={900} o={t < stands ? 1 : 0} seed={0.5} />
+        <Who t={t} id="bhalla_shock" x={1600} y={1056} h={900} o={t < stands ? 0 : 1} mood="shock" lx={-0.7} ly={0.4} a={t > stands ? Math.sin(t * 30) * 0.8 : 0} seed={0.5} />
+        {fall < 1 && (
+          <g transform={`translate(${-fall * 120} ${fall * 520}) rotate(${fall * -35} ${BX} ${BY})`} opacity={1 - pr(t, stands + 0.8, stands + 1.1)}>
+            {t < stands && <ellipse cx={1339} cy={BY + 128} rx={118} ry={16} fill="url(#gSilver)" stroke={INK} strokeWidth={3} />}
+            <g transform={`translate(${BX} ${BY}) scale(.8 .8)`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
+              <path d="M-215 -140H215V140H-215Z" fill="url(#gPaper)" />
+              <rect x={-215} y={-140} width={430} height={56} fill={PLUM} />
+              <text y={-100} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={32} fill="#ffe8a8" stroke="none">
+                TEA LOUNGE
+              </text>
+              <text x={-190} y={-30} fontFamily={fontFamily} fontWeight={800} fontSize={30} fill="#7a6a70" stroke="none">
+                TOTAL
+              </text>
+              <text x={-200} y={80} fontFamily={fontFamily} fontWeight={800} fontSize={96} fill="#c8323c" stroke="none">
+                ₹
+              </text>
+            </g>
+            <g transform={`translate(${BX} ${BY}) scale(.8) translate(${-BX} ${-BY})`}>
+            {['7', '0', '0', '0', '0'].map((d, i) => {
+              const x = DX(i) + (i >= dpos ? 46 : 0);
+              return (
+                <text key={i} x={x} y={BY + 80} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={88} fill={NAVY}>
+                  {d}
+                </text>
+              );
+            })}
+            <g>
+              {showMove && <Hop x0={DX(3) - 8} y0={BY + 2} x1={DX(2) - 8} y1={BY + 2} bend={-50} p={hop1} w={7} />}
+              {showMove && <Hop x0={DX(2) - 8} y0={BY + 2} x1={DX(1) - 8} y1={BY + 2} bend={-50} p={hop2} w={7} />}
+              <circle cx={DX(dpos) - 7} cy={BY + 62 - (Math.sin(hop1 * Math.PI) + Math.sin(hop2 * Math.PI)) * 50} r={20} fill="url(#gGold)" stroke={INK} strokeWidth={4} />
+              <Gleam t={t} x={DX(dpos) - 22} y={BY + 52} r={26} a={seven} per={1.6} />
+            </g>
+            </g>
+          </g>
+        )}
+        {t > pays - 0.3 && (
+          <g transform={`translate(${mix(KX + 150, 1340, note) - fall * 160} ${mix(KY - 450, BY + 125, note) - Math.sin(note * Math.PI) * 120 + fall * 560}) rotate(${mix(-20, 8, note) + fall * 60}) scale(.7)`} stroke={INK} strokeWidth={3} opacity={1 - pr(t, stands + 0.8, stands + 1.1)}>
+            <rect x={-110} y={-52} width={220} height={104} rx={8} fill="#e9b57a" />
+            <rect x={-98} y={-40} width={196} height={80} rx={6} fill="none" stroke="#a8682a" strokeWidth={3} />
+            <text x={-20} y={14} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill="#6a3a10" stroke="none">
+              ₹10
+            </text>
+          </g>
+        )}
+        {t > only && <Gleam t={t} x={1250} y={650} r={40} a={only} per={2} />}
+        <Motes t={t} n={30} c="#fff0b8" o={0.6} r={3} />
+        <Sparks t={t} n={8} x={1100} y={200} w={700} h={400} c="#fff6d0" r={14} />
+      </Set>
+      <Card t={t} a={seven} b={moved - 0.2} x={860} y={200} s={70} text="₹7" fg="#c8323c" />
+      <Recap t={t} a={LE(14) + 1.4} rows={['The decimal point fixes every digit\'s place.', 'Each place is 10 times the one on its right.', 'After the point: tenths, then hundredths.', 'Compare from the left: 0.3 > 0.25']} />
+    </g>
+  );
+};
+
 export const SCENES: Scene[] = [
   {C: S0},
   {C: S1, from: [GOLD, 1100, 960]},
@@ -892,5 +1398,9 @@ export const SCENES: Scene[] = [
   {C: S7, from: [ROSE, 640, 500]},
   {C: S8, k: 'dis'},
   {C: S9, from: [GOLD, 960, 700]},
-  ...[...Array(5)].map(() => ({C: Hold, k: 'cut' as const})),
+  {C: S10, k: 'dis'},
+  {C: S11, from: [GOLD, 980, 560]},
+  {C: S12, k: 'dis'},
+  {C: S13, from: [GOLD, 1260, 712]},
+  {C: S14, from: ['#ffffff', 1250, 600]},
 ];
