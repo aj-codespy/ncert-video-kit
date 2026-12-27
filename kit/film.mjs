@@ -220,6 +220,8 @@ if (!step || step === 'help' || !steps[step]) {
 }
 try {
   await steps[step]();
+  // The cloud library can keep its connections open for minutes after the last file is here.
+  if (flags.cloud) process.exit(process.exitCode ?? 0);
 } catch (e) {
   stop(e.message);
 }
