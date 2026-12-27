@@ -1776,7 +1776,7 @@ const S14: React.FC<T> = ({t}) => {
 };
 /* the earth painting, small, seen through a door */
 const Mini: React.FC<T> = ({t}) => (
-  <g transform="scale(0.24) translate(-960 -540)">
+  <g transform="scale(0.38) translate(-960 -540)">
     <Place id="earth" v={{cx: 960, cy: 540, z: 1}} d={1} />
   </g>
 );

@@ -571,7 +571,12 @@ const IceWorld: React.FC<{
     <g>
       <Place id="iceface" v={v} d={0.35} />
       <Layer v={v} d={0.35}>
-        <rect x={1150} y={-120} width={1000} height={620} fill="#bff0ee" opacity={0.45} />
+        <radialGradient id="glowwater">
+          <stop offset="0" stopColor="#c8f4f0" stopOpacity={0.55} />
+          <stop offset="0.55" stopColor="#c8f4f0" stopOpacity={0.38} />
+          <stop offset="1" stopColor="#c8f4f0" stopOpacity={0} />
+        </radialGradient>
+        <ellipse cx={1680} cy={260} rx={1000} ry={820} fill="url(#glowwater)" />
       </Layer>
       <Shafts t={t} x={400} o={0.7} c="#e8fff8" />
       <Layer v={v}>
@@ -1407,7 +1412,7 @@ const S10: React.FC<T> = ({t}) => {
         twice the particles
       </Pop>
       <Pop t={t} a={alm + 0.1} x={960} y={160} s={100} c="#bfe6ff" edge="#1f4a7a">
-        almost twice as cold
+        almost twice the effect
       </Pop>
     </g>
   );

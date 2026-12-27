@@ -1221,15 +1221,15 @@ const S12: React.FC<T> = ({t}) => {
     you = wd(12, 'you', 2) - 0.25,
     hov = wd(12, 'hovering');
   const SEAT: Pt = [800, 850],
-    gh = 800,
+    gh = 760,
     hover = t > you ? 14 + 6 * sn(t, 1.4) : 10;
-  const sink = kf(t, [[L(12), -120], [fall - 0.2, -20], [fall + 0.3, 30], [bec, hover], [LE(12) + 2, hover]]);
-  const [mx, my] = stand('marsden_peer', 120, 470, SEAT[0] - 40, SEAT[1] - sink, gh);
+  const sink = kf(t, [[L(12) - 0.4, 210], [L(12) + 0.5, 60], [fall - 0.2, 30], [fall + 0.3, -34], [bec, hover], [LE(12) + 2, hover]]);
+  const [mx, my] = stand('marsden_jump', 330, 745, SEAT[0] - 20, SEAT[1] - sink, gh);
   const v = t < bec
-    ? fly(t, [[L(12) - 0.4, 820, 700, 1.25], [fall, 800, 760, 1.4], [bec, 800, 780, 1.5]])
+    ? fly(t, [[L(12) - 0.4, 820, 700, 1.25], [fall, 800, 760, 1.38], [bec, 930, 770, 1.42]])
     : t < you
-      ? fly(t, [[bec, 800, 800, 1.6], [push2, 800, 800, 1.55], [you, 800, 790, 1.5]])
-      : fly(t, [[you, 820, 760, 1.5], [hov, 860, 700, 1.25], [LE(12) + 0.6, 870, 690, 1.2]]);
+      ? fly(t, [[bec, 930, 770, 1.42], [push2, 940, 770, 1.46], [you, 920, 765, 1.4]])
+      : fly(t, [[you, 920, 765, 1.4], [hov, 870, 710, 1.25], [LE(12) + 0.6, 870, 690, 1.2]]);
   const lens = t > bec && t < you + 0.3 ? popIn(t, bec, 0.5) * (1 - pr(t, you, you + 0.3)) : 0;
   const shove = Math.max(flash(t, push, 0.6), flash(t, wd(12, 'electrons', 2), 0.6), flash(t, push2, 0.6), t > push ? 0.35 + 0.25 * Math.abs(sn(t, 0.5)) : 0);
   return (
@@ -1237,15 +1237,8 @@ const S12: React.FC<T> = ({t}) => {
       <Paint />
       <Set id="study" v={v}>
         <Beams t={t} x={120} y={-60} a={-24} n={5} len={1500} o={0.2} w={90} />
-        <clipPath id="seat12">
-          <rect x={-200} y={-200} width={2400} height={SEAT[1] + 198} />
-        </clipPath>
-        <g clipPath="url(#seat12)">
-          <Kid t={t} id="marsden_peer" x={mx} y={my} gh={gh} mood={t < bec ? 'worry' : t > you ? 'happy2' : 'shock'} lx={0.8} ly={0.6} />
-        </g>
-        <path d={`M${SEAT[0] - 150} ${SEAT[1] + 2}Q${SEAT[0]} ${SEAT[1] + 16} ${SEAT[0] + 150} ${SEAT[1] + 2}`} stroke="#c8706a" strokeWidth={10} fill="none" opacity={0.7} strokeLinecap="round" />
-        {t > fall - 0.2 && t < bec && <path d={`M${SEAT[0]} ${SEAT[1] - 40}V${SEAT[1] + 220}`} stroke="#ff8a6a" strokeWidth={10} strokeDasharray="12 16" strokeLinecap="round" markerEnd="" opacity={pr(t, fall - 0.2, fall + 0.2)} />}
-        {t > fall - 0.2 && t < bec && <path d={`M${SEAT[0] - 30} ${SEAT[1] + 190}L${SEAT[0]} ${SEAT[1] + 230}L${SEAT[0] + 30} ${SEAT[1] + 190}`} stroke="#ff8a6a" strokeWidth={10} fill="none" strokeLinecap="round" opacity={pr(t, fall - 0.2, fall + 0.2)} />}
+        {t > fall - 0.2 && t < bec && <path d={`M${SEAT[0] - 230} ${SEAT[1] - 60}V${SEAT[1] + 180}`} stroke="#ff8a6a" strokeWidth={10} strokeDasharray="12 16" strokeLinecap="round" markerEnd="" opacity={pr(t, fall - 0.2, fall + 0.2)} />}
+        {t > fall - 0.2 && t < bec && <path d={`M${SEAT[0] - 260} ${SEAT[1] + 150}L${SEAT[0] - 230} ${SEAT[1] + 190}L${SEAT[0] - 200} ${SEAT[1] + 150}`} stroke="#ff8a6a" strokeWidth={10} fill="none" strokeLinecap="round" opacity={pr(t, fall - 0.2, fall + 0.2)} />}
         {t > you && (
           <g>
             <path d={`M${SEAT[0] - 140} ${SEAT[1] - 2}H${SEAT[0] + 140}`} stroke="#d8f2ff" strokeWidth={6 + hover * 0.4} strokeLinecap="round" opacity={0.8 + 0.2 * sn(t, 0.5)} />
@@ -1253,6 +1246,7 @@ const S12: React.FC<T> = ({t}) => {
             <Sparks t={t} n={6} x={SEAT[0] - 140} y={SEAT[1] - 40} w={280} h={40} r={14} c="#ffffff" />
           </g>
         )}
+        <Kid t={t} id="marsden_jump" x={mx} y={my} gh={gh} mood={t < bec ? 'worry' : t > you ? 'happy2' : 'shock'} lx={0.8} ly={0.4} />
       </Set>
       <Motes t={t} n={24} c="#fff2c4" o={0.5} r={3.5} />
       {lens > 0 && (
@@ -1375,14 +1369,14 @@ const S13: React.FC<T> = ({t}) => {
       <Paint />
       <Set id="lab" v={v}>
         <Beams t={t} x={150} y={20} a={-28} n={4} len={1300} o={0.2} w={70} />
-        <Door x={1759} y={842} w={126} h={560} open={open} sign="NEXT CHAPTER" />
+        <Door x={1759} y={842} w={126} h={560} open={open} sign={t > bohr - 0.1 ? 'NIELS BOHR' : undefined} />
         <Glow x={1759} y={846} r={150 + 160 * open} c="#fff3b0" o={0.6 + open} />
         {open > 0 && <Rays x={1700} y={600} c="#fff3c0" o={0.3 * open} a={t * 4} n={10} r={900} />}
         <Man t={t} id="ruth_think" x={1330} y={1010} gh={780} flip mood={t > bohr ? 'happy' : 'calm'} lx={0.9} ly={-0.1} />
       </Set>
       <Motes t={t} n={24} c="#fff2c4" o={0.55} r={3.5} />
-      <Pop t={t} a={bohr} x={560} y={300} s={100} c={GOLD}>
-        Niels Bohr
+      <Pop t={t} a={next} x={560} y={300} s={100} c={GOLD}>
+        the next chapter
       </Pop>
     </g>
   );

@@ -1477,7 +1477,7 @@ const S14: React.FC<T> = ({t}) => {
       <Recap
         t={t}
         a={LE(14) + 2.6}
-        rows={['Salt was taxed; only the government could make it.', 'Gandhi chose salt: everybody needs it.', '1930: 240 miles on foot, Sabarmati to Dandi.', 'Civil disobedience: break an unfair law openly,', 'without violence, and accept the price.']}
+        rows={['Salt was taxed; only the government could make it.', 'Gandhi chose salt: everybody needs it.', '1930: 240 miles on foot, Sabarmati to Dandi.', 'Civil disobedience: openly breaking an unfair law.', 'No violence, and ready to pay the price.']}
       />
     </g>
   );

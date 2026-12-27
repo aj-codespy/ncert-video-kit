@@ -957,8 +957,8 @@ const S9: React.FC<T> = ({t}) => {
     lis = wd(9, 'listened');
   let v = fly(t, [
     [L(9) - 0.4, 960, 700, 1.15],
-    [rule, 940, 760, 1.3],
-    [own + 0.3, 940, 800, 1.45],
+    [rule, 950, 720, 1.2],
+    [own + 0.3, 930, 742, 1.32],
     [jg, 960, 620, 1.35],
     [said + 0.4, 820, 700, 1.4],
     [dn + 0.3, 860, 680, 1.3],
@@ -996,7 +996,7 @@ const S9: React.FC<T> = ({t}) => {
           <path d={`M790 806Q960 ${880 + rope * 120} 1130 ${806 + rope * 100}`} stroke="#c4402f" strokeWidth={12} fill="none" />
           <g transform={`translate(960 ${866 + rope * 140}) rotate(${rope * 30 + sn(t, 2.2) * 2})`} opacity={1 - rope * 0.6}>
             <rect x={-150} y={-30} width={300} height={66} rx={10} fill="#fffaf0" />
-            <text x={0} y={14} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={34} fill="#c4402f" stroke="none">
+            <text x={0} y={12} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={27} fill="#c4402f" stroke="none">
               OWN CASE ONLY
             </text>
           </g>
@@ -1006,7 +1006,7 @@ const S9: React.FC<T> = ({t}) => {
       <Layer v={v}>
         <Her t={t} id="speak" x={560} y={1090} gh={760} flip mood={t > lis ? 'happy2' : t > said ? 'calm' : 'calm'} talk={t > own && t < lis ? 0.7 : 0} lx={0.6} ly={-0.2} />
         {stamp > 0 && (
-          <g transform={`translate(600 ${mix(-200, 330, stamp)}) rotate(${-8 + sn(t, 1.3) * 3})`} opacity={cl(stamp * 2)}>
+          <g transform={`translate(1290 ${mix(-100, 560, stamp)}) rotate(${-8 + sn(t, 1.3) * 3})`} opacity={cl(stamp * 2)}>
             <rect x={-30} y={-150} width={60} height={110} rx={12} fill="url(#pWood)" stroke={INK} strokeWidth={5} />
             <rect x={-140} y={-44} width={280} height={40} rx={8} fill="#6b3d1e" stroke={INK} strokeWidth={5} />
             <rect x={-170} y={-4} width={340} height={88} rx={6} fill="#fffaf0" stroke="#d9402f" strokeWidth={7} />
@@ -1018,8 +1018,8 @@ const S9: React.FC<T> = ({t}) => {
             </text>
           </g>
         )}
-        {t > dn && t < dn + 1.4 && <Sparks t={t} n={16} x={420} y={60} w={360} h={220} r={22} c="#ffe48a" />}
-        <Poof t={t} a={dn + 0.1} x={600} y={200} r={150} n={12} c="#fff3c8" />
+        {t > dn && t < dn + 1.4 && <Sparks t={t} n={16} x={1110} y={420} w={360} h={220} r={22} c="#ffe48a" />}
+        <Poof t={t} a={dn + 0.1} x={1290} y={560} r={150} n={12} c="#fff3c8" />
       </Layer>
       <Pop t={t} a={lis + 0.1} x={960} y={150} s={110} c={GOLD}>
         they listened
