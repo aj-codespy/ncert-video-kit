@@ -684,8 +684,8 @@ const S9: React.FC<T> = ({t}) => {
     hardly = wd(9, 'hardly'),
     back_ = wd(9, 'backward'),
     nod = wd(9, 'no');
-  const v = fly(t, [[L(9) - 0.4, 1100, 620, 1.12], [until, 1180, 680, 1.06], [lands + 0.3, 1300, 720, 1.14], [del + 0.5, 1250, 640, 1.1], [after, 1100, 640, 1.08], [hardly + 0.8, 1200, 660, 1.14], [nod - 0.5, 1360, 620, 1.32], [LE(9) + 0.6, 1380, 610, 1.42]]);
-  const MX = 860,
+  const v = fly(t, [[L(9) - 0.4, 1060, 600, 1.1], [until, 1100, 640, 1.05], [lands + 0.3, 1200, 660, 1.1], [del + 0.5, 1150, 620, 1.07], [after, 1080, 620, 1.05], [hardly + 0.8, 1140, 640, 1.08], [nod - 0.5, 1300, 600, 1.24], [LE(9) + 0.6, 1320, 600, 1.32]]);
+  const MX = 560,
     [ox, oy] = mouthOf('toffee_sit', TX, TY, H),
     [hx, hy] = mAt('meher_ring', MX, 1040, H, HAND.ring[0], HAND.ring[1]);
   // first try: the bell rings all the way until the bowl lands
@@ -707,7 +707,7 @@ const S9: React.FC<T> = ({t}) => {
         <Clock x={1835} y={527} s={0.9} h={8} m={0} />
         {/* the after-dinner plate, with the bell lying on it */}
         {plate > 0 && (
-          <g transform={`translate(${BX - 60} ${BY}) scale(${plate})`}>
+          <g transform={`translate(${BX - 60} ${BY}) scale(${plate * 1.3})`}>
             <ellipse cx={0} cy={0} rx={110} ry={22} fill="#fffdf6" stroke={INK} strokeWidth={4} />
             <ellipse cx={0} cy={-2} rx={78} ry={13} fill="#f3ead8" />
             {[-40, 40].map((d) => (
@@ -726,13 +726,13 @@ const S9: React.FC<T> = ({t}) => {
         {[0, 1, 2, 3, 4, 5, 6].map((i) => (r1 + i * 0.45 < l1 ? <Ding key={i} t={t} a={r1 + i * 0.45} x={hx} y={hy + 80} r={160} /> : null))}
         {ring2 && <Ding t={t} a={r2} x={hx} y={hy + 80} r={90} c="#c8b8a0" n={2} w={5} />}
         <Drool t={t} a={l1 - 0.5} x={ox} y={oy} r={16} fall={TY - oy - 10} />
-        <Meter t={t} x={TX + 210} y={TY + 60} h={260} level={lvl} />
+        <Meter t={t} x={TX + 230} y={TY} h={260} level={lvl} />
       </Stage>
       <Air t={t} />
       {/* the two orders, as bars: not to scale */}
-      <g opacity={pr(t, order - 0.2, order + 0.3) * (1 - pr(t, nod - 0.6, nod - 0.2))}>
-        <rect x={360} y={70} width={1200} height={260} rx={36} fill="#fffdf6" stroke={NAVY} strokeWidth={5} opacity={0.95} />
-        <Txt x={390} y={108} s={24} c="#7a5a3a" anchor="start">
+      <g opacity={pr(t, order - 0.2, order + 0.3) * (1 - pr(t, nod - 0.6, nod - 0.2))} transform="translate(960 50) scale(.74) translate(-360 -70)">
+        <rect x={360} y={70} width={1240} height={290} rx={36} fill="#fffdf6" stroke={NAVY} strokeWidth={5} opacity={0.95} />
+        <Txt x={1570} y={112} s={32} c="#7a5a3a" anchor="end">
           not to scale
         </Txt>
         <g transform="translate(0 160)">
@@ -743,7 +743,7 @@ const S9: React.FC<T> = ({t}) => {
           </g>
           <g opacity={pr(t, best - 0.1, best + 0.2)}>
             <path d="M1340 0l20 22l40 -46" stroke="#2f9a4a" strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-            <Txt x={1430} y={16} s={44} c="#2f9a4a" anchor="start">
+            <Txt x={1420} y={20} s={58} c="#2f9a4a" anchor="start">
               best
             </Txt>
           </g>
@@ -754,20 +754,20 @@ const S9: React.FC<T> = ({t}) => {
           <Bell t={t} x={700} y={20} s={0.3} />
           <g opacity={pr(t, hardly - 0.1, hardly + 0.2)}>
             <path d="M1340 -14l28 28M1368 -14l-28 28" stroke="#e8553f" strokeWidth={12} strokeLinecap="round" />
-            <Txt x={1400} y={14} s={40} c="#e8553f" anchor="start">
+            <Txt x={1390} y={20} s={58} c="#e8553f" anchor="start">
               hardly
             </Txt>
           </g>
         </g>
       </g>
-      <Word t={t} a={del - 0.1} b={after - 0.6} x={960} y={420} s={56} c="#b07010">
+      <Word t={t} a={del - 0.1} b={after - 0.6} x={1360} y={355} s={52} c="#b07010">
         delayed conditioning
       </Word>
-      <Word t={t} a={back_ - 0.1} b={nod - 0.6} x={960} y={420} s={56} c="#8a6a50">
+      <Word t={t} a={back_ - 0.1} b={nod - 0.6} x={1360} y={355} s={52} c="#8a6a50">
         backward conditioning
       </Word>
       <g opacity={plate}>
-        <Word t={t} a={nod} x={760} y={200} s={60} c="#e8553f">
+        <Word t={t} a={nod} x={1240} y={220} s={60} c="#e8553f">
           no after-dinner bell
         </Word>
       </g>
@@ -826,7 +826,7 @@ const S10: React.FC<T> = ({t}) => {
     TYl = 960,
     hl = 760;
   const [ox, oy] = mouthOf('toffee_sit', TXl, TYl, hl, true);
-  const v = fly(t, [[L(10) - 0.4, 800, 640, 1.2], [spr + 0.3, 900, 600, 1.08], [tem, 1280, 420, 1.2], [tem + 0.9, 1300, 440, 1.22], [mic, 1000, 470, 1.16], [mic + 0.8, 960, 520, 1.12], [bic, 860, 640, 1.08], [alike, 900, 620, 1.06], [cut, 960, 600, 1.1]]);
+  const v = fly(t, [[L(10) - 0.4, 800, 640, 1.2], [spr + 0.3, 900, 600, 1.08], [tem, 1280, 420, 1.2], [tem + 0.9, 1300, 440, 1.22], [mic, 700, 560, 1.16], [mic + 0.8, 720, 580, 1.12], [bic, 860, 640, 1.08], [alike, 900, 620, 1.06], [cut, 960, 600, 1.1]]);
   const hv = fly(t, [[cut, 1500, 420, 1.12], [chime, 1560, 360, 1.36], [noth, 1420, 560, 1.22], [LE(10) + 0.6, 1380, 560, 1.18]]);
   const cyc = pr(t, bic - 0.8, bic + 1.4, lin);
   const hits = [tem + 0.05, mic + 0.05, bic + 0.05];
@@ -840,11 +840,11 @@ const S10: React.FC<T> = ({t}) => {
             <Ding t={t} a={tem} x={1860} y={200} r={170} />
             <Ding t={t} a={tem + 0.5} x={1860} y={200} r={150} />
             <g opacity={pr(t, mic - 0.6, mic - 0.2)}>
-              <rect x={882} y={248} width={112} height={86} fill="#fff3c8" opacity={0.85} />
-              <Glow x={938} y={292} r={110} c="#fff0a8" o={t > mic ? 0.9 : 0.4} />
-              <Micro t={t} x={938} y={300} s={0.5} on={t > mic ? 1 : 0} />
+              <rect x={300} y={470} width={140} height={150} rx={6} fill="#fff3c8" opacity={0.9} />
+              <Glow x={370} y={545} r={150} c="#fff0a8" o={t > mic ? 0.9 : 0.4} />
+              <Micro t={t} x={370} y={560} s={0.72} on={t > mic ? 1 : 0} />
             </g>
-            <Ding t={t} a={mic} x={938} y={300} r={130} c="#3fd0a0" />
+            <Ding t={t} a={mic} x={370} y={560} r={150} c="#3fd0a0" />
             <Toffee t={t} id="toffee_sit" x={TXl} y={TYl} h={hl} flip sq={hits.some((a) => t > a + 0.3 && t < a + 0.55) ? 0.5 : 0} />
             {hits.map((a, i) => (
               <Drool key={i} t={t} a={a + 0.35} x={ox} y={oy} r={14} fall={TYl - oy - 8} />
@@ -886,7 +886,7 @@ const S10: React.FC<T> = ({t}) => {
             <Ding t={t} a={chime + 0.9} x={1870} y={230} r={380} c="#3a4a9c" n={2} deep w={8} />
             <Toffee t={t} id="toffee_tilt" x={1380} y={1030} h={H * 1.02} />
             <Meter t={t} x={1080} y={1030} h={300} level={0.03} />
-            {t > noth && <No t={t} a={noth} x={hox} y={hoy + 70} s={0.5} />}
+            {t > noth && <No t={t} a={noth} x={hox + 200} y={hoy - 40} s={0.5} />}
           </Stage>
           <Air t={t} lift={0.08} />
           <Word t={t} a={diff - 0.2} b={dis - 0.3} x={760} y={190} s={56} c="#3a4a9c">
@@ -938,7 +938,7 @@ const S11: React.FC<T> = ({t}) => {
         {/* the notebook: on the desk while she writes, then held up high */}
         {t < sup - 0.4 ? (
           <g>
-            <Notebook t={t} x={1400} y={640} s={0.52} a={-4} rows={rows} />
+            <Notebook t={t} x={1400} y={660} s={0.5} a={-4} rows={rows} />
             <g transform={`translate(${1290 + ((rows % 1) * 100) + Math.floor(rows % 3) * 0} ${560 + Math.floor(rows) % 3 * 38 + (rows >= 3 ? 0 : 0)}) rotate(30)`}>
               <rect x={-6} y={-90} width={12} height={90} rx={5} fill="#e8553f" stroke={INK} strokeWidth={3} />
               <path d="M-6 0L0 14L6 0Z" fill="#3a1a08" />
@@ -958,7 +958,7 @@ const S11: React.FC<T> = ({t}) => {
         {turned ? <Toffee t={t} id="toffee_turn" x={DXs} y={DYs} h={H} sq={pr(t, turns + 0.25, turns + 0.6) < 1 ? 0.35 : 0} /> : <Toffee t={t} id="toffee_sit" x={DXs} y={DYs} h={H} a={t > turns - 0.2 ? 2 : 0} />}
       </Stage>
       <Air t={t} lift={0.1} />
-      <Word t={t} a={sup - 0.1} b={ping - 0.3} x={960} y={140} s={60} c="#2f9a4a">
+      <Word t={t} a={sup - 0.1} b={ping - 0.3} x={1450} y={160} s={60} c="#2f9a4a">
         so superior
       </Word>
       <Word t={t} a={piz} b={wat - 0.2} x={1420} y={300} s={60} c="#e8553f">
@@ -1025,7 +1025,7 @@ const S12: React.FC<T> = ({t}) => {
       )}
       {/* and yours */}
       {pz > 0 && (
-        <g transform={`translate(960 ${1080 + 420 - pz * 560}) rotate(${sn(t, 1.6) * 3})`}>
+        <g transform={`translate(960 ${1080 + 420 - pz * 700}) rotate(${sn(t, 1.6) * 3})`}>
           <Glow x={0} y={-60} r={420} c="#fff0b8" o={0.7} />
           <Pizza x={0} y={0} s={1.7} a={180} stretch={0} />
           {[0, 1, 2].map((i) => {
@@ -1098,7 +1098,7 @@ const S13: React.FC<T> = ({t}) => {
         </g>
       </g>
       {title > 0 && (
-        <g opacity={title * (1 - pr(t, silly + 0.6, silly + 1))}>
+        <g opacity={title * (1 - pr(t, silly - 0.5, silly - 0.15))}>
           <Glow x={960} y={250} r={600} c="#fff3c8" o={0.6} />
           <Pop t={t} a={clas - 0.1} x={960} y={200} s={110} c="#ffc93a" edge="#7a3a10">
             CLASSICAL
@@ -1156,7 +1156,7 @@ const S14: React.FC<T> = ({t}) => {
       <Word t={t} a={L(14) - 0.2} b={rg - 0.4} x={960} y={150} s={72}>
         8:00 PM
       </Word>
-      <Word t={t} a={two} b={emb - 0.2} x={1000} y={150} s={64} c="#3a7ad8">
+      <Word t={t} a={two} b={emb - 0.2} x={1520} y={200} s={64} c="#3a7ad8">
         two mouths
       </Word>
       <Recap
