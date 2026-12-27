@@ -11,13 +11,13 @@ export const NEVA = '#3c7fb8';
 const dmitri = {skin: '#f2b38c', brow: '#5b3216', mouth: false};
 const lecoq = {skin: '#f2b38c', brow: '#2b201c', mouth: false};
 const PEOPLE = {
-  dmitri_host: {face: [544, 126, 24], ...dmitri, size: 0.78},
-  dmitri_place: {face: [532, 146, 15], ...dmitri, size: 0.6},
-  dmitri_point: {face: [390, 120, 16], ...dmitri, size: 0.62},
-  dmitri_write: {face: [533, 148, 15], ...dmitri, size: 0.6},
-  dmitri_doubt: {face: [232, 116, 21], ...dmitri, size: 0.7},
-  lecoq_show: {face: [474, 124, 17], ...lecoq, size: 0.62},
-  lecoq_huff: {face: [422, 124, 22], ...lecoq, size: 0.72},
+  dmitri_host: {face: [544, 126, 24], ...dmitri, size: 1.12},
+  dmitri_place: {face: [532, 146, 15], ...dmitri, size: 0.9},
+  dmitri_point: {face: [390, 120, 16], ...dmitri, size: 0.92},
+  dmitri_write: {face: [533, 148, 15], ...dmitri, size: 0.9},
+  dmitri_doubt: {face: [232, 116, 21], ...dmitri, size: 1.02},
+  lecoq_show: {face: [474, 124, 17], ...lecoq, size: 0.92},
+  lecoq_huff: {face: [422, 124, 22], ...lecoq, size: 1.05},
 } satisfies Record<string, Person>;
 export type Who = keyof typeof PEOPLE;
 export const {Kid: Man, at} = makePeople(PEOPLE as Record<Who, Person>, 'dmitri_host');
@@ -180,7 +180,7 @@ export const TopCard: React.FC<{
             {top}
           </text>
         )}
-        <text x={feel !== 'none' ? -18 : 0} y={feel !== 'none' ? 22 : weight ? 16 : 26} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={sym.length > 2 ? 46 : 70} fill={NAVY}>
+        <text x={feel !== 'none' ? -26 : 0} y={top ? 40 : feel !== 'none' ? 20 : weight ? 16 : 26} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={sym.length > 2 ? 46 : top ? 58 : feel !== 'none' ? 60 : 70} fill={NAVY}>
           {sym}
         </text>
         {weight && w && (
@@ -201,7 +201,7 @@ export const TopCard: React.FC<{
             {label}
           </text>
         )}
-        <CardFace t={t} feel={feel} x={44} y={2} r={17} look={look} seed={seed} />
+        <CardFace t={t} feel={feel} x={48} y={0} r={21} look={look} seed={seed} />
       </g>
     </g>
   );
@@ -250,18 +250,18 @@ export const TentCard: React.FC<{t: number; x: number; y: number; s?: number; sy
         )}
         {front && (
           <g>
-            <text y={text ? -H / 2 + 4 : faced ? -76 : -H / 2 + 22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={text ? 34 : sym.length > 2 ? 44 : 62} fill={NAVY}>
+            <text y={text ? -H / 2 + 4 : faced ? -76 : -H / 2 + 22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={text ? (text.length <= 3 ? 58 : 36) : sym.length > 2 ? 44 : 62} fill={NAVY}>
               {text ?? sym}
             </text>
             {sub && (
-              <text y={-24} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={26} fill={PLUM}>
+              <text y={-22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={34} fill={PLUM}>
                 {sub}
               </text>
             )}
           </g>
         )}
       </g>
-      {faced && <CardFace t={t} feel={feel} x={0} y={-40} r={19} look={look} seed={seed} />}
+      {faced && <CardFace t={t} feel={feel} x={0} y={-42} r={24} look={look} seed={seed} />}
     </g>
   );
 };
@@ -501,6 +501,44 @@ export const TopHat: React.FC<{x: number; y: number; s?: number; tip?: number; c
   </g>
 );
 
+/** a polite gentleman of science with nobody inside: a top hat, spectacles, a moustache and a smile, floating where a man would be.
+ *  x,y = the brim of the hat. grin 0 = a polite little smile, 1 = a big open laugh */
+export const Gent: React.FC<{t: number; x: number; y: number; s?: number; tip?: number; c?: string; grin?: number; hat?: boolean; seed?: number; look?: number}> = ({
+  t, x, y, s = 1, tip = 0, c = '#2a2438', grin = 0, hat = true, seed = 0, look = 0,
+}) => {
+  const shut = grin > 0.5 ? 1 : blink(t, seed);
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round" strokeLinecap="round">
+      <ellipse cx={0} cy={250} rx={80} ry={12} fill="#3a4a6a" opacity={0.18} />
+      {/* spectacles */}
+      {[-1, 1].map((d) => (
+        <g key={d}>
+          <circle cx={d * 32} cy={58} r={24} fill="#ffffff" fillOpacity={0.55} stroke="#8a5a14" strokeWidth={6} />
+          {shut > 0.5 ? (
+            <path d={`M${d * 32 - 12} 60q12 -12 24 0`} stroke={INK} strokeWidth={6} fill="none" />
+          ) : (
+            <circle cx={d * 32 + look * 6} cy={60} r={8} fill={INK} />
+          )}
+          <path d={`M${d * 56} 52l${d * 22} -8`} stroke="#8a5a14" strokeWidth={5} />
+        </g>
+      ))}
+      <path d="M-8 56q8 -8 16 0" stroke="#8a5a14" strokeWidth={5} fill="none" />
+      {/* moustache */}
+      <path d="M0 104Q-22 88 -46 100Q-66 110 -78 96Q-70 124 -40 120Q-16 118 0 110Q16 118 40 120Q70 124 78 96Q66 110 46 100Q22 88 0 104Z" fill="#3a2418" stroke={INK} strokeWidth={4} />
+      {/* the mouth: polite, or laughing */}
+      {grin > 0.5 ? (
+        <path d="M-34 128Q0 128 34 128Q30 176 0 178Q-30 176 -34 128Z" fill="#8a2a3a" stroke={INK} strokeWidth={5} />
+      ) : (
+        <path d="M-18 132q18 12 36 0" stroke={INK} strokeWidth={6} fill="none" />
+      )}
+      {/* a bow tie, so that he has a neck */}
+      <path d="M0 214L-40 196V232ZM0 214L40 196V232Z" fill={PLUM} stroke={INK} strokeWidth={4} />
+      <circle cy={214} r={9} fill={PLUM} stroke={INK} strokeWidth={4} />
+      {hat && <TopHat x={0} y={0} s={1} tip={tip} c={c} />}
+    </g>
+  );
+};
+
 /** a little thermometer; level 0..1 */
 export const Thermo: React.FC<{x: number; y: number; s?: number; level: number}> = ({x, y, s = 1, level}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round">
@@ -578,9 +616,9 @@ export const Tricolour: React.FC<{t: number; x: number; y: number; s?: number}> 
 /** a postmark stamp */
 export const Stamp: React.FC<{x: number; y: number; s?: number; c?: string; top: string; mid: string; rot?: number; o?: number}> = ({x, y, s = 1, c = '#2a5aa8', top, mid, rot = -8, o = 1}) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`} opacity={cl(o)}>
-    <circle r={110} fill="#fffaf0" fillOpacity={0.6} stroke={c} strokeWidth={8} />
+    <circle r={110} fill="#fffaf0" fillOpacity={0.94} stroke={c} strokeWidth={8} />
     <circle r={86} fill="none" stroke={c} strokeWidth={4} />
-    <text y={-34} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={34} fill={c}>
+    <text y={-34} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={top.length > 8 ? 22 : 32} fill={c}>
       {top}
     </text>
     <text y={38} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={58} fill={c}>
@@ -708,7 +746,7 @@ export const Ribbon: React.FC<{t: number; a: number; b?: number; x: number; y: n
         {children}
       </text>
       {sub && (
-        <text y={s * 1.9} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={s * 0.7} fill="#fffaf0" stroke={INK} strokeWidth={s * 0.14} paintOrder="stroke">
+        <text y={s * 2.05} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={s * 0.85} fill="#fffaf0" stroke={INK} strokeWidth={s * 0.14} paintOrder="stroke">
           {sub}
         </text>
       )}
