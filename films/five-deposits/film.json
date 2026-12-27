@@ -1,19 +1,44 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "How Does One Deposit Turn into Five without a Printing Press?",
  "chapter": "12-leec1-03",
- "topic": "",
+ "topic": "Money Creation by Banking System",
  "language": "en",
  "voice": "american-male",
  "speed": 1.05,
+ "budget": 2,
+ "ending": 6.5,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "A deposit is an amount the bank owes you, not your own notes in a box",
+  "The bank keeps a part as reserves and lends the rest",
+  "A loan that comes back as a deposit is new money, matched by new debt",
+  "The money multiplier: with a reserve of twenty percent, five times at most"
+ ],
+ "mustSay": [
+  "deposit",
+  "loan",
+  "reserves",
+  "cash reserve ratio",
+  "money creation",
+  "money multiplier",
+  "twenty percent"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.6,
+  "0": 0.9,
+  "3": 0.9,
+  "10": 0.8,
+  "17": 0.9,
+  "19": 0.8
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore, no vocals, for a light comic chase after one banknote through an elegant town, 116 BPM, D major. Small jazz combo: walking double bass, brushed drums, clarinet, vibraphone, muted trumpet, finger snaps, pizzicato strings. 0-10s a quick sly riddle; 10-37s sunny and confident, then a small worried stumble; 37-73s polite, tidy, tiptoe bank music with a clicking pen; 73-106s the chase begins, bouncy driving groove, one very bad trumpet phrase that is answered politely; 106-132s wondering, spacious, one bell for each number; 132-144s the groove stops short, dry and honest; 144-180s flowing down in steps, harp-like vibraphone, each phrase softer than the one before; 180-192s quick thinking, ticking hi-hat; 192-213s almost silent, comic suspense, one held note; 213-224s bright and proud, full band; 224-242s slow, warm and sleepy, ending on one clean soft chord.",
+  "dips": [
+   {
+    "from": "17:brakes",
+    "to": "17:end",
+    "level": 0.3
+   }
+  ]
  }
 }

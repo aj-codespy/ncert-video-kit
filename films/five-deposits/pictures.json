@@ -1,5 +1,133 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "clear turquoise and ivory as the hero colours, with lemon yellow, coral pink, polished brass, sky blue, and navy only for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Five people with fixed clothes, six drawings in the top row and six in the bottom row, evenly spaced. THE GIRL (the six drawings of the top row): an Indian girl of eighteen, glossy wavy black hair in a chin-length bob with a side parting, a cropped lemon-yellow jacket with long sleeves over a plain white T-shirt, navy wide-leg trousers, coral-pink trainers, small gold stud earrings. THE DRIVING TEACHER (two drawings): a calm, trim Indian man of fifty-five, neat silver-grey hair, a trimmed grey moustache, a sky-blue knitted cardigan over a crisp white collared shirt, cream trousers, tan leather loafers. THE BANK MANAGER (two drawings): a tall elegant Indian woman of fifty, black hair with one silver streak in a smooth low bun, a fitted navy blazer over an ivory silk saree with a narrow brass-gold border, small pearl earrings, flat gold shoes. THE MUSIC SHOP OWNER (one drawing): a stylish Indian man of thirty-five, thick curly black hair, a short trimmed beard, a coral-pink velvet waistcoat over a white shirt with rolled sleeves, charcoal trousers, polished black shoes. THE BATH SHOP OWNER (one drawing): a stylish Indian woman of forty, long straight black hair in a high ponytail, a pale-pink linen jumpsuit with short sleeves and a cream belt, white flat shoes. Everyone is polished, well-groomed and good-looking; warm natural Indian skin, big round head, neat hair, clean elegant modern clothes. The same person is identical in face, size, hair, clothes and shoes in every drawing. Nobody wears anything green. All hands are empty: no banknote, paper, book, pen, cup, steering wheel, chair, car, counter or trumpet drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "girlnote",
+     "draw": "THE GIRL standing on tiptoe, turned three-quarters to the right, one arm stretched up in front of her with finger and thumb pinched together as if holding up a small banknote, looking up at that hand, the other arm out for balance, delighted"
+    },
+    {
+     "name": "girllean",
+     "draw": "THE GIRL standing, turned three-quarters to the right, leaning far forward from the waist as if over a high counter, one flat palm pressed down in front of her at waist height, the other hand pointing forward, very sure of herself"
+    },
+    {
+     "name": "girldrive",
+     "draw": "THE GIRL sitting very upright with bent knees, facing the viewer, both arms stretched forward at chest height with the fists closed side by side as if gripping a steering wheel, shoulders high, concentrating hard, with nothing drawn under her"
+    },
+    {
+     "name": "girlcount",
+     "draw": "THE GIRL standing, turned three-quarters to the right, head bent down, one forearm held flat in front of her at chest height as if a small open notebook lies on it, the other hand above it with the fingers closed as if writing with a pen"
+    },
+    {
+     "name": "girlshock",
+     "draw": "THE GIRL facing the viewer, a little jump backwards with one foot off the ground, both open hands beside her cheeks, shoulders up, hair flying"
+    },
+    {
+     "name": "girlwin",
+     "draw": "THE GIRL jumping for joy, facing the viewer, one fist thrown high up, the other arm wide, both knees bent"
+    },
+    {
+     "name": "teachersit",
+     "draw": "THE DRIVING TEACHER sitting upright and relaxed with bent knees, facing the viewer, one hand raised in front of his chest with the fingers curled as if holding a small teacup, the other hand flat under it as if holding a saucer, with nothing drawn under him"
+    },
+    {
+     "name": "teachernote",
+     "draw": "THE DRIVING TEACHER sitting with bent knees, body facing the viewer and head turned to the left side of the picture, one arm raised with finger and thumb pinched together beside his head as if showing a small banknote, the other hand at the open front of his cardigan, with nothing drawn under him"
+    },
+    {
+     "name": "managerpalms",
+     "draw": "THE BANK MANAGER standing, facing the viewer, both forearms held out to the sides at waist height with open empty palms turned up, polite and regretful"
+    },
+    {
+     "name": "managershare",
+     "draw": "THE BANK MANAGER standing, turned three-quarters to the left, one hand held flat and low in front of her as if keeping something down on a counter, the other arm stretched out to the left with an open palm, as if sending something on its way"
+    },
+    {
+     "name": "musicowner",
+     "draw": "THE MUSIC SHOP OWNER facing the viewer, leaning back a little, one arm thrown wide open to the side, the other hand flat on his chest, proud and thrilled"
+    },
+    {
+     "name": "bathowner",
+     "draw": "THE BATH SHOP OWNER standing, turned three-quarters to the left, both arms stretched wide apart to show the length of something enormous, amazed"
+    }
+   ]
+  },
+  {
+   "name": "town",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four belong to the same elegant modern Indian town on the same sunny day. Every sign, screen, label, clock and picture frame is completely blank.",
+   "items": [
+    {
+     "name": "bank",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the lobby of an elegant modern bank seen straight on in bright morning light: ivory marble, a high arched glass ceiling, turquoise panels, brass lamps, tall plants, two lemon trees in white pots at the far left and far right, a wide EMPTY ivory wall in the centre, one long clear marble counter running across the bottom quarter with nothing on it, no safes, no computers"
+    },
+    {
+     "name": "music",
+     "inset": 0.03,
+     "draw": "a premium music shop seen straight on in daylight: warm ivory walls, a big arched window on the left with sunshine, a white grand piano at the far left, violins and guitars hanging in neat rows on the far right, a round turquoise carpet, one EMPTY brass display stand on a low white podium in the centre, clear pale wooden floor across the bottom quarter"
+    },
+    {
+     "name": "bathshop",
+     "inset": 0.03,
+     "draw": "a luxurious designer bathroom showroom seen straight on: glossy turquoise and white tiles, brass taps and round mirrors showing only pale light, a row of elegant white bathtubs on the far right, stacked cream towels and pink roses in vases on the far left, tall windows with sunshine, a wide EMPTY tiled wall in the centre, shiny pale floor across the bottom quarter"
+    },
+    {
+     "name": "avenue",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a clean elegant town avenue seen exactly side-on like a side-scrolling film on a bright morning: ivory and pastel modern buildings with balconies, shop fronts with turquoise and lemon awnings and blank signs, yellow flowering trees, one long neatly clipped shoulder-high hedge along the pavement, a smooth pale EMPTY road across the bottom quarter, no vehicles"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Every sign, label, door plate and frame is completely blank.",
+   "items": [
+    {
+     "name": "boxes",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "an enormous dreamlike bright hall seen exactly straight on whose whole far wall is made of hundreds of small identical polished brass and ivory box doors in perfectly straight rows, up to a glowing glass roof with blue sky, each door with a small blank plate, a tall brass ladder on wheels at the far left, smooth shiny ivory floor across the bottom quarter, wide empty space in the middle"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a sunny public garden on a gentle hillside opposite an ivory town, seen straight on: wide pale stone terraces stepping down from the upper left to the lower right like very broad low stairs, all of them EMPTY and dry, lemon trees and pink flowers at the edges, big blue sky with small white clouds, a flat pale stone path across the bottom fifth, no fountain, no water, no benches"
+    },
+    {
+     "name": "testground",
+     "inset": 0.03,
+     "draw": "a driving test ground on a bright morning seen straight on: a wide smooth pale EMPTY surface with a few plain painted white lines, small plain coral-pink traffic cones along the far edge, a neat white pavilion with a turquoise roof far behind, tall trees, big blue sky, the whole bottom half EMPTY, no vehicles, no arrows, no signs"
+    },
+    {
+     "name": "room",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "an elegant sunny bedroom of an eighteen-year-old in a modern Indian apartment seen straight on: ivory walls, a big window on the left with a view of trees and sky, a turquoise armchair on the far left, a slim white desk with an EMPTY top on the far right, a low brass lamp, a healthy plant, one very wide EMPTY ivory wall in the centre, pale wooden floor across the bottom quarter, no pictures, no clock, no clothes lying about"
+    }
+   ]
+  }
+ ]
 }
