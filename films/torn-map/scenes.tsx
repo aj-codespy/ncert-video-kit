@@ -1282,7 +1282,7 @@ const S8: React.FC<T> = ({t}) => {
         <g>
           <Hall t={t} v={hv} lamps={lamps}>
             <Chalk p={pr(t, nine, cont, lin)} x={1000} y={300} s={0.17} />
-            <text x={1160} y={410} fontFamily={fontFamily} fontWeight={800} fontSize={44} fill="#f4f4ee" opacity={pr(t, nine, nine + 0.5)}>
+            <text x={1105} y={400} fontFamily={fontFamily} fontWeight={800} fontSize={40} fill="#f4f4ee" opacity={pr(t, nine, nine + 0.5)}>
               1912
             </text>
             {t > torn - 0.3 && (
@@ -1717,6 +1717,8 @@ const Gift: React.FC<{x: number; y: number; w: number; h: number; c: string; lab
   <g transform={`translate(${x} ${y})`} stroke={INK} strokeWidth={5} strokeLinejoin="round">
     <ellipse cy={6} rx={w * 0.6} ry={18} fill="#3a1206" opacity={0.25} stroke="none" />
     <rect x={-w / 2} y={-h} width={w} height={h} rx={10} fill={c} />
+    <rect x={w * 0.22} y={-h + 3} width={w * 0.28 - 3} height={h - 6} rx={8} fill="#0a1a3a" opacity={0.18} stroke="none" />
+    <rect x={-w / 2 + 3} y={-h + 3} width={w - 6} height={h * 0.14} rx={8} fill="#ffffff" opacity={0.18} stroke="none" />
     <rect x={-18} y={-h} width={36} height={h} fill={GOLD} />
     <rect x={-w / 2 + 14} y={-h * 0.62} width={w - 28} height={s * 1.5} rx={10} fill="#fffaf0" />
     <text y={-h * 0.62 + s * 1.08} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={s} fill={NAVY} stroke="none">
@@ -1864,11 +1866,6 @@ const S14: React.FC<T> = ({t}) => {
             <MapSet poses={poses} x={RUG[0]} y={RUG[1]} s={S} uid="z14" lift={{madagascar: 1 - place}} />
             <Hand x={RUG[0] + (PANG.madagascar[1] + 20) * S + mix(400, 0, place)} y={RUG[1] + PANG.madagascar[2] * S + 60 + mix(300, 0, place) + pr(t, fin + 0.6, slides - 0.2) * 900} a={-20} s={0.8} press={place} />
             {t > slides - 0.5 && <Hand x={RUG[0] + hx * S + 10} y={RUG[1] + hy * S + 40 + mix(500, 0, pr(t, slides - 0.5, slides))} a={20} s={0.8} point={1} flip />}
-            {gap > 4 && (
-              <g opacity={pr(t, fing - 0.2, fing + 0.3)}>
-                <path d={`M${RUG[0] - 190 * S - gap} ${RUG[1] + 50}h${gap + 10}`} stroke={GOLD} strokeWidth={6} strokeLinecap="round" />
-              </g>
-            )}
           </Rug>
           <Sun o={0.6} />
           <Card t={t} a={fing} x={980} y={180} s={58} r={-2}>
