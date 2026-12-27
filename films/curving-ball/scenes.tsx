@@ -278,7 +278,7 @@ const S3: React.FC<T> = ({t}) => {
     eq = wd(3, 'equal'),
     less = wd(3, 'less');
   const dive = air + 0.3;
-  const v = fly(t, [[L(3) - 0.4, 1000, 640, 1.08], [air - 0.4, 980, 600, 1.22], [dive + 0.4, 1080, 560, 1.5]]);
+  const v = fly(t, [[L(3) - 0.4, 900, 600, 1.04], [air - 0.4, 960, 620, 1.14], [dive + 0.4, 1090, 700, 1.5]]);
   const v2 = fly(t, [[dive, 960, 540, 1.5], [many + 0.4, 960, 540, 1.05], [less, 960, 540, 1.0], [LE(3) + 0.5, 960, 500, 1.04]]);
   const n = 34;
   const lift = pr(t, less + 0.4, less + 2.4, eio) * -170;
@@ -295,10 +295,10 @@ const S3: React.FC<T> = ({t}) => {
             <Shimmer t={t} y0={760} y1={1000} n={26} />
             <Floater t={t} x={1100} y={820} s={0.9} />
             <Ball x={1090} y={710 + sn(t, 2.2) * 6} r={44} spin={0} />
-            <Shadow x={520} y={705} w={150} />
-            <Dadi t={t} id="dadi_talk" x={520} y={705} gh={600} mood="sly" lx={0.8} />
+            <Shadow x={640} y={720} w={110} />
+            <Dadi t={t} id="dadi_talk" x={640} y={720} gh={470} mood="sly" lx={0.8} flip a={sn(t, 2) * 1.5} />
           </Place>
-          <Pop t={t} a={L(3) + 0.1} x={760} y={200} s={84} c="#ffffff">
+          <Pop t={t} a={L(3) + 0.1} x={1250} y={200} s={84} c="#ffffff">
             nothing steers it?
           </Pop>
         </g>
@@ -339,7 +339,7 @@ const S3: React.FC<T> = ({t}) => {
           <Pop t={t} a={less} x={960} y={950} s={84} c="#9fd8ff">
             one side shoves less
           </Pop>
-          <Txt x={1700} y={1040} s={30} c="#ffffff" o={0.9}>
+          <Txt x={1640} y={1030} s={40} c="#ffffff" o={0.95}>
             not to scale
           </Txt>
         </Flight>
@@ -367,8 +367,8 @@ const Sheets: React.FC<{t: number; x: number; y: number; gh: number; bend: numbe
             sy = mix(my, ay + h * 0.9, q) + sn(t, 0.4, i * 0.2) * 3;
           return <path key={i} d={`M${sx - 14} ${sy - 18}Q${sx} ${sy} ${sx + 4} ${sy + 22}`} stroke="#ffffff" strokeWidth={7 * k + 3} strokeLinecap="round" fill="none" opacity={blow * Math.sin(q * Math.PI)} />;
         })}
-      <Sheet t={t} x={ax} y={ay} h={h} w={10 * k + 6} bend={bend} face={face} side={1} />
-      <Sheet t={t} x={bx2} y={by2} h={h} w={10 * k + 6} bend={-bend} face={face} side={-1} />
+      <Sheet t={t} x={ax} y={ay} h={h} w={26 * k + 6} bend={bend} face={face} side={1} />
+      <Sheet t={t} x={bx2} y={by2} h={h} w={26 * k + 6} bend={-bend} face={face} side={-1} />
     </g>
   );
 };
@@ -382,7 +382,7 @@ const S4: React.FC<T> = ({t}) => {
   const close = blows + 1.0;
   const v = fly(t, [[L(4) - 0.4, 900, 600, 1.06], [blows, 860, 600, 1.12], [close, 880, 560, 1.18]]);
   const v2 = fly(t, [[close, 1060, 430, 1.4], [slap, 1040, 440, 1.5], [aunt + 0.4, 1040, 450, 1.58], [LE(4) + 0.5, 1030, 450, 1.6]]);
-  const bend = -0.17 * pr(t, slap - 0.1, slap + 0.15, back) * (t < LE(4) ? 1 : 1);
+  const bend = -0.24 * pr(t, slap - 0.1, slap + 0.15, back);
   const wob = t > aunt ? sn(t, 0.5) * 0.02 : 0;
   const blowing = t > blows && t < LE(4) + 1;
   return (
@@ -402,7 +402,7 @@ const S4: React.FC<T> = ({t}) => {
           <rect width={1920} height={1080} fill="#fff6e6" opacity={0.25} />
           <Layer v={v2}>
             <Dadi t={t} id="dadi_blow" x={DX} y={DY} gh={DG} puff={blowing ? 1 + 0.3 * sn(t, 0.3) : 0} a={t > aunt ? sn(t, 1.4) * 0.6 : 0} />
-            <Sheets t={t} x={DX} y={DY} gh={DG} bend={bend + wob} face={t > aunt - 0.1 ? popIn(t, aunt - 0.1) : 0} blow={blowing ? 1 : 0} />
+            <Sheets t={t} x={DX} y={DY} gh={DG} bend={bend + wob} face={t > aunt - 0.1 ? 1.5 * popIn(t, aunt - 0.1) : 0} blow={blowing ? 1 : 0} />
             {/* the wrong guess: a ghost of the sheets flying apart */}
             {t > apart - 0.2 && t < slap - 0.15 && (
               <g opacity={0.45}>
@@ -465,8 +465,8 @@ const S5: React.FC<T> = ({t}) => {
   const v = fly(t, [[L(5) - 0.5, 1030, 450, 1.6], [where, 1040, 470, 1.5]]);
   const [[ax, ay], [bx2]] = hands(DX, DY, DG);
   const sx = (ax + bx2) / 2;
-  const v2 = fly(t, [[where, 960, 560, 1.25], [fast, 960, 540, 1.05], [spend - 0.3, 960, 560, 1.02], [spend + 0.4, 960, 640, 1.06], [LE(5) + 0.6, 960, 650, 1.08]]);
-  const CY = 470;
+  const v2 = fly(t, [[where, 960, 560, 1.12], [fast, 960, 540, 1.0], [spend - 0.3, 960, 540, 0.98], [spend + 0.4, 960, 560, 1.0], [LE(5) + 0.6, 960, 560, 1.02]]);
+  const CY = 500;
   const N = 54;
   const lanes = [-0.7, -0.35, 0, 0.35, 0.7];
   const speedK = 120 * (0.4 + 0.6 * pr(t, where, where + 0.8));
@@ -483,7 +483,7 @@ const S5: React.FC<T> = ({t}) => {
           <rect width={1920} height={1080} fill="#fff6e6" opacity={0.25} />
           <Layer v={v}>
             <Dadi t={t} id="dadi_blow" x={DX} y={DY} gh={DG} puff={1 + 0.3 * sn(t, 0.3)} />
-            <Sheets t={t} x={DX} y={DY} gh={DG} bend={-0.17} face={1} blow={1} />
+            <Sheets t={t} x={DX} y={DY} gh={DG} bend={-0.24} face={1.5} blow={1} />
             {/* still air outside pushes hard; fast air between pushes less */}
             {[0, 1, 2].map((i) => {
               const y = ay + 90 + i * 70;
@@ -501,7 +501,7 @@ const S5: React.FC<T> = ({t}) => {
               return <Air key={i} x={sx + sn(t, 0.5, i * 0.2) * 4} y={ay + 40 + q * 300} r={11} stretch={2.2} a={90} o={Math.sin(q * Math.PI)} t={t} />;
             })}
           </Layer>
-          <Pop t={t} a={L(5) + 0.2} x={1420} y={200} s={88} c={GOLD}>
+          <Pop t={t} a={L(5) + 0.2} x={1300} y={960} s={88} c={GOLD}>
             fast air pushes less
           </Pop>
         </g>
@@ -521,12 +521,12 @@ const S5: React.FC<T> = ({t}) => {
               }),
             )}
             <Air x={hx} y={CY} r={20} face t={t} stretch={1 + (hv - 1) * 0.6} look={1} />
-            <Gauge x={420} y={CY - pipeH(420) - 120} r={62} p={0.8} label="push" />
-            <Gauge x={960} y={CY - pipeH(960) - 120} r={62} p={mix(0.8, 0.22, pr(t, low - 0.3, low + 0.4, back))} label="push" />
-            <Gauge x={1500} y={CY - pipeH(1500) - 120} r={62} p={0.8} label="push" />
+            <Gauge x={420} y={CY - pipeH(420) - 120} r={62} p={0.8} />
+            <Gauge x={960} y={CY - pipeH(960) - 120} r={62} p={mix(0.8, 0.22, pr(t, low - 0.3, low + 0.4, back))} />
+            <Gauge x={1500} y={CY - pipeH(1500) - 120} r={62} p={0.8} />
             {/* the energy of one parcel of air: speed and push share a fixed total */}
             {t > spend - 0.3 && (
-              <g transform={`translate(960 ${CY + 290}) scale(${popIn(t, spend - 0.3)})`}>
+              <g transform={`translate(960 ${CY + 260}) scale(${popIn(t, spend - 0.3)})`}>
                 <rect x={-460} y={-46} width={920} height={92} rx={20} fill="#fffaf0" stroke={INK} strokeWidth={6} />
                 <rect x={-450} y={-36} width={mix(260, 660, sp)} height={72} rx={14} fill="url(#pRoyal)" />
                 <rect x={-450 + mix(260, 660, sp)} y={-36} width={900 - mix(260, 660, sp)} height={72} rx={14} fill="url(#pCrim)" />
@@ -539,13 +539,13 @@ const S5: React.FC<T> = ({t}) => {
               </g>
             )}
           </Layer>
-          <Pop t={t} a={fast} b={fluid - 0.2} x={960} y={950} s={84} c={GOLD}>
+          <Pop t={t} a={fast} b={fluid - 0.2} x={960} y={985} s={84} c={GOLD}>
             faster flow, lower pressure
           </Pop>
-          <Pop t={t} a={fluid} b={bern - 0.15} x={960} y={950} s={84} c="#ffffff">
+          <Pop t={t} a={fluid} b={bern - 0.15} x={960} y={985} s={84} c="#ffffff">
             air is a fluid too
           </Pop>
-          <Pop t={t} a={bern} b={spend - 0.4} x={960} y={950} s={96} c={GOLD} r={-2}>
+          <Pop t={t} a={bern} b={spend - 0.4} x={960} y={985} s={96} c={GOLD} r={-2}>
             Bernoulli's principle
           </Pop>
         </g>
@@ -609,8 +609,8 @@ const S6: React.FC<T> = ({t}) => {
                 </g>
               </g>
             )}
-            <Shadow x={1340} y={1040} w={160} />
-            <Dadi t={t} id="dadi_talk" x={1340} y={1040} gh={760} mood={t > lift ? 'happy' : 'calm'} lx={-0.8} ly={-0.4} a={sn(t, 2.4) * 1} />
+            <Shadow x={1470} y={1040} w={160} />
+            <Dadi t={t} id="dadi_talk" x={1470} y={1040} gh={760} mood={t > lift ? 'happy' : 'calm'} lx={-0.8} ly={-0.4} a={sn(t, 2.4) * 1} />
           </Place>
           <Shafts t={t} o={0.16} x={400} />
           <Motes t={t} n={28} c="#fff6d6" o={0.6} r={3.5} />
@@ -697,7 +697,7 @@ const S7: React.FC<T> = ({t}) => {
             <Wall t={t} x={WX} y={WY} gh={WH} gap={WG} f={() => ({mood: 'sly', lx: 0, ly: -0.3})} />
           </Place>
           <Layer v={v2} d={1.25}>
-            <Kid t={t} id="mira_stand" x={1450} y={1640} gh={1450} mood="sour" lx={-0.9} ly={0.1} a={sn(t, 3) * 0.5} />
+            <Kid t={t} id="mira_stand" x={1160} y={1640} gh={1450} mood="sour" lx={-0.9} ly={0.1} a={sn(t, 3) * 0.5} />
           </Layer>
         </g>
       ) : (
@@ -752,13 +752,13 @@ const S8: React.FC<T> = ({t}) => {
           <g transform={`translate(${BX} ${BY}) scale(${z}) translate(${-BX} ${-BY})`}>
             {/* the passing air (the ball flies to the right, so the air goes past to the left) */}
             {t > R1 &&
-              [...Array(26)].map((_, i) => {
+              [...Array(36)].map((_, i) => {
                 const upper = i % 2 === 0,
                   lane = Math.floor(i / 2) % 3,
                   q = (t * (upper ? 0.9 : 0.42) + rnd(i * 3)) % 1,
-                  x = BX + 900 - q * 1800,
+                  x = BX + 1300 - q * 2600,
                   dx = x - BX,
-                  yb = BY + (upper ? -1 : 1) * (BR + 70 + lane * 60),
+                  yb = BY + (upper ? -1 : 1) * (BR + 110 + lane * 85),
                   y = yb + (upper ? -1 : 1) * Math.max(0, 80 - lane * 20) * Math.exp(-(dx * dx) / 60000),
                   near = Math.abs(dx) < 300;
                 return (
@@ -766,7 +766,7 @@ const S8: React.FC<T> = ({t}) => {
                     key={i}
                     x={x}
                     y={y}
-                    r={16}
+                    r={30}
                     t={t}
                     face={i % 4 < 2}
                     warm={!upper && near && t > fights - 0.3}
@@ -794,13 +794,13 @@ const S8: React.FC<T> = ({t}) => {
           </g>
           {t > helps && (
             <g opacity={pr(t, helps, helps + 0.3)}>
-              <Push x={BX + 80} y={BY - (BR + 90) * z - 60} a={180} l={160} w={22} c="#9fe8ff" />
+              <Push x={BX + 130} y={BY - (BR + 90) * z - 70} a={180} l={260} w={30} c="#9fe8ff" />
             </g>
           )}
           {t > fights && (
             <g opacity={pr(t, fights, fights + 0.3)}>
-              <Push x={BX - 80} y={BY + (BR + 90) * z + 60} a={180} l={160} w={22} c={HIGHC} />
-              <Push x={BX - 260} y={BY + (BR + 90) * z + 60} a={0} l={160} w={22} c={GOLD} />
+              <Push x={BX + 20} y={BY + (BR + 90) * z + 70} a={180} l={190} w={30} c={HIGHC} />
+              <Push x={BX - 360} y={BY + (BR + 90) * z + 70} a={0} l={190} w={30} c={GOLD} />
             </g>
           )}
         </Layer>
@@ -816,7 +816,7 @@ const S8: React.FC<T> = ({t}) => {
         <Pop t={t} a={rough} b={side - 0.1} x={960} y={150} s={84} c={GOLD}>
           rough drags more
         </Pop>
-        <Txt x={1700} y={1050} s={30} c="#ffffff" o={0.9}>
+        <Txt x={1640} y={1030} s={40} c="#ffffff" o={0.95}>
           not to scale
         </Txt>
       </Flight>
@@ -834,43 +834,45 @@ const S9: React.FC<T> = ({t}) => {
     dyn = wd(9, 'Dynamic'),
     turn = wd(9, 'turned');
   const spin = -(t - L(9)) * 210;
-  const k = pr(t, bends, bends + 2.6, lin);
-  // the path bends up towards the fast side
-  const P: Pt[] = [[260, 740], [900, 740], [1500, 640], [1820, 330]];
-  const [bx, by] = t < bends ? [960, 560] : along(P.map(([x, y]) => [x, y]) as Pt[], mix(0.4, 1, k)).map((q, i) => (i ? q - 740 + 560 : q)) as Pt;
-  const zz = t < bends ? 1 : mix(1, 0.7, pr(t, bends, bends + 1));
+  // the camera rides with the ball; behind it, the path it came along curves up towards the fast side
+  const kap = 0.0005 * pr(t, bends - 0.2, bends + 1.6);
+  const trail: Pt[] = [...Array(31)].map((_, i) => {
+    const s2 = 180 + i * 30;
+    return [960 - s2, 560 + kap * s2 * s2];
+  });
+  const zz = mix(1, 0.78, pr(t, bends - 0.2, bends + 1));
   const rot = -90 * pr(t, turn, turn + 1, eio);
   const wing = pr(t, dyn - 0.2, dyn + 0.4);
   const v = fly(t, [[L(9) - 0.4, 960, 540, 1.0], [LE(9) + 0.6, 960, 540, 1.0]]);
-  const trail = t > bends ? trailOf(P.map(([x, y]) => [x, y - 180]) as Pt[], mix(0.4, 1, k)) : [];
   return (
     <g>
       <Paint />
-      <Flight t={t} v={v} x={(t - L(9)) * 200}>
+      <Flight t={t} v={v} x={(t - L(9)) * 260}>
         <Veil o={0.2} />
-        <g transform={`rotate(${rot} 960 560)`}>
-          <g transform={`translate(${t < bends ? 0 : bx - 960 * 1} ${t < bends ? 0 : by - 560}) translate(960 560) scale(${zz}) translate(-960 -560)`}>
-            <ellipse cx={960} cy={300} rx={340} ry={120} fill="url(#pLow)" opacity={pr(t, lowp - 0.3, lowp + 0.3)} />
-            <ellipse cx={960} cy={820} rx={340} ry={120} fill="url(#pHigh)" opacity={pr(t, highp - 0.3, highp + 0.3)} />
-            {[...Array(20)].map((_, i) => {
-              const upper = i % 2 === 0,
-                q = (t * (upper ? 1.0 : 0.4) + rnd(i * 3)) % 1,
-                x = 960 + 800 - q * 1600,
-                y = 560 + (upper ? -1 : 1) * (250 + (Math.floor(i / 2) % 3) * 50);
-              return <Air key={i} x={x} y={y} r={14} t={t} warm={!upper} stretch={upper ? 2.1 : 0.9} o={Math.sin(q * Math.PI) * (t < bends ? 1 : 1 - pr(t, bends, bends + 0.5))} />;
-            })}
-            <Skin t={t} x={960} y={560} R={200} n={22} spin={spin} r={11} o={1 - pr(t, shove, shove + 0.5) * 0.6} />
-            <Push x={960} y={560 + 330} a={-90} l={260 * popIn(t, shove - 0.1, 0.5)} w={48} c={GOLD} />
-            <Ball x={960} y={560} r={170} spin={spin} />
-          </g>
-          {t > bends && <Trail pts={trail.map(([x, y]) => [x, y + 0]) as Pt[]} />}
+        <g transform={`rotate(${rot} 960 560) translate(960 560) scale(${zz}) translate(-960 -560)`}>
+          <ellipse cx={960} cy={290} rx={360} ry={130} fill="url(#pLow)" opacity={pr(t, lowp - 0.3, lowp + 0.3)} />
+          <ellipse cx={960} cy={830} rx={360} ry={130} fill="url(#pHigh)" opacity={pr(t, highp - 0.3, highp + 0.3)} />
+          {[...Array(24)].map((_, i) => {
+            const upper = i % 2 === 0,
+              q = (t * (upper ? 1.0 : 0.4) + rnd(i * 3)) % 1,
+              x = 960 + 850 - q * 1700,
+              y = 560 + (upper ? -1 : 1) * (250 + (Math.floor(i / 2) % 3) * 55);
+            return <Air key={i} x={x} y={y} r={20} t={t} warm={!upper} face={i % 6 < 2} stretch={upper ? 2.1 : 0.9} o={Math.sin(q * Math.PI)} look={-1} />;
+          })}
+          <Trail pts={trail} o={pr(t, bends - 0.2, bends + 0.4)} w={14} />
+          <Skin t={t} x={960} y={560} R={200} n={22} spin={spin} r={11} />
+          <Ball x={960} y={560} r={170} spin={spin} />
+          <Push x={960} y={600} a={-90} l={380 * popIn(t, shove - 0.1, 0.5)} w={50} c={GOLD} />
         </g>
-        {/* a wing beside it: the same push, the other way up */}
+        {/* a wing beside it: the same push, pointing up */}
         {wing > 0 && (
-          <g opacity={wing} transform={`translate(${mix(-300, 0, wing)} 0)`}>
-            <rect x={110} y={600} width={560} height={340} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={6} opacity={0.92} />
-            <path d={foil(180, 820, 420)} fill="url(#pWing)" stroke={INK} strokeWidth={6} />
-            <Push x={370} y={850} a={-90} l={180} w={34} c={GOLD} />
+          <g opacity={wing} transform={`translate(${mix(-400, 0, wing)} 0)`}>
+            <rect x={90} y={330} width={520} height={420} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={6} opacity={0.94} />
+            <path d={foil(160, 600, 380)} fill="url(#pWing)" stroke={INK} strokeWidth={6} />
+            <Push x={340} y={620} a={-90} l={230} w={36} c={GOLD} />
+            <text x={350} y={720} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={42} fill={INK}>
+              wing: lift
+            </text>
           </g>
         )}
         <Tagline x={960} y={110} s={42} o={pr(t, lowp - 0.2, lowp + 0.2) * (1 - pr(t, bends, bends + 0.4))} bg="#e6f4ff">
@@ -879,16 +881,19 @@ const S9: React.FC<T> = ({t}) => {
         <Tagline x={960} y={1000} s={42} o={pr(t, highp - 0.2, highp + 0.2) * (1 - pr(t, bends, bends + 0.4))} bg="#fff0ea">
           slow air: high pressure
         </Tagline>
-        <Pop t={t} a={mag} b={dyn - 0.1} x={960} y={170} s={110} c={GOLD} r={-2}>
+        <Pop t={t} a={bends} b={mag - 0.15} x={960} y={170} s={90} c="#ffffff">
+          its path bends
+        </Pop>
+        <Pop t={t} a={mag} b={turn - 0.15} x={1200} y={170} s={104} c={GOLD} r={-2}>
           the Magnus effect
         </Pop>
         <Pop t={t} a={turn} x={1300} y={170} s={84} c="#ffffff">
           lift on its side
         </Pop>
-        <Tagline x={1500} y={1000} s={36} o={pr(t, turn + 0.6, turn + 1)}>
+        <Tagline x={1500} y={1000} s={40} o={pr(t, turn + 0.6, turn + 1)}>
           seen from above
         </Tagline>
-        <Txt x={1700} y={1050} s={30} c="#ffffff" o={0.9 * (1 - pr(t, turn, turn + 0.5))}>
+        <Txt x={1640} y={1030} s={40} c="#ffffff" o={0.95 * (1 - pr(t, turn, turn + 0.5))}>
           not to scale
         </Txt>
       </Flight>
@@ -912,7 +917,7 @@ const S10: React.FC<T> = ({t}) => {
     by = t < kick ? fy : fy - q * 380 - Math.sin(q * Math.PI) * 120;
   const v = knock(fly(t, [[L(10) - 0.4, 820, 720, 1.25], [kick, 860, 720, 1.32], [wrong, 1000, 660, 1.2]]), t, kick, 10);
   // from behind the ball: it bends away to the right, out of the frame
-  const P: Pt[] = [[880, 1100], [1150, 760], [1450, 560], [2100, 470]];
+  const P: Pt[] = [[900, 1100], [1250, 800], [1700, 620], [2250, 560]];
   const shotC = cake - 0.7;
   const q2 = pr(t, wrong, shotC, lin);
   const [b2x, b2y] = along(P, q2);
@@ -973,8 +978,8 @@ const S10: React.FC<T> = ({t}) => {
                 )}
               </g>
             )}
-            <Shadow x={330} y={1020} w={150} />
-            <Kid t={t} id="mira_oops" x={330} y={1020} gh={760} mood={t > cake + 0.2 ? 'shock' : 'calm'} lx={0.8} ly={0.2} a={sn(t, 1.5) * 1} />
+            <Shadow x={440} y={1020} w={150} />
+            <Kid t={t} id="mira_oops" x={440} y={1020} gh={760} mood={t > cake + 0.2 ? 'shock' : 'calm'} lx={0.8} ly={0.2} a={sn(t, 1.5) * 1} />
           </Place>
           <Confetti t={t} a={cake + 0.05} x={CX} y={CY - 150} n={40} v={900} life={2.4} />
           <Pop t={t} a={six - 0.1} b={best - 0.3} x={1300} y={190} s={88} c={GOLD}>
@@ -1091,7 +1096,7 @@ const S12: React.FC<T> = ({t}) => {
     name = wd(12, 'name'),
     real = wd(12, 'Real') - 0.3,
     push = wd(12, 'push');
-  const v = fly(t, [[L(12) - 0.4, 960, 560, 1.05], [L(12) + 1, 920, 600, 1.12], [so - 0.2, 900, 620, 1.14], [so + 0.6, 1420, 560, 1.5], [later, 1460, 560, 1.52]]);
+  const v = fly(t, [[L(12) - 0.4, 960, 560, 1.05], [L(12) + 1, 920, 600, 1.12], [so - 0.2, 900, 620, 1.14], [so + 0.6, 1480, 520, 1.55], [later, 1500, 520, 1.58]]);
   const unroll = pr(t, L(12) + 0.2, L(12) + 1.0, eo);
   const tq = pr(t, wd(12, 'curving'), wd(12, 'curving') + 1.4, lin);
   const v2 = fly(t, [[later, 700, 620, 1.2], [lab, 760, 640, 1.18], [real, 820, 640, 1.25]]);
@@ -1109,8 +1114,8 @@ const S12: React.FC<T> = ({t}) => {
           <Place id="stands" v={v} d={1}>
             {/* Newton's seat: his wig, a racket and a pennant */}
             <g>
-              <Wig x={1490} y={498} s={0.5} t={t} />
-              <Racket x={1555} y={540} s={0.42} a={20} />
+              <Wig x={1490} y={470} s={0.8} t={t} />
+              <Racket x={1590} y={540} s={0.55} a={20} />
               <g transform={`translate(1420 520) rotate(${-20 + sn(t, 0.8) * 8})`}>
                 <path d="M0 0V-80" stroke={INK} strokeWidth={4} />
                 <path d={`M0 -80L60 ${-66 + sn(t, 0.4) * 4}L0 -52Z`} fill={CRIMSON} stroke={INK} strokeWidth={3} />
@@ -1207,8 +1212,8 @@ const S12: React.FC<T> = ({t}) => {
                 </g>
               ))}
             <Skin t={t} x={960} y={540} R={160} n={20} spin={-(t - real) * 210} r={10} />
-            <Push x={960} y={540 + 280} a={-90} l={220 * popIn(t, push - 0.2, 0.5)} w={44} c={GOLD} />
             <Ball x={960} y={540} r={130} spin={-(t - real) * 210} />
+            <Push x={960} y={560} a={-90} l={330 * popIn(t, push - 0.2, 0.5)} w={44} c={GOLD} />
           </Layer>
           <Pop t={t} a={real + 0.3} b={push - 0.3} x={960} y={170} s={84} c="#ffffff">
             real air is messier
@@ -1241,7 +1246,7 @@ const S13: React.FC<T> = ({t}) => {
     KG = 740;
   const [fx, fy] = at('mira_kick', KX, KY, KG, 1000, 1090);
   // the free kick, seen from behind the ball: out wide, then round the wall into the top corner
-  const P: Pt[] = [[960, 1050], [1320, 760], [1290, 380], [945, 292]];
+  const P: Pt[] = [[960, 985], [1320, 740], [1290, 380], [945, 292]];
   const q = pr(t, sails, corner + 0.1, (x) => x * (0.75 + 0.25 * x));
   const [bx, by] = along(P, q);
   const goalIn = t > corner + 0.1;
@@ -1260,11 +1265,11 @@ const S13: React.FC<T> = ({t}) => {
             <Wall t={t} x={WX} y={WY} gh={WH} gap={WG} f={(i) => ({x: WX + (i - 2) * WG + slide(i), mood: i === 4 && t > laughs ? 'laugh' : 'sly', tip: i === 4 ? pr(t, laughs, laughs + 0.3, back) * (1 - pr(t, strikes - 0.3, strikes)) * 0.8 : 0, ly: -0.3})} />
             {t > aims && (
               <g>
-                <path d={`M960 1050L${mix(960, 1300, pr(t, aims, aims + 0.6))} ${mix(1050, 560, pr(t, aims, aims + 0.6))}`} stroke="#ffffff" strokeWidth={10} strokeDasharray="2 24" strokeLinecap="round" />
+                <path d={`M960 985L${mix(960, 1300, pr(t, aims, aims + 0.6))} ${mix(985, 560, pr(t, aims, aims + 0.6))}`} stroke="#ffffff" strokeWidth={10} strokeDasharray="2 24" strokeLinecap="round" />
                 <Cross t={t} a={aims + 0.6} x={1310} y={545} s={34} />
               </g>
             )}
-            <Ball x={960} y={1050} r={70} spin={0} />
+            <Ball x={960} y={985} r={66} spin={0} />
           </Place>
           <Board x={1500} y={170} w={380} s={64} o={pr(t, L(13), L(13) + 0.3) * (1 - pr(t, aims - 0.3, aims))}>
             THE FINAL
@@ -1325,7 +1330,7 @@ const S13: React.FC<T> = ({t}) => {
 /* 14  The keeper has not moved. Next season ... All five are staring, very hard, at the air. */
 const S14: React.FC<T> = ({t}) => {
   const next = wd(14, 'Next'),
-    wall = wd(14, 'wall') - 0.3,
+    wall = wd(14, 'still') - 0.1,
     hums = wd(14, 'hums'),
     stare = wd(14, 'staring'),
     air = wd(14, 'air'),
@@ -1334,7 +1339,8 @@ const S14: React.FC<T> = ({t}) => {
   const jump = Math.abs(Math.sin((t - L(14)) * 4.4)) * 60;
   const v2 = fly(t, [[wall, 640, 640, 1.05], [stare, 640, 580, 1.25], [end + 2, 640, 540, 1.4], [end + 7, 640, 540, 1.45]]);
   // a few harmless air molecules drift past, and ten eyes follow them
-  const drift = (i: number): Pt => [mix(-150, 1450, ((t - air + 0.8 - i * 1.6) / 6) % 1 < 0 ? 0 : ((t - air + 0.8 - i * 1.6) / 6) % 1), 360 + i * 60 + sn(t, 2.5, i * 0.3) * 30];
+  const A0 = stare - 1.2;
+  const drift = (i: number): Pt => [mix(-150, 1450, cl((t - A0 - i * 1.4) / 7)), 340 + i * 70 + sn(t, 2.5, i * 0.3) * 30];
   const lead = drift(0);
   return (
     <g>
@@ -1364,14 +1370,14 @@ const S14: React.FC<T> = ({t}) => {
               gap={WG}
               f={(i) => ({
                 mood: t > stare - 0.3 ? 'worry' : 'sly',
-                lx: t > air - 1 ? cl((lead[0] - (WX + (i - 2) * WG)) / 350, -1, 1) : 0,
-                ly: t > air - 1 ? -0.5 : -0.3,
+                lx: t > A0 ? cl((lead[0] - (WX + (i - 2) * WG)) / 350, -1, 1) : 0,
+                ly: t > A0 ? -0.5 : -0.3,
               })}
             />
-            {t > air - 1.2 &&
+            {t > A0 &&
               [0, 1, 2].map((i) => {
                 const [x, y] = drift(i);
-                return <Air key={i} x={x} y={y} r={20} face t={t} look={1} o={pr(t, air - 1.2 + i * 1.6, air - 0.8 + i * 1.6)} />;
+                return <Air key={i} x={x} y={y} r={22} face t={t} look={1} />;
               })}
             {/* nobody hums any more */}
             {t > hums - 0.3 && t < stare && (
