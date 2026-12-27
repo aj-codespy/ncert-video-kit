@@ -10,6 +10,7 @@ export async function checkScenes(film) {
     T = read(film.at('data/timing.json'));
   const text = T.lines.map((l) => l.text);
   if (JSON.stringify(text) !== JSON.stringify(film.lines)) problems.push('script.txt has changed since the time step. Run voice and time again.');
+  for (const [i, words] of T.missing ?? []) problems.push(`Line ${i}: the narrator does not say "${words}". Record it again (voice ${film.name} --redo ${i}, then time) before you build on these times.`);
   const out = film.at('work/check/scenes.cjs');
   await build({
     stdin: {
