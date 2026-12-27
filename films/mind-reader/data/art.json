@@ -1,0 +1,77 @@
+{
+ "bhaskar_grand": [
+  1400,
+  1652,
+  "webp"
+ ],
+ "bhaskar_mind": [
+  774,
+  1609,
+  "webp"
+ ],
+ "bhaskar_nervous": [
+  608,
+  1659,
+  "webp"
+ ],
+ "bhaskar_bow": [
+  1202,
+  1476,
+  "webp"
+ ],
+ "mira_sit": [
+  663,
+  1145,
+  "webp"
+ ],
+ "mira_stand": [
+  567,
+  1287,
+  "webp"
+ ],
+ "mira_reveal": [
+  797,
+  1281,
+  "webp"
+ ],
+ "ballroom": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "stage": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "seats": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lobby": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "tabletop": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "page": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lawn": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "terrace": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
