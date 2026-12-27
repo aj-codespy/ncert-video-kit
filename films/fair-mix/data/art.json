@@ -1,1 +1,102 @@
-{}
+{
+ "girlpour": [
+  650,
+  1191,
+  "webp"
+ ],
+ "girlproud": [
+  545,
+  1214,
+  "webp"
+ ],
+ "girlpanic": [
+  602,
+  1176,
+  "webp"
+ ],
+ "girlidea": [
+  602,
+  1322,
+  "webp"
+ ],
+ "girlserve": [
+  637,
+  1190,
+  "webp"
+ ],
+ "granhug": [
+  888,
+  1293,
+  "webp"
+ ],
+ "gransip": [
+  540,
+  1293,
+  "webp"
+ ],
+ "postrun": [
+  965,
+  1291,
+  "webp"
+ ],
+ "postask": [
+  677,
+  1329,
+  "webp"
+ ],
+ "unclesit": [
+  654,
+  1207,
+  "webp"
+ ],
+ "kitchen": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "kitchen_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lawn": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lawn_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "pool": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "street": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "jugsea": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "pantry": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "tongue": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "wardrobe": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
