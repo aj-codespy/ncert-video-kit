@@ -336,7 +336,7 @@ const S2: React.FC<T> = ({t}) => {
           return <Sheet key={i} x={mix(1250, 1620 + (i % 2) * 10, q)} y={mix(900, 1010 - i * 10, q) - Math.sin(q * Math.PI) * 160} w={130} a={mix(0, 80 + rnd(i) * 10, q)} seed={i} lines={7} />;
         })}
       </Place>
-      <Sunny id="s2" x={0.15} o={0.18} />
+      <Sunny id="s2" x={0.15} />
       <Pop t={t} a={year} b={s2} x={460} y={190} s={130} c={SAFF}>
         1448
       </Pop>
@@ -413,7 +413,7 @@ const S3: React.FC<T> = ({t}) => {
             <Sheet key={i} x={1400 + (i % 2) * 6} y={1040 - i * 8} w={100} a={84} seed={i} />
           ))}
         </Place>
-        <Sunny id="s3r" x={0.2} o={0.18} />
+        <Sunny id="s3r" x={0.2} />
         <clipPath id="left3">
           <rect x={-50} y={-50} width={X + 50} height={1180} />
         </clipPath>
@@ -451,7 +451,7 @@ const S3: React.FC<T> = ({t}) => {
           <Glow x={1250} y={860} r={220} c="#fff1b0" o={popIn(t, bible) * 0.7} />
           <Bibles t={t} x={1560} y={1050} n={n} per={30} w={58} />
         </Place>
-        <Sunny id="s3b" x={0.2} o={0.18} />
+        <Sunny id="s3b" x={0.2} />
         <Pop t={t} a={bible - 0.05} b={s3} x={420} y={170} s={96} c="#ffb090">
           the Bible
         </Pop>
@@ -614,18 +614,18 @@ const S4: React.FC<T> = ({t}) => {
       </Place>
       <Layer v={v}>
         <Audience t={t} rows={[{y: 1120, s: 0.7, n: 9, x0: 160, x1: 1760}]} f={(i) => ({book: pr(t, cheap + 0.1 + i * 0.07, cheap + 0.4 + i * 0.07), hop: Math.abs(sn(t, 0.6, i * 0.1)) * 8})} seed={3} />
-        <PriceTag t={t} x={960} y={300} s={mix(1.3, 0.001, shrink)} coins={9} str={600} o={1 - shrink} />
-        {t > cheap && <CoinIcon x={960} y={560} r={60 * popIn(t, cheap)} a={sn(t, 1.2) * 10} />}
+        <PriceTag t={t} x={1250} y={300} s={mix(1.3, 0.001, shrink)} coins={9} str={600} o={1 - shrink} />
+        {t > cheap && <CoinIcon x={1250} y={560} r={60 * popIn(t, cheap)} a={sn(t, 1.2) * 10} />}
         {[...Array(8)].map((_, i) => {
           const q = pr(t, cheap - 0.1, cheap + 0.9, lin),
             g = (i / 8) * Math.PI * 2;
-          return q > 0 && q < 1 ? <CoinIcon key={i} x={960 + Math.cos(g) * q * 700} y={480 + Math.sin(g) * q * 300 + q * q * 300} r={30} a={q * 300} /> : null;
+          return q > 0 && q < 1 ? <CoinIcon key={i} x={1250 + Math.cos(g) * q * 700} y={480 + Math.sin(g) * q * 300 + q * q * 300} r={30} a={q * 300} /> : null;
         })}
       </Layer>
-      <Pop t={t} a={print} x={960} y={160} s={110} c={SAFF}>
+      <Pop t={t} a={print} x={700} y={170} s={100} c={SAFF}>
         print revolution
       </Pop>
-      <Pop t={t} a={cheap} x={960} y={720} s={70}>
+      <Pop t={t} a={cheap} x={1250} y={720} s={80}>
         cheap
       </Pop>
     </g>
@@ -706,7 +706,7 @@ const S5: React.FC<T> = ({t}) => {
             home = 140 + i * 120,
             x = mix(side > 0 ? 2300 + i * 40 : -400 - i * 40, home, pour),
             q = pr(t, read - 0.3 + (i % 5) * 0.08, read + 0.1 + (i % 5) * 0.08) * (1 - pr(t, sung - 0.3, sung));
-          return t > no ? <Folk key={i} t={t} x={x} y={1080 + (i % 3) * 34} s={0.74} seed={i * 4.4 + 1} hop={pour < 1 ? Math.abs(Math.sin(t * 8 + i)) * 16 : sing ? Math.abs(sn(t, 0.58, i * 0.07)) * 12 : 0} q={i % 3 === 0 && home > 300 && home < 1600 ? q : 0} sway={sing ? 3 : 1} /> : null;
+          return t > no ? <Folk key={i} t={t} x={x} y={1080 + (i % 3) * 34} s={0.74} seed={i * 4.4 + 1} hop={pour < 1 ? Math.abs(Math.sin(t * 8 + i)) * 16 : sing ? Math.abs(sn(t, 0.58, i * 0.07)) * 12 : 0} q={i % 3 === 0 && home > 500 && home < 1400 ? q : 0} sway={sing ? 3 : 1} /> : null;
         })}
       </Layer>
       <Sunny id="s5" x={0.5} y={0} o={0.18} />
