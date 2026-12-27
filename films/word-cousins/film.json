@@ -1,0 +1,45 @@
+{
+ "title": "Why Do Matar, Mater and Mother Sound Like Cousins?",
+ "chapter": "11-klss1-01",
+ "topic": "संस्‍कृत भाषा: उद्भव एवं विकास",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "ending": 6,
+ "concepts": [
+  "Borrowing: a word goes sideways, from neighbour to neighbour",
+  "A language family: a regular pattern in many words shows a common ancestor (Indo-European; Dravidian is another family)",
+  "A look-alike is not a relative: chance needs a pattern and a history to rule it out",
+  "Languages change: Vedic and classical Sanskrit, Panini's standard, then Prakrit and Hindi"
+ ],
+ "mustSay": [
+  "borrowing",
+  "language family",
+  "Indo-European",
+  "ancestor",
+  "Dravidian",
+  "Vedas",
+  "classical Sanskrit",
+  "Panini",
+  "Prakrit"
+ ],
+ "pauses": {
+  "default": 0.4,
+  "0": 0.8,
+  "4": 0.7,
+  "6": 0.9,
+  "14": 0.7,
+  "17": 0.9,
+  "18": 1.1,
+  "21": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, dry school comedy that turns into a word detective story, no vocals, 106 BPM, D major. Pizzicato strings, clarinet, marimba, light tabla, nylon-string guitar, soft piano, one clock-like woodblock as a signature. 0-6s three identical little pizzicato notes, then a suspicious pause; 6-30s neat, slightly too strict school march, a small comic stamp; 30-52s a cheerful market stroll, playful; 52-85s curious, thinking, each new clue adds one instrument; 85-100s the pattern clicks, bright and satisfying; 100-140s wide and warm, going back in time, a calm sense of depth, one held chord of mystery; 140-152s friendly and grounded, two melodies side by side; 152-172s overexcited clarinet, then a gentle comic stop; 172-195s elegant and old, then light walking steps; 195-206s the woodblock clock, hurry; 206-222s almost silent, one soft clock; 222-236s sudden joyful release; 236-end quiet, tender and warm, the three first notes return and now they are one chord.",
+  "dips": [
+   {"from": "18:start", "to": "18:end", "level": 0.35},
+   {"from": "22:start", "to": "22:end", "level": 0.5}
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "palette": "marigold yellow, cobalt blue, coral red, soft violet, crisp white, cream, clear sky blue, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "shadows": true,
+   "peel": 0.6,
+   "refs": ["kit/style/people.jpg"],
+   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced, wide gaps between them. TOP ROW: three drawings of DIYA, then four of LUCA. BOTTOM ROW: two drawings of KABIR, two of ARUL, then three of PROFESSOR RAO. The people and their fixed clothes, one strong colour each. DIYA: an Indian girl of sixteen, slim, glossy black hair in one long thick plait over her left shoulder, a marigold-yellow knee-length kurta with a small white collar, slim white trousers, tan leather sandals. LUCA: an Italian boy of sixteen, tall and slim, short curly dark-brown hair, light olive skin, a cobalt-blue polo shirt with a white collar, cream trousers, white sneakers. KABIR: an Indian boy of sixteen, neat side-parted black hair, a coral-red V-neck sweater over a white shirt, navy trousers, white sneakers. ARUL: an Indian boy of sixteen from Chennai, short thick wavy black hair, a soft-violet shirt with the sleeves rolled neatly to the elbow, white trousers, tan loafers. PROFESSOR RAO: an elegant slim Indian man of about sixty, clean-shaven, thick silver hair combed back, a perfectly cut pale-grey three-piece suit, a white shirt, a sky-blue tie, polished black shoes. Everyone is polished, well-groomed and good-looking, with warm natural skin, a big round head, neat hair and clean elegant clothes that fit well. Nobody wears glasses, a hat or a bag. The same person is identical in face, size, hair and clothes in every drawing. All hands are empty: no pen, paper, book, cup, chair, desk, bicycle or ground drawn. Sitting people are drawn alone, sitting on nothing. Clear gaps between arms and body. No green anywhere on anybody. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {"name": "diya_sit", "draw": "Diya sitting upright on nothing as if at a desk, facing the viewer, one forearm forward at waist height with the fingers curled as if writing, the other hand flat beside it, concentrating"},
+    {"name": "diya_show", "draw": "Diya standing, turned three-quarters to the right, one arm raised high and stretched to the right with one finger pointing, the other hand on her hip, she has worked something out"},
+    {"name": "diya_gasp", "draw": "Diya standing, facing the viewer, leaning back on her heels, both hands spread open beside her cheeks, surprised"},
+    {"name": "luca_sit", "draw": "Luca sitting upright on nothing as if at a desk, facing the viewer, one forearm forward at waist height with the fingers curled as if writing, his chin resting on the other hand"},
+    {"name": "luca_feet", "draw": "Luca standing, facing the viewer, head bent down to look at his own shoes, one foot lifted a little with the toes up, both arms held a little away from his sides with open hands"},
+    {"name": "luca_step", "draw": "Luca seen from the side taking one very long careful step to the right, one arm forward and one arm back for balance, back straight"},
+    {"name": "luca_cheer", "draw": "Luca jumping for joy, facing the viewer, both arms thrown high and wide apart, both feet off the ground"},
+    {"name": "kabir_sit", "draw": "Kabir sitting upright on nothing as if at a desk, facing the viewer, one forearm forward at waist height with the fingers curled as if writing, the other arm folded in front of him"},
+    {"name": "kabir_laugh", "draw": "Kabir standing, turned three-quarters to the left, leaning back and laughing, one arm stretched out to the left with one finger pointing, the other hand on his stomach"},
+    {"name": "arul_calm", "draw": "Arul standing, facing the viewer, both arms folded over his chest, weight on one leg, calm and quietly pleased"},
+    {"name": "arul_offer", "draw": "Arul standing, turned three-quarters to the left, both arms stretched forward at chest height with open palms facing up, as if handing something over a low wall, friendly"},
+    {"name": "rao_suspect", "draw": "Professor Rao seen from the side facing right, bending forward from the waist with a straight back, both hands clasped behind his back, chin pushed out, as if looking over somebody's shoulder"},
+    {"name": "rao_write", "draw": "Professor Rao standing, turned three-quarters to the right, one arm raised to shoulder height with the fingers curled as if writing on a wall, the other hand on the front of his jacket, very sure of himself"},
+    {"name": "rao_joy", "draw": "Professor Rao standing on tiptoe, facing the viewer, both arms thrown wide open at shoulder height with open palms, delighted, as if welcoming a whole crowd"}
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four belong to one elegant old school in the Indian hills on one clear sunny afternoon in full daylight: cream stone arches, coral-red tiled roofs, white window frames. No bicycles and no vehicles. Every board, wall and sheet is completely blank.",
+   "items": [
+    {"name": "hall", "inset": 0.03, "blur": 9, "draw": "a bright high-ceilinged school hall seen straight on: a tall open white double door at the far left, a very tall closed coral-red velvet curtain hanging to the floor at the far right, big arched windows with sunshine along the back wall between them, a polished pale wooden floor, no desks and no chairs, a wide EMPTY floor across the bottom third"},
+    {"name": "library", "inset": 0.03, "blur": 9, "draw": "a sunny school library seen straight on: tall white bookshelves with plain coloured books at the far left and far right, a very large plain EMPTY cream wall in the middle, a long polished wooden table running across the bottom quarter, its top completely clear, soft light from a skylight"},
+    {"name": "court", "inset": 0.03, "draw": "the sunny courtyard of the school seen straight on: cream stone arches with bougainvillea, a large plain EMPTY cork notice board in a white frame on the wall in the middle, a small clock tower without any numbers rising far behind on the right, blue hills, smooth pale paving across the bottom third"},
+    {"name": "street", "inset": 0.03, "draw": "a clean cheerful main street of a hill town seen side-on: a row of elegant small shops with striped yellow, coral and blue awnings and plain blank signboards, flower tubs, open shop counters, hills far behind, a smooth pale road running from left to right across the bottom third"}
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four are in full bright daylight colours, light and dreamlike, never dark. Every surface is completely blank.",
+   "items": [
+    {"name": "stairs", "inset": 0.03, "blur": 9, "draw": "an enormous airy landscape of steps in the sky seen straight on: three separate broad staircases of pale cream stone start at the bottom left, the bottom centre and the bottom right, climb towards each other and join at one single wide platform at the top centre, which is half hidden in soft glowing white mist, light blue sky and small clouds all around, all steps EMPTY"},
+    {"name": "summit", "inset": 0.03, "draw": "a bright hilltop wrapped in glowing white mist seen straight on: one large simple open stone doorway without a door exactly in the middle, only soft pale golden light and mist inside it, a few smooth pale stones, pale blue sky, a wide EMPTY flat stone ground across the bottom third"},
+    {"name": "gardens", "inset": 0.03, "draw": "two elegant neighbouring gardens on a sunny day seen straight on: on the left a white villa with marigolds, on the right a pale-violet villa with jasmine and tall palms, exactly in the middle between them one low white garden wall running away from the viewer, equal in size and beauty on both sides, blue sky, smooth EMPTY paving across the bottom quarter"},
+    {"name": "study", "inset": 0.03, "draw": "an airy open pavilion of ancient India in bright morning light seen straight on: slim carved pale wooden pillars, a low wooden writing desk with neat stacks of plain blank palm-leaf manuscripts at the far left, tall shelves with rolled cloth bundles at the far right, a wide EMPTY cream wall in the middle, a shining river and fields far behind, polished stone floor across the bottom quarter"}
+   ]
+  }
+ ]
+}
