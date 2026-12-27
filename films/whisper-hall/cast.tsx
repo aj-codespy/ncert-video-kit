@@ -355,23 +355,61 @@ export const Clock: React.FC<{x: number; y: number; r?: number; f: number; label
     )}
   </g>
 );
-/** a bhangra dancer, as a bright silhouette; up = how high the leap, flat = deflated (0..1) */
+/** a bhangra dancer in kurta and pagri, shaded like the paintings; up = how high the leap, flat = deflated (0..1) */
+const PAGRI: Record<string, string> = {[CORAL]: MARI, [ROYAL]: CORAL, [ROSE]: ROYAL, [MARI]: PLUM, [PLUM]: MARI};
 export const Dancer: React.FC<{t: number; x: number; y: number; s?: number; c?: string; up?: number; flat?: number; seed?: number}> = ({t, x, y, s = 1, c = CORAL, up = 0, flat = 0, seed = 0}) => {
   const k = Math.sin(t * 7 + seed * 2),
-    sq = 1 - flat * 0.85;
+    sq = 1 - flat * 0.85,
+    pg = PAGRI[c] || MARI,
+    sk = ['#c98a5c', '#b87a4e', '#d69a6a'][seed % 3];
   if (s <= 0.001) return null;
+  const leg = `M-8 -72L${-22 - k * 6} -10M8 -72L${20 + k * 8} ${-14 - Math.max(0, k) * 20}`,
+    arm = `M-20 -140L${-46 - k * 6} ${-190 + k * 8}M20 -140L${46 + k * 6} ${-196 - k * 8}`;
   return (
-    <g transform={`translate(${x} ${y - up}) scale(${s * (1 + flat * 0.5)} ${s * sq})`} stroke={INK} strokeWidth={4} strokeLinejoin="round" strokeLinecap="round">
-      <ellipse cy={up / s} rx={34} ry={6} fill="#5a2a2a" opacity={0.25} stroke="none" />
-      <path d={`M-6 -70L${-22 - k * 6} -8M6 -70L${20 + k * 8} ${-12 - Math.max(0, k) * 20}`} fill="none" stroke={c} strokeWidth={14} />
-      <path d="M-24 -150Q-30 -70 -20 -64H20Q30 -70 24 -150Q0 -160 -24 -150Z" fill={c} />
-      <path d={`M-20 -140L${-46 - k * 6} ${-190 + k * 8}M20 -140L${46 + k * 6} ${-196 - k * 8}`} fill="none" stroke={c} strokeWidth={12} />
-      <circle cy={-176} r={20} fill="#c98a5c" />
-      <path d="M-22 -184Q-18 -214 0 -214Q20 -214 24 -186Q10 -196 -22 -184Z" fill={MARI} />
-      <path d="M18 -200l16 -12" stroke={MARI} strokeWidth={6} />
+    <g transform={`translate(${x} ${y - up}) scale(${s * (1 + flat * 0.5)} ${s * sq})`} strokeLinejoin="round" strokeLinecap="round">
+      <ellipse cy={up / s} rx={36} ry={7} fill="#5a2a2a" opacity={0.25} />
+      <path d={leg} fill="none" stroke={INK} strokeWidth={17} />
+      <path d={leg} fill="none" stroke="#fff4e0" strokeWidth={11} />
+      <ellipse cx={-23 - k * 6} cy={-8} rx={10} ry={6} fill={MARI} stroke={INK} strokeWidth={3} />
+      <ellipse cx={21 + k * 8} cy={-12 - Math.max(0, k) * 20} rx={10} ry={6} fill={MARI} stroke={INK} strokeWidth={3} />
+      <path d={arm} fill="none" stroke={INK} strokeWidth={16} />
+      <path d={arm} fill="none" stroke={c} strokeWidth={10} />
+      <circle cx={-46 - k * 6} cy={-196 + k * 8} r={8} fill={sk} stroke={INK} strokeWidth={3} />
+      <circle cx={46 + k * 6} cy={-202 - k * 8} r={8} fill={sk} stroke={INK} strokeWidth={3} />
+      <path d="M-26 -150Q-34 -80 -30 -62H30Q34 -80 26 -150Q0 -160 -26 -150Z" fill={c} stroke={INK} strokeWidth={4} />
+      <path d="M-26 -150Q-34 -80 -30 -62H-6Q-14 -100 -8 -152Q-18 -154 -26 -150Z" fill="#fff" opacity={0.28} />
+      <path d="M26 -150Q34 -80 30 -62H16Q22 -100 18 -152Z" fill={INK} opacity={0.16} />
+      <path d="M-30 -66H30" stroke={MARI} strokeWidth={6} />
+      <path d="M-22 -146L22 -96" stroke={MARI} strokeWidth={7} opacity={0.9} />
+      <rect x={-7} y={-166} width={14} height={14} fill={sk} stroke={INK} strokeWidth={3} />
+      <circle cy={-178} r={20} fill={sk} stroke={INK} strokeWidth={3} />
+      <ellipse cx={-7} cy={-178} rx={2.6} ry={3.6 * (1 - blink(t, 1.7 + seed * 0.3))} fill={NAVY} />
+      <ellipse cx={7} cy={-178} rx={2.6} ry={3.6 * (1 - blink(t, 1.7 + seed * 0.3))} fill={NAVY} />
+      <path d="M-7 -169Q0 -162 7 -169" fill="#fff" stroke={NAVY} strokeWidth={2.4} />
+      <path d="M-22 -184Q-20 -212 0 -214Q22 -212 23 -186Q8 -196 -22 -184Z" fill={pg} stroke={INK} strokeWidth={3.5} />
+      <path d="M-18 -196Q0 -206 20 -194" fill="none" stroke="#fff" strokeWidth={3} opacity={0.5} />
+      <path d={`M12 -208q14 -16 ${10 + k * 3} -34q-14 10 -18 30Z`} fill={pg} stroke={INK} strokeWidth={3} />
     </g>
   );
 };
+/** a dessert trolley carrying the birthday cake */
+export const Trolley: React.FC<{x: number; y: number; s?: number; roll?: number}> = ({x, y, s = 1, roll = 0}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
+    <ellipse cy={4} rx={130} ry={14} fill="#3a2a1a" opacity={0.22} stroke="none" />
+    {[-90, 90].map((d) => (
+      <g key={d} transform={`translate(${d} -18) rotate(${roll * 57})`}>
+        <circle r={18} fill="url(#pBrass)" />
+        <path d="M-12 0H12M0 -12V12" strokeWidth={3} />
+      </g>
+    ))}
+    <path d="M-110 -40V-150M110 -40V-150" stroke="#c58a24" strokeWidth={10} strokeLinecap="round" />
+    <rect x={-124} y={-52} width={248} height={18} rx={8} fill="url(#pBrass)" />
+    <rect x={-124} y={-162} width={248} height={18} rx={8} fill="url(#pBrass)" />
+    <path d="M-124 -144Q-60 -120 0 -144Q60 -120 124 -144V-110Q60 -90 0 -112Q-60 -90 -124 -110Z" fill="#fff8ef" />
+    <path d="M110 -150Q160 -160 150 -200" fill="none" stroke="#c58a24" strokeWidth={9} strokeLinecap="round" />
+    <Cake x={0} y={-162} s={0.9} />
+  </g>
+);
 /** a five-tier birthday cake; crack splits it (0..1) */
 export const Cake: React.FC<{x: number; y: number; s?: number; crack?: number}> = ({x, y, s = 1, crack = 0}) => {
   const half = (d: number) => (
