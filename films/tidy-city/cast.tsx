@@ -556,7 +556,7 @@ export const SiteMap: React.FC<{t: number; x: number; y: number; w: number; h: n
                 <Brick x={0} y={0} u={13} />
               </g>
               {i < 2 && (
-                <text x={30} y={i ? 10 : 44} textAnchor="start" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={NAVY} stroke="#fff" strokeWidth={8} paintOrder="stroke">
+                <text x={i ? -30 : 30} y={i ? 10 : 44} textAnchor={i ? 'end' : 'start'} fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={NAVY} stroke="#fff" strokeWidth={8} paintOrder="stroke">
                   {SITES[i][0]}
                 </text>
               )}
@@ -683,9 +683,10 @@ export const Statue: React.FC<{t: number; x: number; y: number; s: number; up?: 
       <path d="M-130 0V-40H130V0Z" fill="#7a4428" />
       <path d="M-130 -40H130" stroke="#c07a48" strokeWidth={6} />
       {/* shoulders: one bare, one under the robe */}
-      <path d="M-140 -40Q-150 -150 -80 -188Q-40 -204 0 -204Q40 -204 80 -188Q150 -150 140 -40Z" fill="url(#gStone)" />
-      <path d="M-140 -40Q-132 -100 -100 -125L-10 -160Q40 -196 80 -188Q150 -150 140 -40Z" fill="#f3e7cc" />
-      <path d="M-100 -125L-10 -160Q40 -196 80 -188" stroke="#a88a5c" strokeWidth={10} fill="none" />
+      <path d="M-158 -40Q-166 -128 -116 -164Q-64 -192 0 -196Q64 -192 116 -164Q166 -128 158 -40Z" fill="#d8bf94" />
+      <path d="M-150 -60Q-150 -126 -112 -156" stroke="#f3e2bf" strokeWidth={8} fill="none" strokeLinecap="round" opacity={0.8} />
+      <path d="M-158 -40Q-150 -100 -104 -126L-10 -162Q44 -194 116 -164Q166 -128 158 -40Z" fill="#f7eedb" />
+      <path d="M-104 -126L-10 -162Q44 -194 116 -164" stroke="#a88a5c" strokeWidth={10} fill="none" />
       {/* the robe's pattern of trefoils */}
       {[[66, -150], [110, -150], [-11, -112], [33, -112], [77, -112], [121, -112], [-110, -74], [-66, -74], [-22, -74], [22, -74], [66, -74], [110, -74]].map(([px, py], i) => (
         <g key={i} transform={`translate(${px} ${py})`} strokeWidth={2.5} stroke="#7e2414">
@@ -707,8 +708,7 @@ export const Statue: React.FC<{t: number; x: number; y: number; s: number; up?: 
         <path key={hx} d={`M${hx} -322Q${hx * 1.15} -344 ${hx * 0.6} -360`} stroke="#a88a5c" strokeWidth={3} fill="none" />
       ))}
       <path d="M-58 -304Q0 -326 58 -304" stroke="#a88a5c" strokeWidth={9} fill="none" />
-      <circle cx={0} cy={-315} r={12} fill="#efe2c6" strokeWidth={3} />
-      <circle cx={0} cy={-315} r={4.5} fill="#a88a5c" stroke="none" />
+      <circle cx={0} cy={-315} r={11} fill="#c9ad7e" strokeWidth={3} />
       {/* calm, half-shut eyes */}
       <path d="M-38 -297Q-24 -303 -10 -297M10 -297Q24 -303 38 -297" stroke="#8e7656" strokeWidth={3.5} fill="none" strokeLinecap="round" />
       <path d="M-37 -283Q-24 -292 -10 -283Q-24 -278 -37 -283ZM10 -283Q24 -292 37 -283Q24 -278 10 -283Z" fill="#fff6e0" stroke="#4a3a28" strokeWidth={3} />
