@@ -90,7 +90,7 @@ The chapter (`jess205.pdf`, Reprint 2026-27) was read in full, as text. Its draw
 | 5, 19 | Eighty on the day, eighty and a half at the second photo | Story: 14 March to 14 September is six months, which fits "it can take months" |
 
 **Left out on purpose**
-- **Money limits.** The chapter prints one set for the three levels. The government's e-Jagriti page now shows lower ones, based on the price paid. No amount is spoken or shown.
+- **Money limits.** The chapter prints one set for the three levels. The government's e-Jagriti page now shows lower ones, based on the price paid. No limit is spoken or shown. The price on the bill, Rs 14,000, is invented, like the number.
 - The fee, the sworn statement (affidavit), mediation, the two-year time limit and the Central Authority. All are real, none is needed here. The film never says "that is all you have to do".
 - A second appeal, from state to national, needs an important question of law. So the picture for line 18 shows one step, district to state, and no lift to the top.
 - The old short name COPRA appears once as a small label in line 7: "after the 1986 Act, COPRA".
