@@ -1,0 +1,46 @@
+{
+ "title": "What Happens to a Joke at the Border?",
+ "chapter": "11-khsr1-04",
+ "topic": "Introducing Translation",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "concepts": [
+  "Word for word: carrying words from a source language to a target language",
+  "Idiom: the meaning is not inside any single word",
+  "Pun: one word with two jobs",
+  "Choosing what to keep: faithful to what?"
+ ],
+ "mustSay": [
+  "source",
+  "target",
+  "word for word",
+  "translation",
+  "idiom",
+  "pun",
+  "faithful"
+ ],
+ "pauses": {
+  "default": 0.65,
+  "0": 0.8,
+  "1": 0.9,
+  "5": 0.9,
+  "16": 1.2,
+  "17": 1.0,
+  "18": 0.9,
+  "20": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore for an elegant, funny travelling comedy, no vocals, 112 BPM, G major. Light jazz: brushed drums, double bass, clarinet, vibraphone, pizzicato strings, small accordion touches. 0-20s cheeky stage walk-on; 20-55s bouncy travelling tune, trains and airports, confident; 55-75s the tune stumbles and thins to a lone, polite bassoon; 75-125s curious tiptoe, pizzicato and vibraphone; 125-140s warm and homely, a lift; 140-170s eager building rhythm of an idea coming together; 170-178s almost nothing, one held note; 178-205s full happy swing, big and bright; 205-240s sly, playful duet, then the walk-on tune again, ending on one crisp button note.",
+  "dips": [
+   {
+    "from": "17:start",
+    "to": "17:life",
+    "level": 0.15
+   }
+  ]
+ },
+ "ending": 7.5
+}

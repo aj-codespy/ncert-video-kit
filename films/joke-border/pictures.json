@@ -1,0 +1,121 @@
+{
+ "palette": "juicy tangerine orange as the one hero colour, with cream, clear sky blue, coral red, mustard yellow, and navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "shadows": true,
+   "peel": 0.6,
+   "rows": 2,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Five people with fixed clothes. KABIR (the first four drawings): a tall slim Indian man of about twenty-four, thick wavy black hair swept to one side, a sunny mustard-yellow blazer over a plain white round-neck T-shirt, navy slim trousers, clean white sneakers. ZOYA (two drawings): an elegant Indian woman of about twenty-six, sleek black hair in a long low ponytail, a coral-red knee-length silk kurta with a thin gold edge at the neck, slim cream trousers, gold flat sandals, small gold earrings. THE LADY (two drawings): a graceful European woman of about sixty-five, neat silver-white hair in a chin-length bob, a navy-blue knee-length dress with long sleeves, a short pearl necklace, navy low shoes, NO scarf. HANA (one drawing): a stylish Japanese woman of about thirty, glossy black hair in a short straight bob, a modern cobalt-blue trouser suit over a white top, white sneakers. THE GRANDMOTHER (one drawing): a small, lively, stylish Indian woman of about seventy-five, white hair in a neat low bun, round gold-rimmed glasses, an ivory silk saree with a wide saffron-orange border, a saffron-orange blouse, gold flat sandals. Nobody wears green. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. Hands are always empty: no microphones, phones, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "kabir",
+     "draw": "Kabir standing, facing the viewer, one fist held near his chin as if holding a microphone, the other hand open at waist height, palm up, shoulders dropped in a comic sigh"
+    },
+    {
+     "name": "stiff",
+     "draw": "Kabir facing the viewer, frozen stiff, shoulders up to his ears, both arms straight down a little away from his body with fingers spread, knees together"
+    },
+    {
+     "name": "ring",
+     "draw": "Kabir turned three-quarters to the right, one hand curled beside his ear as if holding a phone, the other hand lifted with open fingers, leaning forward, listening with all his attention"
+    },
+    {
+     "name": "leap",
+     "draw": "Kabir facing the viewer in the middle of a joyful leap, both feet off the ground, one fist thrown up high, the other arm flung out to the side"
+    },
+    {
+     "name": "zoya",
+     "draw": "Zoya standing, turned three-quarters to the left, one fist held near her chin as if holding a microphone, the other hand open in front of her, palm up, as if handing words to an audience"
+    },
+    {
+     "name": "idea",
+     "draw": "Zoya facing the viewer, one arm raised with the first finger pointing straight up, the other hand on her hip, standing on her toes with a sudden idea"
+    },
+    {
+     "name": "offer",
+     "draw": "the lady seen from the side facing right, leaning forward a little, both arms stretched out in front of her with open palms up, as if giving something with great kindness"
+    },
+    {
+     "name": "weep",
+     "draw": "the lady facing the viewer, bent forward with laughter, one hand holding her stomach, the back of the other hand near one eye as if wiping away a happy tear"
+    },
+    {
+     "name": "hana",
+     "draw": "Hana turned three-quarters to the left, both arms flung wide and high to the right as if a great wind had just carried something away, one foot lifted, telling a joke with all her body"
+    },
+    {
+     "name": "nani",
+     "draw": "the grandmother facing the viewer, head tipped back with delight, one hand curled beside her ear as if holding a phone, the other hand slapping her knee, which is slightly raised"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "delhi",
+     "inset": 0.03,
+     "draw": "an elegant open-air garden theatre on a sunny morning seen straight on from the stage side: a low cream sandstone stage floor across the bottom quarter, EMPTY, behind it a wide lawn, arches of orange and yellow marigold flowers, big old shady trees, strings of small lamps, a modern white pavilion far behind, blue sky, no chairs"
+    },
+    {
+     "name": "berlin",
+     "inset": 0.03,
+     "draw": "the bright stage of a modern city theatre seen straight on: a wide EMPTY pale oak stage floor across the bottom quarter, tall sky-blue curtains tied back at both sides, a high white wall with slim tall windows full of daylight behind, white round lamps hanging above",
+     "blur": 9
+    },
+    {
+     "name": "tokyo",
+     "inset": 0.03,
+     "draw": "the grand stage of a very large modern concert hall seen straight on: a wide EMPTY glossy white stage floor across the bottom quarter, curved balconies of warm honey-coloured wood sweeping round both sides, a tall coral-red curtain in the middle, a high ceiling of pale wooden waves with soft daylight, hundreds of tiny round lamps",
+     "lit": true
+    },
+    {
+     "name": "lane",
+     "inset": 0.03,
+     "draw": "a charming, well-kept residential lane on a sunny afternoon in an old north Indian town seen straight on: elegant restored cream and pale-pink houses with carved arched windows and wooden shutters, all shutters closed, balconies with flowering plants, one mango tree at the far right, clean pale stone paving, EMPTY, across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "ideas",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "border",
+     "inset": 0.03,
+     "draw": "a friendly imaginary crossing between two lands seen straight on: one tall slender white arch in the far middle with nothing written on it, soft orange-flowered hills on the left side and soft blue-flowered hills on the right side, a long low white counter with a clear EMPTY top across the bottom quarter, huge bright sky with small clouds, no flags, no fences, no signs"
+    },
+    {
+     "name": "meadow",
+     "inset": 0.03,
+     "draw": "a dreamlike wide meadow in bright daylight seen side-on: rolling fresh green hills one behind the other, a pale winding path, a few round trees at the far sides, giant soft white clouds shaped like cushions, a wide EMPTY flat strip of short grass across the bottom quarter"
+    },
+    {
+     "name": "cabin",
+     "inset": 0.03,
+     "draw": "the inside of a bright, spacious modern aeroplane cabin seen side-on: two large cream leather seats at the far left, one very large rounded window in the middle showing blue sky and sunlit clouds, white curved walls, a wide EMPTY white folding table across the bottom quarter"
+    },
+    {
+     "name": "paris",
+     "inset": 0.03,
+     "draw": "the small elegant stage of an old gilded theatre seen straight on: a curved cream and gold frame around the stage, raspberry-pink velvet curtains tied back at both sides, a painted sky with little clouds on the back wall, daylight from a round window high above, a wide EMPTY warm wooden stage floor across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}
