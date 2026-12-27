@@ -1,0 +1,24 @@
+This mountain is ten people high. It stands in a chocolate shop. How can it melt a peacock?
+The peacock is made of chocolate. Anya's mother spent nine days on it, and the judge comes at four. But it is May, and chocolate does not like May.
+So at two, Sunny from Calm Cucumber Cooling puts a machine in the shop window. Just before three, he unrolls his chart. Look how we are growing!
+Every number in it is true. He checked them twice. So the chart must be honest, surely? Anya's mother is looking for her pen.
+Anya has one question. A mountain of what? There is no title, and the axes have no names. It could be happy customers. It could be complaints.
+So they add labels. The title says what the chart is about. The x axis says year. The y axis says happy customers.
+Year one: one thousand and one. Year four: one thousand and ten. But the last bar looks ten times as tall. How can that be?
+Then Anya asks what nobody asks a mountain. Where is the bottom? Sunny studies his shoes. A little further down, he says.
+A thousand floors further down. That is how much chart he left out. And at the very bottom is zero.
+A bar speaks with its length. Cut off the bottom, and the lengths lie, even when every number is true. So bars start at zero.
+From down here, where is the mountain? Four towers, nearly the same, and one has a small hat. Nine more customers in a thousand. Not even one percent.
+In Matplotlib, bars start at zero by themselves. But one line of code set new limits for the y axis. Anya deletes it, and the mountain sits down.
+But Sunny learns fast. At three, he makes new bars: the temperature in the shop window. Title, labels, starting at zero. It is wonderfully flat.
+Behind him, a chocolate feather lies down. Everybody is watching the chart. It follows every rule, so what is wrong with it?
+Look at the top. The scale ends at a thousand degrees. That is for lava. Next to lava, everything looks cool.
+Anya brings the top down to forty. Now you see it: twenty-two degrees, twenty-four, twenty-six, twenty-eight, thirty. Honest bars. But they look like brothers in a school photo.
+Perhaps a pie, says Sunny. But a pie shows the parts of one whole. Five temperatures do not make a whole. Now everybody is worried and hungry.
+So let the question choose the chart. Which is bigger? Use bars. How does it change over time? Use a line.
+A line speaks with its shape, not its length. So it may leave out zero and move in closer, if it says so. Anya starts at fifteen, and writes that down.
+What a climb! Two degrees every quarter of an hour. If it goes on, it reaches thirty-four at half past three, and this chocolate melts.
+But why would a cooling machine warm a window? Anya runs outside. The street is delightful. The pigeons are wearing scarves. Sunny has fitted it back to front.
+They turn it around, and the line turns too. By four, it is down to eighteen. The judge finds a calm peacock, three feathers short.
+And the feathers? One last chart: pieces eaten. Anya, three. Sunny, thirty. His bar looks ten times as tall, because it is.
+So ask every chart what it shows, where it starts, and where it ends. This mountain goes all the way down to zero. And it is one person.

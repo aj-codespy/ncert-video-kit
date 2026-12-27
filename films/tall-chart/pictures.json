@@ -1,5 +1,137 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "warm ivory and clear sky blue as the main colours, raspberry pink and tangerine as accents, glossy milk chocolate and soft gold in small amounts, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced. Four people with fixed clothes. ANYA (the first six drawings): an Indian girl of seventeen, slim, glossy black hair in one long thick braid over her shoulder with a small gold clip, a cobalt-blue short linen jacket with the sleeves rolled to the elbow over a plain white top, slim white trousers, white sneakers, tiny gold earrings. MOTHER (two drawings, the last one of the top row and the sixth one of the bottom row): an elegant Indian woman of about forty-five, black hair in a neat low bun, a raspberry-pink silk saree with a narrow gold border, an ivory blouse with elbow-length sleeves, small pearl earrings, gold flat sandals. SUNNY (the first five drawings of the bottom row): a tall, handsome, cheerful Indian man of about thirty-five, thick wavy black hair combed back, clean-shaven, a perfectly fitted tangerine-orange suit with the jacket buttoned, a cream shirt, a sky-blue tie, polished cream shoes. THE JUDGE (the last drawing of the bottom row): a graceful Indian lady of about sixty-five, a sleek silver bob, a lilac trouser suit, a white silk scarf at the neck, a pearl brooch, lilac low-heeled shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair. Each person is identical in face, size, hair and clothes in every drawing. No one wears green. All hands are empty: no props, pens, paper, pointers, food or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "anyaask",
+     "draw": "Anya, turned three-quarters to the right, head tilted, one hand raised beside her shoulder with one finger up, the other hand on her hip, about to ask a very simple question"
+    },
+    {
+     "name": "anyapoint",
+     "draw": "Anya, turned three-quarters to the right, one arm stretched high up to the right with one finger pointing at something above her, the other arm relaxed, sure of herself"
+    },
+    {
+     "name": "anyapeer",
+     "draw": "Anya, seen from the side facing right, bending far forward from the waist with both hands on her knees, looking straight down over an edge, very curious"
+    },
+    {
+     "name": "anyatype",
+     "draw": "Anya, turned three-quarters to the right, leaning forward a little, both arms stretched forward and down at waist height with curved fingers as if typing on a high counter"
+    },
+    {
+     "name": "anyarun",
+     "draw": "Anya, seen from the side running fast to the right, long step, braid flying behind her, arms swinging"
+    },
+    {
+     "name": "anyawrite",
+     "draw": "Anya, seen from behind, turned a little to the right, one arm stretched up and forward with thumb and finger together as if writing on a tall board, head turned so that her cheek is visible"
+    },
+    {
+     "name": "mumsign",
+     "draw": "Mother, turned three-quarters to the left, one hand held out low with the palm up as if holding a sheet of paper, the other hand raised with thumb and finger together as if about to sign it, smiling"
+    },
+    {
+     "name": "sunshow",
+     "draw": "Sunny, facing the viewer, feet apart, one arm flung high up to the left as if presenting a mountain, the other hand flat on his chest, chin up, tremendously proud"
+    },
+    {
+     "name": "sunshoes",
+     "draw": "Sunny, facing the viewer, both hands behind his back, shoulders up, head bent down looking at his own shoes, one toe turned inwards, politely embarrassed"
+    },
+    {
+     "name": "sunnote",
+     "draw": "Sunny, turned three-quarters to the left, one forearm across in front of him with the palm up as if holding a small notebook, the other hand above it with thumb and finger together as if writing, very eager to learn"
+    },
+    {
+     "name": "sunpush",
+     "draw": "Sunny, seen from the side facing right, leaning forward with straight arms and flat hands as if turning a heavy cupboard around, one leg far back, pushing hard"
+    },
+    {
+     "name": "sunfull",
+     "draw": "Sunny, facing the viewer, leaning back happily, both hands on his stomach, jacket still buttoned, completely full and completely satisfied"
+    },
+    {
+     "name": "mumgasp",
+     "draw": "Mother, facing the viewer, leaning back a little, both hands spread open beside her cheeks without touching them, shocked"
+    },
+    {
+     "name": "judge",
+     "draw": "the judge, seen from the side facing left, bending forward politely from the waist to look closely at something, both hands folded behind her back, very interested"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "shop",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an elegant modern chocolate shop on a sunny day seen straight on: a very wide EMPTY warm-ivory wall in the middle, tall glass doors with daylight at the far left, slim white and gold shelves with small raspberry-pink gift boxes at the far right, round ivory lamps, a pale polished stone floor across the bottom quarter with nothing on it"
+    },
+    {
+     "name": "window",
+     "inset": 0.03,
+     "draw": "the inside of a grand shop display window seen straight on from within the shop: one huge clear pane of glass across the whole picture with a thin gold frame, a sunny elegant street with pale buildings and flowering trees softly visible behind it, light ivory curtains drawn aside at the far left and far right, a wide low round-edged white stage across the bottom quarter with a completely empty flat top, wide empty middle"
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "an elegant shopping street on a bright day seen straight on from the opposite pavement: the pale ivory front of one shop with a single very large EMPTY display window in the middle and a sky-blue door at its right, raspberry-pink bougainvillea above, plain striped awning, neighbouring pale house fronts at both sides, a clean wide pale pavement across the bottom quarter, no signs, no vehicles"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a bright chocolate kitchen seen straight on: a long white marble counter seen exactly from the side across the whole bottom third with a completely empty flat top, sky-blue tiles and tall sunny windows behind, copper bowls and neat rows of moulds at the far left and far right only, wide empty middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "clouds",
+     "inset": 0.03,
+     "draw": "high above the world on a brilliant morning, seen straight on: a thick flat sea of soft white clouds filling the whole bottom third, a very big clear blue sky above it, a few tiny snowy mountain tops far away on the horizon at the far left and far right, the whole middle completely empty"
+    },
+    {
+     "name": "atrium",
+     "inset": 0.03,
+     "draw": "the inside of an immensely tall bright atrium seen straight on: dozens of identical slim ivory balcony levels stacked in perfectly horizontal rows at the left and right edges, going on beyond the top and the bottom of the picture, sky-blue glass and soft sunlight between them, the whole middle an empty bright open shaft, no floor visible"
+    },
+    {
+     "name": "ground",
+     "inset": 0.03,
+     "draw": "a huge sunny open plain of smooth pale ivory stone seen straight on at ground level, perfectly flat across the bottom quarter, low soft hills and tiny round trees very far away on the horizon, an enormous clear pale-blue sky with a few small clouds, everything in the middle completely empty"
+    },
+    {
+     "name": "volcano",
+     "inset": 0.03,
+     "draw": "a cheerful fantasy volcano landscape in full daylight seen straight on: smooth peach and coral hills at the left and right, one rounded volcano far away with thin bright orange streams of glowing lava, small white puffs of steam, clear light-blue sky, a flat pale peach stone ledge across the bottom quarter, wide empty middle"
+    }
+   ]
+  }
+ ]
 }

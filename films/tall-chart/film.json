@@ -1,19 +1,48 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "How Can True Numbers Make a Lying Chart?",
  "chapter": "12-leip1-04",
- "topic": "",
+ "topic": "Customisation of Plots",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-female",
  "speed": 1.05,
+ "budget": 2,
+ "ending": 6,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Labels: a title and two named axes say what the chart shows",
+  "Axes: a bar speaks with its length, so bars start at zero",
+  "Scale: the top of the axis can hide a change just as well as the bottom can invent one",
+  "Choosing the chart: bars to compare, a line for change over time, and a line may zoom in if it says so"
+ ],
+ "mustSay": [
+  "title",
+  "labels",
+  "x axis",
+  "y axis",
+  "limits",
+  "scale",
+  "bars",
+  "a line",
+  "a pie",
+  "Matplotlib"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.5,
+  "0": 0.7,
+  "6": 0.7,
+  "8": 0.8,
+  "13": 1.3,
+  "16": 0.7,
+  "22": 0.7
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for an elegant comedy about a boastful chart and a chocolate peacock, in an animated explainer, no vocals, 110 BPM, D major. Light swing: pizzicato strings, clarinet, bassoon, celesta, upright bass, brushed snare, soft tabla. 0-20s grand and sweet, a small mountain fanfare on brass that is a little too proud; 20-40s smooth salesman swing, very sure of itself; 40-75s curious tiptoe, one celesta question after another; 75-95s polite lift music, bossa nova, sinking lower and lower to one deep soft landing; 95-125s the fanfare again, tiny, on one bassoon, then tidy and clear; 125-142s calm and perfectly flat, one held note, something dripping; 142-172s warm, wide and silly, then a hungry little waltz; 172-193s clear and hopeful, climbing step by step with rising strings; 193-215s quick run, fresh air, then everything turns round and glides down in relief; 215-239s the proud fanfare one last time, now truly big and well earned, ending on one clean chord and a small celesta ting.",
+  "dips": [
+   {
+    "from": "13:start",
+    "to": "13:end",
+    "level": 0.4
+   }
+  ]
  }
 }
