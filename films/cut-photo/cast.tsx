@@ -655,7 +655,7 @@ export const W: React.FC<{x: number; y: number; s: number; c?: string; w?: numbe
 export const Card: React.FC<{t: number; a: number; b?: number; x: number; y: number; s?: number; c?: string; fg?: string; r?: number; children: string}> = ({t, a, b = 1e9, x, y, s = 54, c = CREAM, fg = NAVY, r = 0, children}) => {
   if (t < a || t > b) return null;
   const p = pr(t, a, a + 0.35, back) * (1 - pr(t, b - 0.2, b, eo)),
-    w = [...children].reduce((n, ch) => n + (/[MW]/.test(ch) ? 0.9 : /[A-Z0-9]/.test(ch) ? 0.7 : /[il.,:'!1]/.test(ch) ? 0.32 : ch === ' ' ? 0.3 : 0.58), 0) * s + s * 1.1;
+    w = [...children].reduce((n, ch) => n + (/[MW]/.test(ch) ? 0.9 : /[A-Z0-9]/.test(ch) ? 0.7 : /[il.,:'!1]/.test(ch) ? 0.32 : ch === ' ' ? 0.3 : 0.58), 0) * s * 1.04 + s * 1.5;
   return (
     <g transform={`translate(${x} ${y + sn(t, 3.1) * 3}) rotate(${r + sn(t, 4.4) * 0.6}) scale(${p})`}>
       <rect x={-w / 2 + 6} y={-s * 0.82 + 8} width={w} height={s * 1.64} rx={s * 0.4} fill="#3b1830" opacity={0.2} />
