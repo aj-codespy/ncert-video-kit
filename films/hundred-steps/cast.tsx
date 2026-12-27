@@ -164,7 +164,7 @@ export const ChalkLine: React.FC<{t: number; a: number; d?: number; path: string
 export const Card: React.FC<{t: number; a: number; b?: number; x: number; y: number; s?: number; c?: string; fg?: string; r?: number; children: string}> = ({t, a, b = 1e9, x, y, s = 64, c = '#fffaf0', fg = NAVY, r = 0, children}) => {
   if (t < a || t > b) return null;
   const p = popIn(t, a) * (1 - pr(t, b - 0.2, b, ei)),
-    w = [...children].reduce((n, ch) => n + (/[MW]/.test(ch) ? 0.92 : /[ ,.1il:]/.test(ch) ? 0.34 : /[A-Z0-9+=×−]/.test(ch) ? 0.7 : 0.6), 0) * s + s * 1.1,
+    w = [...children].reduce((n, ch) => n + (/[MWmw]/.test(ch) ? 0.92 : /[ ,.1il:]/.test(ch) ? 0.34 : /[A-Z0-9+=×−]/.test(ch) ? 0.7 : 0.6), 0) * s + s * 1.1,
     h = s * 1.55;
   return (
     <g transform={`translate(${x} ${y}) rotate(${r + sn(t, 3.7, x / 300) * 1.2}) scale(${p})`}>
@@ -474,3 +474,91 @@ export const Dust: React.FC<{t: number; a: number; x: number; y: number; r?: num
   );
 };
 export {Txt};
+
+/* ---------- a handwritten l (the last term), so it never reads as a capital I. x,y = baseline left; s = font size; p = how much is drawn ---------- */
+export const ScriptL: React.FC<{x: number; y: number; s: number; c?: string; o?: number; p?: number}> = ({x, y, s, c = CHALK, o = 1, p = 1}) =>
+  o <= 0 || p <= 0 ? null : (
+    <path
+      d="M4 -8C22 -24 38 -54 34 -68C31 -80 16 -76 14 -60L10 -12C9 2 22 2 32 -8"
+      transform={`translate(${x} ${y}) scale(${s / 100})`}
+      fill="none"
+      stroke={c}
+      strokeWidth={11}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeDasharray={200}
+      strokeDashoffset={200 * (1 - cl(p))}
+      opacity={o * 0.94}
+    />
+  );
+/** "l = ..." written in chalk: the handwritten l, then the rest */
+export const LIs: React.FC<{t: number; a: number; d?: number; x: number; y: number; s: number; c?: string; o?: number; children: string}> = ({t, a, d = 0.4, x, y, s, c = CHALK, o = 1, children}) =>
+  t < a ? null : (
+    <g>
+      <ScriptL x={x} y={y} s={s} c={c} o={o} p={pr(t, a, a + d * 0.3, lin)} />
+      <Chalk t={t} a={a + d * 0.3} d={d * 0.7} x={x + s * 0.62} y={y} s={s} c={c} o={o}>
+        {children}
+      </Chalk>
+    </g>
+  );
+
+/* ---------- a firework over the wedding: it climbs, bursts and fades. a = when it bursts ---------- */
+export const Firework: React.FC<{t: number; a: number; x: number; y: number; r: number; c: string; c2?: string}> = ({t, a, x, y, r, c, c2 = '#ffffff'}) => {
+  const up = pr(t, a - 0.45, a, eo),
+    p = (t - a) / 1.3;
+  if (t < a - 0.45 || p > 1) return null;
+  if (t < a)
+    return (
+      <g>
+        <path d={`M${x} ${y + 320 * (1 - up) + 60}L${x} ${y + 320 * (1 - up)}`} stroke={c} strokeWidth={6} strokeLinecap="round" opacity={0.8} />
+        <circle cx={x} cy={y + 320 * (1 - up)} r={7} fill="#fff" />
+      </g>
+    );
+  const e = eo(cl(p * 1.6)),
+    fade = 1 - cl((p - 0.35) / 0.65);
+  return (
+    <g opacity={fade}>
+      <circle cx={x} cy={y} r={r * 0.9 * e} fill={c} opacity={0.18 * (1 - p)} />
+      {[...Array(14)].map((_, i) => {
+        const g = (i / 14) * Math.PI * 2 + a,
+          rr = r * e,
+          dy = p * p * 60;
+        return (
+          <g key={i}>
+            <path d={`M${x + Math.cos(g) * rr * 0.55} ${y + Math.sin(g) * rr * 0.55 + dy}L${x + Math.cos(g) * rr} ${y + Math.sin(g) * rr + dy}`} stroke={i % 2 ? c : c2} strokeWidth={7} strokeLinecap="round" />
+            <circle cx={x + Math.cos(g) * rr * 1.08} cy={y + Math.sin(g) * rr * 1.08 + dy} r={6} fill={i % 2 ? c2 : c} />
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
+/* ---------- a dhol, with its ropes, and a brass trumpet: the band next door ---------- */
+export const Dhol: React.FC<{t: number; x: number; y: number; s: number; hit: number}> = ({t, x, y, s, hit}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round" stroke={INK} strokeWidth={4}>
+    <ellipse cx={4} cy={58} rx={70} ry={10} fill="#3a1a3a" opacity={0.2} stroke="none" />
+    <path d="M-60 -36H60V36H-60Z" fill="url(#hCoral)" />
+    <path d={`M-60 -36${[...Array(6)].map((_, i) => `L${-40 + i * 20} ${i % 2 ? -36 : 36}`).join('')}L60 36`} fill="none" stroke="#ffe28a" strokeWidth={4} />
+    <rect x={-60} y={-36} width={120} height={10} fill="#ffe28a" opacity={0.6} stroke="none" />
+    <ellipse cx={-60} cy={0} rx={14} ry={38} fill="#fff1cf" />
+    <ellipse cx={60} cy={0} rx={14} ry={38} fill="#fff1cf" />
+    {/* the sticks: one hits on every beat */}
+    <path d={`M${-70} ${-70 + hit * 40}L${-56} ${-6}`} stroke="#7a4a22" strokeWidth={8} strokeLinecap="round" transform={`rotate(${-hit * 18} -56 -6)`} />
+    <path d={`M${92} ${-60 + (1 - hit) * 30}L${66} ${-4}`} stroke="#7a4a22" strokeWidth={6} strokeLinecap="round" />
+    {hit > 0.7 && <path d="M-92 -12l-18 -6M-92 4l-20 2M-90 18l-16 10" stroke="#fff6b0" strokeWidth={5} strokeLinecap="round" />}
+  </g>
+);
+export const Trumpet: React.FC<{t: number; x: number; y: number; s: number; a?: number; blow: number}> = ({t, x, y, s, a = 0, blow}) => (
+  <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`} strokeLinejoin="round" stroke={INK} strokeWidth={4}>
+    <rect x={-90} y={-8} width={130} height={16} rx={8} fill="url(#hGold)" />
+    <path d="M-40 8C-40 34 20 34 20 8" fill="none" stroke={INK} strokeWidth={14} />
+    <path d="M-40 8C-40 34 20 34 20 8" fill="none" stroke="#f5b82e" strokeWidth={8} />
+    {[-24, -6, 12].map((vx) => (
+      <rect key={vx} x={vx - 5} y={-30} width={10} height={24} rx={4} fill="url(#hGold)" />
+    ))}
+    <path d={`M40 -8C70 -10 84 -${34 + blow * 6} 96 -${40 + blow * 6}V${40 + blow * 6}C84 ${34 + blow * 6} 70 10 40 8Z`} fill="url(#hGold)" />
+    <ellipse cx={96} cy={0} rx={10} ry={40 + blow * 6} fill="#c98612" />
+    <rect x={-104} y={-6} width={18} height={12} rx={4} fill="#c98612" />
+  </g>
+);
