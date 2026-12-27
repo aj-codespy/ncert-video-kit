@@ -271,8 +271,11 @@ export const ShoeBox: React.FC<{t: number; x: number; y: number; s?: number; lid
 export const Gavel: React.FC<{t: number; x: number; y: number; a: number; s?: number; mood?: 'calm' | 'shock' | 'sly'}> = ({t, x, y, a, s = 1, mood = 'calm'}) => (
   <g transform={`translate(${x} ${y}) scale(${s}) rotate(${a} 190 0)`} strokeLinejoin="round">
     <rect x={-10} y={-10} width={200} height={22} rx={10} fill="url(#gWood)" stroke={INK} strokeWidth={5} transform="rotate(0)" />
-    <rect x={-70} y={-55} width={120} height={110} rx={20} fill="url(#gWood)" stroke={INK} strokeWidth={6} transform="translate(-30 0) rotate(90 0 0) translate(0 0)" />
-    <rect x={-46} y={-58} width={30} height={116} rx={6} fill="#f2c25a" stroke={INK} strokeWidth={4} transform="translate(-30 0) rotate(90) translate(0 0)" />
+    <rect x={-75} y={-85} width={90} height={170} rx={22} fill="url(#gWood)" stroke={INK} strokeWidth={6} />
+    {[-70, 58].map((q) => (
+      <rect key={q} x={-79} y={q} width={98} height={14} rx={5} fill="#f2c25a" stroke={INK} strokeWidth={4} />
+    ))}
+    <rect x={-62} y={-70} width={14} height={120} rx={7} fill="#fff" opacity=".3" />
     <g transform="translate(-30 0)">
       {[-22, 22].map((d) =>
         mood === 'sly' ? (

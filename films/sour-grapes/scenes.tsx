@@ -60,7 +60,7 @@ const S0: React.FC<T> = ({t}) => {
   const jp = cl((t - 0.3) / 1.1);
   const lift = pr(t, notR, notR + 0.5) * 8 + pr(t, idea, idea + 0.6, back) * 8;
   const sweet = t > truth - 0.1 && t < had;
-  const [hx, hy] = mAt('fox_walk', DX, 1010, 330, 220, 40);
+  const [hx, hy] = mAt('fox_walk', DX, 955, 330, 220, 40);
   return (
     <g>
       <Paint />
@@ -70,15 +70,15 @@ const S0: React.FC<T> = ({t}) => {
           <Gavel t={t} x={1000} y={606} a={slam} s={0.8} mood={t > idea ? 'shock' : t > liar ? 'sly' : 'calm'} />
           <Poof t={t} a={liar + 0.06} x={960} y={650} r={120} c="#fff0cc" />
           <Dock />
-          {t < 1.4 ? <Fox t={t} id="fox_jump" x={mix(2150, DX + 30, jp)} y={900 - arc(jp, 260)} h={330} flip a={mix(-20, 20, jp)} /> : <Fox t={t} x={DX} y={1010 - pr(t, 1.4, 1.6, back) * 6} h={330} nose={-lift} />}
+          {t < 1.4 ? <Fox t={t} id="fox_jump" x={mix(2150, DX + 30, jp)} y={900 - arc(jp, 260)} h={330} flip a={mix(-20, 20, jp)} /> : <Fox t={t} x={DX} y={955 - pr(t, 1.4, 1.6, back) * 6} h={330} nose={-lift} />}
           <Dock front />
           <Halo t={t} x={hx} y={hy - 30} on={popIn(t, idea, 0.5) * (1 - 0.6 * blinkHalo(t))} s={0.65} />
           {t > truth - 0.1 && (
-            <Thought t={t} x={1060} y={470} w={330} h={240} s={popIn(t, truth - 0.1, 0.4)} tail={[220, 150]} seed={2}>
+            <Thought t={t} x={1000} y={470} w={330} h={240} s={popIn(t, truth - 0.1, 0.4)} tail={[200, 160]} seed={2}>
               <Grapes t={t} x={0} y={-10} s={0.9} tone={sweet ? 0 : 1} face={sweet ? 'happy' : 'sour'} />
             </Thought>
           )}
-          <Poof t={t} a={had + 0.1} x={1060} y={470} r={150} c="#ffffff" />
+          <Poof t={t} a={had + 0.1} x={1000} y={470} r={150} c="#ffffff" />
         </Place>
       </g>
       <Motes t={t} n={34} c="#fff0c8" o={0.6} r={3.6} />
@@ -271,7 +271,7 @@ const S3: React.FC<T> = ({t}) => {
     if (t < a || t > sand) return null;
     const q = popIn(t, a, 0.3) * (1 - pr(t, sand - 0.3, sand));
     return (
-      <g key={i} transform={`translate(${MX - 290 + i * 70 + sn(t, 2, i * 0.3) * 6} ${MY - 820 - i * 60}) scale(${q}) rotate(${(rnd(i) - 0.5) * 20})`}>
+      <g key={i} transform={`translate(${MX + [-270, 250, -310, 290][i] + sn(t, 2, i * 0.3) * 6} ${MY + [-700, -740, -540, -570][i]}) scale(${q}) rotate(${(rnd(i) - 0.5) * 20})`}>
         <path d="M-80 -46H80Q96 -46 96 -30V30Q96 46 80 46H10L-10 72L-16 46H-80Q-96 46 -96 30V-30Q-96 -46 -80 -46Z" fill="#fff" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
         <Txt x={0} y={14} s={40} c={PINK}>
           {['#@!', 'ugh', 'PINK', '!!!'][i % 4]}
@@ -487,7 +487,7 @@ const S5: React.FC<T> = ({t}) => {
         <Shadow x={960} y={1064} w={240} />
         <Meher t={t} id="meher_think" x={960} y={1060} h={440} mood={t > feet ? 'sly' : 'think'} lx={t > bel ? 0.9 : t > beh ? -0.9 : 0} ly={-0.4} seed={0.7} />
         {/* the left road: take them back */}
-        <g transform="translate(400 600)">
+        <g transform="translate(520 480)">
           <rect x={-8} y={-10} width={16} height={130} fill="url(#gWood)" stroke={INK} strokeWidth={4} />
           <path d="M-150 -120H130L170 -70L130 -20H-150Z" fill="#fff7dc" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
           <Txt x={-10} y={-56} s={40} c={ROYAL}>
@@ -495,12 +495,12 @@ const S5: React.FC<T> = ({t}) => {
           </Txt>
         </g>
         {/* a little shop at the end of the left road */}
-        <g transform="translate(250 640) scale(.8)" opacity={pr(t, beh - 0.2, beh + 0.3)}>
+        <g transform="translate(260 700) scale(.8)" opacity={pr(t, beh - 0.2, beh + 0.3)}>
           <path d="M-90 -260H90V-110H-90Z" fill="#ffe7f0" stroke={INK} strokeWidth={5} />
           <path d="M-110 -260L-90 -300H90L110 -260Z" fill={PINK} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
           <rect x={-30} y={-200} width={60} height={90} rx={6} fill="#ffcf6a" stroke={INK} strokeWidth={4} />
         </g>
-        {t > beh && <ShoeBox t={t} x={mix(860, 330, box)} y={mix(880, 660, box) - Math.abs(Math.sin(box * 14)) * 22} s={mix(0.9, 0.45, box)} a={Math.sin(box * 14) * 6} />}
+        {t > beh && <ShoeBox t={t} x={mix(860, 300, box)} y={mix(880, 690, box) - Math.abs(Math.sin(box * 14)) * 22} s={mix(0.9, 0.45, box)} a={Math.sin(box * 14) * 6} />}
         {/* the right road: believe something else */}
         <g transform="translate(1520 600)">
           <rect x={-8} y={-10} width={16} height={130} fill="url(#gWood)" stroke={INK} strokeWidth={4} />
@@ -510,12 +510,12 @@ const S5: React.FC<T> = ({t}) => {
           </Txt>
         </g>
         {t > pain - 0.1 && (
-          <Thought t={t} x={1250} y={330} w={320} h={220} s={popIn(t, pain - 0.1) * (1 - 0.3 * float)} seed={3}>
+          <Thought t={t} x={1230} y={320} w={360} h={250} s={popIn(t, pain - 0.1) * (1 - 0.3 * float)} seed={3}>
             <g transform="translate(0 -6) scale(.7)">
               <Sandal t={t} x={0} y={20} shine={1} />
               <path d="M-50 -60L-34 -84L-16 -64L0 -88L16 -64L34 -84L50 -60Z" fill="url(#gGold)" stroke={INK} strokeWidth={5} transform="translate(-10 -20)" />
             </g>
-            <Txt x={0} y={78} s={30} c={NAVY}>
+            <Txt x={0} y={86} s={40} c={NAVY}>
               pain is in
             </Txt>
           </Thought>
@@ -740,7 +740,7 @@ const S7: React.FC<T> = ({t}) => {
       </Place>
       <Shafts t={t} o={0.12} x={-200} />
       <Motes t={t} n={34} c="#fff0c0" o={0.55} r={3.4} />
-      <Pop t={t} a={lie} b={one - 0.1} x={1500} y={200} s={86} c="#ffffff" edge={PINK} r={3}>
+      <Pop t={t} a={lie} b={one - 0.1} x={1450} y={960} s={86} c="#ffffff" edge={PINK} r={3}>
         a little lie
       </Pop>
     </g>
@@ -772,7 +772,7 @@ const S8: React.FC<T> = ({t}) => {
   const U = 130; // pixels for one point of the rating
   const X0 = 960,
     RY = 700;
-  const mark = (val: number, a: number, hgt: number, label: string, c: string, fg: string, extra?: any) => {
+  const mark = (val: number, a: number, hgt: number, label: string, c: string, fg: string, dx = 0) => {
     if (t < a) return null;
     const x = X0 + val * U * pr(t, a, a + 0.7, eo),
       hm = hgt * pr(t, a, a + 0.5, back);
@@ -782,8 +782,7 @@ const S8: React.FC<T> = ({t}) => {
         <path d={`M${x} ${RY}V${RY - hm}`} stroke={c} strokeWidth={7} strokeLinecap="round" />
         <circle cx={x} cy={RY + 6} r={14} fill={c} stroke={INK} strokeWidth={4} />
         <g transform={`translate(${x} ${RY - hm + sn(t, 1.4, val) * 3})`}>
-          {extra}
-          <Card x={0} y={0} s={44} c={c} fg={fg}>
+          <Card x={dx} y={0} s={44} c={c} fg={fg}>
             {label}
           </Card>
         </g>
@@ -844,8 +843,8 @@ const S8: React.FC<T> = ({t}) => {
               Festinger and Carlsmith, 1959
             </Txt>
           </g>
-          {mark(-0.45, nolie - 0.2, 120, 'no lie', '#e4def6', NAVY)}
-          {mark(-0.05, rich, 225, '$20', '#bfe3b0', '#1f4a22')}
+          {mark(-0.45, nolie - 0.2, 120, 'no lie', '#e4def6', NAVY, -80)}
+          {mark(-0.05, rich, 225, '$20', '#bfe3b0', '#1f4a22', 20)}
           {mark(1.35, oneD, 225 + pr(t, nice - 0.4, nice + 0.5, back) * 105, '$1', '#ffc2dc', '#8a1a4a')}
           {t > nice && <Sparks t={t} n={8} x={X0 + 1.35 * U - 140} y={RY - 420} w={280} h={160} r={20} c="#ffd23a" />}
         </Layer>
@@ -927,7 +926,7 @@ const S9: React.FC<T> = ({t}) => {
                   <Stack x={0} y={-6} n={20} s={0.85} />
                 </g>
               )}
-              {t > but && noteIn > 0 && <Note x={sn(t, 2) * 20 * (1 - noteIn)} y={mix(-700, -30, noteIn)} s={0.6} a={sn(t, 1.1) * 20 * (1 - noteIn)} face={t > never ? 'sad' : null} />}
+              {t > but && noteIn > 0 && <Note x={sn(t, 2) * 20 * (1 - noteIn)} y={mix(-700, -40, noteIn)} s={0.9} a={sn(t, 1.1) * 20 * (1 - noteIn)} face={t > never ? 'sad' : null} />}
             </g>
           }
         />
@@ -1015,8 +1014,8 @@ const S10: React.FC<T> = ({t}) => {
         )}
         {/* the sandals point back at her: her choice, her money */}
         <Bow a={[tx + 90, ty - 30]} c={[MX + 420, MY - 260]} b={[MX + 90, MY - 520]} p={pr(t, she - 0.2, she + 0.5) * (1 - pr(t, job - 0.8, job - 0.4))} col={PINK} w={14} />
-        {t > paid - 0.1 && (
-          <g transform={`translate(${MX + 300} ${MY - 200}) rotate(${-10 + sn(t, 1.4) * 8}) scale(${popIn(t, paid - 0.1)})`}>
+        {t > paid - 0.1 && t < job - 0.4 && (
+          <g transform={`translate(${MX + 300} ${MY - 200}) rotate(${-10 + sn(t, 1.4) * 8}) scale(${popIn(t, paid - 0.1) * (1 - pr(t, job - 0.7, job - 0.4))})`}>
             <path d="M-80 -40H60L100 0L60 40H-80Z" fill={GOLD} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
             <circle cx={62} cy={0} r={9} fill="#fff" stroke={INK} strokeWidth={3} />
             <Txt x={-12} y={14} s={38} c={NAVY}>
@@ -1155,7 +1154,7 @@ const S12: React.FC<T> = ({t}) => {
         </clipPath>
         {t > hello - 0.2 && (
           <g clipPath="url(#pillar)">
-            <Fox t={t} x={t < hello + 1.4 ? mix(1560, 1350, peek) : mix(1350, 2200, pr(t, hello + 1.4, hello + 3.2, ei))} y={952} h={300} flip={t > hello + 1.4} nose={t > hello + 1.4 ? 14 : -6 + sn(t, 0.7) * 3} />
+            <Fox t={t} x={t < hello + 1.4 ? mix(1660, 1430, peek) : mix(1430, 2200, pr(t, hello + 1.4, hello + 3.2, ei))} y={952} h={300} flip={t > hello + 1.4} nose={t > hello + 1.4 ? 14 : -6 + sn(t, 0.7) * 3} />
           </g>
         )}
         <Shadow x={MX} y={MY + 4} w={400} />
@@ -1225,10 +1224,10 @@ const S13: React.FC<T> = ({t}) => {
     [dance, 1600, 740, 1.5],
   ]);
   const vLawn = fly(t, [
-    [dance - 0.25, 880, 800, 1.5],
-    [flat + 0.4, 860, 700, 1.25],
-    [sci, 900, 660, 1.2],
-    [LE(13) + 0.8, 900, 650, 1.24],
+    [dance - 0.25, 1080, 800, 1.5],
+    [flat + 0.4, 1000, 700, 1.25],
+    [sci, 960, 660, 1.2],
+    [LE(13) + 0.8, 960, 650, 1.24],
   ]);
   const [hx, hy] = mAt('meher_run', 900, 1040, 780, 1075, 350);
   const spin = Math.cos((t - dance) * 4.2);
@@ -1287,13 +1286,13 @@ const S13: React.FC<T> = ({t}) => {
             {[...Array(18)].map((_, i) => (
               <Glow key={i} x={[530, 645, 750, 860, 965, 1080, 1190, 1290, 1530, 1600, 1670, 1780, 690, 840, 1000, 1160, 1300, 1420][i]} y={[115, 120, 118, 110, 105, 98, 90, 85, 190, 200, 205, 195, 232, 240, 238, 225, 215, 200][i]} r={30 + 8 * sn(t, 1.2, i * 0.17)} c="#fff2b0" o={0.7} />
             ))}
-            <Shadow x={900} y={1004} w={360} />
-            <g transform={`translate(900 0) scale(${0.6 + 0.4 * Math.abs(spin)} 1) translate(-900 0)`}>
-              <Meher t={t} x={900} y={1000 - Math.abs(Math.sin((t - dance) * 4.2)) * 24} h={700} mood="happy" flip={spin < 0} a={sn(t, 0.75) * 7} />
+            <Shadow x={1100} y={1004} w={360} />
+            <g transform={`translate(1100 0) scale(${0.6 + 0.4 * Math.abs(spin)} 1) translate(-1100 0)`}>
+              <Meher t={t} x={1100} y={1000 - Math.abs(Math.sin((t - dance) * 4.2)) * 24} h={700} mood="happy" flip={spin < 0} a={sn(t, 0.75) * 7} />
             </g>
             {(() => {
-              const [ax, ay] = mAt('meher_proud', 900, 1000, 700, 250, 1405),
-                [bx, by] = mAt('meher_proud', 900, 1000, 700, 420, 1405);
+              const [ax, ay] = mAt('meher_proud', 1100, 1000, 700, 250, 1405),
+                [bx, by] = mAt('meher_proud', 1100, 1000, 700, 420, 1405);
               return (
                 <g>
                   <Jutti x={ax - 6} y={ay + 6 - Math.max(0, Math.sin((t - dance) * 6)) * 14} s={0.45} flip />
@@ -1301,11 +1300,11 @@ const S13: React.FC<T> = ({t}) => {
                 </g>
               );
             })()}
-            <Confetti t={t} a={dance} x={900} y={500} n={60} v={1000} />
+            <Confetti t={t} a={dance} x={1100} y={500} n={60} v={1000} />
           </Place>
           <Petals t={t} n={20} seed={5} />
           {t > sci - 0.1 && (
-            <g transform={`translate(1380 ${mix(1180, 960, popIn(t, sci - 0.1, 0.5))})`}>
+            <g transform={`translate(560 ${mix(1180, 960, popIn(t, sci - 0.1, 0.5))})`}>
               <rect x={-420} y={-62} width={840} height={124} rx={18} fill="#fffaf0" stroke={NAVY} strokeWidth={5} />
               <Txt x={0} y={-8} s={36} c={NAVY}>
                 why the $1 effect happens
