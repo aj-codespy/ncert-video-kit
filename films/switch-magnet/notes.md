@@ -1,0 +1,7 @@
+# Building switch-magnet
+
+Build the film `films/switch-magnet` in this repository. Follow `docs/BUILD.md` exactly, from start to finish, without stopping to ask: write `cast.tsx`, `scenes.tsx` and `sounds.json`, check and look at the frames in two full review rounds, then commit only `films/switch-magnet/` on a new branch named `film/switch-magnet` and push that branch. Do not open a pull request. Read `docs/SCENES.md` in full, above all "The bar", "Bright films", "Use every picture to the full" and "4K".
+
+Special to this film: the magnet is a hand that cannot open. The electromagnet must be drawn correctly: battery, switch, one continuous insulated wire wound round an iron nail, current only when the circuit is closed; clips jump up when it is on and fall when it is off, with weight and bounce. The boy's little crane is the hero prop and must be the same crane from line 2 to the last line. The compass needle swings only while the current flows. The scrapyard car is an old empty shell with nobody near it.
+
+Done means: every line has a scene with at least two shots, in painted places, with constant purposeful motion; the whole film averages 150 or more in the brightness that `look` prints; `npm run film -- check switch-magnet` and the type check pass and no picture is reported as hardly used; you have looked at a frame for at least every 1.5 seconds of the film, twice; the branch is pushed. No keys, no paid steps, no personal names, addresses or tool credits in code, commits or branch.

@@ -1,0 +1,7 @@
+# Building no-friction
+
+Build the film `films/no-friction` in this repository. Follow `docs/BUILD.md` exactly, from start to finish, without stopping to ask: write `cast.tsx`, `scenes.tsx` and `sounds.json`, check and look at the frames in two full review rounds, then commit only `films/no-friction/` on a new branch named `film/no-friction` and push that branch. Do not open a pull request. Read `docs/SCENES.md` in full, above all "The bar", "Bright films", "Use every picture to the full" and "4K".
+
+Special to this film: physical comedy with exact physics. Without friction nothing grips, but gravity still pulls down, things keep the speed they had, and pushing off a wall still works. Motion without friction is perfectly smooth and never slows down; falls are soft and funny, nobody is hurt. Friction is a character drawn in code: small, sturdy, underappreciated, with grippy hands, who leaves with a suitcase at the start and comes back at eight o'clock. The bus is already rolling on a straight level road when it cannot stop. A clock ties the morning together.
+
+Done means: every line has a scene with at least two shots, in painted places, with constant purposeful motion; the whole film averages 150 or more in the brightness that `look` prints; `npm run film -- check no-friction` and the type check pass and no picture is reported as hardly used; you have looked at a frame for at least every 1.5 seconds of the film, twice; the branch is pushed. No keys, no paid steps, no personal names, addresses or tool credits in code, commits or branch.

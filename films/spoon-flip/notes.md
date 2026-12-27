@@ -1,0 +1,7 @@
+# Building spoon-flip
+
+Build the film `films/spoon-flip` in this repository. Follow `docs/BUILD.md` exactly, from start to finish, without stopping to ask: write `cast.tsx`, `scenes.tsx` and `sounds.json`, check and look at the frames in two full review rounds, then commit only `films/spoon-flip/` on a new branch named `film/spoon-flip` and push that branch. Do not open a pull request. Read `docs/SCENES.md` in full, above all "The bar", "Bright films", "Use every picture to the full" and "4K".
+
+Special to this film: the spoon must be a beautiful shiny object drawn in code (metal gradients, moving highlights) and the reflections in it must be right: upside down AND small in the hollow at normal distance, upright and small on the back, upright and huge very close to the hollow. Light rays obey the law of reflection: work the angles out in code, do not guess. In the hollow the rays cross in front of the mirror; on the back they spread out. The piece of spinach is a running joke. Put UPRIGHT = ERECT on screen once.
+
+Done means: every line has a scene with at least two shots, in painted places, with constant purposeful motion; the whole film averages 150 or more in the brightness that `look` prints; `npm run film -- check spoon-flip` and the type check pass and no picture is reported as hardly used; you have looked at a frame for at least every 1.5 seconds of the film, twice; the branch is pushed. No keys, no paid steps, no personal names, addresses or tool credits in code, commits or branch.

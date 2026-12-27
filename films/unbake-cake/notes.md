@@ -1,0 +1,7 @@
+# Building unbake-cake
+
+Build the film `films/unbake-cake` in this repository. Follow `docs/BUILD.md` exactly, from start to finish, without stopping to ask: write `cast.tsx`, `scenes.tsx` and `sounds.json`, check and look at the frames in two full review rounds, then commit only `films/unbake-cake/` on a new branch named `film/unbake-cake` and push that branch. Do not open a pull request. Read `docs/SCENES.md` in full, above all "The bar", "Bright films", "Use every picture to the full" and "4K".
+
+Special to this film: the cake is the star, drawn in code so that it looks delicious (golden crumb, soft shine) with a hopeful face, together with the forgotten bowl of sugar. Physical changes run backwards on screen; the chemical change tries to run backwards and cannot. Bubbles of carbon dioxide are characters who are born when baking soda meets lemon juice. No eggs anywhere. The oven and flame are used with an adult's hand or at a distance. The final joke (friends making the cake disappear) needs perfect timing: slices vanish one by one.
+
+Done means: every line has a scene with at least two shots, in painted places, with constant purposeful motion; the whole film averages 150 or more in the brightness that `look` prints; `npm run film -- check unbake-cake` and the type check pass and no picture is reported as hardly used; you have looked at a frame for at least every 1.5 seconds of the film, twice; the branch is pushed. No keys, no paid steps, no personal names, addresses or tool credits in code, commits or branch.

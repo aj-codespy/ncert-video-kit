@@ -1,0 +1,7 @@
+# Building one-cupcake
+
+Build the film `films/one-cupcake` in this repository. Follow `docs/BUILD.md` exactly, from start to finish, without stopping to ask: write `cast.tsx`, `scenes.tsx` and `sounds.json`, check and look at the frames in two full review rounds, then commit only `films/one-cupcake/` on a new branch named `film/one-cupcake` and push that branch. Do not open a pull request. Read `docs/SCENES.md` in full, above all "The bar", "Bright films", "Use every picture to the full" and "4K".
+
+Special to this film: the running gag is film credits that keep scrolling, stop dead, and then roll again. One gorgeous cupcake, drawn in code, is the star. Each factor of production gets one clear icon-character that returns every time: land (including rain and sunshine), labour, capital, entrepreneurship; technology is the quiet helper and is NOT counted as a fifth factor; flour is a raw material and must not be labelled as a factor. The scene where everything is in one room and nothing happens needs brave comic stillness, with tiny details moving.
+
+Done means: every line has a scene with at least two shots, in painted places, with constant purposeful motion; the whole film averages 150 or more in the brightness that `look` prints; `npm run film -- check one-cupcake` and the type check pass and no picture is reported as hardly used; you have looked at a frame for at least every 1.5 seconds of the film, twice; the branch is pushed. No keys, no paid steps, no personal names, addresses or tool credits in code, commits or branch.

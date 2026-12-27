@@ -1,0 +1,7 @@
+# Building vaccine-drill
+
+Build the film `films/vaccine-drill` in this repository. Follow `docs/BUILD.md` exactly, from start to finish, without stopping to ask: write `cast.tsx`, `scenes.tsx` and `sounds.json`, check and look at the frames in two full review rounds, then commit only `films/vaccine-drill/` on a new branch named `film/vaccine-drill` and push that branch. Do not open a pull request. Read `docs/SCENES.md` in full, above all "The bar", "Bright films", "Use every picture to the full" and "4K".
+
+Special to this film: the body is a school and the guards are the immune system. One lovable crew of three or four guards, drawn in code (round, coral and cream, big eyes, caps, clear moods), the same guards in every scene; one germ with an unforgettable silly hat. The weak germ, the still germ and the hat on its own must each be recognisable at a glance. The first drill is chaos, the second is smooth, and both must be funny with the sound off. Calm and friendly: no needle in close-up, no blood.
+
+Done means: every line has a scene with at least two shots, in painted places, with constant purposeful motion; the whole film averages 150 or more in the brightness that `look` prints; `npm run film -- check vaccine-drill` and the type check pass and no picture is reported as hardly used; you have looked at a frame for at least every 1.5 seconds of the film, twice; the branch is pushed. No keys, no paid steps, no personal names, addresses or tool credits in code, commits or branch.

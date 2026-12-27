@@ -1,0 +1,7 @@
+# Building missing-frog
+
+Build the film `films/missing-frog` in this repository. Follow `docs/BUILD.md` exactly, from start to finish, without stopping to ask: write `cast.tsx`, `scenes.tsx` and `sounds.json`, check and look at the frames in two full review rounds, then commit only `films/missing-frog/` on a new branch named `film/missing-frog` and push that branch. Do not open a pull request. Read `docs/SCENES.md` in full, above all "The bar", "Bright films", "Use every picture to the full" and "4K".
+
+Special to this film: one glorious loud frog, drawn in code with huge charm, whose absence is felt: after line 0 the pond must feel wrong without it, and its return is the happy ending. The food chain runs grass, grasshopper, frog, snake, eagle; arrows point from the eaten to the eater. Numbers go up on one side and down on the other at the same time. The food web is a real net that shakes when one thread is pulled. No animal is shown being bitten or swallowed: use quick comic cuts, an empty plate, a satisfied face. All creatures are likeable.
+
+Done means: every line has a scene with at least two shots, in painted places, with constant purposeful motion; the whole film averages 150 or more in the brightness that `look` prints; `npm run film -- check missing-frog` and the type check pass and no picture is reported as hardly used; you have looked at a frame for at least every 1.5 seconds of the film, twice; the branch is pushed. No keys, no paid steps, no personal names, addresses or tool credits in code, commits or branch.

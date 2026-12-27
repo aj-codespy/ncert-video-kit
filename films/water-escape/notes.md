@@ -1,0 +1,7 @@
+# Building water-escape
+
+Build the film `films/water-escape` in this repository. Follow `docs/BUILD.md` exactly, from start to finish, without stopping to ask: write `cast.tsx`, `scenes.tsx` and `sounds.json`, check and look at the frames in two full review rounds, then commit only `films/water-escape/` on a new branch named `film/water-escape` and push that branch. Do not open a pull request. Read `docs/SCENES.md` in full, above all "The bar", "Bright films", "Use every picture to the full" and "4K".
+
+Special to this film: it is a tiny mystery: who took the puddle? The hero is a paper boat plus a crew of water drops drawn in code (glossy, bright, distinct faces). Invisible water vapour is drawn as faint dotted outlines of the same drops, never as white steam. Escaping drops each carry a small glowing suitcase of heat, and what stays behind visibly turns cooler. Drops form on the OUTSIDE of the cold glass, and water creeps through the clay wall from inside to outside.
+
+Done means: every line has a scene with at least two shots, in painted places, with constant purposeful motion; the whole film averages 150 or more in the brightness that `look` prints; `npm run film -- check water-escape` and the type check pass and no picture is reported as hardly used; you have looked at a frame for at least every 1.5 seconds of the film, twice; the branch is pushed. No keys, no paid steps, no personal names, addresses or tool credits in code, commits or branch.

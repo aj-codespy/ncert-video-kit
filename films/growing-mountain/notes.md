@@ -1,0 +1,7 @@
+# Building growing-mountain
+
+Build the film `films/growing-mountain` in this repository. Follow `docs/BUILD.md` exactly, from start to finish, without stopping to ask: write `cast.tsx`, `scenes.tsx` and `sounds.json`, check and look at the frames in two full review rounds, then commit only `films/growing-mountain/` on a new branch named `film/growing-mountain` and push that branch. Do not open a pull request. Read `docs/SCENES.md` in full, above all "The bar", "Bright films", "Use every picture to the full" and "4K".
+
+Special to this film: a tiny, dignified, easily alarmed seashell with a face, drawn in code, is in almost every scene. The mountain is the slowest lift in the world, with floors (mountains, plateau, plains) and an engine (the slab pushing north). Show two slabs meeting and rock folding like a carpet, with layers that really bend. Near the end, erosion and the push work at the same time. No political map and no border.
+
+Done means: every line has a scene with at least two shots, in painted places, with constant purposeful motion; the whole film averages 150 or more in the brightness that `look` prints; `npm run film -- check growing-mountain` and the type check pass and no picture is reported as hardly used; you have looked at a frame for at least every 1.5 seconds of the film, twice; the branch is pushed. No keys, no paid steps, no personal names, addresses or tool credits in code, commits or branch.
