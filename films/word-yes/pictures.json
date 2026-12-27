@@ -1,0 +1,128 @@
+{
+ "palette": "soft cream and crisp white, clear sky blue, pale lilac, marigold yellow as the hero colour, with small accents of raspberry pink and royal blue",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "about": "Four invented people. They must not look like any real actor, actress, journalist or public figure. ROHAN (four drawings): an Indian schoolboy of seventeen, slim, thick wavy black hair combed to one side, sky-blue linen shirt with the sleeves rolled to the elbow, navy trousers, white trainers, no glasses, no bag. THE WAITER (one drawing): an Indian man of about thirty, neat short black hair, small tidy moustache, crisp white short jacket, white shirt, lilac bow tie, dark grey trousers, polished black shoes. THE ACTRESS (five drawings): an elegant Indian woman of about sixty, tall and slender, short silver-white curly hair that leaves her ears free, long marigold-yellow silk coat with a small standing collar and plain edges, slim ivory trousers, flat ivory shoes, small round pearl earrings, no necklace, no glasses. THE YOUNG WOMAN (two drawings): the same actress at eighteen, the same height and slender build, long black curly hair in one thick plait over her shoulder, a simple marigold-yellow cotton stage dress to below the knee with a plain ivory sash, flat ivory shoes, small round pearl earrings. Everyone is polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing of the same person. Sitting figures are drawn at the same scale as standing ones, thighs level, feet flat on the same floor line. Nobody wears anything green. Hands are always empty: no notebook, pencil, cup, tray, chair, sofa or animal drawn. Clear gaps between arms and body. Arms stay inside each figure's own space. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "rohanwalk",
+     "draw": "ROHAN walking briskly, seen three-quarters facing right, long step, chin up, both forearms held in front of his chest with fingers curled as if hugging a notebook"
+    },
+    {
+     "name": "rohanask",
+     "draw": "ROHAN in a sitting pose as if on an invisible chair, no chair drawn, seen three-quarters facing right, back straight, one hand raised at chest height with a finger up as if asking a question, the other hand resting on his knee with the palm up"
+    },
+    {
+     "name": "rohanread",
+     "draw": "ROHAN in a sitting pose as if on an invisible chair, no chair drawn, seen three-quarters facing right, head bent low over his lap, one palm flat and turned up as if holding a notebook, the other hand above it with fingers curled as if writing with a pencil"
+    },
+    {
+     "name": "rohanlisten",
+     "draw": "ROHAN in a sitting pose as if on an invisible chair, no chair drawn, seen three-quarters facing right, leaning far forward, elbows on his knees, hands loosely open, head lifted, completely absorbed"
+    },
+    {
+     "name": "waiter",
+     "draw": "THE WAITER standing very straight, facing the viewer, one forearm held up at shoulder height with a flat open palm turned up as if carrying a tray, the other arm folded neatly behind his back, a small polite bow of the head"
+    },
+    {
+     "name": "queen",
+     "draw": "THE ACTRESS in a sitting pose as if on an invisible sofa, no sofa drawn, seen three-quarters facing left, very upright and royal, knees together, one hand raised at chest height with fingers curled as if holding a teacup, the other hand flat below it"
+    },
+    {
+     "name": "tell",
+     "draw": "THE ACTRESS in a sitting pose as if on an invisible sofa, no sofa drawn, seen three-quarters facing left, leaning forward eagerly, both hands up and wide apart in the middle of telling a wonderful story"
+    },
+    {
+     "name": "ghost",
+     "draw": "THE ACTRESS standing on tiptoe, facing the viewer, both arms stretched out forward and up at shoulder height with limp hanging hands, playing a ghost"
+    },
+    {
+     "name": "pirate",
+     "draw": "THE ACTRESS standing with legs wide apart, seen three-quarters facing left, one fist on her hip, the other fist raised high above her head, chest out, playing a pirate"
+    },
+    {
+     "name": "iron",
+     "draw": "THE ACTRESS in a sudden half-turn as if about to run to the left, one hand pressed to her cheek, the other hand flung out behind her with spread fingers, one foot off the ground, remembering something dreadful"
+    },
+    {
+     "name": "youngfreeze",
+     "draw": "THE YOUNG WOMAN standing completely stiff, facing the viewer, arms straight and a little away from her sides, fingers spread, knees together, toes turned in, frozen with stage fright"
+    },
+    {
+     "name": "younganswer",
+     "draw": "THE YOUNG WOMAN standing, seen three-quarters facing right, bending forward from the waist, one fist on her hip, the other hand held out low with an open palm, answering back to somebody small on the floor in front of her"
+    }
+   ]
+  },
+  {
+   "name": "real",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All light and airy: cream, white, pale sky-blue, soft lilac and blush, with healthy plants. Keep strong yellow, strong pink and royal blue out of the painting, because the moving things in front use those colours. No writing on any sign, book, paper, poster or building.",
+   "items": [
+    {
+     "name": "salon",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an elegant sunny sitting room in an old lakeside hotel seen straight on: tall white French windows at the left with a blue lake outside, a wide EMPTY cream wall with fine white panels in the middle, a white marble fireplace with a plain round mirror and flowers at the far right, clear pale oak floor across the bottom third with no furniture on it"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "the wide stone terrace of the same white lakeside hotel seen from the garden side: white balustrade and the big sparkling lake behind it, soft hills, white parasols far away at the left, an open white double door at the right, flowering pots, smooth EMPTY pale stone floor across the bottom third"
+    },
+    {
+     "name": "lakestage",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a small old open-air theatre beside a lake in full afternoon sunshine seen straight on from the audience: a wide smooth pale wooden stage floor across the bottom third, completely EMPTY, a simple slim white wooden arch around it, no curtain, behind the arch blue lake water with reeds, white clouds and far hills, a low wooden ramp from the water up to the right side of the stage"
+    },
+    {
+     "name": "lakeseats",
+     "inset": 0.03,
+     "draw": "the view from the stage of the same open-air theatre towards its audience: curved rows of plain white EMPTY benches climbing a gentle sunny grass slope, tall trees with blossom behind, strings of small white lamps between slim white poles, blue sky, the pale wooden edge of the stage across the bottom fifth"
+    }
+   ]
+  },
+  {
+   "name": "ideas",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All light and airy: cream, white, pale sky-blue, soft lilac and blush, with healthy plants. Keep strong yellow, strong pink and royal blue out of the painting, because the moving things in front use those colours. No writing on any sign, book, paper, poster or building.",
+   "items": [
+    {
+     "name": "doorhall",
+     "inset": 0.03,
+     "draw": "a long, bright, dreamlike gallery seen straight on: one very wide, smooth, completely EMPTY cream wall across the whole middle with no doors and no pictures, slim white columns only at the far left and far right, a glass roof with blue sky, smooth pale marble floor across the bottom quarter"
+    },
+    {
+     "name": "beyond",
+     "inset": 0.03,
+     "draw": "a huge joyful dream landscape in morning light seen from slightly above, like a whole life laid out: a winding pale road that starts at a small lake at the left, passes a tiny white village, a bridge, a tiny white town and a tiny open-air theatre, and climbs to bright far mountains at the right, enormous blue sky with white clouds, a flat EMPTY meadow across the bottom quarter"
+    },
+    {
+     "name": "listland",
+     "inset": 0.03,
+     "draw": "a surreal bright landscape made entirely of giant clean white paper: tall cliffs of stacked blank pages at both sides, a wide valley of blank white paper with very faint pale-blue ruled lines running into the distance, folded-paper hills, two paper boats, pale blue sky, a flat EMPTY paper plain across the bottom quarter"
+    },
+    {
+     "name": "magroom",
+     "inset": 0.03,
+     "draw": "a bright modern school magazine room seen straight on: a long smooth white desk across the whole bottom quarter with its top completely EMPTY, behind it a large EMPTY pale pin board in a thin white frame in the middle, a tall window with treetops at the left, white shelves with plain blank magazines and a potted plant at the right"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "title": "How Do You Ask a Question Nobody Can Answer with 'Yes'?",
+ "chapter": "12-lefl1-07",
+ "topic": "Interviewing: Closed, Open and Follow-up Questions",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "concepts": [
+  "closed questions",
+  "open questions",
+  "listening",
+  "follow-up questions"
+ ],
+ "mustSay": [
+  "closed question",
+  "open question",
+  "follow-up question",
+  "listen",
+  "linker"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "8": 1.1,
+  "11": 0.9,
+  "12": 0.5,
+  "13": 1.2,
+  "15": 1.2,
+  "19": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a very polite interview that goes slowly wrong and then wonderfully right, 106 BPM, F major. Dry pizzicato strings, bassoon, soft clarinet, vibraphone, brushed drums, and one short comic low reed note now and then for a goose. 0-25s tiptoe, hotel-lobby manners; 25-85s the same small two-note answer again and again, each time a little more bored; 85-125s curious and opening up, warm strings; 125-160s a stumble, then nearly silent, one held note; 160-215s a full, sunny, joyful theatre waltz; 215-242s the two-note answer returns, now happy, ending on one clean final chord.",
+  "dips": [
+   {
+    "from": "15:start",
+    "to": "16:goose",
+    "level": 0.35
+   }
+  ]
+ },
+ "ending": 7.5
+}
