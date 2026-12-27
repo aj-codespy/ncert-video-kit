@@ -1,0 +1,55 @@
+{
+ "title": "What Else Is Sold at the Weekly Market?",
+ "chapter": "12-lesy1-04",
+ "topic": "Sociological Perspectives on Markets and the Economy",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.07,
+ "look": "bright",
+ "budget": 2,
+ "ending": 6,
+ "concepts": [
+  "A market is a social institution: people come to meet, not only to buy",
+  "The economy is embedded in society: buying hangs on trust between people who meet again",
+  "Networks carry trust over long distances, as the hundi did",
+  "A circle of trust has an outside: not everybody gets the same welcome or the same price"
+ ],
+ "mustSay": [
+  "social institution",
+  "trust",
+  "embedded",
+  "hundi",
+  "network",
+  "caste",
+  "class",
+  "gender"
+ ],
+ "pauses": {
+  "default": 0.45,
+  "0": 0.8,
+  "4": 0.7,
+  "6": 0.9,
+  "9": 0.7,
+  "13": 0.8,
+  "14": 0.6,
+  "15": 1.0,
+  "16": 0.9,
+  "19": 1.1,
+  "20": 0.8
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, elegant market-day comedy, no vocals, 108 BPM, G major. Light chamber jazz: pizzicato strings, clarinet, vibraphone, upright bass, brushed snare, soft hand percussion, no national or folk colour. 0-10s a puzzled little tune; 10-30s brisk and precise, a ticking wristwatch in the woodblock; 30-62s the ticking keeps losing the beat, unhurried and gossipy clarinet; 62-85s stubborn, small stops after every refusal; 85-120s warm and wide, strings that join one after another like threads; 120-150s a running errand, quick and cheerful; 150-160s a happy arrival that stops too early; 160-195s quiet and serious, a single held note and low strings, no melodrama; 195-212s almost nothing, celesta alone; 212-240s the first tune returns, relaxed, without the ticking, and one clean final chord.",
+  "dips": [
+   {
+    "from": "15:start",
+    "to": "16:end",
+    "level": 0.3
+   },
+   {
+    "from": "19:Why",
+    "to": "20:chewing",
+    "level": 0.3
+   }
+  ]
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "palette": "mango yellow and sunlight as the hero colour, turquoise and clear sky blue, powder pink, lilac, crisp white, cream, navy for small accents; no crimson red anywhere",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "TOP ROW: five drawings of THE MAN, then two drawings of THE GIRL. BOTTOM ROW: one drawing of THE GIRL, three of THE SELLER, then THE TAILOR, THE FIRST GRANDMOTHER, THE SECOND GRANDMOTHER. THE MAN: a tall slim handsome Indian man of about thirty, short neat black hair with a side parting, clean-shaven, a perfectly pressed light sky-blue linen suit, a crisp white shirt with an open collar, white leather sneakers, a large round silver wristwatch on his left wrist. THE GIRL: an Indian girl of seventeen, straight glossy black hair to her shoulders held back on one side, a crisp white shirt with the sleeves rolled up, wide navy trousers, a long sleeveless coral waistcoat, tan leather sandals. THE SELLER: a graceful strong Indian woman of about forty-five, black hair in a low smooth bun, a turquoise-blue cotton saree with a thin white border, a white blouse with elbow-length sleeves, small pearl earrings, flat silver sandals. THE TAILOR: a slim dignified Indian man of about seventy, neat white hair, a short trimmed white moustache, a long cream shirt, a lilac buttoned waistcoat, cream trousers, brown leather shoes, a white measuring tape round his neck. THE FIRST GRANDMOTHER: a small lively Indian woman of about seventy-five, silver hair in a high bun, round thin silver glasses, a plum-purple silk saree with a thin silver border, a cream blouse, silver sandals. THE SECOND GRANDMOTHER: a small sturdy cheerful Indian woman of about seventy-five, short wavy silver hair, a powder-blue silk saree with a broad white border, a white blouse, a pearl necklace, white sandals. All people have the same warm brown skin tone and equally fine, clean, modern, well-fitting clothes. No religious marks, forehead marks, caps, turbans, veils or head coverings on anybody. Everyone is polished, well-groomed and good-looking; big round head, neat hair. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no fruit, money, books, pens, photographs, bags, chairs or tables drawn. Clear gaps between arms and body, clear gaps between the figures. No green and no crimson red anywhere. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "stride",
+     "draw": "the man, seen from the side walking briskly to the right with a long exact step, his left wrist lifted in front of his chest, looking down at his watch"
+    },
+    {
+     "name": "baffled",
+     "draw": "the man, standing, facing the viewer, shoulders up, both hands spread open at waist height with the palms up, puzzled"
+    },
+    {
+     "name": "offer",
+     "draw": "the man, standing, turned three-quarters to the right, leaning forward politely, one arm stretched out at chest height with the hand flat, palm up and completely empty, the other arm behind his back"
+    },
+    {
+     "name": "pull",
+     "draw": "the man, seen from the side facing left, leaning far back with his heels dug in, both arms stretched out in front of him with closed fists one behind the other, as if pulling hard on a rope, no rope drawn"
+    },
+    {
+     "name": "run",
+     "draw": "the man, seen from the side sprinting to the right, one leg far forward, one arm stretched out in front with closed fingers as if delivering a letter, his jacket flying"
+    },
+    {
+     "name": "write",
+     "draw": "the girl, standing, turned three-quarters to the right, one forearm held flat in front of her with the palm up as if carrying an open notebook, the other hand just above it with fingers pinched as if writing, head bent a little, attentive"
+    },
+    {
+     "name": "still",
+     "draw": "the girl, standing very straight, facing the viewer, both forearms crossed flat over her chest as if holding a closed notebook against herself, chin level, calm and serious"
+    },
+    {
+     "name": "show",
+     "draw": "the girl, standing, turned three-quarters to the left, both arms stretched forward at chest height, hands apart, palms up, as if holding out a large open notebook for somebody to read, sure of herself"
+    },
+    {
+     "name": "chat",
+     "draw": "the seller, turned three-quarters to the left, leaning forward from the waist, one forearm resting level in front of her as if on a table, the other hand under her chin, listening with great interest"
+    },
+    {
+     "name": "refuse",
+     "draw": "the seller, facing the viewer, one hand raised beside her shoulder with the palm facing out in a kind but firm no, the other hand held low in front of her with the palm facing down, as if protecting something small on a table"
+    },
+    {
+     "name": "chalk",
+     "draw": "the seller, seen from the side facing right, one arm stretched up and forward with pinched fingers as if writing on a board, the other hand on her hip, determined"
+    },
+    {
+     "name": "tailor",
+     "draw": "the tailor, standing, turned three-quarters to the right, one hand on his slightly bent knee, the other hand raised with an open palm, in the middle of a long story"
+    },
+    {
+     "name": "photo",
+     "draw": "the first grandmother, turned three-quarters to the right, one arm stretched high with pinched fingers as if holding a small card up to the sun, the other hand at her glasses, head tilted back, examining"
+    },
+    {
+     "name": "vouch",
+     "draw": "the second grandmother, turned three-quarters to the right, her near arm bent and held away from her side as if hooked through the elbow of somebody next to her, the other hand raised high with one finger up, proud and cheerful"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lane",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a wide elegant open-air weekly market lane in a small lakeside town on a brilliant sunny morning, seen straight down its length: white and pale-yellow canvas canopies on slim wooden poles at the far left and far right with flowers, baskets of fruit and folded cloth under them, white houses with blue shutters and a calm blue lake far behind, bunting high above, a wide EMPTY pale stone path in the middle and across the whole bottom third"
+    },
+    {
+     "name": "stall",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "one beautiful fruit stall seen straight on from very near on a sunny morning: a large pale-yellow canopy across the top, a long table covered by a plain cream cloth that hangs down to the ground fills the bottom third, its top completely EMPTY and clear, a wide EMPTY view of soft trees and blue lake in the middle, wooden shelves with flowers only at the far left and far right edge"
+    },
+    {
+     "name": "station",
+     "inset": 0.03,
+     "draw": "a small elegant railway station in the countryside on a bright morning seen side-on: a white platform building with a pale-blue wooden roof and flower boxes at the far left, a round clock face without numbers or hands, a clean pale platform across the bottom quarter, behind it an EMPTY straight railway track running across the whole width, a wide open view of blue hills and sky, no train"
+    },
+    {
+     "name": "banyan",
+     "inset": 0.03,
+     "draw": "a quiet corner of a lakeside market under one magnificent old banyan tree seen straight on in bright midday light: the thick trunk at the far left, wide branches with sunlit leaves across the top, a long low curved white stone bench around the back, white canopies small in the distance on the right, a wide EMPTY pale stone floor in the middle and across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "machine",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "a perfectly tidy bright hall seen straight on, imagined as the inside of a very simple elegant machine: smooth white walls with a few large pale-blue and pale-yellow round cogs far behind, two plain open doorways at the far left and far right, a high glass roof with sunlight, a wide completely EMPTY polished white floor across the bottom third and an EMPTY middle"
+    },
+    {
+     "name": "loom",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "a giant weaver's loom imagined as a sunny landscape: tall smooth pale wooden posts like slender trees at the far left and far right, a long wooden beam across the very top, a huge soft cloth woven in cream, powder pink, sky blue and mango yellow flowing over gentle hills into the distance, bright blue sky, a wide EMPTY middle full of light, a flat cream cloth floor across the bottom quarter"
+    },
+    {
+     "name": "courtyard",
+     "inset": 0.03,
+     "draw": "the bright inner courtyard of a fine old trading house in India seen straight on: two storeys of carved cream arches and pale-turquoise wooden balconies around it, a wide low EMPTY white cushioned platform in the centre, tall brass pots with flowers at the far left and far right, sunlight falling in from above, a smooth pale marble floor across the bottom quarter, no statues, no symbols"
+    },
+    {
+     "name": "ring",
+     "inset": 0.03,
+     "draw": "a wide round plaza of pale stone seen from high above at an angle on a sunny day: one large perfect circle of light-yellow paving in the centre, completely EMPTY, surrounded by a broad band of powder-pink paving, then soft lawns and round trees at the outer edges, long gentle paths leading towards it from all sides, blue lake water at the top"
+    }
+   ]
+  }
+ ]
+}
