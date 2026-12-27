@@ -467,8 +467,9 @@ export const BarField: React.FC<{t: number; x: number; y: number; len: number; h
   const loops = [1, 2, 3].map((i) => {
     const s = 60 + i * 90,
       f = (i / 3) * h * 0.5,
-      u = f + s * 0.8;
-    return [`M${len / 2} ${-f}C${len / 2 + s} ${-u} ${-len / 2 - s} ${-u} ${-len / 2} ${-f}`, `M${len / 2} ${f}C${len / 2 + s} ${u} ${-len / 2 - s} ${u} ${-len / 2} ${f}`];
+      u = f + s * 0.62,
+      e = len / 2 + s * 1.35;
+    return [`M${len / 2} ${-f}C${e} ${-u} ${-e} ${-u} ${-len / 2} ${-f}`, `M${len / 2} ${f}C${e} ${u} ${-e} ${u} ${-len / 2} ${f}`];
   }).flat();
   return (
     <g transform={`translate(${x} ${y})`} fill="none" opacity={o}>
