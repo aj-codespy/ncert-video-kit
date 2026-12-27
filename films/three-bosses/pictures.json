@@ -1,0 +1,119 @@
+{
+ "palette": "bright marigold yellow as the hero colour, with rani pink, cobalt blue, soft violet, cream, white and clear sky blue",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "TOP ROW: six drawings of the same person, THE WORKER: an Indian woman of about twenty-four, long glossy black hair in a neat low braid, a marigold-yellow knee-length kurta with a thin white border, slim white trousers, white sneakers, a small white waist pouch. BOTTOM ROW: four drawings of three managers, then one horse. THE FLOWER MANAGER (two drawings): an elegant Indian woman of about forty, black hair in a sleek bun with one white flower, rani-pink silk saree with a thin gold border, pink blouse, gold flat sandals. THE FOOD MANAGER: a broad, dignified Indian man of about fifty, neat grey hair and trimmed grey beard, cobalt-blue bandhgala jacket, cream trousers, brown leather shoes. THE GUEST MANAGER: a tall slim Indian man of about thirty-five, stylish wavy black hair, soft-violet three-piece suit, white shirt, white shoes. THE HORSE: a well-kept cream-white horse with a neatly combed long mane and tail, no saddle, no rider, no harness. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no props, bags or furniture drawn. Clear gaps between arms and body. No green anywhere. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "run",
+     "draw": "the worker, seen from the side hurrying to the right, long step, arms swinging, leaning forward"
+    },
+    {
+     "name": "torn",
+     "draw": "the worker, facing the viewer, both arms stretched straight out to the two sides as if pulled in two directions at once, knees bent, off balance"
+    },
+    {
+     "name": "ask",
+     "draw": "the worker, standing firmly, turned three-quarters to the right, one hand raised with an open palm as if asking a question, the other hand on her hip"
+    },
+    {
+     "name": "hang",
+     "draw": "the worker, seen from the side facing right, standing on tiptoe, both arms reaching up and forward above her head with curled fingers, as if tying something to a high beam"
+    },
+    {
+     "name": "lead",
+     "draw": "the worker, seen from the side walking calmly to the right, chin up, one arm stretched out behind her to the left with a closed fist as if holding a rein, the other arm relaxed"
+    },
+    {
+     "name": "savour",
+     "draw": "the worker, sitting upright as if on a low stool, turned three-quarters to the right, one hand held close in front of her mouth with thumb and fingertips together as if holding a sweet, the other hand flat below it, no stool drawn"
+    },
+    {
+     "name": "flowers",
+     "draw": "the flower manager, standing, turned three-quarters to the left, one arm stretched out pointing firmly to the left, the other hand on her hip"
+    },
+    {
+     "name": "timer",
+     "draw": "the flower manager, standing, turned three-quarters to the left, one closed fist held up at chest height in front of her as if reading a stopwatch in it, head bent towards it, the other hand behind her back"
+    },
+    {
+     "name": "food",
+     "draw": "the food manager, standing, facing the viewer, one arm raised with the palm flat towards the viewer as if saying stop, the other arm a little away from his side"
+    },
+    {
+     "name": "guests",
+     "draw": "the guest manager, standing, turned three-quarters to the right, leaning forward, one arm sweeping wide to the right as if hurrying everyone along, the other hand at his waist"
+    },
+    {
+     "name": "horse",
+     "draw": "the horse, complete from ears to hooves, seen exactly from the side facing right, standing calmly, head up, all four legs straight and clearly apart with wide gaps between them, tail hanging free of the hind legs"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "an elegant wedding lawn on a sunny afternoon seen straight on: a long plain white wooden canopy with slim posts and a bare straight top beam running right across the middle distance, no flowers on it yet, white chairs far behind, a modern cream villa, tall trees, blue sky, a wide clipped empty lawn across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "gate",
+     "inset": 0.03,
+     "draw": "the grand entrance of a wedding garden seen straight on: a tall cream archway with marigold and pink flowers in the centre, open, a sunny tree-lined road leading away behind it, big flower pots, colourful bunting, no writing, a wide clean pale stone drive across the bottom quarter"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a spotless open-air wedding kitchen under a high white tent seen straight on: gleaming steel counters, big polished brass pans, a round shallow frying pan on a stove at the left, baskets of fresh vegetables, sunlight through the white cloth, a long clear pale counter across the bottom quarter"
+    },
+    {
+     "name": "store",
+     "inset": 0.03,
+     "draw": "a bright store room seen straight on: a whole wall of large open white shelves, every shelf completely EMPTY, a row of empty wall hooks, a big sunny window at the right with a view of a garden, pale wooden floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "aerial",
+     "inset": 0.03,
+     "draw": "the same kind of wedding garden seen from straight above like a map: one huge plain light-green lawn filling the whole middle, a cream entrance arch at the middle of the left edge, a white square tent roof at the top right corner, a round table heaped with pink and yellow flowers at the bottom right corner, neat trees and paths only along the edges"
+    },
+    {
+     "name": "sweetworld",
+     "inset": 0.03,
+     "draw": "a dreamy fantasy world of giant glossy golden-orange jalebis: huge shining spiral loops of crisp syrupy sweet curling like roller-coaster tracks at the left and right, tiny drops of golden syrup, soft pink and sky-blue clouds behind, a wide smooth golden path across the bottom quarter, empty middle"
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a sunny elegant study of about 1910 in France seen straight on: tall windows with a view of blue hills and one distant mine tower with a wheel on top, cream wall panels, shelves of books with blank spines, one large empty blue armchair at the right, a wide clear polished desk across the bottom quarter, no papers with writing"
+    },
+    {
+     "name": "workhall",
+     "inset": 0.03,
+     "draw": "a bright airy workshop hall of about 1910 seen straight on: a huge round blank white clock face without numbers or hands high in the middle, tall arched windows with morning sun, clean brass and cream machines far at both sides, a wide clean pale stone floor across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

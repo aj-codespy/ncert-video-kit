@@ -1,0 +1,31 @@
+{
+ "title": "Three Bosses and One Horse",
+ "chapter": "12-lebs1-02",
+ "topic": "Principles of Management",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "budget": 1.0,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "unity of command",
+  "order",
+  "division of work",
+  "specialist",
+  "motion study",
+  "time study",
+  "fatigue study"
+ ],
+ "pauses": {
+  "default": 0.6,
+  "0": 0.9,
+  "4": 1.0,
+  "8": 0.8,
+  "16": 0.9,
+  "17": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny Indian wedding comedy in an animated explainer, no vocals, 112 BPM, D major. Light dholak and hand percussion, plucked strings, clarinet, pizzicato, small brass, finger snaps. 0-20s cheeky and busy, three little motifs that keep interrupting each other; 20-55s the three motifs tangle and trip, quicker and sillier, then stop dead; 55-85s one clear warm melody takes over, relaxed; 85-125s a playful search, then everything clicks neatly into step; 125-185s ticking, clever and light, like a friendly stopwatch, building steadily, with one lazy breath near the end; 185-215s a joyful wedding procession with dhol and brass, a tiny pause, then one confident tune; 215-245s sweet and satisfied, a warm final chord with a small bell."
+ }
+}
