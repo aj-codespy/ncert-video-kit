@@ -134,9 +134,9 @@ The two web pages for lines 11 and 13, the Illustrative Mathematics task and the
 
 | Ribbon | Colour | Scale | Lengths in px |
 |---|---|---|---|
-| Telescope | coral | 0.18 px a rupee | 8,000 = 1440 · 4,000 = 720 · 2,000 = 360 |
-| Lamp | lemon | 1.44 px a rupee | 1,000 = 1440 · 900 = 1296 · 600 = 864 · 540 = 777.6 · 60 = 86.4 · 40 = 57.6 |
-| Hammock | sky blue, standing up beside the lift | 90 px for ₹1,000 | 9,000 = 810 · 6,000 = 540 · 4,500 = 405 · 1,500 = 135 |
+| Telescope | coral | 0.16 px a rupee on the ribbon table (0.135 on the counter front, 0.13 in line 15) | on the table 8,000 = 1280 · 4,000 = 640 · 2,000 = 320 |
+| Lamp | lemon | 1.28 px a rupee | 1,000 = 1280 · 900 = 1152 · 600 = 768 · 540 = 691.2 · 60 = 76.8 · 40 = 51.2 |
+| Hammock | sky blue, standing up beside the lift | 240 px for ₹1,000, one floor (the camera travels with the lift) | 9,000 = 2160 · 6,000 = 1440 · 4,500 = 1080 · 1,500 = 360 |
 
 The scales differ, so two different ribbons are never laid side by side.
 
@@ -183,7 +183,7 @@ Number = line in `script.txt`. Words in *italics* are the spoken words that star
 - Joke with the sound off: a roll number 101 arrives, counts, and goes home.
 
 **6** (about 14 s)
-- `ribbons`, side-on along the table: the telescope's ribbon again, 1440 px; on *eight* the tape clips on, `of ₹8,000`, and the SIGN ticket cuts at 50%
+- `ribbons`, side-on along the table: the telescope's ribbon again; on *eight* the tape clips on, `of ₹8,000`, and the SIGN ticket cuts at 50%
 - `ribbons`, closer: on *not* the cut half rolls off the table; a dotted outline shows where it was. On *four* the tape lets go, the short ribbon is alone for a moment, then the tape snaps on to it. Its 50% mark slides from 720 px to 360 px as we watch, and the tag is rewritten: `of ₹4,000`
 - `ribbons`, wide with `point`: on *second* the CARD ticket cuts. On *same* the two pieces that fell are laid one above the other, left ends level: `50% of ₹8,000` = ₹4,000, `50% of ₹4,000` = ₹2,000. On *smaller* the lower one is seen to be half as long
 - Joke with the sound off: the CARD ticket has come with scissors for the big ribbon and has to go back for small ones.
@@ -206,7 +206,7 @@ Number = line in `script.txt`. Words in *italics* are the spoken words that star
 - Joke with the sound off: the 10% ticket starts to climb on the 40% one; she lifts it down with one finger.
 
 **10** (about 13 s)
-- `lamps`, close: the lamp hangs in the middle; its lemon ribbon runs out below it, 1440 px, ₹1,000, `40% of ₹1,000`. On *leaves* a piece of ₹400 falls, ₹600 is left, the tape snaps on: `of ₹600`
+- `lamps`, close: the lamp hangs in the middle; its lemon ribbon runs out below it, ₹1,000, `40% of ₹1,000`. On *leaves* a piece of ₹400 falls, ₹600 is left, the tape snaps on: `of ₹600`
 - `lamps`, very close on the right end: on *sixty* the small ticket cuts a small piece, `10% of ₹600` = ₹60. On *pays* the ribbon alone: ₹540
 - `lamps`, wide with `point`: on *forty-six* the two pieces lie end to end under a dotted line at half: 460 does not reach 500, a gap of ₹40. `46% of ₹1,000`, OFF
 - Joke with the sound off: the tickets stretch as far as they can to reach the line, holding hands. Not quite.
