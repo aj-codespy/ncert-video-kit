@@ -1,5 +1,113 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "ripe pineapple gold as the one hero colour, kept for the fruit and the jelly, with powder blue, crisp white, soft blush coral, polished silver, raspberry pink and small accents of plum",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "rows": 2,
+   "size": "4K",
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three people with fixed clothes. THE CHEF: a tall Indian woman of about thirty-five, glossy black hair in a neat low bun, a crisp white double-breasted chef's jacket with coral buttons and coral piping, sleeves folded to the elbow, slim plum trousers, white leather sneakers, small gold stud earrings, no hat. THE ASSISTANT: a slim Indian man of about twenty-two, neat short wavy black hair, round thin gold glasses, a powder-blue shirt with rolled sleeves under a long plain white bib apron, beige chinos, tan loafers. THE GRANDMOTHER: an elegant Indian woman of ninety, small and upright, silver hair in a neat bun, a raspberry-pink silk saree with a narrow gold border, a cream blouse, a single string of pearls, gold flat sandals. Nobody wears anything green. Polished, well-groomed, good-looking; warm natural skin, big round heads, neat hair. Each of the three is identical in face, height, hair and clothes in every drawing. All hands are empty. Every pose is lively, like a key pose from an animated feature film. The four figures of the first row are all the chef; in the second row stand the assistant twice, then the grandmother twice.",
+   "items": [
+    {
+     "name": "lift",
+     "draw": "the chef, facing the viewer, both arms raised high in front of her with the hands curved towards each other as if she had just lifted a big bell-shaped mould straight up, chest out, very proud"
+    },
+    {
+     "name": "shock",
+     "draw": "the chef, facing the viewer, a big leap backwards on one foot, both hands spread open beside her cheeks, shoulders up"
+    },
+    {
+     "name": "plan",
+     "draw": "the chef, turned three-quarters to the right, one arm up with the first finger pointing at the ceiling, the other hand on her hip, a woman with an idea"
+    },
+    {
+     "name": "stride",
+     "draw": "the chef, seen from the side walking fast to the right with a long step, both forearms held out in front of her with palms up as if carrying a tray"
+    },
+    {
+     "name": "list",
+     "draw": "the assistant, turned three-quarters to the left, one hand held flat in front of his chest with the palm up as if holding a notebook, the other hand raised beside it with fingers curled as if holding a pencil, head bent a little"
+    },
+    {
+     "name": "offer",
+     "draw": "the assistant, turned three-quarters to the left, both arms stretched forward with palms up as if offering a small tin, the rest of his body leaning carefully away"
+    },
+    {
+     "name": "spoon",
+     "draw": "the grandmother, facing the viewer, one arm bent and raised to shoulder height with the fingers curled as if holding a spoon upright, the other hand resting at her waist, head tilted, about to ask something"
+    },
+    {
+     "name": "delight",
+     "draw": "the grandmother, facing the viewer, both arms thrown wide and high, up on her toes, delighted"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a gorgeous professional home kitchen on a sunny morning seen straight on: white cabinets, powder-blue tiles, polished silver pans hanging in a row on the left, a tall window with trees on the right, a wide EMPTY pale wall in the middle, a long clear white marble counter across the bottom quarter"
+    },
+    {
+     "name": "party",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an elegant glass-walled garden room prepared for a birthday, seen straight on in bright early-evening sunshine: blush-coral and white paper lanterns, tall vases of raspberry-pink flowers at the far left and far right, a sunny lawn and trees outside, a long table with a white cloth across the bottom quarter, its top completely clear, no cake and no food"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a stylish white rooftop terrace at midday seen from the side at a slight angle: powder-blue sky, white parasols, string lights, potted flowering trees, city trees far below, a long white buffet table running from the left edge to the right across the bottom quarter, its top completely clear"
+    },
+    {
+     "name": "fridge",
+     "inset": 0.03,
+     "draw": "the inside of a very large, spotless modern refrigerator seen straight on, full of clean white light: glass shelves in the upper part holding bowls of oranges, strawberries and white boxes at the far left and far right only, one wide EMPTY glass shelf across the bottom quarter, wide empty pale-blue middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "net",
+     "inset": 0.03,
+     "draw": "the inside of a clear golden jelly imagined as a vast calm glowing hall: honey-gold light, thick smooth soft coral-coloured strands crossing and tangling in a huge three-dimensional net at the left, the right and far behind, round clear water drops resting between them, a wide EMPTY glowing middle, a smooth pale gold floor across the bottom quarter"
+    },
+    {
+     "name": "sea",
+     "inset": 0.03,
+     "draw": "the inside of a runny golden juice imagined as a wide bright open sea seen from under the surface: pale gold and cream water with sunbeams from above, slow bubbles, gentle currents, big soft yellow pineapple fibres like smooth cliffs at the far left and far right, no strands and no net at all, wide EMPTY middle, pale sand-coloured floor across the bottom quarter"
+    },
+    {
+     "name": "tinhall",
+     "inset": 0.03,
+     "draw": "the inside of a giant shiny food tin imagined as a round silver hall: ribbed polished silver walls curving away on both sides, warm peach and gold light pouring in from the open round top, clear golden syrup standing ankle-deep as a flat shining floor across the bottom quarter, wide EMPTY middle"
+    },
+    {
+     "name": "reef",
+     "inset": 0.03,
+     "draw": "the inside of a clear seaweed jelly imagined as a bright airy underwater garden: soft raspberry-pink branching seaweed fronds framing the left and right, a far background of a fine pale-pink lattice, clear powder-blue water with sunshine from above, a wide EMPTY middle, smooth white sand across the bottom quarter"
+    }
+   ]
+  }
+ ]
 }

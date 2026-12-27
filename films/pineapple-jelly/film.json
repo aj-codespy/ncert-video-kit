@@ -1,19 +1,57 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Why Won't the Jelly Set When Pineapple Is Invited?",
  "chapter": "11-kebt1-04",
- "topic": "",
+ "topic": "Enzymes: Classification and Mode of Action",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-female",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 7.5,
+ "concepts": [
+  "An enzyme speeds up one kind of reaction, at its active site",
+  "An enzyme is not used up by its work",
+  "Heat unfolds an enzyme, and the active site is lost",
+  "Only a molecule that fits the active site is changed"
+ ],
+ "mustSay": [
+  "enzyme",
+  "protein",
+  "active site",
+  "not used up",
+  "denatured",
+  "gelatin",
+  "bromelain",
+  "carbohydrate"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.7,
+  "0": 0.9,
+  "3": 0.8,
+  "8": 1.2,
+  "12": 1.0,
+  "14": 0.9,
+  "15": 1.1,
+  "20": 1.0
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for an elegant kitchen comedy told as a small detective story, no vocals, 112 BPM, F major. Pizzicato strings, bassoon, vibraphone, light tabla and brushes, small glass and spoon tings. 0-10s a grand little fanfare that slips and slides downhill; 10-38s curious tiptoe detective walk; 38-80s golden wonder, shimmering vibraphone and harp, then quick scissor-like string snips; 80-120s confident march that deflates twice, with short comic stops; 120-160s hopeful, then warm and slowly unwinding, long soft strings; 160-190s sudden hush, one bassoon, a ticking clock feel; 190-220s quick, bright and clever, the scissor snips miss the beat; 220-255s one silent bar, then a warm full party waltz that stands still on a single clean chord with a glass ting.",
+  "dips": [
+   {
+    "from": "8:bet",
+    "to": "8:end",
+    "level": 0.4
+   },
+   {
+    "from": "15:vegetarian",
+    "to": "15:end",
+    "level": 0.35
+   },
+   {
+    "from": "20:breathes",
+    "to": "20:palace",
+    "level": 0.35
+   }
+  ]
  }
 }
