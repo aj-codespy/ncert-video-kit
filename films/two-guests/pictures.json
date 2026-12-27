@@ -1,5 +1,136 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "warm ivory and clear sky blue as the main colours, marigold yellow and coral as the accents, soft teal, a little lilac and gold, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced. All Indian, with fixed clothes. IRA (the first five drawings): a girl of seventeen, slim, glossy black hair in one long loose side braid tied with a coral ribbon, a coral-pink cotton shirt with rolled sleeves tucked into wide ivory trousers, white sneakers, small gold hoop earrings. KABIR (the next two drawings): a boy of sixteen, tall and lanky, thick wavy black hair, a sky-blue linen shirt with a round collar, beige trousers, tan loafers. GRANDMOTHER (two drawings): an elegant slim woman of seventy-eight, soft silver hair in a low bun, a marigold-yellow silk saree with a thin gold border, an ivory blouse with elbow-length sleeves, a pearl necklace, flat gold sandals. LILA (one drawing): a stylish woman of about thirty in the fashion of the nineteen-fifties, short curled black hair, a lilac-purple saree with white polka dots, a white sleeveless blouse, a string of pearls, white heeled sandals. DEV (one drawing): a stiff, very neat man of about forty in the fashion of the nineteen-fifties, side-parted oiled black hair, clean-shaven, a pale grey three-piece suit, a navy tie, polished black shoes. THE BUTLER (two drawings): a tall dignified man of about fifty, silver hair at the temples, clean-shaven, a white high-collared long jacket with gold buttons, navy trousers, white gloves, black shoes. THE LITTLE GIRL (one drawing): a girl of eight in the fashion of the nineteen-fifties, two short black braids with white ribbons, a marigold-yellow knee-length cotton frock with a white collar, white socks, red shoes. Everyone is polished, well-groomed, good-looking and at ease; warm natural skin, big round head, neat hair. Each person is identical in face, size, hair and clothes in every drawing. No one wears green. All hands are empty: no paper, cups, pots, chairs or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "iraread",
+     "draw": "Ira, turned three-quarters to the right, both hands raised in front of her chest a little apart with thumbs up and fingers curled as if holding a letter open, leaning in, curious"
+    },
+    {
+     "name": "irapoint",
+     "draw": "Ira, seen from the side facing right, on the toes of one foot, one arm stretched out to the right at shoulder height with one finger pointing, the other arm swung back, excited"
+    },
+    {
+     "name": "irashock",
+     "draw": "Ira, facing the viewer, leaning back on one foot, both hands spread open beside her cheeks without touching them, shoulders up, horrified"
+    },
+    {
+     "name": "irahope",
+     "draw": "Ira, facing the viewer, standing very straight with her feet together, both hands clasped tightly under her chin, holding her breath and hoping"
+    },
+    {
+     "name": "irawrite",
+     "draw": "Ira, turned three-quarters to the right, bending forward from the hips, one arm resting forward and down at waist height as if on a desk, the other hand in front of it with fingers pinched as if holding a pen, calm and absorbed"
+    },
+    {
+     "name": "kabirpour",
+     "draw": "Kabir, turned three-quarters to the right, on tiptoe and leaning far forward over an invisible railing, one arm stretched high in front of him with the fist tilted down as if pouring from a teapot, the other arm out behind him for balance"
+    },
+    {
+     "name": "kabirsit",
+     "draw": "Kabir, facing the viewer, sitting cross-legged flat on the floor with a straight back, one hand in front of his chest with thumb and finger pinched as if holding a small teacup, the other hand flat below it, very polite and very lost"
+    },
+    {
+     "name": "grandsit",
+     "draw": "Grandmother, turned three-quarters to the left, in a seated position with bent knees and a very straight back as if on a chair, but no chair drawn, both hands in front of her at chest height, one flat and one pinched as if holding a saucer and a cup"
+    },
+    {
+     "name": "grandrun",
+     "draw": "Grandmother, seen from the side facing right, running with a long joyful step, one hand lifting the pleats of her saree a little above her ankles, the other arm stretched forward, the end of the saree flying behind her"
+    },
+    {
+     "name": "lilaamaze",
+     "draw": "Lila, turned three-quarters to the left, leaning back with wonder, one hand pressed to her pearls, the other arm raised high to the left with an open palm, as if seeing a miracle"
+    },
+    {
+     "name": "devsniff",
+     "draw": "Dev, turned three-quarters to the right, very upright, chin raised, one arm behind his back, the other hand held out in front of him with thumb and one finger pinched as if lifting something unpleasant by its corner"
+    },
+    {
+     "name": "butlerwrite",
+     "draw": "the butler, seen from the side facing right, very upright, one white-gloved palm held flat and level in front of his chest as if carrying an open book, the other hand above it with fingers pinched as if holding a pen"
+    },
+    {
+     "name": "butlerpour",
+     "draw": "the butler, facing the viewer, one arm raised straight up above his head with the fist tilted as if pouring from a teapot, the other arm stretched low at his side with a curved palm as if holding a cup, perfectly calm"
+    },
+    {
+     "name": "girlrun",
+     "draw": "the little girl, seen from the side facing right, running with both arms stretched forward, braids flying, delighted"
+    }
+   ]
+  },
+  {
+   "name": "house",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "salon",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the grand double-height tea room of an elegant old Indian mansion on a sunny afternoon seen straight on: ivory walls with fine white plasterwork, a white indoor balcony with a slim railing across the upper left, a wide EMPTY pale wall in the middle, one very tall open arched doorway to a sunny garden at the far right, crystal lamps, tall potted palms, a wide polished pale marble floor across the bottom quarter, NO chairs, NO tables, NO sofas and no piano anywhere"
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a sunny study in an old Indian mansion seen straight on: sky-blue walls, white bookshelves with plain books at the far left, a wide EMPTY pale-blue wall in the middle, a tall open window with a garden and flowering trees at the right, a long polished wooden desk seen exactly from the side running across the whole bottom quarter with a completely empty flat top, no chairs"
+    },
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "draw": "the formal garden of an elegant ivory Indian mansion on a bright afternoon seen straight on: the mansion with arched verandahs and tall windows across the background, one tall open arched door in its middle with three broad white steps, marigold and coral flower beds, coconut palms and flowering trees at both sides, big blue sky with two small clouds, a wide flat lawn with a pale stone path across the bottom quarter, no animals, no furniture"
+    },
+    {
+     "name": "attic",
+     "inset": 0.03,
+     "draw": "a clean, airy, sunlit attic of an old mansion seen straight on: white sloping wooden roof beams, a big round window in the middle with blue sky and strong sunbeams, a few closed wooden trunks, hat boxes and rolled carpets at the far left and far right, a wide EMPTY middle, a flat pale wooden floor across the bottom quarter, no chairs"
+    }
+   ]
+  },
+  {
+   "name": "journeys",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "coast",
+     "inset": 0.03,
+     "draw": "a sunny tropical shore on the Indian Ocean long ago seen from the side: tall coconut palms with clusters of nuts at the far left and far right, clear turquoise water, one wooden sailing ship with a single slanting triangular sail far out on the water, big blue sky, a wide flat pale sand beach across the bottom quarter, wide empty middle, no people"
+    },
+    {
+     "name": "court",
+     "inset": 0.03,
+     "draw": "an imagined grand garden pavilion of a seventeenth-century Mughal court seen straight on in full daylight: white marble arches with scalloped edges and delicate flower inlay at both sides, a long straight water channel and flower beds leading away in the middle, distant wheat fields under a blue sky far behind, a wide flat polished marble floor across the bottom quarter, wide empty middle, no people, not a copy of any real building"
+    },
+    {
+     "name": "scholar",
+     "inset": 0.03,
+     "draw": "a bright scholar's courtyard of a thousand years ago in north-western India seen straight on: pale carved stone pillars at both sides, low wooden shelves with flat bundles of birch-bark manuscripts between thin wooden boards, wrapped in coral and yellow cloth, a flowering tree behind, blue sky above, a wide low stone writing platform with a completely empty flat top across the bottom quarter, wide empty middle, no glass, no spectacles, no printed books, no people"
+    },
+    {
+     "name": "paperland",
+     "inset": 0.03,
+     "draw": "a cheerful dream landscape made entirely of giant sheets of blank cream letter paper: folded paper hills, two tall leaning cliffs of blank paper at the far left and far right that tilt towards the middle, a giant open blank envelope like a valley far behind, soft sky-blue sky with small paper clouds, a smooth flat cream paper ground across the bottom quarter, wide empty middle, absolutely no writing and no lines"
+    }
+   ]
+  }
+ ]
 }

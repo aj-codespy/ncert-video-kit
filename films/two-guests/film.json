@@ -1,19 +1,42 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Can You Trust a Traveller Who Is Always Surprised?",
  "chapter": "12-lehs2-01",
- "topic": "",
+ "topic": "Travellers' accounts as sources",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-female",
  "speed": 1.05,
+ "budget": 2,
+ "ending": 7.5,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "a traveller's account as a source",
+  "what surprised the writer",
+  "bias: who writes, for whom, and why",
+  "comparing different kinds of evidence"
+ ],
+ "mustSay": [
+  "traveller's account",
+  "eyewitness",
+  "bias",
+  "source",
+  "compares",
+  "Ibn Battuta",
+  "François Bernier",
+  "Al-Biruni"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.65,
+  "0": 1.0,
+  "1": 0.9,
+  "5": 0.9,
+  "11": 1.0,
+  "16": 0.9,
+  "20": 1.0,
+  "21": 0.8,
+  "22": 1.1
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
+  "prompt": "Instrumental underscore for a sunny, elegant detective comedy in an old Indian house, no vocals, 108 BPM, D major. Pizzicato strings, clarinet, bassoon, celesta, upright piano, light brushed snare, soft tabla, a little teacup ting as a motif. 0-9s a polite butler, dry and exact, one ting; 9-40s curious, a clock ticking gently underneath; 40-65s wide-eyed and sparkling, a rising waltz, then a comic splash and a stop; 65-100s warm and sunny, light hand drums, a breath of sea air; 100-130s very stiff and correct on bassoon, slowly emptier, then one sly pause; 130-160s sly and thoughtful, plucked strings leaning to one side; 160-195s the detective theme, one instrument joins for each clue, brighter each time; 195-215s calm and clear, celesta; 215-240s tiptoe, held breath, a clock strikes, then a joyful sweeping waltz; 240-262s tender piano, the butler motif again, now warm, ending on one clean chord and one teacup ting.",
   "dips": []
  }
 }
