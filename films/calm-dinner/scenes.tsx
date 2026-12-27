@@ -249,11 +249,11 @@ const S2: React.FC<T> = ({t}) => {
         <Actor t={t} id="tara_explain" x={tx} y={ty - tb} h={th} look={t > pull ? 'happy' : 'calm'} lx={-0.7} talk={t > pull - 0.1 && t < pull + 1.2 ? 1 : 0} a={sn(t, 1.3) * 1.5} />
         {!close && (
           <Bubble x={hx - 300} y={hy - 250} w={440} h={250} tx={hx - 30} ty={hy - 40} p={popIn(t, pull - 0.15) * (1 - pr(t, looks - 0.4, looks - 0.1))}>
-            <g transform={`translate(${hx - 330} ${hy - 250}) scale(0.2)`}>
-              <Table t={t} x0={-700} x1={700} y={300} st={{bare: t > pull + 0.4}}>
-                <Places t={t} x0={-700} x1={700} y={300} step={260} s={150} />
+            <g transform={`translate(${hx - 300} ${hy - 330}) scale(0.26)`}>
+              <Table t={t} x0={-650} x1={650} y={300} st={{bare: t > pull + 0.4}}>
+                <Places t={t} x0={-650} x1={650} y={300} step={300} s={170} />
               </Table>
-              <Sail t={t} p={pr(t, pull + 0.4, pull + 1.4, lin)} x={700} y={180} w={1300} dir={1} stain={false} />
+              <Sail t={t} p={pr(t, pull + 0.4, pull + 1.6, lin)} x={650} y={260} w={1300} dir={1} stain={false} rise={1} far={500} />
             </g>
           </Bubble>
         )}
@@ -591,13 +591,13 @@ const S5: React.FC<T> = ({t}) => {
       <Pantry t={t} v={v}>
         <Layer v={v}>
           <SideTable x={SX} y={SF} w={SW} dx={back2 ? 0 : dx}>
-            {(!fallen || back2) && <Plate t={t} x={back2 ? SX : plx} y={STOP - 8} s={150} tilt={0.3} face={back2 ? 'calm' : t > ed ? 'wow' : null} />}
+            {(!fallen || back2) && <Plate t={t} x={back2 ? SX : plx} y={STOP - 8} s={150} tilt={0.27} face={back2 ? 'calm' : t > ed ? 'wow' : null} />}
           </SideTable>
           {!back2 && (
             <Actor t={t} id="tara_pull" x={tx} y={SF + 6} h={760} look={t > ov ? 'shock' : 'grit'} lx={-1} a={sn(t, 0.6) * 1} />
           )}
-          {back2 && <Actor t={t} id="tara_explain" x={1420} y={SF + 6} h={760} look="sour" lx={-1} />}
-          {fallen && !back2 && <Plate t={t} x={fx} y={fy} s={150} tilt={0.3} a={fa} face="wow" />}
+          {back2 && <Actor t={t} id="tara_explain" x={1270} y={SF + 6} h={760} look="sour" lx={-1} />}
+          {fallen && !back2 && <Plate t={t} x={fx} y={fy} s={150} tilt={0.27} a={fa} face="wow" />}
           {back2 ? (
             <Actor t={t} id="bhandari_proud" x={640} y={SF + 14} h={760} look="smug" lx={0.6} />
           ) : (
@@ -638,7 +638,7 @@ const S6: React.FC<T> = ({t}) => {
         <Layer v={v}>
           <Actor t={t} id={t < tug ? 'bhandari_proud' : 'bhandari_horror'} x={1330} y={SF - 110} h={520} look={t < tug ? 'sour' : 'shock'} lx={-0.8} />
           <SideTable x={SX} y={SF} w={SW} dx={dx} gone={gone} dir={-1}>
-            <Plate t={t} x={SX + shift + wob} y={STOP - 8} s={150} tilt={0.3} a={wob * 0.6} face={t > lo - 0.2 ? 'offended' : t > tug ? 'wow' : null} />
+            <Plate t={t} x={SX + shift + wob} y={STOP - 8} s={150} tilt={0.27} a={wob * 0.6} face={t > lo - 0.2 ? 'offended' : t > tug ? 'wow' : null} />
           </SideTable>
           <Actor t={t} id="tara_pull" x={SX - SW / 2 - 10 - ldx * 0.4 - fx2} y={SF + 6} h={760} flip look={t > tug ? 'happy' : 'grit'} lx={1} a={t > tug ? -6 * pr(t, tug, tug + 0.15) : 0} />
           {t > tug && t < tug + 0.6 && [0, 1, 2, 3].map((i) => <path key={i} d={`M${SX + 260} ${STOP - 30 + i * 32}H${SX - 380}`} stroke="#fff" strokeWidth={12} strokeLinecap="round" opacity={1 - pr(t, tug + 0.1, tug + 0.6)} />)}
@@ -689,7 +689,7 @@ const S7: React.FC<T> = ({t}) => {
         <ellipse cx={gx} cy={1030} rx={420} ry={40} fill="#3f6a2a" opacity=".35" />
         {!two && <Actor t={t} id="tara_pull" x={gx - 292 - dx - at('tara_pull', 0, 0, 720, 190, 510, true)[0]} y={1036} h={720} flip look="grit" lx={1} still />}
         <SideTable x={gx} y={1030} w={560} dx={dx} gone={t > sh} dir={-1}>
-          <Plate t={t} x={gx - (contact ? dx * 0.012 : 3.6)} y={1030 - 560 * 0.82 - 10} s={190} tilt={0.3} face={two ? (t > re ? 'stubborn' : 'calm') : 'wow'} />
+          <Plate t={t} x={gx - (contact ? dx * 0.012 : 3.6)} y={1030 - 560 * 0.82 - 10} s={190} tilt={0.27} face={two ? (t > re ? 'stubborn' : 'calm') : 'wow'} />
         </SideTable>
         <Sail t={t} p={pr(t, sh, sh + 4, lin) * 0.5} x={gx - 300} y={760} w={560} dir={-1} stain={false} />
         {/* friction: only while the cloth is still under the plate */}
@@ -830,7 +830,7 @@ const S9: React.FC<T> = ({t}) => {
   else v = fly(t, [[ne - 0.3, 1100, 520, 1.15], [LE(9) + 0.6, 1060, 480, 1.08]]);
   const roll = phase === 2 ? 0 : bd * 0.5;
   const mX = 1150 + mx,
-    KX = 1150 + 140 * (kerb - mStart) + 34,
+    KX = 1150 + 140 * (kerb - mStart) + 56,
     mY = 1040;
   return (
     <g>
@@ -870,17 +870,18 @@ const S9: React.FC<T> = ({t}) => {
         {phase === 2 && (
           <g>
             <path d={`M600 ${mY - 2}H${mX}`} stroke="#fff" strokeWidth={6} strokeDasharray="20 16" opacity={0.8} />
-            <rect x={KX} y={mY - 52} width={70} height={56} rx={8} fill="#e7c49d" stroke="#5b3a22" strokeWidth={4} />
-            <Mango x={Math.min(mX, KX - 34)} y={mY} r={34} spin={mx * 1.7} />
-            {!mstop && t > mStart && <Force x={Math.min(mX, KX - 34) - 40} y={mY - 130} ang={0} len={200} c={ROYAL} w={34} />}
+            <rect x={KX} y={mY - 92} width={120} height={96} rx={12} fill="#e7c49d" stroke="#5b3a22" strokeWidth={5} />
+            <path d={`M${KX + 12} ${mY - 78}h96`} stroke="#fff1dc" strokeWidth={6} />
+            <Mango x={Math.min(mX, KX - 56)} y={mY} r={56} spin={mx * 1.0} />
+            {!mstop && t > mStart && <Force x={Math.min(mX, KX - 56) - 40} y={mY - 170} ang={0} len={200} c={ROYAL} w={34} />}
             {!mstop && t > mStart && (
-              <Word x={Math.min(mX, KX - 34) + 60} y={mY - 190} s={44} c={ROYAL}>
+              <Word x={Math.min(mX, KX - 56) + 60} y={mY - 230} s={50} c={ROYAL}>
                 same speed
               </Word>
             )}
-            {mstop && <Force x={KX} y={mY - 30} ang={180} len={150} p={pr(t, kerb, kerb + 0.3, back)} c={ROSE} w={34} />}
+            {mstop && <Force x={KX - 10} y={mY - 50} ang={180} len={170} p={pr(t, kerb, kerb + 0.3, back)} c={ROSE} w={34} />}
             {mstop && (
-              <Word x={KX - 120} y={mY - 130} s={46} c={ROSE} o={pr(t, kerb, kerb + 0.3)}>
+              <Word x={KX - 120} y={mY - 170} s={50} c={ROSE} o={pr(t, kerb, kerb + 0.3)}>
                 unbalanced force
               </Word>
             )}
@@ -964,8 +965,8 @@ const S10: React.FC<T> = ({t}) => {
           <Actor t={t} id="bhandari_push" x={bx} y={1050} h={H} look={t > to ? 'smug' : 'calm'} />
           {go > 0 && [0, 1, 2].map((i) => <path key={i} d={`M${tx - 260 - i * 40} ${760 + i * 70}h-140`} stroke="#fff" strokeWidth={9} strokeLinecap="round" opacity={0.8 * (1 - go)} />)}
         </Layer>
-        <Word x={760} y={300} s={60} c={NAVY} o={pr(t, to - 0.3, to)}>
-          a fingertip
+        <Word x={1000} y={330} s={64} c={NAVY} o={pr(t, to - 0.3, to)}>
+          just a touch
         </Word>
       </g>
     );
@@ -1165,7 +1166,7 @@ const S12: React.FC<T> = ({t}) => {
   const go = two + 0.05,
     gone = t > go;
   const [fx] = at('tara_pull', 0, 0, 640, 190, 510);
-  const v = knock(fly(t, [[L(12) - 0.4, 900, 600, 1.03], [go, 900, 600, 1.03], [sa, 900, 560, 1.06], [hu, 700, 640, 1.15], [ex + 0.5, 300, 660, 1.3], [ba + 0.6, 480, 690, 1.45], [LE(12) + 0.6, 520, 640, 1.3]]), t, go, 10);
+  const v = knock(fly(t, [[L(12) - 0.4, 980, 600, 1.03], [go, 980, 600, 1.03], [sa, 960, 560, 1.06], [hu, 700, 640, 1.15], [ex + 0.5, 300, 660, 1.3], [ba + 0.6, 480, 690, 1.45], [LE(12) + 0.6, 520, 640, 1.3]]), t, go, 10);
   const tug = gone ? 1 : 0;
   return (
     <g>
@@ -1265,7 +1266,7 @@ const S13: React.FC<T> = ({t}) => {
         <Layer v={v}>
           <SideTable x={SX} y={SF} w={SW} dx={dx} gone={t > tug + 0.14}>
             {COLS.map((c, i) => (
-              <Plate key={i} t={t} x={SX + (i - 2) * 6} y={STOP - 8 - i * 10 - hop * (i / 4)} s={150} tilt={0.3} plastic={c} face={i === 4 ? (t > tug ? 'wow' : 'calm') : null} />
+              <Plate key={i} t={t} x={SX + (i - 2) * 6} y={STOP - 8 - i * 10 - hop * (i / 4)} s={150} tilt={0.27} plastic={c} face={i === 4 ? (t > tug ? 'wow' : 'calm') : null} />
             ))}
           </SideTable>
           <Actor t={t} id="tara_pull" x={SX + SW / 2 + 10 + Math.min(dx, 300) * 0.3 - fx} y={SF + 6} h={760} look={t > tug ? 'happy' : 'grit'} lx={-1} a={t > tug ? 6 * pr(t, tug, tug + 0.15, back) : 0} />
@@ -1296,10 +1297,10 @@ const S14: React.FC<T> = ({t}) => {
   const close = t > mr - 0.1 && t < no - 0.1;
   // the peacock walks in along the bare table, stops at a candlestick, then backs away
   const back2 = bl + 0.5;
-  const px = t < back2 ? mix(-700, 300, pr(t, pe - 0.6, ey + 0.3, eo)) : mix(300, -900, pr(t, back2, back2 + 2.4, ei));
+  const px = t < back2 ? mix(-500, 640, pr(t, pe - 0.6, ey + 0.3, eo)) : mix(640, -900, pr(t, back2, back2 + 2.4, ei));
   const walking = (t > pe - 0.6 && t < ey + 0.3) || (t > back2 && t < back2 + 2.4);
   const bob = walking ? Math.abs(Math.sin(t * 7)) * 6 : 0;
-  const v = close ? fly(t, [[mr - 0.1, 1600, 520, 1.9], [bl, 1620, 470, 2.25], [no - 0.1, 1630, 460, 2.3]]) : t < mr ? fly(t, [[L(14) - 0.4, 760, 680, 1.25], [ad, 700, 700, 1.32], [pe, 450, 690, 1.4], [mr, 380, 700, 1.45]]) : fly(t, [[no - 0.1, 760, 650, 1.22], [nv, 800, 640, 1.16], [LE(14) + 7, 900, 600, 1.1]]);
+  const v = close ? fly(t, [[mr - 0.1, 1600, 520, 1.9], [bl, 1620, 470, 2.25], [no - 0.1, 1630, 460, 2.3]]) : t < mr ? fly(t, [[L(14) - 0.4, 1080, 680, 1.2], [ad, 1060, 700, 1.24], [pe, 1100, 690, 1.25], [mr, 1130, 700, 1.27]]) : fly(t, [[no - 0.1, 1060, 650, 1.2], [nv, 1040, 640, 1.15], [LE(14) + 7, 1020, 600, 1.1]]);
   const jy = TY - TABLE.TD * 0.5;
   return (
     <g>
@@ -1307,7 +1308,7 @@ const S14: React.FC<T> = ({t}) => {
       <Terrace t={t} v={v} />
       <Layer v={v} d={0.4}>
         {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
-          <Burst key={i} t={t} a={ne + 0.8 + i * 0.75} x={700 + rnd(i * 3) * 600} y={320 + rnd(i * 7) * 160} r={110 + rnd(i) * 80} c={[GOLD2, '#ff8fb0', '#9fd8ff'][i % 3]} seed={i} />
+          <Burst key={i} t={t} a={ne + 0.2 + i * 0.55} x={600 + rnd(i * 3) * 800} y={260 + rnd(i * 7) * 200} r={200 + rnd(i) * 120} c={['#ffb000', '#ff3d8b', '#3d7bff'][i % 3]} seed={i} />
         ))}
       </Layer>
       <Layer v={v}>
@@ -1352,7 +1353,7 @@ const S14: React.FC<T> = ({t}) => {
       )}
       <Recap
         t={t}
-        a={LE(14) + 1.6}
+        a={LE(14) + 1.3}
         rows={['Balanced forces cancel: no change in motion.', 'An unbalanced force changes motion.', 'Inertia: objects resist a change in motion.', 'First law: rest stays rest, motion stays steady.', 'More mass means more inertia.']}
       />
     </g>

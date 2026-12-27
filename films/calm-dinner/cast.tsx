@@ -470,12 +470,17 @@ export const SideTable: React.FC<{x: number; y: number; w?: number; dx?: number;
     <g strokeLinejoin="round" stroke={INK} strokeWidth={3}>
       <ellipse cx={x} cy={y} rx={w * 0.45} ry={16} fill="#6a3d22" opacity=".22" stroke="none" />
       <path d={`M${x - 14} ${top + 30}H${x + 14}L${x + 10} ${y - 40}L${x + w * 0.28} ${y - 6}L${x + w * 0.26} ${y}L${x} ${y - 24}L${x - w * 0.26} ${y}L${x - w * 0.28} ${y - 6}L${x - 10} ${y - 40}Z`} fill="url(#cWood)" />
-      <ellipse cx={x} cy={top} rx={w / 2} ry={w * 0.12} fill="url(#cWoodV)" />
-      <rect x={x - w / 2} y={top} width={w} height={16} fill="url(#cWood)" />
+      <path d={`M${x - w / 2} ${top}V${top + 16}A${w / 2} ${w * 0.09} 0 0 0 ${x + w / 2} ${top + 16}V${top}Z`} fill="url(#cWood)" />
+      <ellipse cx={x} cy={top} rx={w / 2} ry={w * 0.09} fill="url(#cWoodV)" />
+      <ellipse cx={x} cy={top} rx={w * 0.44} ry={w * 0.072} fill="none" stroke="#d99a5e" strokeWidth={2.5} opacity=".7" />
+      {[-0.3, -0.05, 0.22].map((k) => (
+        <path key={k} d={`M${x - w * 0.36} ${top + k * w * 0.1}q${w * 0.2} ${-w * 0.02} ${w * 0.38} 0t${w * 0.32} ${w * 0.01}`} stroke="#8a4c24" strokeWidth={2} fill="none" opacity=".5" />
+      ))}
+      <path d={`M${x - w * 0.3} ${top - w * 0.06}Q${x} ${top - w * 0.085} ${x + w * 0.3} ${top - w * 0.06}`} stroke="#ffd9a8" strokeWidth={4} fill="none" opacity=".6" strokeLinecap="round" />
       {!gone && (
         <g transform={`translate(${dx * dir} 0)`}>
-          <ellipse cx={x} cy={top - 2} rx={w / 2 + 6} ry={w * 0.12 + 3} fill="url(#cClothTop)" stroke="#bfae98" strokeWidth={2.5} />
-          <path d={`M${x - w / 2 - 6} ${top - 2}Q${x} ${top + w * 0.17} ${x + w / 2 + 6} ${top - 2}L${x + w / 2 + 12} ${top + 58}Q${x + w / 4} ${top + 80} ${x} ${top + 72}Q${x - w / 4} ${top + 80} ${x - w / 2 - 12} ${top + 58}Z`} fill="url(#cCloth)" stroke="#bfae98" strokeWidth={2.5} />
+          <ellipse cx={x} cy={top - 2} rx={w / 2 + 6} ry={w * 0.09 + 3} fill="url(#cClothTop)" stroke="#bfae98" strokeWidth={2.5} />
+          <path d={`M${x - w / 2 - 6} ${top - 2}Q${x} ${top + w * 0.13} ${x + w / 2 + 6} ${top - 2}L${x + w / 2 + 12} ${top + 58}Q${x + w / 4} ${top + 80} ${x} ${top + 72}Q${x - w / 4} ${top + 80} ${x - w / 2 - 12} ${top + 58}Z`} fill="url(#cCloth)" stroke="#bfae98" strokeWidth={2.5} />
           {[-0.3, 0, 0.3].map((k) => (
             <path key={k} d={`M${x + k * w} ${top + w * 0.1}q-4 30 4 ${58 - Math.abs(k) * 20}`} stroke="#e2d8ca" strokeWidth={4} fill="none" />
           ))}
@@ -814,11 +819,11 @@ export const Burst: React.FC<{t: number; a: number; x: number; y: number; r?: nu
     o = 1 - cl((t - a - 0.6) / 1.4);
   return (
     <g opacity={o}>
-      {[...Array(14)].map((_, i) => {
-        const g = (i / 14) * Math.PI * 2 + rnd(seed) * 2,
+      {[...Array(22)].map((_, i) => {
+        const g = (i / 22) * Math.PI * 2 + rnd(seed) * 2,
           R = r * q,
           fall = q * q * 30;
-        return <circle key={i} cx={x + Math.cos(g) * R} cy={y + Math.sin(g) * R + fall} r={5 * (1 - q * 0.5)} fill={i % 2 ? c : '#ffffff'} />;
+        return <circle key={i} cx={x + Math.cos(g) * R} cy={y + Math.sin(g) * R + fall} r={9 * (1 - q * 0.5)} fill={i % 2 ? c : '#ffffff'} />;
       })}
     </g>
   );
