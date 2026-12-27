@@ -37,7 +37,7 @@ const Island: React.FC<{v: View}> = ({v}) => (
 /** warm lamplight laid over the wooden office, so it stays bright */
 const Warm: React.FC = () => (
   <g style={{mixBlendMode: 'screen'}} pointerEvents="none">
-    <rect x={-200} y={-200} width={2400} height={1500} fill="#ffe7b8" opacity={0.24} />
+    <rect x={-200} y={-200} width={2400} height={1500} fill="#ffe7b8" opacity={0.2} />
     <Glow x={960} y={60} r={900} c="#fff4d8" o={0.5} />
   </g>
 );
@@ -163,7 +163,7 @@ const KitchenWorld: React.FC<{t: number; rumble: number; frozen: boolean; mood: 
       {/* waiters rushing along the counter: the busiest kitchen on Earth */}
       {[0, 1, 2, 3].map((i) => {
         const x = frozen ? 160 + i * 250 : ((t * (300 + i * 60) + i * 520) % 1400) - 200;
-        return <Waiter key={i} t={frozen ? 0.6 : t} x={x} y={790 - x * 0.05} s={0.7} badge={['UAC', 'CGA', 'UUU', 'CUC'][i]} k={AA[i].k} walk={frozen ? 0 : 1} mood={frozen ? 'look' : 'happy'} seed={i} />;
+        return <Waiter key={i} t={frozen ? 0.6 : t} x={x} y={790 - x * 0.05} s={0.7} badge={anti(codon(i))} k={AA[i].k} walk={frozen ? 0 : 1} mood={frozen ? 'look' : 'happy'} seed={i} />;
       })}
       {!frozen &&
         [0, 1, 2].map((i) => (
@@ -711,7 +711,7 @@ const S6: React.FC<T> = ({t}) => {
     sy = 800;
   const sx = 120;
   const aug = sx + START * s; // left edge of AUG
-  const v = fly(t, [[L(6) - 0.4, 700, 640, 1.2], [beg, 1150, 660, 1.2], [word - 0.4, 650, 680, 1.35], [st, aug + s * 1.5, 660, 1.55], [fi + 0.6, aug + s * 1.5, 620, 1.5], [cutB, 800, 620, 1.2]]);
+  const v = fly(t, [[L(6) - 0.4, 700, 590, 1.2], [beg, 1150, 600, 1.2], [word - 0.4, 650, 640, 1.35], [st, aug + s * 1.5, 640, 1.55], [fi + 0.6, aug + s * 1.5, 590, 1.5], [cutB, 800, 580, 1.2]]);
   if (t < cutB) {
     const lensX = kf(t, [[beg - 0.2, 1700], [word, aug + s * 1.5]], eo);
     return (
@@ -730,7 +730,7 @@ const S6: React.FC<T> = ({t}) => {
             if (d < 0 || d > 1.6) return null;
             const y = d < 0.6 ? mix(200, sy - 40, (d / 0.6) ** 2) : sy - 40 - Math.sin(((d - 0.6) / 1) * Math.PI) * 140;
             return (
-              <text x={sx + 9.5 * s + (d > 0.6 ? (d - 0.6) * 300 : 0)} y={y} fontFamily={fontFamily} fontWeight={800} fontSize={120} fill="#e0344e" stroke={INK} strokeWidth={4} paintOrder="stroke" transform={`rotate(${d * 200} ${sx + 9.5 * s} ${y})`}>
+              <text x={sx + 9.5 * s + (d > 0.6 ? (d - 0.6) * 300 : 0)} y={y} fontFamily={fontFamily} fontWeight={800} fontSize={240} fill="#e0344e" stroke={INK} strokeWidth={6} paintOrder="stroke" transform={`rotate(${d * 200} ${sx + 9.5 * s} ${y})`}>
                 ,
               </text>
             );
@@ -848,7 +848,7 @@ const S7: React.FC<T> = ({t}) => {
                 <path d={`M${x} ${ys + 60}V${ys + 170}`} stroke={i === 0 || p < 0.5 ? '#c9a878' : '#e0344e'} strokeWidth={6} strokeDasharray="8 8" />
                 <Bead x={x} y={ys + 250} r={62} k={i === 0 ? 0 : [8, 2, 9, 4, 10][i - 1]} o={0.4 + 0.6 * (i === 0 ? 1 : p)} />
                 <Txt x={x} y={ys + 370} s={46} c={i === 0 ? '#1d7a45' : p > 0.5 ? '#e0344e' : '#b89a70'}>
-                  {['Met', 'Leu', 'Lys', 'Ser', 'Phe', 'Thr'][i]}
+                  {['Met', 'Thr', 'Pro', 'Ser', 'Cys', 'Arg'][i]}
                 </Txt>
                 {i > 0 && p > 0.5 && <Cross t={t} a={ev + 0.3 + i * 0.18} x={x + 52} y={ys + 200} s={28} />}
               </g>
@@ -985,6 +985,7 @@ const S8: React.FC<T> = ({t}) => {
               y = 410 + rnd(i * 3) * 260;
             return i === 5 ? null : <Blood key={i} x={x} y={y} r={46} a={rnd(i) * 40} />;
           })}
+          <Glow x={mix(820, 1080, pr(t, hae, LE(8) + 0.6, lin))} y={540} r={160} c="#fff6e0" o={0.9} />
           <Blood x={mix(820, 1080, pr(t, hae, LE(8) + 0.6, lin))} y={560 + sn(t, 3) * 20} r={80} a={-10 + sn(t, 4) * 6} sick />
         </g>
         <circle cx={960} cy={540} r={404} fill="none" stroke={GOLDC} strokeWidth={10} />
@@ -1131,7 +1132,7 @@ const Reader: React.FC<{t: number; v: View; extra?: number; stopAt?: number; key
         const last = made - 1;
         const lx = codonX(last) + 0.86 * 70,
           ly = SLIP_Y - s * 0.68 - 0.86 * (214 + 50) - letGo * 300;
-        const n = made + Math.floor(extra);
+        const n = Math.min(7, made + (t > S[S.length - 1] + 0.5 ? 1 : 0) + Math.floor(extra));
         const pts: P[] = [...Array(n)].map((_, j) => {
           const back = n - 1 - j; // 0 = newest
           const a = -2.4 + back * 0.32 + sn(t, 3, j * 0.1) * 0.05;
@@ -1148,7 +1149,7 @@ const S10: React.FC<T> = ({t}) => {
   const pep = W(10, 'peptide'),
     tra = W(10, 'translation');
   const v = fly(t, [[L(10) - 0.4, 980, 600, 1.5], [pep, 900, 560, 1.55], [W(10, 'Click', 2), 960, 580, 1.45], [tra, 960, 540, 1.1], [LE(10) + 0.6, 960, 520, 1.04]]);
-  const extra = t > tra - 0.4 ? (t - tra + 0.4) * 2.5 : 0;
+  const extra = t > tra - 0.4 ? Math.min(1, (t - tra + 0.4) * 2.5) : 0;
   return (
     <g>
       <Paint />
@@ -1393,6 +1394,7 @@ const S13: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="archive" v={v} d={0.4} />
+        <Warm />
         <Layer v={v}>
           <Tiger t={t} x={140} y={640} w={720} snore={0} />
           <Mango t={t} x={1450} y={760} s={0.75} win={0} />
@@ -1431,6 +1433,7 @@ const S13: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="archive" v={v} d={0.6} />
+        <Warm />
         <Layer v={v}>
           <Desk x={700} y={930} w={520} />
           <Book t={t} x={700} y={880} w={260} open={1} scroll={(t - cop) * 4} />
@@ -1462,6 +1465,7 @@ const S13: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Set id="archive" v={v}>
+        <Warm />
         {peel < 1 && (
           <g transform={`translate(1200 1100) scale(${1 - peel} 1) rotate(${peel * 8}) translate(-1200 -1100)`}>
             <Person t={t} id="kabir_stand" x={1200} y={1100} gh={700} mood="happy" lx={-0.4} />
@@ -1471,7 +1475,7 @@ const S13: React.FC<T> = ({t}) => {
         {t > mol - 0.3 && (
           <g opacity={pr(t, mol - 0.3, mol + 0.3)}>
             {/* the ribosome as molecules really are: two rounded parts, no stove, no cook */}
-            <g transform={`translate(960 ${y0})`} stroke={INK} strokeWidth={5}>
+            <g transform={`translate(960 ${y0 - 30}) scale(1.15)`} stroke={INK} strokeWidth={5}>
               <path d="M-190 -100Q-200 -230 -60 -240Q20 -270 100 -230Q210 -210 195 -100Q180 -10 0 -6Q-170 -10 -190 -100Z" fill="url(#pLobeA)" />
               <path d="M-150 30Q-160 -40 -40 -40H60Q160 -40 150 30Q130 100 0 104Q-130 100 -150 30Z" fill="url(#pLobeB)" />
               {[[-90, -170], [30, -200], [120, -130], [-140, -90]].map(([a, b], i) => (
@@ -1482,7 +1486,7 @@ const S13: React.FC<T> = ({t}) => {
             {[0, 1].map((i) => {
               const q = ((t - mol) * 0.6 + i * 0.5) % 1;
               return (
-                <g key={i} transform={`translate(${mix(1500, 600, q)} ${y0 - 120 - Math.sin(q * Math.PI) * 120}) rotate(${q * 40 - 20})`} stroke={INK} strokeWidth={4}>
+                <g key={i} transform={`translate(${mix(1650, 500, q)} ${y0 - 330 - Math.sin(q * Math.PI) * 140}) rotate(${q * 40 - 20}) scale(1.8)`} stroke={INK} strokeWidth={4}>
                   <path d="M-14 0V-90H40V-60H14V0Z" fill="#ffe6a8" />
                   <Bead x={40} y={-110} r={20} k={i + 3} />
                 </g>
@@ -1542,7 +1546,7 @@ const S14: React.FC<T> = ({t}) => {
             [...Array(9)].map((_, i) => {
               const q = ((t - four + 0.3) * 0.25 + i / 9) % 1,
                 g = Math.floor(i / 3);
-              return <Letter key={i} x={900 + g * 160 + (i % 3) * 40 + sn(t, 3, i) * 20} y={700 - q * 500} s={40} ch={'AUGC'[(i * 3 + g) % 4]} o={Math.sin(q * Math.PI) * pr(t, four - 0.3, four + 0.4)} />;
+              return <Letter key={i} x={900 + g * 160 + (i % 3) * 40 + sn(t, 3, i) * 20} y={700 - q * 500} s={40} ch={'ATGC'[(i * 3 + g) % 4]} o={Math.sin(q * Math.PI) * pr(t, four - 0.3, four + 0.4)} />;
             })}
           {/* one tiny sneeze-sparkle from the kitchen drifts past the nose */}
           {t > boy && <Spark x={mix(1450, 1120, pr(t, boy, snz + 0.3, eo)) + sn(t, 1.3) * 10} y={mix(700, 830, pr(t, boy, snz + 0.3))} r={22 * (0.7 + 0.3 * sn(t, 0.5))} c="#bfe8ff" />}
@@ -1601,7 +1605,7 @@ export const SCENES: Scene[] = [
   {C: S1, k: 'dis'},
   {C: S2, k: 'dis'},
   {C: S3, from: ['#ffd23a', 960, 540]},
-  {C: S4, k: 'zoom'},
+  {C: S4, from: ['#ffd23a', 960, 420]},
   {C: S5, from: ['#25a05a', 578, 440]},
   {C: S6, k: 'dis'},
   {C: S7, k: 'cut'},

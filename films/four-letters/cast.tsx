@@ -13,18 +13,18 @@ export const lin = (x: number) => x;
 export const LC: Record<string, string> = {A: '#25a05a', T: '#8a3fc0', U: '#e0344e', G: '#e8960c', C: '#2c63d6'};
 export const PAIR: Record<string, string> = {A: 'U', U: 'A', G: 'C', C: 'G'};
 /** the recipe for the whisker protein, as it is in the book (DNA) and on the slip (mRNA) */
-export const DNA = 'GCCATGGCTAAAGAGTTTCACTGGTAAGC';
+export const DNA = 'GCCATGGACTCCGTCCTGCCGGCTTAAGC';
 export const RNA = DNA.replace(/T/g, 'U');
 export const START = 3; // where AUG begins on the slip
-/** the amino acids of that recipe, codon by codon: Met Ala Lys Glu Phe His Trp, then UAA = stop */
+/** the amino acids of that recipe, codon by codon: Met Asp Ser Val Leu Pro Ala, then UAA = stop. Lose the G after AUG and it reads Met Thr Pro Ser Cys Arg Leu */
 export const AA = [
   {k: 0, n: 'Met'},
-  {k: 1, n: 'Ala'},
-  {k: 2, n: 'Lys'},
-  {k: 3, n: 'Glu'},
-  {k: 4, n: 'Phe'},
-  {k: 5, n: 'His'},
-  {k: 6, n: 'Trp'},
+  {k: 1, n: 'Asp'},
+  {k: 2, n: 'Ser'},
+  {k: 3, n: 'Val'},
+  {k: 4, n: 'Leu'},
+  {k: 5, n: 'Pro'},
+  {k: 6, n: 'Ala'},
 ];
 
 /** shaded colours: put one <Paint/> in every scene */
@@ -681,7 +681,7 @@ export const Samosa: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 
 export const Blood: React.FC<{x: number; y: number; r: number; a?: number; sick?: boolean}> = ({x, y, r, a = 0, sick}) => (
   <g transform={`translate(${x} ${y}) rotate(${a})`} stroke="#7a1020" strokeWidth={r * 0.07}>
     {sick ? (
-      <path d={`M${-r * 1.2} ${r * 0.2}Q0 ${-r * 1.3} ${r * 1.2} ${r * 0.2}Q${r * 0.9} ${r * 0.05} ${r * 0.75} ${r * 0.12}Q0 ${-r * 0.6} ${-r * 0.75} ${r * 0.12}Q${-r * 0.9} ${r * 0.05} ${-r * 1.2} ${r * 0.2}Z`} fill="url(#pCell)" strokeLinejoin="round" />
+      <path d={`M${-r * 1.3} ${r * 0.35}Q${-r * 0.9} ${-r * 1.0} 0 ${-r * 0.95}Q${r * 0.9} ${-r * 1.0} ${r * 1.3} ${r * 0.35}Q${r * 1.1} ${r * 0.4} ${r * 0.9} ${r * 0.3}Q${r * 0.5} ${-r * 0.25} 0 ${-r * 0.25}Q${-r * 0.5} ${-r * 0.25} ${-r * 0.9} ${r * 0.3}Q${-r * 1.1} ${r * 0.4} ${-r * 1.3} ${r * 0.35}Z`} fill="url(#pCell)" strokeLinejoin="round" />
     ) : (
       <g>
         <circle r={r} fill="url(#pCell)" />
