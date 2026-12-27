@@ -389,9 +389,16 @@ test('narration: a sentence that was not spoken is found, a misheard word is onl
   assert.deepEqual(missing('She lets go. The horse relaxes.', 'she lets go her'), ['The horse relaxes.'], 'one stray word does not hide it');
   assert.deepEqual(missing('It costs twenty rupees. The horse is quicker.', 'it costs ₹20'), ['The horse is quicker.'], 'nor does a number');
   assert.deepEqual(missing('Is it fast? Yes. It is.', 'is it fast it is'), ['Yes.'], 'a sentence of one word');
+  assert.deepEqual(missing('Right numbers, wrong book. Nonsense.', 'right numbers wrong book the'), ['Nonsense.'], 'nor does a stray word stand in for it');
+  assert.deepEqual(missing('She says one word. Mime.', 'she says one word mine'), [], 'but nearly the same word does');
   assert.deepEqual(missing('He walked out of the big room.', 'he walked the big room'), ['out of'], 'two words in a row');
   // the model skips words in a long recording: what it hears the second time is there
   assert.deepEqual(missing('So who wins? The horse is quicker.', 'so who wins', 'so who wins the horse is quicker'), []);
+  // a number written in digits was spoken, also when it is a sentence of its own; another word was not
+  for (const [say, heard] of [['Ten to five. She needs somebody.', '10 to 5 she needs somebody'], ['How many marks? Eighty.', 'how many marks 80'], ['One. That is all.', '1 that is all']]) {
+    assert.deepEqual(listenTo(say, heard).missing, [], say);
+  }
+  assert.deepEqual(listenTo('How many marks? Eighty.', 'how many marks okay').missing, ['Eighty.']);
   // one word misheard: a note
   assert.deepEqual(listenTo('Papa tosses, she waits.', 'papa doses she waits'), {notes: ['"tosses," was heard as "doses"'], missing: []});
   assert.deepEqual(missing('Look at it. He sits.', 'look at it he blorb'), [], 'also in a sentence of two words');
