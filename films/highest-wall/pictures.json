@@ -1,5 +1,132 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "warm honey-gold stone as the hero colour, soft lilac, clear sky blue, sunflower yellow, coral, crisp white and cream, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "TOP ROW: four drawings of THE KING, then two drawings of TARA. BOTTOM ROW: one more drawing of TARA, two drawings of THE QUEEN, then THE YOUNG MAN GUARD, THE YOUNG WOMAN GUARD, THE DOCTOR. THE KING: a tall slim Indian man of about fifty, short wavy black hair with grey at the sides, clean-shaven, a small plain gold crown with rounded points and no jewels or symbols, an elegant knee-length cream coat with a high collar and round gold buttons, a wide sunflower-yellow sash round the waist, slim navy trousers, polished tan shoes. TARA: an Indian girl of seventeen, glossy black hair in one long thick plait over her shoulder, a short yellow pencil behind one ear, a coral-red knee-length open jacket over a plain white top, sky-blue slim trousers, white sneakers. THE QUEEN: a tall elegant Indian woman of about fifty, black hair in a high smooth bun with one silver streak, a small plain silver crown with rounded points and no jewels or symbols, a long plum-violet silk coat dress with a thin silver border, small pearl earrings, silver flat shoes. THE YOUNG MAN GUARD: a cheerful clean-shaven Indian man of about twenty-five in a short navy jacket with coral-red cuffs and plain gold buttons, cream trousers, navy shoes, a round flat navy cap, white gloves. THE YOUNG WOMAN GUARD: an Indian woman of about twenty-five with black hair in a low bun, wearing exactly the same uniform: short navy jacket with coral-red cuffs and plain gold buttons, cream trousers, navy shoes, round flat navy cap, white gloves. THE DOCTOR: a warm confident Indian woman of about forty, shoulder-length black hair, a crisp white doctor's coat over a sky-blue kurta, navy trousers, white shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no weapons, no trumpet, no book, no blanket, no furniture, no bags. No flags, badges, emblems or religious symbols. Clear gaps between arms and body. No green anywhere. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "awake",
+     "draw": "the king, standing, facing the viewer, shoulders pulled up high, both closed hands side by side in front of his chest as if holding up the edge of a blanket, alarmed"
+    },
+    {
+     "name": "command",
+     "draw": "the king, standing tall, turned three-quarters to the right, one arm stretched out straight to the right with a pointing finger, the other hand on his hip"
+    },
+    {
+     "name": "think",
+     "draw": "the king, standing, turned three-quarters to the right, head tilted back a little to look up, one hand at his chin, the other arm behind his back"
+    },
+    {
+     "name": "call",
+     "draw": "the king, seen from the side facing right, leaning far forward, both hands held like a funnel on either side of the lower part of his face, calling to somebody far away, one foot lifted behind him"
+    },
+    {
+     "name": "book",
+     "draw": "Tara, standing, facing the viewer, both forearms held out in front of her at chest height with the palms up, as if carrying a large open book, calm and serious"
+    },
+    {
+     "name": "point",
+     "draw": "Tara, walking, turned three-quarters to the right, one arm raised with one finger pointing up as if counting things high above her, the other arm bent with the hand on her hip"
+    },
+    {
+     "name": "knock",
+     "draw": "Tara, seen from the side facing right, leaning forward kindly, one closed hand raised in front of her as if knocking on a door, the other arm relaxed and a little away from her body"
+    },
+    {
+     "name": "folded",
+     "draw": "the queen, standing very upright, turned three-quarters to the left, arms folded, chin raised, looking up suspiciously"
+    },
+    {
+     "name": "shout",
+     "draw": "the queen, seen from the side facing left, leaning far forward, both hands held like a funnel on either side of the lower part of her face, calling to somebody far away"
+    },
+    {
+     "name": "trumpet",
+     "draw": "the young man guard, standing proudly, turned three-quarters to the right, chest out, both hands raised in front of his face one behind the other as if holding a long trumpet, elbows high"
+    },
+    {
+     "name": "salute",
+     "draw": "the young woman guard, standing perfectly straight, facing the viewer, one hand at the edge of her cap in a salute, the other arm straight down a little away from her body"
+    },
+    {
+     "name": "doctor",
+     "draw": "the doctor, standing, turned three-quarters to the right, one arm raised and bent so that the inside of her elbow is in front of the lower part of her face, the other hand pointing at that elbow, friendly, like a teacher showing how"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four places belong to one fairy-tale kingdom of honey-coloured stone that exists nowhere in the real world. Plain round towers with plain cone roofs. No flags, no emblems, no statues, no weapons, no religious buildings or symbols, nothing on the tips of the roofs. ",
+   "items": [
+    {
+     "name": "square",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a festive town square seen straight on on a sunny afternoon: elegant cream, coral and sky-blue town houses with flower boxes at the far left and far right, a slim clock tower with a completely blank white clock face at the left, plain triangle bunting, and behind them, right across the picture, one enormous smooth wall of honey-gold bricks, its straight flat top edge clearly visible two thirds of the way up, blue sky with white clouds above it; a wide EMPTY pale stone square across the middle and the bottom quarter"
+    },
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "a beautiful round royal bedroom high in a tower, seen straight on in the soft pale lilac light just before sunrise, bright and airy: cream walls, one very large arched window in the middle with a clear view of the pastel roofs and house fronts of a small town below and a long straight honey-gold brick wall behind it, light curtains, a wide low bed with a plain cream headboard at the left and empty smooth white bedding, a slim bedside table with a clear top, a flat pale floor across the bottom quarter, an EMPTY cream wall at the right"
+    },
+    {
+     "name": "walltop",
+     "inset": 0.03,
+     "draw": "the top of an extremely high wall seen straight on above the clouds in brilliant morning sun: a broad flat walkway of honey-gold bricks with a low plain parapet across the bottom quarter, behind it a narrow gap filled with soft white clouds, and close behind the gap the long straight top of a second wall of pale-lilac bricks, equally high, with a small round lilac tower at the far right; huge clear blue sky, EMPTY in the middle"
+    },
+    {
+     "name": "gate",
+     "inset": 0.03,
+     "draw": "the foot of a gigantic plain honey-gold brick wall seen exactly straight on, filling the picture from edge to edge, with one tall wide round arch in the exact middle, OPEN and without any doors; through the arch a short sunny road leads to a second wall of pale-lilac bricks with an arch of the same shape, and a flower meadow far beyond; smooth pale paving across the bottom quarter, two trees in white pots at the far left and far right"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "The same invented fairy-tale land. No flags, no emblems, no weapons, no religious buildings or symbols, nothing on the tips of the roofs. ",
+   "items": [
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "an elegant residential street of the same small town seen side-on on a sunny morning: well-kept cream, coral and sky-blue houses with closed front doors and flower boxes at the left and at the right, and between them in the middle a wide completely EMPTY flat garden plot with short lawn and a low white fence at the back, trees and blue sky behind it, smooth pale pavement across the bottom quarter"
+    },
+    {
+     "name": "home",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a bright stylish living room with an open kitchen seen straight on at midday: cream walls, two very tall windows with white frames in the middle showing blue sky and rooftops, a pale wooden table with a clear empty top across the bottom quarter, a comfortable sky-blue sofa at the left, shelves with plain bowls and plants at the right, sunlight on the floor"
+    },
+    {
+     "name": "twin",
+     "inset": 0.03,
+     "draw": "a storybook landscape seen from high in the air on a clear day, perfectly balanced like a mirror image: on the left half a small town of honey-gold houses with one round tower, on the right half an equally large small town of pale-lilac houses with one round tower, the same soft fields and trees on both sides, a narrow empty strip of pale grass running exactly down the middle between them, one blue river that winds from the left side across the strip to the right side, big blue sky with small white clouds in the upper third"
+    },
+    {
+     "name": "pages",
+     "inset": 0.03,
+     "draw": "the inside of a gigantic open book imagined as a landscape: two huge completely BLANK smooth cream pages like two gentle hills meeting in a soft valley in the exact middle, a coral ribbon bookmark lying down the valley, a giant yellow pencil resting at the far right edge, a pale-blue sky with small white clouds behind the pages, a flat smooth cream paper floor across the bottom quarter, no lines and no writing anywhere"
+    }
+   ]
+  }
+ ]
 }

@@ -1,19 +1,57 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Can a Country Be Safe When Its People Are Not?",
  "chapter": "12-leps1-05",
- "topic": "",
+ "topic": "Non-tradition notions of Security",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-female",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 6.5,
+ "concepts": [
+  "Traditional security: a country guards its land and freedom against attack (deterrence, balance of power, alliances)",
+  "Human security: safe for whom? The people in the country, and not only from violence",
+  "Threats without borders: epidemics and a warming climate, which no country can stop alone",
+  "Cooperative security: countries share what they know and act together"
+ ],
+ "mustSay": [
+  "traditional security",
+  "deterrence",
+  "balance of power",
+  "alliances",
+  "human security",
+  "epidemics",
+  "cooperative security"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.55,
+  "0": 0.8,
+  "7": 0.8,
+  "9": 0.8,
+  "13": 0.9,
+  "14": 1.4,
+  "17": 0.8,
+  "19": 0.9,
+  "21": 0.8
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny, dry-witted fairy tale, no vocals, 108 BPM, G major. Chamber orchestra: bassoon, clarinet, pizzicato strings, soft snare, celesta, French horn, one slightly too proud trumpet. 0-6s a grand fanfare that trips over its own last note; 6-24s tiptoe pizzicato and celesta, a lullaby that keeps waking up; 24-48s neat little march, confident, it stops and tiptoes away near 46s; 48-83s two bassoons answer each other, each phrase one step higher, building like bricks; 83-109s big ceremony music that falls apart into hiccuping off-beats; 109-139s thinner and slower, a clock running down; 139-151s almost nothing, one held string note; 151-170s warm cello melody, opening out; 170-192s gentle hopeful walk, then the off-beat hiccup returns quietly; 192-202s wide and high, wind, nearly silent, then a sudden laugh in the clarinet; 202-222s the two bassoons at last play together, in harmony; 222-242s the lullaby from the start, complete this time, soft and warm, a clean gentle final chord.",
+  "dips": [
+   {
+    "from": "14:asked",
+    "to": "14:end",
+    "level": 0.25
+   },
+   {
+    "from": "19:long",
+    "to": "19:silence",
+    "level": 0.2
+   },
+   {
+    "from": "22:anyone",
+    "to": "22:them",
+    "level": 0.45
+   }
+  ]
  }
 }
