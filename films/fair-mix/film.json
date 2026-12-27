@@ -1,0 +1,28 @@
+{
+ "title": "How One Plus Sign Ruined the Party",
+ "chapter": "8-hegp1-07",
+ "topic": "Ratio, Simplest Form and Proportion",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "ratio",
+  "multiply both",
+  "highest common factor",
+  "simplest form",
+  "in proportion"
+ ],
+ "pauses": {
+  "default": 0.6,
+  "0": 0.9,
+  "7": 1.0,
+  "13": 0.8,
+  "17": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a funny garden-party mystery in an animated explainer, no vocals, 112 BPM, D major. Light Indian party band: plucked sitar and mandolin, clarinet, tabla, hand claps, upright bass, glockenspiel, spoons on glass. 0-15s a splash and a cheeky question; 15-55s sunny kitchen, confident and bouncy; 55-88s hotter and hotter, a comic tango that wobbles, then tiptoe suspense; 88-125s curious and clear, one plucked note per idea; 125-155s steady clever groove, bright bells when it clicks; 155-168s tense ticking; 168-205s fast joyful rescue, wedding brass arrives by accident; 205-218s almost silent, one held note, then a warm burst; 218-240s relaxed party ending with one last splash."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "palette": "ripe mango yellow as the one hero colour, chilli red as its rival, with turquoise blue, crisp white, coral pink and soft lilac",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Four Indian people. THE GIRL (five drawings): about thirteen, long glossy black hair in one thick side plait, coral-pink knee-length cotton kurta with elbow-length sleeves and a white collar, white slim trousers, white sneakers. GRANDMOTHER (two drawings): about seventy, slim, very upright and elegant, silver hair in a neat low bun, ivory silk sari with a deep royal-purple border and a royal-purple blouse, small pearl earrings, flat cream sandals. THE POSTMAN (two drawings): about thirty, slim and fit, neat short black hair, clean khaki shirt with short sleeves, khaki trousers, black shoes, a plain khaki peaked cap without a badge, a flat brown leather satchel worn across the body. THE UNCLE (one drawing): about fifty, a little round, neat grey-black hair, sky-blue linen shirt, navy trousers, brown loafers. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant clothes. The same person is identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, food or furniture drawn. Clear gaps between arms and body. Five figures in the top row and five in the bottom row, evenly spaced. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {"name": "girlpour", "draw": "the girl standing, turned three-quarters to the right, both arms stretched out to the right at chest height with closed fists one above the other as if tipping a heavy jug, leaning into it, eager"},
+    {"name": "girlproud", "draw": "the girl standing, facing the viewer, both hands on her hips, chin up, very sure of herself"},
+    {"name": "girlpanic", "draw": "the girl standing, facing the viewer, both hands on the sides of her head, elbows out wide, knees bent, shoulders up, in a panic"},
+    {"name": "girlidea", "draw": "the girl on tiptoe, turned three-quarters to the right, one arm straight up with one finger pointing at the sky, the other arm swung back, struck by an idea"},
+    {"name": "girlserve", "draw": "the girl standing, turned three-quarters to the right, both arms stretched forward at waist height with open palms up, bowing a little, hopeful"},
+    {"name": "granhug", "draw": "Grandmother standing, turned three-quarters to the left, both arms opened wide for a hug, warm and grand"},
+    {"name": "gransip", "draw": "Grandmother standing very straight, facing the viewer, one closed fist held just in front of her chin as if holding a glass, the other hand resting on her waist, like a judge"},
+    {"name": "postrun", "draw": "the postman running at full speed to the right, seen from the side, huge stride, both arms thrown up high, satchel flying out behind him"},
+    {"name": "postask", "draw": "the postman standing, turned three-quarters to the left, one arm stretched out in front of him with a loosely closed fist as if holding out a glass, the other hand behind his back, polite"},
+    {"name": "unclesit", "draw": "the uncle sitting bolt upright on nothing, seen three-quarters from the front turned to the right, knees bent as if on a chair but no chair drawn, both hands flat on his knees, very stiff"}
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "kitchen", "inset": 0.03, "blur": 9, "draw": "a beautiful modern Indian family kitchen seen straight on: white cabinets, pale turquoise tiles, tall sunny windows with garden light, brass pots on a shelf, herbs in white planters, a wide clear white marble island across the bottom quarter, wide empty middle"},
+    {"name": "lawn", "inset": 0.03, "blur": 9, "draw": "an elegant birthday garden party behind a white modern house seen straight on: clipped lawn, paper lanterns and marigold garlands between tall trees, white parasols far behind, a long table with a plain white cloth far at the left with nothing on it, flat pale stone terrace across the bottom quarter, wide empty middle"},
+    {"name": "pool", "inset": 0.03, "draw": "a sparkling turquoise swimming pool in a stylish garden seen exactly side-on at water level: calm bright water fills the bottom third from edge to edge, behind it a white stone edge, two empty sun loungers, frangipani trees, a white garden wall and blue sky"},
+    {"name": "street", "inset": 0.03, "draw": "a leafy elegant residential street on a sunny day seen side-on: a white garden wall with a wide open white gate in the centre, bougainvillea over the wall, big mango trees full of ripe yellow mangoes, a small tidy fruit stall with heaps of mangoes and a yellow striped awning without writing at the far left, flat pale road across the bottom quarter"}
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Storybook places, softly glowing.",
+   "items": [
+    {"name": "jugsea", "inset": 0.03, "draw": "the inside of a giant glass jug imagined as a sunny seascape, seen side-on: a calm glowing sea of mango-yellow juice fills the bottom third from edge to edge, soft yellow waves, tall curved clear glass walls rising at both sides like cliffs, pale blue light through the glass, empty sky in the middle"},
+    {"name": "pantry", "inset": 0.03, "draw": "a bright airy pantry hall seen straight on: three long completely empty white shelves running across a pale yellow wall, tall arched windows at both sides, climbing plants, a wide clear pale wooden counter across the bottom quarter"},
+    {"name": "tongue", "inset": 0.03, "draw": "a cheerful fantasy landscape on top of a giant tongue seen side-on: soft rounded coral-pink hills covered with small smooth bumps like cushions, pearly white rounded cliffs in a row far behind, pale peach sky, a flat smooth pink path across the bottom quarter, wide empty middle"},
+    {"name": "wardrobe", "inset": 0.03, "draw": "an elegant sunny dressing room seen straight on: a tall mirror in a white frame without reflection at the right, pale lilac curtains of a fitting cabin in the centre, a rail with colourful silk party jackets and feather boas at the left, round lamps, cream carpet across the bottom quarter"}
+   ]
+  }
+ ]
+}
