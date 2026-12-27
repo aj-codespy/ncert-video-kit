@@ -1,1 +1,112 @@
-{}
+{
+ "tara_open": [
+  694,
+  1279,
+  "webp"
+ ],
+ "tara_smug": [
+  507,
+  1277,
+  "webp"
+ ],
+ "tara_shock": [
+  419,
+  1278,
+  "webp"
+ ],
+ "tara_give": [
+  589,
+  1266,
+  "webp"
+ ],
+ "tara_stride": [
+  644,
+  1231,
+  "webp"
+ ],
+ "kabir_call": [
+  666,
+  1331,
+  "webp"
+ ],
+ "kabir_shrug": [
+  825,
+  1299,
+  "webp"
+ ],
+ "zoya_join": [
+  532,
+  1323,
+  "webp"
+ ],
+ "zoya_signal": [
+  680,
+  1319,
+  "webp"
+ ],
+ "dev_offer": [
+  696,
+  1284,
+  "webp"
+ ],
+ "dev_loss": [
+  471,
+  1288,
+  "webp"
+ ],
+ "dev_taste": [
+  533,
+  1312,
+  "webp"
+ ],
+ "shop": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "shop_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "street": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "home": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "depot": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "backroom": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "studio": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "peak": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "registry": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "registry_lit": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
