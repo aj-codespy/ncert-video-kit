@@ -1,6 +1,6 @@
 // "Who Tore the Map of the World?"  One scene per line of script.txt.
 import React from 'react';
-import {Confetti, Cross, Glow, L, LE, Layer, Motes, Place, Pop, Rays, Recap, Shimmer, Sparks, Streaks, Inset, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, proj, rnd, sn, wd, Wide, fontFamily, type Scene, type View} from '@kit';
+import {mixc, Confetti, Cross, Glow, L, LE, Layer, Motes, Place, Pop, Rays, Recap, Shimmer, Sparks, Streaks, Inset, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, proj, rnd, sn, wd, Wide, fontFamily, type Scene, type View} from '@kit';
 import {
   Balance,
   Bubbles,
@@ -349,7 +349,7 @@ const S1: React.FC<T> = ({t}) => {
               <rect x={978} y={180} width={218} height={540} />
             </clipPath>
             <g clipPath="url(#win)">
-              <Elephant x={ex} y={400} s={0.62} o={0.97} />
+              <Elephant x={ex} y={420} s={0.95} o={1} />
             </g>
             <SideTable t={t} />
             {[...NAMES].map((n) => (
@@ -415,7 +415,7 @@ const S2: React.FC<T> = ({t}) => {
               <path d={`M-200 -200H2200V${1300 - peel * 1700}L-200 ${1500 - peel * 1900}Z`} />
             </clipPath>
             <g clipPath="url(#sheet)">
-              <rect x={-200} y={-200} width={2400} height={1600} fill="#28c0e8" opacity={0.38} />
+              <rect x={-200} y={-200} width={2400} height={1600} fill="#8ae6ff" opacity={0.34} />
               <Shimmer t={t} y0={0} y1={1080} n={70} c="#e8fbff" o={0.5} />
             </g>
             <path d={`M-200 ${1500 - peel * 1900}L2200 ${1300 - peel * 1700}`} stroke="#ffffff" strokeWidth={14} opacity={peel > 0 && peel < 1 ? 0.8 : 0} />
@@ -859,7 +859,9 @@ const S5: React.FC<T> = ({t}) => {
                 X = 1420 + i * 260 + sn(t, 2.2, i * 0.3) * 24;
               return (
                 <g key={i} transform={`translate(${X} ${700 - i * 60})`} stroke="#1a6aa8" strokeWidth={5} strokeLinejoin="round">
-                  <path d={`M-360 40Q-200 30 -80 ${-h * 0.6}Q0 ${-h} 80 ${-h * 0.9}Q150 ${-h * 0.8} 150 ${-h * 0.5}Q110 ${-h * 0.62} 80 ${-h * 0.4}Q60 ${-h * 0.1} 120 40Z`} fill="#3fa9e0" />
+                  <path d={`M-360 40Q-200 30 -80 ${-h * 0.6}Q0 ${-h} 80 ${-h * 0.9}Q150 ${-h * 0.8} 150 ${-h * 0.5}Q110 ${-h * 0.62} 80 ${-h * 0.4}Q60 ${-h * 0.1} 120 40Z`} fill="url(#sea)" />
+                  <path d={`M-300 30Q-180 20 -100 ${-h * 0.4}`} fill="none" stroke="#c8f4ff" strokeWidth={8} strokeLinecap="round" opacity={0.8} />
+                  <path d={`M-200 34Q-120 28 -60 ${-h * 0.2}`} fill="none" stroke="#c8f4ff" strokeWidth={6} strokeLinecap="round" opacity={0.6} />
                   <path d={`M-80 ${-h * 0.6}Q0 ${-h} 80 ${-h * 0.9}Q150 ${-h * 0.8} 150 ${-h * 0.5}Q110 ${-h * 0.62} 80 ${-h * 0.4}`} fill="none" stroke="#ffffff" strokeWidth={16} strokeLinecap="round" />
                   {[...Array(5)].map((_, k) => (
                     <circle key={k} cx={120 + k * 14} cy={-h * 0.5 + 20 + k * 12 + ((t * 60 + k * 17) % 30)} r={6} fill="#ffffff" stroke="none" />
@@ -960,7 +962,7 @@ const S6: React.FC<T> = ({t}) => {
       {mapOn > 0 && (
         <g opacity={mapOn}>
           <rect width={1920} height={1080} fill="#f4fbff" opacity={0.62} />
-          <g transform={`translate(860 ${mix(600, 500, mapOn)}) scale(${mix(0.9, 1, mapOn)})`}>
+          <g transform={`translate(${mix(860, 960 - (PANG.india[1] * S) * 2.1, pr(t, region - 0.3, gond + 0.3, eio))} ${mix(mix(640, 560, mapOn), 560 - (PANG.india[2] * S) * 2.1, pr(t, region - 0.3, gond + 0.3, eio))}) scale(${mix(0.9, 1.25, mapOn) * mix(1, 1.7, pr(t, region - 0.3, gond + 0.3, eio))})`}>
             <MapSet
               poses={{southAmerica: PANG.southAmerica, africa: PANG.africa, madagascar: PANG.madagascar, india: PANG.india, antarctica: PANG.antarctica, australia: PANG.australia}}
               x={0}
@@ -1183,11 +1185,10 @@ const S8: React.FC<T> = ({t}) => {
                 return (
                   <g key={i} transform={`translate(${X} ${Y}) scale(${k * 0.55})`}>
                     {i === 0 && <Orb t={t} x={0} y={0} r={50} sun />}
-                    {i === 1 && <Elephant x={0} y={0} s={0.5} />}
-                    {i === 2 && (
+                    {i > 0 && (
                       <g stroke={INK} strokeWidth={4}>
-                        <circle r={46} fill="#eaf4ff" />
-                        <path d="M-20 60l-8 24M0 60l-8 24M20 60l-8 24" stroke="#3aa0d8" strokeWidth={8} strokeLinecap="round" />
+                        {i === 2 && <path d="M-30 40l-10 26M0 40l-10 26M30 40l-10 26" stroke="#3aa0d8" strokeWidth={9} strokeLinecap="round" />}
+                        <path d="M-70 30Q-90 0 -60 -12Q-56 -50 -16 -46Q10 -76 44 -50Q84 -54 80 -16Q100 10 70 30Z" fill={i === 2 ? '#d8e6f4' : '#ffffff'} />
                       </g>
                     )}
                   </g>
@@ -1195,10 +1196,10 @@ const S8: React.FC<T> = ({t}) => {
               })}
           </Place>
           <Sun />
-          <Card t={t} a={notyet} b={weather - 0.1} x={960} y={200} s={64} r={-2}>
+          <Card t={t} a={notyet} b={weather + 0.2} x={960} y={200} s={64} r={-2}>
             Not yet.
           </Card>
-          <Card t={t} a={weather + 0.3} b={nine} x={900} y={200} s={56} r={2} c="#1a5a8a" bg="#eaf8ff">
+          <Card t={t} a={weather + 0.3} b={nine} x={940} y={200} s={60} r={2} c="#1a5a8a" bg="#eaf8ff">
             a weather man
           </Card>
         </g>
@@ -1276,8 +1277,8 @@ const S9: React.FC<T> = ({t}) => {
             <Chalk p={1} x={1000} y={300} s={0.17} cut={pr(t, cut - 0.2, cut + 0.4)} />
           </Hall>
           {t > sc - 0.35 && (
-            <g transform={`translate(${mix(1500, 1100, pr(t, sc - 0.35, sc + 0.2, eo))} ${420 + sn(t, 1.2) * 10})`}>
-              <Scissors x={0} y={0} s={1.2} open={snip} a={-160 + sn(t, 2) * 4} />
+            <g transform={`translate(${mix(1700, 1180, pr(t, sc - 0.35, sc + 0.2, eo))} ${380 + sn(t, 1.2) * 10})`}>
+              <Scissors x={0} y={0} s={1.7} open={snip} a={-160 + sn(t, 2) * 4} />
               <text x={130} y={-120} fontFamily={fontFamily} fontWeight={800} fontSize={150} fill={CORAL} stroke="#ffffff" strokeWidth={14} paintOrder="stroke" transform={`rotate(${sn(t, 1.4) * 8} 170 -170)`}>
                 ?
               </text>
@@ -1458,26 +1459,44 @@ const S11: React.FC<T> = ({t}) => {
           </linearGradient>
         </defs>
         <rect x={-100} y={-1500} width={2120} height={1560} fill="url(#upper)" />
-        <rect x={-100} y={-1500} width={2120} height={180} fill="#e8f8ff" />
-        <path d={`M-100 -1320${[...Array(12)].map((_, i) => `q90 ${-18 + 6 * sn(t, 1.4, i * 0.1)} 180 0`).join('')}V-1290H-100Z`} fill="#bfeaff" />
-        <Ship t={t} x={mix(700, 1100, pr(t, L(11), found, lin))} y={-1330} />
+        <rect x={-100} y={-1500} width={2120} height={330} fill="#e8f8ff" />
+        <path d={`M-100 -1170${[...Array(12)].map((_, i) => `q90 ${-18 + 6 * sn(t, 1.4, i * 0.1)} 180 0`).join('')}V-1140H-100Z`} fill="#bfeaff" />
+        <Ship t={t} x={mix(700, 1100, pr(t, L(11), found, lin))} y={-1180} />
+        {/* a shoal of small fish */}
+        {[...Array(14)].map((_, i) => {
+          const fx = ((t - L(11)) * 120 + rnd(i) * 600 + i * 40) % 2400 - 200,
+            fy = -700 + rnd(i * 3) * 300 + sn(t, 2, i * 0.1) * 12;
+          return (
+            <g key={i} transform={`translate(${fx} ${fy}) scale(${0.8 + rnd(i * 5) * 0.6})`} stroke={INK} strokeWidth={3}>
+              <path d="M-30 0Q0 -18 26 0Q0 18 -30 0ZM-30 0L-44 -12V12Z" fill={i % 3 ? '#ffd23a' : '#ff8f7a'} />
+              <circle cx={14} cy={-3} r={3} fill={INK} stroke="none" />
+            </g>
+          );
+        })}
         {[0, 1, 2, 3].map((i) => {
           const d = ((t - ships + i * 0.5) % 2) / 2;
           return t > ships - 0.4 ? (
-            <path key={i} d={`M${mix(700, 1100, pr(t, L(11), found, lin)) - 260 * d - 40} ${-1260 + d * 1300}Q${mix(700, 1100, pr(t, L(11), found, lin))} ${-1200 + d * 1340} ${mix(700, 1100, pr(t, L(11), found, lin)) + 260 * d + 40} ${-1260 + d * 1300}`} stroke="#ffffff" strokeWidth={8} fill="none" opacity={(1 - d) * 0.7} />
+            <path key={i} d={`M${mix(700, 1100, pr(t, L(11), found, lin)) - 260 * d - 40} ${-1110 + d * 1150}Q${mix(700, 1100, pr(t, L(11), found, lin))} ${-1050 + d * 1190} ${mix(700, 1100, pr(t, L(11), found, lin)) + 260 * d + 40} ${-1110 + d * 1150}`} stroke="#ffffff" strokeWidth={10} fill="none" opacity={(1 - d) * 0.8} />
           ) : null;
         })}
         {[...Array(6)].map((_, i) => (
           <path key={i} d={`M${200 + i * 300} -1300L${120 + i * 300} -100L${260 + i * 300} -100Z`} fill="#ffffff" opacity={0.08 + 0.04 * sn(t, 3, i * 0.2)} />
         ))}
         <Place id="seabed" v={v} d={1} />
+        <defs>
+          <linearGradient id="seam" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#2f8cbf" />
+            <stop offset="1" stopColor="#2f8cbf" stopOpacity="0" />
+          </linearGradient>
+        </defs>
+        <rect x={-100} y={-60} width={2120} height={220} fill="url(#seam)" />
         {/* under the floor: the mantle, turning */}
         <g>
           <rect x={-100} y={1060} width={2120} height={80} fill="url(#crust)" stroke={INK} strokeWidth={5} />
           <rect x={-100} y={1140} width={2120} height={600} fill="url(#magma)" />
           <Loops x={960} y={1400} w={1800} h={460} turn={turn} />
+          <path d={`M900 1400Q${940 + sn(t, 1.3) * 20} 1200 950 1040Q${960 - sn(t, 1.3) * 20} 1200 1000 1400Z`} fill="#fff1a8" opacity={0.7} />
           <Glow x={950} y={1150} r={260} c="#fff1a8" o={0.6 + 0.2 * sn(t, 1)} />
-          <path d="M930 1060L950 1000L975 1060" fill="#ffb04a" stroke={INK} strokeWidth={4} />
         </g>
       </g>
       <Bubbles t={t} n={26} />
@@ -1555,7 +1574,8 @@ const S12: React.FC<T> = ({t}) => {
                 {[...Array(16)].map((_, k) => {
                   const x0 = ((flow + k * 90) % 1440) * 1,
                     X = 960 + side * (x0 + 20);
-                  return <rect key={k} x={side > 0 ? X : X - 90} y={840} width={90} height={60} fill={k % 2 ? '#7fb8d0' : '#b8e0ee'} stroke={INK} strokeWidth={3} />;
+                  const hot = cl(1 - x0 / 260);
+                  return <rect key={k} x={side > 0 ? X : X - 90} y={840} width={90} height={60} fill={mixc(k % 2 ? '#7fb8d0' : '#b8e0ee', '#ffb04a', hot)} stroke={INK} strokeWidth={3} />;
                 })}
                 <g transform={`translate(${960 + side * 380} 800)`} opacity={pr(t, push - 0.2, push + 0.3)}>
                   <path d={`M${-side * 60} 0h${side * 120}`} stroke="#ffffff" strokeWidth={16} strokeLinecap="round" />
@@ -1581,6 +1601,7 @@ const S12: React.FC<T> = ({t}) => {
             <SunStripe t={t} />
             {/* the young Atlantic between them */}
             <g transform={`translate(${RUG[0]} ${RUG[1]})`}>
+              <ellipse cx={((sa[1] - 30) * S) / 2} cy={60 * S} rx={(Math.abs(sa[1]) * 0.5 + 40) * S} ry={300 * S} fill="url(#sea)" stroke="#fffaf0" strokeWidth={8} opacity={0.95} />
               <Piece n="africa" x={0} y={0} s={S} uid="a12" />
               <path d={RIDGE} transform={`translate(${(sa[1] - PANG.southAmerica[1]) * S * 0.5} 0) scale(${S})`} stroke="#ffb04a" strokeWidth={8} fill="none" strokeDasharray="14 10" opacity={pr(t, pulled, pulled + 0.6)} />
               <Piece n="southAmerica" x={sa[1] * S} y={sa[2] * S} r={sa[0]} s={S} uid="b12" />

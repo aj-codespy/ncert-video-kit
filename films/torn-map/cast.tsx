@@ -568,7 +568,8 @@ export const Scissors: React.FC<{x: number; y: number; s?: number; open?: number
   <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`} stroke={INK} strokeWidth={5} strokeLinejoin="round">
     {[-1, 1].map((k) => (
       <g key={k} transform={`rotate(${k * open * 16})`}>
-        <path d={`M0 0L200 ${k * -10}L20 ${k * 14}Z`} fill="#dfe8f2" />
+        <path d={`M-10 ${k * -4}L230 ${k * -6}Q240 ${k * 2} 226 ${k * 8}L10 ${k * 26}Z`} fill="#e8eef6" />
+        <path d={`M20 ${k * 4}L220 ${k * -2}`} stroke="#ffffff" strokeWidth={4} />
         <ellipse cx={-80} cy={k * 34} rx={46} ry={30} fill="none" stroke={CORAL} strokeWidth={18} />
         <ellipse cx={-80} cy={k * 34} rx={46} ry={30} fill="none" stroke={INK} strokeWidth={4} />
       </g>
@@ -586,7 +587,8 @@ export const Loops: React.FC<{x: number; y: number; w: number; h: number; turn: 
         dir = k % 2 ? 1 : -1;
       return (
         <g key={k}>
-          <ellipse cx={cx} cy={0} rx={rx} ry={ry} fill="none" stroke="#fff1c8" strokeWidth={10} opacity={0.5} />
+          <ellipse cx={cx} cy={0} rx={rx} ry={ry} fill="none" stroke="#fff1c8" strokeWidth={34} opacity={0.35} />
+          <ellipse cx={cx} cy={0} rx={rx * 0.55} ry={ry * 0.55} fill="#e2483a" opacity={0.25} />
           {[...Array(10)].map((_, i) => {
             const g = (i / 10) * Math.PI * 2 + turn * dir * Math.PI * 2;
             const px = cx + Math.cos(g) * rx,
@@ -595,7 +597,7 @@ export const Loops: React.FC<{x: number; y: number; w: number; h: number; turn: 
             const ta = (Math.atan2(Math.cos(g) * ry * dir, -Math.sin(g) * rx * dir) * 180) / Math.PI;
             return (
               <g key={i} transform={`translate(${px} ${py}) rotate(${ta})`}>
-                <path d="M-22 -14L16 0L-22 14Z" fill={i % 2 ? '#ffe08a' : '#fff6d8'} stroke={INK} strokeWidth={3} strokeLinejoin="round" opacity={0.9} />
+                <path d="M-34 -24L26 0L-34 24L-20 0Z" fill={i % 2 ? '#ffe08a' : '#fff6d8'} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
               </g>
             );
           })}
