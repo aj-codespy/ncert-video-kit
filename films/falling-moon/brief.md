@@ -54,3 +54,11 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Everything drawn in code must obey the physics: equal drops at equal times, an orbit computed on a circle, the globe large. Say "not to scale" when the Earth, the Moon and the mountain share a picture. The ball is a red cricket ball with a white seam and a determined little face. Space is bright cobalt with pale stars, not black. The orbit is real only without air: line 6 says so.
+
+## What the painted pictures really show
+
+- Her face is blank in every pose: draw eyes, brows and mouth. In `run` she is almost in profile.
+- The ball is in her hand in `run` (low, left) and `leap` (high, left). In `release` both hands are empty: your ball leaves from the lower right fist.
+- `peak` is a cricket ground on top of a very high mountain above the clouds: the cannon-ball mountain of the thought experiment. `clouds` shows the round edge of the Earth. `stadium` and `orchard` both have a small painted Moon in the sky, upper right: never draw a second one there; point the camera at the painted one, or crop it out.
+- `station` has a round window with the Earth's edge in it: she floats in front of it with `float`.
+- `plain` and `orchard` have a few dark grass strokes in a bottom corner that can look like a signature: keep the bottom 4% out of frame.

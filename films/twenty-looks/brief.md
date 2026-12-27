@@ -52,3 +52,10 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 The bar of one million books is the main diagram: draw it in code and compute every step of the real binary search for 731,406 (lowest 1, highest 1,000,000, middle rounded down) so that every number shown is true; the counter must end at the real number of looks (20 or fewer, and the script says twenty: show the full count of the algorithm, and if it is smaller, show "at most 20"). Book numbers are drawn on ribbons. Lal's counter runs on through the whole film, one book a second, and reaches 219 at the end of the last line.
+
+## What the painted pictures really show
+
+- The queen and Bina have blank faces: draw eyes, brows and mouth. In `bina_skate` she is in profile (nose at the right): one eye only. Lal is painted with nose, brows, glasses and beard: draw only his eyes behind the glasses.
+- Bina skates to the right in `bina_skate` and points to the left in `bina_stop`. `queen_sit` has no chair: put a throne you draw behind her, or stand her on the gold carpet of `throne`.
+- `bookroad` is one long street of giant books running to the horizon on the right: the best stage for "one million books", for cutting it in half, and for Lal at the far left.
+- `mapview` is an empty cream board with a gold frame, for the number line and the halving. `reading` has a big open blank book in front: the pages are yours to write on.

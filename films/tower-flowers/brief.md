@@ -51,3 +51,12 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 The tower is drawn in code, always the same: a slim rose-sandstone minar of 30 m with four balconies and a white dome. Draw it to scale with Zara (1.5 m to the eye) and the distances 28.5 m and 16.5 m in the diagram shots. Angles on screen must be computed from the real positions. No real monument.
+
+## What the painted pictures really show
+
+- Zara's face is blank in every pose: draw eyes, brows and mouth. In `zara_write` she is in profile looking down to the right: one eye only.
+- The flower man is fully painted (glasses, brows, white moustache, closed mouth): draw only small eyes behind the glasses, nothing else.
+- `zara_sight` holds a pale straw up to her eye, rising to the right at about 20 degrees. When the line of sight must be steeper, turn the straw's line you draw, or turn the whole pose a little: the straw and the sight line must be ONE line.
+- `zara_write` has a short chalk stroke at her chalk tip: your chalk lines start there.
+- There is NO tower in any picture: you draw the minar of the note above yourself, in the same ink line, soft shading and warm light as `square`, and it must be the same tower in `square` and `evening` (both show the same square from the same spot, so the camera can stay still while day turns to evening).
+- `towerdetail` is open sky with two small flags on poles at the bottom edge, far apart: a good sky behind the dome when the camera is up at the top. Let your dome stand between the flags, or crop them out.

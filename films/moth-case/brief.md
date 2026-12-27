@@ -53,3 +53,11 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 The moths, the robin and the wall of a hundred moths are drawn in code. The numbers on the wall must be computed from a simple rule and labelled "a model". Moths are peppered: pale with black specks, or all dark; the pattern should match the bark so well that the hiding really works on screen. The bird is charming, never cruel: a moth just goes out like a light.
+
+## What the painted pictures really show
+
+- The detective has painted round glasses and brows but no eyes and no mouth: draw small eyes behind the lenses and a mouth. In `think` her hand covers her mouth, in `hide` the binoculars cover her eyes: draw nothing there.
+- `magnify` holds a big magnifying glass, lens up and to the right: when it shows a moth, draw the moth inside that lens, larger.
+- `palewood` and `sootwood` are the same path with the same trees, before and after the soot: cut or wipe from one to the other with the camera still. `cleanwood` is a similar path in new green.
+- `bark_light` and `bark_dark` are close-ups of bark, for moths that are hard to see. `bark_dark` still has a few pale lichens and moss on it: lay soot over them (dark, soft, following the bark), because in the sooty years the lichens were gone.
+- No moth is painted anywhere: you draw every moth, always the same shape, pale peppered or black, with wings that open and close.
