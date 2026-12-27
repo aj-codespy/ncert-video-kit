@@ -479,7 +479,7 @@ export const Meter: React.FC<{t: number; x: number; y: number; s?: number; v: nu
       {ticks.map((q) => (
         <g key={q}>
           <path d={`M${Math.cos(g(q)) * 108} ${40 + Math.sin(g(q)) * 108}L${Math.cos(g(q)) * 128} ${40 + Math.sin(g(q)) * 128}`} stroke={NAVY} strokeWidth={5} />
-          <text x={Math.cos(g(q)) * 88} y={52 + Math.sin(g(q)) * 88} textAnchor="middle" fontFamily={fontFamily} fontWeight={700} fontSize={22} fill={NAVY}>
+          <text x={Math.cos(g(q)) * 88} y={52 + Math.sin(g(q)) * 88} textAnchor="middle" fontFamily={fontFamily} fontWeight={700} fontSize={28} fill={NAVY}>
             {q}
           </text>
         </g>

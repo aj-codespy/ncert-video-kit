@@ -237,8 +237,8 @@ const S1: React.FC<T> = ({t}) => {
         {/* where did it go? A question mark curls out of the dead torch */}
         {t > where - 0.1 && (
           <g>
-            <path d={`M${px + 60} ${py - 20}C${px + 160} ${py - 140} ${px - 60} ${py - 260} ${px + 80} ${py - 360}`} stroke="#fffaf0" strokeWidth={10} fill="none" strokeLinecap="round" pathLength={1} strokeDasharray={`${pr(t, where - 0.1, where + 0.7)} 2`} opacity={0.85} />
-            <Quest t={t} x={px + 90} y={py - 400} s={0.6} p={popIn(t, where + 0.5)} c="#fffaf0" />
+            <path d={`M${px - 70} ${py + 4}C${px - 150} ${py - 90} ${px - 210} ${py + 70} ${px - 280} ${py - 30}`} stroke="#fffaf0" strokeWidth={10} fill="none" strokeLinecap="round" pathLength={1} strokeDasharray={`${pr(t, where - 0.1, where + 0.7)} 2`} opacity={0.85} />
+            <Quest t={t} x={px - 300} y={py - 70} s={0.6} p={popIn(t, where + 0.5)} c="#fffaf0" />
           </g>
         )}
       </Place>
@@ -309,7 +309,7 @@ const S2: React.FC<T> = ({t}) => {
             const fly2 = pr(t, exactly - 0.15, exactly + 0.2, eio);
             return (
               <g>
-                {onPan && <DryCell t={t} x={mix(hx + 10, lx, fly2)} y={mix(hy, ly - 4, fly2) - Math.sin(fly2 * Math.PI) * 140} h={110} />}
+                {onPan && <DryCell t={t} x={mix(hx + 10, lx, fly2)} y={mix(hy, ly - 4, fly2) - Math.sin(fly2 * Math.PI) * 420} h={110} />}
                 {t > mango - 0.1 && mangoOut < 1 && <Mango x={mix(rx, rx + 380, mangoOut)} y={mix(ry - 600, ry - 34, mangoIn) - Math.sin(mangoOut * Math.PI) * 300 + mangoOut * 200} s={0.8} a={mangoOut * 300} />}
                 {t > exactly && (
                   <g transform={`translate(${rx} ${ry - 4})`}>
@@ -745,12 +745,12 @@ const S6: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="cellar" v={v} d={1}>
-        <Kid t={t} id="kabir_weigh" x={KX} y={KY} gh={KH} mood={t > betrayed ? 'sour' : 'worry'} lx={t > betrayed ? 0.3 : -0.8} ly={t > betrayed ? -0.2 : 0.4} />
+        <Kid t={t} id="kabir_weigh" x={KX} y={KY} gh={KH} mood={t > dark ? 'worry' : t > betrayed ? 'shock' : 'calm'} lx={t > betrayed ? 0.3 : -0.8} ly={t > betrayed ? -0.2 : 0.4} />
         <Torch t={t} x={hx + 20} y={hy - 22} s={0.9} a={-8} face={t > betrayed ? 'worry' : 'calm'} />
         <Quest t={t} x={hx + 30} y={hy - 260} s={0.75} p={popIn(t, dark)} />
         {/* a cricket chirps */}
         {t > betrayed + 0.4 && (
-          <g transform={`translate(1150 930)`}>
+          <g transform={`translate(1130 748) scale(1.35)`}>
             <path d="M-30 0Q0 -24 34 -4Q10 10 -30 0Z" fill="#6a8a3a" stroke={INK} strokeWidth={4} />
             <path d="M24 -10l26 -40M18 -12l10 -46" stroke={INK} strokeWidth={3} />
             {[0, 1].map((i) => (
@@ -1306,7 +1306,7 @@ const S12: React.FC<T> = ({t}) => {
       : fly(t, [[ions, 1170, 780, 1.45], [walk, 1170, 760, 1.5], [neutral, 1170, 780, 1.45], [bridge, 1170, 800, 1.35], [LE(12) + 0.8, 1170, 800, 1.3]]);
   const sPlus = shot === 0 ? pr(t, plus - 0.3, plus + 0.6) : 1 - pr(t, walk, neutral + 0.3);
   const sMinus = shot === 0 ? pr(t, minus - 0.3, minus + 0.6) : 1 - pr(t, walk, neutral + 0.3);
-  const halt = shot === 0 ? (t < stops ? mix(0.6, 0.15, pr(t, L(12), stops)) * (0.85 + 0.15 * Math.abs(sn(t, 0.17))) : 0) : pr(t, neutral - 0.2, neutral + 0.3);
+  const halt = shot === 0 ? (t < stops ? mix(0.38, 0.06, pr(t, L(12), stops)) * (0.85 + 0.15 * Math.abs(sn(t, 0.17))) : 0) : pr(t, neutral - 0.2, neutral + 0.3);
   // the electrons keep an exact position: they slow, stop, and later go on
   const flowAt = (tt: number) => {
     const a = L(12) - 1;
@@ -1548,7 +1548,7 @@ const S14: React.FC<T> = ({t}) => {
           const right = i >= 3,
             k = right ? i - 3 : i,
             ln = lean * (1 - pr(t, no - 0.6, no));
-          return ln <= 0 ? null : <Cousin key={i} t={t} x={right ? 2060 - 300 * ln - k * 120 : -140 + 300 * ln + k * 120} y={1180 - (k % 2) * 30} h={480 - k * 40} seed={i + 4} o={0.6 * ln} bob={0.15} lean={right ? -14 : 14} />;
+          return ln <= 0 ? null : <Cousin key={i} t={t} x={right ? 2040 - 220 * ln - k * 95 : -120 + 220 * ln + k * 95} y={1120 - (k % 2) * 24} h={340 - k * 30} seed={i + 4} o={0.95 * ln} bob={0.15} lean={right ? -14 : 14} />;
         })}
       {t > dead && t < no && <Quest t={t} x={1400} y={420} s={0.7} p={popIn(t, dead)} />}
       <Pop t={t} a={eq} b={recap - 0.1} x={1320} y={300} s={92} c="#ffd23a">
@@ -1563,8 +1563,8 @@ const S14: React.FC<T> = ({t}) => {
           </text>
           {['Zinc gives electrons, copper takes', 'Electrons go round, none used up', 'The push falls to zero: equilibrium', 'A salt bridge keeps both neutral'].map((r, i) => (
             <g key={i} opacity={pr(t, recap + 0.5 + i * 0.4, recap + 0.9 + i * 0.4)}>
-              <circle cx={1150} cy={248 + i * 76} r={22} fill="#ffd23a" stroke={NAVY} strokeWidth={4} />
-              <text x={1150} y={258 + i * 76} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={28} fill={NAVY}>
+              <circle cx={1150} cy={248 + i * 76} r={25} fill="#ffd23a" stroke={NAVY} strokeWidth={4} />
+              <text x={1150} y={259 + i * 76} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={31} fill={NAVY}>
                 {String(i + 1)}
               </text>
               <text x={1190} y={259 + i * 76} fontFamily={fontFamily} fontWeight={700} fontSize={31} fill={NAVY}>
