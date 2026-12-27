@@ -99,20 +99,29 @@ The chapter was read in full, words and pictures, from the official file `ncert.
 
 ## The wall: one line for the whole film
 
-Seen from the side, the wall is one upright line in the world of `stage`: **`WALL = 1180`**. Inside the palace is left, outside is right. The door is in the wall, with its knob at **(1180, 600)**.
+Seen from the side, the wall is one upright line in the world of `stage`: **`WALL = 1060`** (in `cast.tsx`). Inside the palace is left, outside is right. The door is in the wall, with its knob at **(1060, 610)**.
 
-1. **The palms decide where he stands, not his feet.** After `grid`, read the pixel of the flat palm (the skin that touches) in `far`, `near` and `one`. Then `x = WALL - (px - W/2) * k`, with `k = gh / height of the ruler person`; when he is flipped, `x = WALL + (px - W/2) * k`. Never place these three poses by eye.
-2. **The painting and the boy move together.** `Place` normally has `d={0.4}`: then the stage slides behind him when the camera moves, and the wall seems to walk. In every shot with the wall use `<Place id="stage" v={v} d={1}>` and put the boy **inside** it as a child, with `fly(..., 0)` so that nothing drifts. Keep the zoom at 1.06 or more, so that the picture edge never pushes the camera.
-3. **The hands stay, the body moves.** This is the whole illusion. Move him only with changes that keep the line `x = WALL` still: `translate(WALL 0) matrix(sx, k, 0, 1, 0, 0) translate(-WALL 0)`, with `sx` from 0.94 to 1.05 and a skew `k` of at most 0.03. Never use `a` (the lean of `Kid`) in these poses: it turns about the feet and pulls the palms off the wall.
-4. **`one`, `far` and `near` share the upper palm**, at the height of his forehead. Each change between them is a swap in one frame, `far` to `near` at the moment when `far` has come as close as it goes. The upper palm must also stay at the same height: correct it by scaling him up or down from the floor by at most 4%.
-5. **If the two palms in a picture are not on one upright line**, turn that picture a little first until they are (2 degrees at most). If it needs more, the sheet has to be made again.
-6. **The order of a touch** (TEAK): he looks at the place, the soft hand goes there, it stops dead and flat, fingers up, wrist at a right angle, one small dry sound. Only then does the body move. To leave: first the heel of the hand, last the fingertips. When a hand moves to a new place, the body stays still. A hand never slides along the wall.
-7. **He looks at the thing before he touches it**, every time: wall, scissors, knob, suitcase. Turn the eyes with `lx`, about a third of a second earlier.
-8. **Other fixed points:** the rope hangs at x = 820 and the upper fist does not move until it is cut. The handle of the suitcase stays at one point until his knees and back have done their work; then it gives in small jerks.
-9. **Nothing is drawn where he touches the wall**, except a thin dotted line for one second in scenes 7, 8 and 16.
-10. **Test it.** Put the palm positions in one function, and check for every frame of scenes 7, 9, 12, 15 and 16 that each touching palm is within 1 pixel of `WALL`. Two exceptions, both on purpose: the bad wall in scene 7, and the palm that pushes the open door in scene 9.
+1. **The hands stay, the body moves.** This is the whole illusion. `WallBoy` draws the painted body of `far`, `near` or `one` with its arms cut off, and draws both arms in code, from the shoulder to the hand. A palm that touches has distance 0 from the line, so nothing the body does can pull it off. The painted arms are not used.
+2. **`s` moves him:** how far his shoulder is from the wall. His feet stay where they are, he leans. `far` becomes `near` at one point of that movement (`pump`).
+3. **The same two handprints all evening:** the palms rest at `HIGH` and `LOW` in every scene (60 lower in the scenes that use only `near`).
+4. **The painting and the boy move together.** In every shot with the wall he is a child of the painting, so nothing can slide against the back wall. Keep the zoom at 1.06 or more.
+5. **The order of a touch** (TEAK): he looks at the place, the soft hand goes there, it stops dead and flat, fingers up, one small dry sound. Only then does the body move. To leave: first the heel of the hand, last the fingertips. A hand never slides along the wall.
+6. **He looks at the thing before he touches it**, every time: wall, scissors, knob, suitcase.
+7. **Nothing is drawn where he touches the wall**, except a thin dotted line for a moment in scenes 7, 8 and 16.
+8. **Tested** at 60 frames a second in scenes 0, 7, 8, 9, 12, 15 and 16: every flat palm is 0.0 pixels from the line. Two exceptions, both on purpose: the bad wall in scene 7, and the fist on the door in scene 9.
 
 ## Shot plan, scene by scene
+
+This was the plan. `scenes.tsx` is the film. What changed while building:
+
+- **6:** Mic himself folds down to the floor boards to look for the scissors.
+- **8:** on *build* the edges of a staircase and other things stand behind the boy; on *But* they fall down.
+- **9:** he pulls the door towards him, so his arm never has to stretch. There is no close-up for the wiping of the feet.
+- **10, 14:** the suitcase stands beside him and he pulls it by the handle at its end. For a moment we see its edges, with one feather in it.
+- **12:** the child in row two holds a pearl stone, for on *alone* the audience is building too.
+- **13:** the crown, the spear and the stick in the mirrors are only dotted edges: nobody has dressed him up.
+- **14:** the visitors rise in front of their seats; there is no handbag.
+- **18:** the audience claps with arms up.
 
 Scene number = line number in `script.txt`, from 0. **Bold** words are the spoken words that start a move. `names` are painted places and poses.
 
@@ -135,7 +144,7 @@ Scene number = line number in `script.txt`, from 0. **Bold** words are the spoke
 **3**
 - `wings`, his wish: chairs, a lamp, a sword and a door stand around him. On **words** a speech bubble bursts, on **things** everything flies up on ropes. On **India** the sign *Mukaabhinaya · मूकाभिनय*
 - `stage_blur`: on **see** he holds up an empty hand (`snip`) and follows it with his eyes; Mic leans in to look, and there is nothing
-- `stage`, wide: on **wall** the `palace` canvas slides in behind him, on **nothing** it slides away again. A slow push into the empty air at x = 1180
+- `stage`, wide: on **wall** the `palace` canvas slides in behind him, on **nothing** it slides away again. A slow push into the empty air at x = 1060
 - *Joke: Mic checks behind the empty hand.*
 
 **4**
@@ -170,7 +179,7 @@ Scene number = line number in `script.txt`, from 0. **Bold** words are the spoke
 
 **9**
 - `stage`, right side: on **away** he looks at the exit. On **would** Mic is already there, with a hat on. On **turns** the boy goes back (`walk`, flipped)
-- Close-up on `stage_blur`: on **handle** the hand closes on a knob that is not there and turns it. The fist stays at (1180, 600)
+- Close-up on `stage_blur`: on **handle** the hand closes on a knob that is not there and turns it. The fist stays at (1060, 610)
 - `stage`, wide: on **opens** `one`, flipped, pushes the door: the palm travels on the curve of a door, and comes back. On **back** he steps inside, on **wipes** he wipes both feet. `hall`: on **nods** the child gives one slow nod, and then the whole row
 - *Joke: Mic wipes his feet too. He has only a stand.*
 
@@ -201,7 +210,7 @@ Scene number = line number in `script.txt`, from 0. **Bold** words are the spoke
 - `hall`, front row, close: on **Japan** she leans in, on **Brazil** he leans in; on **laughing** `pair`, shaking, sliding down behind the seats
 - `stage`: on **suitcase** `pull` again, half a step further than in scene 10
 - `hall`: on **every** the whole front row bends its knees and leans back with him
-- *Joke: he lifts her tiny handbag as if it were full of iron.*
+- *Joke: Mic keeps well away from a case that is not there.*
 
 **15**
 - `stage`, wide: on **free** he is outside (right of the line), arms open (`big`), in a warm light. On **back** he turns to the wall

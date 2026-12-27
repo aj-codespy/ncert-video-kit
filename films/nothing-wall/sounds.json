@@ -1,0 +1,105 @@
+[
+  {"on": "0:silence", "play": "creak", "gain": 0.25},
+  {"on": "0:narrator", "plus": -0.1, "play": "ding", "gain": 0.35, "pan": -0.4},
+  {"on": "0:hard", "plus": -0.4, "play": "pop", "gain": 0.3, "times": 7, "every": 0.09, "pan": -0.2},
+
+  {"on": "1:four", "play": "bell", "with": [660, 0.9], "gain": 0.3},
+  {"on": "1:minutes", "play": "tick", "gain": 0.4, "times": 6, "every": 0.5},
+  {"on": "1:stuck", "play": "creak", "gain": 0.4, "pan": -0.2},
+  {"on": "1:traffic", "play": "bell", "with": [311, 0.3], "gain": 0.3, "pan": 0.4, "times": 2, "every": 0.23},
+  {"on": "1:now", "play": "blub", "gain": 0.4, "pan": -0.2},
+
+  {"on": "2:shirt", "play": "ding", "gain": 0.25},
+  {"on": "2:trousers", "play": "ding", "gain": 0.25},
+  {"on": "2:face", "play": "pop", "gain": 0.4, "times": 3, "every": 0.27},
+  {"on": "2:mime", "play": "bell", "with": [523, 1.6], "gain": 0.4},
+
+  {"on": "3:words", "play": "pop", "gain": 0.6, "pan": -0.3},
+  {"on": "3:things", "play": "whoosh", "gain": 0.45, "times": 4, "every": 0.09},
+  {"on": "3:called", "plus": -0.1, "play": "creak", "gain": 0.35},
+  {"on": "3:palace", "play": "boom", "gain": 0.45},
+  {"on": "3:out", "plus": 0.1, "play": "whoosh", "gain": 0.45, "pan": -0.4},
+
+  {"on": "4:opens", "plus": -0.1, "play": "whoosh", "gain": 0.4},
+  {"on": "4:snips", "plus": 0.1, "play": "snip", "gain": 0.6, "times": 3, "every": 0.38},
+  {"on": "4:look", "play": "creak", "gain": 0.25},
+  {"on": "4:rabbit", "play": "pop", "gain": 0.5, "pan": 0.2},
+
+  {"on": "5:scissors", "plus": -0.3, "play": "fizz", "gain": 0.3},
+  {"on": "5:scissors", "plus": 0.3, "play": "blub", "gain": 0.4},
+  {"on": "5:become", "play": "boom", "gain": 0.35},
+  {"on": "5:use", "play": "ding", "gain": 0.4},
+  {"on": "5:fingers", "play": "bell", "with": [784, 1.0], "gain": 0.3},
+
+  {"on": "6:thumb", "play": "tick", "gain": 0.4},
+  {"on": "6:open", "play": "creak", "gain": 0.25},
+  {"on": "6:close", "play": "snip", "gain": 0.7},
+  {"on": "6:drops", "plus": 0.42, "play": "boom", "gain": 0.6},
+  {"on": "6:land", "play": "boom", "gain": 0.6},
+  {"on": "6:land", "plus": 0.1, "play": "creak", "gain": 0.4, "times": 2, "every": 0.25},
+
+  {"on": "7:flat", "plus": 0.04, "play": "tick", "gain": 0.7, "pan": 0.1},
+  {"on": "7:other", "plus": 0.1, "play": "tick", "gain": 0.7, "pan": 0.1},
+  {"on": "7:line", "play": "rise", "gain": 0.3},
+  {"on": "7:not", "play": "boom", "gain": 0.35},
+  {"on": "7:curtain", "plus": -0.4, "play": "whoosh", "gain": 0.5},
+
+  {"on": "8:itches", "play": "shiver", "gain": 0.4},
+  {"on": "8:through", "play": "crack", "gain": 0.45},
+  {"on": "8:gasps", "play": "pop", "gain": 0.35, "times": 6, "every": 0.07, "pan": 0.2},
+  {"on": "8:but", "play": "blub", "gain": 0.4},
+  {"on": "8:where", "play": "ding", "gain": 0.35},
+
+  {"on": "9:would", "plus": -0.4, "play": "tick", "gain": 0.35, "times": 2, "every": 0.35, "pan": 0.5},
+  {"on": "9:handle", "plus": 0.2, "play": "creak", "gain": 0.4},
+  {"on": "9:opens", "play": "creak", "gain": 0.6},
+  {"on": "9:wipes", "plus": -0.1, "play": "crack", "gain": 0.45},
+  {"on": "9:wipes", "plus": 0.25, "play": "fizz", "gain": 0.25, "times": 3, "every": 0.24},
+
+  {"on": "10:treasure", "play": "bell", "with": [880, 1.2], "gain": 0.3, "pan": -0.2},
+  {"on": "10:swings", "play": "whoosh", "gain": 0.25, "times": 2, "every": 0.6},
+  {"on": "10:down", "play": "boom", "gain": 0.65},
+  {"on": "10:red", "plus": 0.15, "play": "creak", "gain": 0.6},
+  {"on": "10:weight", "plus": 0.45, "play": "boom", "gain": 0.45},
+  {"on": "10:hurts", "play": "crack", "gain": 0.35, "pan": -0.5},
+
+  {"on": "11:everything", "play": "rise", "gain": 0.35},
+  {"on": "11:huge", "play": "pop", "gain": 0.5},
+  {"on": "11:exaggeration", "play": "bell", "with": [523, 1.2], "gain": 0.35},
+  {"on": "11:much", "plus": -0.5, "play": "pop", "gain": 0.45, "times": 4, "every": 0.06, "pan": -0.3},
+  {"on": "11:right", "play": "ding", "gain": 0.4},
+
+  {"on": "12:alone", "play": "ding", "gain": 0.35, "pan": 0.2},
+  {"on": "12:stone", "plus": -0.1, "play": "tick", "gain": 0.5, "times": 9, "every": 0.08},
+  {"on": "12:towers", "play": "rise", "gain": 0.4},
+  {"on": "12:moon", "play": "bell", "with": [1047, 1.8], "gain": 0.3},
+  {"on": "12:without", "play": "pop", "gain": 0.5, "times": 5, "every": 0.05},
+  {"on": "12:patting", "plus": -0.64, "play": "tick", "gain": 0.4, "times": 6, "every": 0.26},
+
+  {"on": "13:prince", "play": "bell", "with": [523, 0.8], "gain": 0.3, "pan": -0.4},
+  {"on": "13:guard", "play": "tick", "gain": 0.55, "times": 3, "every": 0.32},
+  {"on": "13:then#2", "play": "creak", "gain": 0.4, "pan": 0.4},
+  {"on": "13:changing", "play": "fizz", "gain": 0.35},
+
+  {"on": "14:visitors", "plus": -0.5, "play": "pop", "gain": 0.35},
+  {"on": "14:word", "play": "blub", "gain": 0.3, "pan": -0.3},
+  {"on": "14:heavy#2", "play": "boom", "gain": 0.55},
+
+  {"on": "15:free", "play": "bell", "with": [659, 1.4], "gain": 0.3},
+  {"on": "15:hand", "plus": 0.1, "play": "tick", "gain": 0.6},
+
+  {"on": "16:no", "plus": 0.35, "play": "whoosh", "gain": 0.35},
+  {"on": "16:no", "plus": 0.93, "play": "boom", "gain": 0.45, "pan": 0.2},
+  {"on": "16:hand", "play": "ding", "gain": 0.3},
+
+  {"on": "17:bang", "play": "boom", "gain": 0.8},
+  {"on": "17:truck", "play": "growl", "gain": 0.35},
+  {"on": "17:carry", "play": "tick", "gain": 0.35, "times": 4, "every": 0.24},
+  {"on": "17:palace", "play": "boom", "gain": 0.7},
+  {"on": "17:other", "play": "pop", "gain": 0.4},
+
+  {"on": "18:have", "play": "pop", "gain": 0.3, "times": 10, "every": 0.14},
+  {"on": "18:hundred", "play": "ding", "gain": 0.35},
+  {"on": "18:clapped", "play": "splat", "gain": 0.3, "times": 14, "every": 0.17},
+  {"on": "18:clapped", "play": "bell", "with": [784, 1.6], "gain": 0.3}
+]
