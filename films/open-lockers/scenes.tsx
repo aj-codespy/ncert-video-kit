@@ -835,11 +835,8 @@ const S8: React.FC<T> = ({t}) => {
         {t > nine - 0.4 && (
           <g transform={`translate(960 170) scale(${popIn(t, nine - 0.4)})`}>
             <rect x={-330} y={-70} width={660} height={140} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={5} />
-            <text x={-120} y={24} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={NAVY}>
-              {String(tally)}
-            </text>
-            <text x={110} y={24} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={t > odd ? MAG : NAVY}>
-              {t > odd ? '= ODD' : 'factors'}
+            <text x={0} y={24} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={t > odd ? MAG : NAVY}>
+              {t > odd ? '9 = ODD' : 'factors: ' + tally}
             </text>
           </g>
         )}
