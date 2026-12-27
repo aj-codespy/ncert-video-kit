@@ -1,1 +1,97 @@
-{}
+{
+ "tarahit": [
+  677,
+  1335,
+  "webp"
+ ],
+ "taraargue": [
+  705,
+  1194,
+  "webp"
+ ],
+ "taraidea": [
+  526,
+  1292,
+  "webp"
+ ],
+ "tararead": [
+  558,
+  1204,
+  "webp"
+ ],
+ "kabirwin": [
+  777,
+  1250,
+  "webp"
+ ],
+ "kabirmiss": [
+  1259,
+  863,
+  "webp"
+ ],
+ "gran": [
+  645,
+  1328,
+  "webp"
+ ],
+ "union": [
+  689,
+  1292,
+  "webp"
+ ],
+ "state": [
+  693,
+  1261,
+  "webp"
+ ],
+ "councillor": [
+  598,
+  1236,
+  "webp"
+ ],
+ "lane": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lane_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "across": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "unionhall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "statehall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "train": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "court": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "country": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "ward": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
