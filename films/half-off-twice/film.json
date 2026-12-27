@@ -1,0 +1,30 @@
+{
+ "title": "Why Isn't Fifty Percent Off, Twice, Free?",
+ "chapter": "8-hegp2-01",
+ "topic": "Percentages and Repeated Discounts",
+ "language": "en",
+ "voice": "british-female",
+ "speed": 1.05,
+ "budget": 2,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "percent",
+  "of what",
+  "discount",
+  "smaller whole",
+  "seventy-five percent",
+  "multiply what is left"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "3": 1.1,
+  "4": 0.9,
+  "12": 1.0,
+  "15": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a perfect plan in a very expensive shop, 120 BPM, E-flat major. Department-store jazz: vibraphone, brushed drums, walking bass, flute, cash-register bells. 0-30s gliding, sure of itself; 30-45s one beep and everything stops; 45-90s curious, neat, step by step; 90-130s the queue joins in, hand claps; 130-160s the tables turn: low sax; 160-200s smooth victory walk, ending on one raised eyebrow."
+ }
+}
