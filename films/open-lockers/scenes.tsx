@@ -22,7 +22,7 @@ const S0: React.FC<T> = ({t}) => {
     bell = wd(0, 'Locker', 2),
     X = LX(36);
   if (t < out) {
-    const v = fly(t, [[0, X + 60, 760, 2.15], [open + 0.4, X + 40, 800, 2.7], [c36 + 0.8, X + 20, 840, 3.6], [out, X + 40, 830, 3.3]]);
+    const v = knock(fly(t, [[0, X + 70, 740, 2.0], [open + 0.3, X + 30, 790, 2.55], [c36 + 0.8, X + 10, 845, 3.4], [out, X + 30, 835, 3.2]]), t, open + 0.15, 10, 0.5);
     const o = pr(t, open, open + 0.6, back) * (1 - pr(t, shut, shut + 0.5, eio)),
       lit = 0,
       n = Math.round(kf(t, [[c36 - 0.1, 0], [c36 + 1.2, 36]], lin));
@@ -32,11 +32,13 @@ const S0: React.FC<T> = ({t}) => {
         <Paint />
         <Hall t={t} v={v} open={(k) => (k === 36 ? o : 0)} inside={(k) => (k === 36 ? <CakeIn t={t} n={t < c36 - 0.1 ? 36 : n} lit={lit} /> : null)} glow={(k) => (k === 36 ? 0.3 + 0.2 * sn(t, 1.3) : 0)}>
           {o > 0.05 && <Glow x={X - 4} y={FLOOR - 60} r={150} c="#fff2b0" o={0.55 * o} />}
+          {o > 0.05 && <Shine x={X - 4} y={FLOOR - 70} n={12} r={700} o={0.55 * o * (1 - pr(t, c36 + 0.6, shut))} a={t * 25} />}
+          {t > open + 0.1 && t < open + 1.4 && <Sparks t={t} n={10} x={X - 90} y={FLOOR - 230} w={180} h={180} seed={1} r={14} />}
           <Who t={t} id="tara_watch" x={X + 170 - lean * 14} y={FLOOR + 52} h={TH} a={-lean * 3} mood={t > c36 ? 'happy' : 'calm'} lx={-1} ly={0.4} seed={0.2} />
           {t > c36 - 0.1 && t < shut + 0.3 && (
             <g transform={`translate(${X - 4} ${FLOOR - 190})`}>
-              <Plaque t={t} a={c36 - 0.1} b={shut + 0.3} x={0} y={0} s={30} c="#fffaf0" fg={MAG}>
-                {String(n)}
+              <Plaque t={t} a={c36 - 0.1} b={shut + 0.3} x={0} y={0} s={17} c="#fffaf0" fg={MAG}>
+                {n + ' CANDLES'}
               </Plaque>
             </g>
           )}
@@ -108,7 +110,14 @@ const S1: React.FC<T> = ({t}) => {
   }
   v = knock(knock(knock(v, t, b1, 12), t, b2, 12), t, b3, 14);
   const speed = t > fast + 0.3 && t < end;
-  const op = (n: number) => (t < passT(n) ? 0 : pr(t, passT(n), passT(n) + 0.35, back));
+  const shutT = wd(1, 'shut'),
+    nob = wd(1, 'nobody');
+  // on "all shut" a ripple runs down the row: every door jumps against its latch and slams
+  const rattle = (n: number) => {
+    const d = t - shutT - (n - 38) * 0.035;
+    return d > 0 && d < 0.4 ? 0.16 * Math.sin((d / 0.4) * Math.PI) : 0;
+  };
+  const op = (n: number) => (t < passT(n) ? rattle(n) : pr(t, passT(n), passT(n) + 0.35, back));
   // the count of open doors
   let cnt = 0;
   for (let n = 1; n <= 100; n++) if (t >= passT(n)) cnt++;
@@ -117,7 +126,7 @@ const S1: React.FC<T> = ({t}) => {
       <Paint />
       <Hall t={t} v={v} open={op} ribbon={36}>
         {/* the plaque nobody can read */}
-        <g transform={`translate(${LX(58)} 300)`}>
+        <g transform={`translate(${LX(56)} 300)`}>
           <rect x={-190} y={-62} width={380} height={124} rx={14} fill="url(#oBrass)" stroke={INK} strokeWidth={4} />
           <rect x={-176} y={-50} width={352} height={100} rx={10} fill="#fff7e2" />
           <text y={-6} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={NAVY}>
@@ -157,6 +166,16 @@ const S1: React.FC<T> = ({t}) => {
           100 LOCKERS
         </Pop>
       )}
+      {/* nobody remembers: question marks jump off the plaque */}
+      {t < pull &&
+        [-1, 0, 1].map((d) => {
+          const [px, py] = proj(v, LX(56) + d * 230, 470 - Math.abs(d) * 30);
+          return (
+            <Pop key={d} t={t} a={nob + 0.15 * (d + 1)} b={pull - 0.1} x={px} y={py} s={120} c="#ffd04a" edge={NAVY} r={d * 14}>
+              ?
+            </Pop>
+          );
+        })}
     </g>
   );
 };
@@ -274,7 +293,7 @@ const S2: React.FC<T> = ({t}) => {
               sh = (t > nb + 0.1 && t < nb + 1.1) || (t > nb2 && t < nb2 + 1.4);
             return (
               <g key={i} clipPath="url(#deskLine)">
-                <Stu t={t} n={[17, 42, 8, 63, 29, 88, 51][i]} x={x} y={1010 - up * 92 + (sh ? -10 : 0)} r={34} arms={sh ? 'shrug' : 'down'} feel={sh ? 'bored' : 'calm'} seed={i * 3} />
+                <Stu t={t} n={[17, 42, 8, 63, 29, 88, 51][i]} x={x} y={1040 - up * 120 + (sh ? -12 : 0)} r={44} arms={sh ? 'shrug' : 'down'} feel={sh ? 'bored' : 'calm'} seed={i * 3} />
               </g>
             );
           })}
@@ -292,10 +311,10 @@ const S2: React.FC<T> = ({t}) => {
       <Pop t={t} a={t3} b={oA - 0.3} x={960} y={150} s={72} c="#fff" edge={NAVY}>
         EVERY 3RD
       </Pop>
-      <Pop t={t} a={oA} b={sB - 0.05} x={1360} y={330} s={70} c="#7fe08a" edge={NAVY}>
+      <Pop t={t} a={oA} b={sB - 0.05} x={proj(v, dx(6), BY - 230)[0]} y={proj(v, dx(6), BY - 230)[1]} s={70} c="#7fe08a" edge={NAVY}>
         OPEN
       </Pop>
-      <Pop t={t} a={sB} b={so} x={1360} y={330} s={70} c="#ff8a8a" edge={NAVY}>
+      <Pop t={t} a={sB} b={so} x={proj(v, dx(6), BY - 230)[0]} y={proj(v, dx(6), BY - 230)[1]} s={70} c="#ff8a8a" edge={NAVY}>
         SHUT
       </Pop>
       {t > so && t < q + 0.3 && (
@@ -511,8 +530,8 @@ const S5: React.FC<T> = ({t}) => {
     its = wd(5, 'Its'),
     say = [wd(5, 'One'), wd(5, 'two'), wd(5, 'three'), wd(5, 'four'), wd(5, 'six'), wd(5, 'twelve', 3)],
     F = [1, 2, 3, 4, 6, 12];
-  const v = fly(t, [[a, 640, 560, 1.32], [tw, 700, 540, 1.38], [who + 0.2, 930, 600, 1.18], [say[0] - 0.4, 900, 640, 1.22], [its, 920, 620, 1.2], [LE(5) + 0.5, 910, 610, 1.23]]);
-  const sx = (n: number) => 560 + (n - 1) * 84;
+  const v = fly(t, [[a, 640, 560, 1.32], [tw, 700, 540, 1.38], [who + 0.2, 930, 600, 1.18], [into, 960, 680, 1.3], [say[0] - 0.2, 985, 735, 1.48], [say[5] + 0.3, 1000, 740, 1.53], [its + 0.1, 930, 630, 1.2], [LE(5) + 0.5, 910, 610, 1.23]]);
+  const sx = (n: number) => 536 + (n - 1) * 88;
   const lineUp = pr(t, who, who + 0.9, eo);
   return (
     <g>
@@ -532,8 +551,8 @@ const S5: React.FC<T> = ({t}) => {
           const x = mix(sx(n) - 900 + i * 40, sx(n), cl(lineUp * 1.6 - i * 0.05));
           return (
             <g key={n}>
-              {lit > 0 && <Glow x={x} y={830 - lit * 34} r={110} c="#fff2a0" o={lit} />}
-              <Stu t={t} n={n} x={x} y={872 - lit * 34 + out * 10} r={30} go={lineUp < 1 && t < who + 1 ? 1 : 0} feel={lit > 0 ? 'happy' : out > 0.5 ? 'sad' : 'calm'} arms={lit > 0 ? 'up' : out > 0.5 ? 'down' : 'down'} gray={out} up={test * 6} seed={n} />
+              {lit > 0 && <Glow x={x} y={820 - lit * 40} r={120} c="#fff2a0" o={lit} />}
+              <Stu t={t} n={n} x={x} y={872 - lit * 40 + out * 10} r={36} go={lineUp < 1 && t < who + 1 ? 1 : 0} feel={lit > 0 ? 'happy' : out > 0.5 ? 'sad' : 'calm'} arms={lit > 0 ? 'up' : out > 0.5 ? 'down' : 'down'} gray={out} up={test * 6} seed={n} />
             </g>
           );
         })}
@@ -543,7 +562,11 @@ const S5: React.FC<T> = ({t}) => {
             <path d={`M${sx(1) - 40} 945V965H${sx(12) + 40}V945`} stroke="#ffd04a" strokeWidth={7} fill="none" strokeLinejoin="round" />
           </g>
         )}
-        <Who t={t} id="tara_count" x={300 + sn(t, 3.3) * 4} y={1240} h={1000} flip mood={t < tw ? 'focus' : t > its ? 'happy' : 'calm'} lx={0.7} ly={-0.2} seed={0.15} />
+        {t > who - 0.1 && t < its - 0.15 ? (
+          <Who t={t} id="tara_watch" x={330 + sn(t, 3.3) * 4} y={1240} h={1000} flip mood="focus" lx={0.8} ly={0.3} seed={0.15} />
+        ) : (
+          <Who t={t} id="tara_count" x={300 + sn(t, 3.3) * 4} y={1240} h={1000} flip mood={t < tw ? 'focus' : t > its ? 'happy' : 'calm'} lx={0.7} ly={-0.2} seed={0.15} />
+        )}
       </Place>
       <Beam t={t} x={1720} y={-40} w={180} l={1100} a={26} o={0.28} />
       <Motes t={t} n={20} c="#fff3c8" o={0.5} r={3} />
@@ -612,10 +635,12 @@ const S6: React.FC<T> = ({t}) => {
           F.map((n, i) => {
             const done = i < cur,
               now = i === cur,
-              x = now ? LX(12) + 92 : done ? LX(12) - 260 - (cur - i) * 70 : LX(12) + 200 + (i - cur - 1) * 88,
+              slot = LX(12) - 120 - (4 - i) * 70, // where a visitor waits after its flip
+              back2 = done ? pr(t, hits[i] + 0.25, hits[i] + 0.85, eio) : 0,
+              x = now ? LX(12) + 92 : done ? mix(LX(12) + 92, slot, back2) : LX(12) + 200 + (i - cur - 1) * 88,
               walk = now ? pr(t, hits[i] - 0.45, hits[i] - 0.15) : 1;
             return (
-              <Stu key={n} t={t} n={n} x={now ? mix(LX(12) + 200, x, walk) : x} y={FLOOR + 40} r={34} flip arms={now && t > hits[i] - 0.15 ? 'tap' : 'down'} feel={done ? 'happy' : 'calm'} o={done ? 1 - pr(t, hits[i] + 0.4, hits[i] + 0.8) : 1} seed={n} go={now && walk < 1 ? 1 : 0} />
+              <Stu key={n} t={t} n={n} x={now ? mix(LX(12) + 200, x, walk) : x} y={FLOOR + 40} r={34} flip arms={now && t > hits[i] - 0.15 ? 'tap' : 'down'} feel={done ? 'happy' : 'calm'} o={1 - pr(t, an - 0.75, an - 0.35)} seed={n} go={(now && walk < 1) || (back2 > 0 && back2 < 1) ? 1 : 0} />
             );
           })}
         {at9 &&
@@ -636,7 +661,7 @@ const S6: React.FC<T> = ({t}) => {
       </Hall>
       <Motes t={t} n={22} c="#fff1c0" o={0.5} r={3} />
       {hits.map((h, i) => (
-        <Pop key={i} t={t} a={h} b={h + 0.42} x={1460} y={260 + (i % 2) * 40} s={84} c={i % 2 ? '#ff8a8a' : '#7fe08a'} edge={NAVY} r={i % 2 ? 6 : -6}>
+        <Pop key={i} t={t} a={h} b={h + 0.42} x={proj(v, LX(12) + 235, FLOOR - 205 - (i % 2) * 20)[0]} y={proj(v, LX(12) + 235, FLOOR - 205 - (i % 2) * 20)[1]} s={84} c={i % 2 ? '#ff8a8a' : '#7fe08a'} edge={NAVY} r={i % 2 ? 6 : -6}>
           {i % 2 ? 'SHUT' : 'OPEN'}
         </Pop>
       ))}
@@ -659,7 +684,7 @@ const S6: React.FC<T> = ({t}) => {
 };
 
 /* a couple of dancers: two students holding hands, turning round each other */
-const Couple: React.FC<{t: number; a: number; b: number; x: number; y: number; r?: number; from: number; seed?: number; spin?: number}> = ({t, a, b, x, y, r = 46, from, seed = 0, spin = 1}) => {
+const Couple: React.FC<{t: number; a: number; b: number; x: number; y: number; r?: number; from: number; seed?: number; spin?: number; wide?: number}> = ({t, a, b, x, y, r = 46, from, seed = 0, spin = 1, wide = 1.6}) => {
   const k = r / 40,
     join = pr(t, from, from + 0.5, eo),
     ph = t > from + 0.5 ? (t - from - 0.5) * 1.6 * spin : 0,
@@ -667,8 +692,8 @@ const Couple: React.FC<{t: number; a: number; b: number; x: number; y: number; r
     sp = mix(170, 150, join) * k,
     dy = Math.sin(ph) * 16 * k,
     lift = Math.abs(Math.sin(ph * 2)) * 8 * join;
-  const L1 = {n: a, x: x - (sp / 2) * c * mix(1.6, 1, join), y: y - dy},
-    L2 = {n: b, x: x + (sp / 2) * c * mix(1.6, 1, join), y: y + dy};
+  const L1 = {n: a, x: x - (sp / 2) * c * mix(wide, 1, join), y: y - dy},
+    L2 = {n: b, x: x + (sp / 2) * c * mix(wide, 1, join), y: y + dy};
   const P = [L1, L2].sort((p, q) => p.y - q.y);
   return (
     <g>
@@ -705,7 +730,7 @@ const S7: React.FC<T> = ({t}) => {
   const relax = t > ta - 0.3;
   const v = relax
     ? fly(t, [[ta - 0.3, 1330, 640, 1.38], [LE(7) + 0.5, 1360, 650, 1.45]])
-    : fly(t, [[a, 960, 700, 1.0], [pairs, 940, 720, 1.12], [p1 - 0.2, 620, 760, 1.4], [p2 - 0.2, 900, 760, 1.4], [p3 - 0.2, 1200, 760, 1.4], [ev, 960, 720, 1.08], [ev2, 980, 700, 1.04], [ta - 0.3, 1000, 690, 1.1]]);
+    : fly(t, [[a, 960, 700, 1.0], [pairs, 940, 730, 1.12], [p1 - 0.2, 650, 770, 1.35], [p2 - 0.2, 930, 770, 1.3], [p3 - 0.2, 1150, 770, 1.22], [ev, 960, 720, 1.08], [ev2, 980, 700, 1.04], [ta - 0.3, 1000, 690, 1.1]]);
   const C = [
     [1, 12, 560, p1],
     [2, 6, 960, p2],
@@ -720,8 +745,8 @@ const S7: React.FC<T> = ({t}) => {
           C.map(([m, n, x, at], i) => (
             <g key={i} transform={`translate(${(1 - enter) * (i - 1) * 300} 0)`}>
               {t > ev && <ellipse cx={x} cy={905} rx={130} ry={26} fill="#fff6c8" opacity={0.4} />}
-              <Couple t={t} a={m} b={n} x={x + (t > ev ? sn(t, 4, i * 0.3) * 40 : 0)} y={900} from={at} seed={i} spin={i % 2 ? -1 : 1} />
-              <Plaque t={t} a={at + 0.1} b={ta - 0.4} x={x} y={600} s={46} c="#fffaf0" fg={MAG}>
+              <Couple t={t} a={m} b={n} x={x + (t > ev ? sn(t, 4, i * 0.3) * 40 : 0)} y={900} r={58} wide={1.25} from={at} seed={i} spin={i % 2 ? -1 : 1} />
+              <Plaque t={t} a={at + 0.1} b={ta - 0.4} x={x} y={590} s={48} c="#fffaf0" fg={MAG}>
                 {`${m} × ${n}`}
               </Plaque>
             </g>
@@ -805,8 +830,12 @@ const S8: React.FC<T> = ({t}) => {
           </g>
           {P.map(([m, n], i) => (
             <g key={i}>
-              <Couple t={t} a={m} b={n} x={300 + i * 260 + (t > six ? sn(t, 4.5, i * 0.25) * 30 : 0)} y={930 - (i % 2) * 40} r={44} from={q[i]} seed={i + 4} spin={i % 2 ? 1 : -1} />
-              <Plaque t={t} a={q[i] + 0.1} b={wide} x={300 + i * 260} y={680 - (i % 2) * 40} s={38} c="#fffaf0" fg={MAG}>
+              <Couple t={t} a={m} b={n} x={250 + i * 285 + (t > six ? sn(t, 4.5, i * 0.25) * 22 : 0)} y={930 - (i % 2) * 40} r={44} wide={1.0} from={q[i]} seed={i + 4} spin={i % 2 ? 1 : -1} />
+              {/* the sums step aside while the camera goes in on six, and come back for the count */}
+              <Plaque t={t} a={q[i] + 0.1} b={six - 0.1} x={250 + i * 285} y={680 - (i % 2) * 40} s={40} c="#fffaf0" fg={MAG}>
+                {`${m} × ${n}`}
+              </Plaque>
+              <Plaque t={t} a={nine - 0.5 + i * 0.08} b={wide} x={250 + i * 285} y={680 - (i % 2) * 40} s={40} c="#fffaf0" fg={MAG}>
                 {`${m} × ${n}`}
               </Plaque>
             </g>
@@ -914,7 +943,7 @@ const S9: React.FC<T> = ({t}) => {
     root = wd(9, 'root'),
     so = wd(9, 'So'),
     odd = wd(9, 'odd');
-  const v = fly(t, [[a, 1150, 520, 1.12], [perf, 1000, 520, 1.16], [four, 960, 520, 1.2], [e81, 980, 500, 1.1], [lonely, 1020, 520, 1.18], [root + 0.3, 900, 520, 1.12], [so, 560, 470, 1.32], [LE(9) + 0.5, 520, 460, 1.45]]);
+  const v = fly(t, [[a, 1150, 520, 1.12], [perf, 1000, 520, 1.16], [four, 960, 520, 1.2], [e81, 980, 500, 1.1], [lonely, 1020, 520, 1.18], [root + 0.3, 880, 540, 1.1], [so, 780, 520, 1.16], [LE(9) + 0.5, 750, 510, 1.22]]);
   // which square is floating in the sunbeam
   const stage = t < four - 0.15 ? 0 : t < e81 - 0.1 ? 1 : 2;
   const CX = 1060,
@@ -970,15 +999,15 @@ const S9: React.FC<T> = ({t}) => {
         PERFECT SQUARE
       </Pop>
       {t > root - 0.4 && (
-        <g transform={`translate(1480 230) scale(${popIn(t, root - 0.4)})`}>
-          <rect x={-250} y={-100} width={500} height={200} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={5} />
-          <Root x={-150} y={10} n="81" />
-          <text x={130} y={34} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={MAG}>
+        <g transform={`translate(1500 150) scale(${0.85 * popIn(t, root - 0.4)})`}>
+          <rect x={-230} y={-95} width={460} height={190} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={5} />
+          <Root x={-110} y={14} n="81" />
+          <text x={110} y={38} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={MAG}>
             = 9
           </text>
         </g>
       )}
-      <Pop t={t} a={root - 0.3} x={1480} y={420} s={60} c="#fff" edge={MAG}>
+      <Pop t={t} a={root - 0.3} x={1500} y={300} s={58} c="#fff" edge={MAG}>
         SQUARE ROOT
       </Pop>
       <Plaque t={t} a={so + 0.3} x={960} y={970} s={56} c="#fffaf0" fg={NAVY}>
@@ -1035,23 +1064,41 @@ const S10: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <rect width={1920} height={1080} fill="#fffaf0" />
+        <rect width={1920} height={118} fill="url(#oTeak)" />
+        <rect y={110} width={1920} height={8} fill="url(#oBrass)" />
         {[0, 1, 2, 3].map((r) => (
           <g key={r} transform={`translate(${(1 - split) * (r % 2 ? 1 : -1) * 1920 * (r ? 1 : 0)} 0)`}>
-            <Strip t={t} row={r} y={r * 270} h={270} open={open} glow={glow} id={'st' + r} />
+            <Strip t={t} row={r} y={118 + r * 240} h={240} open={open} glow={glow} id={'st' + r} />
+            {/* the number of each square, big, as its door opens */}
+            {SQ.filter((n) => Math.floor((n - 1) / 25) === r).map((n) => {
+              const z = 1920 / (25 * PITCH),
+                cxr = (LX(r * 25 + 1) + LX(r * 25 + 25)) / 2,
+                x = 960 + (LX(n) - cxr) * z,
+                y = 118 + r * 240 + 120 + (FLOOR - 150 - 760) * z,
+                k = popIn(t, when(n) + 0.1, 0.4);
+              return k <= 0 ? null : (
+                <g key={n} transform={`translate(${x} ${y}) scale(${k})`}>
+                  <circle r={30} fill={MAG} stroke="#fffaf0" strokeWidth={5} />
+                  <text y={n > 99 ? 8 : 10} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={n > 99 ? 22 : 30} fill="#fff">
+                    {n}
+                  </text>
+                </g>
+              );
+            })}
           </g>
         ))}
         <Motes t={t} n={20} c="#fff1c0" o={0.5} r={3} />
         {t > say[0] - 0.2 && (
-          <g transform={`translate(1700 135) scale(${popIn(t, say[0] - 0.2)})`}>
+          <g transform={`translate(1680 59) scale(${0.8 * popIn(t, say[0] - 0.2)})`}>
             <rect x={-170} y={-60} width={340} height={120} rx={26} fill="#fffaf0" stroke={INK} strokeWidth={5} />
             <text y={22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={62} fill={MAG}>
               {count + ' open'}
             </text>
           </g>
         )}
-        <g transform="translate(120 1046)">
-          <rect x={-90} y={-24} width={180} height={40} rx={12} fill="#fffaf0" opacity={0.9} />
-          <text y={6} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={22} fill={NAVY}>
+        <g transform="translate(200 59)">
+          <rect x={-110} y={-28} width={220} height={56} rx={14} fill="#fffaf0" opacity={0.95} />
+          <text y={11} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={32} fill={NAVY}>
             not to scale
           </text>
         </g>
@@ -1061,18 +1108,24 @@ const S10: React.FC<T> = ({t}) => {
   if (t < ta - 0.2) {
     // ten rows of ten: a hundred lockers, and the ten squares open
     const g = pr(t, Ten - 0.2, Ten + 0.6, eo);
-    const v = fly(t, [[Ten - 0.2, 960, 560, 0.9], [tt, 960, 560, 1.0], [ta - 0.2, 960, 560, 1.05]]);
+    const v = fly(t, [[Ten - 0.2, 940, 590, 0.84], [tt, 950, 585, 0.91], [ta - 0.2, 955, 585, 0.95]]);
+    const bk = pr(t, Ten - 0.3, Ten + 0.2, eo);
     return (
       <g>
         <Paint />
         <Place id="classroom" v={v} d={0.5} />
-        <rect width={1920} height={1080} fill="#fffaf0" opacity={0.55} />
         <Layer v={v}>
+          {/* a big framed board, wheeled into the classroom */}
+          <g transform={`translate(935 1086) scale(${mix(0.6, 1, bk)}) translate(-935 -1086)`} opacity={bk}>
+            <rect x={452} y={112} width={990} height={990} rx={22} fill="#3a1d0a" opacity={0.25} />
+            <rect x={440} y={96} width={990} height={990} rx={22} fill="url(#oTeak)" stroke={INK} strokeWidth={6} />
+            <rect x={464} y={120} width={942} height={942} rx={12} fill="#fffaf0" stroke={INK} strokeWidth={3} />
+          </g>
           {SQ.map((n) => {
             const i = n - 1,
               x = 600 + (i % 10) * 80,
               y = 205 + Math.floor(i / 10) * 85;
-            return <rect key={'h' + n} x={x - 30} y={y - 8} width={60} height={92} rx={12} fill="#fff07a" opacity={0.9 * popIn(t, Ten + 0.2)} />;
+            return <rect key={'h' + n} x={x - 39} y={y - 6} width={78} height={92} rx={12} fill="#fff07a" opacity={0.9 * popIn(t, Ten + 0.2)} />;
           })}
           {[...Array(100)].map((_, i) => {
             const n = i + 1,
@@ -1082,7 +1135,7 @@ const S10: React.FC<T> = ({t}) => {
               y = 205 + r * 85,
               s = popIn(t, Ten - 0.2 + i * 0.006, 0.3);
             return (
-              <g key={n} transform={`translate(${x} ${y + 76}) scale(${0.25 * s})`}>
+              <g key={n} transform={`translate(${x} ${y + 80}) scale(${0.58 * s} ${0.26 * s})`}>
                 <Locker t={t} n={n} o={SQ.includes(n) ? 1 : 0} glow={SQ.includes(n) ? 0.6 : 0} />
               </g>
             );
@@ -1090,7 +1143,7 @@ const S10: React.FC<T> = ({t}) => {
           {SQ.map((n) => {
             const i = n - 1;
             return (
-              <text key={'n' + n} x={600 + (i % 10) * 80 + 6} y={205 + Math.floor(i / 10) * 85 + 48} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={24} fill={MAG} opacity={popIn(t, Ten + 0.3)}>
+              <text key={'n' + n} x={600 + (i % 10) * 80 + 4} y={205 + Math.floor(i / 10) * 85 + 52} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={n > 99 ? 26 : 32} fill={MAG} stroke="#fffaf0" strokeWidth={6} paintOrder="stroke" opacity={popIn(t, Ten + 0.3)}>
                 {n}
               </text>
             );
@@ -1102,10 +1155,10 @@ const S10: React.FC<T> = ({t}) => {
             <Txt x={500} y={640} s={52} c={MAG}>10</Txt>
           </g>
         </Layer>
-        <Plaque t={t} a={tt + 0.6} x={1640} y={540} s={58} c="#fffaf0" fg={NAVY}>
+        <Plaque t={t} a={tt + 0.6} x={1665} y={600} s={46} c="#fffaf0" fg={NAVY}>
           10 × 10 = 100
         </Plaque>
-        <Pop t={t} a={Ten} b={ta - 0.25} x={270} y={540} s={72} c="#ffd04a" edge={NAVY}>
+        <Pop t={t} a={Ten} b={ta - 0.25} x={1665} y={420} s={56} c="#ffd04a" edge={NAVY}>
           10 SQUARES
         </Pop>
       </g>
@@ -1150,7 +1203,7 @@ const S11: React.FC<T> = ({t}) => {
   const nf = flips.filter((f) => t >= f).length;
   const last = nf ? flips[nf - 1] : -9,
     o = mix((nf - 1) % 2 === 0 ? 0 : 1, nf % 2, back(cl((t - last) / 0.14))) * (nf ? 1 : 0);
-  const v = knock(fly(t, [[a, 700, 560, 1.12], [idea, 640, 540, 1.25], [lk, 1000, 560, 1.1], [nine, 1100, 560, 1.18], [eight, 1050, 620, 1.1], [e2, 1080, 680, 1.3], [ninth, 1250, 600, 1.22], [LE(11) + 0.5, 1280, 580, 1.28]]), t, eight + 0.3, 14);
+  const v = knock(fly(t, [[a, 700, 560, 1.12], [idea, 640, 540, 1.25], [lk, 1000, 560, 1.1], [nine, 1100, 560, 1.18], [eight, 1050, 620, 1.1], [e2, 1060, 680, 1.22], [ninth, 1110, 610, 1.13], [LE(11) + 0.5, 1120, 600, 1.16]]), t, eight + 0.3, 14);
   const lift = pr(t, lk - 0.2, lk + 0.8, eo);
   const land = pr(t, eight - 0.3, eight + 0.3, ei),
     LXc = 1220,
@@ -1178,15 +1231,15 @@ const S11: React.FC<T> = ({t}) => {
             const ox = LXc + Math.cos(g) * 330,
               oy = LYc - 200 + Math.sin(g) * 120;
             const j = Math.max(0, i - nf),
-              qx = n === 100 ? LXc + 470 : i < nf ? LXc + 140 + (nf - 1 - i) * 38 : LXc - 125 - j * 66,
-              qy = n === 100 ? 1010 : i < nf ? 960 : 1000;
+              qx = n === 100 ? LXc + 560 : i < nf ? LXc + 130 + (nf - 1 - i) * 48 : LXc - 125 - j * 66,
+              qy = n === 100 ? 1010 : i < nf ? 975 : 1000;
             const k = pr(t, eight - 0.1 + i * 0.04, eight + 0.6 + i * 0.04, eo);
             const tap = n !== 100 && i === nf && t > e2 - 0.4;
             const her = n === 100 ? pr(t, ninth - 0.2, ninth + 0.3) : 0;
             return (
               <g key={n}>
                 {her > 0 && <Glow x={qx} y={qy - 80} r={150} c="#ff9ccc" o={her} />}
-                <Stu t={t} n={n} x={mix(ox, qx, k)} y={mix(oy, qy, k)} r={n === 100 ? 40 * (1 + her * 0.25) : 32} o={n !== 100 && i < nf ? 0.85 : 1} c={n === 100 ? (her > 0.5 ? MAG : '#9aa3ad') : undefined} feel={n === 100 ? (her > 0.5 ? 'proud' : 'calm') : nf > i ? 'happy' : 'calm'} arms={tap ? 'tap' : n === 100 && her > 0.5 ? 'up' : 'down'} seed={n} flip={n === 100} />
+                <Stu t={t} n={n} x={mix(ox, qx, k)} y={mix(oy, qy, k)} r={n === 100 ? 40 * (1 + her * 0.25) : i < nf ? 26 : 32} o={1} c={n === 100 ? (her > 0.5 ? MAG : '#9aa3ad') : undefined} feel={n === 100 ? (her > 0.5 ? 'proud' : 'calm') : nf > i ? 'happy' : 'calm'} arms={tap ? 'tap' : n === 100 && her > 0.5 ? 'up' : 'down'} seed={n} flip={n === 100} />
               </g>
             );
           })}
@@ -1372,24 +1425,10 @@ const S13: React.FC<T> = ({t}) => {
             </g>
           )}
           {/* Dev: student one */}
-          {t > s1 - 0.9 && t < s1 + 1.0 && <Who t={t} id="dev_bang" x={mix(X - 400, X + 320, pr(t, s1 - 0.9, s1 + 1.0, lin))} y={FLOOR + 50} h={TH * 1.06} mood="grin" seed={0.8} badge="1" />}
-          {/* the morning: everybody else walks by */}
-          {lapse > 0 && lapse < 1 &&
-            [0, 1, 2].map((i) => {
-              const q = (lapse * 9 + i / 3) % 1;
-              return <Stu key={i} t={t} n={Math.min(96, k + i)} x={mix(X + 500, X - 500, q)} y={FLOOR + 60} r={34} go={1} pace={3.5} flip feel="calm" seed={i + k} o={Math.sin(q * Math.PI) * 1.4} />;
-            })}
+          {t > s1 - 0.8 && t < s1 + 0.6 && <Who t={t} id="dev_bang" x={mix(X - 340, X + 360, pr(t, s1 - 0.8, s1 + 0.6, lin))} y={FLOOR + 50} h={TH * 1.06} mood="grin" seed={0.8} badge="1" />}
           {t > s97 - 0.8 && <Stu t={t} n={97} x={mix(X + 400, X + 92, pr(t, s97 - 0.8, s97 - 0.1, eo))} y={FLOOR + 44} r={40} flip arms={t > s97 - 0.15 && t < s97 + 0.5 ? 'tap' : 'down'} feel="happy" go={t < s97 - 0.1 ? 1 : 0} seed={97} />}
         </Hall>
         <Beam t={t} x={mix(300, 1500, lapse)} y={-60} w={200} l={1200} a={mix(30, -30, lapse)} o={0.35} />
-        {lapse > 0 && lapse < 1 && (
-          <g transform="translate(1650 140)">
-            <rect x={-170} y={-60} width={340} height={120} rx={26} fill="#fffaf0" stroke={INK} strokeWidth={5} />
-            <text y={22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={54} fill={NAVY}>
-              {'Student ' + k}
-            </text>
-          </g>
-        )}
         <Plaque t={t} a={prime} b={by - 0.2} x={1340} y={170} s={60} c="#fffaf0" fg={MAG}>
           PRIME: 1 × 97
         </Plaque>
@@ -1450,7 +1489,7 @@ const S14: React.FC<T> = ({t}) => {
         </Hall>
         {/* students watch from the front, close to the camera */}
         {[0, 1, 2].map((i) => (
-          <Stu key={i} t={t} n={[12, 36, 81][i]} x={300 + i * 640 - ((rx * 1.9) % 640)} y={1220} r={110} feel="wink" seed={i} />
+          <Stu key={i} t={t} n={[12, 36, 81][i]} x={300 + i * 640 - ((rx * 1.9) % 640)} y={1150} r={88} feel="wink" seed={i} look={1} />
         ))}
         <Pop t={t} a={past} b={touch - 0.35} x={960} y={160} s={76} c="#fff" edge={NAVY}>
           9 OPEN DOORS
@@ -1474,7 +1513,7 @@ const S14: React.FC<T> = ({t}) => {
           {/* six rows of six */}
           {t > six - 0.1 && (
             <g opacity={pr(t, six - 0.1, six + 0.3) * (1 - pr(t, you + 0.6, you + 1))}>
-              <Plaque t={t} a={six - 0.1} b={you + 1} x={X - 150} y={FLOOR - 160} s={28} c="#fffaf0" fg={MAG}>
+              <Plaque t={t} a={six - 0.1} b={you + 1} x={X - 4} y={FLOOR - 225} s={26} c="#fffaf0" fg={MAG}>
                 6 × 6
               </Plaque>
             </g>
@@ -1488,13 +1527,13 @@ const S14: React.FC<T> = ({t}) => {
   }
   if (t < For - 0.15) {
     // who invented Locker Day? The plaque from the morning tells the truth
-    const v = fly(t, [[who - 0.2, LX(58), 360, 1.5], [For, LX(58), 360, 1.62]]);
+    const v = fly(t, [[who - 0.2, LX(56), 360, 1.5], [For, LX(56), 360, 1.62]]);
     const flipP = pr(t, inv, inv + 0.5, eio);
     return (
       <g>
         <Paint />
         <Hall t={t} v={v} open={open99} ribbon={100}>
-          <g transform={`translate(${LX(58)} 300)`}>
+          <g transform={`translate(${LX(56)} 300)`}>
             <rect x={-190} y={-62} width={380} height={124} rx={14} fill="url(#oBrass)" stroke={INK} strokeWidth={4} />
             <rect x={-176} y={-50} width={352} height={100} rx={10} fill="#fff7e2" />
             <text y={-6} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={NAVY}>
@@ -1506,7 +1545,7 @@ const S14: React.FC<T> = ({t}) => {
               </text>
             </g>
           </g>
-          {flipP > 0.5 && <Sparks t={t} n={8} x={LX(58) - 200} y={220} w={400} h={160} seed={5} r={16} />}
+          {flipP > 0.5 && <Sparks t={t} n={8} x={LX(56) - 200} y={220} w={400} h={160} seed={5} r={16} />}
         </Hall>
         <Motes t={t} n={30} c="#fff1c0" o={0.6} r={3} />
       </g>
@@ -1545,4 +1584,4 @@ const S14: React.FC<T> = ({t}) => {
   );
 };
 
-export const SCENES: Scene[] = [{C: S0}, {C: S1, k: 'cut'}, {C: S2, from: ['#ffd04a', 960, 540]}, {C: S3, from: ['#ffb02e', 700, 600]}, {C: S4, from: ['#fff1c0', 600, 600]}, {C: S5, from: ['#ffd04a', 400, 500]}, {C: S6, k: 'zoom'}, {C: S7, from: ['#ffd04a', 960, 500]}, {C: S8, k: 'dis'}, {C: S9, k: 'dis'}, {C: S10, k: 'zoom'}, {C: S11, from: ['#ffd04a', 500, 500]}, {C: S12, k: 'dis'}, {C: S13, from: ['#fff1c0', 960, 540]}, {C: S14, k: 'dis'}];
+export const SCENES: Scene[] = [{C: S0}, {C: S1, k: 'cut'}, {C: S2, from: ['#ffd04a', 960, 540]}, {C: S3, from: ['#ffb02e', 700, 600]}, {C: S4, from: ['#fff1c0', 600, 600]}, {C: S5, from: ['#ffd04a', 400, 500]}, {C: S6, k: 'zoom'}, {C: S7, from: ['#ffd04a', 960, 500]}, {C: S8, k: 'dis'}, {C: S9, k: 'dis'}, {C: S10, k: 'zoom'}, {C: S11, from: ['#ffd04a', 500, 500]}, {C: S12, k: 'dis'}, {C: S13, from: ['#fff1c0', 960, 540]}, {C: S14, k: 'cut'}];
