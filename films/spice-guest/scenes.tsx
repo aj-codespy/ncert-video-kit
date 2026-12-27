@@ -84,12 +84,12 @@ const S0: React.FC<T> = ({t}) => {
   const gx = t < man - 0.3 ? mix(420, 760, pr(t, 0.3, man - 0.3, lin)) : 760,
     id = t < man - 0.3 ? 'guest_walk' : t < tiny - 0.1 ? 'guest_bow' : 'guest_ask';
   const v = fly(t, [
-    [0, 690, 960, 2.15],
-    [man - 0.5, 720, 900, 1.95],
+    [0, 690, 900, 1.75],
+    [man - 0.5, 720, 880, 1.7],
     [man + 0.2, 800, 740, 1.55],
     [tiny, 860, 720, 1.62],
-    [tiny + 0.6, 830, 800, 1.95],
-    [cor - 0.1, 830, 800, 1.95],
+    [tiny + 0.6, 830, 800, 1.75],
+    [cor - 0.1, 820, 810, 1.75],
     [cor + 0.7, 640, 860, 1.75],
     [so, 700, 800, 1.55],
     [rent, 960, 600, 1.08],
@@ -114,7 +114,9 @@ const S0: React.FC<T> = ({t}) => {
           </g>
         )}
         <Man t={t} id="host_welcome" x={1120} y={972} h={410} mood={t > tiny ? 'calm' : 'happy'} lx={-0.6} seed={2} />
-        <Box x={bx} y={by} s={52} a={sn(t, 0.25) * 2 * (hop > 0 && hop < 1 ? 6 : 0)} />
+        {/* the tiny box drops in beside him the moment he stops */}
+        <Dust t={t} a={man - 0.05} x={700} y={1034} w={110} />
+        {t > man - 0.35 && <Box x={bx} y={by - (1 - pr(t, man - 0.35, man - 0.05, ei)) * 260} s={52} a={sn(t, 0.25) * 2 * (hop > 0 && hop < 1 ? 6 : 0)} />}
         <Man
           t={t}
           id={id}
@@ -157,8 +159,8 @@ const S1: React.FC<T> = ({t}) => {
     [lon + 0.2, 900, 600, 1.35],
     [charter, 640, 600, 1.7],
     [half - 0.2, 680, 560, 1.75],
-    [half2, 720, 520, 2.05],
-    [LE(1) + 0.6, 730, 515, 2.15],
+    [half2, 720, 540, 1.8],
+    [LE(1) + 0.6, 730, 540, 1.85],
   ]);
   const spin = (t - L(1)) * 0.18 + pr(t, half, half + 1.4) * 1.2,
     [hx, hy] = headAt(id as any, gx, 1040, 600);
@@ -254,9 +256,9 @@ const S2: React.FC<T> = ({t}) => {
     [let_ + 0.4, 1050, 700, 1.36],
     [paid, 900, 760, 1.5],
     [bowed + 0.4, 880, 760, 1.55],
-    [whl - 0.1, 760, 640, 1.8],
-    [whl + 0.6, 700, 600, 2.3],
-    [LE(2) + 0.6, 695, 598, 2.36],
+    [whl - 0.1, 760, 640, 1.65],
+    [whl + 0.6, 710, 620, 1.8],
+    [LE(2) + 0.6, 705, 615, 1.85],
   ]);
   const gid = t > jah - 0.4 && t < jah + 0.6 ? 'guest_walk' : t < paid - 0.2 ? 'guest_ask' : t < asked ? 'guest_bow' : 'guest_ask';
   const gx = t < paid - 0.2 ? mix(520, 720, pr(t, jah - 0.4, jah + 0.6, lin)) : 720;
@@ -302,8 +304,8 @@ const S2: React.FC<T> = ({t}) => {
             return <SilverCoin key={i} x={x} y={y} r={15} f={0.3 + 0.6 * Math.abs(Math.cos(q * 9 + i))} />;
           })}
         <Man t={t} id="host_welcome" x={1180} y={1046} h={560} mood={t > let_ ? 'happy' : 'calm'} lx={-0.5} seed={3} o={pr(t, jah - 0.6, jah - 0.2)} />
-        {t > let_ - 0.1 && t < paid + 0.6 && (
-          <g opacity={1 - pr(t, paid, paid + 0.6)} transform={`translate(${hand('host_welcome', 1180, 1046, 560, 'right')[0] - 50} ${hand('host_welcome', 1180, 1046, 560, 'right')[1] - 60})`}>
+        {t > let_ - 0.1 && t < paid - 0.2 && (
+          <g opacity={1 - pr(t, paid - 0.5, paid - 0.2)} transform={`translate(${hand('host_welcome', 1180, 1046, 560, 'right')[0] - 50} ${hand('host_welcome', 1180, 1046, 560, 'right')[1] - 60})`}>
             <Scroll x={0} y={0} w={150} open={pr(t, let_ - 0.1, let_ + 0.3)} seal={popIn(t, let_ + 0.35, 0.3)} a={-8} lines={3} />
           </g>
         )}
@@ -333,7 +335,7 @@ const S3: React.FC<T> = ({t}) => {
   const v = knock(
     knock(
       fly(t, [
-        [L(3) - 0.3, 420, 900, 1.9],
+        [L(3) - 0.3, 420, 900, 1.75],
         [wh + 0.2, 430, 860, 1.75],
         [wd(3, 'Another'), 520, 840, 1.6],
         [cal + 0.3, 640, 820, 1.5],
@@ -491,8 +493,8 @@ const S4: React.FC<T> = ({t}) => {
             <g opacity={1 - pr(t, forty, forty + 0.3)}>
               <Scroll x={sx} y={sy} w={SW} open={pr(t, yr, yr + 0.5)} seal={popIn(t, yr + 0.5)} lines={4} stamp={t > free ? 'TAX-FREE' : undefined} />
               {t > free && (
-                <g transform={`translate(${sx - SW * 0.2} ${sy + SH * 0.3 - SW * 0.035}) rotate(-8) scale(${popIn(t, free, 0.3) * (1 + 0.6 * (1 - pr(t, free, free + 0.25)))})`}>
-                  <rect x={-SW * 0.33} y={-SW * 0.085} width={SW * 0.66} height={SW * 0.17} rx={6} fill="none" stroke="#b8452e" strokeWidth={5} opacity={0.9} />
+                <g transform={`translate(${sx - SW * 0.2} ${sy + SH * 0.3 - SW * 0.042}) rotate(-8) scale(${popIn(t, free, 0.3) * (1 + 0.6 * (1 - pr(t, free, free + 0.25)))})`}>
+                  <rect x={-SW * 0.37} y={-SW * 0.1} width={SW * 0.74} height={SW * 0.19} rx={6} fill="none" stroke="#b8452e" strokeWidth={5} opacity={0.9} />
                 </g>
               )}
             </g>
@@ -768,7 +770,7 @@ const S6: React.FC<T> = ({t}) => {
           {label}
         </Name>
       ))}
-      <Name t={t} a={left} x={S(v, 960, 0)[0]} y={Math.max(160, S(v, 0, 470)[1])} s={42}>
+      <Name t={t} a={left} x={S(v, 960, 0)[0]} y={Math.max(120, S(v, 0, headAt('host_sit', 960, 818, 430)[1])[1] - 150)} s={42}>
         Emperor Shah Alam II
       </Name>
     </g>
@@ -1189,8 +1191,8 @@ const S10: React.FC<T> = ({t}) => {
           const on = (i + 1) % 3 === 0 ? 1 - pr(t, three + i * 0.05, three + 0.3 + i * 0.05) : 1;
           return (
             <g key={i}>
-              <Diya t={t} x={500 + i * 135} y={985} s={0.95 * popIn(t, near - 0.3 + i * 0.07, 0.4)} on={on} seed={i} />
-              {(i + 1) % 3 === 0 && <Smoke x={500 + i * 135 + 76} y={935} age={t - three - 0.3 - i * 0.05} />}
+              <Diya t={t} x={480 + i * 140} y={985} s={0.78 * popIn(t, near - 0.3 + i * 0.07, 0.4)} on={on} seed={i} />
+              {(i + 1) % 3 === 0 && <Smoke x={480 + i * 140 + 62} y={945} age={t - three - 0.3 - i * 0.05} />}
             </g>
           );
         })}

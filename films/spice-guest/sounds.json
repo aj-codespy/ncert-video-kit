@@ -1,6 +1,7 @@
 [
   {"on": "0:guest", "play": "tick", "gain": 0.3, "times": 5, "every": 0.22, "pan": -0.4},
   {"on": "0:manners", "plus": -0.2, "play": "whoosh", "with": [0.5, 400, 2500], "gain": 0.3, "pan": -0.2},
+  {"on": "0:manners", "plus": -0.05, "play": "pop", "with": [240, 0.12], "gain": 0.4, "pan": -0.2},
   {"on": "0:tiny", "play": "pop", "with": [900, 0.08], "gain": 0.4, "pan": -0.1},
   {"on": "0:corner", "play": "creak", "with": [0.6], "gain": 0.25, "pan": -0.5},
   {"on": "0:corner", "plus": 0.3, "play": "pop", "with": [420], "gain": 0.4, "pan": -0.5},
