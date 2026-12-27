@@ -68,6 +68,11 @@ const S0: React.FC<T> = ({t}) => {
               const q = ring - i * 0.25;
               return q > 0 && q < 1 ? <circle key={i} cx={955} cy={160} r={60 + q * 300} fill="none" stroke="#fff6c8" strokeWidth={14 * (1 - q)} opacity={1 - q} /> : null;
             })}
+          {[3, 17, 42, 64, 88, 9].map((n, i) => {
+            const go = wd(0, 'Unfortunately') - 0.3 + i * 0.22,
+              q = pr(t, go, go + 2.6, lin);
+            return q <= 0 || q >= 1 ? null : <Stu key={n} t={t} n={n} x={mix(1900 + i * 60, 1010 + (i % 3) * 30, q)} y={mix(1080, 980, q) + (i % 2) * 14} r={mix(34, 22, q)} go={1} pace={3} flip seed={n} feel="shock" />;
+          })}
           <Who t={t} id="rao_walk" x={rx} y={1150} h={420} mood="calm" seed={0.6} />
         </Place>
         <Motes t={t} n={34} c="#ffb02e" o={0.8} r={5} vx={30} vy={22} seed={3} />
@@ -132,7 +137,7 @@ const S1: React.FC<T> = ({t}) => {
         )}
         {[b1, b2, b3].map((b, i) => (
           <g key={i}>
-            <Pop t={t} a={b} b={b + 0.75} x={LX(i + 1) - 10} y={FLOOR - 380} s={92} c="#ffd04a" edge={NAVY} r={-8 + i * 8}>
+            <Pop t={t} a={b} b={b + 0.45} x={LX(i + 1) - 10} y={FLOOR - 380 - i * 70} s={92} c="#ffd04a" edge={NAVY} r={-8 + i * 8}>
               BANG!
             </Pop>
           </g>
@@ -140,8 +145,8 @@ const S1: React.FC<T> = ({t}) => {
       </Hall>
       <Motes t={t} n={26} c="#fff1c0" o={0.5} r={3} />
       {t > b1 - 0.1 && (
-        <g transform={`translate(1640 150) scale(${popIn(t, b1 - 0.1)})`}>
-          <rect x={-150} y={-62} width={300} height={124} rx={26} fill="#fffaf0" stroke={INK} strokeWidth={5} />
+        <g transform={`translate(1600 150) scale(${popIn(t, b1 - 0.1)})`}>
+          <rect x={-190} y={-62} width={380} height={124} rx={26} fill="#fffaf0" stroke={INK} strokeWidth={5} />
           <text y={22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={NAVY}>
             {cnt} open
           </text>
@@ -217,7 +222,7 @@ const S2: React.FC<T> = ({t}) => {
         {t < q + 0.2 &&
           [...Array(12)].map((_, i) => {
             const n = i + 1;
-            let o = flipState(t, visits(n), 1);
+            let o = t > so - 0.2 ? doorAt(n, Math.max(3.99, lead), 0.25) : flipState(t, visits(n), 1);
             if (n === 6 && zoomDoor) o = t < oA ? 0 : t < sB ? pr(t, oA, oA + 0.4, back) : 1 - pr(t, sB, sB + 0.4, back);
             return (
               <g key={n} transform={`translate(${dx(n)} ${BY}) scale(${0.5 * (1 - grid)})`}>
@@ -381,8 +386,8 @@ const S4: React.FC<T> = ({t}) => {
     pr1 = wd(4, 'practising'),
     cup = wd(4, 'cupboard'),
     vg = wd(4, 'very'),
-    bang = wd(4, 'bang'),
-    ta = wd(4, 'Tara'),
+    bang = wd(4, 'good') + 0.15,
+    ta = wd(4, 'needs'),
     fut = wd(4, 'future'),
     ten = wd(4, 'ten');
   if (t < ta - 0.1) {
@@ -392,8 +397,8 @@ const S4: React.FC<T> = ({t}) => {
       sw = Math.max(...bangs.map((b) => (t < b ? 0 : Math.exp(-(t - b) * 3) * Math.abs(Math.cos((t - b) * 9))))),
       o1 = t < pr1 ? 0 : 0.25 + 0.75 * sw;
     // the tall cupboard falls open by itself
-    const fall = pr(t, bang - 0.1, bang + 0.25, ei),
-      lie = fall >= 1;
+    const swingT = pr(t, vg, bang - 0.1, back),
+      drop = pr(t, bang - 0.05, bang + 0.3, ei);
     const devX = mix(980, 760, pr(t, a, pr1, eo));
     return (
       <g>
@@ -409,20 +414,32 @@ const S4: React.FC<T> = ({t}) => {
               <circle cx={150} cy={50} r={9} fill="url(#oBrass)" stroke={INK} strokeWidth={2} />
             </g>
           </g>
-          {/* the tall door: shudders, then falls flat */}
-          <g transform={`translate(60 ${lie ? 0 : 0})`}>
-            <rect x={0} y={202} width={190} height={418} fill="#3a1d0a" opacity={fall} />
-            <g transform={`rotate(${-fall * 0 + (t > vg && t < bang ? sn(t, 0.08) * 1.5 : 0)} 0 620)`}>
-              <g transform={`translate(0 ${620 + fall * 300}) matrix(1 0 0 ${Math.cos(fall * 1.55)} 0 0) translate(0 -620)`}>
-                {fall < 1 && (
-                  <g>
-                    <rect x={0} y={202} width={190} height={418} rx={4} fill="url(#oTeak)" stroke={INK} strokeWidth={4} opacity={fall > 0 ? 1 : 0} />
-                  </g>
-                )}
+          {/* the tall door: shudders, swings open by itself, and drops off its hinges */}
+          {t > vg - 0.1 && (
+            <g>
+              {swingT > 0 && (
+                <g>
+                  <rect x={62} y={204} width={152} height={424} fill="#4a260e" />
+                  {[300, 420, 540].map((y) => (
+                    <rect key={y} x={66} y={y} width={144} height={10} fill="#c27a3e" stroke={INK} strokeWidth={2} />
+                  ))}
+                  {[0, 1, 2].map((i) => (
+                    <g key={i} transform={`translate(${92 + i * 44} 296)`}>
+                      <rect x={-14} y={-46} width={28} height={46} rx={6} fill="#f3e3c8" stroke={INK} strokeWidth={2.5} opacity={0.95} />
+                      <rect x={-14} y={-46} width={28} height={10} rx={3} fill="#c27a3e" />
+                    </g>
+                  ))}
+                </g>
+              )}
+              <g transform={`translate(${62 + drop * 40} ${628 + drop * 330}) rotate(${drop * -82}) translate(-62 -628)`}>
+                <g transform={`translate(62 0) matrix(${Math.cos(swingT * 1.7)} 0 0 1 0 0) translate(-62 0) rotate(${t < bang ? sn(t, 0.07) * 0.8 : 0} 62 628)`}>
+                  <rect x={62} y={204} width={152} height={424} rx={4} fill="url(#oTeak)" stroke={INK} strokeWidth={4} />
+                  <rect x={80} y={224} width={116} height={384} rx={4} fill="none" stroke="#5a2e10" strokeWidth={5} />
+                  <rect x={190} y={380} width={10} height={60} rx={5} fill="url(#oBrass)" stroke={INK} strokeWidth={2} />
+                </g>
               </g>
             </g>
-            {lie && <rect x={-30} y={905} width={250} height={34} rx={6} fill="url(#oTeak)" stroke={INK} strokeWidth={4} />}
-          </g>
+          )}
           {t > bang + 0.15 && t < bang + 1.2 && <Txt x={150} y={900 - (t - bang) * 80} s={40} c="#fff" o={1 - pr(t, bang + 0.6, bang + 1.2)}>{''}</Txt>}
           <Who t={t} id="dev_bang" x={devX} y={1060} h={420} mood={t > bang + 0.2 ? 'shock' : 'grin'} lx={t > bang ? -1 : 0.3} seed={0.8} badge="1" flip />
         </Place>
@@ -803,7 +820,7 @@ const S8: React.FC<T> = ({t}) => {
               </g>
             </g>
           )}
-          <Plaque t={t} a={with6 + 0.2} b={wide} x={sx - 230} y={720} s={46} c="#fffaf0" fg={MAG}>
+          <Plaque t={t} a={with6 + 0.2} b={wide} x={sx + 210} y={760} s={46} c="#fffaf0" fg={MAG}>
             6 × 6
           </Plaque>
         </Place>
@@ -955,7 +972,7 @@ const S9: React.FC<T> = ({t}) => {
       <Pop t={t} a={perf} b={four - 0.2} x={960} y={140} s={88} c="#ffd04a" edge={NAVY}>
         PERFECT SQUARE
       </Pop>
-      {t > root - 0.4 && t < so + 0.2 && (
+      {t > root - 0.4 && (
         <g transform={`translate(1480 230) scale(${popIn(t, root - 0.4)})`}>
           <rect x={-250} y={-100} width={500} height={200} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={5} />
           <Root x={-150} y={10} n="81" />
@@ -964,10 +981,10 @@ const S9: React.FC<T> = ({t}) => {
           </text>
         </g>
       )}
-      <Pop t={t} a={root - 0.3} b={so + 0.2} x={1480} y={420} s={60} c="#fff" edge={MAG}>
+      <Pop t={t} a={root - 0.3} x={1480} y={420} s={60} c="#fff" edge={MAG}>
         SQUARE ROOT
       </Pop>
-      <Plaque t={t} a={so + 0.3} x={1250} y={190} s={56} c="#fffaf0" fg={NAVY}>
+      <Plaque t={t} a={so + 0.3} x={960} y={970} s={56} c="#fffaf0" fg={NAVY}>
         SQUARE = ODD FACTORS
       </Plaque>
     </g>
@@ -1262,7 +1279,8 @@ const S12: React.FC<T> = ({t}) => {
     // Dev, joyful: a wave of doors from far away
     const k = pr(t, dev, joy + 0.2, lin),
       dx = mix(LX(1) - 200, LX(100) + 200, k);
-    const v = fly(t, [[dev - 0.15, LX(30), 700, 0.66], [aft, LX(70), 700, 0.66]]);
+    const f = fly(t, [[dev - 0.15, 0, 700, 0.8], [aft, 0, 700, 0.78]]);
+    const v = {...f, cx: cl(dx + 150, LX(8), LX(93))};
     return (
       <g>
         <Paint />
@@ -1499,13 +1517,13 @@ const S14: React.FC<T> = ({t}) => {
   }
   // thirty-six years: the candles light, one by one
   const lit = pr(t, I - 0.1, out + 0.2, lin) * 36;
-  const v = fly(t, [[For - 0.15, X + 120, 800, 1.7], [I, X + 10, 870, 3.0], [out + 0.3, X + 10, 872, 3.15], [out + 1.6, X + 110, 770, 1.85], [LE(14) + 6.5, X + 110, 765, 1.8]]);
+  const v = fly(t, [[For - 0.15, X + 120, 800, 1.7], [I, X + 10, 870, 3.0], [out + 0.3, X + 10, 872, 3.15], [out + 1.6, X + 20, 790, 2.05], [LE(14) + 6.5, X + 20, 790, 2.0]]);
   const done = t > out + 0.3;
   return (
     <g>
       <Paint />
       <Hall t={t} v={v} open={(n) => (n === 100 ? 1 : open99(n))} inside={(n) => (n === 100 ? <CakeIn t={t} lit={lit} /> : null)} glow={(n) => (n === 100 ? 0.4 + lit / 50 : 0)} ribbon={0}>
-        <Glow x={X - 4} y={FLOOR - 90} r={160 + lit * 4} c="#ffe9a0" o={0.35 + lit / 60} />
+        <Glow x={X - 4} y={FLOOR - 230} r={120 + lit * 3} c="#ffe9a0" o={0.15 + lit / 120} />
         <Who t={t} id="rao_smile" x={X - 230} y={FLOOR + 60} h={TH * 1.08} mood={done ? 'happy' : 'calm'} seed={0.6} badge="100" />
         <Who t={t} id="tara_watch" x={X + 220} y={FLOOR + 62} h={TH} mood={done ? 'happy' : 'hold'} lx={-1} seed={0.2} />
         {done && <Stu t={t} n={1} x={X + 390} y={FLOOR + 70} r={36} arms="up" feel="happy" seed={1} up={Math.abs(sn(t, 0.6)) * 18} />}
@@ -1516,11 +1534,11 @@ const S14: React.FC<T> = ({t}) => {
       <Sparks t={t} n={10} x={760} y={200} w={420} h={300} seed={11} r={18} />
       <Motes t={t} n={40} c="#fff1c0" o={0.7} r={3.5} />
       {t > out + 1.6 && (
-        <g transform={`translate(960 190) scale(${pr(t, out + 1.6, out + 2.1, eo)})`} opacity={pr(t, out + 1.6, out + 2.1)}>
-          <rect x={-520} y={-136} width={1040} height={272} rx={30} fill="url(#oBrass)" stroke={INK} strokeWidth={5} />
-          <rect x={-504} y={-120} width={1008} height={240} rx={22} fill="#fffaf0" />
+        <g transform={`translate(960 150) scale(${pr(t, out + 1.6, out + 2.1, eo)})`} opacity={pr(t, out + 1.6, out + 2.1)}>
+          <rect x={-500} y={-112} width={1000} height={224} rx={28} fill="url(#oBrass)" stroke={INK} strokeWidth={5} />
+          <rect x={-486} y={-98} width={972} height={196} rx={20} fill="#fffaf0" />
           {['Factors come in pairs.', 'A square root pairs with itself.', 'So only perfect squares stay open.'].map((r, i) => (
-            <text key={i} x={0} y={-48 + i * 70} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={48} fill={i === 1 ? MAG : NAVY} opacity={pr(t, out + 2 + i * 0.45, out + 2.4 + i * 0.45)}>
+            <text key={i} x={0} y={-40 + i * 60} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={44} fill={i === 1 ? MAG : NAVY} opacity={pr(t, out + 2 + i * 0.45, out + 2.4 + i * 0.45)}>
               {r}
             </text>
           ))}
@@ -1530,4 +1548,4 @@ const S14: React.FC<T> = ({t}) => {
   );
 };
 
-export const SCENES: Scene[] = [{C: S0}, {C: S1, k: 'cut'}, {C: S2, from: ['#ffd04a', 960, 540]}, {C: S3, from: ['#ffb02e', 700, 600]}, {C: S4, from: ['#fff1c0', 600, 600]}, {C: S5, from: ['#ffd04a', 400, 500]}, {C: S6, k: 'zoom'}, {C: S7, from: ['#ffd04a', 960, 500]}, {C: S8, k: 'dis'}, {C: S9, from: ['#fff1c0', 1060, 520]}, {C: S10, k: 'zoom'}, {C: S11, from: ['#ffd04a', 500, 500]}, {C: S12, k: 'dis'}, {C: S13, from: ['#fff1c0', 960, 540]}, {C: S14, k: 'dis'}];
+export const SCENES: Scene[] = [{C: S0}, {C: S1, k: 'cut'}, {C: S2, from: ['#ffd04a', 960, 540]}, {C: S3, from: ['#ffb02e', 700, 600]}, {C: S4, from: ['#fff1c0', 600, 600]}, {C: S5, from: ['#ffd04a', 400, 500]}, {C: S6, k: 'zoom'}, {C: S7, from: ['#ffd04a', 960, 500]}, {C: S8, k: 'dis'}, {C: S9, k: 'dis'}, {C: S10, k: 'zoom'}, {C: S11, from: ['#ffd04a', 500, 500]}, {C: S12, k: 'dis'}, {C: S13, from: ['#fff1c0', 960, 540]}, {C: S14, k: 'dis'}];
