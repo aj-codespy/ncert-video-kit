@@ -1,4 +1,6 @@
 [
+  {"on": "0:start", "plus": 0.25, "play": "boom", "with": [0.2], "gain": 0.4},
+  {"on": "0:start", "plus": 0.85, "play": "pop", "with": [180, 0.2], "gain": 0.5},
   {"on": "0:quintuplets", "play": "pop", "with": [420], "gain": 0.35, "times": 5, "every": 0.22, "pan": -0.3},
   {"on": "0:two", "play": "pop", "with": [620], "gain": 0.4, "pan": 0.2},
   {"on": "0:Five", "play": "whoosh", "with": [0.5], "gain": 0.35},

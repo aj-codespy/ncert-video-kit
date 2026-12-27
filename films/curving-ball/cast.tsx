@@ -141,6 +141,11 @@ export const Paint: React.FC = () => (
       <stop offset="0" stopColor={LOWC} stopOpacity=".55" />
       <stop offset="1" stopColor={LOWC} stopOpacity="0" />
     </radialGradient>
+    <radialGradient id="pLowSky" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stopColor="#f2fdff" stopOpacity=".85" />
+      <stop offset=".6" stopColor="#c8f2ff" stopOpacity=".5" />
+      <stop offset="1" stopColor="#c8f2ff" stopOpacity="0" />
+    </radialGradient>
     <radialGradient id="pHigh" cx=".5" cy=".5" r=".5">
       <stop offset="0" stopColor={HIGHC} stopOpacity=".55" />
       <stop offset="1" stopColor={HIGHC} stopOpacity="0" />
