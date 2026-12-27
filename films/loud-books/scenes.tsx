@@ -201,7 +201,7 @@ const S1: React.FC<T> = ({t}) => {
       </Inn>
       <Sunny id="s1b" x={0.1} />
       <Layer v={v} d={1.3}>
-        <Audience t={t} rows={[{y: 1170, s: 0.8, n: 5, x0: 640, x1: 1700}]} f={(i) => ({q: pr(t, wd(1, 'check') + i * 0.12, wd(1, 'check') + i * 0.12 + 0.3) * (1 - pr(t, improved - 0.2, improved))})} seed={5} />
+        <Audience t={t} rows={[{y: 1170, s: 0.8, n: 5, x0: 640, x1: 1700}]} f={(i) => ({q: i > 0 && i < 4 ? pr(t, wd(1, 'check') + i * 0.12, wd(1, 'check') + i * 0.12 + 0.3) * (1 - pr(t, improved - 0.2, improved)) : 0})} seed={5} />
       </Layer>
       <Pop t={t} a={boring - 0.1} x={1560} y={560} s={62} c="#ffd0e8" r={-4}>
         improved!
@@ -541,7 +541,7 @@ const S4: React.FC<T> = ({t}) => {
                 </g>
               );
             })}
-            <Txt x={-MW / 2 + 140} y={MH / 2 - 22} s={26} c="#8a6a40">
+            <Txt x={-MW / 2 + 150} y={MH / 2 - 26} s={36} c="#8a6a40">
               not to scale
             </Txt>
           </g>
@@ -706,7 +706,7 @@ const S5: React.FC<T> = ({t}) => {
             home = 140 + i * 120,
             x = mix(side > 0 ? 2300 + i * 40 : -400 - i * 40, home, pour),
             q = pr(t, read - 0.3 + (i % 5) * 0.08, read + 0.1 + (i % 5) * 0.08) * (1 - pr(t, sung - 0.3, sung));
-          return t > no ? <Folk key={i} t={t} x={x} y={1080 + (i % 3) * 34} s={0.74} seed={i * 4.4 + 1} hop={pour < 1 ? Math.abs(Math.sin(t * 8 + i)) * 16 : sing ? Math.abs(sn(t, 0.58, i * 0.07)) * 12 : 0} q={i % 3 === 0 ? q : 0} sway={sing ? 3 : 1} /> : null;
+          return t > no ? <Folk key={i} t={t} x={x} y={1080 + (i % 3) * 34} s={0.74} seed={i * 4.4 + 1} hop={pour < 1 ? Math.abs(Math.sin(t * 8 + i)) * 16 : sing ? Math.abs(sn(t, 0.58, i * 0.07)) * 12 : 0} q={i % 3 === 0 && home > 300 && home < 1600 ? q : 0} sway={sing ? 3 : 1} /> : null;
         })}
       </Layer>
       <Sunny id="s5" x={0.5} y={0} o={0.18} />
@@ -1521,18 +1521,47 @@ const S13: React.FC<T> = ({t}) => {
             {grow > 0.5 && <Sparks t={t} n={12} x={900} y={300} w={600} h={600} r={26} />}
           </g>
         )}
-        {/* a tricolour ribbon across the window */}
-        {t > s3 &&
-          rib > 0 &&
-          [ROYAL, '#ffffff', VERM].map((c, k) => {
-            const pts = [...Array(21)].map((_, i) => {
-              const u = (i / 20) * rib;
-              return [mix(-40, 900, u), 300 + k * 40 + Math.sin(u * 7 - t * 3) * 40 + u * 120] as [number, number];
-            });
-            const top = pts.map((p) => p.join(' ')).join('L');
-            const bot = [...pts].reverse().map((p) => `${p[0]} ${p[1] + 40}`).join('L');
-            return <path key={k} d={`M${top}L${bot}Z`} fill={c} stroke={INKY} strokeWidth={4} strokeLinejoin="round" />;
-          })}
+        {/* a tricolour ribbon unfurls out of the open book on the reading desk, with printed sheets flying round it */}
+        {t > s3 && rib > 0 && (() => {
+          const BX = 228,
+            BY = 712,
+            N = 28,
+            band = (k: number) => {
+              const top: [number, number][] = [],
+                bot: [number, number][] = [];
+              for (let i = 0; i <= N; i++) {
+                const u = (i / N) * rib,
+                  w = 30 * mix(0.35, 1, cl(u * 3)),
+                  x = mix(BX, 1060, u),
+                  y = mix(BY - 20, 330, Math.sin((u * Math.PI) / 2)) + Math.sin(u * 7 - t * 3) * 44 * cl(u * 2);
+                top.push([x, y + (k - 1.5) * w]);
+                bot.push([x, y + (k - 0.5) * w]);
+              }
+              return 'M' + top.map((p) => p.join(' ')).join('L') + 'L' + bot.reverse().map((p) => p.join(' ')).join('L') + 'Z';
+            };
+          const u = rib,
+            hx = mix(BX, 1060, u),
+            hy = mix(BY - 20, 330, Math.sin((u * Math.PI) / 2)) + Math.sin(u * 7 - t * 3) * 44 * cl(u * 2);
+          return (
+            <g strokeLinejoin="round">
+              <Glow x={BX} y={BY - 40} r={160} c="#fff4c0" o={0.7} />
+              {[ROYAL, '#ffffff', VERM].map((c, k) => (
+                <path key={k} d={band(k)} fill={c} stroke={INKY} strokeWidth={4} />
+              ))}
+              {/* a cockade leads the ribbon */}
+              <g transform={`translate(${hx} ${hy}) rotate(${t * 40})`}>
+                <circle r={62} fill={VERM} stroke={INKY} strokeWidth={5} />
+                <circle r={44} fill="#ffffff" stroke={INKY} strokeWidth={4} />
+                <circle r={26} fill={ROYAL} stroke={INKY} strokeWidth={4} />
+              </g>
+              {[...Array(9)].map((_, i) => {
+                const q = cl((t - french + 0.6 - i * 0.18) * 0.7);
+                if (q <= 0 || q >= 1) return null;
+                return <Sheet key={i} x={BX + Math.sin(i * 2.1 + q * 4) * 160 * q + q * (200 + i * 60)} y={BY - 60 - q * (500 + rnd(i) * 200)} w={70} a={q * 300 + i * 40} seed={i} lines={5} />;
+              })}
+            </g>
+          );
+        })()}
       </Place>
       <Sunny id="s13" x={0.05} />
       <Pop t={t} a={hund - 0.1} b={six - 0.1} x={1100} y={170} s={90} c={SAFF}>
