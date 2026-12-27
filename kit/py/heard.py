@@ -26,7 +26,8 @@ def align(x, y, english=True):
     """Which script words (x) have something in the heard words (y). For each: 'heard', 'other' (heard as another word) or None (not there)."""
     n, m = len(x), len(y)
     if n == m == 1:
-        return ['heard' if like(x[0], y[0]) >= .5 else 'other']                              # one word for one word: misheard, not missing
+        number = re.search(r'\d', y[0]) and NUMBER.search(x[0])                              # "ten" is written as 10
+        return ['heard' if number or like(x[0], y[0]) >= .5 else 'other']                    # one word for one word: misheard, not missing
     best = {(n, m): (0, None)}
     for i in range(n, -1, -1):
         for j in range(m, -1, -1):
