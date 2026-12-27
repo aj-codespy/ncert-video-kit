@@ -94,7 +94,7 @@ export const S7: S = ({t}) => {
           a: where - 0.12,
           k: 'up',
           f: () => {
-            const v = cam(t, [[where - 0.2, 1420, 520, 1.75], [stands - 0.05, 1420, 520, 1.8], [stands + 0.5, 900, 800, 2.15], [know - 0.3, 900, 790, 2.1], [know + 0.25, 1180, 620, 1.42], [that, 1180, 610, 1.46]]),
+            const v = cam(t, [[where - 0.2, 1420, 520, 1.75], [stands - 0.05, 1420, 520, 1.8], [stands + 0.5, 790, 800, 2.15], [know - 0.3, 790, 790, 2.1], [know + 0.25, 1180, 620, 1.42], [that, 1180, 610, 1.46]]),
               a = popIn(t, know - 0.05),
               b = popIn(t, know + 0.2),
               f = pr(t, feel - 0.25, feel + 0.2);
@@ -105,7 +105,7 @@ export const S7: S = ({t}) => {
                   <Pillow x={948} y={FL + 4} s={0.82} />
                   <Cat t={t} x={948} y={FL - 26} s={0.86} mood={f > 0.5 ? 'proud' : 'hunt'} lx={0.4} ly={-0.9} />
                   <Cloud t={t} x={1610} y={330} s={0.92 * b} fx={1400} fy={400}>
-                    <rect x={-170} y={-130} width={340} height={260} fill="#efe6f2" />
+                    <rect x={-240} y={-130} width={480} height={260} fill="#efe6f2" />
                     <path d="M-170 -60H170M-170 60H170M-60 -60V60M70 -60V60" stroke="#cdbfd6" strokeWidth={5} />
                     <circle cx={6} cy={-18} r={8} fill="#8a93a8" stroke={INK} strokeWidth={4} />
                   </Cloud>
@@ -165,7 +165,11 @@ export const S7: S = ({t}) => {
                     <path d="M-50 78Q-10 58 0 78T54 74" stroke={NAVY} strokeWidth={7} fill="none" strokeLinecap="round" />
                   </g>
                 </Half>
-                {t > club - 0.2 && <Petals t={t} a={club - 0.2} n={26} />}
+                {t > club - 0.2 && (
+                  <Half k={1} cx={1440}>
+                    <Petals t={t} a={club - 0.2} n={40} />
+                  </Half>
+                )}
                 <Seam />
                 <HalfFrames t={t} />
               </g>
@@ -524,7 +528,7 @@ export const S9: S = ({t}) => {
             return (
               <g>
               <World id="salon" v={v}>
-                <RohanBat t={t} x={RX + 20} through={1} mood={t > nb ? 'sly' : 'worry'} lx={0.95} ly={-0.1} thread />
+                <RohanBat t={t} x={RX + 20} through={1} mood={t > nb ? 'sly' : 'worry'} lx={0.95} ly={-0.1} />
                 <Sweat t={t} x={1366} y={378} s={0.55} />
                 <Cloud t={t} x={1700} y={500} s={1.02 * p} fx={1450} fy={440}>
                   <rect x={-240} y={-130} width={480} height={260} fill="#cdeaf7" />
@@ -575,7 +579,7 @@ const House: React.FC<{t: number; clouds: (i: number) => number; lock?: any; pap
     </Cloud>
     <Cloud t={t} x={800} y={716} s={0.55 * clouds(1)} fx={700} fy={786}>
       <path d="M-120 70Q-20 -110 90 -50" stroke="#fff" strokeWidth={10} strokeDasharray="4 20" strokeLinecap="round" fill="none" />
-      <rect x={-170} y={60} width={340} height={80} fill="#8cc873" />
+      <rect x={-240} y={60} width={480} height={80} fill="#8cc873" />
       <CricketBall x={64} y={-34} r={34} a={t * 200} />
     </Cloud>
     <Cloud t={t} x={512} y={852} s={0.4 * clouds(2)} fx={506} fy={962} c="#fff0e4">
@@ -636,7 +640,7 @@ export const S10: S = ({t}) => {
           f: () => {
             const u = kf(t, [[bat - 0.1, 0], [touch, 0.4], [c2, 0.5], [shook + 0.1, 0.66], [t2, 0.86], [woke + 0.15, 1.13], [cat2, 1.2], [cat2 + 0.26, 1.46], [hit + 0.12, 1.8], [table, 1.95], [LE(10), 2.24], [LE(10) + 1, 2.3]], (x) => x),
               A = accident(u),
-              v = jolt(cam(t, [[bat - 0.2, 1240, 620, 1.7], [touch, 1160, 620, 1.9], [c2, 1060, 600, 2.1], [shook + 0.2, 1010, 640, 2.35], [t2 + 0.2, 1000, 700, 2.2], [woke, 948, 850, 2.1], [cat2, 940, 780, 1.6], [hit, 800, 640, 1.5], [table + 0.1, 600, 640, 1.5], [LE(10) + 0.3, 420, 660, 1.62]], 0.5), t, hit + 0.12, 14);
+              v = jolt(cam(t, [[bat - 0.2, 1240, 620, 1.7], [touch, 1160, 620, 1.9], [c2, 1060, 600, 2.1], [shook + 0.2, 1080, 600, 2.1], [t2 + 0.1, 1060, 620, 2], [woke, 890, 850, 2.3], [cat2, 880, 720, 1.5], [hit, 800, 650, 1.5], [table + 0.1, 600, 640, 1.5], [LE(10) + 0.3, 420, 660, 1.62]], 0.5), t, hit + 0.12, 14);
             return (
               <g>
                 <World id="salon" v={v}>
@@ -788,7 +792,7 @@ export const S12: S = ({t}) => {
                     <g>
                       {crack > 0 && (
                         <g>
-                          <rect x={-170} y={-130} width={340} height={260} fill="#fff3b8" opacity={crack} />
+                          <rect x={-240} y={-130} width={480} height={260} fill="#fff3b8" opacity={crack} />
                           <g transform="translate(-34 -112) scale(.17)">
                             <Secret o={crack} />
                           </g>
@@ -870,7 +874,7 @@ export const S12: S = ({t}) => {
                     const d = k ? 1 : -1;
                     if (k && p >= 1) return null;
                     return (
-                      <g key={k} transform={`translate(${200 + d * (p * (k ? 420 : 460))} ${300 - Math.sin(p * Math.PI) * 260 + p * p * (k ? 460 : 640)}) rotate(${d * p * (k ? 40 : 250)}) scale(${mix(1.3, k ? 0.7 : 1, p)})`}>
+                      <g key={k} transform={`translate(${200 + d * (p * (k ? 420 : 460))} ${300 - Math.sin(p * Math.PI) * 110 + p * p * (k ? 460 : 640)}) rotate(${d * p * (k ? 40 : 250)}) scale(${mix(1.3, k ? 0.7 : 1, p)})`}>
                         <HalfPage k={k} />
                       </g>
                     );
@@ -896,7 +900,7 @@ const Fists: React.FC = () => {
   return (
     <g>
       <clipPath id={id}>
-        <path d="M112 268H192V372L150 400L96 380ZM208 268H290V380L250 400L208 372Z" />
+        <path d="M126 307L167 288L178 295L190 299L193 320L194 338L192 357L179 363L178 380L162 400L150 420L82 419L132 373ZM274 307L233 288L222 295L210 299L207 320L206 338L208 357L221 363L222 380L238 400L250 420L318 419L268 373Z" />
       </clipPath>
       <g clipPath={`url(#${id})`}>
         <Pic id="tear" x={0} y={0} w={400} />
@@ -979,8 +983,12 @@ export const S13: S = ({t}) => {
                   <g transform="translate(1700 1130) scale(-1 1)">
                     <Pot t={t} x={0} y={0} s={2.9} />
                   </g>
-                  {[...Array(9)].map((_, i) => (
-                    <path key={i} d={`M${640 + i * 88 + rnd(i) * 40} ${1024 + rnd(i * 3) * 34}l${14 + rnd(i) * 16} -${10 + rnd(i * 5) * 14}l${16} 14z`} fill="#e0b070" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+                  {[[720, 1046], [850, 1032], [800, 1016]].map(([x, y]) => (
+                    <g key={x} stroke={INK} strokeWidth={6}>
+                      <ellipse cx={x} cy={y + 9} rx={70} ry={20} fill="#c98f4e" />
+                      <ellipse cx={x} cy={y} rx={70} ry={20} fill="#f0c583" />
+                      <path d={`M${x - 30} ${y - 3}h2M${x} ${y + 6}h2M${x + 28} ${y - 4}h2`} strokeLinecap="round" strokeWidth={9} />
+                    </g>
                   ))}
                 </g>
               </g>

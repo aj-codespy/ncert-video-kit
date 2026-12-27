@@ -195,7 +195,7 @@ export const S15: S = ({t}) => {
                     <Vase t={t} x={vx} y={TY} s={VS} wake={1} seams={false} lx={t < papa ? 0 : happy ? 0 : t > he ? 0.9 : 0.3} ly={0} shut={happy ? pr(t, light - 0.15, light + 0.15) : 0} smile={1} talk={happy ? 0.3 : 0.7} />
                   </Table>
                   {love > 0 && (
-                    <Cloud t={t} x={1090} y={330} s={1.35 * love} fx={820} fy={470} c="#fff4f6">
+                    <Cloud t={t} x={1100} y={420} s={1.35 * love} fx={820} fy={470} c="#fff4f6">
                       <Man t={t} id="stern" x={0} y={590} k={0.56} mood="happy" sh={0} />
                       <Heart x={-104} y={-34 + sn(t, 1.3) * 6} s={0.62} a={-14} />
                       <Heart x={104} y={-40 + sn(t, 1.6) * 6} s={0.74} a={12} />
@@ -487,8 +487,8 @@ export const S17: S = ({t}) => {
                 <Place id="verandah_blur" v={v} d={1} />
                 <Layer v={v}>
                   <Man t={t} id="present" x={1130} y={1560} k={1.12} mood={t > good ? 'sly' : 'think'} lx={mix(-0.9, 0.2, cl((t - she) % 0.62 / 0.55))} ly={0.45} sh={0}>
-                    <g transform="translate(176 452) rotate(-6)">
-                      <Notebook x={0} y={0} s={0.62} n={6} m={6} />
+                    <g transform="translate(150 456) rotate(-4)">
+                      <Notebook x={0} y={0} s={0.5} n={6} m={6} />
                     </g>
                     <Wrist />
                   </Man>
@@ -585,7 +585,7 @@ export const S18: S = ({t}) => {
         {
           a: 0,
           f: () => {
-            const v = cam(t, [[L(18) - 0.3, 1080, 620, 1.2], [opens, 1080, 640, 1.34], [two, 1080, 620, 1.42]]),
+            const v = cam(t, [[L(18) - 0.3, 1080, 620, 1.2], [opens, 1080, 620, 1.34], [two, 1080, 600, 1.4]]),
               o = pr(t, opens, opens + 0.4, back),
               h1 = pr(t, lucky, lucky + 0.45, back),
               h2 = pr(t, two - 0.1, two + 0.3, back);
@@ -708,7 +708,7 @@ export const S19: S = ({t}) => {
         {
           a: 0,
           f: () => {
-            const v = cam(t, [[L(19) - 0.3, 960, 570, 1.16], [I, 960, 570, 1.08], [author, 690, 560, 1.4], [author + 0.35, 700, 560, 1.4], [right, 960, 580, 1.16], [sudha, 960, 580, 1.2]]),
+            const v = cam(t, [[L(19) - 0.3, 960, 570, 1.16], [I, 960, 570, 1.08], [author, 770, 610, 1.26], [author + 0.35, 770, 610, 1.26], [right, 960, 580, 1.16], [sudha, 960, 580, 1.2]]),
               out = pr(t, author - 0.1, author + 0.35, eio),
               tilt = -8 * pr(t, right - 0.4, right - 0.12, back) + 4 * pr(t, right + 0.1, right + 0.25);
             return (
@@ -754,7 +754,7 @@ export const S19: S = ({t}) => {
                     <Pencil x={610} y={985} a={78} s={0.9} />
                     <Vase t={t} x={1500} y={985} s={0.92} wake={1} smile={0.7} lx={-0.9} ly={-0.2} seams />
                     <HopI t={t} stops={[[sudha, 1980, 700, 0.6], [I2, 1210, 985, 0.75], [too + 0.12, 965, 436, 0.62]]} d={0.5} up={230} spin={40} />
-                    <Burst t={t} a={too + 0.12} x={965} y={360} r={190} c="#ffd84a" />
+                    <Burst t={t} a={too + 0.12} x={965} y={300} r={130} c="#ffd84a" />
                   </g>
                 }
               />
@@ -771,7 +771,7 @@ export const S19: S = ({t}) => {
             const v = cam(t, [[ask, 960, 540, 1.12], [telling, 960, 540, 1.24], [this_, 960, 540, 1.2], [and + 0.1, 1080, 560, 1.12], [miss, 1500, 640, 1.42], [LE(19) + 0.6, 1520, 650, 1.52]]),
               low = pr(t, who + 0.05, who + 0.45, eio),
               low2 = pr(t, telling + 0.2, this_, eio),
-              open = pr(t, miss - 0.35, miss + 0.05, back);
+              open = pr(t, miss - 0.5, miss - 0.1, back);
             return (
               <World id="hall" v={v}>
                 {/* who is behind the word I? one mask, and then another */}
@@ -826,15 +826,6 @@ export const S20: S = ({t}) => {
         <Curtain
           t={t}
           swing={t > light + 0.7 ? Math.sin((t - light - 0.7) * 6) * 16 * Math.exp(-(t - light - 0.7) * 0.5) : 0}
-          behind={
-            // somebody sees all of it, and is writing it down
-            t > both - 0.2 && (
-              <Man t={t} id="write" x={mix(1130, 862, pr(t, both - 0.1, light + 0.2, eo))} y={880} k={0.4} mood="sly" lx={-0.9} sh={0}>
-                <Pencil x={478} y={322} a={24 + sn(t, 0.3) * 8} s={0.95} />
-                <HandUp />
-              </Man>
-            )
-          }
         />
         <Clock t={t} x={583} y={296} r={64} m={120 + 20} ring={t > sun && t < sun + 0.5 ? 1 : 0} />
         {t > here - 0.15 && (
@@ -856,6 +847,13 @@ export const S20: S = ({t}) => {
           <Vase t={t} x={x2} y={TY} s={VS} wake={1} smile={0.8} lx={t > papa ? 0.9 : -0.6} shut={sleepy} />
           <Vase t={t} x={x1} y={TY} s={VS} seams wake={1} smile={1} lx={look} shut={sleepy} brow={t < lovely + 0.6 && t > lovely ? 0.8 : 0} talk={t < light + 0.3 ? 0.7 : 0} a={t > lovely && t < sun ? sn(t - lovely, 1.2) * 3 : 0} />
         </Table>
+        {/* somebody has seen all of it, and is writing it down */}
+        {t > both && (
+          <Man t={t} id="write" x={1660} y={1010} k={0.58} flip mood="sly" lx={0.8}>
+            <Pencil x={478} y={322} a={24 + sn(t, 0.3) * 8} s={0.95} />
+            <HandUp />
+          </Man>
+        )}
         {t > glued - 0.1 && t < sun && <Sparks t={t} n={12} x={360} y={360} w={320} h={320} r={24} c="#fffbe0" />}
       </World>
       <Motes t={t} n={30} c="#fff0b0" o={0.8} />
@@ -863,8 +861,8 @@ export const S20: S = ({t}) => {
       <Recap t={t} a={end} rows={['NARRATOR: WHO TELLS THE STORY', 'FIRST PERSON: INSIDE, SAYS "I"', 'THIRD PERSON: LIMITED OR OMNISCIENT', 'AUTHOR: NOT ALWAYS THE "I"', 'ASK: WHAT DID THEY MISS?']} />
       {t > end && (
         <g transform={`translate(0 ${(1 - pr(t, end + 0.2, end + 0.7, back)) * 420})`}>
-          <Vase t={t} x={140} y={1068} s={1.05} seams wake={1} smile={1} lx={0.8} ly={-0.3} />
-          <Vase t={t} x={1780} y={1068} s={1.05} wake={1} smile={0.8} lx={-0.8} ly={-0.3} />
+          <Vase t={t} x={118} y={1066} s={0.78} seams wake={1} smile={1} lx={0.8} ly={-0.3} />
+          <Vase t={t} x={1802} y={1066} s={0.78} wake={1} smile={0.8} lx={-0.8} ly={-0.3} />
         </g>
       )}
     </g>
