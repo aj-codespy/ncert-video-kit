@@ -676,10 +676,10 @@ const S5: React.FC<T> = ({t}) => {
             {bat > 0 && bat < 1 && <Bat t={t} x={mix(1400, -260, bat)} y={470 - Math.sin(bat * Math.PI * 1.4) * 190 + sn(t, 0.5) * 20} s={0.5 + bat * 1.1} />}
             <Who t={t} id={scared ? 'oops' : 'front'} x={430} y={1010 - bump(t, cave + 0.25, cave + 0.6) * 60} gh={600} feel={scared ? 'shock' : t > con ? 'joy' : 'happy'} lx={scared ? -0.2 : 1} leaf={1} shade hd={!scared} />
           </Layer>
-          <Pop t={t} a={con} x={640} y={190} s={150} c="#ffffff" edge="#1f7fc4">
+          <Pop t={t} a={con} x={630} y={190} s={150} c="#ffffff" edge="#1f7fc4">
             con
           </Pop>
-          <Pop t={t} a={con + 0.12} x={960} y={190} s={150} c="#ffffff" edge="#e8590c">
+          <Pop t={t} a={con + 0.12} x={972} y={190} s={150} c="#ffffff" edge="#e8590c">
             cave
           </Pop>
           <Pop t={t} a={wd(5, 'mirror.')} x={800} y={350} s={100} c="#ffffff" edge="#1f7fc4">
