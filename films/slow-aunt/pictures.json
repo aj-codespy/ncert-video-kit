@@ -1,0 +1,130 @@
+{
+ "palette": "clear sky blue, sunny yellow, coral red, lilac, crisp white, fresh leaf green only for grass and trees, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "rows": 2,
+   "size": "4K",
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Exactly six figures in the top row and exactly six in the bottom row, evenly spaced. Two people with fixed clothes. PRIYA (the first eight drawings): an Indian girl of twelve, fit and lively, long glossy black hair in one high ponytail tied with a coral band, a sunny-yellow short-sleeved sports polo shirt with a white collar, coral-red knee-length sports shorts, white ankle socks, white sports shoes with coral laces, and ONE coral wristband, always on her RIGHT wrist. THE AUNT (the last four drawings): Priya's aunt, a tall, fit, elegant Indian woman of about forty, an excellent badminton player, one head taller than Priya, glossy black shoulder-length hair tied in a low smooth ponytail, a lilac short-sleeved sports polo shirt with a white collar, slim navy sports trousers, white sports shoes, small pearl earrings, and ONE white wristband, always on her RIGHT wrist. Both play with the RIGHT hand: the wristband is always on the arm that swings. Priya always faces RIGHT or the viewer. The aunt always faces LEFT or the viewer. Polished, well-groomed, good-looking, warm natural skin, big round head, neat hair, clean stylish modern sports clothes. Each person is identical in face, size, hair and clothes in every drawing. No numbers, badges or logos. IMPORTANT: all hands are EMPTY: no racket, handle, shuttlecock, ball, cup or towel is drawn anywhere. Clear gaps between arms and body. Nothing green. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "ready",
+     "draw": "Priya, seen from the side facing right, a light ready stance: feet wide, knees softly bent, on her toes, looking ahead to the right, her RIGHT arm, the arm nearer to the viewer, with the coral wristband, bent in front of her at chest height, the hand a loose fist as if round an upright handle, held well away from her body, the left hand open in front of her for balance"
+    },
+    {
+     "name": "load",
+     "draw": "Priya in the second before an overhead stroke, standing sideways with her chest towards the viewer and her head turned to look up to the right, her LEFT arm (on the right side of the picture) stretched up to the right with an open hand, her RIGHT arm (on the left side of the picture, with the coral wristband) lifted with the elbow bent and pointing left, the hand a loose fist beside but not touching her head, weight on the back foot on the left"
+    },
+    {
+     "name": "strike",
+     "draw": "Priya at the top of an overhead stroke, seen from the side facing right, up on her toes, body long, looking up, her RIGHT arm, the arm nearer to the viewer, with the coral wristband, stretched straight up and a little forward, high above her head, the hand a loose fist, the left arm bent in front of her waist"
+    },
+    {
+     "name": "wild",
+     "draw": "Priya in a hugely exaggerated, much too hard swing, facing right, both feet off the ground, body twisted, her RIGHT arm, the arm nearer to the viewer, with the coral wristband, flung across in front of her at waist height with a tight clenched fist, the left arm flung out behind her, ponytail whipping round"
+    },
+    {
+     "name": "run",
+     "draw": "Priya sprinting at full speed to the right, seen from the side, very long stride, leaning forward, looking ahead, her RIGHT arm, nearer to the viewer, with the coral wristband, bent in front of her with a loose fist, the left arm swinging back, ponytail flying behind her"
+    },
+    {
+     "name": "lunge",
+     "draw": "Priya in a long low lunge to the right, seen from the side, her RIGHT foot far in front and its knee bent, the left leg stretched out behind, her RIGHT arm, the arm nearer to the viewer, with the coral wristband, stretched forward at knee height, palm upwards, fingers loosely curled, the left arm stretched back for balance, looking ahead"
+    },
+    {
+     "name": "puff",
+     "draw": "Priya worn out, standing turned three-quarters to the right, bent forward with both hands on her knees, shoulders up, head hanging a little but the face visible, ponytail fallen forward over one shoulder"
+    },
+    {
+     "name": "admire",
+     "draw": "Priya standing tall and very pleased with herself, turned three-quarters to the right, chin up, looking up to the right, her LEFT hand shading her eyes like a sailor, her RIGHT arm with the coral wristband relaxed at her side and away from her body, the hand a loose fist"
+    },
+    {
+     "name": "auntready",
+     "draw": "the aunt, seen from the side facing left, a calm, balanced, elegant ready stance: feet apart, knees slightly bent, back straight, her RIGHT arm, the arm farther from the viewer, with the white wristband, bent in front of her at chest height so that hand and wristband are clearly visible to the left of her body, the hand a loose fist, the left hand open and relaxed"
+    },
+    {
+     "name": "auntstrike",
+     "draw": "the aunt at the top of a graceful overhead stroke, seen from the side facing left, up on her toes, body long, looking up, her RIGHT arm, the arm farther from the viewer, with the white wristband, stretched straight up and a little forward, high above her head and clearly visible, the hand a loose fist, the left arm bent in front of her waist"
+    },
+    {
+     "name": "auntlunge",
+     "draw": "the aunt in a long, low, athletic lunge to the left, seen from the side, her RIGHT foot far in front and its knee bent, the left leg stretched out behind, her RIGHT arm, the arm farther from the viewer, with the white wristband, stretched far forward to the left at knee height, palm upwards, fingers loosely curled, the left arm stretched back for balance"
+    },
+    {
+     "name": "aunttea",
+     "draw": "the aunt standing relaxed and upright, facing the viewer and turned very slightly to the left, her LEFT forearm (on the right side of the picture) raised in front of her with thumb and fingers curled as if holding the handle of a small cup at chest height, her RIGHT arm (on the left side of the picture, with the white wristband) held out to the side at waist height with an open, friendly, explaining hand"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "court",
+     "inset": 0.03,
+     "draw": "a private garden badminton ground in an elegant modern Indian home on a sunny morning, seen exactly side-on: one completely plain, smooth, sky-blue sports floor runs level across the whole bottom third from the left edge to the right edge, with NO lines, NO net and NO posts on it; behind it a low white wall with coral bougainvillea, tall mango trees, a white modern villa with big windows far back on the left, blue sky with small clouds, a wide EMPTY middle",
+     "blur": 9
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "an elegant breakfast terrace of the same white modern villa in soft morning sun, seen straight on: a round white marble table on the left third with its top completely clear, two cane chairs with yellow cushions, pots with coral flowers, a pale stone floor across the bottom quarter, behind a slim railing the tops of mango trees and bright sky, the middle and right EMPTY"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a wide, freshly cut lawn in the garden of the same white modern villa, seen exactly side-on at midday: smooth bright grass runs level across the whole bottom third, one big mango tree at the far left with a white bench under it, flower beds with coral, yellow and white flowers far behind, a low white wall, a big blue sky, a wide EMPTY middle"
+    },
+    {
+     "name": "sky",
+     "inset": 0.03,
+     "draw": "looking straight up from a garden into a huge, bright, clear blue morning sky with a few soft white clouds, mango branches with fresh leaves reaching in only at the outer left and right edges, sunshine from the top right, the whole middle EMPTY",
+     "blur": 9
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "above",
+     "inset": 0.03,
+     "draw": "a sunny garden seen from straight above, exactly like a map, no perspective: in the middle one very large, perfectly plain, smooth, EMPTY sky-blue rectangular sports floor that fills almost the whole picture, with NO lines, NO net and NO marks on it, and only along the outer edges the round tops of trees, coral and yellow flower bushes, a strip of lawn, a pale stone path, a white bench"
+    },
+    {
+     "name": "den",
+     "inset": 0.03,
+     "draw": "a stylish sunlit sports room at home seen straight on: a wide, completely EMPTY cream wall in the middle, a tall window with garden light on the left, a slim pale wooden shelf with folded white and coral towels on the far right, a pale wooden bench, a cane basket, a smooth pale wooden floor across the bottom quarter, no rackets"
+    },
+    {
+     "name": "feathers",
+     "inset": 0.03,
+     "draw": "a dreamy bright landscape made of giant clean white feathers: they stand in a wide ring like tall soft cliffs leaning gently outwards, each with a smooth pale quill, sunlight shining through them, clear blue sky and small clouds above, soft peach and lemon light between them, a smooth rounded pale-cream floor across the bottom quarter, the whole middle EMPTY"
+    },
+    {
+     "name": "floor",
+     "inset": 0.03,
+     "draw": "a very low close view, just above the ground, of a smooth, plain, sky-blue sports floor seen exactly side-on: the shining floor fills the bottom half from left to right with NO lines on it, and behind it, soft and out of focus, coral flowers, a low white wall, garden trees and bright sky, a wide EMPTY middle",
+     "blur": 9
+    }
+   ]
+  }
+ ]
+}
