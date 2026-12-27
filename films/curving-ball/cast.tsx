@@ -494,18 +494,22 @@ export const Boot: React.FC<{x: number; y: number; s?: number; a?: number}> = ({
   </g>
 );
 
-/** a curly white wig on a seat: Newton was here */
+/** a curly white wig on a wooden wig stand: Newton was here */
 export const Wig: React.FC<{x: number; y: number; s?: number; t: number}> = ({x, y, s = 1, t}) => (
-  <g transform={`translate(${x} ${y}) scale(${s}) rotate(${sn(t, 2.6) * 2})`} stroke="#6d6a7a" strokeWidth={3}>
-    {[...Array(14)].map((_, i) => {
-      const g = Math.PI * (1.05 + (i / 13) * 0.9) + Math.PI;
-      const side = i < 7 ? -1 : 1;
-      return <circle key={i} cx={Math.cos(g) * 60 + (i % 2 ? side * 6 : 0)} cy={Math.sin(g) * 60 + 40 + (i > 3 && i < 10 ? 0 : (i % 7) * 14)} r={20} fill="#f6f4ef" />;
-    })}
-    {[-1, 1].map((d) =>
-      [0, 1, 2, 3].map((k) => <circle key={`${d}${k}`} cx={d * 62} cy={50 + k * 26} r={18} fill="#efece4" />),
-    )}
-    <path d="M-50 10Q0 -60 50 10Q30 -10 0 -12Q-30 -10 -50 10Z" fill="#fbfaf6" />
+  <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
+    <rect x={-8} y={60} width={16} height={120} fill="#a8673a" />
+    <ellipse cx={0} cy={182} rx={46} ry={12} fill="#8a5230" />
+    <ellipse cx={0} cy={10} rx={46} ry={58} fill="#e8c9a0" />
+    <g transform={`rotate(${sn(t, 2.6) * 2} 0 0)`}>
+      {[-1, 1].map((d) =>
+        [0, 1, 2, 3].map((k) => <circle key={`${d}${k}`} cx={d * (52 + (k % 2) * 6)} cy={-4 + k * 30} r={21} fill="#f7f5ef" />),
+      )}
+      <path d="M-60 0Q-66 -78 0 -80Q66 -78 60 0Q52 -40 0 -44Q-52 -40 -60 0Z" fill="#fbfaf6" />
+      {[-40, -14, 14, 40].map((cx) => (
+        <path key={cx} d={`M${cx - 12} ${-50 - (40 - Math.abs(cx)) * 0.5}q12 -16 24 0`} fill="none" strokeWidth={3} />
+      ))}
+      <path d="M-10 60Q0 90 10 60L6 110L-6 110Z" fill={INK} strokeWidth={2} />
+    </g>
   </g>
 );
 /** a tennis racket */
