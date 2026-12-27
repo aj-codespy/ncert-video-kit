@@ -49,6 +49,8 @@ const pub = (film) => {
   return film.at('public');
 };
 
+const PATIENCE = {timeoutInMilliseconds: 120000}; // a slow or busy computer needs more than the usual 30 seconds to load the film
+
 async function local(film) {
   const {bundle} = await import('@remotion/bundler');
   const r = await import('@remotion/renderer');
@@ -57,7 +59,7 @@ async function local(film) {
     chromeMode = browserExecutable && !/shell/.test(browserExecutable) ? 'chrome-for-testing' : 'headless-shell';
   await r.ensureBrowser({browserExecutable, chromeMode});
   const serveUrl = await bundle({entryPoint: ENTRY, publicDir: pub(film), webpackOverride: withFilm(film.name), enableCaching: enableCaching()});
-  const composition = await r.selectComposition({serveUrl, id: 'Film', browserExecutable, chromeMode});
+  const composition = await r.selectComposition({serveUrl, id: 'Film', browserExecutable, chromeMode, ...PATIENCE});
   return {r, serveUrl, composition, chrome: {browserExecutable, chromeMode}, clean: () => fs.rmSync(serveUrl, {recursive: true, force: true})};
 }
 
@@ -226,6 +228,7 @@ export async function look(film, {times, inCloud, full} = {}) {
     try {
       await pool(times, 2, (t) =>
         l.r.renderStill({
+          ...PATIENCE,
           serveUrl: l.serveUrl,
           composition: l.composition,
           output: path.join(dir, t + '.jpg'),
@@ -267,6 +270,7 @@ export async function render(film, {inCloud, from, to} = {}) {
     let shown = 0;
     try {
       await l.r.renderMedia({
+        ...PATIENCE,
         serveUrl: l.serveUrl,
         composition: l.composition,
         outputLocation: out,
