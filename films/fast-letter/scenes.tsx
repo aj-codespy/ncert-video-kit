@@ -1,6 +1,6 @@
 // "How Did a Letter Outrun an Army?"  One scene per line of script.txt.
 import React from 'react';
-import {Glow, L, LE, Layer, Motes, Place, Point, Poof, Pop, Rays, Roll, Sparks, Streaks, Tag, Txt, back, cl, ei, eio, eo, fly, fontFamily, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
+import {Clouds, Glow, L, LE, Layer, Motes, Place, Point, Poof, Pop, Rays, Roll, Sparks, Streaks, Tag, Txt, back, cl, ei, eio, eo, fly, fontFamily, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
 import {
   Banner, Bed, Bird, Bowl, CRIMSON, Calendar, Cushion, Dust, GOLDC, Ger, HAND, HUNG, Hand, INK, KARA, Kid, Ledger, Letter, MP, MilkPot, NSTATION, NearRoad, Paint, Paiza, ParchMap, Peek, Pony, Puff,
   ROYAL, SAFFRON, Saddlebag, Scales, Sheep, Shield, Shout, Silk, Smoke, Snow, Spinner, Stamp, StationDot, Sun, Thought, Token, at, onRoute, popIn, type Pose,
@@ -222,7 +222,7 @@ const S1: React.FC<T> = ({t}) => {
       <Tag t={t} a={wd(1, 'son')} b={died + 0.9} x={proj(capZ(v), 1225, 660)[0]} y={proj(capZ(v), 1225, 660)[1]} s={42} c="#9c1c26">
         his son
       </Tag>
-      <Tag t={t} a={kur} b={hung - 0.2} x={960} y={1000} s={46} c="#7a1f2a">
+      <Tag t={t} a={kur} b={hung - 0.2} x={960} y={120} s={50} c="#7a1f2a">
         quriltai
       </Tag>
       <Iris id="i1" x={430} y={330} p={iris} r={250}>
@@ -416,7 +416,7 @@ const S3: React.FC<T> = ({t}) => {
             />
           )}
           {t > sealed - 0.3 && t < seal + 1.2 && <Stamp x={SX} y={SY - 72 * S + 26 + st} s={0.62} />}
-          {t > seal && t < seal + 0.8 && <Poof t={t} a={seal} x={SX} y={SY - 40} r={140} c="#ffe1a8" />}
+          {t > seal && t < seal + 0.8 && <Poof t={t} a={seal} x={SX} y={SY - 30} r={110} n={10} c="#fff4d8" />}
           {t > mag && <Sparks t={t} n={14} x={SX - 160} y={SY - 260} w={320} h={260} c="#fff6c0" r={18} />}
           {t > rider - 0.3 && (
             <g>
@@ -428,7 +428,7 @@ const S3: React.FC<T> = ({t}) => {
         </Place>
         <Sunlit t={t} />
         <Motes t={t} n={30} c="#fff3c4" o={0.5} />
-        {t > bolad - 0.1 && <Point t={t} a={bolad} b={tucks} x={960 + (bx - 120 - v.cx) * v.z} y={540 + (by - 300 - v.cy) * v.z} dx={-260} dy={40} s={48}>Bolad</Point>}
+        {t > bolad - 0.1 && <Point t={t} a={bolad} b={tucks + 0.4} x={proj(v, bx - 90, by - 470)[0]} y={proj(v, bx - 90, by - 470)[1]} dx={-230} dy={30} s={48}>Bolad</Point>}
       </g>
     );
   }
@@ -952,8 +952,8 @@ const S8: React.FC<T> = ({t}) => {
     [show + 0.3, 1000, 560, 1.06],
     [bed + 0.5, 1020, 560, 1.08],
     [most + 0.4, hx + 140, hy + 120, 1.5],
-    [fits, hx + 200, hy + 220, 1.4],
-    [LE(8) + 1, hx + 220, hy + 240, 1.45],
+    [fits, BX + 160, 740, 1.3],
+    [LE(8) + 1, BX + 180, 750, 1.34],
   ]);
   // the paiza travels from the raised hand into the saddlebag
   const slide = pr(t, fits - 0.1, bag + 0.1, eio);
@@ -981,7 +981,7 @@ const S8: React.FC<T> = ({t}) => {
         )}
         {slide < 0.97 && (
           <g>
-            <Rays x={px} y={py + 10} n={14} r={650} c="#fff1a8" o={0.35 * shine} a={t * 10} />
+            <Rays x={px} y={py + 10} n={14} r={600} c="#fff1a8" o={0.22 * shine} a={t * 10} />
             <Paiza t={t} x={px} y={py + 10} s={0.62 * (1 - slide * 0.35)} a={sn(t, 2.2) * 4 + slide * 30} shine={0.4 + shine} />
           </g>
         )}
@@ -1180,6 +1180,7 @@ const S10: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="city" v={capZ(v)} d={1}>
+        <Clouds t={t} y={160} n={5} c="#ffffff" o={0.35} v={18} s={1.4} />
         {[440, 760, 1180, 1500].map((x, i) => (
           <Smoke key={i} t={t} x={x} y={560} p={smoke} seed={i} h={380} />
         ))}
@@ -1318,7 +1319,13 @@ const S12: React.FC<T> = ({t}) => {
     const [lx, ly] = onRoute(0.62);
     const v = !second
       ? fly(t, [[a - 0.6, lx, ly - 30, 4], [a + 0.4, lx, ly - 30, 3.6], [nom + 0.6, MC[0], MC[1] + 30, 0.76], [cannot, MC[0], MC[1] + 30, 0.74]])
-      : fly(t, [[yam - 0.1, MC[0], MC[1] + 30, 0.74], [LE(12) + 1, MC[0] + 40, MC[1] + 20, 0.8]]);
+      : fly(t, [
+          [yam - 0.1, MC[0], MC[1] + 30, 0.74],
+          [hear - 0.1, HUNG[0] + 300, HUNG[1] + 60, 1.4],
+          [largest - 0.3, KARA[0] - 200, KARA[1] + 60, 1.3],
+          [largest + 0.7, MC[0], MC[1] + 30, 0.76],
+          [LE(12) + 1, MC[0] + 40, MC[1] + 20, 0.8],
+        ]);
     const pulse = pr(t, hear, largest - 0.2, eio);
     const [qx, qy] = onRoute(1 - pulse);
     return (
@@ -1412,11 +1419,11 @@ const S13: React.FC<T> = ({t}) => {
       [soon + 0.3, 960, 540, 1.04],
       [LE(13), 980, 540, 1.06],
     ]);
-    const TX = 668,
-      TY = 700; // the dark opening of the tall tent
-    const R = kf(t, [[prince - 1.3, -100], [prince - 0.2, 250]], eo);
+    const TX = 640,
+      TY = 690; // the dark opening of the tall tent
+    const R = kf(t, [[camp - 0.4, -300], [prince - 0.3, 250]], eo);
     const [hx, hy] = at('bolad_reach', R, 960, 600, HAND.reach[0], HAND.reach[1]);
-    const take = pr(t, reads - 0.2, reads + 0.3, eio),
+    const take = pr(t, prince - 0.1, reads + 0.25, eio),
       pull = pr(t, silence + 0.1, soon - 0.1, eio);
     const swing = pr(t, turned - 0.2, east + 0.4, back);
     return (
@@ -1437,23 +1444,24 @@ const S13: React.FC<T> = ({t}) => {
               <path d={`M0 0Q40 ${-8 + sn(t, 1, i * 0.3) * 8} 86 ${4 + sn(t, 1.2, i * 0.2) * 6}L70 18L86 32Q40 ${30 + sn(t, 1, i * 0.3) * 6} 0 26Z`} fill={CRIMSON} stroke={INK} strokeWidth={3} strokeLinejoin="round" />
             </g>
           ))}
-          {t > prince - 1.4 && t < soon && (
+          {t > camp - 0.5 && t < soon && (
             <g>
               <ellipse cx={R} cy={964} rx={210} ry={18} fill="#5a3a10" opacity={0.25} />
               <Kid t={t} id="bolad_reach" x={R} y={960} gh={600} mood="calm" lx={0.9} />
-              {take < 1 && <Letter t={t} x={mix(hx + 6, TX - 30, take)} y={mix(hy + 40, TY + 40, take) - Math.sin(take * Math.PI) * 80} s={0.26} a={-70 + take * 20} mood="calm" lx={0.8} shadow={false} />}
+              {take < 1 && <Letter t={t} x={mix(hx + 6, TX - 70, take)} y={mix(hy + 40, TY + 16, take) - Math.sin(take * Math.PI) * 80} s={0.26} a={-70 + take * 20} mood="calm" lx={0.8} shadow={false} />}
             </g>
           )}
-          {t > reads - 0.5 && t < soon && (
+          {t > prince - 0.6 && t < soon && (
             <g>
+              <path d={`M${TX - 36} ${TY + 6}L${TX} ${TY - 90}L${TX + 36} ${TY + 6}Z`} fill="#3a2418" opacity={0.85} />
               <clipPath id="flap13">
-                <rect x={TX - 400} y={TY - 200} width={400 + 40} height={400} />
+                <rect x={TX - 400} y={TY - 200} width={400 + 30} height={400} />
               </clipPath>
               <g clipPath="url(#flap13)">
-                <Hand x={TX + 50 - pr(t, reads - 0.5, reads - 0.1, eo) * 110 + pull * 130} y={TY + 20} s={0.6} a={180} grip={take} />
+                <Hand x={TX + 70 - pr(t, prince - 0.6, prince - 0.1, eo) * 120 + pull * 140} y={TY - 10} s={0.6} a={180} grip={take} />
               </g>
               {take >= 1 && pull < 1 && (
-                <g transform={`translate(${TX - 50 + pull * 100} ${TY + 46}) rotate(-50)`}>
+                <g transform={`translate(${TX - 70 + pull * 110} ${TY + 16}) rotate(-50)`}>
                   <Letter t={t} x={0} y={0} s={0.26} crack={pr(t, silence - 0.4, silence, back)} mood="calm" shut={1} shadow={false} />
                 </g>
               )}

@@ -631,7 +631,7 @@ export const Ger: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1})
 /** a hand reaching out of a tent flap, with a crimson cuff; open 0..1 closes the fingers */
 export const Hand: React.FC<{x: number; y: number; s?: number; a?: number; grip?: number}> = ({x, y, s = 1, a = 0, grip = 0}) => (
   <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
-    <path d="M-200 -34H-40V34H-200Z" fill="#8e1c26" />
+    <path d="M-110 -34H-40V34H-110Z" fill="#8e1c26" />
     <path d="M-52 -40H-30V40H-52Z" fill={GOLDC} />
     <path d={`M-30 -26Q10 -40 40 -30Q58 -26 ${60 - grip * 30} -16Q${66 - grip * 30} -8 ${54 - grip * 30} -4Q40 -2 30 0Q50 4 ${70 - grip * 36} 6Q${80 - grip * 36} 14 ${66 - grip * 36} 20Q40 22 26 22Q10 30 -30 26Z`} fill="#e7a36f" />
     <path d="M10 -32Q30 -50 44 -44Q50 -38 36 -28" fill="#e7a36f" />
