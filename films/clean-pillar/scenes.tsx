@@ -185,7 +185,7 @@ const S1: React.FC<T> = ({t}) => {
       </g>
     );
   }
-  const v = fly(t, [[drives, 1150, 600, 1.15], [meh, 1000, 600, 1.06], [points, 960, 620, 1.05], [tall - 0.1, 940, 600, 1.08], [pillar + 0.7, 937, 330, 1.45], [asks + 0.2, 900, 560, 1.1], [why, 960, 600, 1.14], [mine - 0.2, 1100, 580, 1.22], [LE(1) + 0.6, 1180, 560, 1.3]]);
+  const v = fly(t, [[drives, 1150, 600, 1.15], [meh, 1000, 600, 1.06], [points, 960, 620, 1.05], [tall - 0.1, 940, 600, 1.08], [pillar + 0.7, 937, 330, 1.45], [asks + 0.2, 900, 560, 1.1], [why, 960, 600, 1.14], [mine - 0.2, 1060, 580, 1.18], [LE(1) + 0.6, 1100, 570, 1.22]]);
   const kx = mix(2150, 1400, pr(t, points - 0.7, points, eo)),
     [fx, fy] = hand('kapoor_point', kx, 1065, 600, ...HANDS.pointTip);
   return (
@@ -240,8 +240,11 @@ const S2: React.FC<T> = ({t}) => {
       <Place id="qutb" v={v} d={1}>
         {/* the ground cut open beside the pillar, to show the part that is buried */}
         <g opacity={diag}>
-          <path d={`M${PX - 150} ${PY - 4}L${PX - 120} ${PY + 160}H${PX + 130}L${PX + 160} ${PY - 4}Z`} fill="#a86a3a" stroke={INK} strokeWidth={4} />
-          <path d={`M${PX - 140} ${PY + 50}H${PX + 150}M${PX - 128} ${PY + 110}H${PX + 138}`} stroke="#7a4420" strokeWidth={5} strokeDasharray="20 14" />
+          <path d={`M${PX - 150} ${PY - 4}L${PX - 120} ${PY + 160}H${PX + 130}L${PX + 160} ${PY - 4}Z`} fill="url(#pWood)" stroke={INK} strokeWidth={4} />
+          <path d={`M${PX - 150} ${PY - 4}H${PX + 160}`} stroke="#d9c6a6" strokeWidth={10} />
+          {[...Array(16)].map((_, i) => (
+            <ellipse key={i} cx={PX - 120 + rnd(i * 3.3) * 250} cy={PY + 20 + rnd(i * 5.1) * 125} rx={7 + rnd(i) * 9} ry={5 + rnd(i * 2) * 5} fill={i % 3 ? '#8a5228' : '#c9a27a'} stroke="#5a3418" strokeWidth={2} />
+          ))}
         </g>
         <Pillar t={t} x={PX} y={PY} h={PH} under={diag} />
         {/* the measuring rod: from the bottom of the buried part to the top */}
@@ -284,7 +287,7 @@ const S2: React.FC<T> = ({t}) => {
 const Macro: React.FC<{t: number; v: View; children: any; tint?: string}> = ({t, v, children, tint = '#fff6e8'}) => (
   <g>
     <Place id="workshop" v={{cx: 700 + sn(t, 9) * 30, cy: 420, z: 1.5}} d={1} />
-    <rect width={1920} height={1080} fill={tint} opacity={0.55} />
+    <rect width={1920} height={1080} fill={tint} opacity={0.32} />
     <g style={{mixBlendMode: 'screen'}}>
       {[0, 1, 2].map((i) => (
         <polygon key={i} points={`${200 + i * 520 + sn(t, 7, i * 0.3) * 50},-20 ${360 + i * 520 + sn(t, 7, i * 0.3) * 50},-20 ${700 + i * 480},1100 ${300 + i * 480},1100`} fill="#fff1c8" opacity={0.25} />
@@ -638,7 +641,7 @@ const S6: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="lab" v={{cx: 760 + sn(t, 8) * 20, cy: 520, z: 1.3}} d={1} />
-        <rect width={1920} height={1080} fill="#f4fbff" opacity={0.5} />
+        <rect width={1920} height={1080} fill="#f4fbff" opacity={0.3} />
         <Layer v={v}>
           <Tablet x={960} y={540} w={1100} a={sn(t, 5) * 0.8}>
             <Screen w={1100} />
@@ -722,7 +725,7 @@ const S7: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="lab" v={{cx: 1100 + sn(t, 8) * 20, cy: 560, z: 1.3}} d={1} />
-        <rect width={1920} height={1080} fill="#f4fbff" opacity={0.45} />
+        <rect width={1920} height={1080} fill="#f4fbff" opacity={0.28} />
         <Layer v={v}>
           <g transform="translate(960 600) rotate(-4)" strokeLinejoin="round">
             <path d="M-560 -300Q-280 -350 0 -290Q280 -350 560 -300V300Q280 250 0 310Q-280 250 -560 300Z" fill="#fffdf6" stroke={INK} strokeWidth={6} />
@@ -829,7 +832,7 @@ const S8: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="smithy" v={{cx: 700 + sn(t, 8) * 20, cy: 560, z: 1.4}} d={1} />
-        <rect width={1920} height={1080} fill="#fff4e0" opacity={0.5} />
+        <rect width={1920} height={1080} fill="#fff4e0" opacity={0.3} />
         <Layer v={v}>
           <Plate y={Y} />
           <Seal y={Y} th={46} gap={1 - pr(t, helps + 0.3, seal + 0.2, eio)} glow={t > seal ? 0.6 + 0.3 * sn(t, 0.8) : 0} />
@@ -862,7 +865,7 @@ const S8: React.FC<T> = ({t}) => {
             <path d="M-120 0Q-140 -70 -80 -100Q-30 -150 40 -120Q130 -110 120 -40Q130 0 100 6Z" fill={mixc('#ff8a2a', '#7a8796', xray)} stroke={INK} strokeWidth={5} />
             <path d="M-80 -60Q-40 -100 20 -90" stroke="#ffe08a" strokeWidth={10} fill="none" opacity={1 - xray} strokeLinecap="round" />
             <Glow x={0} y={-50} r={200} c="#ffcf6a" o={(1 - xray) * 0.8} />
-            {xray > 0 && [...Array(10)].map((_, i) => <Atom key={i} t={t} x={-90 + rnd(i * 3) * 190} y={-20 - rnd(i * 7) * 80} r={22} el="P" o={pr(t, phos - 0.2 + i * 0.06, phos + 0.1 + i * 0.06)} />)}
+            {xray > 0 && [...Array(7)].map((_, i) => <Atom key={i} t={t} x={[-80, -25, 30, 85, -52, 3, 58][i]} y={i < 4 ? -28 : -76} r={21} el="P" o={pr(t, phos - 0.2 + i * 0.06, phos + 0.1 + i * 0.06)} />)}
           </g>
           {t > today - 0.4 && (
             <g transform={`translate(1000 ${mix(600, 880, pr(t, today - 0.4, today, ei))})`}>
@@ -1160,7 +1163,7 @@ const S11: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="terrace" v={{cx: 960 + sn(t, 8) * 20, cy: 560, z: 1.3}} d={1} />
-        <rect width={1920} height={1080} fill="#fff6e8" opacity={0.6} />
+        <rect width={1920} height={1080} fill="#fff6e8" opacity={0.32} />
         <rect x={x0 - 20} y={Y} width={Math.PI * D + 40} height={14} rx={7} fill={NAVY} opacity={0.25} />
         <rect x={x0} y={Y - 5} width={roll * Math.PI * D} height={10} rx={5} fill="#e0a030" stroke={INK} strokeWidth={3} />
         {[1, 2, 3].map((k) =>
