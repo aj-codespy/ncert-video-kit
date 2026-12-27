@@ -1,0 +1,125 @@
+{
+ "palette": "royal blue as the hero colour, with warm gold, coral, soft cream, pearl white and clear sky blue for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Top row: six drawings of the same girl. Bottom row: six drawings of her family. Fixed clothes. THE GIRL (six drawings): an Indian girl of thirteen, one long glossy black plait over her shoulder tied with a gold ribbon, a fitted plain royal-blue satin jacket with small gold buttons over a white top, slim black trousers, shiny black shoes. THE FATHER (two drawings): a tall Indian man of about forty-two, neat short black hair, clean-shaven, a tailored deep-maroon bandhgala jacket, cream trousers, brown leather shoes. THE MOTHER (one drawing): an elegant Indian woman of about forty, glossy black hair in a low bun, a marigold-yellow silk saree with a narrow gold border, a royal-blue blouse, small gold earrings, gold sandals. THE GRANDFATHER (one drawing): an upright Indian man of about seventy, thick neat white hair, a cream silk kurta, white trousers, a soft brown shawl over one shoulder, brown sandals. THE ELDER UNCLE (one drawing): a broad Indian man of about forty-eight, short black hair with grey sides, clean-shaven, a pale-grey linen suit, a white shirt, a sky-blue pocket square, brown shoes. THE YOUNGER UNCLE (one drawing): a slim Indian man of about thirty, stylish wavy black hair, a coral-orange kurta under a cream sleeveless jacket, white trousers, tan loafers. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no puppet, props, chairs or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "show",
+     "draw": "the girl standing proudly, facing the viewer, her arm on the right side of the picture bent with the closed fist held up at shoulder height well away from her head, as if a glove puppet sat on it, the other arm relaxed a little away from her side"
+    },
+    {
+     "name": "practise",
+     "draw": "the girl turned three-quarters to the right, leaning forward from the waist towards a mirror, one closed fist raised in front of her at chin height, the other hand on her hip"
+    },
+    {
+     "name": "oops",
+     "draw": "the girl facing the viewer, shoulders up to her ears, one closed fist raised at shoulder height on the right side of the picture, the other hand thrown up open with spread fingers, knees bent inwards, caught doing something wrong"
+    },
+    {
+     "name": "study",
+     "draw": "the girl sitting cross-legged on the floor, facing the viewer, leaning forward, both hands held low in front of her as if holding the two sides of a big open sheet of paper"
+    },
+    {
+     "name": "explore",
+     "draw": "the girl seen from the side walking to the right with a long light step, looking up in wonder, one arm stretched forward and pointing ahead, the other swinging back"
+    },
+    {
+     "name": "triumph",
+     "draw": "the girl facing the viewer, feet apart, one closed fist pushed high into the air above her on the right side of the picture, the other arm swept out wide, chest out, enjoying enormous applause"
+    },
+    {
+     "name": "papa",
+     "draw": "the father sitting very upright as if on a chair, seen from the front, feet flat on the floor, both hands on his knees, chin raised, trying to look important"
+    },
+    {
+     "name": "laugh",
+     "draw": "the father on his feet, turned three-quarters to the left, bending backwards with laughter, head tipped back, one hand on his stomach, the other arm flung out wide"
+    },
+    {
+     "name": "mother",
+     "draw": "the mother sitting gracefully as if on a chair, seen from the front, knees turned a little to the left, one hand lifted to touch her hair, the other open in the air, ready to be admired"
+    },
+    {
+     "name": "grandfather",
+     "draw": "the grandfather sitting as if on a chair, seen from the front, back straight, both hands one on top of the other in front of his knees as if resting on a walking stick, chin up"
+    },
+    {
+     "name": "uncle",
+     "draw": "the elder uncle sitting comfortably as if on a chair, seen from the front, leaning back, one ankle on the other knee, arms spread wide as if along the backs of the seats beside him"
+    },
+    {
+     "name": "young",
+     "draw": "the younger uncle sitting as if on a chair, seen from the front, leaning forward eagerly, elbows on his knees, both hands about to clap"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "stage",
+     "inset": 0.03,
+     "draw": "the stage of an elegant modern school auditorium on a show evening, indoors, with no windows, every lamp on and everything brilliantly bright, seen straight on from the hall: royal-blue velvet curtains tied back with gold cords at both sides, a pale cream backdrop with big soft gold star shapes, rows of small warm round lamps around the stage frame, big vases of white flowers at the sides, small round footlights, a wide EMPTY pale wooden stage floor across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "frontrow",
+     "inset": 0.03,
+     "draw": "the same elegant auditorium, with no windows, brilliantly bright, seen from the stage: one long front row of seven identical EMPTY royal-blue velvet seats with gold frames, seen exactly from the front and close, running straight across the lower half, a pale wooden floor in front of them across the bottom quarter, behind them many more rows of soft blurred empty blue seats going up, cream walls with gold wall lamps, a high cream ceiling full of small warm lights",
+     "blur": 9
+    },
+    {
+     "name": "dressing",
+     "inset": 0.03,
+     "draw": "a bright designer dressing room seen side-on: one very large round EMPTY mirror with a ring of small round lamps on a cream wall right of the middle, showing only pale sky-blue light, a slim white table under it with a clear top, a rail of colourful costumes at the far left, a tall window with trees, fresh flowers, a wide EMPTY pale floor across the bottom quarter"
+    },
+    {
+     "name": "rooftop",
+     "inset": 0.03,
+     "draw": "an elegant flat rooftop terrace of a modern white house on a sunny day seen straight on: long low white EMPTY planter boxes filled only with dark soil across the lower middle, thin wooden climbing frames with nothing growing on them, a low white parapet, royal-blue flowerpots at both sides, treetops and pale city roofs far behind, a huge blue sky with little clouds, pale tiles across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "palace",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four scenes are rooms of one and the same bright fantasy palace with smooth rounded walls of glowing coral-pink polished stone, pearl-white details, thin gold lines and daylight that always comes from the right side.",
+   "items": [
+    {
+     "name": "throat",
+     "inset": 0.03,
+     "draw": "the deepest and cosiest room at the very back of the palace: a tall round coral hall, a smooth round stairwell opening in the floor at the far left with soft pale-blue light rising out of it, sky-blue cushions and curtains, on the right a big rounded archway through which more bright halls can be seen one behind the other, a wide EMPTY smooth floor across the bottom quarter"
+    },
+    {
+     "name": "palate",
+     "inset": 0.03,
+     "draw": "a long bright hall under one enormous smooth coral-pink dome, the high curved ceiling filling the whole upper half with fine gold ribs, small pale-green balconies and pale-green plants at the sides, rounded archways at the left and right ends, a wide EMPTY smooth floor across the bottom quarter"
+    },
+    {
+     "name": "teeth",
+     "inset": 0.03,
+     "draw": "a sunny gallery of the palace whose far wall is one straight row of giant clean rounded pearly-white teeth standing side by side like tall smooth marble pillars, narrow gaps of blue sky between them, a coral-pink ceiling above, small gold lamps, a wide EMPTY pearly floor across the bottom quarter"
+    },
+    {
+     "name": "frontdoor",
+     "inset": 0.03,
+     "draw": "the grand entrance hall at the front of the palace seen from inside: one gigantic very wide EMPTY oval opening without any door in the middle of the far coral-pink wall, bright daylight streaming in, outside it a sunny garden path and blue sky, gold door frame, a thick welcoming royal-blue carpet across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

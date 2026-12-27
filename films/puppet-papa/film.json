@@ -5,6 +5,12 @@
  "language": "en",
  "voice": "indian-female",
  "speed": 1.0,
+ "concepts": [
+  "The alphabet is a map of the mouth",
+  "Sthana: the place where a sound is made",
+  "Karana: the part that touches the place",
+  "Nasal letters need two places"
+ ],
  "budget": 2,
  "ending": 7.5,
  "look": "bright",
@@ -27,6 +33,6 @@
   "16": 0.9
  },
  "music": {
-  "prompt": "Instrumental underscore, no vocals, for a rude little puppet king and the map inside a mouth, 110 BPM, G minor to G major. Bassoon for the king, tabla syllables without words, vibraphone, plucked strings. 0-25s a variety show with one thing going wrong; 25-45s a secret map opens; 45-95s five steps, each one brighter and higher; 95-125s puzzle solving; 125-145s drum roll, stop; 145-200s big show ending, then five quiet notes going back down."
+  "prompt": "Instrumental underscore, no vocals, for a rude little puppet king and the map inside a mouth, 110 BPM, G minor to G major. Bassoon for the king, tabla syllables without words, vibraphone, plucked strings. 0-38s a variety show with one thing going wrong; 38-70s a secret map opens; 70-130s five steps, each one brighter and higher; 130-185s puzzle solving; 185-198s drum roll, stop; 198-226s big show ending, then five quiet notes going back down."
  }
 }
