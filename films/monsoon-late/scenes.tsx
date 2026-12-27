@@ -1529,9 +1529,6 @@ const S10: React.FC<T> = ({t}) => {
               </g>
               {/* its own small breath on the glass */}
               <ellipse cx={1396} cy={470 - ex * 0.4} rx={70 + sn(t, 1.2) * 8} ry={52 + sn(t, 1.2) * 6} fill="#ffffff" opacity=".55" />
-              <g>
-                <path d="M1470 906h110v26h-110z" fill="url(#pWood)" stroke={INKY} strokeWidth={6} strokeLinejoin="round" />
-              </g>
               <Ground x={1430} y={962} w={74 - ex * 0.6} />
               <Umbrella t={t} x={1450} y={820 - ex} s={1.28} a={-7 + sn(t, 0.9) * 3} open={open} mood={t > home ? 'laugh' : t > wd(10, 'umbrella') ? 'happy2' : 'shock'} lx={-0.9} ly={-0.2} />
               <Pot t={t} x={1130} y={1000} s={1.05} mood="laugh" lx={0.7} ly={-0.5} seed={8} />
