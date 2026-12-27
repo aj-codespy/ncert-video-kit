@@ -533,7 +533,7 @@ export const Form: React.FC<{x: number; y: number; s?: number; a?: number; field
       const n = Math.round(v.length * cl(p));
       return (
         <g key={i} transform={`translate(-290 ${-230 + i * 200})`}>
-          <text x={0} y={0} fontFamily={fontFamily} fontWeight={800} fontSize={40} fill={RUBY}>
+          <text x={0} y={0} fontFamily={fontFamily} fontWeight={800} fontSize={46} fill={RUBY}>
             {k}
           </text>
           <path d="M0 96H580" stroke="#c9a77a" strokeWidth={3} />

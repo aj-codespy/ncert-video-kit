@@ -640,7 +640,7 @@ const S4: React.FC<T> = ({t}) => {
             <Shimmer2 t={t} />
             {[0, 1, 2, 3].map((i) => {
               const a = roof - 0.3 + i * 0.18,
-                x = mix(300, 640 + i * 150, pr(t, a, a + 1.3, eo)),
+                x = mix(300 - i * 130, 640 + i * 150, pr(t, a, a + 1.3, eo)),
                 br = pr(t, breathe - 0.2 + i * 0.1, breathe + 0.6 + i * 0.1),
                 inh = Math.sin(br * Math.PI) * 0.12;
               return (
@@ -780,7 +780,8 @@ const S5: React.FC<T> = ({t}) => {
       {shot === 3 && (
         <g>
           <Place id="avenue" v={v} d={1} />
-          <rect width={1920} height={1080} fill="#fff6ea" opacity={0.78} />
+          <rect width={1920} height={1080} fill="#fff6ea" opacity={0.6} />
+          <ellipse cx={960} cy={560} rx={820} ry={500} fill="#fffaf2" opacity={0.75} />
           <Eight t={t} p={pr(t, two - 0.3, wd(5, 'loops') + 0.4, eio)} go={pr(t, dbl - 0.4, dbl)} />
           <Plaque x={960} y={100} s={38} p={popIn(t, two)}>
             LUNGS
