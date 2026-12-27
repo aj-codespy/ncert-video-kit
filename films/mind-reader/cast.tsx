@@ -422,13 +422,32 @@ export const Napkin: React.FC<{x: number; y: number; w: number; h: number; a?: n
   </g>
 );
 
-/* ---- a box drawn in pencil on paper (for the page and the napkin) ---- */
+/* ---- a box drawn in pencil on paper (for the page and the napkin): the body first, then the lid ---- */
+const BODY: [number, number][] = [[-60, 0], [60, 0], [60, -90], [-60, -90], [-60, 0]],
+  LID: [number, number][] = [[-66, -90], [66, -90], [66, -112], [-66, -112], [-66, -90]];
+const along = (pts: [number, number][], q: number): [number, number] => {
+  const segs = pts.slice(1).map((p, i) => Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1])),
+    tot = segs.reduce((a, b) => a + b, 0);
+  let d = cl(q) * tot;
+  for (let i = 0; i < segs.length; i++) {
+    if (d <= segs[i] || i === segs.length - 1) {
+      const k = segs[i] ? Math.min(1, d / segs[i]) : 0;
+      return [mix(pts[i][0], pts[i + 1][0], k), mix(pts[i][1], pts[i + 1][1], k)];
+    }
+    d -= segs[i];
+  }
+  return pts[pts.length - 1];
+};
+/** where the pencil tip is while the sketch is p drawn (in the sketch's own units, before x, y, s) */
+export const sketchTip = (p: number): [number, number] => (p < 0.6 ? along(BODY, p / 0.6) : along(LID, (p - 0.6) / 0.4));
 export const Sketch: React.FC<{x: number; y: number; s?: number; p: number; c?: string}> = ({x, y, s = 1, p, c = '#2b3366'}) => {
   if (p <= 0) return null;
-  const L = 560;
+  const b = cl(p / 0.6),
+    l = cl((p - 0.6) / 0.4);
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`} fill="none" stroke={c} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round">
-      <path d="M-60 0H60V-90H-60Z M-66 -90H66V-112H-66Z" strokeDasharray={`${L * p} ${L}`} />
+      <path d="M-60 0H60V-90H-60Z" strokeDasharray={`${420 * b} 600`} />
+      {l > 0 && <path d="M-66 -90H66V-112H-66Z" strokeDasharray={`${308 * l} 600`} />}
     </g>
   );
 };

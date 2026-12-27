@@ -1,7 +1,7 @@
 // "How Did She Know Your Number?"  One scene per line of script.txt.
 import React from 'react';
 import {Confetti, Cross, GOLD, Point, fontFamily, Glow, L, LE, Layer, Motes, Place, Poof, Pop, Spark, Sparks, Txt, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, proj, rnd, sn, sweat, wd, type Scene, type View} from '@kit';
-import {Actor, Beam, Big, BoyHand, Box, ChairBack, Bubble, Burst, Clover, Crown, Dust, Glove, Gold, Ink, Marble, NAVY, Napkin, Paint, PartyHat, Pencil, Poster, ROSE, RUBY, Samosa, Sketch, Stick, Tile, at, popIn} from './cast';
+import {Actor, Beam, Big, BoyHand, Box, ChairBack, Bubble, Burst, Clover, Crown, Dust, Glove, Gold, Ink, Marble, NAVY, Napkin, Paint, PartyHat, Pencil, Poster, ROSE, RUBY, Samosa, Sketch, sketchTip, Stick, Tile, at, popIn} from './cast';
 
 type T = {t: number};
 const lin = (x: number) => x;
@@ -97,7 +97,7 @@ const S0: React.FC<T> = ({t}) => {
       </g>
     );
   }
-  const v = fly(t, [[front, 760, 600, 1.12], [pen - 0.3, 600, 540, 1.34], [pen + 0.4, 520, 520, 1.5], [LE(0) + 1, 510, 515, 1.52]]);
+  const v = fly(t, [[front, 760, 600, 1.12], [pen - 0.3, 600, 540, 1.34], [pen + 0.4, 520, 490, 1.5], [LE(0) + 1, 510, 470, 1.52]]);
   const MX = 330,
     MY = 1030,
     GH = 1300,
@@ -369,7 +369,7 @@ const S3: React.FC<T> = ({t}) => {
             return (
               <Bubble key={i} t={t} x={bx} y={by} r={mix(74, 150, merge)} p={popIn(t, every + i * 0.1) * (i && merge >= 1 ? 0 : 1)} seed={i * 0.7}>
                 <g transform={`scale(${sx} 1)`}>
-                  <Txt x={0} y={30} s={i === 1 ? 64 : 84} c={flipQ > 0.5 ? NAVY : '#5a6aa8'}>
+                  <Txt x={0} y={28} s={i === 1 ? 54 : 84} c={flipQ > 0.5 ? NAVY : '#5a6aa8'}>
                     {flipQ > 0.5 ? '5' : n}
                   </Txt>
                 </g>
@@ -525,7 +525,7 @@ const S4: React.FC<T> = ({t}) => {
         <Place id="page" v={v} d={1} />
         <Layer v={v}>
           <Sketch x={1330} y={640} s={1.6} p={p} />
-          <Pencil x={1330 + mix(-96, 96, cl(p * 2.2)) * (p < 0.45 ? 1 : -1 + 2 * cl((p - 0.45) * 3))} y={640 - mix(0, 150, cl(p * 1.4 - 0.2))} a={-60} />
+          <Pencil x={1330 + sketchTip(p)[0] * 1.6} y={640 + sketchTip(p)[1] * 1.6} a={-60} o={1 - pr(t, wd(4, 'That') - 0.6, wd(4, 'That') - 0.2)} />
         </Layer>
         <Flash t={t} a={mira} />
       </g>
@@ -588,7 +588,8 @@ const S5: React.FC<T> = ({t}) => {
     BS = 1.2,
     MR = 36,
     mx = (g: number, i: number) => AX + 205 + g * GX + i * 88,
-    rollIn = (j: number) => pr(t, add + 0.2 + j * 0.09, add + 0.75 + j * 0.09, eo),
+    rollIn = (j: number) => pr(t, add + 0.2 + j * 0.09, add + 0.75 + j * 0.09, lin),
+    drop = (q: number) => (q < 0.55 ? (1 - (q / 0.55) ** 2) * 700 : Math.abs(Math.sin(((q - 0.55) / 0.45) * Math.PI)) * 60 * (1 - (q - 0.55) / 0.45)),
     boxX = (g: number) => mix(AX + 385, AX + g * GX, split);
   const scene = (v: View) => (
     <Velvet t={t} v={v}>
@@ -597,14 +598,14 @@ const S5: React.FC<T> = ({t}) => {
           {split > 0 && <Box t={t} x={boxX(1)} y={VY} s={BS} mood="happy" lx={0.5} o={cl(split * 3)} />}
           {[0, 1, 2, 3, 4].map((i) => {
             const q = rollIn(5 + i);
-            return q > 0 ? <Marble key={i} x={mix(2300, mx(1, i), q)} y={VY - MR} r={MR} c={i} spin={(1 - q) * 900} /> : null;
+            return q > 0 ? <Marble key={i} x={mx(1, i)} y={VY - MR - drop(q)} r={MR} c={i} spin={(1 - q) * 300} /> : null;
           })}
         </g>
       )}
       <Box t={t} x={boxX(0)} y={VY - up * 900} s={BS} mood={t > thebox ? 'shock' : 'happy'} lx={t > thebox ? 0.9 : 0.3} a={up * -10} shadow={up < 0.05} />
       {[0, 1, 2, 3, 4].map((i) => {
         const q = rollIn(i);
-        return q > 0 ? <Marble key={i} x={mix(2300, mx(0, i), q)} y={VY - MR} r={MR} c={i} spin={(1 - q) * 900} gleam={t > five2 ? 0.6 + 0.3 * sn(t, 0.8, i * 0.2) : 0} /> : null;
+        return q > 0 ? <Marble key={i} x={mx(0, i)} y={VY - MR - drop(q)} r={MR} c={i} spin={(1 - q) * 300} gleam={t > five2 ? 0.6 + 0.3 * sn(t, 0.8, i * 0.2) : 0} /> : null;
       })}
       {/* the cut: a gold line between the halves */}
       {cut > 0 && away < 1 && <path d={`M${AX + GX - 145} ${VY + 60}V${VY + 60 - cut * 380}`} stroke={GOLD} strokeWidth={14} strokeLinecap="round" opacity={1 - away} />}
@@ -721,8 +722,8 @@ const S6: React.FC<T> = ({t}) => {
               = x + 5
             </Ink>
             {t > five1 + 0.3 && <path d={`M440 ${790}Q560 ${806} ${700} 788`} stroke={RUBY} strokeWidth={8} fill="none" strokeLinecap="round" strokeDasharray={`${300 * pr(t, five1 + 0.3, five1 + 0.7)} 400`} />}
-            {/* while it writes the 2 under the line, the pencil lies flat so it does not hide the 10 */}
-            <Pencil x={t < halved ? mix(380, 760, pr(t, two - 0.1, ten + 0.3, lin)) : t < isW - 0.1 ? mix(380, 610, pr(t, halved, halved + 0.6, eo)) : mix(400, 760, pr(t, isW - 0.1, five1 + 0.3, lin))} y={t < halved ? 430 : t < isW - 0.1 ? (t < halved + 0.4 ? 470 : 570) : 750} a={t >= halved ? -18 : -62} s={1.05} />
+            {/* under the line the pencil leans down and away, so it never hides what is written */}
+            <Pencil x={t < halved ? mix(380, 760, pr(t, two - 0.1, ten + 0.3, lin)) : t < isW - 0.1 ? mix(380, 610, pr(t, halved, halved + 0.6, eo)) : mix(400, 760, pr(t, isW - 0.1, five1 + 0.3, lin))} y={t < halved ? 430 : t < isW - 0.1 ? (t < halved + 0.4 ? 470 : 570) : 750} a={t >= halved ? 16 : -62} s={1.05} />
           </Layer>
         </g>
         <Flash t={t} a={so} o={0.3} />
@@ -746,14 +747,14 @@ const S6: React.FC<T> = ({t}) => {
       <Layer v={v}>
         <g opacity={1 - sq} transform={`translate(1400 ${Y - 30}) scale(${1 - sq * 0.8} ${1 - sq * 0.4}) translate(-1400 ${-(Y - 30)})`}>
           <Glow x={1150} y={Y - 34} r={100} c="#ffe48a" o={glow * (1 - strike * 0.6)} />
-          <Glow x={1440} y={Y - 34} r={100} c="#ffe48a" o={glow * (1 - strike * 0.6)} />
+          <Glow x={1455} y={Y - 34} r={100} c="#ffe48a" o={glow * (1 - strike * 0.6)} />
           <Txt x={1150} y={Y} s={S} c={C}>
             x
           </Txt>
           <Txt x={1275} y={Y} s={S} c={C}>
             + 5
           </Txt>
-          <g transform={`translate(1420 ${Y}) scale(${popIn(t, take + 0.15)})`}>
+          <g transform={`translate(1438 ${Y}) scale(${popIn(t, take + 0.15)})`}>
             <Txt x={0} y={0} s={S} c={C}>
               − x
             </Txt>
@@ -761,11 +762,11 @@ const S6: React.FC<T> = ({t}) => {
           {strike > 0 && (
             <g stroke={RUBY} strokeWidth={10} strokeLinecap="round">
               <path d={`M1122 ${Y - 6}L${1122 + 58 * strike} ${Y - 66}`} />
-              <path d={`M1422 ${Y - 6}L${1422 + 56 * strike} ${Y - 66}`} />
+              <path d={`M1440 ${Y - 6}L${1440 + 56 * strike} ${Y - 66}`} />
             </g>
           )}
           {strike > 0.5 && <Sparks t={t} n={5} x={1060} y={Y - 140} w={440} h={140} r={18} c={GOLD} />}
-          <Ink x={1515} y={Y} s={S} p={eq} w={150} id="eq5" c={RUBY}>
+          <Ink x={1530} y={Y} s={S} p={eq} w={150} id="eq5" c={RUBY}>
             = 5
           </Ink>
         </g>
@@ -773,7 +774,7 @@ const S6: React.FC<T> = ({t}) => {
         <Gold x={1400} y={Y - 40} s={300} k={big}>
           5
         </Gold>
-        <Pencil x={t < take + 0.4 ? 1560 : t < five2 - 0.4 ? 1540 : mix(1520, 1680, eq)} y={Y - 20 + sn(t, 0.2) * 10} a={-62} s={1.05} o={1 - pr(t, simp - 0.4, simp - 0.1)} />
+        <Pencil x={t < take + 0.4 ? 1560 : t < five2 - 0.4 ? 1540 : mix(1535, 1690, eq)} y={Y - 20 + sn(t, 0.2) * 10} a={-62} s={1.05} o={1 - pr(t, simp - 0.4, simp - 0.1)} />
       </Layer>
       <Point t={t} a={alg} b={simp + 0.1} x={px} y={py} dy={150} s={44}>
         algebraic expression
@@ -911,28 +912,33 @@ const S7: React.FC<T> = ({t}) => {
           );
         })
       : null;
+  // a queue walks in from the right along the front of the table, then hops up behind the box and drops in through the open lid
+  const queue = (walking: boolean) =>
+    t > every - 0.3
+      ? [...Array(14)].map((_, i) => {
+          const q = (t - every + 0.3) * 0.55 - i * 0.16;
+          if (q < 0 || q > 1) return null;
+          const hop = q > 0.85 ? (q - 0.85) / 0.15 : 0;
+          if (hop > 0 === walking) return null;
+          const x = hop > 0 ? mix(BX + 180, BX, hop) : mix(2100, BX + 180, cl(q / 0.85)),
+            y = hop > 0 ? mix(VY + 60, VY - 190, hop) - Math.sin(hop * Math.PI) * 400 : VY + 60 - Math.abs(Math.sin(q * 30)) * 30;
+          return (
+            <Big key={i} x={x} y={y} s={70} c={GOLD} edge={NAVY} k={1 - hop * 0.4}>
+              {Q[i % Q.length]}
+            </Big>
+          );
+        })
+      : null;
   return (
     <g>
       <Paint />
       <Velvet t={t} v={v}>
         <Burst t={t} x={BX} y={VY - 150} p={pr(t, every, every + 0.8)} r={560} />
         {orbit(false)}
+        {queue(false)}
         <Box t={t} x={BX} y={VY - 40} s={1.4} lift={t > every - 0.3 ? 30 : shrug * 30} tilt={t > every - 0.3 ? -26 : shrug * -12} sq={-shrug * 0.6} mood={t > every ? 'happy2' : 'sly'} lx={shrug ? 0.8 : 0} glow={pr(t, every, every + 1) * 0.9} />
         {orbit(true)}
-        {t > every - 0.3 &&
-          [...Array(14)].map((_, i) => {
-            // a queue that walks from the right, hops up and drops in through the open lid
-            const q = (t - every + 0.3) * 0.55 - i * 0.16;
-            if (q < 0 || q > 1) return null;
-            const x = mix(2100, BX + 20, cl(q / 0.85)),
-              hop = q > 0.85 ? (q - 0.85) / 0.15 : 0,
-              y = VY + 60 - Math.abs(Math.sin(q * 30)) * 30 * (1 - hop) - Math.sin((hop * Math.PI) / 2) * 400;
-            return (
-              <Big key={i} x={x} y={y} s={70} c={GOLD} edge={NAVY} k={1 - hop * 0.75} o={1 - cl((hop - 0.6) * 2.5)}>
-                {Q[i % Q.length]}
-              </Big>
-            );
-          })}
+        {queue(true)}
       </Velvet>
       <Flash t={t} a={the} o={0.3} />
     </g>
@@ -1104,7 +1110,9 @@ const S9: React.FC<T> = ({t}) => {
         })}
       </g>
     );
-    const busy = t < three ? [520 + cl((t - five) / 0.6) * 600, 550] : t < dbl ? [1330 + cl((t - three) / 0.6) * 184, 520] : [mix(500, 1500, dp), 790];
+    const bi = Math.max(0, Math.min(4, Math.floor((t - five) / 0.12))),
+      [tx, ty] = sketchTip(pr(t, five + bi * 0.12, five + 0.35 + bi * 0.12, lin));
+    const busy = t < three ? [520 + bi * 150 + tx * 0.95, 500 + ty * 0.95 + 20] : t < dbl ? [1330 + cl((t - three) / 0.6) * 184, 520] : [mix(500, 1500, dp), 790];
     return (
       <g>
         <Paint />
@@ -1242,8 +1250,9 @@ const S11: React.FC<T> = ({t}) => {
           return q > 0 ? <Box key={i} t={t} x={gx + i * 124} y={i === 0 && key === 'a' ? mix(-200, VY, drop) : VY} s={0.7 * q} mood={i % 2 ? 'happy' : 'happy2'} lx={0.3} /> : null;
         })}
         {[0, 1, 2].map((i) => {
-          const q = pr(t, three + 0.1 + i * 0.12, three + 0.6 + i * 0.12, eo);
-          return q > 0 ? <Marble key={i} x={mix(2300, gx + 640 + i * 62, q)} y={VY - 28} r={28} c={i + 1} spin={(1 - q) * 800} /> : null;
+          const q = pr(t, three + 0.1 + i * 0.12, three + 0.6 + i * 0.12, lin);
+          const h = q < 0.55 ? (1 - (q / 0.55) ** 2) * 700 : Math.abs(Math.sin(((q - 0.55) / 0.45) * Math.PI)) * 50 * (1 - (q - 0.55) / 0.45);
+          return q > 0 ? <Marble key={i} x={gx + 640 + i * 62} y={VY - 28 - h} r={28} c={i + 1} spin={(1 - q) * 300} /> : null;
         })}
       </g>
     );
@@ -1264,7 +1273,7 @@ const S11: React.FC<T> = ({t}) => {
     );
   }
   // the scoreboard: ten times anything ends in zero; the six goes on the end; cover it, and there is your number
-  const v = fly(t, [[tenx, 960, 520, 1.2], [zero, 960, 500, 1.28], [cover, 980, 460, 1.34], [LE(11) + 0.7, 980, 450, 1.36]]);
+  const v = fly(t, [[tenx, 960, 520, 1.2], [zero, 960, 540, 1.22], [cover, 970, 580, 1.2], [LE(11) + 0.7, 970, 585, 1.22]]);
   const z0 = pr(t, times - 0.2, times + 0.3),
     six = pr(t, six3 - 0.1, six3 + 0.3),
     cv = pr(t, cover, cover + 0.45, eo),
@@ -1319,7 +1328,8 @@ const S11: React.FC<T> = ({t}) => {
           </g>
         )}
         {t > answer - 0.2 && (
-          <g transform={`translate(960 232) scale(${popIn(t, answer - 0.2)})`}>
+          <g transform={`translate(960 850) scale(${popIn(t, answer - 0.2)})`}>
+            <rect x={-150} y={-62} width={300} height={124} rx={62} fill="#fff8e8" stroke={NAVY} strokeWidth={6} />
             <Txt x={-28} y={30} s={92} c={t > there ? RUBY : NAVY}>
               37
             </Txt>
@@ -1387,8 +1397,8 @@ const S12: React.FC<T> = ({t}) => {
         <Paint />
         <Place id="terrace" v={v} d={0.7} />
         <Layer v={v}>
-          {people('calm', 0.7)}
-          <Bubble t={t} x={hx - 250} y={hy - 210} r={95} p={popIn(t, how - 0.1)} tx={hx - 80} ty={hy - 60} seed={1}>
+          <Actor t={t} id="bhaskar_nervous" x={BX} y={Y} gh={GH} mood="worry" lx={-0.7} ly={0.1} a={sn(t, 0.4) * 1.2} />
+          <Bubble t={t} x={hx - 250} y={hy - 210} r={115} p={popIn(t, how - 0.1)} tx={hx - 80} ty={hy - 60} seed={1}>
             <Txt x={0} y={22} s={64} c={NAVY}>
               how?
             </Txt>
@@ -1416,7 +1426,7 @@ const S12: React.FC<T> = ({t}) => {
               x
             </Gold>
           </g>
-          <Box t={t} x={0} y={80} s={toBox * 1.1} mood="happy2" shadow={false} />
+          <Box t={t} x={0} y={90} s={toBox * 1.5} mood="happy2" shadow={false} />
         </g>
         <Sparks t={t} n={8} x={X - 200} y={Yx - 200} w={400} h={400} r={18} c={GOLD} />
       </Layer>
@@ -1535,7 +1545,7 @@ const S13: React.FC<T> = ({t}) => {
         y = AY - 70 - Math.abs(Math.sin(q * Math.PI * 4)) * 90;
       const fall = !ok && q > 0.9 ? (q - 0.9) * 10 : 0;
       return (
-        <g transform={`translate(${x - fall * 60} ${y + fall * 50}) rotate(${-fall * 22})`} opacity={ok ? 1 - cl((q - 0.85) * 6) : 1}>
+        <g transform={`translate(${x - fall * 60} ${y + fall * 50}) rotate(${-fall * 22})`} opacity={ok ? 1 - cl((q - 0.82) * 7) : 1}>
           <Big x={0} y={0} s={130} c={ok ? GOLD : '#c9d3e6'} edge={NAVY}>
             {n}
           </Big>
@@ -1707,18 +1717,18 @@ const S14: React.FC<T> = ({t}) => {
 
 export const SCENES: Scene[] = [
   {C: S0},
-  {C: S1, from: [GOLD, 960, 540]},
+  {C: S1, k: 'zoom'},
   {C: S2, k: 'dis'},
   {C: S3, k: 'dis'},
   {C: S4, k: 'zoom'},
   {C: S5, k: 'dis'},
   {C: S6, k: 'dis'},
   {C: S7, k: 'zoom'},
-  {C: S8, from: [GOLD, 820, 300]},
+  {C: S8, k: 'dis'},
   {C: S9, k: 'dis'},
-  {C: S10, from: ['#fff6cc', 1240, 230]},
+  {C: S10, k: 'cut'},
   {C: S11, k: 'zoom'},
-  {C: S12, from: ['#bfe6ff', 960, 300]},
+  {C: S12, k: 'dis'},
   {C: S13, k: 'dis'},
-  {C: S14, from: [GOLD, 960, 540]},
+  {C: S14, k: 'zoom'},
 ];
