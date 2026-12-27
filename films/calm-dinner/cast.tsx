@@ -706,7 +706,7 @@ export const Ring: React.FC<{x: number; y: number; r: number; q: number; o?: num
 /** a gold ruler with millimetre marks; mm = pixels per millimetre */
 export const Ruler: React.FC<{x: number; y: number; n: number; mm: number; a?: number}> = ({x, y, n, mm, a = 0}) => (
   <g transform={`translate(${x} ${y}) rotate(${a})`} strokeLinejoin="round">
-    <rect x={-20} y={0} width={n * mm + 110} height={110} rx={10} fill="url(#cGoldV)" stroke={INK} strokeWidth={4} />
+    <rect x={-20} y={0} width={n * mm + 130} height={110} rx={10} fill="url(#cGoldV)" stroke={INK} strokeWidth={4} />
     {[...Array(n + 1)].map((_, i) => (
       <path key={i} d={`M${i * mm} 4v${i % 10 === 0 ? 54 : i % 5 === 0 ? 38 : 24}`} stroke={INK} strokeWidth={i % 5 === 0 ? 4 : 2.6} />
     ))}
@@ -845,7 +845,7 @@ export const Burst: React.FC<{t: number; a: number; x: number; y: number; r?: nu
         const g = (i / 22) * Math.PI * 2 + rnd(seed) * 2,
           R = r * q,
           fall = q * q * 30;
-        return <circle key={i} cx={x + Math.cos(g) * R} cy={y + Math.sin(g) * R + fall} r={9 * (1 - q * 0.5)} fill={i % 2 ? c : '#ffffff'} />;
+        return <circle key={i} cx={x + Math.cos(g) * R} cy={y + Math.sin(g) * R + fall} r={15 * (1 - q * 0.5)} fill={i % 2 ? c : '#ffffff'} />;
       })}
     </g>
   );

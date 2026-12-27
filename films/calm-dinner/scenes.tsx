@@ -689,7 +689,7 @@ const S7: React.FC<T> = ({t}) => {
     dx = q * 400,
     contact = dx < 380,
     gx = 960,
-    top = 760;
+    top = 1030 - 560 * 0.82 - 10; // the plate's seat on the table top
   const two = t > ev - 0.1;
   const v = two ? fly(t, [[ev - 0.1, 1160, 600, 1.4], [st, 1250, 620, 1.3], [ine, 1150, 600, 1.12], [LE(7) + 0.6, 1100, 590, 1.1]]) : fly(t, [[L(7) - 0.4, 960, 620, 1.3], [sp, 960, 640, 1.55], [sh + 0.5, 960, 620, 1.45]]);
   const sw = 1 + 0.4 * pr(t, ev, re);
@@ -709,13 +709,13 @@ const S7: React.FC<T> = ({t}) => {
         <SideTable x={gx} y={1030} w={560} dx={dx} gone={t > sh} dir={-1}>
           <Plate t={t} x={gx - (contact ? dx * 0.012 : 3.6)} y={1030 - 560 * 0.82 - 10} s={190} tilt={0.27} face={two ? (t > re ? 'stubborn' : 'calm') : 'wow'} />
         </SideTable>
-        <Sail t={t} p={pr(t, sh, sh + 4, lin) * 0.5} x={gx - 300} y={760} w={560} dir={-1} stain={false} />
+        <Sail t={t} p={pr(t, sh, sh + 4, lin) * 0.5} x={gx - 300} y={top + 20} w={560} dir={-1} stain={false} />
         {/* friction: only while the cloth is still under the plate */}
-        {!two && contact && t > fr && <Force x={gx - 10} y={top - 20} ang={180} len={150} c={TEAL} w={30} o={0.6 + 0.4 * Math.abs(sn(t, 0.25))} />}
-        {!two && <Ring x={gx} y={top - 70} r={190} q={pr(t, fr - 0.3, sh, lin)} o={pr(t, fr - 0.3, fr) * (1 - pr(t, ev - 0.4, ev - 0.1))} />}
+        {!two && contact && t > fr && <Force x={gx - 100} y={top + 4} ang={180} len={150} c={TEAL} w={30} o={0.6 + 0.4 * Math.abs(sn(t, 0.25))} />}
+        {!two && <Ring x={gx} y={top} r={190} q={pr(t, fr - 0.3, sh, lin)} o={pr(t, fr - 0.3, fr) * (1 - pr(t, ev - 0.4, ev - 0.1))} />}
         {/* the speed the plate picked up: hardly any */}
         {!two && t > sh - 0.3 && (
-          <g opacity={pr(t, sh - 0.3, sh)} transform={`translate(${gx - 520} ${top - 300})`}>
+          <g opacity={pr(t, sh - 0.3, sh)} transform={`translate(${gx - 520} ${top - 150})`}>
             <rect x={0} y={0} width={70} height={300} rx={20} fill="#fff" stroke={NAVY} strokeWidth={6} />
             <rect x={10} y={280} width={50} height={10} rx={5} fill={TEAL} />
             <Word x={35} y={-24} s={44} c={NAVY}>
@@ -1389,7 +1389,7 @@ export const SCENES: Scene[] = [
   {C: S1, k: 'zoom', from: ['#fff3d6', 1100, 560]},
   {C: S2, from: ['#e0607e', 960, 640]},
   {C: S3, from: ['#fff6c0', 760, 700]},
-  {C: S4, k: 'dis'},
+  {C: S4, k: 'cut'},
   {C: S5, from: ['#f39a1e', 900, 640]},
   {C: S6, k: 'cut'},
   {C: S7, from: ['#ffffff', 960, 700]},
