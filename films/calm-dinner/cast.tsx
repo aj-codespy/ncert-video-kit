@@ -434,25 +434,26 @@ export const Places: React.FC<{t: number; x0: number; x1: number; y: number; ste
 };
 
 /** the cloth flying off like a sail. p 0..1 from the moment it leaves; dir = which way (1 right); gx,gy = the corner in the fists */
-export const Sail: React.FC<{t: number; p: number; x: number; y: number; w?: number; dir?: number; stain?: boolean}> = ({t, p, x, y, w = 900, dir = 1, stain = true}) => {
+export const Sail: React.FC<{t: number; p: number; x: number; y: number; w?: number; dir?: number; stain?: boolean; rise?: number; far?: number}> = ({t, p, x, y, w = 900, dir = 1, stain = true, rise = 0, far = 2400}) => {
   if (p <= 0 || p >= 1) return null;
   const q = eo(p),
-    lift = Math.sin(p * Math.PI) * 260,
-    X = x + dir * q * 2400,
+    lift = Math.sin(p * Math.PI) * 260 * (1 - rise) + rise * q * 640,
+    X = x + dir * q * far,
     W = w * (1 - 0.55 * q),
+    Y = y - rise * q * 300,
     fl = sn(t, 0.18) * 30;
-  const pts = (k: number) => [X - dir * W, y - lift * 0.4 + k * 30 + fl];
-  const [ax, ay] = pts(0);
+  const ax = X - dir * W,
+    ay = Y - lift * 0.4 + fl;
   return (
     <g strokeLinejoin="round">
       <path
-        d={`M${ax} ${ay}C${ax + dir * W * 0.3} ${ay - 140 - lift * 0.5} ${X - dir * W * 0.3} ${y - lift - 120 + fl} ${X} ${y - lift * 0.8}L${X + dir * 10} ${y - lift * 0.8 + 170}C${X - dir * W * 0.35} ${y - lift + 60 - fl} ${ax + dir * W * 0.25} ${ay + 120} ${ax - dir * 20} ${ay + 150}Z`}
+        d={`M${ax} ${ay}C${ax + dir * W * 0.3} ${ay - 140 - lift * 0.5} ${X - dir * W * 0.3} ${Y - lift - 120 + fl} ${X} ${Y - lift * 0.8}L${X + dir * 10} ${Y - lift * 0.8 + 170}C${X - dir * W * 0.35} ${Y - lift + 60 - fl} ${ax + dir * W * 0.25} ${ay + 120} ${ax - dir * 20} ${ay + 150}Z`}
         fill="url(#cCloth)"
         stroke="#bfae98"
         strokeWidth={3}
       />
       {stain && (
-        <path d={`M${ax + dir * 40} ${ay + 70}C${ax + dir * W * 0.35} ${ay - 40 - lift * 0.4} ${X - dir * W * 0.3} ${y - lift - 20 + fl} ${X - dir * 10} ${y - lift * 0.8 + 80}`} stroke="url(#cJuice)" strokeWidth={34} fill="none" strokeLinecap="round" />
+        <path d={`M${ax + dir * 40} ${ay + 70}C${ax + dir * W * 0.35} ${ay - 40 - lift * 0.4} ${X - dir * W * 0.3} ${Y - lift - 20 + fl} ${X - dir * 10} ${Y - lift * 0.8 + 80}`} stroke="url(#cJuice)" strokeWidth={34} fill="none" strokeLinecap="round" />
       )}
       {[0, 1, 2].map((i) => (
         <path key={i} d={`M${ax - dir * (60 + i * 50)} ${ay + 40 + i * 40}h${-dir * (120 + i * 40)}`} stroke="#fff" strokeWidth={7} strokeLinecap="round" opacity={0.8 * (1 - p)} />
@@ -507,17 +508,16 @@ export const Trolley: React.FC<{t: number; x: number; y: number; s?: number; d?:
           <circle r={5} fill={INK} />
         </g>
       ))}
-      <path d={`M${-W / 2 + 6} ${-r * 2}V${-260}M${W / 2 - 6} ${-r * 2}V${-260}`} stroke="url(#cGoldV)" strokeWidth={14} />
-      <path d={`M${-W / 2 + 6} ${-r * 2}V${-260}M${W / 2 - 6} ${-r * 2}V${-260}`} fill="none" stroke={INK} strokeWidth={2} transform="translate(-7 0)" />
-      <rect x={-W / 2 - 6} y={-r * 2 - 22} width={W + 12} height={18} rx={6} fill="url(#cWoodV)" />
-      <rect x={-W / 2 - 6} y={-176} width={W + 12} height={18} rx={6} fill="url(#cWoodV)" />
       {[-1, 1].map((d) => (
         <g key={d}>
-          <path d={`M${d * (W / 2 - 6)} -250Q${d * (W / 2 + 40)} -280 ${d * (W / 2 + 40)} -330`} fill="none" stroke={INK} strokeWidth={20} strokeLinecap="round" />
-          <path d={`M${d * (W / 2 - 6)} -250Q${d * (W / 2 + 40)} -280 ${d * (W / 2 + 40)} -330`} fill="none" stroke="url(#cGoldV)" strokeWidth={13} strokeLinecap="round" />
-          <rect x={d * (W / 2 + 40) - 13} y={-372} width={26} height={50} rx={13} fill={ROSE} stroke={INK} strokeWidth={3} />
+          <rect x={d * (W / 2 - 6) - 8} y={-338} width={16} height={338 - r * 2} rx={6} fill="url(#cGold)" stroke={INK} strokeWidth={3} />
+          <circle cx={d * (W / 2 - 6)} cy={-342} r={13} fill="url(#cGold)" stroke={INK} strokeWidth={3} />
+          <rect x={d > 0 ? W / 2 - 6 : -W / 2 - 46} y={-352} width={52} height={20} rx={10} fill={ROSE} stroke={INK} strokeWidth={3} />
         </g>
       ))}
+      <rect x={-W / 2 - 6} y={-r * 2 - 22} width={W + 12} height={18} rx={6} fill="url(#cWoodV)" />
+      <rect x={-W / 2 - 6} y={-176} width={W + 12} height={18} rx={6} fill="url(#cWoodV)" />
+      <rect x={-W / 2 + 4} y={-344} width={W - 8} height={10} rx={5} fill="url(#cGold)" stroke={INK} strokeWidth={2.5} />
       {/* the load: stacks of plates on both shelves */}
       {stacks > 0 &&
         [0, 1].map((sh) =>
@@ -619,8 +619,8 @@ export const Car: React.FC<{x: number; y: number; s?: number; d?: number; lights
       <path d="M8 -188V-122" />
       <path d="M-300 -70H316" stroke="url(#cGold)" strokeWidth={8} />
       <rect x={-318} y={-50} width={650} height={16} rx={8} fill="url(#cSilver)" />
-      <g opacity={lights}>
-        <Glow x={320} y={-86} r={90} c="#fff3b0" o={0.9} />
+      <g opacity={lights} stroke="none">
+        <Glow x={320} y={-86} r={110} c="#fff3b0" o={0.9} />
       </g>
       <circle cx={312} cy={-86} r={14} fill="#fff6c0" />
       {[-200, 200].map((wx) => (
@@ -723,8 +723,10 @@ export const Doors: React.FC<{x: number; y: number; w: number; h: number; p: num
       const hx = x + d * w;
       return (
         <g key={d} transform={`translate(${hx} 0) scale(${k} 1) translate(${-hx} 0)`}>
-          <path d={`M${hx} ${y}H${x}V${y + h}H${hx}Z`} fill="url(#cCream)" />
-          <path d={`M${hx - d * 14} ${y + 14}H${x + d * 10}V${y + h - 14}H${hx - d * 14}Z`} fill="url(#cWin)" opacity=".8" />
+          <path d={`M${hx} ${y}H${x}V${y + h}H${hx}Z`} fill="#fbf3e2" fillOpacity={0.85} />
+          <path d={`M${hx - d * 14} ${y + 14}H${x + d * 10}V${y + h - 14}H${hx - d * 14}Z`} fill="url(#cWin)" opacity=".3" />
+          <path d={`M${(hx + x) / 2} ${y + 14}V${y + h - 14}M${hx - d * 14} ${y + h / 2}H${x + d * 10}`} stroke="url(#cGold)" strokeWidth={5} />
+          <path d={`M${hx - d * 30} ${y + 30}l${-d * 30} 60`} stroke="#fff" strokeWidth={6} opacity=".7" />
           <circle cx={x + d * 22} cy={y + h / 2} r={6} fill="url(#cGold)" />
         </g>
       );

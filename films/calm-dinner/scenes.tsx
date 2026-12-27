@@ -1,7 +1,7 @@
 // "Why Did the Dinner Stay on the Table?"  One scene per line of script.txt.
 import React from 'react';
 import {L, LE, Layer, Motes, Place, Poof, Pop, Recap, Roll, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
-import {Actor, Bench, Burst, Mango, Paper, Peacock, Bubble, Bulbs, Bus, Candle, Car, ChairArm, Clock, Doors, Force, Glass, Glints, Glow, Jug, NAVY, PURPLE, Paint, Places, Plate, ROSE, ROYAL, Ring, Ruler, SAFFRON, Sail, SideTable, TABLE, Table, Trolley, Word, at, popIn, type PlateFace} from './cast';
+import {Actor, Bench, Burst, Mango, Paper, Peacock, Bubble, Bulbs, Bus, Candle, Car, Clock, Doors, Force, Glass, Glints, Glow, Jug, NAVY, PURPLE, Paint, Places, Plate, ROSE, ROYAL, Ring, Ruler, SAFFRON, Sail, SideTable, TABLE, Table, Trolley, Word, at, popIn, type PlateFace} from './cast';
 
 type T = {t: number};
 const lin = (x: number) => x;
@@ -740,7 +740,7 @@ const S8: React.FC<T> = ({t}) => {
   const lean = t < br ? sn(t, 1.7) * 1 : 14 * pr(t, br, br + 0.22, back) * (1 - pr(t, br + 1.4, br + 2.4, eio)) + 2 * (1 - pr(t, br + 2.4, br + 3, eio));
   const shift = t < br ? 0 : pr(t, br, br + 0.5, eo);
   const v = knock(
-    t < wh - 0.1 ? fly(t, [[L(8) - 0.4, 900, 600, 1.12], [br, 980, 620, 1.22], [br + 0.6, 1010, 600, 1.25], [ti + 0.5, 1000, 600, 1.2]]) : fly(t, [[wh - 0.1, 1280, 560, 1.5], [LE(8) + 0.6, 1330, 560, 1.6]]),
+    t < wh - 0.1 ? fly(t, [[L(8) - 0.4, 900, 600, 1.12], [br, 980, 620, 1.22], [br + 0.6, 1010, 600, 1.25], [ti + 0.5, 1000, 600, 1.2]]) : fly(t, [[wh - 0.1, 900, 560, 1.3], [LE(8) + 0.6, 880, 560, 1.36]]),
     t,
     br,
     26,
@@ -762,20 +762,20 @@ const S8: React.FC<T> = ({t}) => {
         <Motes t={t} n={24} c="#fffbe6" o={0.6} r={3.4} vx={moving ? -60 : -4} vy={-2} />
       </Layer>
       <Layer v={v}>
-        <Paper x={mix(430, 560, shift)} y={872} a={shift * 12} />
-        <Mango x={mix(520, 640, shift) + (t > br + 0.3 ? 0 : 0)} y={878} r={26} spin={shift * 220} />
+        <Paper x={mix(270, 420, shift)} y={945} a={shift * 10} />
+        <Mango x={mix(380, 540, shift)} y={950} r={32} spin={shift * 220} />
         <Actor t={t} id="bhandari_proud" x={790} y={1052} h={740} a={lean + sway * 0.3} look={t > br ? 'shock' : 'calm'} lx={0.8} still={t > no} />
         <Actor t={t} id="tara_explain" x={1170} y={1052} h={740} a={lean * 1.1 + sway * 0.3} look={t > br ? 'shock' : 'happy'} lx={0.8} talk={t < br - 2 && t > L(8) + 1 ? 0.8 : 0} still={t > no} />
         {t > br && t < br + 0.9 && [0, 1, 2].map((i) => <path key={i} d={`M${1450 + i * 30} ${400 + i * 120}l120 ${-10 + i * 10}`} stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={1 - pr(t, br + 0.3, br + 0.9)} />)}
         {/* the push that was not there */}
         {t > wh - 0.1 && (
           <g opacity={pr(t, wh - 0.1, wh + 0.2)}>
-            <Force x={1350} y={560} ang={180} len={280} c={ROSE} w={60} dash />
-            <Word x={1470} y={460} s={150} c="#fff" edge={ROSE}>
+            <Force x={330} y={560} ang={0} len={300} c={ROSE} w={60} dash />
+            <Word x={470} y={450} s={150} c="#fff" edge={ROSE}>
               ?
             </Word>
             {t > no && (
-              <g transform={`translate(1490 560) scale(${popIn(t, no)})`} strokeLinecap="round">
+              <g transform={`translate(470 560) scale(${popIn(t, no)})`} strokeLinecap="round">
                 <path d="M-90 -90L90 90M90 -90L-90 90" stroke="#fff" strokeWidth={50} />
                 <path d="M-90 -90L90 90M90 -90L-90 90" stroke={NAVY} strokeWidth={28} />
               </g>
@@ -794,7 +794,7 @@ const S8: React.FC<T> = ({t}) => {
           bus moving
         </Word>
       )}
-      <Word x={1520} y={680} s={60} c={NAVY} o={pr(t, no + 0.2, no + 0.5)}>
+      <Word x={480} y={300} s={70} c={NAVY} o={pr(t, no + 0.2, no + 0.5)}>
         nothing!
       </Word>
     </g>
@@ -819,17 +819,18 @@ const S9: React.FC<T> = ({t}) => {
   // the mango rolls on from the door at a steady speed until the kerb stops it
   const mStart = mv - 0.4,
     kerb = un + 0.1,
-    mx = t < mStart ? 0 : (Math.min(t, kerb) - mStart) * 300,
+    mx = t < mStart ? 0 : (Math.min(t, kerb) - mStart) * 140,
     mstop = t > kerb;
   const phase = t < ru - 0.1 ? 0 : t < mv - 0.5 ? 1 : t < ne - 0.3 ? 2 : 3;
   const bx = 960;
   let v: View;
   if (phase === 0) v = fly(t, [[L(9) - 0.4, 960, 640, 1.12], [st, 960, 640, 1.18], [ru, 1000, 640, 1.22]], 0.5);
-  else if (phase === 1) v = fly(t, [[ru - 0.1, 1320, 720, 1.4], [mv - 0.5, 1380, 730, 1.5]]);
-  else if (phase === 2) v = fly(t, [[mv - 0.5, 1000, 760, 1.3], [kerb, 1000 + 330, 760, 1.3], [ne - 0.3, 1000 + 360, 740, 1.32]]);
+  else if (phase === 1) v = fly(t, [[ru - 0.1, 1400, 720, 1.4], [mv - 0.5, 1480, 730, 1.5]]);
+  else if (phase === 2) v = fly(t, [[mv - 0.5, 1150, 760, 1.3], [kerb, 1150 + 140 * (kerb - mStart), 760, 1.3], [ne - 0.3, 1170 + 140 * (kerb - mStart), 740, 1.32]]);
   else v = fly(t, [[ne - 0.3, 1100, 520, 1.15], [LE(9) + 0.6, 1060, 480, 1.08]]);
   const roll = phase === 2 ? 0 : bd * 0.5;
-  const mX = 1450 + mx,
+  const mX = 1150 + mx,
+    KX = 1150 + 140 * (kerb - mStart) + 34,
     mY = 1040;
   return (
     <g>
@@ -856,34 +857,34 @@ const S9: React.FC<T> = ({t}) => {
             )}
             {phase === 1 && (
               <g>
-                <Bench x={1420} y={1050} s={0.8} />
-                <Peacock t={t} x={1420} y={970} h={420} glare={0.6} shadow={0} />
-                <Zs t={t} x={1500} y={760} s={0.8} />
-                <Word x={1420} y={600} s={64} c={ROYAL} o={pr(t, re, re + 0.3)}>
+                <Bench x={1560} y={1050} s={0.8} />
+                <Peacock t={t} x={1560} y={970} h={420} glare={0.6} shadow={0} />
+                <Zs t={t} x={1640} y={760} s={0.8} />
+                <Word x={1560} y={600} s={64} c={ROYAL} o={pr(t, re, re + 0.3)}>
                   at rest
                 </Word>
               </g>
             )}
           </g>
         )}
-        {phase >= 2 && (
+        {phase === 2 && (
           <g>
-            <path d={`M1450 ${mY - 2}H${mX}`} stroke="#fff" strokeWidth={6} strokeDasharray="20 16" opacity={0.8} />
-            <rect x={2150} y={mY - 52} width={70} height={56} rx={8} fill="#e7c49d" stroke="#5b3a22" strokeWidth={4} />
-            <Mango x={Math.min(mX, 2116)} y={mY} r={34} spin={mx * 1.7} />
-            {!mstop && t > mStart && <Force x={Math.min(mX, 2116) - 40} y={mY - 130} ang={0} len={200} c={ROYAL} w={34} />}
+            <path d={`M600 ${mY - 2}H${mX}`} stroke="#fff" strokeWidth={6} strokeDasharray="20 16" opacity={0.8} />
+            <rect x={KX} y={mY - 52} width={70} height={56} rx={8} fill="#e7c49d" stroke="#5b3a22" strokeWidth={4} />
+            <Mango x={Math.min(mX, KX - 34)} y={mY} r={34} spin={mx * 1.7} />
+            {!mstop && t > mStart && <Force x={Math.min(mX, KX - 34) - 40} y={mY - 130} ang={0} len={200} c={ROYAL} w={34} />}
             {!mstop && t > mStart && (
-              <Word x={Math.min(mX, 2116) + 60} y={mY - 190} s={44} c={ROYAL}>
+              <Word x={Math.min(mX, KX - 34) + 60} y={mY - 190} s={44} c={ROYAL}>
                 same speed
               </Word>
             )}
-            {mstop && <Force x={2150} y={mY - 30} ang={180} len={150} p={pr(t, kerb, kerb + 0.3, back)} c={ROSE} w={34} />}
+            {mstop && <Force x={KX} y={mY - 30} ang={180} len={150} p={pr(t, kerb, kerb + 0.3, back)} c={ROSE} w={34} />}
             {mstop && (
-              <Word x={2010} y={mY - 130} s={46} c={ROSE} o={pr(t, kerb, kerb + 0.3)}>
+              <Word x={KX - 120} y={mY - 130} s={46} c={ROSE} o={pr(t, kerb, kerb + 0.3)}>
                 unbalanced force
               </Word>
             )}
-            <Word x={1700} y={mY + 20} s={40} c="#6b4a30" o={0.9}>
+            <Word x={mX - 300} y={mY + 26} s={40} c="#6b4a30" o={0.9}>
               (a perfectly smooth road)
             </Word>
           </g>
@@ -900,9 +901,9 @@ const S9: React.FC<T> = ({t}) => {
         </g>
       )}
       {phase === 0 && t > st && (
-        <Word x={960} y={180} s={64} c={NAVY} o={pr(t, st, st + 0.3)}>
-          the bus stops... the people keep going
-        </Word>
+        <Pop t={t} a={st} x={960} y={180} s={90} c="#fff" edge={ROSE}>
+          the people keep going
+        </Pop>
       )}
     </g>
   );
@@ -1037,7 +1038,7 @@ const S11: React.FC<T> = ({t}) => {
           ))}
         </Place>
         <Layer v={v}>
-          <Car x={cx} y={1046} s={0.95} d={cx} lights={1} />
+          <Car x={cx} y={1062} s={1.3} d={cx} lights={1} />
         </Layer>
         <g transform={`translate(260 250) scale(${popIn(t, L(11) - 0.2)})`}>
           <circle r={160} fill="#fff8ea" stroke={NAVY} strokeWidth={6} />
@@ -1100,7 +1101,7 @@ const S11: React.FC<T> = ({t}) => {
           <path d={`M1500 790Q1560 940 1760 960`} stroke="#fff" strokeWidth={26} fill="none" strokeLinecap="round" opacity={pr(t, dn, dn + 0.2)} strokeDasharray={`${700 * pr(t, dn, dn + 0.7)} 900`} />
           <path d={`M1500 790Q1560 940 1760 960`} stroke={TEAL} strokeWidth={16} fill="none" strokeLinecap="round" opacity={pr(t, dn, dn + 0.2)} strokeDasharray={`${700 * pr(t, dn, dn + 0.7)} 900`} />
           {t > dn + 0.5 && <path d="M1730 925L1780 962L1724 990" stroke={TEAL} strokeWidth={16} fill="none" strokeLinecap="round" strokeLinejoin="round" />}
-          <Word x={1790} y={1040} s={50} c={TEAL} o={pr(t, dn + 0.3, dn + 0.6)}>
+          <Word x={1630} y={1030} s={50} c={TEAL} o={pr(t, dn + 0.3, dn + 0.6)}>
             down and out
           </Word>
           {t > up - 0.1 && (
@@ -1117,7 +1118,7 @@ const S11: React.FC<T> = ({t}) => {
     );
   }
   // a few quiet words to the candlesticks
-  const v = fly(t, [[mr - 0.1, 160, 600, 1.9], [qu, 200, 590, 2.05], [LE(11) + 0.6, 230, 580, 2.1]], 0.5);
+  const v = fly(t, [[mr - 0.1, 160, 470, 1.8], [qu, 200, 450, 1.95], [LE(11) + 0.6, 230, 440, 2.0]], 0.5);
   const bow = pr(t, qu - 0.4, qu, eio) * (1 - pr(t, qu + 1.0, qu + 1.6, eio));
   const lean = bow * 12;
   return (
@@ -1142,8 +1143,8 @@ const S11: React.FC<T> = ({t}) => {
             }
           />
         </Table>
-        <Bubble x={330} y={370} w={170} h={90} tx={230} ty={440} p={popIn(t, W(11, 'says') - 0.1) * (1 - pr(t, LE(11) + 0.1, LE(11) + 0.4))}>
-          <Word x={330} y={386} s={44} c={NAVY} edge="#fff">
+        <Bubble x={380} y={230} w={170} h={90} tx={250} ty={290} p={popIn(t, W(11, 'says') - 0.1) * (1 - pr(t, LE(11) + 0.1, LE(11) + 0.4))}>
+          <Word x={380} y={246} s={44} c={NAVY} edge="#fff">
             {'shh...'}
           </Word>
         </Bubble>
@@ -1164,7 +1165,7 @@ const S12: React.FC<T> = ({t}) => {
   const go = two + 0.05,
     gone = t > go;
   const [fx] = at('tara_pull', 0, 0, 640, 190, 510);
-  const v = knock(fly(t, [[L(12) - 0.4, 640, 600, 1.03], [go, 660, 600, 1.03], [sa, 700, 590, 1.05], [hu, 700, 640, 1.15], [ex + 0.5, 300, 660, 1.3], [ba + 0.6, 480, 690, 1.45], [LE(12) + 0.6, 520, 640, 1.3]]), t, go, 10);
+  const v = knock(fly(t, [[L(12) - 0.4, 900, 600, 1.03], [go, 900, 600, 1.03], [sa, 900, 560, 1.06], [hu, 700, 640, 1.15], [ex + 0.5, 300, 660, 1.3], [ba + 0.6, 480, 690, 1.45], [LE(12) + 0.6, 520, 640, 1.3]]), t, go, 10);
   const tug = gone ? 1 : 0;
   return (
     <g>
@@ -1184,7 +1185,7 @@ const S12: React.FC<T> = ({t}) => {
         )}
         <Glints t={t} pts={gone ? [[-300, TY - 60], [200, TY - 90], [700, TY - 50], [1100, TY - 100], [400, TY - 10]] : []} r={26} />
         <Actor t={t} id="tara_pull" x={1508 - fx + (gone ? 30 : 0)} y={1052} h={640} look={gone ? (t > hu ? 'happy' : 'grit') : 'grit'} lx={-1} a={gone ? 8 * pr(t, go, go + 0.15, back) - 3 : sn(t, 0.5) * 0.6} />
-        <Sail t={t} p={pr(t, go, go + 2.2, lin)} x={1520} y={TY - 40} w={2200} dir={1} />
+        <Sail t={t} p={pr(t, go, go + 3.2, lin)} x={1520} y={TY - 40} w={2200} dir={1} rise={1} far={700} />
         {/* the stained cloth, far away in the sky, folding itself */}
         {t > ne - 1.2 && (
           <g transform={`translate(${1500 - (t - ne) * 30} ${220 + sn(t, 2) * 10}) scale(${1 - 0.6 * pr(t, ne - 0.6, ne + 0.8)} 1) rotate(${sn(t, 1.6) * 6})`} opacity={pr(t, ne - 1.2, ne - 0.8)}>
@@ -1239,16 +1240,16 @@ const S13: React.FC<T> = ({t}) => {
           <path d={`M${1460} 860V${740}M${1460 + mm} 860V740`} stroke={ROSE} strokeWidth={6} opacity={pr(t, sl, sl + 0.3)} />
           <Force x={1300} y={500} ang={0} len={160} p={pr(t, fr, fr + 0.3, back)} c={TEAL} w={34} o={t > fr + 1.3 ? 0.5 + 0.5 * Math.abs(sn(t, 0.3)) : 1} />
         </Layer>
-        <Word x={1500} y={330} s={60} c={ROSE} o={pr(t, sl, sl + 0.3)}>
+        <Word x={1560} y={300} s={60} c={ROSE} o={pr(t, sl, sl + 0.3)}>
           a tiny slide
         </Word>
-        <Word x={1380} y={450} s={52} c={TEAL} o={pr(t, fr, fr + 0.3)}>
+        <Word x={1600} y={560} s={52} c={TEAL} o={pr(t, fr, fr + 0.3)}>
           friction
         </Word>
       </g>
     );
   }
-  const v = fly(t, [[so - 0.1, 980, 600, 1.15], [pl, 1000, 600, 1.2], [le, 1180, 470, 1.35], [LE(13) + 0.6, 1220, 450, 1.4]]);
+  const v = fly(t, [[so - 0.1, 980, 660, 1.12], [pl, 1000, 670, 1.15], [le, 1180, 520, 1.3], [LE(13) + 0.6, 1220, 500, 1.34]]);
   const tug = pl + 0.4,
     dx = t < tug ? 0 : 1600 * pr(t, tug, tug + 0.14, ei),
     [fx] = at('tara_pull', 0, 0, 760, 190, 510),
@@ -1298,7 +1299,7 @@ const S14: React.FC<T> = ({t}) => {
   const px = t < back2 ? mix(-700, 300, pr(t, pe - 0.6, ey + 0.3, eo)) : mix(300, -900, pr(t, back2, back2 + 2.4, ei));
   const walking = (t > pe - 0.6 && t < ey + 0.3) || (t > back2 && t < back2 + 2.4);
   const bob = walking ? Math.abs(Math.sin(t * 7)) * 6 : 0;
-  const v = close ? fly(t, [[mr - 0.1, 1600, 520, 1.9], [bl, 1620, 470, 2.25], [no - 0.1, 1630, 460, 2.3]]) : t < mr ? fly(t, [[L(14) - 0.4, 760, 600, 1.08], [ad, 720, 630, 1.15], [pe, 500, 620, 1.25], [mr, 400, 640, 1.35]]) : fly(t, [[no - 0.1, 700, 600, 1.12], [nv, 760, 620, 1.08], [LE(14) + 7, 900, 560, 1.04]]);
+  const v = close ? fly(t, [[mr - 0.1, 1600, 520, 1.9], [bl, 1620, 470, 2.25], [no - 0.1, 1630, 460, 2.3]]) : t < mr ? fly(t, [[L(14) - 0.4, 760, 680, 1.25], [ad, 700, 700, 1.32], [pe, 450, 690, 1.4], [mr, 380, 700, 1.45]]) : fly(t, [[no - 0.1, 760, 650, 1.22], [nv, 800, 640, 1.16], [LE(14) + 7, 900, 600, 1.1]]);
   const jy = TY - TABLE.TD * 0.5;
   return (
     <g>
@@ -1327,7 +1328,7 @@ const S14: React.FC<T> = ({t}) => {
             }
           />
           {/* the table's brass nameplate */}
-          <g transform={`translate(400 ${TY + 70})`}>
+          <g transform={`translate(760 ${TY + 70})`}>
             <rect x={-200} y={-34} width={400} height={68} rx={12} fill="url(#cGold)" stroke="#5b3a22" strokeWidth={4} />
             <Word x={0} y={14} s={40} c="#5b3a22" edge="#fff3c0">
               {"NEWTON'S TABLE"}
@@ -1336,9 +1337,6 @@ const S14: React.FC<T> = ({t}) => {
           </g>
         </Table>
         <Glints t={t} pts={[[-200, TY - 60], [250, TY - 90], [800, TY - 50], [1200, TY - 100], [520, TY - 10], [40, TY - 30]]} r={t > ad ? 28 : 12} />
-      </Layer>
-      <Layer v={v} d={1.5}>
-        <ChairArm x={-60} y={760} s={1.15} />
       </Layer>
       {close && (
         <g transform={`translate(560 330) scale(${popIn(t, bl - 0.5)})`}>
