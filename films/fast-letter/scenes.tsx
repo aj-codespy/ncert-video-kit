@@ -58,7 +58,7 @@ const Rider: React.FC<{t: number; pose?: Pose; x: number; y: number; gh: number;
   return (
     <g transform={`translate(0 ${-up}) rotate(${rot} ${x} ${y})`}>
       <Kid t={t} id={pose} x={x} y={y} gh={gh} mood={mood} lx={lx} flip={flip} seed={seed} />
-      {peek && pose === 'bolad_gallop' && <Peek t={t} x={hx + (flip ? -1 : 1) * gh * 0.01} y={hy - gh * 0.005} s={gh * 0.00042} a={flip ? 8 : -8} mood={letterMood} lx={ll} />}
+      {peek && pose === 'bolad_gallop' && <Peek t={t} x={hx + (flip ? -1 : 1) * gh * 0.01} y={hy + gh * 0.02} s={gh * 0.00056} a={flip ? 8 : -8} mood={letterMood} lx={ll} />}
     </g>
   );
 };
@@ -400,7 +400,7 @@ const S3: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="court" v={v} d={1}>
-          <Rays x={SX} y={SY - 80} n={16} r={900} c="#ffe9a0" o={0.55 * pr(t, mag - 0.3, mag + 0.2) * (1 - pr(t, rider - 0.3, rider + 0.3))} a={t * 8} />
+          <Rays x={SX} y={SY - 80} n={16} r={700} c="#ffe9a0" o={0.3 * pr(t, mag - 0.3, mag + 0.2) * (1 - pr(t, rider - 0.3, rider + 0.3))} a={t * 8} />
           <Glow x={SX} y={SY - 70} r={300} c="#fff1b8" o={0.5 + 0.4 * pr(t, mag - 0.3, mag + 0.2)} />
           {!inCoat && (
             <Letter
@@ -428,7 +428,7 @@ const S3: React.FC<T> = ({t}) => {
         </Place>
         <Sunlit t={t} />
         <Motes t={t} n={30} c="#fff3c4" o={0.5} />
-        {t > bolad - 0.1 && <Point t={t} a={bolad} b={gal} x={960 + (bx - v.cx) * v.z - 120} y={540 + (by - 600 - v.cy) * v.z} dx={-220} dy={-60} s={48}>Bolad</Point>}
+        {t > bolad - 0.1 && <Point t={t} a={bolad} b={tucks} x={960 + (bx - 120 - v.cx) * v.z} y={540 + (by - 300 - v.cy) * v.z} dx={-260} dy={40} s={48}>Bolad</Point>}
       </g>
     );
   }
@@ -503,7 +503,8 @@ const S4: React.FC<T> = ({t}) => {
         <Dust t={t} x={RX - 160} y={GROUND - 30} k={bob} />
         <ellipse cx={RX} cy={GROUND + 4} rx={230} ry={20} fill="#6a4a1a" opacity={0.25} />
         <Rider t={t * mix(0.55, 1, bob)} x={RX} y={GROUND} gh={GH} peek bob={bob} mood={t > bdoes ? 'worry' : t > asia ? 'happy' : 'happy2'} lx={0.6} letterMood={t > ext - 0.4 ? 'worry' : t > wheeze ? 'shock' : t > fast ? 'happy2' : 'happy'} ll={t > ext ? 0 : 0.6} />
-        <Puff t={t} x={nx + 20} y={ny} dir={1} on={pr(t, wheeze - 0.2, wheeze + 0.2)} s={1.2} />
+        <Puff t={t} x={nx + 20} y={ny} dir={1} on={pr(t, wheeze - 0.2, wheeze + 0.2)} s={1.6} />
+        <Puff t={t + 0.33} x={nx + 10} y={ny + 10} dir={1} on={pr(t, wheeze - 0.2, wheeze + 0.2)} s={1.2} />
         <Puff t={t} x={mx + 14} y={my} dir={1} on={pr(t, bdoes - 0.3, bdoes)} s={0.7} />
         {t > bdoes && t < no + 1 && [0, 1].map((i) => <path key={i} d={`M${mx - 40 + i * 70} ${my - 70 + ((t * 60 + i * 20) % 40)}q8 12 0 16q-8 -4 0 -16`} fill="#8fdcf5" stroke={INK} strokeWidth={2} />)}
         {t > fast - 1.3 && t < no + 0.5 && (
@@ -568,19 +569,20 @@ const S5: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="station" v={capZ(v)} d={1}>
-        {[1270, 1450, 1630].map((x, i) => {
+        {[1200, 1430, 1660].map((x, i) => {
           const k = popIn(t, row + i * 0.28);
           return k <= 0 ? null : (
             <g key={x}>
               <ellipse cx={x} cy={856} rx={130 * k} ry={14} fill="#5a3a10" opacity={0.25} />
               <g transform={`translate(${x} 856) scale(${k}) translate(${-x} -856)`}>
-                <Kid t={t} id="horse_fresh" x={x} y={856 - Math.abs(sn(t, 1.1, i * 0.3)) * 6} gh={HORSE_GH} flip={i === 1} seed={i} />
+                <Kid t={t} id="horse_fresh" x={x} y={856 - Math.abs(sn(t, 1.1, i * 0.3)) * 6} gh={HORSE_GH * 0.85} flip={i === 1} seed={i} />
               </g>
             </g>
           );
         })}
         {/* the station's sign */}
-        <g transform={`translate(1148 620) rotate(${sn(t, 2.6) * 3})`} opacity={popIn(t, yam - 0.1)}>
+        <g transform={`translate(1410 560) rotate(${sn(t, 2.6) * 3})`} opacity={popIn(t, yam - 0.1)}>
+          <path d="M70 -50H76" stroke="#7a4a22" strokeWidth={8} />
           <path d="M-40 -60V-40M40 -60V-40" stroke="#7a4a22" strokeWidth={5} />
           <rect x={-90} y={-44} width={180} height={88} rx={10} fill="#f6d08a" stroke={INK} strokeWidth={5} />
           <text y={22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={60} fill={CRIMSON}>
@@ -607,12 +609,34 @@ const S5: React.FC<T> = ({t}) => {
         )}
       </Place>
       <Layer v={v} d={1.25}>
-        {/* the hill the camera rises over */}
-        <path d={`M-400 ${860 + rise * 520}Q700 ${700 + rise * 520} 2400 ${900 + rise * 520}V2200H-400Z`} fill="#c9b44a" />
-        <path d={`M-400 ${860 + rise * 520}Q700 ${700 + rise * 520} 2400 ${900 + rise * 520}`} stroke="#e8d67c" strokeWidth={10} fill="none" />
-        {[...Array(18)].map((_, i) => (
-          <path key={i} d={`M${-200 + i * 140} ${850 + rise * 520 - Math.sin(i) * 40}q-6 -40 4 -70M${-190 + i * 140} ${852 + rise * 520 - Math.sin(i) * 40}q10 -30 24 -50`} stroke="#9aa03a" strokeWidth={6} fill="none" strokeLinecap="round" />
-        ))}
+        {/* the hill the camera rises over: golden grass, flowers, a soft crest */}
+        <defs>
+          <linearGradient id="hill5" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stopColor="#f0d872" />
+            <stop offset=".25" stopColor="#d2b84a" />
+            <stop offset="1" stopColor="#8f9a34" />
+          </linearGradient>
+        </defs>
+        {(() => {
+          const Y = (x: number) => 860 + rise * 560 - Math.sin((x + 400) / 2800 * Math.PI) * 150 + Math.sin(x / 210) * 10;
+          const d = [...Array(41)].map((_, i) => `${i ? 'L' : 'M'}${-400 + i * 70} ${Y(-400 + i * 70)}`).join('');
+          return (
+            <g>
+              <path d={d + 'V2400H-400Z'} fill="url(#hill5)" />
+              <path d={d} stroke="#fff1a8" strokeWidth={8} fill="none" opacity={0.8} />
+              {[...Array(46)].map((_, i) => {
+                const x = -380 + i * 62 + rnd(i) * 30,
+                  y = Y(x) + 10 + rnd(i * 3) * 60,
+                  h = 50 + rnd(i * 5) * 60;
+                return <path key={i} d={`M${x} ${y}q${-8 + sn(t, 1.7, i * 0.1) * 6} ${-h * 0.6} ${-4 + sn(t, 1.7, i * 0.1) * 12} ${-h}M${x + 10} ${y}q8 ${-h * 0.5} 20 ${-h * 0.8}`} stroke={i % 3 ? '#b49a32' : '#f4e08a'} strokeWidth={6} fill="none" strokeLinecap="round" />;
+              })}
+              {[...Array(12)].map((_, i) => {
+                const x = -300 + i * 230 + rnd(i * 7) * 80;
+                return <circle key={'f' + i} cx={x} cy={Y(x) + 70 + rnd(i) * 80} r={9} fill={i % 2 ? '#ffffff' : '#f6a6c0'} stroke="#7a4a22" strokeWidth={2} />;
+              })}
+            </g>
+          );
+        })()}
       </Layer>
       {t > fresh - 0.3 && t < hand + 0.5 && <rect width={1920} height={1080} fill="#fff6d8" opacity={0.18 * Math.sin(pr(t, fresh - 0.3, hand + 0.5) * Math.PI)} />}
       <Tag t={t} a={yam + 0.1} b={bolad - 0.2} x={960} y={120} s={44} c="#7a1f2a">
@@ -638,9 +662,9 @@ const S6: React.FC<T> = ({t}) => {
     tog = wd(6, 'Together'),
     two = wd(6, 'two'),
     day = wd(6, 'day');
-  const lit = pr(t, across - 0.3, stn + 0.2, (x) => x * x * (3 - 2 * x)) * 1.02 + (t > thirty - 0.4 ? 3 / NSTATION : 0) * popIn(t, thirty - 0.4);
-  const [p0x, p0y] = TILT(...onRoute(stF(1))),
-    [p1x, p1y] = TILT(...onRoute(stF(2)));
+  const lit = Math.max(pr(t, across - 0.3, stn + 0.2, (x) => x * x * (3 - 2 * x)) * 1.02, (t > thirty - 0.5 ? 23 / NSTATION : 0) * popIn(t, thirty - 0.5));
+  const [p0x, p0y] = TILT(...onRoute(stF(20))),
+    [p1x, p1y] = TILT(...onRoute(stF(21)));
   const d0 = 0.34,
     d1 = d0 + 200 / 6000,
     run = pr(t, tog, day, lin),
@@ -671,7 +695,7 @@ const S6: React.FC<T> = ({t}) => {
           <Layer v={v}>
             <Table />
             <Tilted>
-              <ParchMap t={t} lit={t > tog - 0.3 ? 1.1 : lit} labels>
+              <ParchMap t={t} lit={t > tog - 0.3 ? 1.1 : lit} labels={t > across}>
                 {t > tog - 0.3 && (
                   <path
                     d={(() => {
@@ -693,19 +717,19 @@ const S6: React.FC<T> = ({t}) => {
             </Tilted>
             {t < across + 0.3 && t > thirty - 0.4 && (
               <g opacity={1 - pr(t, across, across + 0.3)}>
-                <path d={`M${p0x} ${p0y + 6}Q${(p0x + p1x) / 2} ${(p0y + p1y) / 2 + 22} ${p1x} ${p1y + 6}`} fill="none" stroke={CRIMSON} strokeWidth={1.4} strokeLinecap="round" />
-                <text x={(p0x + p1x) / 2} y={(p0y + p1y) / 2 + 32} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={9} fill={CRIMSON}>
+                <path d={`M${p0x} ${p0y - 14}Q${(p0x + p1x) / 2} ${(p0y + p1y) / 2 - 34} ${p1x} ${p1y - 14}`} fill="none" stroke={CRIMSON} strokeWidth={1.6} strokeLinecap="round" strokeDasharray="3 2" />
+                <text x={(p0x + p1x) / 2} y={(p0y + p1y) / 2 - 40} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={12} fill={CRIMSON} stroke="#fff6dc" strokeWidth={3} paintOrder="stroke">
                   30-40 km
                 </text>
               </g>
             )}
-            {t > tog - 0.3 && <Letter t={t} x={lx} y={ly + 10} s={0.14} a={-80} mood="happy2" lx={-0.6} shadow={false} />}
+            {t > tog - 0.3 && <Letter t={t} x={lx} y={ly + 14} s={0.2} a={-80} mood="happy2" lx={-0.6} shadow={false} />}
           </Layer>
           {t > two - 0.3 && (
             <g transform={`translate(960 140) scale(${pr(t, two - 0.3, two, back)})`}>
               <rect x={-330} y={-62} width={660} height={124} rx={62} fill="#fffaf0" stroke={INK} strokeWidth={6} />
               <text y={30} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={76} fill="#8e1c26">
-                {'about ' + fmt(Math.round(200 * pr(t, two - 0.3, wd(6, 'kilometres') + 0.3, eo))) + ' km a day'}
+                {'about ' + fmt(Math.round(200 * pr(t, two - 0.3, wd(6, 'kilometres', 2) + 0.3, eo))) + ' km a day'}
               </text>
             </g>
           )}
@@ -721,7 +745,7 @@ const S6: React.FC<T> = ({t}) => {
             <path d={`M-40 -40H${mix(-40, 1110, sp)}L${mix(-40, 830, sp)} 1120H-40Z`} />
           </clipPath>
           <clipPath id="spr">
-            <path d={`M1980 -40H${mix(1980, 1130, sp * pr(t, riders - 0.6, riders - 0.1, eo))}L${mix(1980, 850, sp * pr(t, riders - 0.6, riders - 0.1, eo))} 1120H1980Z`} />
+            <path d={`M1980 -40H${mix(1980, 1130, sp)}L${mix(1980, 850, sp)} 1120H1980Z`} />
           </clipPath>
           <g clipPath="url(#spl)">
             <Place id="station" v={vl} d={1}>
@@ -742,7 +766,7 @@ const S6: React.FC<T> = ({t}) => {
             </Place>
           </g>
           <path d={`M${mix(-40, 1110, sp)} -40L${mix(-40, 830, sp)} 1120`} stroke="#fffaf0" strokeWidth={14} />
-          <path d={`M1130 -40L850 1120`} stroke="#fffaf0" strokeWidth={14} opacity={pr(t, riders - 0.6, riders - 0.1)} />
+          <path d={`M${mix(1980, 1130, sp)} -40L${mix(1980, 850, sp)} 1120`} stroke="#fffaf0" strokeWidth={14} />
           {streak > 0 && streak < 1 && (
             <g>
               {[1, 2, 3, 4].map((j) => (
@@ -846,7 +870,6 @@ const S7: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Relay t={t} t0={just - 0.05} t1={bolad - 0.1} n={4} v0={{cx: 0, cy: 640, z: 1.15}} v1={{cx: 0, cy: 640, z: 1.1}} id="desert" />
-        <Poof t={t} a={just - 0.05} x={1300} y={300} r={160} c="#fffdf6" />
         <Pop t={t} a={passed} b={bolad - 0.1} x={960} y={150} s={80} c="#ffffff" edge={CRIMSON}>
           PASSED AROUND
         </Pop>
@@ -934,8 +957,8 @@ const S8: React.FC<T> = ({t}) => {
   ]);
   // the paiza travels from the raised hand into the saddlebag
   const slide = pr(t, fits - 0.1, bag + 0.1, eio);
-  const SBX = hx + 520,
-    SBY = hy + 520;
+  const SBX = BX + 340,
+    SBY = BY - 60;
   const px = mix(hx + 8, SBX, slide),
     py = mix(hy - 10, SBY - 70, slide) - Math.sin(slide * Math.PI) * 140;
   const shine = pr(t, most - 0.2, wd(8, 'powerful'), eo) * (1 - pr(t, fits - 0.3, fits, lin));
@@ -958,7 +981,7 @@ const S8: React.FC<T> = ({t}) => {
         )}
         {slide < 0.97 && (
           <g>
-            <Rays x={px} y={py + 10} n={14} r={1300} c="#fff1a8" o={0.5 * shine} a={t * 10} />
+            <Rays x={px} y={py + 10} n={14} r={650} c="#fff1a8" o={0.35 * shine} a={t * 10} />
             <Paiza t={t} x={px} y={py + 10} s={0.62 * (1 - slide * 0.35)} a={sn(t, 2.2) * 4 + slide * 30} shine={0.4 + shine} />
           </g>
         )}
@@ -1013,9 +1036,15 @@ const S9: React.FC<T> = ({t}) => {
           <Kid t={t} id="horse_tired" x={420} y={860} gh={452} />
           {/* a pile of hay, getting smaller */}
           <g transform={`translate(840 880) scale(${1 - pr(t, a, herders, lin) * 0.6})`}>
-            <path d="M-130 0Q-120 -110 0 -120Q120 -110 130 0Z" fill="#e8c35a" stroke={INK} strokeWidth={5} />
-            {[...Array(9)].map((_, i) => (
-              <path key={i} d={`M${-100 + i * 25} -10q${6 - i} -50 ${-4 + i} -90`} stroke="#c99a2a" strokeWidth={4} fill="none" />
+            <ellipse cx={0} cy={4} rx={150} ry={16} fill="#5a3a10" opacity={0.25} />
+            <path d="M-140 0Q-150 -60 -100 -90Q-60 -130 0 -124Q70 -132 110 -92Q150 -60 140 0Z" fill="#e8c35a" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+            {[...Array(26)].map((_, i) => {
+              const x = -120 + rnd(i) * 240,
+                y = -10 - rnd(i * 3) * 100;
+              return <path key={i} d={`M${x} ${y}l${-20 + rnd(i * 5) * 40} ${-14 + rnd(i * 7) * 10}`} stroke={i % 2 ? '#c99a2a' : '#fff0a8'} strokeWidth={4} strokeLinecap="round" />;
+            })}
+            {[...Array(8)].map((_, i) => (
+              <path key={'s' + i} d={`M${-150 + i * 40} ${-2}l${-14 + i * 4} ${-30}`} stroke="#c99a2a" strokeWidth={4} strokeLinecap="round" />
             ))}
           </g>
           <Kid t={t} id="horse_fresh" x={1250} y={870 - Math.abs(sn(t, 0.9)) * 8} gh={HORSE_GH} flip />
@@ -1099,11 +1128,11 @@ const S9: React.FC<T> = ({t}) => {
               <g key={i} transform={`translate(${x} ${y})`}>
                 {i === 0 && (
                   <g transform="rotate(-70) translate(0 40)">
-                    <Letter t={t} x={0} y={0} s={0.35} mood="happy2" shadow={false} />
+                    <Letter t={t} x={0} y={0} s={0.55} mood="happy2" shadow={false} />
                   </g>
                 )}
-                {i === 1 && <Silk t={t} x={0} y={0} s={0.6} tail={0.6} />}
-                {i === 2 && <Shield x={0} y={0} s={0.9} />}
+                {i === 1 && <Silk t={t} x={0} y={0} s={0.9} tail={0.6} />}
+                {i === 2 && <Shield x={0} y={0} s={1.4} />}
               </g>
             );
           })}
@@ -1164,7 +1193,7 @@ const S10: React.FC<T> = ({t}) => {
             <rect x={-250} y={-160} width={500} height={320} rx={12} />
           </clipPath>
           <g clipPath="url(#ins10)">
-            <g transform={`scale(1.6) translate(${-MP(61.5, 38)[0]} ${-MP(61.5, 38)[1]})`}>
+            <g transform={`scale(1.1) translate(${-MP(63.5, 38)[0]} ${-MP(63.5, 38)[1]})`}>
               <ParchMap t={t} labels={false} cities />
             </g>
           </g>
@@ -1183,7 +1212,7 @@ const S11: React.FC<T> = ({t}) => {
     under = wd(11, 'Under'),
     china = wd(11, 'China'),
     persia = wd(11, 'Persia'),
-    so = wd(11, 'So'),
+    so = wd(11, 'So', 2),
     silk = wd(11, 'silk'),
     news = wd(11, 'news');
   if (t < change - 0.05) {
@@ -1231,7 +1260,7 @@ const S11: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="bazaar" v={capZ(v)} d={1}>
-        <Rays x={1300} y={-100} n={7} r={1500} c="#fff3c8" o={0.25 + 0.05 * sn(t, 3)} a={100 + sn(t, 8) * 2} w={0.6} />
+        <Rays x={1300} y={-100} n={7} r={1500} c="#fff3c8" o={0.12 + 0.04 * sn(t, 3)} a={100 + sn(t, 8) * 2} w={0.6} />
         {t > silk - 0.4 && (
           <g>
             <Silk t={t} x={mix(560, 1240, glide)} y={830 - Math.abs(sn(t, 1.2)) * 20} s={1.1} tail={1} />
@@ -1305,8 +1334,19 @@ const S12: React.FC<T> = ({t}) => {
             )}
             {second && pulse > 0 && pulse < 1 && (
               <g>
-                <circle cx={qx} cy={qy} r={60} fill="#fff6c0" opacity={0.6} />
-                <circle cx={qx} cy={qy} r={24} fill="#fffdf0" stroke="#ffb020" strokeWidth={6} />
+                <path
+                  d={[...Array(25)].map((_, i) => {
+                    const [x, y] = onRoute(mix(1, 1 - pulse, i / 24));
+                    return `${i ? 'L' : 'M'}${x} ${y}`;
+                  }).join('')}
+                  fill="none"
+                  stroke="#ffcf3a"
+                  strokeWidth={16}
+                  strokeLinecap="round"
+                  opacity={0.8}
+                />
+                <circle cx={qx} cy={qy} r={80} fill="#fff6c0" opacity={0.6} />
+                <circle cx={qx} cy={qy} r={34} fill="#fffdf0" stroke="#ffb020" strokeWidth={8} />
               </g>
             )}
             {second && t > largest - 0.3 && <Glow x={KARA[0]} y={KARA[1]} r={260 * pr(t, largest - 0.3, largest + 0.3, back)} c="#ffe27a" />}
@@ -1374,7 +1414,7 @@ const S13: React.FC<T> = ({t}) => {
     ]);
     const TX = 668,
       TY = 700; // the dark opening of the tall tent
-    const R = kf(t, [[prince - 1.3, 120], [prince - 0.2, 392]], eo);
+    const R = kf(t, [[prince - 1.3, -100], [prince - 0.2, 250]], eo);
     const [hx, hy] = at('bolad_reach', R, 960, 600, HAND.reach[0], HAND.reach[1]);
     const take = pr(t, reads - 0.2, reads + 0.3, eio),
       pull = pr(t, silence + 0.1, soon - 0.1, eio);
@@ -1387,10 +1427,11 @@ const S13: React.FC<T> = ({t}) => {
           <Sparks t={t} n={26} x={0} y={820} w={1920} h={240} c="#ffffff" r={10} />
           {/* new pennants on the poles: they swing round to point east */}
           {[
-            [1495, 330],
-            [1615, 305],
-            [1800, 305],
-            [190, 230],
+            [1492, 488],
+            [1612, 458],
+            [1800, 450],
+            [287, 346],
+            [412, 300],
           ].map(([x, y], i) => (
             <g key={i} transform={`translate(${x} ${y}) scale(${mix(-1, 1, swing)} 1)`}>
               <path d={`M0 0Q40 ${-8 + sn(t, 1, i * 0.3) * 8} 86 ${4 + sn(t, 1.2, i * 0.2) * 6}L70 18L86 32Q40 ${30 + sn(t, 1, i * 0.3) * 6} 0 26Z`} fill={CRIMSON} stroke={INK} strokeWidth={3} strokeLinejoin="round" />
@@ -1400,7 +1441,7 @@ const S13: React.FC<T> = ({t}) => {
             <g>
               <ellipse cx={R} cy={964} rx={210} ry={18} fill="#5a3a10" opacity={0.25} />
               <Kid t={t} id="bolad_reach" x={R} y={960} gh={600} mood="calm" lx={0.9} />
-              {take < 1 && <Letter t={t} x={mix(hx + 6, TX - 10, take)} y={mix(hy + 40, TY + 30, take)} s={0.24} a={-70} mood="calm" lx={0.8} shadow={false} />}
+              {take < 1 && <Letter t={t} x={mix(hx + 6, TX - 30, take)} y={mix(hy + 40, TY + 40, take) - Math.sin(take * Math.PI) * 80} s={0.26} a={-70 + take * 20} mood="calm" lx={0.8} shadow={false} />}
             </g>
           )}
           {t > reads - 0.5 && t < soon && (
@@ -1409,11 +1450,11 @@ const S13: React.FC<T> = ({t}) => {
                 <rect x={TX - 400} y={TY - 200} width={400 + 40} height={400} />
               </clipPath>
               <g clipPath="url(#flap13)">
-                <Hand x={TX + 40 - pr(t, reads - 0.5, reads - 0.1, eo) * 70 + pull * 90} y={TY + 10} s={0.42} a={180} grip={take} />
+                <Hand x={TX + 50 - pr(t, reads - 0.5, reads - 0.1, eo) * 110 + pull * 130} y={TY + 20} s={0.6} a={180} grip={take} />
               </g>
               {take >= 1 && pull < 1 && (
-                <g transform={`translate(${TX - 30 + pull * 60} ${TY + 34}) rotate(-70)`}>
-                  <Letter t={t} x={0} y={0} s={0.24} crack={pr(t, silence - 0.4, silence, back)} mood="calm" shut={1} shadow={false} />
+                <g transform={`translate(${TX - 50 + pull * 100} ${TY + 46}) rotate(-50)`}>
+                  <Letter t={t} x={0} y={0} s={0.26} crack={pr(t, silence - 0.4, silence, back)} mood="calm" shut={1} shadow={false} />
                 </g>
               )}
             </g>
@@ -1484,11 +1525,13 @@ const S14: React.FC<T> = ({t}) => {
     [crossed, SX, 520, 1.2],
     [need, SX, 500, 1.08],
     [every + 0.4, SX, 540, 1.04],
-    [end + 6, 920, 540, 1.06],
+    [end + 1.2, SX, 540, 1.05],
+    [end + 2.4, 1100, 540, 1.06],
+    [end + 7, 1100, 545, 1.07],
   ]);
   const mapIn = pr(t, legs + 0.2, crossed + 0.3, eio);
   const fill = pr(t, every - 0.3, end + 1.2, eo);
-  const recap = end + 1.3;
+  const recap = end + 2.0;
   const rows = ['Yam: relay stations, fresh horses', 'Paiza: a pass for horse, meal, bed', 'Qubchur: herders gave 1 in 10', 'Fast news ran a nomadic empire', 'Built by conquest, at a terrible cost'];
   return (
     <g>
@@ -1524,21 +1567,21 @@ const S14: React.FC<T> = ({t}) => {
       <Motes t={t} n={36} c="#fff3c4" o={0.55} />
       {t > recap && (
         <g opacity={pr(t, recap, recap + 0.6, eo)} transform={`translate(${(1 - pr(t, recap, recap + 0.6, eo)) * 60} 0)`}>
-          <rect x={1060} y={120} width={800} height={840} rx={30} fill="url(#fParch)" stroke="#8a5a2a" strokeWidth={8} />
-          <rect x={1060} y={120} width={800} height={130} rx={30} fill={CRIMSON} />
-          <rect x={1060} y={210} width={800} height={40} fill={CRIMSON} />
-          <text x={1460} y={210} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={64} fill="#fff3d6">
+          <rect x={900} y={120} width={960} height={840} rx={30} fill="url(#fParch)" stroke="#8a5a2a" strokeWidth={8} />
+          <rect x={900} y={120} width={960} height={130} rx={30} fill={CRIMSON} />
+          <rect x={900} y={210} width={960} height={40} fill={CRIMSON} />
+          <text x={1380} y={210} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={64} fill="#fff3d6">
             REMEMBER
           </text>
           {rows.map((r, i) => {
             const q = pr(t, recap + 0.5 + i * 0.45, recap + 0.9 + i * 0.45, eo);
             return (
               <g key={i} opacity={q} transform={`translate(${(1 - q) * 30} 0)`}>
-                <circle cx={1120} cy={330 + i * 135} r={28} fill={GOLDC} stroke={INK} strokeWidth={3} />
-                <text x={1120} y={344 + i * 135} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={INK}>
+                <circle cx={965} cy={330 + i * 135} r={28} fill={GOLDC} stroke={INK} strokeWidth={3} />
+                <text x={965} y={344 + i * 135} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={INK}>
                   {i + 1}
                 </text>
-                <text x={1170} y={344 + i * 135} fontFamily={fontFamily} fontWeight={800} fontSize={38} fill="#3a1a10">
+                <text x={1015} y={344 + i * 135} fontFamily={fontFamily} fontWeight={800} fontSize={37} fill="#3a1a10">
                   {r}
                 </text>
               </g>

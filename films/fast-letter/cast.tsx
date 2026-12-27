@@ -10,11 +10,11 @@ export const ROYAL = '#2f5fb3';
 export const GOLDC = '#f3c13a';
 const skin = {skin: '#e7a36f', brow: '#22161a', lips: '#8a3a32'};
 const PEOPLE = {
-  bolad_proud: {face: [455, 192, 25], ...skin, size: 0.6},
-  bolad_gallop: {face: [957, 184, 21], ...skin, size: 0.5},
-  bolad_reach: {face: [962, 178, 21], ...skin, size: 0.5},
-  bolad_tired: {face: [748, 226, 31], ...skin, size: 0.72},
-  bolad_home: {face: [452, 202, 35], ...skin, size: 0.82},
+  bolad_proud: {face: [457, 194, 23], ...skin, size: 0.85},
+  bolad_gallop: {face: [958, 184, 20], ...skin, size: 0.72},
+  bolad_reach: {face: [963, 178, 20], ...skin, size: 0.72},
+  bolad_tired: {face: [750, 228, 29], ...skin, size: 0.95},
+  bolad_home: {face: [452, 204, 33], ...skin, size: 1.05},
   horse_tired: {face: [0, 0, 1], ...skin, size: 0.0001, mouth: false},
   horse_fresh: {face: [0, 0, 1], ...skin, size: 0.0001, mouth: false},
 } satisfies Record<string, Person>;
@@ -697,9 +697,9 @@ export const Stamp: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1
 export const Smoke: React.FC<{t: number; x: number; y: number; p: number; seed?: number; h?: number}> = ({t, x, y, p, seed = 0, h = 420}) =>
   p <= 0 ? null : (
     <g opacity={p}>
-      {[...Array(9)].map((_, i) => {
-        const q = (t * 0.07 + i / 9 + rnd(seed) * 0.3) % 1;
-        return <circle key={i} cx={x + sn(t, 6, i * 0.2 + seed) * 18 + q * 90} cy={y - q * h} r={18 + q * 60} fill="#8e9096" opacity={0.32 * Math.sin(q * Math.PI)} />;
+      {[...Array(22)].map((_, i) => {
+        const q = (t * 0.06 + i / 22 + rnd(seed) * 0.3) % 1;
+        return <ellipse key={i} cx={x + sn(t, 6, i * 0.2 + seed) * 18 + q * 110} cy={y - q * h} rx={22 + q * 80} ry={18 + q * 60} fill="#9a9ca2" opacity={0.16 * Math.sin(q * Math.PI)} />;
       })}
     </g>
   );
