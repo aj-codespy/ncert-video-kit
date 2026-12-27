@@ -13,6 +13,8 @@ import {sections, facts} from './brief.mjs';
 import {card, bucket} from './card.mjs';
 import {framesPerPart, slot} from './render.mjs';
 import {direction} from './voice.mjs';
+import os from 'node:os';
+import {only as keepOnly, everything, alsoKeep} from './sparse.mjs';
 
 const run = (...a) => spawnSync('node', ['kit/film.mjs', ...a], {cwd: ROOT, encoding: 'utf8'});
 // films that have reached the scene step. FILMS=warm-cola,spoon-flip npm test  looks at those only
@@ -305,3 +307,67 @@ test(
     });
   }),
 );
+
+test('a small copy holds one film, the starter and the example, and nothing is lost', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'kit-sparse-')),
+    git = (...a) => spawnSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@example.com', ...a], {cwd: dir, encoding: 'utf8'}),
+    here = () => fs.readdirSync(path.join(dir, 'films')).sort();
+  const put = (f) => {
+    fs.mkdirSync(path.join(dir, 'films', f, 'public/art'), {recursive: true});
+    fs.writeFileSync(path.join(dir, 'films', f, 'public/art/a.jpg'), 'x');
+  };
+  try {
+    git('init', '-q');
+    ['_starter', 'torch-chain', 'one', 'two'].forEach(put);
+    fs.writeFileSync(path.join(dir, 'README.md'), 'x');
+    fs.writeFileSync(path.join(dir, '.gitignore'), 'films/*/work\n');
+    git('add', '-A');
+    assert.equal(git('commit', '-qm', 'x').status, 0);
+    keepOnly(['one'], dir);
+    assert.deepEqual(here(), ['_starter', 'one', 'torch-chain']);
+    assert.ok(fs.existsSync(path.join(dir, 'README.md')) && fs.existsSync(path.join(dir, 'films/one/public/art/a.jpg')));
+    // what was paid for is not in git, so it must stay even when its film is put away
+    everything(dir);
+    fs.mkdirSync(path.join(dir, 'films/two/work'));
+    fs.writeFileSync(path.join(dir, 'films/two/work/voice.pcm'), 'paid');
+    keepOnly(['one'], dir);
+    assert.ok(fs.existsSync(path.join(dir, 'films/two/work/voice.pcm')) && !fs.existsSync(path.join(dir, 'films/two/public')));
+    // a film started in the small copy can be committed
+    alsoKeep('three', dir);
+    put('three');
+    assert.equal(git('add', 'films/three').status, 0);
+    assert.match(git('status', '--short').stdout, /A  films\/three/);
+    assert.throws(() => keepOnly(['one'], dir), /not committed/);
+    git('commit', '-qm', 'y');
+    everything(dir);
+    assert.deepEqual(here(), ['_starter', 'one', 'three', 'torch-chain', 'two']);
+  } finally {
+    fs.rmSync(dir, {recursive: true, force: true});
+  }
+});
+
+test(
+  'cut says so when a picture cannot be written',
+  scratch('zz-full', (dir) => {
+    run('new', '7-gecu1-10', 'zz-full');
+    write(path.join(dir, 'pictures.json'), {sheets: [{name: 's', kind: 'places', grid: '2x1', items: [{name: 'a', draw: 'x'}, {name: 'b', draw: 'y'}]}]});
+    fs.mkdirSync(path.join(dir, 'work/sheets'), {recursive: true});
+    spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=0x88bbee:s=1600x450', '-frames:v', '1', path.join(dir, 'work/sheets/s.png')]);
+    fs.mkdirSync(path.join(dir, 'public/art/a.jpg'), {recursive: true}); // something is in the way
+    const c = run('cut', 'zz-full');
+    assert.equal(c.status, 1);
+    assert.match(c.stderr, /public\/art\/a\.jpg could not be written: .*\d+ MB free/);
+    assert.doesNotMatch(c.stderr, /Traceback/);
+  }),
+);
+
+test('the list of next films: real chapters of Classes 7 to 12, one or more linked concepts', () => {
+  const ids = new Map(allChapters().map((c) => [c.id, c]));
+  const list = read(path.join(ROOT, 'syllabus/next-films.json'));
+  assert.ok(list.length > 0);
+  for (const f of list) {
+    const c = ids.get(f.chapter);
+    assert.ok(c, `${f.title}: no chapter ${f.chapter}`);
+    assert.ok(c.class === f.class && f.class >= 7 && f.concepts.length && f.mistake, `${f.title} is incomplete`);
+  }
+});

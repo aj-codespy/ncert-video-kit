@@ -1,6 +1,7 @@
 """Pictures with a pixel grid on them, to read exact positions from: heads (where the drawn faces go) and backgrounds (where things stand)."""
 import json, os, re
 import cv2, numpy as np
+from save import save
 
 os.makedirs('work/check', exist_ok=True)
 heads = []
@@ -30,9 +31,9 @@ for s in json.load(open('pictures.json', encoding='utf8'))['sheets']:
             for y in range(0, 1080, 100):
                 cv2.line(c, (0, y), (1920, y), (255, 255, 255) if y % 500 == 0 else (190, 190, 190), 1)
                 cv2.putText(c, str(y), (3, y - 4), 0, .55, (0, 255, 255), 2)
-            cv2.imwrite(f'work/check/place_{n}.jpg', cv2.resize(c, (1280, 720)), [cv2.IMWRITE_JPEG_QUALITY, 88])
+            save(f'work/check/place_{n}.jpg', cv2.resize(c, (1280, 720)), [cv2.IMWRITE_JPEG_QUALITY, 88])
             print(f'work/check/place_{n}.jpg')
 if heads:
     h = max(c.shape[0] for c in heads)
-    cv2.imwrite('work/check/heads.jpg', np.hstack([cv2.copyMakeBorder(c, 0, h - c.shape[0], 0, 8, cv2.BORDER_CONSTANT) for c in heads]), [cv2.IMWRITE_JPEG_QUALITY, 90])
+    save('work/check/heads.jpg', np.hstack([cv2.copyMakeBorder(c, 0, h - c.shape[0], 0, 8, cv2.BORDER_CONSTANT) for c in heads]), [cv2.IMWRITE_JPEG_QUALITY, 90])
     print('work/check/heads.jpg')

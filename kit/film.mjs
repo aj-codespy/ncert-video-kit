@@ -5,6 +5,7 @@ import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {ROOT, open, read, write, stop, py, wallet, allChapters, freeMB} from './lib.mjs';
 import {filmsOn, taken} from './syllabus.mjs';
+import {alsoKeep} from './sparse.mjs';
 
 const HELP = `
 npm run film -- <step> ...
@@ -39,6 +40,7 @@ npm run film -- <step> ...
     card     my-film [--json]     the library card: class, subject, chapter, concept, mistake, tags, bucket (free)
     done     my-film              mark the chapter as made in the syllabus
     tidy     [my-film]            free disk space; never touches sheets, voice or music
+    only     my-film              keep only this film, the starter and torch-chain in the folder  (only --all brings the others back)
 `;
 
 const argv = process.argv.slice(2),
@@ -110,6 +112,7 @@ function start(id, slug) {
       ? c.topics.map((t) => `- [ ] ${t}`).join('\n')
       : '- NCERT prints no topic list for this chapter. Read it and list the ideas here.',
   };
+  if (!/^zz-/.test(slug)) alsoKeep(slug);
   const b = path.join(dir, 'brief.md');
   fs.writeFileSync(
     b,
@@ -118,6 +121,7 @@ function start(id, slug) {
   console.log(
     `✓ films/${slug}\n\nNext: read the chapter (${c.book.page}), fill in films/${slug}/brief.md, then write films/${slug}/script.txt.\nHow to do both well: docs/CONCEPT.md`,
   );
+  if (c.class < 7) console.log('\n! The project is making films for Classes 7 to 12 at the moment (docs/HANDOFF.md). Check that this one is wanted.');
   if (others.length)
     console.log(`\n! This chapter already has ${others.map((x) => `"${x.title}" (${x.film}${x.where ? `, on ${x.where}` : ''}${x.topic ? `, topic: ${x.topic}` : ''})`).join('; ')}.\n  Go on only if your film teaches a different idea from it.`);
 }
@@ -194,6 +198,14 @@ const steps = {
     if (f && fs.existsSync(f.at('out'))) gone.push(...fs.readdirSync(f.at('out')).filter((x) => x.endsWith('.part')).map((x) => f.at('out', x)));
     gone.forEach((p) => fs.rmSync(p, {recursive: true, force: true}));
     console.log(`✓ ${Math.max(0, Math.round(freeMB() - before))} MB freed, ${(freeMB() / 1000).toFixed(1)} GB left. Sheets, voice, music and finished films were not touched.`);
+  },
+  only: async () => {
+    const {only, everything} = await import('./sparse.mjs');
+    if (flags.all) return everything(), console.log('✓ Every film is back in films/.');
+    const f = [name, ...rest].filter(Boolean);
+    if (!f.length) stop('Which film? e.g. only my-film');
+    only(f);
+    console.log(`✓ films/ now holds only ${f.join(', ')}, _starter and torch-chain. The others are safe in git: npm run film -- only --all brings them back.`);
   },
   done: async () => {
     const f = open(name);
