@@ -84,8 +84,9 @@ const S0: React.FC<T> = ({t}) => {
   const gx = t < man - 0.3 ? mix(420, 760, pr(t, 0.3, man - 0.3, lin)) : 760,
     id = t < man - 0.3 ? 'guest_walk' : t < tiny - 0.1 ? 'guest_bow' : 'guest_ask';
   const v = fly(t, [
-    [0, 760, 690, 1.42],
-    [man, 860, 700, 1.5],
+    [0, 690, 960, 2.15],
+    [man - 0.5, 720, 900, 1.95],
+    [man + 0.2, 800, 740, 1.55],
     [tiny, 860, 720, 1.62],
     [tiny + 0.6, 830, 800, 1.95],
     [cor - 0.1, 830, 800, 1.95],
@@ -113,7 +114,7 @@ const S0: React.FC<T> = ({t}) => {
           </g>
         )}
         <Man t={t} id="host_welcome" x={1120} y={972} h={410} mood={t > tiny ? 'calm' : 'happy'} lx={-0.6} seed={2} />
-        <Box x={bx} y={by} s={44} a={sn(t, 0.25) * 2 * (hop > 0 && hop < 1 ? 6 : 0)} />
+        <Box x={bx} y={by} s={52} a={sn(t, 0.25) * 2 * (hop > 0 && hop < 1 ? 6 : 0)} />
         <Man
           t={t}
           id={id}
@@ -258,7 +259,7 @@ const S2: React.FC<T> = ({t}) => {
     [LE(2) + 0.6, 695, 598, 2.36],
   ]);
   const gid = t > jah - 0.4 && t < jah + 0.6 ? 'guest_walk' : t < paid - 0.2 ? 'guest_ask' : t < asked ? 'guest_bow' : 'guest_ask';
-  const gx = t < paid - 0.2 ? mix(380, 720, pr(t, jah - 0.4, jah + 0.6, lin)) : 720;
+  const gx = t < paid - 0.2 ? mix(520, 720, pr(t, jah - 0.4, jah + 0.6, lin)) : 720;
   const [px, py] = hand('guest_bow', 720, 1046, 560, 'palm');
   const coinsIn = cl((t - silver) / 1.2);
   return (
@@ -271,11 +272,19 @@ const S2: React.FC<T> = ({t}) => {
         {CLOTH.map((c, i) => {
           const x = 1420 + i * 88,
             y = 566 + Math.sin(((x - 1380) / 520) * Math.PI) * 30,
-            p = pr(t, cloth - 0.9 + i * 0.12, cloth - 0.3 + i * 0.12, eo),
+            p = pr(t, L(2) - 0.2 + i * 0.22, L(2) + 0.5 + i * 0.22, back),
             len = 200 * p,
             wv = sn(t, 1.6, i * 0.2) * 10;
           return p <= 0 ? null : (
-            <path key={i} d={`M${x - 32} ${y}H${x + 32}L${x + 32 + wv} ${y + len}Q${x + wv} ${y + len - 14} ${x - 32 + wv} ${y + len}Z`} fill={c} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+            <g key={i} stroke={INK} strokeLinejoin="round">
+              <path d={`M${x - 34} ${y}H${x + 34}L${x + 34 + wv} ${y + len}Q${x + wv} ${y + len - 14} ${x - 34 + wv} ${y + len}Z`} fill={c} strokeWidth={4} />
+              {/* a gold border near the hem, a row of little woven flowers, a fold in shade */}
+              {len > 60 && <path d={`M${x - 33 + wv * 0.85} ${y + len - 34}H${x + 33 + wv * 0.85}`} stroke="#ffe08a" strokeWidth={9} />}
+              {len > 60 && <path d={`M${x - 33 + wv * 0.8} ${y + len - 46}H${x + 33 + wv * 0.8}`} stroke="#fff6dc" strokeWidth={3} />}
+              {[0, 1, 2].map((k) => (len > 50 + k * 50 ? <circle key={k} cx={x - 14 + (k % 2) * 28 + wv * (0.2 + k * 0.2)} cy={y + 24 + k * 44} r={6} fill="#fff6dc" strokeWidth={0} opacity={0.85} /> : null))}
+              <path d={`M${x + 12} ${y + 4}L${x + 12 + wv * 0.9} ${y + len - 10}`} stroke="#000" strokeWidth={10} opacity={0.08} />
+              <path d={`M${x - 22} ${y + 4}L${x - 22 + wv * 0.9} ${y + len - 10}`} stroke="#fff" strokeWidth={6} opacity={0.18} />
+            </g>
           );
         })}
         {/* bales stacked on the quay */}
@@ -332,8 +341,8 @@ const S3: React.FC<T> = ({t}) => {
         [sol + 0.6, 640, 760, 1.35],
         [clo - 0.1, 660, 760, 1.32],
         [clo + 1.0, 960, 600, 1.05],
-        [prot, 780, 840, 1.45],
-        [LE(3) + 0.6, 760, 850, 1.5],
+        [prot, 720, 880, 1.52],
+        [LE(3) + 0.6, 700, 885, 1.6],
       ]),
       t,
       wh + 0.25,
@@ -344,7 +353,7 @@ const S3: React.FC<T> = ({t}) => {
     14,
   );
   const shed = (a: number) => cl(pr(t, a, a + 0.25, ei)),
-    build = 1 - pr(t, clo - 0.1, clo + 0.7), // the little fort gives way to the real one
+    build = 1 - pr(t, clo - 0.1, clo + 0.35), // the little fort gives way to the real one
     up = pr(t, wall - 0.1, wall + 0.6, back);
   return (
     <g>
@@ -376,14 +385,16 @@ const S3: React.FC<T> = ({t}) => {
             })}
         </g>
         {/* the little box, unchanged, in the middle of it all; at the end it has its own guard and parasol */}
-        <Box x={560} y={1062} s={70} />
+        <Box x={560} y={1062} s={84} />
         {t > clo && (
-          <g opacity={pr(t, clo + 0.4, clo + 0.8)}>
-            <Soldier t={t} x={640} y={1066} s={0.95} seed={9} look={-0.5} />
-            <g transform={`translate(560 ${940 + sn(t, 1.3) * 3})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
-              <path d="M80 120L0 0" stroke="#6e3c1c" strokeWidth={5} />
-              <path d="M-90 10Q0 -70 90 10Q60 -4 30 10Q0 -4 -30 10Q-60 -4 -90 10Z" fill={ROSE} />
-              <path d="M-30 10Q0 -70 30 10" fill="none" stroke="#fff0f4" strokeWidth={3} />
+          <g>
+            {/* the box gets its own bodyguard, who marches up and stands to attention, and a parasol */}
+            <Soldier t={t} x={mix(840, 670, pr(t, clo + 0.2, clo + 1.0, eo))} y={1068} s={1.35} seed={9} look={-0.6} step={t < clo + 1.0 ? t * 2.4 : 0} />
+            <g transform={`translate(${560 + 10} ${mix(700, 900, popIn(t, prot - 0.3, 0.5)) + sn(t, 1.3) * 3}) scale(${popIn(t, prot - 0.3, 0.5)})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
+              <path d="M95 150L0 0" stroke="#6e3c1c" strokeWidth={6} />
+              <path d="M-110 12Q0 -86 110 12Q74 -5 37 12Q0 -5 -37 12Q-74 -5 -110 12Z" fill={ROSE} />
+              <path d="M-37 12Q0 -86 37 12" fill="none" stroke="#fff0f4" strokeWidth={3} />
+              <circle cy={-50} r={7} fill="url(#pGold)" strokeWidth={2.5} />
             </g>
           </g>
         )}
@@ -396,7 +407,7 @@ const S3: React.FC<T> = ({t}) => {
       <Name t={t} a={cal - 0.1} b={clo} x={S(v, 760, 0)[0]} y={200} s={46}>
         Calcutta
       </Name>
-      <Card t={t} a={prot - 0.2} x={1240} y={300} s={66} c="#8a2a1a">
+      <Card t={t} a={prot + 0.3} x={S(v, 560, 0)[0] - 60} y={S(v, 0, 700)[1]} s={60} c="#8a2a1a">
         one small box
       </Card>
     </g>
@@ -418,9 +429,9 @@ const S4: React.FC<T> = ({t}) => {
   const cut = kept - 0.45;
   const v = knock(
     fly(t, [
-      [L(4) - 0.3, 960, 640, 1.5],
-      [free, 960, 620, 1.62],
-      [mis + 0.3, 960, 640, 1.42],
+      [L(4) - 0.3, 760, 660, 1.45],
+      [free, 720, 640, 1.6],
+      [mis + 0.3, 860, 640, 1.42],
       [forty, 880, 640, 1.3],
       [stop, 900, 640, 1.38],
       [stop2, 980, 620, 1.5],
@@ -436,7 +447,13 @@ const S4: React.FC<T> = ({t}) => {
     [took, 1560, 300, 1.6],
     [LE(4) + 0.6, 1560, 290, 1.62],
   ]);
-  const [sx, sy] = [960, 760]; // the scroll, held on his palms
+  const GX = 700,
+    SW = 190,
+    SH = SW * 0.72,
+    [h1x, h1y] = hand('guest_book', GX, 1050, 600, 'left'),
+    [h2x] = hand('guest_book', GX, 1050, 600, 'right'),
+    sx = (h1x + h2x) / 2,
+    sy = h1y - SH / 2 + 22; // the scroll, resting on his palms
   const yrs = Math.round(mix(1717, 1756, pr(t, forty, forty + 1.4, lin)));
   return (
     <g>
@@ -463,23 +480,35 @@ const S4: React.FC<T> = ({t}) => {
               const x = ((i * 330 + (t - priv) * 260) % 2200) - 140,
                 p = popIn(t, priv + i * 0.06);
               return (
-                <g key={i} transform={`translate(${x} ${1010 + (i % 2) * 40}) scale(${p})`}>
+                <g key={i} transform={`translate(${x} ${985 + (i % 2) * 22}) scale(${p})`}>
                   <Box x={0} y={0} s={90} />
                   <Pass x={0} y={-50} s={0.6} a={-8} />
                 </g>
               );
             })}
-          <Man t={t} id={t < forty ? 'guest_book' : 'guest_ask'} x={t < forty ? 960 : 640} y={1050} h={600} mood={t > stop ? 'shock' : t > mis ? 'sly' : 'happy'} lx={t > sir ? 0.8 : 0} seed={6} />
+          <Man t={t} id={t < forty ? 'guest_book' : 'guest_ask'} x={t < forty ? GX : 640} y={1050} h={600} mood={t > stop2 + 0.4 ? 'sly' : t > stop ? 'shock' : t > mis ? 'sly' : 'happy'} lx={t > sir ? 0.8 : 0} seed={6} />
           {t < forty + 0.3 && (
             <g opacity={1 - pr(t, forty, forty + 0.3)}>
-              <Scroll x={sx} y={sy - 70} w={250} open={pr(t, yr, yr + 0.5)} seal={popIn(t, yr + 0.5)} lines={4} stamp={t > free ? 'TAX-FREE' : undefined} />
+              <Scroll x={sx} y={sy} w={SW} open={pr(t, yr, yr + 0.5)} seal={popIn(t, yr + 0.5)} lines={4} stamp={t > free ? 'TAX-FREE' : undefined} />
               {t > free && (
-                <g transform={`translate(${sx - 14} ${sy - 16}) rotate(-12) scale(${popIn(t, free, 0.3) * (1 + 0.6 * (1 - pr(t, free, free + 0.25)))})`}>
-                  <rect x={-112} y={-34} width={224} height={68} rx={10} fill="none" stroke="#b8452e" strokeWidth={8} opacity={0.9} />
+                <g transform={`translate(${sx - SW * 0.2} ${sy + SH * 0.3 - SW * 0.035}) rotate(-8) scale(${popIn(t, free, 0.3) * (1 + 0.6 * (1 - pr(t, free, free + 0.25)))})`}>
+                  <rect x={-SW * 0.33} y={-SW * 0.085} width={SW * 0.66} height={SW * 0.17} rx={6} fill="none" stroke="#b8452e" strokeWidth={5} opacity={0.9} />
                 </g>
               )}
             </g>
           )}
+          {/* caught holding one more brick for the wall */}
+          {t > stop2 - 0.1 &&
+            (() => {
+              const [bx, by] = hand('guest_ask', 640, 1050, 600, 'pinch'),
+                p = popIn(t, stop2 - 0.1, 0.35);
+              return (
+                <g transform={`translate(${bx + 6} ${by - 22}) rotate(${-8 + sn(t, 0.9) * 3}) scale(${p})`}>
+                  <rect x={-34} y={-20} width={68} height={40} rx={5} fill="url(#pWall)" stroke={INK} strokeWidth={4} />
+                  <path d="M-34 0H34M0 -20V0" stroke="#cfc4ad" strokeWidth={3} />
+                </g>
+              );
+            })()}
           <Man t={t} id="host_stop" x={1330} y={1050} h={600} mood={t > stop ? 'sour' : 'calm'} lx={-0.6} o={pr(t, sir - 0.6, sir - 0.2)} seed={7} />
         </Place>
       )}
@@ -601,7 +630,7 @@ const S5: React.FC<T> = ({t}) => {
       <Name t={t} a={wd(5, 'Plassey')} b={three} x={960} y={170} s={48}>
         Plassey
       </Name>
-      <Name t={t} a={wd(5, 'Clive')} b={secret} x={S(v, GX, 0)[0] + 40} y={S(v, 0, GY)[1] + 40 > 1010 ? 1010 : S(v, 0, GY)[1] + 40} s={42}>
+      <Name t={t} a={wd(5, 'Clive')} b={fifty} x={S(v, GX, 0)[0] + 40} y={S(v, 0, GY)[1] + 40 > 1010 ? 1010 : S(v, 0, GY)[1] + 40} s={42}>
         Robert Clive
       </Name>
       <Card t={t} a={three} b={fifty} x={S(v, 356, 0)[0]} y={S(v, 0, 820)[1] - 40} s={70} c="#c8262e" r={-3}>
@@ -639,10 +668,10 @@ const S6: React.FC<T> = ({t}) => {
   const v = knock(
     knock(
       fly(t, [
-        [L(6) - 0.3, 860, 760, 1.38],
-        [beat, 760, 790, 1.42],
-        [mug + 0.3, 960, 780, 1.36],
-        [tog + 0.6, 980, 790, 1.4],
+        [L(6) - 0.3, 900, 760, 1.32],
+        [beat, 900, 790, 1.34],
+        [mug + 0.3, 1000, 780, 1.25],
+        [tog + 0.6, 1000, 790, 1.3],
         [sure, 940, 720, 1.4],
         [take, 960, 660, 1.72],
         [no, 960, 650, 1.78],
@@ -661,9 +690,9 @@ const S6: React.FC<T> = ({t}) => {
   );
   const fall = pr(t, tog, tog + 0.5, ei);
   const banners: [number, string, number, 'nawab' | 'rebel', string][] = [
-    [600, 'Bengal', ben, 'nawab', 'driven-out nawab of Bengal'],
-    [960, 'Awadh', awa, 'rebel', 'nawab of Awadh'],
-    [1320, 'Mughal', mug, 'nawab', 'Mughal emperor'],
+    [780, 'Bengal', ben, 'nawab', 'driven-out nawab of Bengal'],
+    [1110, 'Awadh', awa, 'rebel', 'nawab of Awadh'],
+    [1440, 'Mughal', mug, 'nawab', 'Mughal emperor'],
   ];
   const gx = t < sure ? 520 : t < take - 0.2 ? mix(520, 820, pr(t, sure, take - 0.2, lin)) : mix(820, 690, pr(t, no + 0.3, no + 0.8)),
     gid = t < take - 0.2 ? 'guest_walk' : t < acc - 0.3 ? 'guest_ask' : 'guest_book',
@@ -680,7 +709,7 @@ const S6: React.FC<T> = ({t}) => {
         {/* the emperor keeps his throne */}
         <Man t={t} id="host_sit" x={960} y={818} h={430} o={pr(t, left - 0.3, left + 0.2)} mood="calm" lx={t > acc ? -0.7 : 0} ly={0.2} seed={10} />
         {t > sure - 0.5 && <Man t={t} id={gid as any} x={gid === 'guest_book' ? BX : gx} y={gid === 'guest_book' ? BY : 930 - (gid === 'guest_walk' ? Math.abs(sn(t, 0.5)) * 8 : 0)} h={BH} flip={turned} mood={t > no && t < no + 0.4 ? 'shock' : gid === 'guest_book' ? 'happy' : 'sly'} lx={0.6} ly={t < no ? -0.6 : 0} seed={11} o={pr(t, sure - 0.5, sure)} />}
-        {gid === 'guest_book' && <Ledger t={t} x={(l1x + l2x) / 2} y={l1y - 8} s={0.42 * popIn(t, acc - 0.3, 0.4)} open={1} glow={pr(t, acc, acc + 0.4)} left="" right="" />}
+        {gid === 'guest_book' && <Ledger t={t} x={(l1x + l2x) / 2} y={l1y + 12} s={0.34 * popIn(t, acc - 0.3, 0.4)} open={1} glow={pr(t, acc, acc + 0.4)} left="" right="" />}
         {/* the three armies, as banners, and the Company flag */}
         {t < sure + 0.5 && (
           <g>
@@ -688,6 +717,36 @@ const S6: React.FC<T> = ({t}) => {
               <Flag t={t} x={0} y={0} s={1} kind="company" pole={330} />
             </g>
             <Dust t={t} a={beat} x={330} y={1000} w={180} />
+            {/* the Company's sepoys march in behind their flag, and a cannon answers every name */}
+            {[0, 1, 2, 3, 4].map((i) => {
+              const q = pr(t, beat - 0.4 + i * 0.12, beat + 1.0 + i * 0.12, eo);
+              return q <= 0 ? null : <Soldier key={i} t={t} x={mix(-220 - i * 90, 200 + i * 56, q)} y={1030 + (i % 2) * 18} s={1.15} step={q < 1 ? t * 2.4 : 0} seed={i} look={0.4} />;
+            })}
+            {(() => {
+              const fires = [ben, awa, mug, tog],
+                kick = fires.reduce((m, f) => Math.max(m, t > f ? Math.max(0, 1 - (t - f) / 0.35) : 0), 0),
+                M: P = [480 + 84 * 1.3, 1000 - 48 * 1.3];
+              return (
+                <g>
+                  <g transform={`translate(${-500 * (1 - pr(t, beat - 0.2, beat + 0.5, eo))} 0)`}>
+                    <Cannon x={480} y={1000} s={1.3} recoil={kick} />
+                  </g>
+                  {fires.map((f, i) => (
+                    <Dust key={i} t={t} a={f} x={M[0] + 40} y={M[1] + 20} w={i === 3 ? 260 : 150} c="#fff6e4" />
+                  ))}
+                  {fires.slice(0, 3).map((f, i) => (
+                    <Dust key={'d' + i} t={t} a={f + 0.45} x={banners[i][0] + 70} y={990} w={160} />
+                  ))}
+                  {fires.map((f, i) => {
+                    const q = pr(t, f, f + 0.45, lin);
+                    if (q <= 0 || q >= 1) return null;
+                    const target: P = i < 3 ? [banners[i][0] + 70, 985] : [960, 985];
+                    const [x, y] = arc(M, target, q, 120);
+                    return <circle key={'b' + i} cx={x} cy={y} r={14} fill="url(#pIron)" stroke={INK} strokeWidth={3} />;
+                  })}
+                </g>
+              );
+            })()}
             {banners.map(([x, , a, k], i) => (
               <g key={i} transform={`translate(${x} 990) rotate(${fall * (70 + i * 6)}) scale(${popIn(t, L(6) - 0.2 + i * 0.15) * (1 + 0.15 * Math.max(0, 1 - Math.abs(t - a - 0.15) / 0.25))})`}>
                 <Flag t={t} x={0} y={0} s={1} kind={k} pole={300} seed={i} />
@@ -746,9 +805,10 @@ const S7: React.FC<T> = ({t}) => {
     BH = 430,
     [l1x, l1y] = hand('guest_book', BX, BY, BH, 'left'),
     [l2x] = hand('guest_book', BX, BY, BH, 'right'),
-    bk: P = [(l1x + l2x) / 2, l1y - 8];
+    bk: P = [(l1x + l2x) / 2, l1y + 12];
   const bag = pr(t, lakh, yr + 0.2, eio),
-    [gx, gy] = arc([bk[0] + 40, bk[1]], [1060, 800], bag, 110);
+    EH = hand('host_sit', 1090, 818, 430, 'right'),
+    [gx, gy] = arc([bk[0] + 40, bk[1]], [EH[0] + 10, EH[1] + 6], bag, 120);
   return (
     <g>
       <Paint />
@@ -759,7 +819,14 @@ const S7: React.FC<T> = ({t}) => {
           <Sun t={t} x={960} y={-300} />
           {/* fields below the book, where the revenue comes from */}
           <g transform={`translate(0 ${(1 - pr(t, col - 0.4, col + 0.2, eo)) * 300})`}>
-            <path d="M-40 1100V930Q960 890 1960 930V1100Z" fill="#9fd35e" stroke={INK} strokeWidth={5} />
+            <defs>
+              <linearGradient id="field7" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stopColor="#c8e870" />
+                <stop offset="1" stopColor="#5fa83a" />
+              </linearGradient>
+            </defs>
+            <path d="M-40 1100V930Q960 890 1960 930V1100Z" fill="url(#field7)" stroke={INK} strokeWidth={5} />
+            <path d="M-40 934Q960 894 1960 934" stroke="#f4ffc0" strokeWidth={6} fill="none" opacity={0.6} />
             {[0, 1, 2].map((r) => (
               <path key={r} d={`M-40 ${950 + r * 42}Q960 ${912 + r * 44} 1960 ${950 + r * 42}`} stroke="#c9a46a" strokeWidth={6} fill="none" opacity={0.7} />
             ))}
@@ -792,7 +859,7 @@ const S7: React.FC<T> = ({t}) => {
             a={(1 - pr(t, L(7) - 0.3, L(7) + 0.6, eo)) * -12}
             s={zoom * mix(0.55, 1, pr(t, L(7) - 0.3, L(7) + 0.6, eo))}
             open={open}
-            title={t > di ? 'DIWANI' : ''}
+            title={t > di ? 'DIWANI' : 'ACCOUNTS'}
             glow={pr(t, di, di + 0.3) * 0.9}
             left={t > ben ? 'Bengal' : ''}
             right={t > bih ? 'Bihar' : ''}
@@ -819,14 +886,14 @@ const S7: React.FC<T> = ({t}) => {
           <Place id="durbar" v={v2} d={1}>
             <Man t={t} id="host_sit" x={1090} y={818} h={430} mood={t > yr ? 'calm' : 'calm'} lx={-0.7} ly={0.3} seed={10} />
             <Man t={t} id="guest_book" x={BX} y={BY} h={BH} mood={t > nat - 0.3 ? 'sly' : 'happy'} lx={0.5} seed={11} />
-            <Ledger t={t} x={bk[0]} y={bk[1]} s={0.42} open={1} left="" right="" glow={0.3} />
-            {t > lakh && <Bag x={gx} y={gy} s={0.42 * (0.6 + 0.4 * bag)} a={(1 - bag) * -20} label="26 lakh" />}
+            <Ledger t={t} x={bk[0]} y={bk[1]} s={0.34} open={1} left="" right="" glow={0.3} />
+            {t > lakh && <Bag x={gx} y={gy} s={0.5 + 0.25 * bag} a={(1 - bag) * -20} label="26 lakh" />}
           </Place>
           <Sun t={t} x={960} y={-300} />
           <Name t={t} a={cut} x={S(v2, 1090, 0)[0]} y={Math.max(160, S(v2, 0, 470)[1])} s={42}>
             Shah Alam II
           </Name>
-          <Card t={t} a={lakh + 0.2} x={1500} y={300} s={64} c="#8a5a0c" r={3}>
+          <Card t={t} a={lakh + 0.2} x={1600} y={180} s={52} c="#8a5a0c" r={3}>
             26 lakh a year
           </Card>
         </g>
@@ -899,11 +966,13 @@ const S8: React.FC<T> = ({t}) => {
             <g>
               <Place id="surat" v={vL} d={1}>
                 <Shimmer t={t} y0={620} y1={880} x0={0} x1={900} n={50} c="#e8fbff" o={0.55} />
-                <Chest x={300} y={950} s={130} fill={1} open={1} />
+                {/* a ship from Britain sails in with silver */}
+                <Ship t={t} x={mix(-200, 330, pr(t, before - 0.4, before + 0.5, eo))} y={830} s={0.6} seed={3} />
+                <Chest x={420} y={985} s={120} fill={1} open={1} />
                 {silverOn &&
                   [...Array(6)].map((_, i) => {
                     const q = ((t - before - 0.4) * 1.1 + i / 6) % 1;
-                    const [x, y] = arc([300, 840], [650, 900], q, 150);
+                    const [x, y] = arc([420, 880], [650, 900], q, 150);
                     return <SilverCoin key={i} x={x} y={y} r={18} f={0.3 + 0.6 * Math.abs(Math.cos(q * 8 + i))} />;
                   })}
                 {[0, 1, 2].map((i) => (
@@ -1169,13 +1238,17 @@ const S11: React.FC<T> = ({t}) => {
     GH = 600,
     [qx, qy] = hand('guest_ask', GX, GY, GH, 'pinch');
   const CH: P = [1080, 818];
+  const hop = (a: number) => 26 * Math.sin(Math.PI * cl((t - a) / 0.36)),
+    money = wd(11, 'money'),
+    shine = Math.max(0, 1 - Math.abs(t - money - 0.2) / 0.5);
   return (
     <g>
       <Paint />
       <Place id="durbar" v={v} d={1}>
         <Soft x={960} y={560} r={420} o={0.25 + 0.2 * pr(t, keep, keep + 0.5) * (1 - pr(t, send, send + 1))} />
         <Man t={t} id="host_sit" x={940} y={818} h={430} mood={t > his ? 'worry' : t > send ? 'calm' : 'happy'} lx={t > our ? -0.6 : -0.2} ly={0.4} seed={15} />
-        <Chest x={CH[0] + 40} y={CH[1]} s={90} fill={1 - 0.6 * pr(t, pay, pay + 1.5)} open={1} silver={false} />
+        {shine > 0 && <Soft x={CH[0] + 40} y={CH[1] - 50} r={160} o={shine} />}
+        <Chest x={CH[0] + 40} y={CH[1] - hop(money) * 0.5} s={90 * (1 + 0.25 * shine)} fill={1 - 0.6 * pr(t, pay, pay + 1.5)} open={1} silver={false} />
         {POSTS.map(([x, y], i) => {
           // his own guards march out to the right; the Company's sepoys march in from the left
           const out = pr(t, send + i * 0.08, send + 1.4 + i * 0.08, ei),
@@ -1184,7 +1257,7 @@ const S11: React.FC<T> = ({t}) => {
           return (
             <g key={i}>
               {out < 1 && <Soldier t={t} x={x + out * 1400} y={y} s={1.15} kind="guard" step={out > 0 ? t * 2.4 : 0} seed={i} look={out > 0 ? 0.6 : 0} />}
-              {inn > 0 && <Soldier t={t} x={mix(-300 - i * 120, x, inn)} y={y} s={1.15} kind="sepoy" step={inn < 1 ? t * 2.4 : 0} seed={i + 5} look={look * pr(t, his + i * 0.05, his + 0.3 + i * 0.05)} />}
+              {inn > 0 && <Soldier t={t} x={mix(-300 - i * 120, x, inn)} y={y - hop(yg + i * 0.05) - hop(his + i * 0.04)} s={1.15} kind="sepoy" step={inn < 1 ? t * 2.4 : 0} seed={i + 5} look={look * pr(t, his + i * 0.05, his + 0.3 + i * 0.05)} />}
               {t > pay && (() => {
                 const q = pr(t, pay + i * 0.15, pay + 0.55 + i * 0.15, lin);
                 if (q <= 0 || q >= 1) return null;
@@ -1195,9 +1268,9 @@ const S11: React.FC<T> = ({t}) => {
           );
         })}
         <Man t={t} id={t > keep - 0.1 && t < our - 0.1 ? 'guest_bow' : t > wd(11, 'money') - 0.1 && t < his - 0.1 ? 'guest_book' : 'guest_ask'} x={GX} y={GY} h={GH} mood={t > his ? 'sly' : t > keep - 0.1 && t < our - 0.1 ? 'shut' : 'happy'} lx={0.7} ly={-0.2} seed={16} />
-        {t < keep + 0.6 && (
-          <g transform={`translate(${qx + 40} ${qy - 40}) scale(${popIn(t, deal - 0.3) * (1 - pr(t, keep + 0.2, keep + 0.6))})`}>
-            <Scroll x={0} y={0} w={150} open={pr(t, deal - 0.2, deal + 0.3)} seal={popIn(t, deal + 0.3)} a={8} lines={3} />
+        {t < keep && (
+          <g transform={`translate(${qx + 95} ${qy - 30}) scale(${popIn(t, wd(11, 'offered') - 0.1) * (1 - pr(t, keep - 0.4, keep - 0.12))})`}>
+            <Scroll x={0} y={0} w={150} open={pr(t, wd(11, 'offered'), wd(11, 'offered') + 0.5)} seal={popIn(t, deal)} a={8} lines={3} />
           </g>
         )}
       </Place>
@@ -1237,8 +1310,8 @@ const S12: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="office" v={v} d={1}>
-        <Cradle t={t} x={560} y={652} s={0.62 * popIn(t, L(12) - 0.3, 0.5)} crossed={pr(t, cnt - 0.2, cnt + 0.4)} />
-        {t > ado && <Name t={t} a={ado} b={king + 0.6} x={560} y={470} s={36}>adopted son</Name>}
+        <Cradle t={t} x={600} y={905} s={1.0 * popIn(t, L(12) - 0.3, 0.5)} crossed={pr(t, cnt - 0.2, cnt + 0.4)} />
+        {t > ado && <Name t={t} a={ado} b={king + 0.6} x={600} y={630} s={40}>adopted son</Name>}
         <Man t={t} id={t > wd(12, 'Company') - 0.1 ? 'guest_book' : 'guest_ask'} x={1010} y={1050} h={620} flip={t < wd(12, 'Company') - 0.1} mood={t > cnt ? 'sly' : 'calm'} lx={0.8} ly={0.3} seed={17} />
       </Place>
       <Sun t={t} x={200} y={-300} />
@@ -1250,9 +1323,9 @@ const S12: React.FC<T> = ({t}) => {
             y={0}
             s={0.86}
             marks={[
-              {lon: 74.0, lat: 17.7, name: 'Satara 1848', owned: own(sat), r: 44, lx: -175, ly: 14},
-              {lon: 78.6, lat: 25.4, name: 'Jhansi 1853', owned: own(jha), r: 44, lx: -150, ly: -40},
-              {lon: 79.1, lat: 21.1, name: 'Nagpur 1854', owned: own(nag), r: 44, lx: 190, ly: 14},
+              {lon: 74.0, lat: 17.7, name: 'Satara 1848', owned: own(sat), r: 44, lx: -215, ly: 14},
+              {lon: 78.6, lat: 25.4, name: 'Jhansi 1853', owned: own(jha), r: 44, lx: -215, ly: 14},
+              {lon: 79.1, lat: 21.1, name: 'Nagpur 1854', owned: own(nag), r: 44, lx: 215, ly: 14},
             ]}
           />
           {[
@@ -1262,7 +1335,7 @@ const S12: React.FC<T> = ({t}) => {
           ].map(([lon, lat, a], i) => {
             const [mx, my] = mapPt(lon, lat);
             return t > a + 0.3 ? (
-              <g key={i} transform={`translate(${mx * 0.86} ${my * 0.86}) scale(${popIn(t, a + 0.3) * 0.32})`}>
+              <g key={i} transform={`translate(${mx * 0.86} ${my * 0.86}) scale(${popIn(t, a + 0.3) * 0.5})`}>
                 <Flag t={t} x={0} y={0} kind="company" pole={150} seed={i} />
               </g>
             ) : null;
@@ -1323,9 +1396,9 @@ const S13: React.FC<T> = ({t}) => {
         the Great Rebellion
       </Name>
       {[
-        [sep, 'sepoys', 560],
-        [pea, 'peasants', 960],
-        [rul, 'rulers who lost thrones', 1400],
+        [sep, 'sepoys', 420],
+        [pea, 'peasants', 800],
+        [rul, 'rulers who lost thrones', 1360],
       ].map(([a, n, x], i) => (
         <Name key={i} t={t} a={a as number} b={rani} x={x as number} y={1000} s={42}>
           {n as string}
@@ -1385,7 +1458,7 @@ const S14: React.FC<T> = ({t}) => {
       <Place id="door" v={v} d={1}>
         <Soft x={960} y={680} r={300} o={0.3 + 0.5 * flood} />
         <Chalk x={CORNER[0]} y={CORNER[1] - 6} w={150} p={1} />
-        <Box x={CORNER[0]} y={CORNER[1]} s={44} />
+        <Box x={CORNER[0]} y={CORNER[1]} s={52} />
         {/* the crown's shadow across the doorway */}
         {shade > 0 && (
           <g opacity={0.24 * shade}>
@@ -1413,7 +1486,7 @@ const S14: React.FC<T> = ({t}) => {
       <Recap
         t={t}
         a={LE(14) + 1.4}
-        rows={['A trading company built forts to guard trade.', 'Plassey 1757, Buxar 1764: power by war and deals.', 'Diwani 1765: the right to collect land revenue.', 'Revenue paid an army that took more land.', 'Subsidiary alliance, lapse; Crown rule from 1858.']}
+        rows={['A trading company built forts to guard trade.', 'Plassey 1757, Buxar 1764: power by war and deals.', 'Diwani 1765: the right to collect land revenue.', 'Revenue paid an army that took more land.', 'Subsidiary alliance, lapse; then Crown rule, 1858.']}
       />
     </g>
   );
