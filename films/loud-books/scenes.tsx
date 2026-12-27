@@ -662,8 +662,15 @@ const S5: React.FC<T> = ({t}) => {
           </g>
         )}
         <ellipse cx={sing ? 800 : 780} cy={1012} rx={150} ry={18} fill="#2a0f04" opacity={0.3} />
-        {!sing ? (
+        {!sing && t < printers ? (
           <Kid t={t} id="anselmo_shock" x={780 + (t > no ? 0 : sn(t, 0.2) * 3)} y={1010} gh={620} mood={t > no + 0.6 ? 'happy2' : 'shock'} lx={-0.6} a={t > no + 0.6 ? sn(t, 1.4) * 2 : 0} />
+        ) : !sing ? (
+          <g>
+            <Kid t={t} id="anselmo_read" x={780} y={1010} gh={620} mood="happy2" lx={0.7} ly={0.3} a={sn(t, 1.1) * 2} />
+            <g transform={`translate(${at('anselmo_read', 780, 1010, 620, ...HOLD.readPalm)[0] + 10} ${at('anselmo_read', 780, 1010, 620, ...HOLD.readPalm)[1] - 52}) scale(${popIn(t, printers)})`}>
+              <Sheet x={0} y={0} w={84} pic={0} lines={3} a={-6} />
+            </g>
+          </g>
         ) : (
           <Kid t={t} id="anselmo_sing" x={800} y={1010 - Math.abs(sn(t, 0.58)) * 22} gh={620} mood="laugh" a={sn(t, 1.16) * 4} />
         )}
@@ -1591,7 +1598,7 @@ const S14: React.FC<T> = ({t}) => {
     AY = 1030,
     AH = 700,
     [lx, ly] = at('anselmo_quiet', AX, AY, AH, ...HOLD.quietLap);
-  const turn = pr(t, page - 0.1, page + 0.7, eio) + pr(t, LE(14) + 3, LE(14) + 3.8, eio);
+  const turn = pr(t, page - 0.1, page + 0.7, eio) + pr(t, LE(14) + 1.4, LE(14) + 2.1, eio);
   return (
     <g>
       <Paint />
@@ -1603,12 +1610,12 @@ const S14: React.FC<T> = ({t}) => {
         <Glow x={lx} y={ly - 40} r={180} c="#fff4c0" o={0.5 + 0.1 * sn(t, 2)} />
       </Inn>
       <Sunny id="s14b" x={0.1} />
-      <Pop t={t} a={page} b={LE(14) + 2} x={620} y={260} s={76} c={SAFF}>
+      <Pop t={t} a={page} b={LE(14) + 2.9} x={620} y={260} s={76} c={SAFF}>
         page three
       </Pop>
       <Recap
         t={t}
-        a={LE(14) + 2.2}
+        a={LE(14) + 3.0}
         rows={['Manuscripts were copied by hand and cost a lot.', 'The printing press made books cheap and many.', 'Hearing public and reading public mixed.', 'Cheap print spread new ideas: the Reformation.', 'The powerful feared print: banned-book lists.']}
       />
     </g>
