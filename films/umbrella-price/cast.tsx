@@ -829,8 +829,8 @@ export const Axes: React.FC<{b: GBox; p?: number; c?: string; qLabel?: string}> 
     </g>
   );
 /** a line of the graph that draws itself as p goes 0..1 */
-export const GLine: React.FC<{b: GBox; f: (q: number) => number; p: number; c: string; q0?: number; q1?: number; w?: number; glow?: number; label?: string; lq?: number}> = ({
-  b, f, p, c, q0 = 0.02, q1 = 0.98, w = 16, glow = 0, label, lq = 0.9,
+export const GLine: React.FC<{b: GBox; f: (q: number) => number; p: number; c: string; q0?: number; q1?: number; w?: number; glow?: number; label?: string; lq?: number; left?: boolean}> = ({
+  b, f, p, c, q0 = 0.02, q1 = 0.98, w = 16, glow = 0, label, lq = 0.9, left,
 }) => {
   if (p <= 0) return null;
   const pts: string[] = [];
@@ -849,7 +849,7 @@ export const GLine: React.FC<{b: GBox; f: (q: number) => number; p: number; c: s
       <polyline points={pts.join(' ')} stroke="#ffffff" strokeWidth={w + 10} />
       <polyline points={pts.join(' ')} stroke={c} strokeWidth={w} />
       {label && p > 0.95 && (
-        <text x={lx + 24} y={ly + 14} fontFamily={F} fontWeight={800} fontSize={46} fill={c} stroke="#fff" strokeWidth={10} paintOrder="stroke">
+        <text x={left ? lx - 30 : lx + 24} y={left ? ly - 26 : ly + 14} textAnchor={left ? 'end' : 'start'} fontFamily={F} fontWeight={800} fontSize={46} fill={c} stroke="#fff" strokeWidth={10} paintOrder="stroke">
           {label}
         </text>
       )}

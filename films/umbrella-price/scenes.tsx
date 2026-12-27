@@ -9,7 +9,7 @@ import {
 type T = {t: number};
 
 /** how wide a line of heavy capitals really is in the film's font */
-const textW = (str: string, s: number) => [...str].reduce((w, ch) => w + s * (ch === ' ' ? 0.3 : /[A-Z0-9₹?!]/.test(ch) ? 0.74 : ch === '·' || ch === ':' ? 0.34 : 0.6), 0);
+const textW = (str: string, s: number) => [...str].reduce((w, ch) => w + s * (ch === ' ' ? 0.3 : /[A-Z0-9₹?!]/.test(ch) ? 0.74 : ch === '·' || ch === ':' ? 0.34 : 0.64), 0);
 /** a pill of words; sized to its words, with room to breathe */
 const Tag: React.FC<{t: number; a: number; b?: number; x: number; y: number; c?: string; s?: number; fg?: string; children: string}> = ({t, a, b = 1e9, x, y, c = '#0d2c3a', s = 40, fg = '#fff', children}) => {
   if (t < a || t > b) return null;
@@ -446,8 +446,8 @@ const ShopDoor: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) =
   <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round">
     <rect x={-120} y={-470} width={240} height={470} rx={10} fill="url(#cedar)" stroke={INK} strokeWidth={8} />
     <rect x={-92} y={-440} width={184} height={250} rx={8} fill="url(#glassW)" stroke={INK} strokeWidth={5} />
-    <rect x={-150} y={-560} width={300} height={80} rx={14} fill={RUBY} stroke={INK} strokeWidth={6} />
-    <text x={0} y={-505} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={44} fill="#fff">
+    <rect x={-175} y={-560} width={350} height={80} rx={14} fill={RUBY} stroke={INK} strokeWidth={6} />
+    <text x={0} y={-506} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={42} fill="#fff">
       UMBRELLAS
     </text>
     <circle cx={70} cy={-160} r={10} fill="url(#brass)" stroke={INK} strokeWidth={3} />
@@ -594,7 +594,7 @@ const Flashback: React.FC<{t: number; a: number; b: number}> = ({t, a, b}) => {
             <Price t={t} price="300" sub="RAIN OR SHINE" subP={1} />
           </Board>
           <Who t={t} id="suri_sell" x={1380} y={1010} h={760} mood="sly" lx={-0.8} />
-          <Note x={mix(1080, 820, pay)} y={mix(640, 700, pay)} a={pay * 40} s={1.3} />
+          <Note x={mix(1150, 1040, pay)} y={mix(500, 610, pay)} a={pay * 40} s={1.3} />
         </g>
       </g>
       <circle r={300} fill="none" stroke={MARI} strokeWidth={10} />
@@ -809,7 +809,7 @@ const S6: React.FC<T> = ({t}) => {
           {[...Array(5)].map((_, i) => {
             const a = tour - 1.2 + i * 0.8,
               x = mix(2200, -300, pr(t, a, a + 5, lin));
-            return <Tourist key={i} t={t} x={x} y={950 - (i % 2) * 30} s={1.45} seed={140 + i * 2} go={1} corn={i % 2 === 0} shades={i !== 3} mood="happy" look={-1} />;
+            return <Tourist key={i} t={t} x={x} y={905 + (i % 2) * 15} s={1.2} seed={140 + i * 2} go={1} corn={i % 2 === 0} shades={i !== 3} mood="happy" look={-1} />;
           })}
           <Shade x={kx} y={1004} w={140} />
           <Who t={t} id="kabir_wise" x={kx} y={1000} h={740} mood={t > nobody ? 'worry' : 'happy'} lx={-0.7} />
@@ -1092,10 +1092,10 @@ const S9: React.FC<T> = ({t}) => {
           <rect x={-100} y={-60} width={2120} height={1200} fill="#c9d8ee" opacity={0.15} />
           <ShawlShop t={t} x={560} y={545} s={0.8} turn={turn} umb={pr(t, sell + 0.2, sell + 1.4, lin)} lit={turn} />
           {t > sell && <Sparks t={t} n={8} x={420} y={500} w={300} h={300} seed={5} r={18} />}
-          <Tourist t={t} x={1000} y={1020} s={1.3} seed={230} money={1} arm={0.8} mood="happy" look={-1} wet={0.5} />
+          <Tourist t={t} x={1000} y={1020} s={1.3} seed={230} money={1} arm={mix(0.2, 1, pr(t, wd(9, 'dear') - 0.2, wd(9, 'dear') + 0.3, back))} mood={t > wd(9, 'dear') ? 'happy' : 'calm'} look={-1} wet={0.5} />
         </Place>
         <Silver t={t} o={0.45} seed={14} />
-        <Gauge t={t} x={1790} y={150} p={0.85} />
+        <Gauge t={t} x={1790} y={150} p={kf(t, [[L(9), 0.2], [wd(9, 'dear') - 0.3, 0.2], [wd(9, 'dear') + 0.4, 0.85]])} />
         <Tag t={t} a={L(9)} b={shawl - 0.4} x={960} y={150} s={58} c={RUBY}>
           SELLERS
         </Tag>
@@ -1121,7 +1121,7 @@ const S9: React.FC<T> = ({t}) => {
       </g>
     );
   }
-  const v = fly(t, [[higher - 0.3, 900, 480, 1.4], [more + 0.6, 960, 500, 1.26], [LE(9) + 0.6, 960, 520, 1.2]]);
+  const v = fly(t, [[higher - 0.3, 860, 480, 1.4], [more + 0.6, 940, 500, 1.26], [LE(9) + 0.6, 960, 520, 1.2]]);
   const pS = pr(t, more - 0.4, more + 0.8, eio);
   return (
     <g>
@@ -1160,8 +1160,8 @@ const SkyGraph: React.FC<{t: number; axes: number; d: number; s: number; sh?: nu
           <GLine b={GB} f={(q) => dLine(q)} p={1} c="#7fa8d0" w={10} />
         </g>
       )}
-      <GLine b={GB} f={(q) => dLine(q, sh)} p={d} c={BLUE} label={d > 0.95 ? 'DEMAND' : undefined} lq={0.78 + sh * 0.2} />
-      <GLine b={GB} f={sLine} p={s} c="#f08a1c" label={s > 0.95 ? 'SUPPLY' : undefined} lq={0.86} />
+      <GLine b={GB} f={(q) => dLine(q, sh)} p={d} c={BLUE} label={d > 0.95 ? 'DEMAND' : undefined} lq={0.84 + sh * 0.1} />
+      <GLine b={GB} f={sLine} p={s} c="#f08a1c" label={s > 0.95 ? 'SUPPLY' : undefined} lq={0.78} />
       {glow > 0 && (
         <g>
           <Glow x={ex} y={ey} r={150} c="#ffe36a" o={glow} />
@@ -1470,15 +1470,15 @@ const S13: React.FC<T> = ({t}) => {
     );
   }
   if (t < shawl - 0.2) {
-    const v = fly(t, [[some - 0.2, 600, 680, 1.35], [shawl, 800, 640, 1.25]], 0.6);
+    const v = fly(t, [[some - 0.2, 700, 680, 1.35], [shawl, 790, 640, 1.25]], 0.6);
     return (
       <g>
         <Paint />
         <Place id="stand" v={v} d={1}>
           <rect x={-100} y={-60} width={2120} height={1200} fill="#c9d8ee" opacity={0.15} />
           <BusSign x={1700} y={720} s={0.5} />
-          <ShopDoor x={30} y={975} s={0.95} />
-          <ColQueue t={t} n={8} seed={60} x0={190} mood="happy" give={(i) => (i % 2 === 0 ? popIn(t, some + i * 0.12) : 0)} shrink={(i) => 1 - pr(t, some + 0.8 + i * 0.15, some + 1.3 + i * 0.15)} />
+          <ShopDoor x={200} y={975} s={0.95} />
+          <ColQueue t={t} n={8} seed={60} x0={360} mood="happy" give={(i) => (i % 2 === 0 ? popIn(t, some + i * 0.12) : 0)} shrink={(i) => 1 - pr(t, some + 0.8 + i * 0.15, some + 1.3 + i * 0.15)} />
           <Splashes t={t} y0={880} y1={1100} x0={600} x1={1920} o={0.7} />
         </Place>
         <Silver t={t} o={0.6} seed={20} />
@@ -1576,7 +1576,7 @@ const S14: React.FC<T> = ({t}) => {
       {t > who - 0.1 && t < looks && (
         <g transform={`translate(1180 ${210 + sn(t, 1.2) * 6}) scale(${popIn(t, who - 0.1)})`}>
           <path d="M-90 -60H90Q110 -60 110 -40V30Q110 50 90 50H20L-10 86L-4 50H-90Q-110 50 -110 30V-40Q-110 -60 -90 -60Z" fill="#fff" stroke={INK} strokeWidth={6} />
-          <text y={18} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={70} fill={RUBY}>
+          <text y={20} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={58} fill={RUBY}>
             WHO?
           </text>
         </g>
