@@ -1,5 +1,6 @@
 [
   {"on": "0:Tanvi's", "play": "tick", "gain": 0.25, "times": 8, "every": 0.5},
+  {"on": "0:body", "plus": 0.1, "play": "slurp", "with": [0.3], "gain": 0.2, "pan": 0.3},
   {"on": "0:seen", "play": "creak", "with": [0.5], "gain": 0.25, "pan": 0.3},
   {"on": "0:tiger", "plus": -0.05, "play": "crack", "gain": 0.6, "pan": 0.3},
   {"on": "0:tiger", "play": "whoosh", "with": [0.9, 300, 3000], "gain": 0.5, "pan": -0.2},

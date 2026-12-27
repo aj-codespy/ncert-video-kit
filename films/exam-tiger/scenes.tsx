@@ -111,6 +111,21 @@ const FlyPaper: React.FC<{t: number; a: number; x0: number; y0: number; vx: numb
   );
 };
 
+/** the tip of a tiger's tail, curling out from under a sheet of paper */
+const TailFlick: React.FC<{t: number; x: number; y: number; s: number}> = ({t, x, y, s}) => {
+  if (s <= 0) return null;
+  const w = sn(t, 0.7) * 26,
+    d = `M0 0C10 -50 ${-40 + w} -90 ${-10 + w} -140C${20 + w} -180 ${70 + w * 1.4} -170 ${60 + w * 1.5} -120`;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinecap="round" fill="none">
+      <path d={d} stroke={INK} strokeWidth={34} />
+      <path d={d} stroke="#f28a2e" strokeWidth={24} />
+      <path d={d} stroke="#2a1405" strokeWidth={24} strokeDasharray="10 26" strokeDashoffset={-14} strokeLinecap="butt" />
+      <path d={d} stroke="#ffc98a" strokeWidth={6} opacity=".5" transform="translate(-5 -2)" />
+    </g>
+  );
+};
+
 /* 0  Tanvi's body has just seen a tiger ... Her body does not care. */
 const S0: React.FC<T> = ({t}) => {
   const tg = wd(0, 'tiger'),
@@ -140,12 +155,15 @@ const S0: React.FC<T> = ({t}) => {
         <Paint />
         <Hall t={t} v={v} h={8} m={52 + pr(t, 0, cutB) * 6}>
           {fl > 0 && fl < 0.55 && <Tiger t={t} x={tx} y={ty} gh={gh * mix(0.35, 0.85, eo(fl))} pose="leap" lx={-0.8} a={mix(-18, 6, fl)} shadow={0} />}
-          <Seat t={t} pose={t < tg + 0.05 ? 'tanvi_write' : 'tanvi_panic'} sx={sx} fy={fy} gh={gh} mood={t < tg + 0.05 ? 'calm' : 'shock'} lx={t > tg ? -0.9 : 0.4} ly={t > tg ? -0.4 : 0.5} wob={t > tg - 0.7 ? 1 : 0} paper={rise <= 0} />
+          <Seat t={t} pose={t < tg + 0.05 ? 'tanvi_write' : 'tanvi_panic'} sx={sx} fy={fy} gh={gh} mood={t < tg + 0.05 ? (t > wd(0, 'seen') ? 'worry' : 'calm') : 'shock'} lx={t > tg ? -0.9 : t > wd(0, 'seen') ? 0.9 : 0.4} ly={t > tg ? -0.4 : 0.5} wob={t > tg - 0.7 ? 1 : 0} paper={rise <= 0} />
           {rise > 0 && (
             <g transform={`translate(${px} ${py}) scale(${rise} ${rise}) rotate(${rattle})`}>
               <Sheet x={0} y={-170} w={250} t={t} />
               <Glow x={0} y={-170} r={300} c="#fff3b0" o={1 - fl} />
             </g>
+          )}
+          {t < tg && t > wd(0, 'body') && (
+            <TailFlick t={t} x={px + 70} y={py - 4} s={popIn(t, wd(0, 'body'), 0.4) * (1 - pr(t, tg - 0.15, tg))} />
           )}
           {t < tg && t > tg - 0.7 && (
             <g transform={`translate(${px} ${py - 6}) rotate(${rattle * 2})`}>
@@ -333,7 +351,7 @@ const S1: React.FC<T> = ({t}) => {
       <Hall t={t} v={v}>
         <Tiger t={t} x={1560} y={1000} gh={760} lx={-0.7} ly={0.3} seed={0.6} />
         <Seat t={t} pose="tanvi_panic" sx={sx} fy={fy} gh={gh} mood="worry" lx={0.6} ly={-0.3} wob={1} />
-        <QMark t={t} x={sx + 10} y={260} s={popIn(t, going - 0.25, 0.4) * 1.3} />
+        <QMark t={t} x={sx + 210} y={330} s={popIn(t, going - 0.25, 0.4) * 1.2} />
       </Hall>
     </g>
   );
@@ -371,7 +389,7 @@ const S2: React.FC<T> = ({t}) => {
           <Sheet x={1330} y={560} w={430} a={4} t={t} scribble={sc} />
           <Pencil x={pt[0]} y={pt[1]} l={240} a={-55} />
           {t > me && (
-            <g transform={`translate(1450 360) scale(${popIn(t, me)}) rotate(-8)`}>
+            <g transform={`translate(1420 470) scale(${popIn(t, me) * 0.9}) rotate(-8)`}>
               <rect x={-150} y={-46} width={300} height={92} rx={16} fill="#fff" stroke="#d2382f" strokeWidth={8} />
               <text textAnchor="middle" y={22} fontFamily={fontFamily} fontWeight={800} fontSize={62} fill="#d2382f">
                 BROKEN?
@@ -666,11 +684,11 @@ const S4: React.FC<T> = ({t}) => {
         <path d="M-300 800Q600 780 900 820Q1100 780 1500 620Q1800 520 2300 500V700Q1700 720 1400 860Q1700 1000 2300 1040V1300H-300Z" fill="url(#pBlood)" stroke={INK} strokeWidth={8} />
         {[...Array(8)].map((_, i) => {
           const up = i % 2 === 0,
-            bx = 300 + i * 120 + ((t - cutC) * 90) % 120,
+            bx = 300 + i * 120 + (t - cutC) * 45,
             k = split,
             x = mix(bx, 1500 + i * 60, k),
             y = mix(900 + (i % 3) * 40, up ? 640 - i * 10 : 940 + i * 8, k);
-          return <Drop key={i} t={t} x={x} y={y + sn(t, 0.8, i * 0.2) * 10} r={60} seed={i} siren={siren} a={k * (up ? -18 : 10)} />;
+          return <Drop key={i} t={t} x={x} y={y - Math.abs(Math.sin(t * 6 + i * 0.8)) * 18 * (1 - k)} r={60} seed={i} siren={siren} a={k * (up ? -18 : 10) + Math.sin(t * 6 + i * 0.8) * 6 * (1 - k)} />;
         })}
         <RoadSign t={t} x={1440} y={700} s={0.8 * popIn(t, fight - 0.15)} text="FIGHT" c="#d2382f" />
         <RoadSign t={t} x={1700} y={1000} s={0.8 * popIn(t, flight - 0.15)} text="FLIGHT" c="#2f6fd6" />
@@ -773,8 +791,8 @@ const S5: React.FC<T> = ({t}) => {
   const X = 720,
     fy = 1800,
     gh = 1500,
-    [ax, ay] = at('tanvi_think', X, fy, gh, 160, 334),
-    [bx, by] = at('tanvi_think', X, fy, gh, 228, 350);
+    [ax, ay] = at('tanvi_think', X, fy, gh, 142, 356),
+    [bx, by] = at('tanvi_think', X, fy, gh, 127, 446);
   return (
     <g>
       <Paint />
@@ -786,12 +804,12 @@ const S5: React.FC<T> = ({t}) => {
         {[...Array(9)].map((_, i) => {
           const q = i / 8,
             a = popIn(t, tanvi + i * 0.08, 0.25);
-          const x = mix(ax, bx, q),
-            y = mix(ay, by, q) - 8;
-          return <path key={i} d={`M${x} ${y}l${3} ${-16 * a}`} stroke="#1d1820" strokeWidth={3} strokeLinecap="round" />;
+          const x = mix(ax, bx, q) - 3,
+            y = mix(ay, by, q);
+          return <path key={i} d={`M${x} ${y}l${-15 * a} ${-6 * a}`} stroke="#1d1820" strokeWidth={3.5} strokeLinecap="round" />;
         })}
         <g opacity={popIn(t, wd(5, 'achieve') - 0.2)}>
-          <Tape x={ax - 80} y={ay + 130} l={260} />
+          <Tape x={bx - 330} y={(ay + by) / 2} l={280} />
         </g>
       </Layer>
       <Pop t={t} a={wd(5, 'very') - 0.1} x={1450} y={300} s={100} c="#fffaf0" edge={NAVY}>
@@ -942,7 +960,7 @@ const S7: React.FC<T> = ({t}) => {
     d = deskOf(sx, fy, gh);
   /* A: low and close: she is not falling apart */
   if (t < cutB) {
-    const v = fly(t, [[L(7) - 0.4, 980, 760, 1.5], [sur, 960, 720, 1.42], [cutB, 940, 700, 1.38]]);
+    const v = fly(t, [[L(7) - 0.4, 980, 640, 1.42], [sur, 960, 620, 1.38], [cutB, 940, 610, 1.34]]);
     return (
       <g>
         <Paint />
@@ -984,7 +1002,7 @@ const S7: React.FC<T> = ({t}) => {
             const s = popIn(t, a - 0.15, 0.4) * (1 - pr(t, prep2 - 0.3, prep2 + 0.1, ei));
             return s <= 0 ? null : (
               <g key={i}>
-                <path d={`M${cx} ${cy - 60}L${x} ${y}`} stroke="#fff3b0" strokeWidth={8} strokeDasharray="6 16" strokeLinecap="round" opacity={s * 0.9} />
+                <path d={`M${mix(x, cx, 0.5)} ${mix(y, cy - 60, 0.5)}L${x} ${y}`} stroke="#fff3b0" strokeWidth={8} strokeDasharray="6 16" strokeLinecap="round" opacity={s * 0.9} />
                 <g transform={`translate(${x} ${y}) scale(${s})`}>
                   <Badge t={t} x={0} y={0} r={92} kind={k} />
                 </g>
@@ -1000,7 +1018,7 @@ const S7: React.FC<T> = ({t}) => {
       <Pop t={t} a={most} b={cutC} x={1380} y={150} s={84} c={GOLD} edge={NAVY}>
         most prepared
       </Pop>
-      <Pop t={t} a={wrong + 0.1} x={1320} y={130} s={76} c="#fffaf0" edge={CORAL}>
+      <Pop t={t} a={wrong + 0.1} x={560} y={140} s={76} c="#fffaf0" edge={CORAL}>
         wrong race
       </Pop>
     </g>
@@ -1160,10 +1178,10 @@ const S9: React.FC<T> = ({t}) => {
         <Hall t={t} v={v}>
           <Tiger t={t} x={1440} y={1010} gh={g} lx={-0.6} ly={0.3} seed={0.7} />
           <Seat t={t} pose="tanvi_panic" sx={620} fy={1040} gh={800} mood="worry" shut={t > calm - 0.2 ? 1 : 0} wob={1} />
-          <Bubble t={t} a={calm} b={calm2 - 0.1} x={430} y={290} s={56} tail={[100, 110]}>
+          <Bubble t={t} a={calm} b={calm2 - 0.1} x={960} y={330} s={56} tail={[-230, 100]}>
             calm down
           </Bubble>
-          <Bubble t={t} a={calm2} b={cutB} x={470} y={290} s={64} tail={[100, 110]}>
+          <Bubble t={t} a={calm2} b={cutB} x={990} y={320} s={64} tail={[-260, 110]}>
             CALM DOWN!
           </Bubble>
         </Hall>
@@ -1179,7 +1197,7 @@ const S9: React.FC<T> = ({t}) => {
         <Paint />
         <Hall t={t} v={v}>
           <Tiger t={t} x={1180} y={1000} gh={820} lx={-0.4} ly={0.7 * s} a={-8 * s + sn(t, 1.5) * 2 * s} seed={0.7} />
-          <SignStick t={t} x={760} y={mix(1300, 600, s)} s={1.1} text="SIT" a={-6} />
+          <SignStick t={t} x={640} y={mix(1300, 640, s)} s={1.1} text="SIT" a={-6} />
         </Hall>
       </g>
     );
@@ -1230,7 +1248,7 @@ const Board: React.FC<{t: number; x: number; y: number; bars: [number, number][]
           {crowd > 0 &&
             (i < 2 || k > 0.01) &&
             [-1, 0, 1].map((j) => (
-              <g key={j} transform={`translate(${cx + j * 40} ${200 - h - 50 - (j === 0 ? 20 : 0)}) scale(${crowd * 1.5})`} stroke={INK} strokeWidth={3}>
+              <g key={j} transform={`translate(${cx + j * 42} ${200 - h - 60 - (j === 0 ? 26 : 0) - Math.abs(sn(t, 0.9, i * 0.31 + j * 0.17)) * 10 * (h < 5 ? 1 : 0)}) scale(${crowd * 1.75})`} stroke={INK} strokeWidth={3}>
                 <rect x={-17} y={-22} width={34} height={44} rx={4} fill={i % 2 && told > 0.5 ? '#fff3c0' : '#eef1f5'} />
                 <circle cx={-6} cy={-4} r={2.6} fill={INK} stroke="none" />
                 <circle cx={6} cy={-4} r={2.6} fill={INK} stroke="none" />
@@ -1325,10 +1343,10 @@ const S10: React.FC<T> = ({t}) => {
           crowd={popIn(t, wd(10, 'students') - 0.1, 0.4)}
           told={pr(t, told, told + 0.3)}
           bars={[
-            [170, b1],
-            [280, b1],
-            [170, b2],
-            [280, b2],
+            [150, b1],
+            [240, b1],
+            [150, b2],
+            [240, b2],
           ]}
         />
         {stack > 0 &&
@@ -1337,7 +1355,7 @@ const S10: React.FC<T> = ({t}) => {
               <Sheet x={0} y={0} w={130} t={t} title="TEST" />
             </g>
           ))}
-        <Kid t={t} id="tanvi_think" x={260} y={1050} gh={700} mood={t > scored ? 'happy2' : 'calm'} lx={0.9} ly={-0.2} />
+        {t < cutC && <Kid t={t} id="tanvi_think" x={260} y={1050} gh={700} mood={t > scored ? 'happy2' : 'calm'} lx={0.9} ly={-0.2} />}
         <Calendar t={t} x={1700} y={830} s={0.8 * popIn(t, months - 0.2)} text={t > later ? 'MONTH 3' : 'MONTH 1'} flip={pr(t, months, later)} />
       </Layer>
       <Motes t={t} n={34} c="#ffe2a6" o={0.55} r={3.4} />
@@ -1528,8 +1546,9 @@ const S12: React.FC<T> = ({t}) => {
           <g transform="translate(960 560)" stroke={INK} strokeWidth={6} strokeLinejoin="round">
             <rect x={-560} y={-380} width={1120} height={760} rx={30} fill="#fffaf0" />
             <rect x={-560} y={-380} width={1120} height={120} rx={30} fill="#7c5cd6" />
-            <rect x={-560} y={-300} width={1120} height={40} fill="#7c5cd6" />
-            <text x={0} y={-296} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={64} fill="#fff" stroke="none">
+            <rect x={-560} y={-300} width={1120} height={40} fill="#7c5cd6" stroke="none" />
+            <path d="M-560 -260H560" />
+            <text x={0} y={-298} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={64} fill="#fff" stroke="none">
               4 WEEKS
             </text>
             {[...Array(rows * cols)].map((_, i) => {
@@ -1567,10 +1586,10 @@ const S12: React.FC<T> = ({t}) => {
           <polygon points={`250,690 420,690 ${560 + door * 200},1100 ${120 - door * 200},1100`} fill="#fff1c0" opacity={door * 0.5} />
         </g>
         <Heart t={t} x={333} y={520} r={44 * door} rate={1} mood="happy" />
-        <Kid t={t} id="tanvi_think" x={900} y={1050} gh={720} mood={t > tell ? 'happy2' : 'calm'} lx={-0.8} ly={0.1 * walk} />
+        <Kid t={t} id="tanvi_think" x={900 - walk * 70} y={1050} gh={720} mood={t > tell ? 'happy2' : 'calm'} lx={-0.8} ly={0.1 * walk} />
       </Place>
       <Motes t={t} n={30} c="#fff3c0" o={0.5} r={3.4} />
-      <Tag t={t} a={tell} x={1300} y={200} s={54} c={NAVY}>
+      <Tag t={t} a={tell} x={800} y={900} s={54} c={NAVY}>
         an adult you trust
       </Tag>
     </g>
