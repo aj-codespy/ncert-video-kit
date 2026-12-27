@@ -1,0 +1,55 @@
+{
+ "title": "How Do You Show a Storm to Someone with Closed Eyes?",
+ "chapter": "12-kham1-08",
+ "topic": "Sound effects and dialogue in radio drama",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.08,
+ "look": "bright",
+ "budget": 2,
+ "ending": 6.0,
+ "concepts": [
+  "Radio is an aural medium: no face, no costume, no set, so a radio play is not a film or a stage play without the picture",
+  "Sound effects build the place, but a sound alone is only a clue",
+  "Dialogue that carries the action: it gives names, place and movement without sounding like information",
+  "Silence: after a storm of sound, the quiet moment is the strongest one"
+ ],
+ "mustSay": [
+  "radio play",
+  "aural medium",
+  "sound effects",
+  "dialogue that carries the action",
+  "silence",
+  "listener"
+ ],
+ "pauses": {
+  "default": 0.4,
+  "0": 0.7,
+  "2": 0.8,
+  "3": 2.0,
+  "5": 1.8,
+  "7": 2.6,
+  "8": 0.6,
+  "9": 1.8,
+  "13": 1.3,
+  "16": 2.4,
+  "17": 0.7,
+  "18": 2.6,
+  "20": 0.9,
+  "21": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a dry, warm comedy in a radio studio, no vocals, 104 BPM, D major. Small and light, with plenty of air: pizzicato strings, clarinet, upright bass, soft marimba, brushes, a little santoor sparkle. No rain, no thunder, no sea and no sound effects of any kind: the film makes its own. 0-27s curious and elegant, an evening with a plan; 27-49s a pompous little film fanfare that runs out of confidence; 49-67s cheeky tiptoe, bass and clarinet; 67-95s wonder, slow and wide, marimba like water; 95-125s playful questions and answers, stopping short twice; 125-156s neat, clever, gaining speed; 156-179s a sea adventure for a tiny orchestra, rising steadily, never dark; 179-206s almost nothing, one long soft string note, then a single santoor note; 206-244s tender and amused, the first theme comes home, ending on one clean warm chord.",
+  "dips": [
+   {"from": "3:this", "to": "4:start", "level": 0},
+   {"from": "5:telephone", "to": "6:start", "level": 0.1},
+   {"from": "7:Close", "to": "8:start", "level": 0.06},
+   {"from": "9:But", "to": "10:start", "level": 0.06},
+   {"from": "13:Hold", "to": "14:start", "level": 0.15},
+   {"from": "16:closed", "to": "17:start", "level": 0.4},
+   {"from": "18:He", "to": "19:start", "level": 0},
+   {"from": "19:start", "to": "20:start", "level": 0.25},
+   {"from": "20:start", "to": "21:start", "level": 0.1}
+  ]
+ }
+}

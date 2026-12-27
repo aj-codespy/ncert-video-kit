@@ -1,0 +1,55 @@
+{
+ "palette": "clear turquoise as the hero colour, crisp white and warm cream, sunny yellow, sky blue, lilac, apricot, navy for small accents; no red anywhere",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "about": "Five people, always in the same clothes. ZOYA: an Indian film director of about thirty, slim and lively, glossy black hair in a short curly bob, white sunglasses pushed up on top of her head, a sunny-yellow linen jumpsuit with rolled-up sleeves and a white belt, white sneakers. MR PINTO: a calm, very neat Indian gentleman of about sixty, wavy silver hair, clean-shaven, a sky-blue knitted cardigan over a white shirt, light-grey trousers, tan suede shoes, white headphones resting round his neck. NANI: an elegant Indian grandmother of about seventy, silver hair in a low bun, a lilac silk saree with a thin silver border, a cream blouse, pearl earrings; in both of her pictures she sits in exactly the same wide, round, apricot-coloured velvet armchair with short wooden legs, seen from the front. DEV: a tall, handsome Indian ship's captain of about forty, short black beard, a navy double-breasted coat with plain gold buttons, a plain white captain's cap without any badge, white trousers, navy boots. TARA: a strong young Indian woman sailor of about twenty-five, one long black braid, an open apricot-orange raincoat over a white-and-navy striped top, white trousers, yellow rubber boots. Polished, good-looking, stylish; warm natural skin, big round head, neat hair. Each person is identical in face, size, hair, clothes and shoes in every drawing. All hands are empty unless described: no telephone, no tray, no rope, no microphone. Every pose is lively, like a key pose from an animated feature film. Leave clear gaps between arms and body.",
+   "items": [
+    {"name": "zoyashow", "draw": "ZOYA standing with feet apart, facing the viewer, both arms raised in front of her at shoulder height, thumbs and first fingers making a square frame in the air, chin up, very sure of herself"},
+    {"name": "zoyaphone", "draw": "ZOYA seen three-quarters facing right, leaning forward, one fist held close to her ear as if holding a telephone receiver, the other hand spread open in the air, waiting for an answer"},
+    {"name": "zoyalove", "draw": "ZOYA facing the viewer, up on her toes, head tilted to one side, both hands clasped together beside her cheek, enchanted"},
+    {"name": "zoyadroop", "draw": "ZOYA facing the viewer, shoulders dropped, both arms hanging, knees a little bent, head bent down, completely deflated"},
+    {"name": "zoyarun", "draw": "ZOYA running fast to the right, seen from the side, long stride, arms pumping, hair flying back"},
+    {"name": "dev", "draw": "DEV standing like a hero, seen three-quarters facing right, chest out, one hand flat above his eyes as if looking at a far horizon, the other fist on his hip"},
+    {"name": "pintotray", "draw": "MR PINTO standing, seen three-quarters facing left, both forearms stretched forward at the height of his belt, palms turned up and wide apart, as if carrying a large flat tray, looking down at it"},
+    {"name": "pintohush", "draw": "MR PINTO facing the viewer, very still, one first finger raised straight up beside his face, the other hand held out low, flat, palm down, asking for quiet"},
+    {"name": "devrope", "draw": "DEV seen from the side facing left, leaning far back with bent knees, both fists in front of his chest one behind the other as if pulling hard on a thick rope"},
+    {"name": "tara", "draw": "TARA seen three-quarters facing left, leaning forward into a strong wind, one open hand beside her mouth as if calling, the other arm stretched out for balance, braid and raincoat flying back"},
+    {"name": "naniear", "draw": "NANI sitting back comfortably in the apricot armchair, both feet in lilac slippers on the floor, one hand cupped close to her ear, the other resting on the arm of the chair, head tilted, listening"},
+    {"name": "nanifeet", "draw": "NANI in the same apricot armchair, both bare feet drawn up on the seat, knees together under her saree, holding her pair of lilac slippers safely in her lap with both hands, back straight, very dignified"}
+   ]
+  },
+  {
+   "name": "real",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "studio", "inset": 0.03, "blur": 9, "draw": "a beautiful, very bright modern radio studio seen straight on: walls of pale birch wood and cream sound-absorbing panels in soft wave shapes, a wide glass window to a bright control room in the middle of the far wall, round white lamps, a plain round white wall lamp that is switched off above the glass, two tall plants at the left and right edges, a wide EMPTY pale floor across the bottom quarter, no microphones, no windows to the outside"},
+    {"name": "workbench", "inset": 0.03, "draw": "a bright sound-effects workshop seen straight on: tall white shelves at the far left and far right full of tidy odd things such as coconut halves, old shoes, bells, kettles, hinges, small wooden doors and umbrellas, a wide EMPTY cream wall in the middle, one long, heavy, pale wooden table running across the whole picture in the bottom third, its top completely clear, big white lamps above it, no windows"},
+    {"name": "home", "inset": 0.03, "draw": "an elegant, luminous living room seen straight on in the evening with all the lamps on: cream walls, tall pale curtains drawn closed, a slim side table with nothing on it at the right, a big leafy indoor tree at the left, bookshelves with blank pastel books, a very large, thick, pale turquoise carpet covering the floor in the whole bottom third, a wide EMPTY space in the middle where a chair could stand, no chairs, no sofa"},
+    {"name": "city", "inset": 0.03, "draw": "a graceful city street seen straight on in the last light of the evening, with a very light lilac, peach and sky-blue sky: a long row of handsome cream and white apartment houses filling the picture, with nine very large, simple, softly glowing empty windows and balconies in three rows, flowering trees at the left and right, a wide clean pale pavement across the bottom fifth, no vehicles, no shops, no signs"}
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "mind", "inset": 0.03, "draw": "a dreamlike, completely white theatre seen straight on from the stalls: a very wide EMPTY white stage, tall white curtains drawn open at the left and the right, white scenery ropes and little white clouds hanging high above, soft daylight with pale lilac and peach shadows, everything the colour of clean paper, a smooth white stage floor across the bottom quarter"},
+    {"name": "deck", "inset": 0.03, "draw": "the wide wooden deck of an old sailing ship seen side-on in a bright, silvery daytime storm: smooth pale honey-coloured planks across the bottom quarter, a plain white railing, one thick pale mast at the far left with ropes and a furled cream sail, a tall white cabin wall with a round window at the far right, an EMPTY middle, behind it big turquoise and white waves and a luminous pearl-grey sky with bright gaps in the clouds; the outside of the ship is not visible, no flags"},
+    {"name": "peasea", "inset": 0.03, "draw": "a fantastic ocean made entirely of thousands of smooth round dried green peas, seen straight on and low: big rolling waves and curling breakers built of peas, everything lying inside a gigantic shallow round tray of pale wood whose smooth rim curves along the far horizon, a huge cream-and-sky-blue sky above, warm sunshine, a flat calm bay of peas across the bottom quarter"},
+    {"name": "under", "inset": 0.03, "draw": "a clear, calm, sunlit turquoise sea seen exactly half above and half below the water: the smooth waterline runs straight across the picture at one third from the top, above it a peaceful pale pearl sky, below it a wide EMPTY luminous turquoise space with long soft rays of light and a few tiny bubbles, pale sand far down across the bottom, no fish, no boats, no ruins"}
+   ]
+  }
+ ]
+}
