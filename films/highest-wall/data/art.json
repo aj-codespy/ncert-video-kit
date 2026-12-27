@@ -1,1 +1,177 @@
-{}
+{
+ "awake": [
+  467,
+  1323,
+  "webp"
+ ],
+ "awake_sh": [
+  467,
+  1323,
+  "webp"
+ ],
+ "command": [
+  847,
+  1323,
+  "webp"
+ ],
+ "command_sh": [
+  847,
+  1323,
+  "webp"
+ ],
+ "think": [
+  481,
+  1323,
+  "webp"
+ ],
+ "think_sh": [
+  481,
+  1323,
+  "webp"
+ ],
+ "call": [
+  684,
+  1258,
+  "webp"
+ ],
+ "call_sh": [
+  684,
+  1258,
+  "webp"
+ ],
+ "book": [
+  663,
+  1228,
+  "webp"
+ ],
+ "book_sh": [
+  663,
+  1228,
+  "webp"
+ ],
+ "point": [
+  591,
+  1218,
+  "webp"
+ ],
+ "point_sh": [
+  591,
+  1218,
+  "webp"
+ ],
+ "knock": [
+  636,
+  1236,
+  "webp"
+ ],
+ "knock_sh": [
+  636,
+  1236,
+  "webp"
+ ],
+ "folded": [
+  420,
+  1341,
+  "webp"
+ ],
+ "folded_sh": [
+  420,
+  1341,
+  "webp"
+ ],
+ "shout": [
+  603,
+  1262,
+  "webp"
+ ],
+ "shout_sh": [
+  603,
+  1262,
+  "webp"
+ ],
+ "trumpet": [
+  492,
+  1314,
+  "webp"
+ ],
+ "trumpet_sh": [
+  492,
+  1314,
+  "webp"
+ ],
+ "salute": [
+  524,
+  1276,
+  "webp"
+ ],
+ "salute_sh": [
+  524,
+  1276,
+  "webp"
+ ],
+ "doctor": [
+  541,
+  1273,
+  "webp"
+ ],
+ "doctor_sh": [
+  541,
+  1273,
+  "webp"
+ ],
+ "square": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "square_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bedroom": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bedroom_lit": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "walltop": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "gate": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "street": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "home": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "home_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "twin": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "pages": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
