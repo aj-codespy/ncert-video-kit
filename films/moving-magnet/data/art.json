@@ -1,1 +1,102 @@
-{}
+{
+ "boylounge": [
+  1035,
+  1146,
+  "webp"
+ ],
+ "boyreach": [
+  813,
+  1138,
+  "webp"
+ ],
+ "boypush": [
+  861,
+  1252,
+  "webp"
+ ],
+ "boytired": [
+  566,
+  1160,
+  "webp"
+ ],
+ "boyidea": [
+  732,
+  1322,
+  "webp"
+ ],
+ "boypedal": [
+  716,
+  574,
+  "webp"
+ ],
+ "boybow": [
+  832,
+  1265,
+  "webp"
+ ],
+ "auntstop": [
+  822,
+  1311,
+  "webp"
+ ],
+ "auntpull": [
+  890,
+  1251,
+  "webp"
+ ],
+ "grandma": [
+  897,
+  1314,
+  "webp"
+ ],
+ "party": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "party_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "hall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "den": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "den_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "gate": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "coilworld": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "ballroom": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "revolve": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "dam": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

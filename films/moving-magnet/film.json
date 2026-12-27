@@ -11,7 +11,7 @@
  "language": "en",
  "voice": "british-male",
  "speed": 1.05,
- "budget": 1.0,
+ "budget": 2,
  "ending": 7.5,
  "look": "bright",
  "mustSay": [
