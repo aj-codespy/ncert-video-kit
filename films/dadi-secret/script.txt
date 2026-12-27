@@ -4,10 +4,10 @@ No. To find out what went wrong, we have to follow one letter down the wire. And
 It has no place to put one. All it has is switches, off and on, zero and one. That is binary. So how do you keep an alphabet in a box of switches?
 You make a list, and give every character a number. Capital A is sixty-five. In binary, that is one, zero, zero, zero, zero, zero, one. Seven switches. Turning characters into numbers like this is called encoding.
 In the early days, different computers used different lists. So they could not talk to each other. In the nineteen sixties came one list to share: ASCII. Seven switches can be set in a hundred and twenty-eight ways. Enough for English.
-But Dadi writes in Hindi. She looks for the letter अ on the list. ASCII has a number for the semicolon. It has none for her. She says nothing. She remembers it.
+But Dadi writes in Hindi. She looks for the letter अ on the list. ASCII has a number for the semicolon. It has none for her. She says nothing, but she remembers it.
 So India made a longer list, called ISCII. It has one more switch, and that doubles the room: two hundred and fifty-six. The first half stays the same. The second half is for Indian scripts.
 It was a good idea. But everybody had it. The Greeks made a list, the Russians made a list, and they all used the same numbers again. Number two hundred was one letter in Athens, and quite another in Moscow.
-And there is our crime. Dadi's words left home as numbers. Every number arrived safely. But his old laptop looked them up in the wrong list. Right numbers, wrong book. Nonsense.
+And there is our crime. Dadi's words left home as numbers. Every number arrived safely. But his old laptop looked them up in the wrong list. Right numbers, wrong book, so: nonsense.
 The cure? One list for everybody. Unicode. The aim is that every character, in every written language, has a number of its own, the same on every machine. The number of अ belongs to अ. No other character may ever use it.
 Six o'clock. He finds a small menu called text encoding. He holds his breath, and picks Unicode. The feathers fall off. The letters join hands under one long line. And there is Dadi. "Beta, first, warm the ghee."
 And here is the beautiful part. Nothing in the message has changed. Not one zero. Not one one. He only changed the list he was reading with.
