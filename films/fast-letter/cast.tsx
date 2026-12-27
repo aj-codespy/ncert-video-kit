@@ -11,7 +11,7 @@ export const GOLDC = '#f3c13a';
 const skin = {skin: '#e7a36f', brow: '#22161a', lips: '#8a3a32'};
 const PEOPLE = {
   bolad_proud: {face: [457, 194, 23], ...skin, size: 0.85},
-  bolad_gallop: {face: [958, 184, 20], ...skin, size: 0.72},
+  bolad_gallop: {face: [942, 186, 18], ...skin, size: 0.72},
   bolad_reach: {face: [963, 178, 20], ...skin, size: 0.72},
   bolad_tired: {face: [750, 228, 29], ...skin, size: 0.95},
   bolad_home: {face: [452, 204, 33], ...skin, size: 1.05},
@@ -322,7 +322,7 @@ export const ParchMap: React.FC<{
       {[MP(72, 34.5), MP(69, 35.5), MP(82, 30), MP(88, 29), MP(94, 31), MP(50, 33), MP(53, 36.4), MP(100, 33), MP(36, 39)].map(([x, y], i) => (
         <Mountain key={'s' + i} x={x} y={y} s={1 + rnd(i * 9) * 0.5} />
       ))}
-      {[MP(83, 39), MP(87, 38.6), MP(79, 38.2), MP(59, 39), MP(55, 31), MP(62, 30), MP(40, 31)].map(([x, y], i) => (
+      {[MP(83, 39), MP(87, 38.6), MP(79, 38.2), MP(59, 39), MP(55, 31), MP(40, 31)].map(([x, y], i) => (
         <Dune key={'d' + i} x={x} y={y} s={1.3} />
       ))}
       {/* a compass rose */}
@@ -406,13 +406,13 @@ export const ParchMap: React.FC<{
       </g>
       {labels && (
         <g>
-          <Txt x={KARA[0]} y={KARA[1] + 74} s={60} c="#4a2410">
+          <Txt x={KARA[0] - 30} y={KARA[1] + 96} s={60} c="#4a2410">
             Karakorum
           </Txt>
           <Txt x={HUNG[0] + 40} y={HUNG[1] + 74} s={60} c="#4a2410">
             Hungary
           </Txt>
-          <Txt x={X1 - 60} y={Y1 - 56} s={36} c="#8a5a2a" anchor="end">
+          <Txt x={1090} y={Y1 - 42} s={46} c="#8a5a2a">
             not to scale
           </Txt>
         </g>
