@@ -173,9 +173,10 @@ export const Paint: React.FC = () => (
 
 /* ---------------- the gate ---------------- */
 /** Mrs Kapoor's gate. Its own coordinates: hinges at x 0 and x 880, ground at y 0. rust = brown all over, spot = the one orange spot */
-export const GW = 880;
-const topY = (x: number) => -700 - 110 * Math.sin((Math.PI * x) / GW);
-export const SPOT: P = [GW - 310, -430];
+export const GW = 1644;
+const H2 = GW / 2;
+const topY = (x: number) => -700 - 150 * Math.sin((Math.PI * x) / GW);
+export const SPOT: P = [GW - 646, -430];
 export const Gate: React.FC<{t: number; x: number; y: number; s?: number; rust?: number; spot?: number; shine?: number; open?: number; seed?: number}> = ({
   t, x, y, s = 1, rust = 0, spot = 0, shine = -1, open = 0,
 }) => {
@@ -183,7 +184,7 @@ export const Gate: React.FC<{t: number; x: number; y: number; s?: number; rust?:
     hi = mixc('#9aa6c4', '#e89a5a', rust),
     gold = mixc('#f2c14e', '#b0582a', rust),
     gold2 = mixc('#a8701a', '#6e2e12', rust),
-    bars = [...Array(9)].map((_, i) => 58 + i * 42);
+    bars = [...Array(18)].map((_, i) => 58 + i * 42);
   const leaf = (side: number) => (
     <g transform={side > 0 ? `translate(${GW} 0) scale(${-Math.cos(open * 1.2)} 1)` : `scale(${Math.cos(open * 1.2)} 1)`}>
       {/* the bars */}
@@ -199,15 +200,15 @@ export const Gate: React.FC<{t: number; x: number; y: number; s?: number; rust?:
       {/* rails */}
       {[-40, -300, -130].map((ry) => (
         <g key={ry}>
-          <rect x={20} y={ry - 10} width={420} height={20} fill={iron} stroke={INK} strokeWidth={4} />
-          <rect x={22} y={ry - 8} width={416} height={4} fill={hi} opacity={0.6} />
+          <rect x={20} y={ry - 10} width={H2 - 20} height={20} fill={iron} stroke={INK} strokeWidth={4} />
+          <rect x={22} y={ry - 8} width={H2 - 24} height={4} fill={hi} opacity={0.6} />
         </g>
       ))}
-      <path d={`M20 ${topY(20) + 24}${[...Array(14)].map((_, i) => `L${20 + i * 32} ${topY(20 + i * 32) + 24}`).join('')}`} stroke={INK} strokeWidth={24} fill="none" />
-      <path d={`M20 ${topY(20) + 24}${[...Array(14)].map((_, i) => `L${20 + i * 32} ${topY(20 + i * 32) + 24}`).join('')}`} stroke={iron} strokeWidth={17} fill="none" />
-      <path d={`M20 ${topY(20) + 70}${[...Array(14)].map((_, i) => `L${20 + i * 32} ${topY(20 + i * 32) + 70}`).join('')}`} stroke={gold} strokeWidth={7} fill="none" />
+      <path d={`M20 ${topY(20) + 24}${[...Array(26)].map((_, i) => `L${Math.min(H2, 20 + i * 32)} ${topY(Math.min(H2, 20 + i * 32)) + 24}`).join('')}`} stroke={INK} strokeWidth={24} fill="none" />
+      <path d={`M20 ${topY(20) + 24}${[...Array(26)].map((_, i) => `L${Math.min(H2, 20 + i * 32)} ${topY(Math.min(H2, 20 + i * 32)) + 24}`).join('')}`} stroke={iron} strokeWidth={17} fill="none" />
+      <path d={`M20 ${topY(20) + 70}${[...Array(26)].map((_, i) => `L${Math.min(H2, 20 + i * 32)} ${topY(Math.min(H2, 20 + i * 32)) + 70}`).join('')}`} stroke={gold} strokeWidth={7} fill="none" />
       {/* gold scrolls between the rails */}
-      {[105, 215, 325].map((cx) => (
+      {[105, 215, 325, 435, 545, 655].map((cx) => (
         <g key={cx} transform={`translate(${cx} -215)`} fill="none" strokeLinecap="round">
           {[-1, 1].map((d) => (
             <path key={d} d={`M0 ${-d * 66}C${d * 50} ${-d * 66} ${d * 52} ${-d * 6} ${d * 22} ${-d * 4}C${d * 4} ${-d * 2} ${d * 6} ${-d * 26} ${d * 22} ${-d * 24}`} stroke={INK} strokeWidth={13} />
@@ -219,18 +220,18 @@ export const Gate: React.FC<{t: number; x: number; y: number; s?: number; rust?:
         </g>
       ))}
       {/* the stiles: a wide one on the hinge, a slim one where the leaves meet */}
-      <rect x={-30} y={-730} width={60} height={732} fill={iron} stroke={INK} strokeWidth={5} />
-      <rect x={-22} y={-722} width={10} height={716} fill={hi} opacity={0.55} />
+      <rect x={-50} y={-730} width={100} height={732} fill={iron} stroke={INK} strokeWidth={5} />
+      <rect x={-40} y={-722} width={14} height={716} fill={hi} opacity={0.55} />
       {[-640, -120].map((hy) => (
-        <rect key={hy} x={-36} y={hy} width={72} height={34} rx={6} fill={gold} stroke={INK} strokeWidth={4} />
+        <rect key={hy} x={-58} y={hy} width={116} height={34} rx={6} fill={gold} stroke={INK} strokeWidth={4} />
       ))}
-      <circle cx={0} cy={-750} r={26} fill={gold} stroke={INK} strokeWidth={4} />
+      <circle cx={0} cy={-756} r={34} fill={gold} stroke={INK} strokeWidth={4} />
       <ellipse cx={-8} cy={-760} rx={9} ry={6} fill="#fff8d0" opacity={0.8 - rust * 0.6} />
-      <rect x={424} y={topY(440) + 20} width={16} height={-topY(440) - 20} fill={iron} stroke={INK} strokeWidth={4} />
+      <rect x={H2 - 16} y={topY(H2) + 20} width={16} height={-topY(H2) - 20} fill={iron} stroke={INK} strokeWidth={4} />
       {/* rust speckles: a calm, even skin, not flakes */}
       {rust > 0.02 &&
-        [...Array(70)].map((_, i) => {
-          const bx = bars[i % 9],
+        [...Array(140)].map((_, i) => {
+          const bx = bars[i % bars.length],
             by = -60 - rnd(i * 3.1) * 600;
           return <circle key={i} cx={bx + (rnd(i) - 0.5) * 5} cy={by} r={2 + rnd(i * 7) * 2.5} fill={i % 2 ? '#e08a48' : '#6e2c10'} opacity={rust * 0.8} />;
         })}
@@ -243,7 +244,7 @@ export const Gate: React.FC<{t: number; x: number; y: number; s?: number; rust?:
       {leaf(-1)}
       {leaf(1)}
       {/* the crest where the two leaves meet */}
-      <g transform={`translate(${GW / 2} -790) scale(${Math.cos(open * 1.2)} 1)`}>
+      <g transform={`translate(${GW / 2} -930) scale(${Math.cos(open * 1.2)} 1)`}>
         {[...Array(12)].map((_, i) => (
           <path key={i} d="M0 -64L9 -100L-9 -100Z" fill={gold} stroke={INK} strokeWidth={3} strokeLinejoin="round" transform={`rotate(${i * 30})`} />
         ))}
