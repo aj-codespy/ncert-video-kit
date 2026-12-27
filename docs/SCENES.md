@@ -34,6 +34,7 @@ export const SCENES: Scene[] = [{C: S0}, {C: S1, from: ['#ffd23a', 960, 600]}];
 | `Bg`, `Stars`, `Glow`, `Rays`, `Poof`, `Confetti`, `Streaks`, `Sparks` | Atmosphere |
 | `Face`, `Eye`, `Grin`, `Laugh`, `Worry`, `Gritted`, `sweat` | Faces for anything: a Sun, a drop, a nail |
 | `makePeople` | Turns the people sheet into actors with faces, shadows and exact hand positions |
+| `INDIA`, `LANKA`, `ASIA`, `RIVERS`, `mapXY`, `PIECES` | True map outlines on one grid; `mapXY(lon, lat)` finds any town. Never draw a country from memory |
 
 To place faces, run `grid`, open `heads.jpg` and read off `[x, y, gap]`: the point between the eyes, and half the distance between them. See `films/light-corner/cast.tsx`.
 
