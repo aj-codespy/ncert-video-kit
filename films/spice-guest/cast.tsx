@@ -316,14 +316,14 @@ export const Scroll: React.FC<{x: number; y: number; w?: number; open?: number; 
         </g>
       ))}
       {seal > 0 && open > 0.6 && (
-        <g transform={`translate(${w * 0.25} ${h * 0.22}) scale(${seal})`}>
+        <g transform={`translate(${w * 0.36} ${-h * 0.12}) scale(${seal * Math.min(1, w / 260)})`}>
           <path d="M-36 0Q-40 -30 -10 -38Q20 -44 34 -18Q46 10 20 32Q-8 44 -28 24Q-34 16 -36 0Z" fill="#c0262e" strokeWidth={4} />
           <circle r={22} fill="none" stroke="#7d1018" strokeWidth={3} />
           <path d="M-10 -6L0 -14L10 -6L6 8H-6Z" fill="#7d1018" stroke="none" />
         </g>
       )}
       {stamp && open > 0.6 && (
-        <text x={-w * 0.05} y={h * 0.32} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={w * 0.12} fill="#b8452e" stroke="none" transform={`rotate(-8 0 ${h * 0.3})`}>
+        <text x={-w * 0.04} y={h * 0.32} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={w * 0.125} fill="#b8452e" stroke="none" transform={`rotate(-8 0 ${h * 0.3})`}>
           {stamp}
         </text>
       )}
@@ -428,8 +428,12 @@ export const Bag: React.FC<{x: number; y: number; s?: number; a?: number; label?
     <path d="M-36 -98Q0 -84 36 -98" stroke="#a5452e" strokeWidth={8} fill="none" />
     <path d="M-50 -60Q-60 -30 -40 -12" stroke="#fff4d0" strokeWidth={6} fill="none" opacity={0.7} />
     {label && (
-      <text y={-34} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={34} fill="#7a3a10" stroke="none">
-        {label}
+      <text y={-50} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill="#7a3a10" stroke="none">
+        {label.split(' ').map((w, i) => (
+          <tspan key={i} x={0} dy={i ? 38 : 0}>
+            {w}
+          </tspan>
+        ))}
       </text>
     )}
   </g>
@@ -593,35 +597,68 @@ export const Flag: React.FC<{t: number; x: number; y: number; s?: number; kind?:
     </g>
   );
 };
-/** a small warehouse with a tiled roof */
+/** a small warehouse with a tiled roof, in the whitewash and terracotta of the painted fort */
 export const Shed: React.FC<{x: number; y: number; s?: number; sq?: number}> = ({x, y, s = 1, sq = 0}) => (
-  <g transform={`translate(${x} ${y}) scale(${s * (1 + sq * 0.3)} ${s * (1 - sq)})`} stroke={INK} strokeWidth={5} strokeLinejoin="round">
-    <ellipse cx={10} cy={4} rx={170} ry={16} fill="#3a1a08" opacity={0.22} stroke="none" />
-    <rect x={-140} y={-160} width={280} height={160} fill="url(#pWall)" />
-    <rect x={60} y={-160} width={80} height={160} fill="#c9bfae" opacity={0.45} stroke="none" />
-    <path d="M-170 -150L0 -250L170 -150Z" fill="url(#pRoof)" />
-    {[0, 1, 2, 3].map((i) => (
-      <path key={i} d={`M${-150 + i * 20} ${-162 - i * 22}H${150 - i * 20}`} stroke="#8a3020" strokeWidth={3} />
+  <g transform={`translate(${x} ${y}) scale(${s * (1 + sq * 0.3)} ${s * (1 - sq)})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
+    <ellipse cx={30} cy={6} rx={200} ry={18} fill="#7a5a30" opacity={0.25} stroke="none" />
+    {/* side wall in shade, front wall in sun */}
+    <path d="M110 -150L190 -190V-30L110 0Z" fill="#d9ccb6" />
+    <rect x={-130} y={-150} width={240} height={150} fill="url(#pWall)" />
+    <path d="M-130 -150H110V-128H-130Z" fill="#000" opacity={0.08} stroke="none" />
+    {[...Array(5)].map((_, i) => (
+      <path key={i} d={`M${-110 + i * 50} ${-40 - (i % 2) * 50}h22`} stroke="#d8ccb4" strokeWidth={3} />
     ))}
-    <rect x={-40} y={-100} width={80} height={100} fill="url(#pWoodD)" />
-    <path d="M0 -100V0" stroke={INK} strokeWidth={3} />
-    <rect x={-115} y={-120} width={44} height={40} fill="#5a7890" />
-    <rect x={71} y={-120} width={44} height={40} fill="#5a7890" />
+    {/* tiled roof with a ridge */}
+    <path d="M-150 -146L-40 -232H90L210 -186L118 -146Z" fill="url(#pRoof)" />
+    <path d="M90 -232L210 -186L196 -180L84 -224Z" fill="#8a3020" stroke="none" opacity={0.5} />
+    {[0, 1, 2, 3, 4, 5].map((i) => (
+      <path key={i} d={`M${-128 + i * 46} -150L${-24 + i * 22} -230`} stroke="#9a3a22" strokeWidth={3} />
+    ))}
+    <path d="M-150 -146H118" stroke="#f7a87a" strokeWidth={5} />
+    {/* arched doors and a window with green shutters */}
+    <path d="M-40 0V-80Q-40 -110 -10 -110Q20 -110 20 -80V0Z" fill="url(#pWoodD)" />
+    <path d="M-10 -110V0" stroke={INK} strokeWidth={3} />
+    <rect x={-112} y={-112} width={40} height={44} rx={4} fill="#3d5a6a" />
+    <rect x={-124} y={-112} width={12} height={44} fill="#5f9a6e" strokeWidth={3} />
+    <rect x={-72} y={-112} width={12} height={44} fill="#5f9a6e" strokeWidth={3} />
+    <rect x={52} y={-112} width={40} height={44} rx={4} fill="#3d5a6a" />
+    <rect x={40} y={-112} width={12} height={44} fill="#5f9a6e" strokeWidth={3} />
+    <rect x={92} y={-112} width={12} height={44} fill="#5f9a6e" strokeWidth={3} />
+    {/* bales at the door */}
+    <rect x={30} y={-34} width={46} height={34} rx={10} fill={ROSE} strokeWidth={3} />
+    <rect x={-92} y={-30} width={42} height={30} rx={10} fill="#4a5bd0" strokeWidth={3} />
   </g>
 );
-/** a white fort wall that rises from the ground: up 0..1, n merlons */
+/** a white fort wall that rises from the ground: up 0..1, merlons, a walkway and light from the left */
 export const Rampart: React.FC<{x: number; y: number; w: number; h?: number; up?: number; slits?: boolean}> = ({x, y, w, h = 200, up = 1, slits = true}) => {
   const H = h * up,
-    n = Math.max(2, Math.round(w / 70));
+    n = Math.max(2, Math.round(w / 70)),
+    D = 26; // how deep the top of the wall looks
   if (up <= 0) return null;
   return (
-    <g transform={`translate(${x} ${y})`} stroke={INK} strokeWidth={5} strokeLinejoin="round">
+    <g transform={`translate(${x} ${y})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
+      <ellipse cx={20} cy={6} rx={w * 0.55} ry={16} fill="#7a5a30" opacity={0.25} stroke="none" />
+      {/* the right end in shade */}
+      <path d={`M${w / 2} 0V${-H}L${w / 2 + 30} ${-H - D}V${-D}Z`} fill="#d6c8b0" />
+      <path d={`M${-w / 2} ${-H}L${-w / 2 + 30} ${-H - D}H${w / 2 + 30}L${w / 2} ${-H}Z`} fill="#efe6d4" />
       <rect x={-w / 2} y={-H} width={w} height={H} fill="url(#pWall)" />
-      {[...Array(Math.floor(H / 36))].map((_, i) => (
-        <path key={i} d={`M${-w / 2} ${-i * 36 - 36}H${w / 2}`} stroke="#cfc4ad" strokeWidth={2.5} />
+      {/* stone courses, staggered */}
+      {[...Array(Math.floor(H / 34))].map((_, i) => (
+        <g key={i}>
+          <path d={`M${-w / 2} ${-i * 34 - 34}H${w / 2}`} stroke="#d4c8b0" strokeWidth={2.5} />
+          {[...Array(Math.floor(w / 90))].map((__, j) => (
+            <path key={j} d={`M${-w / 2 + 45 + j * 90 + (i % 2) * 45} ${-i * 34}v-34`} stroke="#d4c8b0" strokeWidth={2.5} />
+          ))}
+        </g>
       ))}
+      {/* a soft shadow under the walkway, weathering at the foot */}
+      <rect x={-w / 2} y={-H} width={w} height={16} fill="#8a6a40" opacity={0.15} stroke="none" />
+      <rect x={-w / 2} y={-30} width={w} height={30} fill="#b89a6a" opacity={0.18} stroke="none" />
       {[...Array(n)].map((_, i) => (
-        <rect key={i} x={-w / 2 + (i * w) / n + 6} y={-H - 36} width={w / n - 22} height={38} fill="url(#pWall)" />
+        <g key={i}>
+          <path d={`M${-w / 2 + (i * w) / n + 6} ${-H}V${-H - 38}L${-w / 2 + (i * w) / n + 18} ${-H - 46}H${-w / 2 + ((i + 1) * w) / n - 4}V${-H - 8}`} fill="#d8ccb6" />
+          <rect x={-w / 2 + (i * w) / n + 6} y={-H - 38} width={w / n - 22} height={38} fill="url(#pWall)" />
+        </g>
       ))}
       {slits && up > 0.6 && [...Array(Math.floor(w / 160))].map((_, i) => <rect key={i} x={-w / 2 + 70 + i * 160} y={-H * 0.6} width={12} height={36} rx={6} fill="#4a3a30" strokeWidth={2} />)}
       <path d={`M${-w / 2 + 10} ${-H + 8}V-8`} stroke="#fff" strokeWidth={6} opacity={0.7} />
@@ -657,20 +694,25 @@ export const Globe: React.FC<{t: number; x: number; y: number; r?: number; lit?:
       </clipPath>
       <circle r={r} fill="url(#pSea)" />
       <g clipPath={`url(#${id})`} stroke="none">
-        {[0, 1, 2, 3, 4].map((i) => {
-          const X = ((((i * 0.4 + spin) % 2) + 2) % 2) * 2 * r - 1.6 * r;
+        {[0, 1, 2, 3, 4, 5].map((i) => {
+          const X = ((((i * 0.37 + spin) % 2) + 2) % 2) * 2 * r - 1.3 * r;
           return (
             <path
               key={i}
-              transform={`translate(${X} ${(rnd(i) - 0.5) * r * 0.9})`}
-              d={`M-40 -50Q10 -90 50 -50Q80 -10 40 30Q0 70 -20 40Q-60 0 -40 -50Z`}
+              transform={`translate(${X} ${(rnd(i) - 0.5) * r * 1.1}) scale(${(0.42 + rnd(i * 7) * 0.2) * r / 66})`}
+              d={i % 2 ? `M-40 -50Q10 -90 50 -50Q80 -10 40 30Q0 70 -20 40Q-60 0 -40 -50Z` : `M-30 -60Q20 -70 40 -30Q60 10 20 20Q10 60 -20 50Q-50 20 -50 -10Q-50 -40 -30 -60Z`}
               fill="#7cc46a"
               stroke={INK}
               strokeWidth={3}
             />
           );
         })}
-        {lit > 0 && <rect x={-r} y={-r} width={2 * r * lit} height={2 * r} fill="#ffd23a" opacity={0.45} style={{mixBlendMode: 'multiply'}} />}
+        {lit > 0 && (
+          <g>
+            <rect x={-r} y={-r} width={r * lit} height={2 * r} fill="#ffd23a" opacity={0.6} />
+            <path d={`M${-r + r * lit} ${-r}V${r}`} stroke="#fff6c0" strokeWidth={6} opacity={0.9} />
+          </g>
+        )}
         <ellipse cx={-r * 0.35} cy={-r * 0.4} rx={r * 0.3} ry={r * 0.18} fill="#fff" opacity={0.45} transform="rotate(-30)" />
       </g>
       <circle r={r} fill="none" />
@@ -698,14 +740,14 @@ export const IndiaMap: React.FC<{t: number; x: number; y: number; s?: number; ma
         <g key={i}>
           <circle cx={mx} cy={my} r={R} fill={m.owned > 0.5 ? '#d0262e' : '#f39c1f'} opacity={0.55} stroke={INK} strokeWidth={3} transform={`translate(${mx} ${my}) scale(${Math.abs(Math.cos(cl(m.owned) * Math.PI))} 1) translate(${-mx} ${-my})`} />
           <circle cx={mx} cy={my} r={9} fill={NAVY} />
-          <text x={mx + (m.lx || 0)} y={my + (m.ly ?? R + 44)} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={44} fill={NAVY}>
+          <text x={mx + (m.lx || 0)} y={my + (m.ly ?? R + 44)} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={44} fill={NAVY} stroke="#fff8e4" strokeWidth={9} paintOrder="stroke">
             {m.name}
           </text>
         </g>
       );
     })}
     {note && (
-      <text x={440} y={490} textAnchor="end" fontFamily={fontFamily} fontWeight={700} fontSize={32} fill="#8a6a4a">
+      <text x={440} y={-470} textAnchor="end" fontFamily={fontFamily} fontWeight={700} fontSize={36} fill="#8a6a4a">
         regions not to scale
       </text>
     )}
@@ -726,6 +768,16 @@ export const Cradle: React.FC<{t: number; x: number; y: number; s?: number; cros
       <path d="M-104 -150H104" stroke="url(#pGold)" strokeWidth={12} />
       <path d="M-100 -150Q-90 -220 0 -226Q60 -226 80 -190" fill="#ffd6e2" />
       <path d="M-96 -152Q-80 -205 0 -212" fill="none" stroke="#fff0f4" strokeWidth={4} />
+      {/* the baby, asleep, peeking out under the hood */}
+      <g transform="translate(-6 -184)">
+        <circle r={36} fill="#c98957" strokeWidth={4} />
+        <circle cx={-14} cy={10} r={7} fill="#e88a7a" opacity={0.5} stroke="none" />
+        <circle cx={18} cy={10} r={7} fill="#e88a7a" opacity={0.5} stroke="none" />
+        <path d="M-18 0q6 5 12 0M6 0q6 5 12 0" fill="none" strokeWidth={3.5} />
+        <path d="M-4 16q4 3 8 0" fill="none" strokeWidth={3} />
+        <path d="M-36 -6Q-34 -44 0 -44Q34 -44 36 -6Q18 -22 0 -20Q-18 -22 -36 -6Z" fill="#ffd23a" strokeWidth={3.5} />
+      </g>
+      <path d="M-104 -118Q0 -150 104 -118L104 -150H-104Z" fill="#ffd6e2" />
       <g transform="translate(0 -96)">
         <circle r={28} fill="#c0262e" strokeWidth={4} />
         <circle r={17} fill="none" stroke="#7d1018" strokeWidth={3} />

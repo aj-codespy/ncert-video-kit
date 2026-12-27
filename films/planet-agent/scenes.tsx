@@ -1,6 +1,6 @@
 // "Why Is Nobody Home on Venus?"  One scene per line of script.txt.
 import React from 'react';
-import {Glow, L, LE, Layer, Motes, Place, Point, Poof, Pop, Rays, Recap, Shimmer, Sparks, Txt, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
+import {held, Glow, L, LE, Layer, Motes, Place, Point, Poof, Pop, Rays, Recap, Shimmer, Sparks, Txt, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
 import {AirM, Agent, Big, Blanket, CO2, COBALT, CORAL, Dial, Door, Heat, House, INK, Ira, Keys, LEMON, Lead, MINT, NotToScale, Notebook, PEARL, PFace, Paint, PlaceCut, Planet, Space, Steam, TANGERINE, Thermo, Zip, handAt, pinXY, popIn, type PK} from './cast';
 
 type T = {t: number};
@@ -961,7 +961,7 @@ const S7: React.FC<T> = ({t}) => {
         {t > water && <Sparks t={t} n={10} x={300} y={500} w={1100} h={450} seed={4} r={14} c="#ffffff" />}
       </Place>
       <Motes t={t} n={20} c="#ffd8c0" o={0.45} r={3} vx={30} vy={-4} />
-      <Point t={t} a={dry} b={water - 0.6} x={proj(v, 450, 885)[0]} y={proj(v, 450, 885)[1]} dx={120} dy={-170} s={42}>
+      <Point t={t} a={dry} b={water - 0.6} x={proj(held(v), 450, 885)[0]} y={proj(held(v), 450, 885)[1]} dx={120} dy={-170} s={42}>
         dry river bed
       </Point>
       <Layer v={v}>

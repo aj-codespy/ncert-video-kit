@@ -33,12 +33,20 @@ const S0: React.FC<T> = ({t}) => {
     thirty = wd(0, 'thirty'),
     sc = wd(0, 'scissors'),
     sec = wd(0, 'second');
-  const v = fly(t, [[0, 960, 260, 1.5], [0.6, 960, 290, 1.48], [2.6, 960, 600, 1.08], [each - 0.2, 960, 610, 1.1], [each + 0.9, 960, 640, 1.55], [sc - 0.9, 960, 650, 1.55], [sc - 0.1, 990, 620, 1.22], [LE(0) + 0.6, 1000, 620, 1.25]]);
+  const v = fly(t, [[0, 960, 260, 1.5], [0.6, 960, 290, 1.48], [2.6, 960, 600, 1.08], [each - 0.2, 960, 610, 1.1], [each + 0.9, 960, 600, 1.4], [sc - 0.9, 960, 610, 1.42], [sc - 0.1, 990, 600, 1.22], [LE(0) + 0.6, 1000, 620, 1.25]]);
   const DX = 960,
     DY = 1050,
     GH = 780;
   const [hx, hy] = at('dadi_hold', DX, DY, GH, 230, 474);
   const lift = Math.sin(pr(t, gold - 0.1, gold + 0.6) * Math.PI) * 14;
+  // the gold card tumbles out of the first firework and lands on Dadi's palms
+  const fall = pr(t, 0.15, 2.5, eio),
+    cardX = mix(960, hx, fall) + Math.sin(fall * Math.PI) * 330,
+    cardY = mix(60, hy, fall) - lift,
+    cardS = mix(11, 5.6, fall),
+    cardYaw = 0.25 + (1 - fall) * 5.5,
+    cardP = mix(1.1, 0.32, fall),
+    land = t > 2.5 ? Math.sin(pr(t, 2.5, 2.9) * Math.PI) * 10 : 0;
   const second = kf(t, [[sec - 0.4, 900], [sec, 230], [sec + 0.35, 230], [sec + 0.75, 1200]], eio);
   const scis = pr(t, sc - 0.35, sc, ei);
   const clack = t > sc ? Math.abs(Math.sin((t - sc) * 9)) * cl(1 - (t - sc) * 1.2) : 0.6;
@@ -46,7 +54,7 @@ const S0: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="courtyard" v={v} d={1}>
-        <Firework t={t} a={0.7} x={640} y={150} r={170} c="#ffd85a" seed={1} />
+        <Firework t={t} a={0.05} x={960} y={90} r={260} c="#ffd85a" seed={1} />
         <Firework t={t} a={1.5} x={1320} y={110} r={200} c="#ff7ab0" seed={2} />
         <Firework t={t} a={2.3} x={980} y={200} r={150} c="#9fd2ff" seed={3} />
         <Firework t={t} a={fr} x={420} y={240} r={130} c="#ffb04a" seed={4} />
@@ -57,13 +65,19 @@ const S0: React.FC<T> = ({t}) => {
         <Kid t={t} id="vicky_proud" x={1380} y={1010 - (t > eng && t < eng + 0.6 ? Math.sin(pr(t, eng, eng + 0.6) * Math.PI) * 30 : 0)} gh={GH * 0.9} a={sn(t, 2.7, 0.4) * 1.5} mood={t > sc ? 'sly' : 'happy'} lx={-0.6} seed={0.7} />
         <Foot x={DX} y={DY - 4} w={130} />
         <Kid t={t} id="dadi_hold" x={DX} y={DY} gh={GH} mood={t > sec ? 'sly' : t > each ? 'happy' : 'calm'} lx={t > sec ? 0.7 : 0} ly={0.3} />
-        <Box x={hx} y={hy - lift} s={5.6} c={0} f={0} v={{yaw: 0.25, pitch: 0.32}} glow={0.4 + 0.6 * pr(t, gold - 0.2, gold + 0.4)} t={t} shadow={0} />
+        {fall < 1 && <Glow x={cardX} y={cardY} r={260 * (1 - fall) + 80} c="#ffe28a" o={0.7} />}
+        {fall < 1 &&
+          [...Array(9)].map((_, i) => {
+            const q = cl(fall - i * 0.035);
+            return <Spark key={i} x={mix(960, hx, q) + Math.sin(q * Math.PI) * 330} y={mix(60, hy, q)} r={14 - i} c="#fff3b0" o={0.8 * (1 - i / 9)} />;
+          })}
+        <Box x={cardX} y={cardY + land} s={cardS} c={0} f={0} v={{yaw: cardYaw, pitch: cardP}} glow={fall < 1 ? 1 : 0.4 + 0.6 * pr(t, gold - 0.2, gold + 0.4)} t={t} shadow={0} />
         <Box x={hx + second * 0.9} y={hy - 30} s={5.6} c={0} f={0} v={{yaw: 0.25, pitch: 0.32}} o={t > sec - 0.4 && t < sec + 0.75 ? 1 : 0} shadow={0} />
         {t > thirty - 0.1 && t < sc && <Ruler x={hx - 84} y={hy + 30} u={5.6} n={30} w={26} marks={[0, 30]} fs={22} o={pr(t, thirty - 0.1, thirty + 0.3) * (1 - pr(t, sc - 0.4, sc))} />}
         {t > thirty && t < sc && <Word t={t} a={thirty + 0.2} b={sc - 0.3} x={hx} y={hy + 120} s={44} c={MAG}>30 cm</Word>}
         {t > sc - 0.4 && <Scissors x={hx + 150} y={mix(hy - 520, hy - 70, scis) + sn(t, 2.2) * 4} L={130} a={-60 + 30 * scis} open={clack} />}
         {/* two friendships: a photo torn in half drifts past */}
-        {t > fr - 0.5 && t < fr + 2.4 && <Photo x={mix(400, 700, pr(t, fr - 0.5, fr + 2.4, lin))} y={mix(420, 760, pr(t, fr - 0.5, fr + 2.4, lin)) + sn(t, 0.9) * 20} s={0.9} p={pr(t, fr, fr + 0.4, eo)} a={sn(t, 1.4) * 14} />}
+        {t > fr - 0.5 && t < fr + 2.4 && <Photo x={mix(620, 760, pr(t, fr - 0.5, fr + 2.4, lin))} y={mix(500, 840, pr(t, fr - 0.5, fr + 2.4, lin)) + sn(t, 0.9) * 20} s={0.9} p={pr(t, fr, fr + 0.4, eo)} a={sn(t, 1.4) * 14} />}
         {/* one engagement: a ring box snaps shut */}
         {t > eng - 0.4 && t < eng + 1.8 && <RingBox x={1180} y={mix(560, 520, pr(t, eng - 0.4, eng))} s={0.9 * popIn(t, eng - 0.4) * (1 - pr(t, eng + 1.4, eng + 1.8))} shut={pr(t, eng + 0.15, eng + 0.35, back)} />}
         <Poof t={t} a={sec + 0.7} x={1140} y={hy - 30} r={90} c="#fff1c0" />
@@ -128,22 +142,25 @@ const S1: React.FC<T> = ({t}) => {
             return <Laddoo key={i} x={BX - 90 + rnd(i * 3) * 180} y={mix(BY - 520, BY - 40, q * q)} r={16} a={q * 200} o={Math.sin(q * Math.PI)} />;
           })}
         {/* the prospectus slides off the table */}
-        <g transform={`translate(${520 + bookX} ${905 + bookF * 260}) rotate(${-8 + bookF * 70})`}>
-          <Book x={0} y={0} s={1.1} />
+        <g transform={`translate(${720 + bookX} ${925 + bookF * 260}) rotate(${-6 + bookF * 70})`}>
+          <Book x={0} y={0} s={1.7} />
         </g>
       </Place>
       <Motes t={t} n={26} c="#ffe2a0" o={0.5} r={3.4} />
       <Sun o={0.3} x={1300} y={60} />
-      <Word t={t} a={wd(1, 'seventeen')} b={wd(1, 'laddoos', 2)} x={330} y={300} s={96} c={SAFF} r={-6}>17</Word>
+      <Word t={t} a={wd(1, 'seventeen')} b={wd(1, 'laddoos', 2)} x={330} y={250} s={150} c={SAFF} r={-8}>17</Word>
     </g>
   );
 };
 
 /* ========== 2  So how big should the corners be? ... every laddoo rolls off. ========== */
 const TBX = 960,
-  TBY = 668,
-  TS = 15,
+  LEDGE = 650,
+  TS = 18,
   TV = {yaw: -0.08, pitch: 0.32};
+/** where the middle of the floor sits so that the front edge of the box rests on the ledge */
+const ty = (c: number, f = 1) => LEDGE - ((30 - 2 * c) / 2 + c * (1 - f)) * TS * Math.sin(TV.pitch);
+const TBY = ty(1);
 const S2: React.FC<T> = ({t}) => {
   const tiny = wd(2, 'tiny'),
     give = wd(2, 'give'),
@@ -151,7 +168,7 @@ const S2: React.FC<T> = ({t}) => {
     tray = wd(2, 'tray'),
     sev = wd(2, 'seven'),
     roll = wd(2, 'rolls') - 0.7;
-  const v = fly(t, [[L(2) - 0.4, 960, 560, 1.1], [tiny, 960, 600, 1.3], [give, 960, 620, 1.25], [walls, 1120, 640, 1.55], [tray, 1000, 600, 1.3], [roll - 0.3, 1040, 640, 1.3], [LE(2) + 0.6, 1180, 740, 1.35]]);
+  const v = fly(t, [[L(2) - 0.4, 820, 600, 1.12], [tiny, 900, 590, 1.25], [give, 920, 590, 1.22], [walls, 1140, 630, 1.55], [tray, 900, 590, 1.2], [roll - 0.3, 980, 640, 1.2], [LE(2) + 0.6, 1080, 700, 1.28]]);
   const c = t < tiny ? 7.5 + 5.5 * Math.sin((t - L(2)) * 3) : 1;
   const f = pr(t, give + 0.4, walls, back);
   const snip = snip4(t, [give - 0.2, give - 0.05, give + 0.1, give + 0.25], 0.4);
@@ -165,7 +182,7 @@ const S2: React.FC<T> = ({t}) => {
       a = roll + (5 - i) * 0.1,
       q = Math.max(0, t - a),
       x = sx + q * 560,
-      edge = TBX + 230,
+      edge = TBX + 252,
       over = Math.max(0, x - edge),
       fl = 1000 - sy,
       tf = over / 560,
@@ -180,26 +197,28 @@ const S2: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="terrace" v={v} d={1}>
         <Glow x={1240} y={240} r={300} c="#ffd48a" o={0.45} />
-        <Box x={TBX} y={TBY} s={TS} c={c} f={f} v={TV} snip={t < tiny ? undefined : snip} t={t} shadow={0.3} glow={t < tiny ? 0.3 : 0} lr={1.5} />
+        <Foot x={330} y={1072} w={130} />
+        <Kid t={t} id="zoya_think" x={330} y={1075} gh={800} a={sn(t, 3.1) * 1.4} mood={t > roll + 0.3 ? 'shock' : t > tray ? 'sly' : t > tiny ? 'happy' : 'calm'} lx={0.8} ly={0.3} seed={0.5} />
+        <Box x={TBX} y={ty(c, f)} s={TS} c={c} f={f} v={TV} snip={t < tiny ? undefined : snip} t={t} shadow={0.3} glow={t < tiny ? 0.3 : 0} lr={1.5} />
         {t < give && t > tiny - 0.2 && (
           <g>
             {[0, 1, 2, 3].map((i) => (
-              <circle key={i} cx={TBX + (i % 2 ? 1 : -1) * 222} cy={TBY + (i < 2 ? -1 : 1) * 68} r={26 + 6 * sn(t, 0.5)} fill="none" stroke={MAG} strokeWidth={6} />
+              <circle key={i} cx={TBX + (i % 2 ? 1 : -1) * 252} cy={ty(1, 0) + (i < 2 ? -1 : 1) * 76} r={26 + 6 * sn(t, 0.5)} fill="none" stroke={MAG} strokeWidth={6} />
             ))}
           </g>
         )}
         {t > walls - 0.2 && t < tray + 0.5 && (
           <g opacity={pr(t, walls - 0.2, walls + 0.2) * (1 - pr(t, tray + 0.1, tray + 0.5))}>
-            <path d={`M${TBX + 250} ${TBY + 60}h26M${TBX + 250} ${TBY + 45}h26M${TBX + 263} ${TBY + 60}V${TBY + 45}`} stroke={MAG} strokeWidth={5} strokeLinecap="round" />
-            <path d={`M${TBX + 285} ${TBY + 52}L${TBX + 330} ${TBY + 10}`} stroke={MAG} strokeWidth={5} strokeLinecap="round" />
-            <Word t={t} a={wd(2, 'centimetre', 2)} b={tray + 0.5} x={TBX + 400} y={TBY - 10} s={54} c={MAG}>1 cm</Word>
+            <path d={`M${TBX + 268} ${LEDGE}h26M${TBX + 268} ${LEDGE - 18}h26M${TBX + 281} ${LEDGE}V${LEDGE - 18}`} stroke={MAG} strokeWidth={5} strokeLinecap="round" />
+            <path d={`M${TBX + 300} ${LEDGE - 12}L${TBX + 340} ${LEDGE - 50}`} stroke={MAG} strokeWidth={5} strokeLinecap="round" />
+            <Word t={t} a={wd(2, 'centimetre', 2)} b={tray + 0.5} x={TBX + 410} y={LEDGE - 80} s={60} c={MAG}>1 cm</Word>
           </g>
         )}
         {t < tiny + 0.1 && <Word t={t} a={wd(2, 'corners')} b={tiny} x={TBX} y={TBY - 200} s={130} c={MAG}>?</Word>}
         <Word t={t} a={tray} b={roll + 0.4} x={TBX - 40} y={TBY - 170} s={110} c={SAFF} r={-4}>TRAY</Word>
-        <Count t={t} a={sev} x={TBX + 20} y={TBY - 330} n={784} p={pr(t, sev, sev + 0.7, lin)} s={70} />
+        <Count t={t} a={sev} b={roll + 0.7} x={TBX + 20} y={TBY - 300} n={784} p={pr(t, sev, sev + 0.7, lin)} s={70} />
         {lads.map((l, i) =>
-          l.o ? <Laddoo key={i} x={l.x} y={l.y} r={23} a={l.a} face={i === 0 ? (t > roll + 0.3 ? 'shock' : 'happy') : 'none'} t={t} lx={1} /> : null,
+          l.o ? <Laddoo key={i} x={l.x} y={l.y} r={24} a={l.a} face={i === 0 ? (t > roll + 0.3 ? 'shock' : 'happy') : 'none'} t={t} lx={1} /> : null,
         )}
       </Place>
       <Motes t={t} n={30} c="#ffe8b0" o={0.6} r={3.4} />
@@ -218,22 +237,24 @@ const S3: React.FC<T> = ({t}) => {
     cash = wd(3, 'cashews');
   const c = kf(t, [[huge - 0.1, 1], [wd(3, 'centimetres') + 0.2, 14]], back);
   const H = 14 * TS * Math.cos(TV.pitch);
-  const v = fly(t, [[L(3) - 0.4, 1180, 740, 1.35], [huge + 0.3, 980, 560, 1.2], [tall, 960, 480, 1.5], [floor - 0.2, 960, 560, 1.55], [chim - 0.3, 960, 640, 1.6], [chim + 0.4, 990, 540, 1.3], [cash, 1060, 560, 1.45], [LE(3) + 0.6, 1080, 580, 1.5]]);
+  const v = fly(t, [[L(3) - 0.4, 1080, 700, 1.28], [huge + 0.3, 900, 560, 1.15], [tall, 960, 470, 1.5], [floor - 0.2, 960, 560, 1.55], [chim - 0.3, 960, 600, 1.6], [chim + 0.4, 860, 560, 1.18], [cash, 1040, 560, 1.45], [LE(3) + 0.6, 1060, 570, 1.5]]);
   const ghost = 1 - 0.7 * pr(t, floor - 0.2, floor + 0.3);
-  const topY = TBY - H - 8;
+  const topY = LEDGE - H - 8;
   const nIn = Math.floor(Math.max(0, t - cash + 0.15) / 0.3);
   return (
     <g>
       <Paint />
       <Place id="terrace" v={v} d={1}>
         <Glow x={1240} y={240} r={300} c="#ffd48a" o={0.45} />
-        <Box x={TBX} y={TBY} s={TS} c={c} f={1} v={TV} t={t} shadow={0.3} ghost={ghost} cash={Math.min(nIn, 7)} />
+        <Foot x={330} y={1072} w={130} />
+        <Kid t={t} id="zoya_think" x={330} y={1075} gh={800} a={sn(t, 3.1) * 1.4} mood={t > cash + 0.6 ? 'laugh' : t > chim ? 'worry' : 'calm'} lx={0.8} ly={t > tall && t < chim ? -0.4 : 0.3} seed={0.5} />
+        <Box x={TBX} y={ty(c)} s={TS} c={c} f={1} v={TV} t={t} shadow={0.3} ghost={ghost} cash={Math.min(nIn, 7)} />
         {t > floor - 0.2 && t < chim + 0.3 && (
           <g opacity={pr(t, floor - 0.2, floor + 0.2) * (1 - pr(t, chim - 0.1, chim + 0.3))}>
-            <path d={`M${TBX - 16} ${TBY + 26}v12H${TBX + 16}v-12`} stroke={MAG} strokeWidth={4} fill="none" strokeLinejoin="round" />
-            <Word t={t} a={wd(3, 'two')} b={chim + 0.3} x={TBX + 110} y={TBY + 40} s={44} c={MAG}>2 cm</Word>
-            <path d={`M${TBX + 40} ${TBY + 2}v${-H + 10}`} stroke={MAG} strokeWidth={4} strokeDasharray="8 8" />
-            <Word t={t} a={wd(3, 'walls')} b={chim + 0.3} x={TBX + 120} y={TBY - H / 2} s={44} c={MAG}>14 cm</Word>
+            <path d={`M${TBX - 18} ${LEDGE + 8}v12H${TBX + 18}v-12`} stroke={MAG} strokeWidth={4} fill="none" strokeLinejoin="round" />
+            <Word t={t} a={wd(3, 'two')} b={chim + 0.3} x={TBX - 110} y={LEDGE + 30} s={44} c={MAG}>2 cm</Word>
+            <path d={`M${TBX + 44} ${LEDGE - 4}v${-H + 10}`} stroke={MAG} strokeWidth={4} strokeDasharray="8 8" />
+            <Word t={t} a={wd(3, 'walls')} b={chim + 0.3} x={TBX + 140} y={LEDGE - H / 2} s={44} c={MAG}>14 cm</Word>
           </g>
         )}
         {/* smoke from the top: it really is a chimney */}
@@ -242,18 +263,18 @@ const S3: React.FC<T> = ({t}) => {
             const q = ((t - chim) * 0.55 + i * 0.2) % 1;
             return <circle key={i} cx={TBX + sn(t, 2, i * 0.3) * 12 + q * 80} cy={topY - q * 240} r={10 + q * 40} fill="#fff5e6" opacity={0.6 * Math.sin(q * Math.PI) * pr(t, chim, chim + 0.5)} />;
           })}
-        <Word t={t} a={chim} b={cash - 0.2} x={TBX + 300} y={TBY - 330} s={84} c={SAFF} r={4}>CHIMNEY</Word>
-        <Count t={t} a={fifty} x={TBX - 300} y={TBY - 330} n={56} p={pr(t, fifty, fifty + 0.6, lin)} s={60} />
+        <Word t={t} a={chim} b={cash - 0.2} x={TBX + 330} y={LEDGE - 300} s={84} c={SAFF} r={4}>CHIMNEY</Word>
+        <Count t={t} a={fifty} x={TBX + 330} y={LEDGE - 170} n={56} p={pr(t, fifty, fifty + 0.6, lin)} s={60} />
         {/* the cashews queue along the parapet and hop in one by one */}
         {t > cash - 0.8 &&
           [...Array(7)].map((_, i) => {
             const go = cash - 0.15 + i * 0.3,
               q = pr(t, go, go + 0.4, lin),
               slot = i - Math.min(i, nIn),
-              qx = TBX + 70 + slot * 46 + (1 - pr(t, cash - 0.8, cash - 0.2, eo)) * 500,
-              x = q > 0 ? mix(TBX + 70, TBX, q) : qx,
-              y = q > 0 ? mix(TBY - 12, topY - 10, q) - Math.sin(q * Math.PI) * 60 : TBY - 12 - Math.abs(sn(t, 0.5, i * 0.25)) * 6;
-            return q >= 1 ? null : <Cashew key={i} x={x} y={y} s={26} a={q * 300 - 20} />;
+              qx = TBX + 80 + slot * 54 + (1 - pr(t, cash - 0.8, cash - 0.2, eo)) * 500,
+              x = q > 0 ? mix(TBX + 80, TBX, q) : qx,
+              y = q > 0 ? mix(LEDGE - 14, topY - 10, q) - Math.sin(q * Math.PI) * 60 : LEDGE - 14 - Math.abs(sn(t, 0.5, i * 0.25)) * 6;
+            return q >= 1 ? null : <Cashew key={i} x={x} y={y} s={34} a={q * 300 - 20} />;
           })}
       </Place>
       <Motes t={t} n={30} c="#ffe8b0" o={0.6} r={3.4} />
@@ -270,7 +291,7 @@ const S4: React.FC<T> = ({t}) => {
     sev = wd(4, 'seven'),
     eco = wd(4, 'simple'),
     cut = wd(4, 'cuts');
-  const v = fly(t, [[L(4) - 0.4, 700, 760, 1.35], [wd(4, 'best'), 1180, 760, 1.3], [exp, 960, 700, 1.1], [unc, 980, 640, 1.06], [half, 960, 700, 1.04], [sev, 960, 690, 1.12], [cut - 0.7, 1100, 600, 1.3], [LE(4) + 0.6, 1150, 560, 1.4]]);
+  const v = fly(t, [[L(4) - 0.4, 960, 800, 1.1], [wd(4, 'best'), 850, 830, 1.25], [exp, 960, 760, 1.25], [unc, 980, 640, 1.06], [half, 960, 700, 1.04], [sev, 960, 690, 1.12], [cut - 0.7, 1100, 600, 1.3], [LE(4) + 0.6, 1150, 560, 1.4]]);
   const gone = pr(t, wd(4, 'sheet') - 0.1, wd(4, 'sheet') + 0.3);
   const walk = pr(t, unc - 0.3, wd(4, 'solved'), eio);
   const VX = mix(2150, 1300, walk),
@@ -303,8 +324,8 @@ const S4: React.FC<T> = ({t}) => {
           <Poof key={i} t={t} a={wd(4, 'sheet') - 0.1 + i * 0.02} x={150 + i * 125} y={930} r={80} n={8} c="#fff3d0" seed={i} />
         ))}
         {/* one sheet only */}
-        {gone > 0 && t < half - 0.2 && <Box x={960} y={980} s={9 * popIn(t, wd(4, 'sheet'))} c={0} f={0} v={{yaw: 0.2, pitch: 0.5}} glow={0.5} t={t} />}
-        <Cross t={t} a={exp} b={unc} x={1150} y={760} s={60} />
+        {gone > 0 && t < half - 0.2 && <Box x={960} y={930} s={14 * popIn(t, wd(4, 'sheet'))} c={0} f={0} v={{yaw: 0.2 + 0.15 * sn(t, 4), pitch: 0.5}} glow={0.7} t={t} />}
+        <Cross t={t} a={exp} b={unc} x={1220} y={760} s={70} />
         {/* the ruler from nothing to everything */}
         {t > half - 0.3 && !cutting && (
           <g opacity={pr(t, half - 0.3, half + 0.2)}>
@@ -422,7 +443,7 @@ const S5: React.FC<T> = ({t}) => {
               return <rect key={i} x={x} y={y} width={cut} height={cut} fill="#fffaf0" stroke={MAG} strokeWidth={5} strokeDasharray="16 10" opacity={pr(t, call - 0.1, call + 0.3)} />;
             })}
             {t > xx - 0.2 && (
-              <g fontFamily={fontFamily} fontWeight={800} fontSize={64} fill={MAG} fontStyle="italic" textAnchor="middle" opacity={pr(t, xx - 0.2, xx + 0.2)}>
+              <g fontFamily={fontFamily} fontWeight={800} fontSize={64} fill={MAG} fontStyle="italic" textAnchor="middle" opacity={pr(t, xx - 0.2, xx + 0.2) * cl(1 - pr(t, each - 0.4, each) + pr(t, volu - 0.4, volu))}>
                 <text x={X0 + cut / 2} y={Y0 - 22}>x</text>
                 <text x={X0 - 40} y={Y0 + cut / 2 + 22}>x</text>
               </g>
@@ -434,7 +455,7 @@ const S5: React.FC<T> = ({t}) => {
                 [X0 + cut / 2, CY + 22],
                 [X0 + 27.5 * U, CY + 22],
               ].map(([x, y], i) => (
-                <text key={i} x={x} y={y} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontStyle="italic" fontSize={56} fill="#7a3a06" opacity={pr(t, wall + i * 0.12, wall + 0.3 + i * 0.12)}>
+                <text key={i} x={x} y={y} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontStyle="italic" fontSize={56} fill="#7a3a06" opacity={pr(t, wall + i * 0.12, wall + 0.3 + i * 0.12) * (i === 0 ? cl(1 - pr(t, each - 0.4, each) + pr(t, volu - 0.4, volu)) : 1)}>
                   x
                 </text>
               ))}
@@ -465,7 +486,7 @@ const S5: React.FC<T> = ({t}) => {
             )}
             {t > volu - 0.1 && <Formula x={CX} y={190} s={84} p={fp} />}
             <g transform={`translate(${pt[0]} ${pt[1]})`}>
-              <Pencil x={0} y={0} L={300} a={-42} />
+              <Pencil x={0} y={0} L={300} a={kf(t, [[each - 0.3, -42], [each, 40], [thirty - 0.2, 40], [thirty + 0.15, -42]], eio)} />
             </g>
           </Layer>
         </g>
@@ -488,7 +509,7 @@ const S6: React.FC<T> = ({t}) => {
     btw = wd(6, 'between'),
     hill = wd(6, 'hill'),
     best = wd(6, 'best');
-  const v = fly(t, [[L(6) - 0.4, 960, 540, 1.04], [fn, 960, 560, 1.0], [nothing, 600, 760, 1.6], [fif - 0.2, 600, 760, 1.6], [fif + 0.5, 1340, 760, 1.6], [btw - 0.2, 1200, 680, 1.3], [btw + 0.5, 960, 560, 1.0], [hill, 900, 520, 1.04], [best, 760, 420, 1.35], [LE(6) + 0.6, 760, 400, 1.4]]);
+  const v = fly(t, [[L(6) - 0.4, 960, 540, 1.04], [fn, 960, 560, 1.0], [nothing, 640, 700, 1.4], [fif - 0.3, 660, 700, 1.4], [fif + 0.4, 1240, 700, 1.38], [again + 0.2, 1000, 640, 1.15], [btw + 0.5, 960, 560, 1.0], [hill, 900, 520, 1.04], [best, 760, 420, 1.35], [LE(6) + 0.6, 760, 400, 1.4]]);
   const run = pr(t, btw + 0.2, wd(6, 'falls') + 0.3, (q) => q);
   const dx = t < fif ? 0 : t < btw + 0.2 ? 15 : 15 * run;
   const [dX, dY] = gp(G6, dx);
@@ -508,7 +529,30 @@ const S6: React.FC<T> = ({t}) => {
             <stop offset="1" stopColor="#e8902a" stopOpacity=".55" />
           </linearGradient>
         </defs>
-        <Formula x={560} y={140} s={64} />
+        <g opacity={1 - pr(t, best - 0.6, best - 0.1)}>
+          <Formula x={1380} y={150} s={64} />
+        </g>
+        {/* a function: put a cut in, a volume comes out */}
+        {t > fn && t < nothing - 0.3 &&
+          [1, 5, 14].map((c, i) => {
+            const a = fn + 0.25 + i * 0.35,
+              x = 760 + i * 290,
+              o = 1 - pr(t, nothing - 0.9, nothing - 0.3);
+            return (
+              <g key={c} opacity={o}>
+                <Box x={x} y={560} s={6.5 * popIn(t, a)} c={c} f={1} v={{yaw: -0.45 + 0.08 * sn(t, 3, i * 0.3), pitch: 0.45}} t={t} />
+                <Word t={t} a={a} x={x} y={380} s={52} c={MAG} italic>{'x = ' + c}</Word>
+                <Count t={t} a={a + 0.3} x={x} y={700} n={V(c)} p={pr(t, a + 0.3, a + 0.9, lin)} s={46} />
+              </g>
+            );
+          })}
+        {/* both zeros pinned: something must happen in between */}
+        {t > again && t < btw + 0.6 && (
+          <g opacity={0.5 * pr(t, again, again + 0.4) * (1 - pr(t, btw + 0.1, btw + 0.6))}>
+            <path d={curve(G6, 0, 15)} stroke={MAG} strokeWidth={7} fill="none" strokeDasharray="4 22" strokeLinecap="round" />
+          </g>
+        )}
+        <Word t={t} a={again + 0.3} b={btw + 0.3} x={gp(G6, 6)[0]} y={gp(G6, 6)[1] + 120} s={150} c={MAG}>?</Word>
         <Axes g={G6} xmax={16.6} ymax={2350} p={pr(t, L(6) + 0.3, fn + 0.8, eo)} ticks={t > fif ? [0, 5, 10, 15] : [0]} />
         {grass > 0 && (
           <g opacity={grass}>
@@ -526,13 +570,18 @@ const S6: React.FC<T> = ({t}) => {
         {t > nothing - 0.2 && (
           <g>
             <circle cx={dX} cy={tracing ? dY : G6.oy} r={18 * popIn(t, nothing - 0.2)} fill={MAG} stroke="#fff" strokeWidth={6} />
-            {t < fif - 0.05 && <Box x={dX + 10} y={G6.oy - 150} s={7.5} c={0} f={0} v={{yaw: -0.3, pitch: 0.55}} t={t} o={popIn(t, nothing - 0.2)} />}
-            {t > fif - 0.05 && t < btw + 0.2 && <Box x={dX - 40} y={G6.oy - 150} s={7.5} c={15} f={0} shadow={0} snip={[0, 1, 2, 3].map((i) => pr(t, left + i * 0.08, left + 0.6 + i * 0.08, eo)) as Corners} v={{yaw: -0.3, pitch: 0.55}} t={t} />}
+            {t < fif - 0.05 && <Box x={dX + 230} y={G6.oy - 280} s={10} c={0} f={0} v={{yaw: -0.3 + 0.1 * sn(t, 3), pitch: 0.55}} t={t} glow={0.4} o={popIn(t, nothing - 0.2)} />}
+            {t > fif - 0.05 && t < btw + 0.2 && <Box x={dX - 150} y={G6.oy - 200} s={10} c={15} f={0} shadow={0} snip={[0, 1, 2, 3].map((i) => pr(t, left + i * 0.08, left + 0.6 + i * 0.08, eo)) as Corners} v={{yaw: -0.3, pitch: 0.55}} t={t} />}
+            {/* what is left after cutting fifteen from every corner: nothing */}
+            <Poof t={t} a={left + 0.5} x={dX - 150} y={G6.oy - 200} r={140} c="#fff1c0" />
             {tracing && hx > 0.2 && hx < 14.9 && <Box x={dX} y={dY - 60 - hx * 4} s={4.6} c={hx} f={1} v={{yaw: -0.45, pitch: 0.45}} t={t} />}
           </g>
         )}
-        <Word t={t} a={zero} b={fif - 0.1} x={G6.ox + 190} y={G6.oy - 170} s={90 * (1 + bump(zero))} c={MAG}>0</Word>
-        <Word t={t} a={again} b={btw} x={gp(G6, 15, 0)[0] - 40} y={G6.oy - 170} s={90 * (1 + bump(again))} c={MAG}>0</Word>
+        {/* both ends stay pinned at zero until the curve joins them */}
+        {t > fif && t < btw + 0.6 && <circle cx={G6.ox} cy={G6.oy} r={18} fill={MAG} stroke="#fff" strokeWidth={6} />}
+        {t > again && t < btw + 0.6 && !tracing && <circle cx={gp(G6, 15, 0)[0]} cy={G6.oy} r={18} fill={MAG} stroke="#fff" strokeWidth={6} />}
+        <Word t={t} a={zero} b={btw + 0.6} x={G6.ox + 70} y={G6.oy - 90} s={100 * (1 + bump(zero))} c={MAG}>0</Word>
+        <Word t={t} a={again} b={btw + 0.6} x={gp(G6, 15, 0)[0] - 60} y={G6.oy - 90} s={100 * (1 + bump(again))} c={MAG}>0</Word>
         {t > best - 0.3 && (
           <g>
             <Box x={gp(G6, 5)[0]} y={gp(G6, 5)[1] - 40} s={5.4 * popIn(t, best - 0.3)} c={5} f={1} v={{yaw: -0.45, pitch: 0.45}} t={t} glow={0.8} n={30} lr={1.5} />
@@ -611,11 +660,12 @@ const S7: React.FC<T> = ({t}) => {
         <g>
           <Word t={t} a={inc} b={down - 0.2} x={1300} y={200} s={84} c="#2c4fb8" r={-6}>increasing</Word>
           <Word t={t} a={inc + 0.3} b={down - 0.2} x={1300} y={300} s={60} c="#2c4fb8" italic>{"V′ > 0"}</Word>
-          <Word t={t} a={dec} b={very - 0.3} x={560} y={200} s={84} c={MAG} r={6}>decreasing</Word>
-          <Word t={t} a={dec + 0.3} b={very - 0.3} x={560} y={300} s={60} c={MAG} italic>{"V′ < 0"}</Word>
+
           <Word t={t} a={L(7) + 0.3} b={up - 0.2} x={1200} y={300} s={120} c={MAG}>?</Word>
         </g>
       )}
+      <Word t={t} a={dec} b={very + 0.1} x={1440} y={200} s={84} c={MAG} r={6}>decreasing</Word>
+      <Word t={t} a={dec + 0.3} b={very + 0.1} x={1440} y={300} s={60} c={MAG} italic>{"V′ < 0"}</Word>
       {close && (
         <g>
           <Word t={t} a={flat} b={slope - 0.1} x={960} y={190} s={96} c={MAG}>flat</Word>
@@ -640,10 +690,10 @@ const S8: React.FC<T> = ({t}) => {
   const v = fly(t, [[L(8) - 0.4, 1050, 760, 1.28], [zero, 1120, 740, 1.22], [fall, 1180, 640, 1.1], [crit, 1200, 620, 1.08], [unc, 1240, 600, 1.12], [LE(8) + 0.6, 1260, 600, 1.15]]);
   const wp = pr(t, L(8), zero + 0.2, lin);
   const ZX = 470 + 140 * wp,
-    ZY = 1720,
+    ZY = 1760,
     ZG = 1700;
   const [px, py] = at('zoya_write', ZX, ZY, ZG, 528, 590);
-  const EX = 1240,
+  const EX = 1330,
     EY = 900;
   const pop = (a: number, x0: number, x1: number, y1: number) => {
     const q = pr(t, a - 0.1, a + 0.55, lin);
@@ -727,15 +777,14 @@ const S9: React.FC<T> = ({t}) => {
     split = wd(9, 'flat', 2) - 0.25,
     top = wd(9, 'top'),
     bot = wd(9, 'bottom', 2);
-  const v = fly(t, [[L(9) - 0.4, 960, 480, 1.25], [left, 960, 470, 1.28], [box + 0.3, 960, 520, 1.15], [ground - 0.3, 760, 680, 1.2], [flat, 900, 760, 1.35], [split, 960, 760, 1.3]]);
+  const v = fly(t, [[L(9) - 0.4, 960, 480, 1.25], [left, 960, 470, 1.28], [box + 0.3, 960, 520, 1.15], [ground - 0.3, 760, 680, 1.2], [flat, 900, 760, 1.35], [split - 0.1, 780, 730, 1.3], [split + 0.5, 649, 700, 1.3]]);
   const tau = Math.max(0, t - (ground - 0.6));
   const lx = 960 + (360 - 960) * Math.exp(-0.95 * tau) * Math.cos(3.1 * tau),
     ly = valY(lx) - 44;
   const m = -0.0018 * (lx - 960);
   const g = Math.atan(m);
   const sp = pr(t, split, split + 0.5, eio);
-  const vh: View = {cx: 837, cy: 520, z: 1.3},
-    vv: View = {cx: 649, cy: 700, z: 1.3};
+  const vh: View = {cx: 837, cy: 520, z: 1.3};
   return (
     <g>
       <Paint />
@@ -743,6 +792,9 @@ const S9: React.FC<T> = ({t}) => {
         {/* the sheet cut by fifteen: the four corners are the whole sheet */}
         {t < left + 0.95 && <Box x={960} y={430} s={12} c={15} f={0} snip={[0, 1, 2, 3].map((i) => pr(t, left - 0.3 + i * 0.1, left + 0.5 + i * 0.1, eo)) as Corners} v={{yaw: 0.2, pitch: 1.2}} t={t} shadow={0} o={popIn(t, L(9) - 0.2)} />}
         <Poof t={t} a={left + 0.3} x={960} y={430} r={180} c="#fff3d0" />
+        {/* fifteen off both ends of a thirty side leaves nothing */}
+        <Word t={t} a={fif} b={box + 0.2} x={960} y={690} s={84} c={MAG}>15 + 15 = 30</Word>
+        <Word t={t} a={left} b={box + 0.2} x={960} y={800} s={60} c={NAVY}>no card left</Word>
         {t > box - 0.3 && t < ground && (
           <g opacity={pr(t, box - 0.3, box + 0.1) * (1 - pr(t, ground - 0.4, ground))}>
             <g opacity={0.35 + 0.1 * sn(t, 0.8)}>
@@ -766,22 +818,13 @@ const S9: React.FC<T> = ({t}) => {
           </clipPath>
           <g clipPath="url(#sp9a)">
             <Place id="hill" v={vh} d={1}>
-              <Laddoo x={TOP} y={hillY(TOP) - 26} r={44} face="happy" t={t} />
-              <Tangent x={TOP} y={hillY(TOP) - 116} m={0} l={200} c={MAG} />
+              <Laddoo x={TOP} y={hillY(TOP) + 14} r={44} face="happy" t={t} />
+              <Tangent x={TOP} y={hillY(TOP) - 76} m={0} l={200} c={MAG} />
             </Place>
           </g>
-          <clipPath id="sp9b">
-            <rect x={1920 - 960 * sp} y={0} width={970} height={1080} />
-          </clipPath>
-          <g clipPath="url(#sp9b)">
-            <Place id="valley" v={vv} d={1}>
-              <Laddoo x={960} y={valY(960) - 44} r={44} face="happy" t={t} />
-              <Tangent x={960} y={valY(960) - 134} m={0} l={200} c={MAG} />
-            </Place>
-          </g>
-          <rect x={954} y={0} width={12} height={1080} fill="url(#pGoldBar)" opacity={sp} />
+          <rect x={970 * sp - 8} y={0} width={12} height={1080} fill="url(#pGoldBar)" />
           <Word t={t} a={top} x={480} y={200} s={110} c={NAVY}>top</Word>
-          <Word t={t} a={bot} x={1440} y={200} s={110} c={NAVY}>bottom</Word>
+          <Word t={t} a={bot} x={1380} y={200} s={110} c={NAVY}>bottom</Word>
         </g>
       )}
       <Motes t={t} n={30} c="#fff0c8" o={0.5} r={3.4} />
@@ -834,7 +877,7 @@ const S10: React.FC<T> = ({t}) => {
         {t > five - 0.2 && <circle cx={X5} cy={Y5} r={16} fill={MAG} stroke="#fff" strokeWidth={5} />}
         {t > fif - 0.2 && <circle cx={X15} cy={Y15} r={16} fill={MAG} stroke="#fff" strokeWidth={5} />}
         <Stamp t={t} a={neg} b={max} x={X5 + 280} y={Y5 + 60} c={NAVY} sign="−" />
-        <Stamp t={t} a={pos} x={X15 + 250} y={Y15 - 300} c="#2c4fb8" sign="+" />
+        <Stamp t={t} a={pos} x={X15 + 340} y={Y15 - 70} c="#2c4fb8" sign="+" />
       </Layer>
       <Word t={t} a={sec} b={five + 0.3} x={960} y={150} s={84} c={NAVY} italic>{"V′′"}</Word>
       <Word t={t} a={neg} b={fif} x={960} y={110} s={64} c={NAVY} italic>{"V′′ < 0"}</Word>
@@ -890,7 +933,11 @@ const S11: React.FC<T> = ({t}) => {
           <path d={ISLAND} />
         </clipPath>
         <g clipPath="url(#is11)">
-          <Kid t={t} id="zoya_think" x={430} y={1460} gh={1000} mood={t > half ? 'happy' : 'happy2'} lx={0.5} ly={0.8} seed={0.4} />
+          {t < two ? (
+            <Kid t={t} id="zoya_think" x={430} y={1460} gh={1000} mood="happy2" lx={0.5} ly={0.8} seed={0.4} />
+          ) : (
+            <Kid t={t} id="zoya_cheer" x={400} y={1460 - Math.abs(Math.sin((t - two) * 5)) * 30 * cl(1.6 - (t - two) * 0.5)} gh={1000} mood={t > half ? 'laugh' : 'happy'} lx={0.5} ly={0.6} seed={0.4} />
+          )}
           <Kid t={t} id="vicky_proud" x={1560} y={1470} gh={1000} mood={t > half ? 'worry' : t > unc ? 'happy' : 'calm'} lx={-0.5} ly={0.8} seed={0.8} />
         </g>
         <Box x={ZB.x} y={ZB.y} s={KS} c={5} f={pr(t, five - 0.3, five + 0.4, back)} v={KV} t={t} glow={t > two ? 0.5 : 0} />
@@ -899,7 +946,7 @@ const S11: React.FC<T> = ({t}) => {
         <Word t={t} a={tw} x={a1x - 70} y={a1y + 10} s={52} c={NAVY}>20</Word>
         <Word t={t} a={tw2} x={a2x + 40} y={a2y + 40} s={52} c={NAVY}>20</Word>
         <Word t={t} a={hi - 0.4} x={a3x + 50} y={a3y - 70} s={52} c={MAG}>5</Word>
-        <Count t={t} a={two} x={ZB.x} y={ZB.y - 230} n={2000} p={pr(t, two, two + 0.6, lin)} s={66} />
+        <Count t={t} a={two} x={ZB.x + 120} y={ZB.y - 250} n={2000} p={pr(t, two, two + 0.6, lin)} s={66} />
         <Count t={t} a={wd(11, 'holds') - 0.1} x={VB.x} y={VB.y - 230} n={1690} p={pr(t, wd(11, 'holds'), six + 0.3, lin)} s={66} />
         <Word t={t} a={wd(11, 'about')} b={half} x={VB.x} y={VB.y - 330} s={46} c={NAVY}>about</Word>
       </Place>
@@ -930,7 +977,7 @@ const S12: React.FC<T> = ({t}) => {
     any = wd(12, 'any'),
     sixth = wd(12, 'sixth');
   const [X5, Y5] = gp(G10, 5);
-  const v = fly(t, [[L(12) - 0.4, X5, Y5 + 200, 1.6], [flat, X5, Y5 + 20, 3.2], [four, X5, Y5 + 40, 3.6], [sev - 1.0, X5, Y5 + 40, 3.4], [sev + 0.15, X5 + 160, Y5 + 260, 1.55], [any - 0.3, X5 + 200, Y5 + 260, 1.5], [any + 0.6, 1420, 560, 1.05], [LE(12) + 0.6, 1420, 560, 1.1]], 0.5);
+  const v = fly(t, [[L(12) - 0.4, X5, Y5 + 200, 1.6], [flat, X5, Y5 + 20, 3.2], [four, X5, Y5 + 40, 3.6], [sev - 1.0, X5, Y5 + 40, 3.4], [sev + 0.15, 860, 540, 1.3], [any - 0.3, 870, 550, 1.3], [any + 0.6, 1420, 560, 1.05], [LE(12) + 0.6, 1420, 560, 1.1]], 0.5);
   const z = v.z;
   const sx = kf(t, [[sev, 5], [other + 0.2, 7.5]], (q) => q * q);
   const [sX, sY] = gp(G10, sx);
@@ -951,7 +998,7 @@ const S12: React.FC<T> = ({t}) => {
           const [X, Y] = gp(G10, x),
             o = pr(t, four - 0.4 + (i === 1 ? -0.3 : i * 0.3), four + (i === 1 ? -0.3 : i * 0.3));
           return (
-            <g key={x} opacity={o * (1 - pr(t, sev, sev + 0.4) * (i === 1 ? 1 : 0.6))}>
+            <g key={x} opacity={o * (1 - pr(t, sev, sev + 0.4) * (i === 1 ? 1 : 0.85))}>
               <circle cx={X} cy={Y} r={14 / z} fill={i === 1 ? MAG : NAVY} stroke="#fff" strokeWidth={4 / z} />
               <text x={X} y={Y - 40 / z} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={48 / z} fill={i === 1 ? MAG : NAVY} stroke="#fffaf0" strokeWidth={10 / z} paintOrder="stroke">
                 {Math.round(V(x))}
@@ -980,13 +1027,14 @@ const S12: React.FC<T> = ({t}) => {
               ))}
             <text x={QX + SQ / 2} y={QY + SQ + 70} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontStyle="italic" fontSize={60} fill={NAVY}>a</text>
             <path d={`M${QX} ${QY + SQ + 22}h${SQ}`} stroke={NAVY} strokeWidth={4} />
+            <Word t={t} a={wd(12, 'side', 2) - 0.2} x={QX + SQ / 2} y={QY - 60} s={48} c={NAVY}>18 cm sheet: cut 3 cm</Word>
             {t > sixth && <Word t={t} a={sixth} x={QX - 150} y={QY + 40} s={64} c={MAG} italic>a/6</Word>}
             <path d={`M${QX - 90} ${QY + 40}L${QX + 6} ${QY + 34}`} stroke={MAG} strokeWidth={5} opacity={pr(t, sixth, sixth + 0.3)} />
           </g>
         )}
       </Layer>
       <Word t={t} a={flat} b={sev - 0.3} x={960} y={160} s={84} c={NAVY}>almost flat</Word>
-      <Word t={t} a={wd(12, 'side', 2) - 0.2} x={1420} y={960} s={44} c={NAVY}>18 cm sheet: cut 3 cm</Word>
+
       <Motes t={t} n={16} c="#ffe8b0" o={0.35} r={3} />
     </g>
   );
@@ -1002,7 +1050,7 @@ const S13: React.FC<T> = ({t}) => {
     first = wd(13, 'first'),
     zoyas = wd(13, 'zoyas'),
     taking = wd(13, 'taking');
-  const v = fly(t, [[L(13) - 0.4, ZB.x + 120, 900, 1.5], [less, ZB.x + 120, 880, 1.45], [pours - 0.4, 960, 720, 1.04], [full, 1020, 730, 1.08], [zoyas, 900, 720, 1.06], [LE(13) + 0.6, 860, 720, 1.1]]);
+  const v = fly(t, [[L(13) - 0.4, ZB.x + 120, 900, 1.5], [less, ZB.x + 230, 860, 1.42], [pours - 0.4, 960, 720, 1.04], [full, 1020, 730, 1.08], [zoyas, 900, 720, 1.06], [LE(13) + 0.6, 860, 720, 1.1]]);
   const turn = first + 0.25;
   const right = t < turn;
   const DX = 965,
@@ -1025,11 +1073,15 @@ const S13: React.FC<T> = ({t}) => {
           <path d={ISLAND} />
         </clipPath>
         <g clipPath="url(#is13)">
-          <Kid t={t} id="zoya_cheer" x={330} y={1460 - (t > zoyas ? Math.abs(Math.sin((t - zoyas) * 6)) * 40 : 0)} gh={1000} mood={t > zoyas ? 'laugh' : 'happy'} lx={0.6} ly={0.6} seed={0.4} o={t > pours - 0.5 ? 1 : 0} />
-          <Kid t={t} id="vicky_proud" x={1610} y={1470} gh={1000} mood={t > taking ? 'shock' : t > full ? 'happy2' : 'calm'} lx={-0.6} ly={0.6} seed={0.8} o={t > pours - 0.5 ? 1 : 0} />
+          {t < zoyas ? (
+            <Kid t={t} id="zoya_think" x={360} y={1460} gh={1000} mood={t > full ? 'worry' : 'calm'} lx={0.6} ly={0.7} seed={0.4} />
+          ) : (
+            <Kid t={t} id="zoya_cheer" x={330} y={1460 - Math.abs(Math.sin((t - zoyas) * 6)) * 40} gh={1000} mood="laugh" lx={0.6} ly={0.6} seed={0.4} />
+          )}
+          <Kid t={t} id="vicky_proud" x={1610} y={1470} gh={1000} mood={t > taking ? 'shock' : t > full ? 'happy2' : 'sly'} lx={-0.6} ly={0.6} seed={0.8} />
           {pourOn && <Kid t={t} id="dadi_pour" x={DX} y={DY} gh={DG} flip={right} mood="calm" lx={right ? 0.6 : -0.6} ly={0.8} o={popIn(t, pours - 0.4)} />}
         </g>
-        {pourOn && <Bowl x={rimX} y={rimY} w={200} a={right ? 140 : -140} />}
+        {pourOn && <Bowl x={rimX} y={rimY} w={200} a={right ? 140 : -140} full={1} />}
         <Box x={ZB.x} y={ZB.y} s={KS} c={5} f={1} v={KV} t={t} n={zN} lr={1.25} />
         <Box x={VB.x} y={VB.y} s={KS} c={7.5} f={1} v={KV} t={t} n={vN} lr={1.25} />
         <Ribbon x={VB.x - 40} y={VB.y - 50} s={0.55} droop={1} t={t} />
@@ -1096,6 +1148,7 @@ const Stand: React.FC<{x: number; y: number}> = ({x, y}) => (
     <path d="M-140 40H140" stroke="#ffd85a" strokeWidth={6} />
   </g>
 );
+const PH = [112, 236]; // the raised hand of vicky_proud, picture pixels
 const S14: React.FC<T> = ({t}) => {
   const dadi = wd(14, 'dadi'),
     gold = wd(14, 'gold'),
@@ -1104,7 +1157,7 @@ const S14: React.FC<T> = ({t}) => {
     sc = wd(14, 'scissors'),
     pen = wd(14, 'pencil'),
     end = LE(14);
-  const v = fly(t, [[L(14) - 0.4, 960, 330, 1.45], [dadi - 0.2, 960, 380, 1.4], [gold, 960, 600, 1.08], [unc, 820, 600, 1.2], [sc, 760, 560, 1.35], [pen + 0.4, 800, 580, 1.3], [end + 1.2, 940, 540, 1.08], [end + 2.4, 960, 400, 1.25], [end + 7, 960, 390, 1.28]]);
+  const v = fly(t, [[L(14) - 0.4, 960, 330, 1.45], [dadi - 0.2, 960, 380, 1.4], [gold, 960, 600, 1.08], [unc, 820, 600, 1.2], [sc - 0.3, 780, 500, 1.55], [pen + 0.3, 740, 500, 1.55], [pen + 1.0, 760, 520, 1.35], [end + 1.2, 940, 540, 1.08], [end + 2.4, 960, 400, 1.25], [end + 7, 960, 390, 1.28]]);
   const DX = 1150,
     DY = 1050,
     GH = 780;
@@ -1116,7 +1169,9 @@ const S14: React.FC<T> = ({t}) => {
     VY = 1040,
     VG = 780;
   const [vx, vy] = at('vicky_cut', VX, VY, VG, 745, 285);
-  const held = t > pen - 0.05;
+  const held = t > pen - 0.05,
+    proud = t > pen + 0.8;
+  const [px, py] = at('vicky_proud', VX + 40, VY, VG, PH[0], PH[1]);
   const shape = [...Array(56)].map((_, i) => {
     const x = (i / 55) * 15,
       [gx, gy] = [x * 46, -(V(x) / 1000) * 150];
@@ -1126,7 +1181,7 @@ const S14: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="courtyard" v={v} d={1}>
-        <Lantern t={t} x={700} y={190} s={0.72} text="2027" />
+        <Lantern t={t} x={1770} y={150} s={0.9} text="2027" />
         <Firework t={t} a={L(14) + 0.3} x={1350} y={150} r={170} c="#ffd85a" seed={7} />
         <Firework t={t} a={dadi + 0.4} x={600} y={120} r={150} c="#ff7ab0" seed={8} />
         <Firework t={t} a={end + 1.0} x={905} y={260} c="#ffd85a" shape={shape} seed={9} />
@@ -1139,11 +1194,17 @@ const S14: React.FC<T> = ({t}) => {
         <Foot x={1540} y={1036} w={110} />
         <Kid t={t} id="zoya_cheer" x={1540} y={1040 - (t > pen ? Math.abs(Math.sin((t - pen) * 5)) * 30 * cl(2.5 - (t - pen) * 0.4) : 0)} gh={GH * 0.95} mood={t > pen ? 'laugh' : 'happy'} lx={-0.7} seed={0.3} />
         <Stand x={SX} y={SY} />
-        <Scissors x={SX - 50} y={SY - 16} L={160} a={-172} open={0.12} />
-        {!held && <Pencil x={SX + 20} y={SY - 18} L={170} a={-4} />}
+        <Scissors x={SX - 30} y={SY - 22} L={230} a={-8} open={0.12 + (t > sc - 0.2 && t < sc + 0.6 ? 0.3 * Math.sin(pr(t, sc - 0.2, sc + 0.6) * Math.PI) : 0)} />
+        {!held && <Pencil x={SX - 110} y={SY - 46} L={230} a={-4} />}
         <Foot x={VX} y={VY - 4} w={130} />
-        <Kid t={t} id="vicky_cut" x={VX} y={VY} gh={VG} mood={t > pen ? 'happy2' : t > not ? 'calm' : 'happy'} lx={0.9} ly={t > unc ? 0.7 : 0} />
-        {held && <Pencil x={vx + 80} y={vy + 22} L={190} a={172} />}
+        {!proud ? (
+          <Kid t={t} id="vicky_cut" x={VX} y={VY} gh={VG} mood={t > pen ? 'happy2' : t > not ? 'calm' : 'happy'} lx={0.9} ly={t > unc ? 0.7 : 0} />
+        ) : (
+          <Kid t={t} id="vicky_proud" x={VX + 40} y={VY} gh={VG} mood="happy2" lx={0.7} ly={-0.3} a={sn(t, 2.4) * 1.2} />
+        )}
+        {held && !proud && <Pencil x={vx + 80} y={vy + 22} L={210} a={172} />}
+        {proud && <Pencil x={px} y={py - 120} L={220} a={90} />}
+        {proud && t < pen + 1.6 && <Spark x={px} y={py - 140} r={44 * Math.sin(pr(t, pen + 0.8, pen + 1.6) * Math.PI)} c="#fff6c0" />}
         {held && t < pen + 0.7 && <Spark x={vx + 10} y={vy} r={40 * Math.sin(pr(t, pen - 0.05, pen + 0.7) * Math.PI)} c="#fff6c0" />}
       </Place>
       <Motes t={t} n={34} c="#ffe2a0" o={0.55} r={3.6} />
@@ -1151,9 +1212,9 @@ const S14: React.FC<T> = ({t}) => {
       {/* what to remember, held up in the sky while the party goes on */}
       {t > end + 3.0 && (
         <g opacity={pr(t, end + 3.0, end + 3.6)} transform={`translate(0 ${(1 - pr(t, end + 3.0, end + 3.6, eo)) * -30})`}>
-          <rect x={430} y={36} width={1060} height={330} rx={30} fill="#fffaf0" opacity={0.94} stroke={MAG} strokeWidth={6} />
-          {['Write the volume as a function of the cut', 'The best box is where V′ = 0', 'V′′ < 0: a top.   V′′ > 0: a bottom', 'For a square sheet, cut one sixth of the side'].map((r, i) => (
-            <text key={i} x={960} y={112 + i * 74} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={44} fill={i % 2 ? MAG : NAVY} opacity={pr(t, end + 3.3 + i * 0.35, end + 3.7 + i * 0.35)}>
+          <rect x={560} y={36} width={800} height={330} rx={30} fill="#fffaf0" opacity={0.94} stroke={MAG} strokeWidth={6} />
+          {['Volume = a function of the cut', 'Best box: V′ = 0', 'V′′ < 0 top,  V′′ > 0 bottom', 'Square sheet: cut 1/6 of a side'].map((r, i) => (
+            <text key={i} x={960} y={114 + i * 74} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={46} fill={i % 2 ? MAG : NAVY} opacity={pr(t, end + 3.3 + i * 0.35, end + 3.7 + i * 0.35)}>
               {r}
             </text>
           ))}
@@ -1167,7 +1228,7 @@ export const SCENES: Scene[] = [
   {C: S0},
   {C: S1, from: ['#ffd85a', 960, 600]},
   {C: S2, from: ['#ff8a1f', 360, 330]},
-  {C: S3, k: 'dis'},
+  {C: S3, k: 'cut'},
   {C: S4, from: ['#ffd85a', 960, 500]},
   {C: S5, k: 'dis'},
   {C: S6, from: ['#fff6d8', 960, 200]},

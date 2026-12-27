@@ -1,7 +1,7 @@
 // The cast and props of "Why Has This Iron Pillar Not Rusted Away?". Neel and Mrs Kapoor are painted (pictures.json);
 // the gate, the pillar, the troublemakers (oxygen and water), the teacup and every other prop are drawn here so that they can act.
 import React from 'react';
-import {ASIA, Face, Glow, INDIA, KFace, LANKA, PIECES, Pic, Spark, Txt, back, blink, cl, eo, fontFamily, hOf, mix, mixc, pr, rnd, sn, type Mood, type P} from '@kit';
+import {ASIA, Eye, Face, Glow, INDIA, KFace, LANKA, PIECES, Pic, Spark, Txt, back, blink, cl, eo, fontFamily, hOf, mix, mixc, pr, rnd, sn, type Mood, type P} from '@kit';
 
 export const INK = '#2b1a12'; // the warm dark outline of the paintings
 export const NAVY = '#14264a';
@@ -12,16 +12,45 @@ export const popIn = (t: number, a: number, d = 0.35) => (t < a ? 0 : pr(t, a, a
 export const lin = (x: number) => x;
 
 /* ---------------- people ---------------- */
-/** Neel's poses came with painted faces: nothing is drawn on them. Mrs Kapoor's are blank behind her glasses: eyes and mouth are drawn. */
+/** Neel's poses came with painted brows and mouth but no eyes: only the eyes are drawn, under the painted brows (never a second mouth or brow).
+ *  eyes = [left x, left y, right x, right y, radius, ry/r] in the pose's own pixels. Mrs Kapoor's are blank behind her glasses: eyes and mouth are drawn. */
 const POSE = {
-  neel_explain: {},
-  neel_shrug: {},
-  neel_sit: {},
+  neel_explain: {eyes: [301, 152, 359, 150, 11.5, 1.2]},
+  neel_shrug: {eyes: [401, 163, 469, 154, 12, 1.15]},
+  neel_sit: {eyes: [239, 163, 328, 160, 13.5, 1.2]},
   kapoor_point: {face: [565, 143, 33], tilt: 0, size: 0.85},
   kapoor_cross: {face: [186, 162, 46], tilt: -10, size: 1.0},
   kapoor_cup: {face: [393, 170, 31], tilt: 4, size: 0.85},
   kapoor_proud: {face: [233, 159, 46], tilt: 7, size: 1.0},
-} as Record<string, {face?: [number, number, number]; tilt?: number; size?: number}>;
+} as Record<string, {face?: [number, number, number]; tilt?: number; size?: number; eyes?: number[]}>;
+/** the default look of Neel's eyes in each pose: where he looks, how low the lids are, how wide */
+const NEEL_EYE: Record<string, {lx: number; ly: number; lid: number; p: number; wide: number}> = {
+  neel_explain: {lx: 0.55, ly: 0.05, lid: 0.12, p: 0.55, wide: 1},
+  neel_shrug: {lx: -0.15, ly: 0.25, lid: 0.38, p: 0.55, wide: 1},
+  neel_sit: {lx: 0, ly: 0, lid: 0, p: 0.42, wide: 1.12},
+};
+const NeelEyes: React.FC<{t: number; id: string; mood: Mood; lx: number; ly: number; seed: number; shut: number}> = ({t, id, mood, lx, ly, seed, shut}) => {
+  const e = POSE[id].eyes!,
+    d = NEEL_EYE[id],
+    wide = mood === 'shock' ? 1.15 : d.wide,
+    r = e[4] * wide,
+    ry = r * e[5],
+    happy = mood === 'happy' || mood === 'laugh',
+    gx = lx || d.lx,
+    gy = ly || d.ly,
+    lid = mood === 'shock' ? 0 : mood === 'sly' || mood === 'sour' ? 0.42 : d.lid,
+    closed = happy ? 1 : Math.max(shut, blink(t, seed + 0.17));
+  return (
+    <g>
+      {[0, 1].map((k) => (
+        <g key={k}>
+          {closed < 0.92 && <ellipse cx={e[k * 2]} cy={e[k * 2 + 1]} rx={r + 2.2} ry={ry + 2.2} fill="#3a2016" />}
+          <Eye x={e[k * 2]} y={e[k * 2 + 1]} r={r} ry={ry} lx={gx} ly={gy} lid={lid} p={mood === 'shock' ? 0.4 : d.p} skin="#c98552" closed={closed} happy={happy} brow={null} w="#fffaf0" pc="#2a160e" line="#2a160e" />
+        </g>
+      ))}
+    </g>
+  );
+};
 export type Pose = 'neel_explain' | 'neel_shrug' | 'neel_sit' | 'kapoor_point' | 'kapoor_cross' | 'kapoor_cup' | 'kapoor_proud';
 const STAND = 1345; // a standing pose is this many pixels tall on the sheet: gh means its height on screen
 const dims = (id: string): [number, number] => {
@@ -44,6 +73,7 @@ export const Who: React.FC<{t: number; id: Pose; x: number; y: number; gh: numbe
       {shadow > 0 && <ellipse cx={x} cy={y - 4} rx={W * k * (id === 'kapoor_point' ? 0.24 : 0.36)} ry={gh * 0.022} fill="#3a2410" opacity={shadow} />}
       <g transform={`translate(${x} ${y}) rotate(${a + sn(t, 4.3, seed) * 0.5}) scale(${(flip ? -k : k) * (1 + sq * 0.04)} ${k * br}) translate(${-W / 2} ${-H})`}>
         <Pic id={id} x={0} y={0} w={W} />
+        {f.eyes && <NeelEyes t={t} id={id} mood={mood} lx={lx} ly={ly} seed={seed} shut={shut} />}
         {f.face && (
           <g transform={`translate(${f.face[0]} ${f.face[1]}) rotate(${f.tilt || 0}) scale(${f.size || 1})`}>
             <KFace t={t} cx={0} cy={0} g={f.face[2] / (f.size || 1)} mood={mood} lx={lx} ly={ly} skin="#dea27a" bc="#7d7480" mc="#9c3a3a" shut={shut} seed={seed} />

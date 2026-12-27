@@ -30,7 +30,8 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Elegant, sly grand-hotel comedy instrumental for an animated film: pizzicato strings, soft brushed snare, celesta, upright bass, clarinet and a gentle tabla pulse at 72 BPM in D major. Hushed and tiptoeing at two in the morning, then a swinging guided tour, a steady heartbeat rhythm building with brass in the middle, and a warm, tender, sleepy finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore, no vocals, for two cucumber slices at a luxury spa, 100 BPM, F major. Spa harp and singing bowls that keep turning into light bossa nova, marimba drops, upright bass, flute. 0-30s a tiny kitchen mystery, then perfect calm; 30-45s calm again, but one theme is thin and wobbly; 45-100s inside the cell: many small drops in rhythm; 100-135s swap: the two themes change places; 135-180s wider and warm; 180-220s everything clicks, peace, then one grain of salt.",
+  "dips": [],
+  "from": "salad-puddle"
  }
 }

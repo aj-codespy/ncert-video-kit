@@ -1,7 +1,7 @@
 // "How Do You Describe a Guest Who Has Not Arrived?"  One scene per line of script.txt.
 import React from 'react';
 import {Confetti, Cross, Glow, Recap, GOLD, L, LE, Layer, Motes, Place, Pop, Spark, back, fontFamily, cl, ei, eio, eo, fly, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
-import {Beams, Candle, Book, Bubble, Formula, Gauge, Lectern, Letter, Bead, Ribbon, Saved, Stamp, Thermo, TopHat, Tricolour, Argon, Balance, WallTable, NEVA, PLUM, Chair, ClothFront, EL, Flame, GX, GY, Glass, Glints, INK, Man, NAVY, Paint, ROSE, TentCard, TopCard, Wisp, gridXY, popIn} from './cast';
+import {Beams, Candle, Book, Gent, Bubble, Formula, Gauge, Lectern, Letter, Bead, Ribbon, Saved, Stamp, Thermo, TopHat, Tricolour, Argon, Balance, WallTable, NEVA, PLUM, Chair, ClothFront, EL, Flame, GX, GY, Glass, Glints, INK, Man, at, NAVY, Paint, ROSE, TentCard, TopCard, Wisp, gridXY, popIn} from './cast';
 
 type T = {t: number};
 const lin = (x: number) => x;
@@ -28,7 +28,9 @@ const S0: React.FC<T> = ({t}) => {
     pois = wd(0, 'poisonous'),
     els = wd(0, 'elements');
   const v = fly(t, [
-    [0, 760, 560, 1.12],
+    [0, 1400, 730, 1.6],
+    [1.9, 1180, 680, 1.36],
+    [3.6, 840, 590, 1.12],
     [sixty, 900, 600, 1.2],
     [wd(0, 'One') - 0.2, 1000, 640, 1.25],
     [flames - 0.3, 1220, 690, 1.6],
@@ -40,6 +42,8 @@ const S0: React.FC<T> = ({t}) => {
   ]);
   const pv = {...v, cx: 960 + (v.cx - 960) * 0.55, cy: 540 + (v.cy - 540) * 0.55, z: 1 + (v.z - 1) * 0.55};
   void pv;
+  // the place cards spring up one after another, nearest first, as the camera sweeps down the table
+  const cardIn = (i: number) => 0.2 + (HALL_CARDS.length - 1 - i) * 0.2;
   const flipAt = (i: number) => pr(t, els - 0.25 + i * 0.06, els + 0.2 + i * 0.06, eio);
   return (
     <g>
@@ -52,7 +56,8 @@ const S0: React.FC<T> = ({t}) => {
           const wob = hot && t > flames ? Math.sin(t * 30) * 4 * cl(1 - (t - flames) / 1.5) : gas && t > pois ? sn(t, 1.4) * 2 : 0;
           return (
             <g key={i}>
-              <TentCard t={t} x={x} y={y} s={s * popIn(t, wd(0, 'seating') + i * 0.12)} sym={sym} flip={(hot && t > flames - 0.2) || (gas && t > pois - 0.2) ? 1 : flipAt(i)} wob={wob} feel={hot && t > flames && t < els + 1.5 ? 'shock' : gas && t > pois ? 'sly' : 'none'} seed={i} />
+              <TentCard t={t} x={x} y={y} s={s * popIn(t, cardIn(i))} sym={sym} flip={(hot && t > flames - 0.2) || (gas && t > pois - 0.2) ? 1 : flipAt(i)} wob={wob} feel={hot && t > flames && t < els + 1.5 ? 'shock' : gas && t > pois ? 'sly' : 'none'} seed={i} />
+              <Glints t={t} a={cardIn(i)} x={x} y={y - 80 * s} r={150 * s + 40} n={6} />
               {hot && <Flame t={t} x={x + 64 * s} y={y - 100 * s} s={0.5 * pr(t, flames, flames + 0.3, back) * (1 - pr(t, pois - 0.6, pois - 0.2))} />}
               {hot && <Glass t={t} x={x + 52} y={y + 4} s={0.3} shake={t > water - 0.3 && t < pois ? 1 : t > flames ? 0.4 : 0} />}
               {gas && <Wisp t={t} x={x} y={y - 80} s={0.6} a={pois} o={1 - pr(t, els + 0.5, els + 1.5)} />}
@@ -62,7 +67,7 @@ const S0: React.FC<T> = ({t}) => {
         })}
       </Place>
       <Layer v={v} d={1}>
-        <Man t={t} id="dmitri_host" o={1 - pr(t, wd(0, 'One') - 0.2, flames - 0.4) + pr(t, els - 0.9, els - 0.4)} x={440} y={1075} gh={700} mood={t > els ? 'happy2' : t > flames ? 'shock' : 'happy'} lx={0.4} a={sn(t, 3) * 1} />
+        <Man t={t} id="dmitri_host" x={440} y={1075} gh={700} mood={t > els ? 'happy2' : t > flames ? 'shock' : 'happy'} lx={0.4} a={sn(t, 3) * 1} />
       </Layer>
       <Motes t={t} n={30} c="#fff4c8" r={3.4} o={0.6} />
       <Pop t={t} a={0.6} b={3.0} x={960} y={160} s={110} c={GOLD}>
@@ -82,7 +87,12 @@ const S0: React.FC<T> = ({t}) => {
 /* ---- the cloth seen from above: the seating plan ---- */
 const LINE = ['H', 'Li', 'Be', 'B', 'C', 'N', 'O', 'F', 'Na', 'Mg', 'Al', 'Si', 'P', 'S', 'Cl', 'K', 'Ca'];
 const lineXY = (i: number): [number, number] => [260 + i * 190, 560];
-const jumbleXY = (i: number): [number, number, number] => [330 + rnd(i * 1.3 + 2) * 1260, 210 + rnd(i * 3.1 + 5) * 640, (rnd(i * 7.7) - 0.5) * 50];
+// scattered over the cloth, but never on top of each other: a loose 6 x 3 grid in a shuffled order
+const SHUF = [7, 2, 13, 4, 16, 0, 10, 15, 5, 11, 1, 8, 14, 3, 12, 6, 9];
+const jumbleXY = (i: number): [number, number, number] => {
+  const k = SHUF[i];
+  return [380 + (k % 6) * 232 + (rnd(i * 1.3 + 2) - 0.5) * 70 + (Math.floor(k / 6) % 2) * 100, 330 + Math.floor(k / 6) * 210 + (rnd(i * 3.1 + 5) - 0.5) * 60, (rnd(i * 7.7) - 0.5) * 40];
+};
 const Cloth: React.FC<{t: number; v: View; children?: any}> = ({t, v, children}) => (
   <g>
     <Place id="cloth" v={v} d={0.5} />
@@ -285,7 +295,7 @@ const S3: React.FC<T> = ({t}) => {
     under = wd(3, 'under'),
     noth = wd(3, 'nothing'),
     phos = wd(3, 'phosphorus');
-  const v = fly(t, [[L(3) - 0.5, 900, 600, 1.3], [zinc, 940, 610, 1.32], [ars + 0.1, 1040, 630, 1.45], [noth, 1060, 630, 1.48], [phos - 0.5, 1240, 620, 1.38], [LE(3) + 0.7, 1270, 620, 1.34]]);
+  const v = fly(t, [[L(3) - 0.5, 900, 545, 1.25], [zinc, 940, 550, 1.27], [ars + 0.1, 1040, 560, 1.36], [noth, 1060, 560, 1.38], [phos - 0.5, 1180, 555, 1.3], [LE(3) + 0.7, 1200, 555, 1.28]]);
   const placed: [string, number, number][] = [['Cu', 0, L(3) + 0.3], ['Zn', 1, zinc - 0.3], ['As', 2, ars - 0.3]];
   // Dmitri walks along behind the table so that his hand is over the card he is putting down
   const k = 820 / 1420,
@@ -299,7 +309,14 @@ const S3: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="hall" v={v} d={0.45} />
       <Layer v={v}>
-        <Man t={t} id="dmitri_place" x={dx} y={1080 + bob} gh={820} mood={t > noth ? 'worry' : t > ars ? 'shock' : 'happy'} lx={0.5} ly={0.4} />
+        {/* he places the cards; on "nothing" he straightens up and frowns; on "belongs" he points the way */}
+        {t < noth - 0.15 ? (
+          <Man t={t} id="dmitri_place" x={dx} y={1080 + bob} gh={820} mood={t > ars ? 'shock' : 'happy'} lx={0.5} ly={0.4} />
+        ) : t < wd(3, 'belongs') - 0.1 ? (
+          <Man t={t} id="dmitri_doubt" x={dx - 40} y={1080} gh={820} mood="worry" lx={0.6} ly={0.4} />
+        ) : (
+          <Man t={t} id="dmitri_point" x={dx - 160} y={1080} gh={820} mood="happy2" lx={0.8} />
+        )}
       </Layer>
       <Layer v={v}>
         <Tabletop />
@@ -459,8 +476,10 @@ const S5: React.FC<T> = ({t}) => {
     rus = wd(5, 'Russian'),
     str = wd(5, 'strangers');
   const LX = 720; // the lectern
-  const v = fly(t, [[L(5) - 0.4, 820, 640, 1.08], [word - 0.3, 760, 620, 1.12], [eka - 0.2, 760, 560, 1.3], [si + 0.4, 800, 560, 1.3], [rus - 0.2, 1340, 840, 1.6], [LE(5) + 0.7, 1360, 845, 1.66]]);
-  const card = pr(t, word - 0.4, word + 0.2, back) * (1 - pr(t, rus - 0.4, rus, ei));
+  const v = fly(t, [[L(5) - 0.4, 820, 640, 1.08], [word - 0.3, 760, 620, 1.12], [eka - 0.2, 760, 560, 1.3], [si + 0.4, 800, 560, 1.3], [rus - 0.2, 1040, 700, 1.14], [LE(5) + 0.7, 1070, 710, 1.2]]);
+  const card = pr(t, wd(5, 'cards') - 0.3, wd(5, 'cards') + 0.2, back);
+  // on "Russian" the two cards fly down and lie on the desk between the two dictionaries
+  const land = pr(t, rus - 0.3, rus + 0.5, eio);
   const k = 760 / 1420,
     hx = LX - (640 - 669 / 2) * k + 6;
   return (
@@ -482,11 +501,19 @@ const S5: React.FC<T> = ({t}) => {
         <path d={`M${LX + 6} 592Q${LX + 40} 520 ${LX + 96} 470`} stroke="#fffaf0" strokeWidth={9} strokeLinecap="round" />
         <path d={`M${LX + 40} 540Q${LX + 80} 470 ${LX + 110} 452Q${LX + 90} 500 ${LX + 46} 548Z`} fill="#fffaf0" stroke="#c9b28a" strokeWidth={2} />
       </Layer>
-      <rect width={1920} height={1080} fill="#fff1d6" opacity={0.32} style={{mixBlendMode: 'screen'}} />
       <Motes t={t} n={26} c="#fff2c8" r={3} o={0.55} />
       <Glints t={t} a={str} x={1350} y={560} r={260} n={10} />
       {/* the name cards, close up */}
-      <BigCard x={1300} y={470} w={760} h={420} s={card} rot={sn(t, 5) * 1.2}>
+      <BigCard x={mix(1390, 600, land)} y={mix(470, 395, land)} w={700} h={420} s={card * mix(1, 0.27, land)} rot={sn(t, 5) * 1.2 * (1 - land) - 6 * land}>
+        {/* a card for a guest nobody has met: a question mark, until the name is written */}
+        <text y={60} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={200} fill="#d9a93c" opacity={0.55 * (1 - pr(t, eka - 0.3, eka))} transform={`rotate(${sn(t, 1.6) * 4} 0 0)`}>
+          ?
+        </text>
+        <g opacity={pr(t, wd(5, 'Sanskrit') - 0.1, wd(5, 'Sanskrit') + 0.3)}>
+          <text y={-140} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={46} fill="#8a5a1a">
+            Sanskrit · संस्कृत
+          </text>
+        </g>
         <Written id="w5a" t={t} a={eka - 0.15} b={eka + 0.35} x={0} y={-60} w={700}>
           <text x={-150} y={-30} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={120} fill={NAVY}>
             Eka
@@ -507,7 +534,7 @@ const S5: React.FC<T> = ({t}) => {
           </text>
         </g>
       </BigCard>
-      <BigCard x={1500} y={850} w={560} h={150} s={pr(t, si - 0.3, si + 0.2, back) * (1 - pr(t, rus - 0.4, rus, ei))} rot={-3 + sn(t, 4) * 1.5}>
+      <BigCard x={mix(1500, 700, land)} y={mix(850, 440, land)} w={560} h={150} s={pr(t, si - 0.3, si + 0.2, back) * mix(1, 0.3, land)} rot={-3 + sn(t, 4) * 1.5 * (1 - land) - 5 * land}>
         <text x={0} y={22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={58} fill={NAVY}>
           eka-silicon
         </text>
@@ -577,7 +604,7 @@ const S6: React.FC<T> = ({t}) => {
     ox = wd(6, 'oxide'),
     e2 = wd(6, 'E');
   const G = gridXY('Ga');
-  const v = fly(t, [[L(6) - 0.4, 960, 560, 0.98], [arr - 0.3, 900, 620, 1.12], [look, 800, 640, 1.35], [ri + 0.2, 800, 650, 1.42], [wd(6, 'wrote') - 0.4, 860, 640, 1.38], [wd(6, 'wrote') + 0.6, 1080, 640, 1.4], [LE(6) + 0.7, 1090, 650, 1.44]]);
+  const v = fly(t, [[L(6) - 0.4, 960, 510, 0.92], [arr - 0.3, 930, 530, 0.96], [look, 800, 640, 1.35], [ri + 0.2, 800, 650, 1.42], [wd(6, 'wrote') - 0.4, 860, 640, 1.38], [wd(6, 'wrote') + 0.6, 1080, 640, 1.4], [LE(6) + 0.7, 1090, 650, 1.44]]);
   const nb: [string, number][] = [['Al', ab], ['In', be], ['Zn', le], ['Ge', ri]];
   const near = ['Al', 'In', 'Zn', 'Ge', 'Ga'];
   const focus = pr(t, look - 0.2, look + 0.5);
@@ -646,8 +673,12 @@ const S6: React.FC<T> = ({t}) => {
       <Pop t={t} a={L(6) + 0.2} b={look - 0.1} x={960} y={110} s={78} c="#fff" edge="#7a2a55">
         a guest nobody has met
       </Pop>
+      {/* the four directions, on an ivory plate so that they never sit on the cards */}
+      <g opacity={pr(t, ab - 0.2, ab) * (1 - pr(t, eka - 0.4, eka - 0.1))}>
+        <rect x={440} y={962} width={1040} height={96} rx={48} fill="#fffaf0" stroke={GOLD} strokeWidth={5} opacity={0.95} />
+      </g>
       {[['above', ab], ['below', be], ['left', le], ['right', ri]].map(([w, a], i) => (
-        <Pop key={i} t={t} a={a as number} b={eka - 0.3} x={600 + i * 240} y={1010} s={64} c={GOLD}>
+        <Pop key={i} t={t} a={a as number} b={eka - 0.3} x={600 + i * 240} y={1010} s={60} c={GOLD}>
           {w as string}
         </Pop>
       ))}
@@ -680,18 +711,20 @@ const S7: React.FC<T> = ({t}) => {
           <Motes t={t} n={40} c="#ffffff" r={4} o={0.7} vx={-10} vy={30} />
           <Layer v={vq} d={1.2}>
             {[0, 1].map((i) => {
-              const x = mix(-200 + i * 260, 900 + i * 300, pr(t, L(7) - 0.3, then + 0.3, lin)),
+              const x = mix(260 + i * 330, 760 + i * 430, pr(t, L(7) - 0.3, then + 0.3, lin)),
                 bob = Math.abs(sn(t, 0.55, i * 0.3)) * 22;
               const tip = pr(t, wd(7, 'smiled') + i * 0.25, wd(7, 'smiled') + 0.3 + i * 0.25, back) * (1 - pr(t, wd(7, 'politely') + 0.4 + i * 0.2, wd(7, 'politely') + 0.8 + i * 0.2));
-              return <TopHat key={i} x={x} y={1175 - bob} s={1.3 - i * 0.1} tip={tip} c={i ? '#3a3050' : '#2a2438'} />;
+              const gy = 700 - bob + i * 30;
+              return (
+                <g key={i}>
+                  <Gent t={t} x={x} y={gy} s={1.15 - i * 0.12} tip={tip} c={i ? '#3a3050' : '#2a2438'} seed={i * 2} look={i ? -1 : 1} />
+                  <Bubble t={t} a={i ? wd(7, 'politely') : wd(7, 'smiled')} b={then + 0.1} x={x + 30} y={gy - 300} tail={[0, 100]}>
+                    {i ? 'Mm-hm.' : 'How nice.'}
+                  </Bubble>
+                </g>
+              );
             })}
           </Layer>
-          <Bubble t={t} a={wd(7, 'smiled')} b={then + 0.1} x={620} y={560} tail={[-40, 140]}>
-            How nice.
-          </Bubble>
-          <Bubble t={t} a={wd(7, 'politely')} b={then + 0.1} x={1240} y={460} tail={[40, 160]}>
-            Mm-hm.
-          </Bubble>
         </g>
       ) : (
         <g>
@@ -720,10 +753,10 @@ const S7: React.FC<T> = ({t}) => {
           <Ribbon t={t} a={wd(7, 'Lecoq') - 0.2} b={gal - 0.2} x={760} y={960} s={40} sub="French chemist">
             Paul-Émile Lecoq de Boisbaudran
           </Ribbon>
-          <Pop t={t} a={gal} b={melts - 0.1} x={960} y={130} s={100} c="#fff" edge={NEVA}>
+          <Pop t={t} a={gal} b={melts - 0.1} x={560} y={150} s={100} c="#fff" edge={NEVA}>
             gallium
           </Pop>
-          <Pop t={t} a={france} b={melts - 0.1} x={960} y={250} s={58} c="#fff" edge="#d8283a">
+          <Pop t={t} a={france} b={melts - 0.1} x={560} y={262} s={58} c="#fff" edge="#d8283a">
             Gallia = France
           </Pop>
           <Pop t={t} a={melts + 0.2} b={LE(7) + 0.6} x={960} y={140} s={84} c="#fff" edge={NEVA}>
@@ -771,12 +804,13 @@ const S8: React.FC<T> = ({t}) => {
     you = wd(8, 'You');
   const v = fly(t, [[L(8) - 0.4, 800, 640, 1.2], [perf, 770, 720, 1.5], [exc, 770, 730, 1.55]]);
   const stage = t < exc - 0.05 ? 0 : t < so ? 1 : 2;
-  const vl = fly(t, [[exc - 0.3, 700, 600, 1.5], [low + 0.6, 720, 600, 1.6], [so, 760, 600, 1.4]]);
+  const vl = fly(t, [[exc - 0.3, 760, 560, 1.18], [low + 0.6, 790, 560, 1.3], [so, 820, 560, 1.26]]);
+  const palm8 = at('lecoq_show', 1090, 1050, 760, 88, 300, true);
   const needle = kf(t, [[exc, 0], [wd(8, 'density'), 7.5], [low - 0.3, 3.8], [low, GAUGE_LOW + 0.3], [low + 0.4, GAUGE_LOW]], eio);
   const sp = pr(t, so - 0.1, so + 0.5, eo);
   const fly1 = pr(t, wrote, you - 0.1, eio),
-    lx = mix(1520, 720, fly1),
-    ly = 480 - Math.sin(fly1 * Math.PI) * 300,
+    lx = mix(1640, 790, fly1),
+    ly = mix(720, 470, fly1) - Math.sin(fly1 * Math.PI) * 330,
     open = pr(t, you - 0.15, you + 0.4, eo);
   const L1 = 300; // Lecoq on the left, facing right
   return (
@@ -792,11 +826,12 @@ const S8: React.FC<T> = ({t}) => {
         <g>
           <Place id="lab" v={vl} d={0.7} />
           <Layer v={vl}>
-            <Gauge t={t} x={560} y={480} s={0.95} val={needle} mark={5.9} shake={t > low ? 0.4 : 0} />
-            <Bead t={t} x={800} y={692} r={30} melt={0} />
-            <rect x={740} y={692} width={120} height={14} rx={7} fill="url(#eGold)" />
+            <Gauge t={t} x={560} y={500} s={0.95} val={needle} mark={5.9} shake={t > low ? 0.4 : 0} />
+            <ellipse cx={1100} cy={1052} rx={190} ry={22} fill="#4a2a10" opacity={0.25} />
+            <Man t={t} id="lecoq_show" x={1090} y={1050} gh={760} flip mood={t > low ? 'happy2' : 'calm'} lx={-0.9} ly={-0.2} />
+            <Bead t={t} x={palm8[0]} y={palm8[1] + 4} r={26} melt={0} />
           </Layer>
-          <Pop t={t} a={low} b={so + 0.2} x={1420} y={200} s={110} c="#fff" edge="#d8283a">
+          <Pop t={t} a={low} b={so + 0.2} x={1000} y={130} s={110} c="#fff" edge="#d8283a">
             too low!
           </Pop>
         </g>
@@ -911,7 +946,7 @@ const S9: React.FC<T> = ({t}) => {
               <Sparkles t={t} a={wd(9, 'sample')} x={0} y={-160} />
             </g>
             <Gauge t={t} x={1080} y={470} s={1} val={needle} mark={5.9} hit={hit} />
-            <TentCard t={t} x={1400} y={690} s={0.75} text="eka-Al" sub="5.9" feel={t > wd(9, 'nine') ? 'happy' : 'sly'} seed={3} />
+            <TentCard t={t} x={1400} y={690} s={0.9} text="eka-Al" sub="5.9" seed={3} wob={t > wd(9, 'nine') ? Math.sin((t - wd(9, 'nine')) * 14) * 6 * cl(1 - (t - wd(9, 'nine')) / 1.2) : 0} />
             <Glints t={t} a={wd(9, 'nine')} x={1400} y={600} r={120} />
             <Glints t={t} a={wd(9, 'nine') + 0.1} x={1080} y={330} r={160} />
           </Layer>
@@ -941,7 +976,7 @@ const S10: React.FC<T> = ({t}) => {
     g2 = wd(10, 'G'),
     nob = wd(10, 'Nobody');
   const A = t < ge - 0.1;
-  const v = fly(t, [[L(10) - 0.4, 960, 560, 1.0], [sc - 0.3, 900, 600, 1.2], [swe + 0.6, 820, 640, 1.35], [ge, 860, 700, 1.4]]);
+  const v = fly(t, [[L(10) - 0.4, 960, 500, 0.92], [sc - 0.3, 900, 580, 1.15], [swe + 0.6, 880, 620, 1.25], [ge, 900, 660, 1.3]]);
   const vt = fly(t, [[ge - 0.1, 1500, 360, 1.5], [ger + 0.4, 1300, 420, 1.25], [eka, 960, 560, 1.05], [nob, 960, 540, 1.04], [LE(10) + 0.7, 960, 600, 1.1]]);
   return (
     <g>
@@ -956,7 +991,10 @@ const S10: React.FC<T> = ({t}) => {
           <Pop t={t} a={L(10) + 0.2} b={sc - 0.2} x={960} y={120} s={90} c={GOLD}>
             the chairs fill
           </Pop>
-          <Pop t={t} a={sc} b={ge - 0.2} x={1450} y={490} s={70} c="#fff" edge="#2a5aa8">
+          <g opacity={pr(t, sc - 0.1, sc + 0.1) * (1 - pr(t, ge - 0.4, ge - 0.2))}>
+            <rect x={1260} y={452} width={380} height={96} rx={48} fill="#fffaf0" stroke="#2a5aa8" strokeWidth={5} />
+          </g>
+          <Pop t={t} a={sc} b={ge - 0.2} x={1450} y={500} s={66} c="#fff" edge="#2a5aa8">
             scandium
           </Pop>
         </g>
@@ -1022,13 +1060,22 @@ const S10: React.FC<T> = ({t}) => {
             </g>
           )}
           {/* the polite hats are back, and fly */}
-          {t > nob - 0.3 &&
+          {t > nob - 0.15 &&
             [0, 1, 2].map((i) => {
-              const d = t - nob - i * 0.15,
-                q = cl(d / 1.4);
-              const y = 1150 - Math.sin(q * Math.PI) * (620 + i * 80),
-                x = 600 + i * 360 + q * (i - 1) * 140;
-              return <g key={i} transform={`rotate(${q * 360 * (i % 2 ? -1 : 1)} ${x} ${y - 80})`}><TopHat x={x} y={y} s={1.1} c={['#2a2438', '#3a3050', '#4a2a40'][i]} /></g>;
+              const d = t - nob - 0.2 - i * 0.15,
+                q = cl(d / 1.3),
+                gx = 520 + i * 440,
+                gy = 560 + (i === 1 ? -30 : 0) + Math.abs(sn(t, 0.45, i * 0.2)) * -14;
+              const y = gy - Math.sin(q * Math.PI * 0.85) * (420 + i * 60) - q * 80,
+                x = gx + q * (i - 1) * 160;
+              return (
+                <g key={i} opacity={pr(t, nob - 0.15, nob + 0.1)}>
+                  <Gent t={t} x={gx} y={gy} s={1.3} hat={false} grin={t > nob + 0.2 ? 1 : 0} seed={i} />
+                  <g transform={`rotate(${q * 340 * (i % 2 ? -1 : 1)} ${x} ${y - 80})`}>
+                    <TopHat x={x} y={d < 0 ? gy : y} s={1.3} c={['#2a2438', '#3a3050', '#4a2a40'][i]} />
+                  </g>
+                </g>
+              );
             })}
           <Confetti t={t} a={nob + 0.1} x={960} y={420} n={80} v={1500} life={2.5} />
           <Pop t={t} a={nob + 0.2} b={LE(10) + 0.6} x={960} y={170} s={90} c={GOLD}>
@@ -1069,11 +1116,17 @@ const S11: React.FC<T> = ({t}) => {
     fam = wd(11, 'family'),
     col = wd(11, 'column');
   const A = t < room - 0.4;
-  const v = fly(t, [[L(11) - 0.4, 960, 560, 1.05], [ar, 1100, 520, 1.2], [reacts + 0.3, 1000, 560, 1.15], [room - 0.4, 1150, 480, 1.35], [pct, 1200, 460, 1.4], [fam - 0.4, 1300, 560, 1.12], [LE(11) + 0.7, 1300, 570, 1.1]]);
+  const v = fly(t, [[L(11) - 0.4, 960, 560, 1.05], [ar, 1100, 520, 1.2], [reacts + 0.3, 1000, 560, 1.15], [room - 0.4, 1150, 480, 1.35], [pct, 1200, 460, 1.4], [fam - 0.4, 1250, 630, 1.0], [LE(11) + 0.7, 1260, 640, 1.02]]);
   const home = pr(t, room - 0.5, room, eio),
     toSeat = pr(t, col - 0.2, col + 0.6, eio);
-  const ax = mix(mix(mix(2100, 1180, pr(t, L(11) + 0.2, ar, eo)) + sn(t, 3.2) * 30, 1264, home), 1555, toSeat),
-    ay = mix(mix(460 + sn(t, 2.6, 0.2) * 24, 426, home), 560, toSeat);
+  // the quiet family's chairs: a new column running back into the room, Xe nearest, He furthest
+  const nobleSeat = (i: number): [number, number, number] => {
+    const q = i / 4;
+    return [mix(1290, 1730, q), mix(670, 1060, q), mix(0.42, 0.86, q)];
+  };
+  const [arX, arY, arS] = nobleSeat(2);
+  const ax = mix(mix(mix(2100, 1080, pr(t, L(11) + 0.2, ar, eo)) + sn(t, 3.2) * 30, 1264, home), arX, toSeat),
+    ay = mix(mix(520 + sn(t, 2.6, 0.2) * 24, 426, home), arY - 400 * arS - 40, toSeat);
   const grid = pr(t, room - 0.3, room + 0.4) * (1 - pr(t, fam - 0.5, fam - 0.1));
   return (
     <g>
@@ -1091,7 +1144,6 @@ const S11: React.FC<T> = ({t}) => {
             })}
           </g>
         )}
-        <Argon t={t} x={ax} y={ay} r={A ? 70 : mix(30, 34, toSeat)} look={A && t > reacts ? 1 : -0.3} mood={A && t > reacts ? 'sly' : 'calm'} label={A} />
         {/* one in every hundred bits of air is argon */}
         {grid > 0 && (
           <g opacity={grid}>
@@ -1104,17 +1156,19 @@ const S11: React.FC<T> = ({t}) => {
           </g>
         )}
         {/* the quiet family takes a new column */}
+        <path d="M1240 520L1430 520L1900 1100L1520 1100Z" fill="#fff6c8" fillOpacity={0.25 * pr(t, col - 0.3, col)} stroke={GOLD} strokeWidth={7} strokeDasharray="22 14" strokeLinejoin="round" opacity={pr(t, col - 0.3, col)} />
         {NOBLE.map((sym, i) => {
+          // chairs slide in one after another, from the back of the room to the front
           const q = pr(t, fam - 0.3 + i * 0.22, fam + 0.3 + i * 0.22, back),
-            y = 260 + i * 170;
+            [x, y, k] = nobleSeat(i);
           return (
-            <g key={sym} opacity={cl(q * 2)} transform={`translate(${mix(2300, 1660, q)} 0)`}>
-              <Chair x={0} y={y + 80} s={0.46} />
-              <TentCard t={t} x={0} y={y + 14} s={0.66} sym={sym} feel="sleep" seed={i} />
+            <g key={sym} opacity={cl(q * 2)} transform={`translate(${(1 - q) * 500} 0)`}>
+              <Chair x={x} y={y} s={k} />
+              <TentCard t={t} x={x} y={y - 150 * k} s={k * 1.35} sym={sym} feel="sleep" seed={i} />
             </g>
           );
         })}
-        <rect x={1540} y={120} width={240} height={900} rx={40} fill="none" stroke={GOLD} strokeWidth={8} strokeDasharray="22 14" opacity={pr(t, col - 0.3, col)} />
+        <Argon t={t} x={ax} y={ay} r={A ? 96 : mix(30, 40, toSeat)} look={A && t > reacts ? 1 : -0.3} mood={A && t > reacts ? 'sly' : t > col + 0.4 ? 'happy' : 'calm'} label={A} />
       </Layer>
       <Pop t={t} a={ar} b={room - 0.4} x={760} y={200} s={110} c="#fff" edge="#6a4cc0">
         argon
@@ -1144,7 +1198,7 @@ const S12: React.FC<T> = ({t}) => {
   const tilt = pr(t, heav - 0.2, heav + 0.6, back);
   const hopI = pr(t, seat + 0.1, seat + 0.7, eio),
     hopT = pr(t, wd(12, 'after') - 0.2, wd(12, 'after') + 0.4, eio);
-  const g = (tilt * 12 * Math.PI) / 180,
+  const g = (tilt * (1 + 0.5 * hopI) * (1 - hopT) * 12 * Math.PI) / 180,
     BX = 1320,
     BY = 980,
     S = 1.05,
@@ -1169,7 +1223,7 @@ const S12: React.FC<T> = ({t}) => {
             </g>
           </g>
         ))}
-        <Balance t={t} x={BX} y={BY} s={S} tilt={tilt * (1 - hopT * 0) } mood={t > they ? 'sly' : t > sc ? 'sour' : t > heav ? 'happy' : 'calm'} lx={t > they ? -0.6 : 0} />
+        <Balance t={t} x={BX} y={BY} s={S} tilt={tilt * (1 + 0.5 * hopI) * (1 - hopT)} mood={t > they ? 'sly' : t > sc ? 'sour' : t > heav ? 'happy' : 'calm'} lx={t > they ? -0.6 : 0} />
         <TentCard t={t} x={mix(panL[0], chairT[0], hopT)} y={mix(panL[1], chairT[1] - 20, hopT) - Math.sin(hopT * Math.PI) * 200} s={0.95} text="Te" sub="127.6" seed={1} feel={hopT > 0 && hopT < 1 ? 'shock' : 'none'} />
         <TentCard t={t} x={mix(panR[0], chairI[0], hopI)} y={mix(panR[1], chairI[1] - 20, hopI) - Math.sin(hopI * Math.PI) * 260} s={0.95} text="I" sub="126.9" seed={2} feel={hopI > 0 && hopI < 1 ? 'shock' : t > chl - 0.3 && t < seat ? 'happy' : 'none'} />
         {t > chl - 0.4 && t < seat + 0.3 && (
@@ -1211,7 +1265,7 @@ const S13: React.FC<T> = ({t}) => {
     io = wd(13, 'iodine'),
     falls = wd(13, 'falls'),
     mod = wd(13, 'modern');
-  const v = fly(t, [[L(13) - 0.4, 760, 420, 1.3], [hen, 900, 500, 1.15], [num - 0.2, 960, 560, 1.02], [at + 0.5, 1150, 800, 1.35], [io - 0.3, 1320, 880, 1.7], [falls + 0.8, 1320, 870, 1.75], [mod - 0.3, 960, 610, 1.0], [LE(13) + 0.7, 960, 600, 1.02]]);
+  const v = fly(t, [[L(13) - 0.4, 760, 420, 1.3], [hen, 900, 500, 1.15], [num - 0.2, 960, 560, 1.02], [at + 0.5, 1150, 800, 1.35], [io - 0.3, 1430, 890, 1.62], [falls + 0.8, 1440, 880, 1.66], [mod - 0.3, 960, 610, 1.0], [LE(13) + 0.7, 960, 600, 1.02]]);
   const wave = (s: string) => {
     const z = EL[s][1];
     return pr(t, num - 0.2 + z * 0.03, num + 0.2 + z * 0.03, lin);
@@ -1239,16 +1293,16 @@ const S13: React.FC<T> = ({t}) => {
         </g>
         <Glints t={t} a={falls + 0.2} x={ix} y={iy} r={140} />
       </Cloth>
-      <Pop t={t} a={y13 - 0.3} b={hen + 0.3} x={960} y={130} s={110} c={GOLD}>
+      <Pop t={t} a={y13 - 0.3} b={hen - 0.15} x={960} y={130} s={110} c={GOLD}>
         1913
       </Pop>
-      <Ribbon t={t} a={hen} b={num - 0.2} x={960} y={130} s={46}>
+      <Ribbon t={t} a={hen + 0.05} b={num - 0.2} x={960} y={130} s={46}>
         Henry Moseley
       </Ribbon>
       <Pop t={t} a={at} b={io - 0.4} x={960} y={1000} s={92} c="#fff" edge={ROSE}>
         atomic number
       </Pop>
-      <g opacity={pr(t, mod - 0.3, mod + 0.2)}>
+      <g opacity={pr(t, mod - 0.05, mod + 0.2)}>
         <rect x={420} y={968} width={1080} height={96} rx={48} fill="#fffaf0" stroke={GOLD} strokeWidth={6} opacity={0.92} />
       </g>
       <Pop t={t} a={mod} b={LE(13) + 0.6} x={960} y={1016} s={66} c={NAVY} edge="#fffaf0">
@@ -1327,12 +1381,12 @@ export const SCENES: Scene[] = [
   {C: S4, k: 'zoom'},
   {C: S5, from: ['#fff2c0', 960, 540]},
   {C: S6, from: ['#ffd23a', 1300, 470]},
-  {C: S7, k: 'dis'},
+  {C: S7, from: ['#fff6e0', 1240, 560]},
   {C: S8, from: ['#3c7fb8', 960, 540]},
   {C: S9, k: 'zoom'},
   {C: S10, from: ['#ffd23a', 1300, 400]},
   {C: S11, from: ['#d6c4ff', 1180, 460]},
-  {C: S12, k: 'dis'},
+  {C: S12, from: ['#fff2c0', 1300, 640]},
   {C: S13, from: ['#e0607e', 960, 540]},
   {C: S14, from: ['#ffd23a', 960, 540]},
 ];

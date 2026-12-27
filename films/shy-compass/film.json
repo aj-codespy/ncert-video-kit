@@ -30,7 +30,8 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Witty, tiptoeing chamber comedy instrumental for an animated film: pizzicato strings, celesta, bassoon, harpsichord and soft tabla at 96 BPM in D major. Prim and smug at first, a held breath and a curious swirl when the needle turns, bright and quickening as the discovery spreads, then a warm, tender close. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore, no vocals, for a polite detective story in a glasshouse, 104 BPM, F minor to F major. Harpsichord, pizzicato strings, clarinet, soft timpani, vibraphone. 0-30s two innocent faces; 30-80s careful clues, one instrument each; 80-105s a masked ball with one unmasked guest; 105-140s waiting, buds, a slow drum; 140-155s the reveal; 155-210s morning light, honest and warm, a small curtsey.",
+  "dips": [],
+  "from": "hidden-white"
  }
 }

@@ -300,22 +300,37 @@ export const Sheet: React.FC<{x: number; y: number; w: number; a?: number; title
       </text>
       {q3 ? (
         (() => {
-          let X = -240,
-            Y = -30;
-          return q3.map((wd, i) => {
-            const w = [...wd].reduce((n, ch) => n + (/[A-Z]/.test(ch) ? 52 : /[il.,!']/.test(ch) ? 22 : /[mw]/.test(ch) ? 60 : 44), 0);
-            if (X + w > 420) {
-              X = -240;
-              Y += 100;
+          /* the browser sets the words of each line; widths are only used to break lines and to place the highlight */
+          const wid = (wd: string) => [...wd].reduce((n, ch) => n + (/[A-Z]/.test(ch) ? 46 : /[il.,!'?]/.test(ch) ? 20 : /[mw]/.test(ch) ? 58 : 40), 0);
+          const lines: {i: number; wd: string; x: number}[][] = [[]];
+          let X = 0;
+          q3.forEach((wd, i) => {
+            const w = wid(wd);
+            if (X > 0 && X + w > 560) {
+              lines.push([]);
+              X = 0;
             }
-            const x0 = X;
-            X += w + 44;
+            lines[lines.length - 1].push({i, wd, x: X});
+            X += w + 20;
+          });
+          return lines.map((ln, r) => {
+            const Y = -30 + r * 100;
             return (
-              <g key={i}>
-                {i === hi && glow > 0 && <rect x={x0 - 16} y={Y - 62} width={w + 32} height={86} rx={20} fill="#ffd23a" opacity={glow} />}
-                {i === hi && glow > 0.5 && <path d={`M${x0} ${Y + 16}H${x0 + w}`} stroke="#b8360f" strokeWidth={8} strokeLinecap="round" />}
-                <text x={x0} y={Y} fontFamily={fontFamily} fontWeight={800} fontSize={64} fill={i === hi && glow > 0.5 ? '#b8360f' : '#16294a'}>
-                  {wd}
+              <g key={r}>
+                {ln.map((o) =>
+                  o.i === hi && glow > 0 ? (
+                    <g key={o.i}>
+                      <rect x={-240 + o.x - 16} y={Y - 62} width={wid(o.wd) + 32} height={86} rx={20} fill="#ffd23a" opacity={glow} />
+                      {glow > 0.5 && <path d={`M${-240 + o.x} ${Y + 16}H${-240 + o.x + wid(o.wd)}`} stroke="#b8360f" strokeWidth={8} strokeLinecap="round" />}
+                    </g>
+                  ) : null,
+                )}
+                <text x={-240} y={Y} fontFamily={fontFamily} fontWeight={800} fontSize={64} fill="#16294a" xmlSpace="preserve">
+                  {ln.map((o, k) => (
+                    <tspan key={o.i} fill={o.i === hi && glow > 0.5 ? '#b8360f' : '#16294a'}>
+                      {(k ? ' ' : '') + o.wd}
+                    </tspan>
+                  ))}
                 </text>
               </g>
             );
@@ -699,7 +714,7 @@ export const Trophy: React.FC<{t: number; x: number; y: number; s?: number; shoe
 export const Bubble: React.FC<{t: number; a: number; b: number; x: number; y: number; s?: number; tail?: [number, number]; children: string}> = ({t, a, b, x, y, s = 52, tail = [-60, 90], children}) => {
   if (t < a || t > b) return null;
   const p = pr(t, a, a + 0.3, back) * (1 - pr(t, b - 0.2, b));
-  const w = children.length * s * 0.6 + s * 1.4,
+  const w = [...children].reduce((n, ch) => n + (/[A-Z]/.test(ch) ? 0.76 : /[ il.,!'?]/.test(ch) ? 0.34 : /[mw]/.test(ch) ? 0.9 : 0.62), 0) * s + s * 1.4,
     h = s * 1.9;
   return (
     <g transform={`translate(${x} ${y + sn(t, 2.1) * 4}) scale(${p})`} stroke={INK} strokeWidth={5} strokeLinejoin="round">

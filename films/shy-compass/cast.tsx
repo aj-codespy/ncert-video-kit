@@ -151,9 +151,13 @@ export const Compass: React.FC<{
                     <ellipse rx={5.6} ry={mood === 'shock' ? 7.6 : 6.4} fill="#fff" stroke={INKY} strokeWidth={1.3} />
                     <circle cx={look * 2.2} cy={mood === 'shock' ? 0 : -0.6} r={mood === 'shock' ? 2.3 : 3} fill={NAVY} />
                     {/* the lid comes down when it is shy or blinks */}
-                    {(shut > 0.02 || mood === 'smug') && (
-                      <path d={`M-6.2 ${-7}H6.2V${mix(mood === 'smug' ? -2.5 : -7, 6.6, shut)}H-6.2Z`} fill="#c62828" stroke={INKY} strokeWidth={1} />
-                    )}
+                    {(shut > 0.02 || mood === 'smug') && (() => {
+                      // a rounded lid: the part of the eye above the line y = ly
+                      const ry = mood === 'shock' ? 7.6 : 6.4,
+                        ly = Math.min(ry * 0.98, mix(mood === 'smug' ? -2.5 : -ry, ry, shut)),
+                        w = 5.6 * Math.sqrt(Math.max(0, 1 - (ly / ry) ** 2));
+                      return <path d={`M${-w} ${ly}A5.6 ${ry} 0 ${ly > 0 ? 1 : 0} 1 ${w} ${ly}Z`} fill="#d9433a" stroke={INKY} strokeWidth={1.2} strokeLinejoin="round" />;
+                    })()}
                     {shut > 0.85 && <path d="M-5 3.5Q0 6.5 5 3.5" stroke={INKY} strokeWidth={1.4} fill="none" strokeLinecap="round" />}
                   </g>
                 ))}

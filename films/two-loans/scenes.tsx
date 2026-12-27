@@ -1,6 +1,6 @@
 // "Why Did One Loan Help and the Other Hurt?"  One scene per line of script.txt.
 import React from 'react';
-import {CoinBurst, Confetti, Recap, GOLD, Glow, L, LE, Layer, Motes, Place, Poof, Pop, Sparks, Streaks, Txt, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, rnd, sn, wd, type Scene, type View} from '@kit';
+import {CoinBurst, Confetti, Recap, GOLD, Glow, L, LE, Layer, Motes, Place, Poof, Pop, Rays, Sparks, Streaks, Txt, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, rnd, sn, wd, type Scene, type View} from '@kit';
 import {
   Balance, Bubble, Bug, Burst, Calendar, Cash, Chai, Cloud, Cushion, Deed, Envelope, Frame, GheeTin, Hand, HANDS, INK, IVORY, Laddoo, Ledger, Loop, MAROON, MARIGOLD, NAVY, Net,
   OrderSlip, Oven, Padlock, Paint, Paper, Petals, Plant, PriceTag, FUCHSIA, SAFFRON, Sack, Scooter, Shadow, Shield, ShopSign, Sold, Sprayer, SweetBox, TermCard, Tower, Umbrella, Watch, Who, Word,
@@ -45,7 +45,7 @@ const S0: React.FC<T> = ({t}) => {
     land = wd(0, 'land'),
     why = wd(0, 'Why');
   const v = knock(
-    fly(t, [[0, 1180, 520, 1.45], [one, 1150, 560, 1.32], [emb - 0.2, 1000, 600, 1.12], [emb + 0.6, 520, 700, 1.5], [last - 0.2, 560, 690, 1.5], [last + 0.8, 1300, 600, 1.3], [land + 0.3, 1330, 600, 1.32], [why - 0.3, 1200, 600, 1.08], [LE(0) + 1, 1180, 590, 1.12]]),
+    fly(t, [[0, 1020, 470, 1.5], [one, 1010, 500, 1.4], [emb - 0.2, 1000, 600, 1.12], [emb + 0.6, 520, 700, 1.5], [last - 0.2, 560, 690, 1.5], [last + 0.8, 1300, 600, 1.3], [land + 0.3, 1330, 600, 1.32], [why - 0.3, 1200, 600, 1.08], [LE(0) + 1, 1180, 590, 1.12]]),
     t, broke + 0.2, 6);
   // the cushion: on the sofa, then up into a close-up while the rule is stitched
   const up = pr(t, emb - 0.1, emb + 0.7, eio) * (1 - pr(t, last - 0.3, last + 0.5, eio));
@@ -93,14 +93,22 @@ const S0: React.FC<T> = ({t}) => {
         {up < 0.02 && <Cushion t={t} x={300} y={700} r={68} a={-8} letters={letters} />}
         {/* Dadi */}
         <Who t={t} id="dadi_point" x={1180} y={1030} h={820} mood={t > why - 0.2 ? 'shock' : t > broke ? 'worry' : 'proud'} lx={t > last ? 0.8 : -0.2} a={wag} talk={t < emb ? 0.6 : 0} seed={0.2} />
-        {t > one - 0.1 && t < emb + 0.5 && (
-          <g opacity={1 - pr(t, emb, emb + 0.4)}>
-            <Glow x={spot('dadi_point', 1180, 1030, 820, ...HANDS.dadi_point)[0]} y={spot('dadi_point', 1180, 1030, 820, ...HANDS.dadi_point)[1] - 20} r={90 * popIn(t, one)} c="#fff2a0" />
-            <Word x={spot('dadi_point', 1180, 1030, 820, ...HANDS.dadi_point)[0] - 80} y={spot('dadi_point', 1180, 1030, 820, ...HANDS.dadi_point)[1] - 40} s={110 * popIn(t, one)} c={MAROON}>
-              1
-            </Word>
-          </g>
-        )}
+        {t > one - 0.1 && t < emb + 0.5 && (() => {
+          const [fx, fy] = spot('dadi_point', 1180, 1030, 820, ...HANDS.dadi_point);
+          return (
+            <g opacity={1 - pr(t, emb, emb + 0.4)}>
+              <Glow x={fx} y={fy - 20} r={70 * popIn(t, one - 0.1)} c="#fff2a0" />
+              <Rays x={fx - 210} y={fy + 20} r={230 * popIn(t, one)} n={14} c="#fff3b0" o={0.75} a={t * 12} />
+              <Burst t={t} x={fx - 210} y={fy + 20} a={one} r={200} />
+              <g transform={`translate(${fx - 210} ${fy + 90}) scale(${popIn(t, one, 0.45)}) rotate(${-8 + sn(t, 0.6) * 4})`}>
+                <Word x={0} y={0} s={210} c={GOLD} edge={MAROON}>
+                  1
+                </Word>
+              </g>
+              <Sparks t={t} n={8} x={fx - 320} y={fy - 120} w={220} h={220} c="#fff6b0" r={14 * popIn(t, one)} />
+            </g>
+          );
+        })()}
       </Set>
       {up > 0.02 && (
         <g opacity={cl(up * 4)}>
@@ -110,7 +118,7 @@ const S0: React.FC<T> = ({t}) => {
       )}
       {fr > 0 && (
         <g opacity={cl(fr * 3)}>
-          <rect width={1920} height={1080} fill="#fff6e4" opacity={0.35} />
+          <rect width={1920} height={1080} fill="#fff6e4" opacity={0.12} />
           <g transform={`translate(0 ${(1 - fr) * 500})`}>
             <path d="M-20 820H1940V1100H-20Z" fill="url(#gWood)" stroke={INK} strokeWidth={6} />
             <path d="M-20 836H1940" stroke="#f2c48a" strokeWidth={8} opacity={0.7} />
@@ -253,23 +261,23 @@ const S2: React.FC<T> = ({t}) => {
           {/* money now ... paid back later */}
           {t > money - 0.1 && (
             <g opacity={1 - split}>
-              <path d={`M1800 380Q${mix(1800, 1200, fly1)} 260 ${mix(1800, px + 30, fly1)} ${mix(380, py - 40, fly1)}`} stroke={INK} strokeWidth={30} fill="none" strokeLinecap="round" />
-              <path d={`M1800 380Q${mix(1800, 1200, fly1)} 260 ${mix(1800, px + 30, fly1)} ${mix(380, py - 40, fly1)}`} stroke={MARIGOLD} strokeWidth={18} fill="none" strokeLinecap="round" />
+              <path d={`M300 300Q${mix(300, 420, fly1)} 200 ${mix(300, px - 6, fly1)} ${mix(300, py - 60, fly1)}`} stroke={INK} strokeWidth={30} fill="none" strokeLinecap="round" />
+              <path d={`M300 300Q${mix(300, 420, fly1)} 200 ${mix(300, px - 6, fly1)} ${mix(300, py - 60, fly1)}`} stroke={MARIGOLD} strokeWidth={18} fill="none" strokeLinecap="round" />
               <Tower x={px + 10} y={py - 10} n={8 * fly1} r={38} gap={9} />
-              <Word x={1560} y={300} s={64} c={MAROON} o={fly1}>
+              <Word x={300} y={250} s={64} c={MAROON} o={fly1}>
                 NOW
               </Word>
               {back1 > 0 && (
                 <g>
-                  <path d={`M${px + 60} ${py + 60}Q1100 1000 1500 900T1720 640`} stroke={NAVY} strokeWidth={14} strokeDasharray="4 30" strokeLinecap="round" fill="none" pathLength={1000} strokeDashoffset={0} opacity={back1} />
-                  <Calendar x={1720} y={560} w={150} text="LATER" a={6} c={SAFFRON} />
+                  <path d={`M${px + 60} ${py + 60}Q1100 1000 1450 960T1700 820`} stroke={NAVY} strokeWidth={14} strokeDasharray="4 30" strokeLinecap="round" fill="none" pathLength={1000} strokeDashoffset={0} opacity={back1} />
+                  <Calendar x={1720} y={720} w={190} text="LATER" a={6} c={SAFFRON} />
                 </g>
               )}
             </g>
           )}
         </Set>
       </g>
-      <Pop t={t} a={cred} b={same - 0.1} x={960} y={170} s={140} c={GOLD} edge={MAROON}>
+      <Pop t={t} a={cred} b={same - 0.1} x={1340} y={250} s={130} c={GOLD} edge={MAROON}>
         CREDIT
       </Pop>
       {/* same sum, same week: the kitchen slides in on the left */}
@@ -448,7 +456,7 @@ const S4: React.FC<T> = ({t}) => {
       </Set>
       {/* the contract, up close: a long page that scrolls */}
       {close > 0 && (
-        <g opacity={cl(close * 3)} transform={`translate(960 ${mix(1400, 560, close)}) rotate(${-3 + sn(t, 4) * 0.6})`}>
+        <g opacity={cl(close * 3)} transform={`translate(1130 ${mix(1400, 560, close)}) rotate(${-3 + sn(t, 4) * 0.6})`}>
           <rect x={-410 + 16} y={-500 + 18} width={820} height={1000} rx={16} fill="#3a2a20" opacity=".2" />
           <clipPath id="c4">
             <rect x={-410} y={-500} width={820} height={1000} rx={16} />
@@ -493,7 +501,7 @@ const S4: React.FC<T> = ({t}) => {
           </g>
         </g>
       )}
-      <Pop t={t} a={print} b={tw} x={960} y={110} s={80} c="#fff" edge={NAVY}>
+      <Pop t={t} a={print} b={tw + 0.4} x={420} y={460} s={68} c="#fff" edge={NAVY} r={-5}>
         the small print
       </Pop>
       {/* the four terms, dealt like cards, then stacked */}
@@ -548,7 +556,7 @@ const S5: React.FC<T> = ({t}) => {
     AY = 1000,
     H = 820;
   const bob = walk > 0 && walk < 1 ? Math.abs(Math.sin(t * 6.5)) * 12 : 0;
-  const v = fly(t, [[L(5) - 0.4, 1350, 600, 1.2], [but - 0.2, 1100, 620, 1.12], [door, 700, 580, 1.25], [cash, 720, 600, 1.2], [keeps - 0.2, 760, 640, 1.42], [kind, 720, 620, 1.36], [LE(5) + 1, 640, 600, 1.2]]);
+  const v = fly(t, [[L(5) - 0.4, 1350, 600, 1.2], [but - 0.2, 1100, 620, 1.12], [door, 700, 580, 1.25], [cash, 720, 560, 1.2], [keeps - 0.2, 760, 530, 1.24], [kind, 720, 530, 1.24], [LE(5) + 1, 660, 560, 1.2]]);
   const open = pr(t, door - 0.2, door + 0.5, eo) * (1 - pr(t, kind + 0.2, kind + 1.2, eio));
   const [px, py] = spot('arjun_stand', AX, AY - bob, H, ...HANDS.arjun_palm);
   const cup = pr(t, tea - 0.1, tea + 0.8, eio),
@@ -569,13 +577,21 @@ const S5: React.FC<T> = ({t}) => {
           <g>
             <defs>
               <linearGradient id="room5" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stopColor="#ffd890" />
+                <stop offset="0" stopColor="#9a5e34" />
+                <stop offset=".35" stopColor="#f0b868" />
                 <stop offset="1" stopColor="#c0783a" />
               </linearGradient>
             </defs>
             <rect x={352} y={356} width={192} height={420} fill="url(#room5)" stroke={INK} strokeWidth={4} />
             <path d="M352 700H544V776H352Z" fill="#a8602a" opacity=".6" />
             <Glow x={450} y={480} r={160} c="#fff2c0" o={0.7} />
+            {/* a marigold toran across the doorway, and a brass lamp glowing inside */}
+            <path d="M462 620q-26 30 -10 56h20q16 -26 -10 -56z" fill="url(#gGold)" stroke={INK} strokeWidth={3} />
+            <Glow x={462} y={600} r={50} c="#fff2a0" o={0.8 + 0.15 * sn(t, 0.7)} />
+            <path d="M472 588q-10 -16 0 -24q10 8 0 24z" fill="#ffb02e" />
+            {[...Array(9)].map((_, i) => (
+              <circle key={i} cx={360 + i * 22} cy={364 + Math.sin((i / 8) * Math.PI) * 26} r={11} fill={i % 2 ? '#ffc21a' : '#f39a1e'} stroke={INK} strokeWidth={2.5} />
+            ))}
             <path d={`M352 356L${mix(544, 420, open)} ${mix(356, 336, open)}V${mix(776, 796, open)}L352 776Z`} fill="#3f7fc2" stroke={INK} strokeWidth={5} />
             <path d={`M362 380L${mix(530, 410, open)} ${mix(380, 362, open)}V${mix(560, 566, open)}L362 560Z`} fill="none" stroke="#2a5a92" strokeWidth={5} />
           </g>
@@ -665,7 +681,8 @@ const S6: React.FC<T> = ({t}) => {
   const eaten = t < guests ? 0 : Math.round(490 * pr(t, guests, nin + 0.3, lin));
   const left = 500 - eaten - (t > uncle + 0.4 ? 10 : 0);
   const grab = kf(t, [[uncle - 0.4, 0], [uncle + 0.1, 1], [uncle + 0.4, 1], [rest + 0.6, 0]]);
-  const sum = pr(t, rep - 0.1, rep + 0.4, eo),
+  const sum = pr(t, rep + 0.15, rep + 0.6, eo),
+    wq = pr(t, int - 0.15, int + 0.25, eo),
     away = pr(t, int + 0.4, int + 1.1, ei);
   const paper = pr(t, sc, back6 + 0.3, eio);
   return (
@@ -727,12 +744,12 @@ const S6: React.FC<T> = ({t}) => {
           {/* she pays back */}
           {sum > 0 && away < 1 && (
             <g transform={`translate(${mix(1250, 2400, away)} ${mix(330, 160, away)}) scale(${0.8 * sum}) rotate(${away * 10})`}>
-              <rect x={-330} y={-80} width={660} height={160} rx={34} fill={IVORY} stroke={INK} strokeWidth={6} />
-              <Txt x={-90} y={26} s={66} c={NAVY}>
+              <rect x={-mix(210, 330, wq)} y={-80} width={mix(420, 660, wq)} height={160} rx={34} fill={IVORY} stroke={INK} strokeWidth={6} />
+              <Txt x={mix(0, -90, wq)} y={26} s={66} c={NAVY}>
                 ₹50,000
               </Txt>
               <Txt x={190} y={26} s={66} c="#e8452f">
-                {t > int - 0.1 ? '+ ₹500' : ''}
+                {wq > 0.5 ? '+ ₹500' : ''}
               </Txt>
             </g>
           )}
@@ -847,9 +864,28 @@ const S8: React.FC<T> = ({t}) => {
       )}
       {close > 0 && (
         <g opacity={cl(close * 4)}>
-          <Set id="lane" v={{cx: 1000, cy: 690, z: 1.55}} blur={0.55} />
+          <Set id="lane" v={{cx: 1000, cy: 690, z: 1.55}} blur={0.28} />
           <Layer v={lv}>
             <Ledger t={t} x={960} y={560} s={1.5} a={-3} tiny={tiny} ring={pr(t, mon + 0.2, mon + 0.9)} />
+            {/* the end of the line is folded under: it flips open on "month" */}
+            {(() => {
+              const op = pr(t, mon - 0.3, mon + 0.05, ei),
+                lift = op > 0 ? 0 : Math.abs(sn(t, 0.9)) * 0.04 * pr(t, end - 0.3, end + 0.3);
+              if (op >= 1) return null;
+              const k = 1 - op - lift;
+              return (
+                <g transform="translate(960 560) rotate(-3) scale(1.5)">
+                  <g transform={`translate(300 0) scale(${k} 1) translate(-300 0)`}>
+                    <rect x={30} y={8} width={270} height={190} fill="#f6eed2" stroke={INK} strokeWidth={5} />
+                    <rect x={30} y={8} width={34} height={190} fill="#e2d5ae" opacity={0.8} />
+                    {[0, 1, 2].map((i) => (
+                      <path key={i} d={`M70 ${68 + i * 56}H290`} stroke="#bcd3e6" strokeWidth={3} />
+                    ))}
+                  </g>
+                  <rect x={300 - 270 * k - 30} y={8} width={30} height={190} fill="#5a3418" opacity={0.12 * k} />
+                </g>
+              );
+            })()}
           </Layer>
           {t > mon && <Burst t={t} x={1200} y={560} a={mon} r={420} c="#e8452f" />}
         </g>
@@ -902,7 +938,7 @@ const S9: React.FC<T> = ({t}) => {
           </g>
         )}
         {t > tw && (
-          <g transform={`translate(1180 690) scale(${popIn(t, tw) * (1 - pr(t, eighty - 0.3, eighty))})`}>
+          <g transform={`translate(1130 690) scale(${popIn(t, tw) * (1 - pr(t, eighty - 0.3, eighty))})`}>
             <rect x={-190} y={-60} width={380} height={120} rx={30} fill={FUCHSIA} stroke="#fff" strokeWidth={6} />
             <Txt x={0} y={22} s={62} c="#fff">12% a year</Txt>
           </g>
@@ -913,11 +949,11 @@ const S9: React.FC<T> = ({t}) => {
       {/* the month counter */}
       {t > every - 0.1 && t < six && (
         <g transform={`translate(960 140) scale(${popIn(t, every - 0.1) * (1 - pr(t, six - 0.3, six))})`}>
-          <rect x={-310} y={-62} width={620} height={124} rx={34} fill={IVORY} stroke={INK} strokeWidth={6} />
-          <Txt x={-130} y={24} s={64} c={NAVY}>
+          <rect x={-350} y={-62} width={720} height={124} rx={34} fill={IVORY} stroke={INK} strokeWidth={6} />
+          <Txt x={-150} y={24} s={64} c={NAVY}>
             {'month ' + m}
           </Txt>
-          <Txt x={180} y={24} s={64} c="#e8452f">
+          <Txt x={190} y={24} s={64} c="#e8452f">
             {'+₹2,500'}
           </Txt>
         </g>
@@ -969,7 +1005,7 @@ const S10: React.FC<T> = ({t}) => {
             <Txt x={0} y={-366} s={40} c="#fff">
               OWED
             </Txt>
-            <Txt x={0} y={-200} s={70} c="#e8452f">
+            <Txt x={0} y={-200} s={56} c="#e8452f">
               ₹80,000
             </Txt>
             {[0, 1, 2].map((i) => (
@@ -987,11 +1023,11 @@ const S10: React.FC<T> = ({t}) => {
                 <Sold x={x} y={y + 40} s={0.8} p={popIn(t, a)} />
               </g>
             ))}
-            <Loop t={t} x={960} y={mix(780, 820, shrink)} rx={mix(820, 330, shrink)} ry={mix(240, 150, shrink)} turn={turn} close={pr(t, debt - 0.2, trap + 0.2)} />
+            <Loop t={t} x={960} y={mix(780, 820, shrink)} rx={mix(680, 330, shrink)} ry={mix(240, 150, shrink)} turn={turn} close={pr(t, debt - 0.2, trap + 0.2)} />
             {t > a3 - 0.3 && <Who t={t} id="arjun_stand" x={960} y={850} h={mix(300, 420, shrink)} mood={t > way ? 'shock' : 'worry'} lx={sn(t, 0.8) * 0.9} seed={0.3} />}
             {[0, 1].map((i) => {
               const g = turn * Math.PI * 2 + i * Math.PI + 0.5,
-                rx = mix(820, 330, shrink),
+                rx = mix(680, 330, shrink),
                 ry = mix(240, 150, shrink);
               return (
                 <g key={i} transform={`translate(${960 + Math.cos(g) * rx} ${mix(780, 820, shrink) + Math.sin(g) * ry - 70})`} opacity={1 - pr(t, debt - 0.3, debt)}>
@@ -1021,7 +1057,7 @@ const S10: React.FC<T> = ({t}) => {
         DEBT TRAP
       </Pop>
       {t > so + 0.3 && (
-        <Txt x={1720} y={1040} s={26} c={NAVY} o={0.85 * pr(t, so + 0.3, so + 0.8)}>
+        <Txt x={1680} y={1030} s={34} c={NAVY} o={0.85 * pr(t, so + 0.3, so + 0.8)}>
           not to scale
         </Txt>
       )}
@@ -1080,13 +1116,13 @@ const S11: React.FC<T> = ({t}) => {
               tilt={tilt}
               left={
                 <g>
-                  {t > month - 0.1 && <Calendar x={-60} y={-80} w={110} text="1" sub="MONTH" a={-6} c={FUCHSIA} />}
+                  {t > month - 0.1 && <Calendar x={-70} y={-90} w={140} text="1" sub="MONTH" a={-6} c={FUCHSIA} />}
                   {t > order - 0.1 && <OrderSlip x={60} y={-90} s={0.38 * popIn(t, order - 0.1)} a={8} />}
                 </g>
               }
               right={
                 <g>
-                  {t > his && <Calendar x={-80} y={-80} w={110} text="6" sub="MONTHS" a={4} c={SAFFRON} />}
+                  {t > his && <Calendar x={-90} y={-90} w={140} text="6" sub="MONTHS" a={4} c={SAFFRON} />}
                   {t > pests - 0.1 && <Bug t={t} x={40} y={-30} s={1.3 * popIn(t, pests - 0.1)} mood="munch" />}
                   {t > weather - 0.1 && <Cloud t={t} x={40} y={-190} s={0.7 * popIn(t, weather - 0.1)} rain={1} />}
                 </g>
@@ -1135,7 +1171,7 @@ const S12: React.FC<T> = ({t}) => {
     paid = wd(12, 'paid'),
     land = wd(12, 'land'),
     home = wd(12, 'home');
-  const v = knock(fly(t, [[L(12) - 0.4, 1120, 500, 1.45], [twice + 0.6, 1100, 520, 1.42], [dadi - 0.2, 520, 620, 1.45], [banned + 0.5, 500, 630, 1.48], [lends - 0.2, 960, 600, 1.1], [paid, 960, 620, 1.12], [land, 900, 680, 1.3], [LE(12) + 1, 880, 690, 1.34]]), t, home, 10);
+  const v = knock(fly(t, [[L(12) - 0.4, 1120, 500, 1.45], [twice + 0.6, 1100, 520, 1.42], [dadi - 0.2, 560, 600, 1.3], [banned + 0.5, 540, 600, 1.32], [lends - 0.2, 960, 600, 1.1], [paid, 960, 620, 1.12], [land, 870, 580, 1.15], [LE(12) + 1, 860, 580, 1.18]]), t, home, 10);
   const MX = 1120,
     MY = 1040,
     H = 880;
@@ -1154,10 +1190,13 @@ const S12: React.FC<T> = ({t}) => {
       <Paint />
       <Set id="haveli" v={v}>
         <Cushion t={t} x={300} y={700} r={68} a={-8} glow={win(t, dadi - 0.1, lends, 0.4)} />
-        {t > dadi - 0.2 && t < lends + 0.2 && (
-          <g opacity={win(t, dadi - 0.2, lends + 0.2, 0.3)}>
-            <Word x={250} y={585} s={34} c="#3e9a3a">
-              lend? not banned
+        {t > dadi - 0.2 && t < lends - 0.3 && (
+          <g opacity={win(t, dadi - 0.2, lends - 0.3, 0.3)}>
+            <Word x={250} y={520} s={42} c="#3e9a3a">
+              lend?
+            </Word>
+            <Word x={250} y={572} s={42} c="#3e9a3a">
+              not banned
             </Word>
           </g>
         )}
@@ -1215,6 +1254,18 @@ const S13: React.FC<T> = ({t}) => {
       <Paint />
       <Set id="coop" v={v}>
         <Glow x={956} y={600} r={380} c="#fff8dc" o={0.55 + 0.1 * sn(t, 2)} />
+        {/* the cooperative bank's own sign over the door */}
+        {t > wd(13, 'cooperative') - 0.2 && t < formal && (
+          <g transform={`translate(1250 ${440 + sn(t, 3) * 2}) scale(${popIn(t, wd(13, 'cooperative') - 0.2, 0.45) * (1 - pr(t, formal - 0.5, formal - 0.1, ei))})`} strokeLinejoin="round">
+            <path d="M-120 -44L-90 -92M120 -44L90 -92" stroke={INK} strokeWidth={5} />
+            <rect x={-200} y={-46} width={400} height={92} rx={20} fill="url(#gIndigo)" stroke={NAVY} strokeWidth={6} />
+            <rect x={-186} y={-34} width={372} height={68} rx={14} fill="none" stroke="#cfe0ff" strokeWidth={3} strokeDasharray="8 7" />
+            <Txt x={0} y={16} s={46} c="#fff">
+              CO-OP BANK
+            </Txt>
+            <Sparks t={t} n={6} x={-200} y={-80} w={400} h={160} c="#ffffff" r={14 * (1 - pr(t, wd(13, 'cooperative') + 0.4, wd(13, 'cooperative') + 1.6))} />
+          </g>
+        )}
         {/* FORMAL SECTOR banner across the porch */}
         {t > formal - 0.2 && (
           <g transform={`translate(1160 ${300}) scale(${popIn(t, formal - 0.2) * (1 - pr(t, four - 0.3, four, ei))} 1)`}>
@@ -1224,10 +1275,10 @@ const S13: React.FC<T> = ({t}) => {
             </Txt>
           </g>
         )}
-        {t > watched - 0.2 && <Shield t={t} x={1700} y={170} s={0.75 * popIn(t, watched - 0.2) * (1 - pr(t, four - 0.3, four, ei))} look={sn(t, 1.6)} />}
+        {t > watched - 0.2 && <Shield t={t} x={1478} y={560} s={0.76 * popIn(t, watched - 0.2) * (1 - pr(t, four - 0.3, four, ei))} look={sn(t, 1.6)} />}
         {/* the old 5% a month, shrinking away */}
         {t > less - 0.6 && shrink < 1 && (
-          <g transform={`translate(${AX + 390} ${AY - H * 0.6}) scale(${(1 - shrink) * popIn(t, less - 0.6)}) rotate(${shrink * 40})`}>
+          <g transform={`translate(${AX + 382} ${AY - H * 0.6}) scale(${(1 - shrink) * popIn(t, less - 0.6)}) rotate(${shrink * 40})`}>
             <rect x={-170} y={-60} width={340} height={120} rx={26} fill="#e8452f" stroke="#fff" strokeWidth={6} />
             <Txt x={0} y={20} s={52} c="#fff">
               5% a month
@@ -1235,7 +1286,7 @@ const S13: React.FC<T> = ({t}) => {
           </g>
         )}
         {t > less + 0.4 && t < four && (
-          <g transform={`translate(${AX + 330} ${AY - H * 0.6}) scale(${popIn(t, less + 0.4)})`}>
+          <g transform={`translate(${AX + 345} ${AY - H * 0.6}) scale(${popIn(t, less + 0.4)})`}>
             <rect x={-150} y={-56} width={300} height={112} rx={26} fill="#3e9a3a" stroke="#fff" strokeWidth={6} />
             <Txt x={0} y={20} s={52} c="#fff">
               far less
@@ -1281,7 +1332,7 @@ const S13: React.FC<T> = ({t}) => {
           </g>
         )}
       </Set>
-      <Pop t={t} a={four} b={words[0] - 0.1} x={1250} y={420} s={70} c="#fff" edge={NAVY} r={-3}>
+      <Pop t={t} a={four} b={words[0] - 0.1} x={1230} y={130} s={70} c="#fff" edge={NAVY} r={-3}>
         four whole words!
       </Pop>
     </g>

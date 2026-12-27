@@ -29,7 +29,8 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Bouncy, sunny Indian sports comedy instrumental for an animated film: pizzicato strings, dhol, tabla, bansuri, plucked guitar and brass stabs at 112 BPM in D major. Smug and strutting for the wall at first, curious and light in the middle, a slow swelling build as the ball bends, then a bright, cheeky finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a warm, dry, witty animated sports story in a sunny garden, 108 BPM, D major, no vocals. Pizzicato strings, marimba, light bansuri flute, acoustic guitar, soft hand percussion, upright bass. 0-20s calm and sly, a teatime tiptoe; 20-45s comic and over-eager, big drums that miss the beat; 45-70s relaxed and neat, light plucks; 70-100s busy running marimba against one lazy bass note, then a held pause for a sudden realisation; 100-145s playful to and fro, high flute then low pluck, again and again; 145-190s airy and curious, steady clockwork, seen from above; 190-215s bright, driving, confident, everything together; 215-225s nearly silent, one soft falling flute note; 225-240s sunny, resolved, with one cheeky last pluck.",
+  "dips": [],
+  "from": "slow-aunt"
  }
 }

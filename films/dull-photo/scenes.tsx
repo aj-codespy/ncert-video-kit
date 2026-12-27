@@ -1,7 +1,7 @@
 // "Why Is Your Photo So Dull?"  One scene per line of script.txt.
 import React from 'react';
 import timing from '@film/data/timing.json';
-import {Bg, Confetti, Cross, Glow, L, LE, Layer, Motes, Pic, Place, Poof, Recap, Spark, Sparks, Txt, back, cl, ei, eio, eo, fly, fontFamily, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
+import {held, Bg, Confetti, Cross, Glow, L, LE, Layer, Motes, Pic, Place, Poof, Recap, Spark, Sparks, Txt, back, cl, ei, eio, eo, fly, fontFamily, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
 import {
   APRICOT,
   Birds,
@@ -1341,7 +1341,7 @@ const S10: React.FC<T> = ({t}) => {
         {t > wd(10, 'Raja') - 0.2 && <Plaque x={IX + IW / 2} y={800 - (1 - popIn(t, wd(10, 'Raja') - 0.2, 0.5)) * 400} a={(1 - popIn(t, wd(10, 'Raja') - 0.2, 0.5)) * 20} s={20} lines={['There Comes Papa', 'Raja Ravi Varma, 1893', 'our simple drawing after it']} />}
         <Kabir t={t} pose="kabir_smile" x={1720} y={1075} gh={640} mood={t > whole ? 'happy' : 'calm'} lx={-0.7} ly={-0.3} />
       </Place>
-      <Word t={t} a={wd(10, 'him')} b={whole - 0.1} x={proj(v, 821, 400)[0]} y={proj(v, 821, 400)[1]} s={70} c={PLUM}>
+      <Word t={t} a={wd(10, 'him')} b={whole - 0.1} x={proj(held(v), 821, 400)[0]} y={proj(held(v), 821, 400)[1]} s={70} c={PLUM}>
         ?
       </Word>
       <Motes t={t} n={30} c="#fff4d8" o={0.5} r={3} />

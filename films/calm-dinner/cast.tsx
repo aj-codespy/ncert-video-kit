@@ -103,10 +103,10 @@ type Eyes = {front?: [number, number, number, number]; side?: [number, number, n
 type Pose = {k: number; foot: P; eyes?: Eyes};
 /** k: how big this picture is drawn compared with bhandari_proud; foot: the point between the feet; eyes in the picture's own pixels */
 export const POSES = {
-  bhandari_proud: {k: 1, foot: [245, 1396], eyes: {front: [246, 186, 39, 12]}},
-  bhandari_horror: {k: 1, foot: [318, 1386], eyes: {front: [318, 175, 36, 12]}},
-  bhandari_catch: {k: 0.92, foot: [470, 1088], eyes: {side: [655, 196, 12]}},
-  bhandari_push: {k: 0.93, foot: [330, 1250], eyes: {side: [670, 190, 12]}},
+  bhandari_proud: {k: 1, foot: [245, 1396], eyes: {front: [246, 188, 40, 14.5], mouth: [246, 263, 30]}},
+  bhandari_horror: {k: 1, foot: [318, 1386], eyes: {front: [318, 177, 38, 14.5]}},
+  bhandari_catch: {k: 0.92, foot: [470, 1088], eyes: {side: [655, 196, 14]}},
+  bhandari_push: {k: 0.93, foot: [330, 1250], eyes: {side: [670, 190, 14]}},
   tara_explain: {k: 0.9, foot: [430, 1272], eyes: {front: [404, 196, 40, 15], brow: '#2b1a14', mouth: [405, 252, 30], lash: true}},
   tara_pull: {k: 0.86, foot: [400, 1186], eyes: {front: [566, 166, 34, 14], brow: '#2b1a14', mouth: [560, 226, 26], lash: true}},
   peacock_strut: {k: 0.62, foot: [1030, 1030]},
@@ -384,9 +384,31 @@ export const Table: React.FC<{t: number; x0: number; x1: number; y: number; st?:
           {[...Array(Math.ceil((x1 - x0) / 120))].map((_, i) => (
             <path key={i} d={`M${x0 + 50 + i * 120} ${y + 8}q-6 50 4 110`} stroke="#e2d8ca" strokeWidth={4} fill="none" />
           ))}
-          {stain > 0.05 && (
-            <path d={`M${sx - 24} ${y}C${sx - 26} ${y + 40 * stain} ${sx - 10} ${y + 70 * stain} ${sx - 14} ${y + 104 * cl(stain * 1.4)}Q${sx} ${y + 118 * cl(stain * 1.4)} ${sx + 12} ${y + 100 * cl(stain * 1.4)}C${sx + 8} ${y + 60 * stain} ${sx + 26} ${y + 30} ${sx + 22} ${y}Z`} fill="url(#cJuice)" />
-          )}
+          {stain > 0.05 &&
+            (() => {
+              // juice soaked into the drape: a wide wet patch with three runs of different lengths, each ending in a bead
+              const k = cl(stain * 1.4),
+                runs: [number, number, number][] = [
+                  [-30, 62, 9],
+                  [-4, 100, 12],
+                  [26, 44, 8],
+                ];
+              return (
+                <g>
+                  <path d={`M${sx - 58} ${y}Q${sx - 50} ${y + 26 * k} ${sx - 30} ${y + 30 * k}Q${sx} ${y + 40 * k} ${sx + 32} ${y + 28 * k}Q${sx + 52} ${y + 20 * k} ${sx + 56} ${y}Z`} fill="url(#cJuice)" opacity={0.55} />
+                  {runs.map(([ox, len, w], i) => {
+                    const L = len * k;
+                    return (
+                      <g key={i}>
+                        <path d={`M${sx + ox - w} ${y}L${sx + ox - w * 0.55} ${y + L}Q${sx + ox} ${y + L + w * 0.5} ${sx + ox + w * 0.55} ${y + L}L${sx + ox + w} ${y}Z`} fill="url(#cJuice)" opacity={0.85} />
+                        <circle cx={sx + ox} cy={y + L + 2} r={w * 0.75} fill="#8a1f5c" opacity={k > 0.3 ? 0.9 : 0} />
+                        <circle cx={sx + ox - w * 0.2} cy={y + L} r={w * 0.22} fill="#fff" opacity={k > 0.3 ? 0.6 : 0} />
+                      </g>
+                    );
+                  })}
+                </g>
+              );
+            })()}
           <rect x={x0 - 8} y={y + 112} width={x1 - x0 + 16} height={6} fill="#f3c34a" opacity=".85" />
         </g>
       )}
@@ -684,7 +706,7 @@ export const Ring: React.FC<{x: number; y: number; r: number; q: number; o?: num
 /** a gold ruler with millimetre marks; mm = pixels per millimetre */
 export const Ruler: React.FC<{x: number; y: number; n: number; mm: number; a?: number}> = ({x, y, n, mm, a = 0}) => (
   <g transform={`translate(${x} ${y}) rotate(${a})`} strokeLinejoin="round">
-    <rect x={-20} y={0} width={n * mm + 40} height={110} rx={10} fill="url(#cGoldV)" stroke={INK} strokeWidth={4} />
+    <rect x={-20} y={0} width={n * mm + 130} height={110} rx={10} fill="url(#cGoldV)" stroke={INK} strokeWidth={4} />
     {[...Array(n + 1)].map((_, i) => (
       <path key={i} d={`M${i * mm} 4v${i % 10 === 0 ? 54 : i % 5 === 0 ? 38 : 24}`} stroke={INK} strokeWidth={i % 5 === 0 ? 4 : 2.6} />
     ))}
@@ -693,7 +715,7 @@ export const Ruler: React.FC<{x: number; y: number; n: number; mm: number; a?: n
         {i}
       </text>
     ))}
-    <text x={n * mm + 10} y={96} textAnchor="end" fontFamily={fontFamily} fontWeight={800} fontSize={22} fill={INK}>
+    <text x={n * mm + 26} y={96} textAnchor="start" fontFamily={fontFamily} fontWeight={800} fontSize={34} fill={INK}>
       cm
     </text>
   </g>
@@ -823,7 +845,7 @@ export const Burst: React.FC<{t: number; a: number; x: number; y: number; r?: nu
         const g = (i / 22) * Math.PI * 2 + rnd(seed) * 2,
           R = r * q,
           fall = q * q * 30;
-        return <circle key={i} cx={x + Math.cos(g) * R} cy={y + Math.sin(g) * R + fall} r={9 * (1 - q * 0.5)} fill={i % 2 ? c : '#ffffff'} />;
+        return <circle key={i} cx={x + Math.cos(g) * R} cy={y + Math.sin(g) * R + fall} r={15 * (1 - q * 0.5)} fill={i % 2 ? c : '#ffffff'} />;
       })}
     </g>
   );

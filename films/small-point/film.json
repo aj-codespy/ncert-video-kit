@@ -29,7 +29,8 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Elegant, mischievous palace hotel comedy instrumental for an animated film: harpsichord, sitar, pizzicato strings, soft tabla and clarinet at 104 BPM in D major. Polite and grand at first, tiptoeing and puzzled in the middle, quick and bright when the answer clicks, a grand flourish near the end, then a dry little final pluck. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny palace comedy about a golden ladle in an animated civics explainer, no vocals, 110 BPM, C major. Harpsichord, pizzicato strings, clarinet, bassoon, light tabla and hand percussion, glockenspiel, a small spoon-on-glass ting as a signature. 0-26s curious and elegant, a small silly surprise, then a hopeful tune for a very small cousin; 26-46s a gracious, slightly too grand palace waltz feel; 46-68s sneaky tiptoe, then a pompous little march that is far too sure of itself; 68-79s smug lounge jazz, very exclusive; 79-91s plain, calm and neutral, then a thoughtful pause; 91-111s joyful and crowded, everybody playing at once, slowly falling asleep; 111-137s neat, clear and hopeful, nine light steps; 137-147s the tune stops, one held low string, careful and tender; 147-178s steady, warm and firm, like a book being opened; 178-187s the palace waltz returns, relaxed; 187-210s busy, light, counting, building; 210-220s a bright happy release; 220-245s warm and quiet, one last little bassoon joke, ending on a single glass ting.",
+  "dips": [],
+  "from": "ninety-cousins"
  }
 }

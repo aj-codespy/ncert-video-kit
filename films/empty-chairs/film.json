@@ -30,7 +30,8 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Elegant, witty chamber waltz for an animated film about a grand dinner: pizzicato strings, celesta, clarinet, harp and a soft piano at 104 BPM in D major. Tidy and playful while the seats are planned, a held breath at the empty chairs, cheeky and bouncy as the French guest objects, rising and triumphant as the chairs fill, then a warm, tender close. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny, elegant birthday lunch comedy, no vocals, 106 BPM, D major. Light chamber jazz: clarinet, pizzicato strings, brushed snare, upright bass, celesta, small paintbrush-on-canvas swishes. 0-26s a confident strolling tune that stops, puzzled, whenever nobody smiles back; 26-52s tiptoe bass, curious, one tiny woodblock like an eyebrow; 52-88s busy and comic, a list that gets longer and longer; 88-104s warm and simple, celesta alone at first; 104-148s a gentle journey through childhood in which each new instrument adds one stroke, family, school, playground, cinema; 148-158s open and free; 158-178s far too proper, a stiff little march, ending in two dry notes and silence; 178-206s soft, wide and respectful, strings and celesta, no national or folk colour; 206-226s ticking, then nearly nothing, one held note; 226-246s the strolling tune comes back and this time everybody joins in, a short silence, and one clean final chord.",
+  "dips": [],
+  "from": "queue-lesson"
  }
 }

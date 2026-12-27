@@ -9,14 +9,27 @@ import {
 type T = {t: number};
 const H = 860; // Meher's height in the home shots; Toffee scales with her
 
-/* a samosa, golden, rolling */
+/* a samosa, golden and crisp, rolling */
 const Samosa: React.FC<{x: number; y: number; a: number; s?: number}> = ({x, y, a, s = 1}) => (
   <g>
-    <ellipse cx={x} cy={y + 2} rx={40 * s} ry={7 * s} fill="#5a2a0e" opacity={0.3} />
-    <g transform={`translate(${x} ${y - 34 * s}) rotate(${a}) scale(${s})`} stroke={INK} strokeWidth={3.4} strokeLinejoin="round">
-      <path d="M0 -40Q6 -38 40 22Q38 30 30 30H-30Q-38 30 -40 22Q-6 -38 0 -40Z" fill="#e8a23a" />
-      <path d="M-26 18Q0 8 26 18" stroke="#b06a1a" strokeWidth={3} fill="none" />
-      <path d="M-8 -22Q-18 -2 -22 10" stroke="#fff3c0" strokeWidth={5} fill="none" strokeLinecap="round" />
+    <defs>
+      <linearGradient id="pSam" x1="0" x2="1" y1="0" y2="1">
+        <stop offset="0" stopColor="#ffd77a" />
+        <stop offset=".5" stopColor="#e9a23e" />
+        <stop offset="1" stopColor="#a8601c" />
+      </linearGradient>
+    </defs>
+    <ellipse cx={x} cy={y + 2} rx={44 * s} ry={8 * s} fill="#5a2a0e" opacity={0.3} />
+    <g transform={`translate(${x} ${y - 30 * s}) rotate(${a}) scale(${s})`} stroke={INK} strokeWidth={3.2} strokeLinejoin="round" strokeLinecap="round">
+      <path d="M0 -46C10 -44 34 -6 44 18C48 30 40 36 28 36C10 37 -10 37 -28 36C-40 36 -48 30 -44 18C-34 -6 -10 -44 0 -46Z" fill="url(#pSam)" />
+      {/* the folded seam, crimped */}
+      <path d="M0 -44C2 -20 4 8 2 36" fill="none" stroke="#9a5618" strokeWidth={3} />
+      <path d="M-4 -34l6 4M-3 -20l6 4M-2 -6l6 4M-1 8l6 4M0 22l6 4" stroke="#9a5618" strokeWidth={2.6} />
+      {/* blisters of the crisp pastry */}
+      {[[-22, 14], [-14, -2], [20, 10], [26, 24], [-28, 26], [12, -8]].map(([cx, cy], i) => (
+        <circle key={i} cx={cx} cy={cy} r={2.8} fill="#c27a2a" stroke="none" />
+      ))}
+      <path d="M-10 -30C-18 -14 -24 0 -28 14" stroke="#fff3c8" strokeWidth={5} fill="none" opacity={0.8} />
     </g>
   </g>
 );
@@ -31,7 +44,7 @@ const Air: React.FC<{t: number; o?: number; lift?: number}> = ({t, o = 0.6, lift
 /* the dining room. Toffee sits at the end of the table, the bell stands on it */
 const TX = 1660,
   TY = 1010,
-  BX = 1352,
+  BX = 1160,
   BY = 630;
 
 /* 0  Toffee is a dog of enormous dignity ... a small brass bell makes dinner. */
@@ -41,16 +54,21 @@ const S0: React.FC<T> = ({t}) => {
     heart = wd(0, 'heart'),
     bell = wd(0, 'bell'),
     din = wd(0, 'dinner');
-  const v = fly(t, [[0, 1352, 560, 1.6], [1.2, 1356, 566, 1.58], [wd(0, 'dignity') + 0.3, 1450, 700, 1.12], [beg - 0.4, 1440, 720, 1.1], [heart - 0.3, 1520, 680, 1.22], [bell - 0.2, 1440, 560, 1.36], [LE(0) + 1, 1420, 540, 1.42]]);
+  const v = fly(t, [[0, BX + 100, 560, 1.6], [1.2, BX + 104, 566, 1.58], [wd(0, 'dignity') + 0.3, 1450, 700, 1.12], [beg - 0.4, 1440, 720, 1.1], [heart - 0.3, 1520, 680, 1.22], [bell - 0.2, 1440, 560, 1.36], [LE(0) + 1, 1420, 540, 1.42]]);
   const sx = mix(900, 2200, pr(t, beg - 0.5, bark + 1.0, lin)),
     [mx, my] = mouthOf('toffee_sit', TX, TY, H),
     hp = popIn(t, heart);
   const [hx, hy] = dAt('toffee_sit', TX, TY, H, 230, 640);
+  const bs = mix(2.3, 0.62, pr(t, 1.0, 2.2, eio));
   return (
     <g>
       <Paint />
       <Stage id="dining" v={v}>
-        <Bell t={t} x={BX} y={BY} s={0.62} shadow halo={pr(t, din - 0.1, din + 0.5) * (0.85 + 0.15 * sn(t, 1.2))} a={t > din ? sn(t - din, 0.5) * 6 * cl(1 - (t - din) / 2) : 0} />
+        {/* the opening: the bell itself, huge, rings; then the camera pulls back and it is a small bell on a big table */}
+        {t < 2.2 && <Glow x={BX} y={BY - 70 * bs} r={260 * bs} c="#ffe48a" o={0.8 * (1 - pr(t, 1.2, 2.2))} />}
+        <Bell t={t} x={BX} y={BY} s={bs} shadow halo={pr(t, din - 0.1, din + 0.5) * (0.85 + 0.15 * sn(t, 1.2))} ring={t < 1.5 ? 1 - t / 1.5 : 0} a={t < 1.7 ? Math.sin(t * 11) * 16 * (1 - t / 1.7) : t > din ? sn(t - din, 0.5) * 6 * cl(1 - (t - din) / 2) : 0} />
+        <Ding t={t} a={0.08} x={BX} y={BY - 70 * bs} r={230} n={4} w={12} />
+        <Ding t={t} a={0.7} x={BX} y={BY - 70 * bs} r={200} n={3} w={10} />
         <Toffee t={t} id="toffee_sit" x={TX} y={TY} h={H} a={t > beg - 0.3 && t < bark + 1 ? -1.5 : 0} />
         {t > wd(0, 'dignity') - 0.2 && t < beg && <Sparks t={t} n={7} x={TX - 260} y={TY - 600} w={360} h={200} />}
         {t > beg - 0.5 && t < bark + 1.2 && <Samosa x={sx} y={TY + 50} a={(sx - 900) * 0.6} s={1.6} />}
@@ -90,33 +108,34 @@ const S1: React.FC<T> = ({t}) => {
     cook = wd(1, 'cook'),
     arg = wd(1, 'argue'),
     dro = wd(1, 'drooling');
-  const v = fly(t, [[ev - 0.5, 1500, 560, 1.4], [eight + 0.2, 1560, 520, 1.45], [ring - 0.6, 1300, 600, 1.08], [app + 0.6, 1300, 620, 1.06], [fif - 0.2, 1170, 600, 1.26], [hil + 1.0, 1200, 600, 1.18], [cook + 0.2, 1240, 560, 1.12], [arg + 0.5, 1300, 600, 1.14], [dro, 1460, 700, 1.36], [LE(1) + 0.6, 1490, 740, 1.5]]);
-  const walk = pr(t, ev + 0.4, ring - 0.2, eo),
-    mx = mix(560, 1150, walk),
-    bob = Math.abs(Math.sin(walk * Math.PI * 5)) * 14 * (walk < 1 ? 1 : 0),
+  const v = fly(t, [[ev - 0.5, 1500, 560, 1.4], [eight + 0.2, 1560, 520, 1.45], [ring - 0.6, 1300, 600, 1.08], [app + 0.6, 1300, 620, 1.06], [fif - 0.2, 1170, 600, 1.26], [hil + 1.0, 1200, 600, 1.18], [cook + 0.2, 1240, 560, 1.12], [arg + 0.5, 1300, 600, 1.14], [dro, 1380, 572, 1.3], [LE(1) + 0.6, 1400, 566, 1.34]]);
+  const walk = pr(t, ev - 0.2, ev + 0.6, eo),
+    mx = mix(940, 980, walk),
+    bob = Math.abs(Math.sin(walk * Math.PI * 2)) * 14 * (walk < 1 ? 1 : 0),
     laughing = t > hil - 0.1 && t < cook - 0.2,
     swing = t > ring && t < ring + 1.8 ? Math.sin((t - ring) * 13) * 26 * (1 - (t - ring) / 1.8) : 0;
   const [hx, hy] = mAt('meher_ring', mx, 1040 - bob, H, HAND.ring[0], HAND.ring[1]);
   const [ox, oy] = mouthOf('toffee_sit', TX, TY, H),
     bowlIn = pr(t, app - 0.15, app + 0.35, back);
+  // she lifts the bell off the table into her hand
+  const lift = pr(t, ring - 0.6, ring - 0.35, eio);
   return (
     <g>
       <Paint />
       <Stage id="dining" v={knock(v, t, app, 8)}>
         <Clock x={1835} y={527} s={0.9} h={8} m={0} />
-        {(t < ring - 0.4) && <Bell t={t} x={BX} y={BY} s={0.62} shadow />}
+        {t < ring - 0.35 && <Bell t={t} x={mix(BX, hx, lift)} y={mix(BY, hy - 20 + 128 * 0.7, lift) - Math.sin(lift * Math.PI) * 40} s={mix(0.62, 0.7, lift)} shadow={lift < 0.1} />}
         {bowlIn > 0 && <Bowl t={t} x={ox + 10} y={TY + 18} s={0.62 * bowlIn} full={1} />}
         <Poof t={t} a={app - 0.1} x={ox} y={TY + 20} r={150} c="#fff3d0" />
         <Toffee t={t} id="toffee_sit" x={TX} y={TY} h={H} />
-        {t > ring - 0.4 && !laughing && <HeldBell t={t} x={hx} y={hy - 20} s={0.7} a={swing} ring={t > ring && t < ring + 1.6 ? 1 : 0} />}
-        {t > ring - 0.4 &&
+        {t > ring - 0.35 && !laughing && <HeldBell t={t} x={hx} y={hy - 20} s={0.7} a={swing} ring={t > ring && t < ring + 1.6 ? 1 : 0} />}
+        {t > ring - 0.35 &&
           (laughing ? (
             <Meher t={t} id="meher_laugh" x={mx + 20} y={1040} h={H} mood="laugh" a={sn(t, 0.5) * 1.5} />
           ) : (
             <Meher t={t} id="meher_ring" x={mx} y={1040 - bob} h={H} mood={t > cook - 0.2 ? 'sly' : 'happy2'} lx={0.8} />
           ))}
-        {t < ring - 0.4 && <Meher t={t} id="meher_ring" x={mx} y={1040 - bob} h={H} mood="happy2" lx={0.8} />}
-        {t < ring - 0.4 && <HeldBell t={t} x={hx} y={hy - 20} s={0.0001} />}
+        {t < ring - 0.35 && <Meher t={t} id="meher_ring" x={mx} y={1040 - bob} h={H} mood="happy2" lx={0.8} />}
         <Ding t={t} a={ring + 0.05} x={hx + 30} y={hy + 90} r={130} />
         <Ding t={t} a={ring + 0.6} x={hx + 30} y={hy + 90} r={115} />
         {/* drool: one drop, all the way down into the bowl */}
@@ -124,8 +143,8 @@ const S1: React.FC<T> = ({t}) => {
         <Drool t={t} a={ring + 0.3} x={ox} y={oy} r={11} fall={TY - oy - 10} />
       </Stage>
       <Air t={t} />
-      <Bubble t={t} x={380} y={330} r={200} p={pr(t, cook - 0.3, cook + 0.1, back) * (1 - pr(t, arg + 0.3, arg + 0.6))} from={[720, 330]}>
-        <g>
+      <Bubble t={t} x={330} y={330} r={165} p={pr(t, cook - 0.3, cook + 0.1, back) * (1 - pr(t, arg + 0.3, arg + 0.6))} from={[560, 300]}>
+        <g transform="scale(.8)">
           {[-50, -15, 20, 55].map((d, i) => (
             <path key={d} d={`M${d - 12} 112q12 ${-30 - 8 * sn(t, 0.3, i / 4)} 24 0Z`} fill="#5d8cf0" stroke="#2a4ab0" strokeWidth={2} />
           ))}
@@ -135,7 +154,7 @@ const S1: React.FC<T> = ({t}) => {
           <No t={t} a={cook + 0.2} x={0} y={-10} s={0.9} />
         </g>
       </Bubble>
-      <Word t={t} a={eight - 0.1} b={ring - 0.5} x={960} y={150} s={72}>
+      <Word t={t} a={eight - 0.1} b={ring - 0.5} x={1500} y={240} s={64}>
         8:00 PM
       </Word>
     </g>
@@ -152,9 +171,9 @@ const S2: React.FC<T> = ({t}) => {
     sound = wd(2, 'sound');
   // a replay: the moment of the ding, run again slowly
   const rw = pr(t, L(2) - 0.2, why + 0.3, eio);
-  const v = fly(t, [[L(2) - 0.5, 1490, 760, 1.58], [why + 0.3, 1400, 560, 1.28], [ding - 0.3, 1380, 520, 1.34], [sight + 0.3, 1440, 540, 1.3], [how - 0.2, 1470, 600, 1.42], [LE(2) + 0.6, 1490, 610, 1.56]]);
+  const v = fly(t, [[L(2) - 0.5, 1400, 566, 1.34], [why + 0.3, 1380, 520, 1.24], [ding - 0.3, 1360, 512, 1.28], [sight + 0.3, 1420, 520, 1.26], [how - 0.2, 1420, 520, 1.3], [LE(2) + 0.6, 1430, 525, 1.34]]);
   const [ox, oy] = mouthOf('toffee_sit', TX, TY, H);
-  const [hx, hy] = mAt('meher_ring', 1150, 1040, H, HAND.ring[0], HAND.ring[1]);
+  const [hx, hy] = mAt('meher_ring', 980, 1040, H, HAND.ring[0], HAND.ring[1]);
   const bar = {x0: 420, x1: 1500, y: 930};
   const head = mix(bar.x0, bar.x1, pr(t, ding - 0.5, LE(2), lin));
   const markA = bar.x0 + 60,
@@ -170,8 +189,8 @@ const S2: React.FC<T> = ({t}) => {
           <Bowl t={t} x={ox + 10 + rw * 400} y={TY + 18} s={0.62} />
         </g>
         <HeldBell t={t} x={hx} y={hy - 20} s={0.7} a={t > ding ? Math.sin((t - ding) * 9) * 22 * cl(1 - (t - ding) / 2) : -8} ring={t > ding && t < ding + 1.4 ? 1 : 0} />
-        <Meher t={t} id="meher_ring" x={1150} y={1040} h={H} mood={t > how ? 'worry' : 'sly'} lx={0.9} ly={0.3} />
-        <Ding t={t} a={ding} x={hx + 30} y={hy + 90} r={170} n={4} />
+        <Meher t={t} id="meher_ring" x={980} y={1040} h={H} mood={t > how ? 'worry' : 'sly'} lx={0.9} ly={0.3} />
+        <Ding t={t} a={ding} x={hx + 30} y={hy + 90} r={115} n={4} />
         {/* the ding travels to his ear, then his mouth waters */}
         {t > ding && t < ding + 1.2 && (
           <g opacity={1 - pr(t, ding + 0.9, ding + 1.2)}>
@@ -206,27 +225,27 @@ const S2: React.FC<T> = ({t}) => {
         <rect x={bar.x0} y={bar.y - 6} width={Math.max(0, head - bar.x0)} height={12} rx={6} fill="#ffb02e" />
         <circle cx={head} cy={bar.y} r={14} fill="#e8553f" stroke="#fff" strokeWidth={4} />
         <g transform={`translate(${markA} ${bar.y - 40})`}>
-          <Bell t={t} x={0} y={14} s={0.36} ring={t > ding && t < ding + 1 ? 1 : 0} />
+          <Bell t={t} x={0} y={30} s={0.56} ring={t > ding && t < ding + 1 ? 1 : 0} />
         </g>
         <g transform={`translate(${markB} ${bar.y - 44}) scale(${t > ding + 0.5 ? 1 + 0.25 * Math.exp(-(t - ding - 0.5) * 4) : 0.8})`} opacity={t > ding + 0.5 ? 1 : 0.3}>
-          <Drop x={0} y={0} r={26} />
+          <Drop x={0} y={0} r={36} />
           {t > ding + 0.5 && <Glow x={0} y={0} r={60} c="#bfeaff" o={0.6} />}
         </g>
         <g transform={`translate(${markC} ${bar.y - 14})`} opacity={0.35 + 0.65 * pr(t, bef, bef + 0.4) * (0.6 + 0.4 * sn(t, 0.8))}>
-          <Bowl t={t} x={0} y={0} s={0.34} steam={0} />
+          <Bowl t={t} x={0} y={4} s={0.5} steam={0} />
         </g>
         <path d={`M${markB + 40} ${bar.y + 36}H${markC - 50}`} stroke={NAVY} strokeWidth={4} strokeDasharray="8 12" opacity={pr(t, bef, bef + 0.5)} />
         <Txt x={(markB + markC) / 2} y={bar.y + 60} s={40} c={NAVY} o={pr(t, bef, bef + 0.5)}>
           still waiting for the bowl
         </Txt>
-        <Txt x={bar.x1 + 40} y={bar.y - 64} s={24} c="#7a5a3a" anchor="end">
+        <Txt x={bar.x1 + 30} y={bar.y + 64} s={30} c="#7a5a3a" anchor="end">
           not to scale
         </Txt>
       </g>
       <Pop t={t} a={how} x={1180} y={190} s={200} c="#ffc93a" r={-6}>
         ?
       </Pop>
-      <Word t={t} a={sound} x={1600} y={560} s={56} r={-3}>
+      <Word t={t} a={sound} x={1190} y={340} s={56} r={-3}>
         a sound?
       </Word>
     </g>
@@ -237,9 +256,9 @@ const S2: React.FC<T> = ({t}) => {
 /* footprints of the person bringing food: a shoe, left and right */
 const Step: React.FC<{x: number; y: number; o: number; left: boolean}> = ({x, y, o, left}) =>
   o <= 0 ? null : (
-    <g transform={`translate(${x} ${y}) rotate(${left ? -4 : 4}) scale(1.5)`} opacity={o * 0.85}>
-      <path d="M2 -16Q30 -20 40 -6Q44 6 30 12Q10 16 2 12Z" fill="#7a4a2a" />
-      <path d="M-34 -10Q-22 -16 -12 -10Q-8 0 -12 10Q-22 14 -34 8Q-40 0 -34 -10Z" fill="#7a4a2a" />
+    <g transform={`translate(${x} ${y}) rotate(${left ? -4 : 4}) scale(1.7)`} opacity={o * 0.9}>
+      <path d="M-12 -9Q-14 0 -12 9Q8 12 24 10Q40 9 44 0Q40 -9 24 -10Q8 -12 -12 -9Z" fill="#6a3a1a" stroke="#fff3d6" strokeWidth={1.6} />
+      <path d="M-40 -8Q-44 0 -40 8Q-30 11 -22 8Q-19 0 -22 -8Q-30 -11 -40 -8Z" fill="#6a3a1a" stroke="#fff3d6" strokeWidth={1.6} />
     </g>
   );
 /* a warm sepia wash that fades to colour */
@@ -253,8 +272,8 @@ const S3: React.FC<T> = ({t}) => {
     early = wd(3, 'early'),
     bowl = wd(3, 'bowl'),
     foot = wd(3, 'footsteps');
-  const v = fly(t, [[L(3) - 0.4, 1700, 420, 1.5], [L(3) + 2.2, 1300, 470, 1.22], [nob, 1100, 470, 1.12], [dig + 0.6, 1000, 520, 1.08], [dogs + 0.2, 1260, 760, 1.34], [bowl, 1120, 740, 1.3], [foot, 900, 820, 1.32], [LE(3) + 0.6, 1100, 820, 1.4]]);
-  const DOGS = [1180, 1440, 1700];
+  const v = fly(t, [[L(3) - 0.4, 1700, 420, 1.5], [L(3) + 2.2, 1300, 470, 1.22], [nob, 1100, 470, 1.12], [dig + 0.6, 1000, 520, 1.08], [dogs + 0.2, 1140, 760, 1.3], [bowl, 980, 740, 1.26], [foot, 760, 790, 1.2], [LE(3) + 0.6, 800, 790, 1.24]]);
+  const DOGS = [900, 1110, 1320];
   const step = (i: number) => foot - 0.6 + i * 0.32;
   return (
     <g>
@@ -267,19 +286,19 @@ const S3: React.FC<T> = ({t}) => {
           {t > bowl && <Glow x={620} y={590} r={120 * (1 + 0.1 * sn(t, 0.6))} c="#fff0a8" o={0.8} />}
         </g>
         {DOGS.map((x, i) => {
-          const [lx, ly] = dotLip(x, 1012, 0.95);
+          const [lx, ly] = dotLip(x, 1012, 0.95, true);
           return (
             <g key={i}>
-              <DotDog t={t} x={x} y={1012} s={0.95} o={pr(t, dogs - 0.3 + i * 0.15, dogs + 0.2 + i * 0.15)} />
+              <DotDog t={t} x={x} y={1012} s={0.95} flip o={pr(t, dogs - 0.3 + i * 0.15, dogs + 0.2 + i * 0.15)} />
               <Drool t={t} a={early - 0.2 + i * 0.18} x={lx} y={ly} r={13} fall={190} />
               <Drool t={t} a={bowl + 0.1 + i * 0.12} x={lx} y={ly} r={13} fall={190} />
               <Drool t={t} a={step(1 + i) + 0.1} x={lx} y={ly} r={14} fall={190} />
-              {t > early && t < bowl && <Txt x={lx + 30} y={ly - 70 + sn(t, 0.5, i / 3) * 4} s={60} c="#e8553f" o={pr(t, early + i * 0.18, early + 0.3 + i * 0.18)}>!</Txt>}
+              {t > early && t < bowl && <Txt x={lx + 10} y={ly - 90 + sn(t, 0.5, i / 3) * 4} s={60} c="#e8553f" o={pr(t, early + i * 0.18, early + 0.3 + i * 0.18)}>!</Txt>}
             </g>
           );
         })}
         {[...Array(6)].map((_, i) => (
-          <Step key={i} x={300 + i * 120} y={1020 + (i % 2 ? 26 : 0)} left={i % 2 === 0} o={pr(t, step(i), step(i) + 0.1) * (1 - pr(t, LE(3) + 0.2, LE(3) + 0.6))} />
+          <Step key={i} x={180 + i * 120} y={1030 + (i % 2 ? 34 : 0)} left={i % 2 === 0} o={pr(t, step(i), step(i) + 0.1) * (1 - pr(t, LE(3) + 0.2, LE(3) + 0.6))} />
         ))}
       </Stage>
       <Shafts t={t} x={500} o={0.13} />
@@ -325,7 +344,7 @@ const S4: React.FC<T> = ({t}) => {
     tests = wd(4, 'tests'),
     bis = wd(4, 'biscuit'),
     fount = wd(4, 'fountain');
-  const v = fly(t, [[L(4) - 0.4, 1240, 640, 1.5], [learn + 0.4, 1220, 600, 1.34], [food, 1000, 560, 1.06], [ur + 0.6, 1000, 560, 1.04], [tests, 900, 650, 1.1], [bis + 0.8, 1000, 680, 1.14], [fount + 0.2, 1200, 700, 1.3], [LE(4) + 0.8, 1220, 690, 1.42]]);
+  const v = fly(t, [[L(4) - 0.4, 1240, 640, 1.5], [learn + 0.4, 1220, 600, 1.34], [food - 0.2, 1240, 640, 1.42], [sal + 0.3, 1230, 650, 1.44], [sal + 1.0, 900, 560, 1.05], [ur + 0.6, 920, 560, 1.04], [tests, 900, 650, 1.1], [bis + 0.8, 1000, 640, 1.14], [fount + 0.2, 1000, 600, 1.16], [LE(4) + 0.8, 1010, 600, 1.2]]);
   const [mx, my] = mouthOf('toffee_tilt', KX, KY, H * 1.2),
     [tx, ty] = dAt('toffee_tilt', KX, KY, H * 1.2, 300, 40);
   const MX = 560;
@@ -335,41 +354,43 @@ const S4: React.FC<T> = ({t}) => {
     bx = mix(hx - 500 * (1 - walkIn), mx, fly1),
     by = mix(hy, my, fly1) - Math.sin(fly1 * Math.PI) * 260;
   const cap = pr(t, learn - 0.5, learn, ei),
-    capOff = pr(t, food - 0.3, food + 0.4, eo);
+    capOff = pr(t, learn + 0.15, learn + 0.65, eo);
   const fp = pr(t, fount - 0.4, fount + 0.2, back) * (1 - pr(t, LE(4) + 0.6, LE(4) + 1.2));
-  const diag = pr(t, food - 0.2, food + 0.3) * (1 - pr(t, tests - 0.5, tests - 0.15));
+  const diag = pr(t, sal + 0.7, sal + 1.0) * (1 - pr(t, tests - 0.5, tests - 0.15));
   return (
     <g>
       <Paint />
       <Stage id="kitchen" v={knock(v, t, fount - 0.3, 14)}>
-        <Toffee t={t} id="toffee_tilt" x={KX} y={KY} h={H * 1.2} sq={fp * Math.abs(sn(t, 0.4)) * 0.6} a={t > bis + 1.1 && t < fount ? 3 : 0} />
+        <Toffee t={t} id="toffee_tilt" x={KX} y={KY} h={H * 1.2} sq={fp * Math.abs(sn(t, 0.4)) * 0.6 + (t > food && t < food + 0.5 ? 0.6 * Math.abs(Math.sin((t - food) * 19)) : 0)} a={t > bis + 1.1 && t < fount ? 3 : 0} />
         {t > tests - 0.15 && <Meher t={t} id={t > fount - 0.2 ? 'meher_laugh' : 'meher_ring'} x={MX - 500 * (1 - walkIn)} y={1050} h={H} mood={t > fount - 0.2 ? 'laugh' : 'happy2'} lx={0.8} hop={Math.abs(Math.sin(walkIn * Math.PI * 4)) * 16 * (walkIn < 1 ? 1 : 0)} />}
+        {t > food - 0.25 && t < food + 0.1 && <Biscuit x={mx} y={mix(my - 420, my - 10, pr(t, food - 0.25, food + 0.1, ei))} s={1.1} a={(t - food) * 400} />}
+        {t > food && t < food + 0.6 && <Sparks t={t} n={6} x={mx - 90} y={my - 120} w={180} h={100} />}
         <Drool t={t} a={sal - 0.1} x={mx} y={my} r={15} fall={KY - my - 10} />
         <Drool t={t} a={ur + 0.1} x={mx} y={my} r={13} fall={KY - my - 10} />
         {t > tests - 0.15 && fly1 < 0.86 && <Biscuit x={bx} y={by + 20} s={1.2} a={fly1 * 540 - 20} />}
         <Fountain t={t} x={mx} y={my + 10} p={fp} s={1.1} />
         {/* a graduation cap he does not need */}
         {cap > 0 && capOff < 1 && (
-          <g transform={`translate(${tx + capOff * 300} ${mix(ty - 500, ty, cap) - Math.sin(capOff * Math.PI) * 200}) rotate(${-8 + capOff * 200})`} stroke={NAVY} strokeWidth={4} strokeLinejoin="round">
+          <g transform={`translate(${tx + capOff * 300} ${mix(ty - 500, ty, cap) - Math.sin(capOff * Math.PI) * 200}) rotate(${-8 + capOff * 200}) scale(1.5)`} stroke={NAVY} strokeWidth={4} strokeLinejoin="round">
             <path d="M-90 -20L0 -50L90 -20L0 10Z" fill="#1f2f52" />
             <path d="M-50 -6V20Q0 40 50 20V-6" fill="#1f2f52" />
             <path d="M0 -20L70 0V40" stroke="#ffd23a" strokeWidth={6} fill="none" />
             <circle cx={70} cy={46} r={8} fill="#ffd23a" />
           </g>
         )}
-        <No t={t} a={learn + 0.1} x={tx + 150} y={ty - 60} s={0.7 * (1 - capOff)} />
+        <No t={t} a={learn} x={tx + 150} y={ty - 60} s={0.7 * (1 - capOff)} />
       </Stage>
       <Air t={t} lift={0.06} />
       {/* the reflex, drawn as a pair */}
       {diag > 0 && (
         <g opacity={diag}>
-          <Card t={t} x={330} y={360} s={popIn(t, food)} icon="biscuit" label="US" tone="#e8553f" />
-          <Go a={[460, 360]} b={[650, 360]} p={pr(t, sal - 0.3, sal + 0.2, eo)} />
-          <Card t={t} x={790} y={360} s={popIn(t, sal)} icon="drop" label="UR" tone="#3a7ad8" />
-          <Word t={t} a={us - 0.2} x={330} y={620} s={40} c="#e8553f">
+          <Card t={t} x={340} y={300} s={popIn(t, sal + 0.8) * (1 + 0.08 * Math.exp(-Math.max(0, t - us) * 4) * (t > us ? 1 : 0))} icon="biscuit" label="US" tone="#e8553f" />
+          <Go a={[470, 300]} b={[790, 300]} p={pr(t, sal + 1.0, sal + 1.4, eo)} />
+          <Card t={t} x={930} y={300} s={popIn(t, sal + 1.3) * (1 + 0.08 * Math.exp(-Math.max(0, t - ur) * 4) * (t > ur ? 1 : 0))} icon="drop" label="UR" tone="#3a7ad8" />
+          <Word t={t} a={us - 0.2} x={340} y={530} s={38} c="#e8553f">
             unconditioned stimulus
           </Word>
-          <Word t={t} a={ur - 0.2} x={790} y={720} s={40} c="#3a7ad8">
+          <Word t={t} a={ur - 0.2} x={930} y={530} s={38} c="#3a7ad8">
             unconditioned response
           </Word>
         </g>
@@ -391,7 +412,7 @@ const S5: React.FC<T> = ({t}) => {
     pol = wd(5, 'politely'),
     exp = wd(5, 'explain'),
     neu = wd(5, 'neutral');
-  const v = fly(t, [[L(5) - 0.3, 600, 560, 1.12], [note, 900, 600, 1.05], [tilts, 1080, 640, 1.18], [exp, 1220, 660, 1.42], [neu, 1100, 600, 1.2], [LE(5) + 0.8, 1080, 600, 1.16]]);
+  const v = fly(t, [[L(5) - 0.3, 600, 560, 1.12], [note, 900, 600, 1.05], [tilts, 1080, 600, 1.16], [exp, 1200, 575, 1.3], [neu, 1100, 580, 1.2], [LE(5) + 0.8, 1080, 585, 1.16]]);
   const MX = 720;
   const [fa, fb] = [mAt('meher_flute', MX, 1030, H, 470, 330), mAt('meher_flute', MX, 1030, H, 800, 250)];
   const [mx, my] = mouthOf('toffee_tilt', GX, GY, H * 1.02),
@@ -420,8 +441,8 @@ const S5: React.FC<T> = ({t}) => {
         a new sound
       </Word>
       <g opacity={pr(t, neu - 0.2, neu + 0.2)}>
-        <Card t={t} x={1180} y={220} s={popIn(t, neu - 0.1) * 0.9} icon="note" label="NS" tone="#8a96a8" a={-4} />
-        <Word t={t} a={neu} x={1180} y={470} s={44} c="#5a6678">
+        <Card t={t} x={1600} y={210} s={popIn(t, neu - 0.1) * 0.85} icon="note" label="NS" tone="#8a96a8" a={-4} />
+        <Word t={t} a={neu} x={1600} y={440} s={44} c="#5a6678">
           neutral stimulus
         </Word>
       </g>
@@ -440,7 +461,7 @@ const S6: React.FC<T> = ({t}) => {
     alone = wd(6, 'alone'),
     cs = wd(6, 'stimulus'),
     cr = wd(6, 'response');
-  const v = fly(t, [[L(6) - 0.4, 900, 520, 1.2], [pair + 0.4, 960, 580, 1.06], [again, 1060, 620, 1.1], [met - 0.5, 700, 520, 1.12], [met + 0.3, 560, 460, 1.25], [soon - 0.3, 960, 580, 1.08], [alone + 0.4, 1330, 700, 1.36], [cs - 0.3, 1300, 680, 1.3], [cs + 0.3, 1060, 620, 1.1], [LE(6) + 0.6, 1080, 620, 1.12]]);
+  const v = fly(t, [[L(6) - 0.4, 900, 520, 1.2], [pair + 0.4, 960, 580, 1.06], [again, 1060, 620, 1.1], [met - 0.5, 1150, 500, 1.12], [met + 0.3, 1300, 450, 1.25], [soon - 0.3, 960, 580, 1.08], [alone + 0.4, 1330, 700, 1.36], [cs - 0.3, 1300, 680, 1.3], [cs + 0.3, 1060, 620, 1.1], [LE(6) + 0.6, 1080, 620, 1.12]]);
   const W = 230,
     SP = 290,
     NOW = 1390,
@@ -517,16 +538,17 @@ const S6: React.FC<T> = ({t}) => {
       <Word t={t} a={met - 0.2} b={soon - 0.4} x={1300} y={170} s={56} c="#ff8a3a">
         a metronome too
       </Word>
-      <Word t={t} a={alone - 0.2} b={cs - 0.3} x={960} y={150} s={60}>
+      <Word t={t} a={alone - 0.2} b={cs - 0.3} x={640} y={430} s={60}>
         sound alone
       </Word>
       <g opacity={pr(t, cs - 0.3, cs)}>
-        <Card t={t} x={380} y={640} s={popIn(t, cs - 0.2) * 0.8} icon="bell" label="CS" tone="#e0a030" ring={1} a={-4} />
-        <Word t={t} a={cs} x={380} y={880} s={40} c="#b07010">
+        <Card t={t} x={330} y={640} s={popIn(t, cs - 0.2) * 0.8} icon="bell" label="CS" tone="#e0a030" ring={1} />
+        <Go a={[440, 640]} b={[720, 640]} p={pr(t, cs + 0.2, cr - 0.3, eo)} />
+        <Word t={t} a={cs} x={330} y={860} s={34} c="#b07010">
           conditioned stimulus
         </Word>
-        <Card t={t} x={860} y={640} s={popIn(t, cr - 0.2) * 0.8} icon="drop" label="CR" tone="#3a7ad8" a={3} />
-        <Word t={t} a={cr} x={860} y={970} s={40} c="#3a7ad8">
+        <Card t={t} x={830} y={640} s={popIn(t, cr - 0.2) * 0.8} icon="drop" label="CR" tone="#3a7ad8" />
+        <Word t={t} a={cr} x={830} y={860} s={34} c="#3a7ad8">
           conditioned response
         </Word>
       </g>
@@ -559,7 +581,7 @@ const S7: React.FC<T> = ({t}) => {
     seven = wd(7, 'seven'),
     sig = wd(7, 'signal'),
     ext = wd(7, 'extinction');
-  const v = fly(t, [[L(7) - 0.4, 900, 600, 1.08], [inn + 0.4, 820, 520, 1.22], [food, 1000, 600, 1.08], [sil + 0.5, 1150, 700, 1.2], [one - 0.3, 1300, 640, 1.36], [three + 0.6, 1320, 640, 1.4], [seven, 1260, 620, 1.3], [sig + 0.6, 1280, 600, 1.36], [LE(7) + 0.6, 1200, 600, 1.24]]);
+  const v = fly(t, [[L(7) - 0.4, 900, 600, 1.08], [inn + 0.4, 820, 520, 1.22], [food, 1000, 600, 1.08], [sil + 0.5, 1150, 640, 1.14], [one - 0.3, 1250, 630, 1.16], [three + 0.6, 1280, 625, 1.2], [seven, 1250, 625, 1.16], [sig + 0.6, 1280, 615, 1.2], [LE(7) + 0.6, 1210, 620, 1.14]]);
   const day = t < one ? 1 : t < three ? 1 : t < seven ? 3 : 7,
     fl = (t > one - 0.3 && t < one + 0.3) || (t > three - 0.3 && t < three + 0.3) || (t > seven - 0.3 && t < seven + 0.3) ? 1 : 0;
   const level = t < one ? 0.2 : kf(t, [[one - 0.2, 0.2], [one + 0.4, 0.95], [three - 0.2, 0.9], [three + 0.4, 0.42], [seven - 0.2, 0.4], [seven + 0.5, 0.0]]);
@@ -575,7 +597,7 @@ const S7: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Stage id="hall" v={v}>
-        <Calendar x={905} y={652} s={0.42} day={day} flip={fl * ((t * 3) % 1)} />
+        <Calendar x={905} y={640} s={0.56} day={day} flip={fl * ((t * 3) % 1)} />
         {t > sil - 0.6 && <Bowl t={t} x={bowlX} y={HY - 4} s={0.6} />}
         <HeldBell t={t} x={hx} y={hy - 20} s={0.7} a={swing} ring={ringing ? 1 : 0} />
         <Meher t={t} id="meher_ring" x={MXh} y={HY + 10} h={H} mood={t > seven ? 'happy2' : t > inn ? 'sly' : 'happy'} lx={0.8} />
@@ -583,24 +605,24 @@ const S7: React.FC<T> = ({t}) => {
           <Ding key={i} t={t} a={r} x={hx + 30} y={hy + 90} r={110} c={i > 3 ? '#e8c87a' : '#ffc93a'} />
         ))}
         {turn ? <Toffee t={t} id="toffee_turn" x={HX + 30} y={HY} h={H} flip sq={pr(t, seven - 0.1, seven + 0.3, back) < 1 ? 0.4 : 0} /> : <Toffee t={t} id="toffee_sit" x={HX} y={HY} h={H} />}
-        <Trickle t={t} x={ox} y={oy} on={t > one - 0.2 && t < three + 0.8 ? (t < three - 0.2 ? 1.3 : 0.6) : 0} rate={t < three - 0.2 ? 2.2 : 0.9} fall={HY - oy - 10} />
+        <Trickle t={t} x={ox} y={oy} on={t > one - 0.2 && t < three + 0.8 ? (t < three - 0.2 ? 1.6 : 0.6) : 0} rate={t < three - 0.2 ? 3 : 0.9} fall={HY - oy - 10} />
         <Meter t={t} x={HX + 300} y={HY} h={320} level={level} />
         <Signal x={HX - 130} y={HY - 600} s={popIn(t, sig - 0.2) * 0.85} bars={0} cross={pr(t, sig + 0.2, sig + 0.5)} />
         <Bell t={t} x={hx} y={hy} s={0.0001} halo={t > inn - 0.2 && t < week ? 1 : 0} />
       </Stage>
       <Air t={t} lift={0.08} />
       <Glow x={0} y={0} r={1} c="#ffffff" o={0} />
-      <Word t={t} a={inn - 0.1} b={week - 0.2} x={960} y={140} s={64} c="#2f9a4a">
+      <Word t={t} a={inn - 0.1} b={week - 0.2} x={1420} y={190} s={64} c="#2f9a4a">
         innocent?
       </Word>
-      <Word t={t} a={food - 0.2} b={sil - 0.3} x={960} y={140} s={60} c="#e8553f">
+      <Word t={t} a={food - 0.2} b={sil - 0.3} x={1380} y={170} s={60} c="#e8553f">
         bell, no food
       </Word>
       <Mute x={1500} y={300} s={popIn(t, sil - 0.1) * (1 - pr(t, one - 0.6, one - 0.3))} />
-      <Word t={t} a={one - 0.1} b={three - 0.2} x={560} y={170} s={60} c="#3a7ad8">
+      <Word t={t} a={one - 0.1} b={three - 0.2} x={1250} y={170} s={60} c="#3a7ad8">
         a flood
       </Word>
-      <Word t={t} a={three - 0.1} b={seven - 0.2} x={560} y={170} s={60} c="#3a7ad8">
+      <Word t={t} a={three - 0.1} b={seven - 0.2} x={1250} y={170} s={60} c="#3a7ad8">
         a trickle
       </Word>
       <Pop t={t} a={ext} x={1440} y={130} s={100} c="#ffc93a">
@@ -619,7 +641,7 @@ const S8: React.FC<T> = ({t}) => {
     again = wd(8, 'again'),
     asleep = wd(8, 'asleep'),
     rec = wd(8, 'recovery');
-  const v = fly(t, [[L(8) - 0.4, 760, 560, 1.18], [hides, 800, 620, 1.14], [hides + 1.4, 960, 600, 1.06], [once - 0.3, 900, 600, 1.08], [again, 1200, 640, 1.3], [asleep, 1320, 600, 1.42], [LE(8) + 0.6, 1100, 580, 1.2]]);
+  const v = fly(t, [[L(8) - 0.4, 760, 560, 1.18], [hides, 800, 620, 1.14], [hides + 1.4, 960, 600, 1.06], [once - 0.3, 900, 600, 1.08], [again, 1130, 600, 1.2], [asleep, 1120, 600, 1.2], [LE(8) + 0.6, 1060, 590, 1.14]]);
   const MX = 560,
     TX8 = 1230;
   const drawer = pr(t, hides + 0.2, hides + 0.6, eo) * (1 - pr(t, hides + 1.0, hides + 1.3, ei)) + pr(t, once - 0.9, once - 0.5, eo);
@@ -631,7 +653,7 @@ const S8: React.FC<T> = ({t}) => {
     by = holding ? hy - 20 : mix(hy - 20, 600, t < once ? into : 1 - out) - Math.sin((t < once ? into : out) * Math.PI) * 120;
   const dayN = t < hides + 1.2 ? 1 : t < once - 1 ? Math.min(7, 1 + Math.floor((t - hides - 1.2) / ((once - 1 - hides - 1.2) / 7))) : 7;
   const level = kf(t, [[rg, 0], [again, 0.92], [LE(8) + 2, 0.86]]);
-  const laugh = t < hides;
+  const laugh = t < hides || (t > hides + 0.95 && t < once - 0.7);
   const sit = t > again - 0.15;
   const [ox, oy] = sit ? mouthOf('toffee_sit', TX8, HY, H) : mouthOf('toffee_tilt', TX8, HY, H * 1.02);
   const swing = t > rg && t < rg + 1.6 ? Math.sin((t - rg) * 13) * 26 * (1 - (t - rg) / 1.6) : 0;
@@ -639,7 +661,7 @@ const S8: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Stage id="hall" v={v}>
-        <Calendar x={905} y={652} s={0.42} day={dayN} flip={t > hides + 1.2 && t < once - 1 ? (t * 4) % 1 : 0} />
+        <Calendar x={905} y={640} s={0.56} day={dayN} flip={t > hides + 1.2 && t < once - 1 ? (t * 4) % 1 : 0} />
         {/* the coffee table drawer, where the bell spends its week */}
         <g stroke={INK} strokeWidth={4} strokeLinejoin="round">
           <rect x={690} y={668 + drawer * 30} width={140} height={44} rx={6} fill="url(#pWood)" />
@@ -649,7 +671,7 @@ const S8: React.FC<T> = ({t}) => {
         {!holding && t > hides + 0.3 && (t < hides + 0.95 || t > once - 0.6) && <Bell t={t} x={bx} y={by + 128 * 0.7} s={0.7} />}
         {holding && !laugh && <HeldBell t={t} x={bx} y={by} s={0.7} a={swing} ring={t > rg && t < rg + 1.4 ? 1 : 0} />}
         {laugh ? (
-          <Meher t={t} id="meher_laugh" x={MX + 20} y={HY + 10} h={H} mood="laugh" hop={Math.abs(sn(t - vic, 0.6)) * 30 * (1 - pr(t, vic, hides))} />
+          <Meher t={t} id="meher_laugh" x={MX + 20} y={HY + 10} h={H} mood="laugh" hop={Math.abs(sn(t - vic, 0.6)) * 30 * (t < hides ? 1 - pr(t, vic, hides) : 0.3)} />
         ) : (
           <Meher t={t} id="meher_ring" x={MX} y={HY + 10} h={H} mood={t > again ? 'shock' : 'sly'} lx={0.8} />
         )}
@@ -688,7 +710,7 @@ const S9: React.FC<T> = ({t}) => {
     hardly = wd(9, 'hardly'),
     back_ = wd(9, 'backward'),
     nod = wd(9, 'no');
-  const v = fly(t, [[L(9) - 0.4, 1060, 600, 1.1], [until, 1100, 640, 1.05], [lands + 0.3, 1200, 660, 1.1], [del + 0.5, 1150, 620, 1.07], [after, 1080, 620, 1.05], [hardly + 0.8, 1140, 640, 1.08], [nod - 0.5, 1300, 600, 1.24], [LE(9) + 0.6, 1320, 600, 1.32]]);
+  const v = fly(t, [[L(9) - 0.4, 1060, 600, 1.1], [until, 1100, 640, 1.05], [lands + 0.3, 1200, 630, 1.1], [del + 0.5, 1150, 620, 1.07], [after, 1080, 620, 1.05], [hardly + 0.8, 1140, 630, 1.08], [nod - 0.5, 1220, 600, 1.12], [LE(9) + 0.6, 1230, 600, 1.13]]);
   const MX = 560,
     [ox, oy] = mouthOf('toffee_sit', TX, TY, H),
     [hx, hy] = mAt('meher_ring', MX, 1040, H, HAND.ring[0], HAND.ring[1]);
@@ -733,40 +755,43 @@ const S9: React.FC<T> = ({t}) => {
       </Stage>
       <Air t={t} />
       {/* the two orders, as bars: not to scale */}
-      <g opacity={pr(t, order - 0.2, order + 0.3) * (1 - pr(t, nod - 0.6, nod - 0.2))} transform="translate(960 50) scale(.74) translate(-360 -70)">
-        <rect x={360} y={70} width={1240} height={290} rx={36} fill="#fffdf6" stroke={NAVY} strokeWidth={5} opacity={0.95} />
-        <Txt x={1570} y={112} s={32} c="#7a5a3a" anchor="end">
+      <g opacity={pr(t, order - 0.2, order + 0.3) * (1 - pr(t, nod - 0.6, nod - 0.2))} transform={`translate(0 ${(1 - pr(t, order - 0.2, order + 0.4, back)) * -60})`}>
+        <rect x={826} y={46} width={1040} height={300} rx={36} fill="#7a3a10" opacity={0.2} />
+        <rect x={820} y={40} width={1040} height={300} rx={36} fill="#fffdf6" stroke={NAVY} strokeWidth={5} />
+        <Txt x={1826} y={322} s={30} c="#7a5a3a" anchor="end">
           not to scale
         </Txt>
-        <g transform="translate(0 160)">
-          <rect x={560} y={-16} width={mix(0, 620, pr(t, until - 0.4, lands, lin))} height={32} rx={16} fill="#ffc93a" stroke="#b07010" strokeWidth={3} />
-          <Bell t={t} x={520} y={24} s={0.38} />
+        {/* the bell rings until the bowl lands */}
+        <g transform="translate(0 130)">
+          <Bell t={t} x={900} y={40} s={0.56} ring={ring1 ? 1 : 0} />
+          <rect x={960} y={-18} width={mix(0, 500, pr(t, until - 0.4, lands, lin))} height={36} rx={18} fill="#ffc93a" stroke="#b07010" strokeWidth={3} />
           <g opacity={pr(t, lands - 0.1, lands + 0.2)}>
-            <Bowl t={t} x={1240} y={30} s={0.32} steam={0} />
+            <Bowl t={t} x={1530} y={40} s={0.46} steam={0} />
           </g>
           <g opacity={pr(t, best - 0.1, best + 0.2)}>
-            <path d="M1340 0l20 22l40 -46" stroke="#2f9a4a" strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-            <Txt x={1420} y={20} s={58} c="#2f9a4a" anchor="start">
+            <path d="M1576 0l18 20l38 -44" stroke="#2f9a4a" strokeWidth={13} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            <Txt x={1640} y={18} s={50} c="#2f9a4a" anchor="start">
               best
             </Txt>
           </g>
         </g>
-        <g transform="translate(0 260)" opacity={pr(t, after - 0.6, after - 0.2)}>
-          <Bowl t={t} x={600} y={30} s={0.32} steam={0} />
-          <rect x={720} y={-10} width={mix(0, 160, pr(t, r2, r2 + 0.6, lin))} height={20} rx={10} fill="#d8c8a8" stroke="#9a8a70" strokeWidth={3} />
-          <Bell t={t} x={700} y={20} s={0.3} />
+        {/* dinner first, then a feeble ring */}
+        <g transform="translate(0 255)" opacity={pr(t, after - 0.6, after - 0.2)}>
+          <Bowl t={t} x={910} y={34} s={0.46} steam={0} />
+          <Bell t={t} x={1030} y={36} s={0.5} sad />
+          <rect x={1080} y={-12} width={mix(0, 160, pr(t, r2, r2 + 0.6, lin))} height={24} rx={12} fill="#d8c8a8" stroke="#9a8a70" strokeWidth={3} />
           <g opacity={pr(t, hardly - 0.1, hardly + 0.2)}>
-            <path d="M1340 -14l28 28M1368 -14l-28 28" stroke="#e8553f" strokeWidth={12} strokeLinecap="round" />
-            <Txt x={1390} y={20} s={58} c="#e8553f" anchor="start">
+            <path d="M1578 -18l30 30M1608 -18l-30 30" stroke="#e8553f" strokeWidth={12} strokeLinecap="round" />
+            <Txt x={1640} y={14} s={50} c="#e8553f" anchor="start">
               hardly
             </Txt>
           </g>
         </g>
       </g>
-      <Word t={t} a={del - 0.1} b={after - 0.6} x={1150} y={375} s={52} c="#b07010">
+      <Word t={t} a={del - 0.1} b={after - 0.6} x={880} y={420} s={52} c="#b07010">
         delayed conditioning
       </Word>
-      <Word t={t} a={back_ - 0.1} b={nod - 0.6} x={1150} y={375} s={52} c="#8a6a50">
+      <Word t={t} a={back_ - 0.1} b={nod - 0.6} x={880} y={420} s={52} c="#8a6a50">
         backward conditioning
       </Word>
       <g opacity={plate}>
@@ -843,15 +868,23 @@ const S10: React.FC<T> = ({t}) => {
             <Ding t={t} a={tem} x={1860} y={200} r={170} />
             <Ding t={t} a={tem + 0.5} x={1860} y={200} r={150} />
             <g opacity={pr(t, mic - 0.6, mic - 0.2)}>
-              <rect x={300} y={470} width={140} height={150} rx={6} fill="#fff3c8" opacity={0.9} />
-              <Glow x={370} y={545} r={150} c="#fff0a8" o={t > mic ? 0.9 : 0.4} />
-              <Micro t={t} x={370} y={560} s={0.72} on={t > mic ? 1 : 0} />
+              {/* a kitchen window in the wall: frame, warm room light, the microwave on its counter */}
+              <rect x={286} y={452} width={168} height={180} rx={8} fill="#8a4a1e" stroke={INK} strokeWidth={4} />
+              <rect x={298} y={464} width={144} height={156} rx={4} fill="#fff1cf" />
+              <Glow x={370} y={545} r={140} c="#fff0a8" o={t > mic ? 0.9 : 0.45} />
+              <rect x={298} y={588} width={144} height={14} fill="#c98a4a" />
+              <Micro t={t} x={370} y={556} s={0.62} on={t > mic ? 1 : 0} />
+              <path d="M298 464Q330 520 312 620H298Z" fill="#e8553f" opacity={0.85} />
+              <path d="M442 464Q410 520 428 620H442Z" fill="#e8553f" opacity={0.85} />
+              <path d="M370 464V620M298 542H442" stroke="#8a4a1e" strokeWidth={5} opacity={0.5} />
+              <rect x={280} y={626} width={180} height={14} rx={4} fill="#fffaf0" stroke={INK} strokeWidth={3} />
             </g>
             <Ding t={t} a={mic} x={370} y={560} r={150} c="#3fd0a0" />
             <Toffee t={t} id="toffee_sit" x={TXl} y={TYl} h={hl} flip sq={hits.some((a) => t > a + 0.3 && t < a + 0.55) ? 0.5 : 0} />
             {hits.map((a, i) => (
               <Drool key={i} t={t} a={a + 0.35} x={ox} y={oy} r={14} fall={TYl - oy - 8} />
             ))}
+            <Trickle t={t} x={ox} y={oy} on={pr(t, alike, alike + 0.4) * (1 - pr(t, gen + 0.6, gen + 1))} r={12} rate={1.6} fall={TYl - oy - 8} />
           </Stage>
           <Motes t={t} n={24} c="#ffffff" o={0.5} r={3.6} vx={18} />
           {cyc > 0 && cyc < 1 && <Cycle t={t} x={mix(-500, 2400, cyc)} y={980} ring={t > bic && t < bic + 0.8 ? 1 : 0} />}
@@ -864,8 +897,8 @@ const S10: React.FC<T> = ({t}) => {
                 <path d={`M-52 0${[...Array(8)].map((_, k) => `Q${-45 + k * 13} ${(k % 2 ? 1 : -1) * 36 * (0.8 + 0.2 * sn(t, 0.4, i / 3))} ${-39 + k * 13} 0`).join('')}`} stroke={c} strokeWidth={8} fill="none" strokeLinecap="round" />
               </g>
             ))}
-            <Txt x={1440} y={370} s={44} c={NAVY}>
-              = = =
+            <Txt x={1440} y={370} s={48} c={NAVY}>
+              they sound alike
             </Txt>
           </g>
           <Word t={t} a={tem - 0.1} b={mic - 0.2} x={1100} y={150} s={56} c="#b07010">
@@ -884,15 +917,38 @@ const S10: React.FC<T> = ({t}) => {
       ) : (
         <g>
           <Stage id="hall" v={hv}>
-            <Glow x={1870} y={220} r={220} c="#bcd4ff" o={0.4} />
-            <Ding t={t} a={chime - 0.1} x={1870} y={230} r={420} c="#3a4a9c" n={3} deep w={8} />
-            <Ding t={t} a={chime + 0.9} x={1870} y={230} r={380} c="#3a4a9c" n={2} deep w={8} />
-            <Toffee t={t} id="toffee_tilt" x={1380} y={1030} h={H * 1.02} />
+            <Glow x={1893} y={182} r={200} c="#bcd4ff" o={0.5 * pr(t, chime - 0.2, chime + 0.2)} />
+            <Ding t={t} a={chime - 0.1} x={1893} y={182} r={170} c="#3a4a9c" n={3} deep w={7} />
+            <Ding t={t} a={chime + 1.1} x={1893} y={182} r={150} c="#3a4a9c" n={2} deep w={7} />
+            {/* he hears the chime and yawns: nothing to do with dinner */}
+            <g transform={`rotate(${t > noth - 0.3 ? -4 * pr(t, noth - 0.3, noth + 0.2, back) : 0} 1380 730)`}>
+              <Toffee t={t} id="toffee_tilt" x={1380} y={1030} h={H * 1.02} sq={t > noth - 0.3 && t < noth + 1.2 ? -0.35 * Math.sin(pr(t, noth - 0.3, noth + 1.2) * Math.PI) : 0} />
+            </g>
+            {t > noth && <Txt x={1520} y={560 - pr(t, noth, LE(10) + 1) * 80} s={48} c={NAVY} o={Math.sin(pr(t, noth, noth + 1.6) * Math.PI)}>z</Txt>}
+            {t > noth + 0.4 && <Txt x={1560} y={520 - pr(t, noth + 0.4, LE(10) + 1) * 90} s={62} c={NAVY} o={Math.sin(pr(t, noth + 0.4, noth + 2.0) * Math.PI)}>z</Txt>}
             <Meter t={t} x={1080} y={1030} h={300} level={0.03} />
             
           </Stage>
           <Air t={t} lift={0.08} />
-          <Word t={t} a={diff - 0.2} b={dis - 0.3} x={760} y={190} s={56} c="#3a4a9c">
+          {/* the bell's quick bright ring against the clock's slow deep one */}
+          <g opacity={pr(t, diff - 0.3, diff) * (1 - pr(t, dis - 0.4, dis - 0.1))}>
+            {[0, 1].map((i) => (
+              <g key={i} transform={`translate(${440 + i * 340} 300)`}>
+                <circle r={112} fill="#fffdf6" stroke={NAVY} strokeWidth={5} />
+                <path
+                  d={i === 0 ? `M-78 0${[...Array(10)].map((_, k) => `Q${-70 + k * 15.6} ${(k % 2 ? 1 : -1) * 46 * (0.85 + 0.15 * sn(t, 0.3))} ${-62 + k * 15.6} 0`).join('')}` : `M-80 0Q-60 ${-60 * (0.85 + 0.15 * sn(t, 1.4))} -40 0T0 0T40 0T80 0`}
+                  stroke={i === 0 ? '#ffc93a' : '#3a4a9c'}
+                  strokeWidth={i === 0 ? 9 : 14}
+                  fill="none"
+                  strokeLinecap="round"
+                />
+                {i === 0 ? <Bell t={t} x={0} y={-118} s={0.34} /> : <Clock x={0} y={-112} s={0.42} h={8} m={0} />}
+              </g>
+            ))}
+            {/* a drawn 'not equal' sign */}
+            <path d="M584 286h52M584 318h52M624 266L596 338" stroke="#e8553f" strokeWidth={10} strokeLinecap="round" />
+          </g>
+          <Word t={t} a={diff - 0.2} b={dis - 0.3} x={610} y={490} s={56} c="#3a4a9c">
             too different
           </Word>
           <Pop t={t} a={dis - 0.1} x={760} y={170} s={92} c="#8fb4ff" edge="#14284a">
@@ -927,9 +983,9 @@ const S11: React.FC<T> = ({t}) => {
     wat = wd(11, 'watering'),
     turns = wd(11, 'turns'),
     looks = wd(11, 'looks');
-  const v = fly(t, [[L(11) - 0.4, 1420, 640, 1.55], [wri + 0.8, 1380, 640, 1.5], [sup - 0.3, 1000, 600, 1.12], [ping - 0.2, 980, 560, 1.16], [piz, 1060, 520, 1.36], [wat + 0.3, 980, 440, 1.5], [turns - 0.2, 760, 640, 1.12], [looks + 0.3, 520, 760, 1.4], [LE(11) + 0.6, 500, 770, 1.48]]);
+  const v = fly(t, [[L(11) - 0.4, 1150, 470, 1.5], [wri + 0.8, 1120, 480, 1.44], [sup - 0.1, 1000, 600, 1.12], [ping - 0.2, 980, 560, 1.16], [piz, 1060, 520, 1.36], [wat + 0.3, 980, 440, 1.5], [turns - 0.2, 760, 600, 1.12], [looks + 0.3, 640, 600, 1.2], [LE(11) + 0.6, 630, 600, 1.24]]);
   const phoneOn = t > ping - 0.4;
-  const rows = mix(0, 6, pr(t, L(11), sup, lin));
+  const rows = 5 + pr(t, sup - 0.2, sup + 0.2);
   const turned = t > turns + 0.25;
   const [lx, ly] = mAt('meher_phone', SX, SY, H, 482, 336);
   const [px, py] = mAt('meher_phone', SX, SY, H, HAND.phone[0], HAND.phone[1]);
@@ -938,23 +994,14 @@ const S11: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Stage id="study" v={v}>
-        {/* the notebook: on the desk while she writes, then held up high */}
-        {t < sup - 0.4 ? (
-          <g>
-            <Notebook t={t} x={1400} y={660} s={0.5} a={-4} rows={rows} />
-            <g transform={`translate(${1290 + ((rows % 1) * 100) + Math.floor(rows % 3) * 0} ${560 + Math.floor(rows) % 3 * 38 + (rows >= 3 ? 0 : 0)}) rotate(30)`}>
-              <rect x={-6} y={-90} width={12} height={90} rx={5} fill="#e8553f" stroke={INK} strokeWidth={3} />
-              <path d="M-6 0L0 14L6 0Z" fill="#3a1a08" />
-            </g>
-          </g>
-        ) : (
-          !phoneOn && <Notebook t={t} x={nx + 10} y={ny + 70} s={0.34} a={-8} rows={6} />
-        )}
-        {t > sup - 0.4 && (phoneOn ? (
+        {/* her notes, held up proudly; a tick goes on the page when she feels superior */}
+        {!phoneOn && <Notebook t={t} x={nx + 10} y={ny + 70} s={0.42} a={-6} rows={rows} />}
+        {!phoneOn && t > sup - 0.1 && <Sparks t={t} n={8} x={nx - 100} y={ny - 20} w={220} h={160} />}
+        {phoneOn ? (
           <Meher t={t} id="meher_phone" x={SX} y={SY} h={H} mood={t > piz ? 'shock' : 'happy2'} lx={-0.6} ly={0.6} blush={pr(t, wat, wat + 0.4)} />
         ) : (
-          <Meher t={t} id="meher_ring" x={SX} y={SY} h={H} mood="sly" lx={0.5} ly={-0.3} hop={Math.abs(sn(t, 0.7)) * 6} />
-        ))}
+          <Meher t={t} id="meher_ring" x={SX} y={SY} h={H} mood={t > sup - 0.2 ? 'sly' : 'happy2'} lx={0.5} ly={-0.3} hop={t > sup - 0.2 ? Math.abs(sn(t, 0.7)) * 8 : 0} />
+        )}
         {phoneOn && <Phone t={t} x={px + 6} y={py - 50} s={0.62} a={-12} on={pr(t, ping - 0.1, ping + 0.1)} ping={pr(t, app - 0.2, app + 0.2, back)} />}
         <Ding t={t} a={ping} x={px - 10} y={py - 60} r={80} c="#e8553f" />
         <Drool t={t} a={wat - 0.1} x={lx} y={ly} r={12} fall={140} />
@@ -998,11 +1045,12 @@ const S12: React.FC<T> = ({t}) => {
         })}
       </Stage>
       <Air t={t} lift={0.1} />
-      <Bubble t={t} x={1460} y={300} r={210} p={pr(t, L(12), L(12) + 0.4, back) * (1 - pr(t, hund - 1.2, hund - 0.9))} from={[1080, 360]}>
+      <Bubble t={t} x={1560} y={300} r={210} p={pr(t, L(12), L(12) + 0.4, back) * (1 - pr(t, hund - 1.2, hund - 0.9))} from={[1080, 360]}>
         <g>
           <ellipse cx={-10} cy={50} rx={130} ry={34} fill="#3a4a56" stroke={NAVY} strokeWidth={5} />
           <rect x={110} y={40} width={110} height={20} rx={10} fill="#3a4a56" stroke={NAVY} strokeWidth={4} />
-          <Phone t={t} x={-10} y={20} s={0.42} a={80} on={1} />
+          <Phone t={t} x={-10} y={-40} s={0.85} a={-8} on={1} ping={1} />
+          <path d="M-60 40q6 -18 0 -36M44 40q6 -18 0 -36" stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.7} />
           <No t={t} a={cook} x={-10} y={10} s={0.8} />
         </g>
       </Bubble>
@@ -1014,14 +1062,15 @@ const S12: React.FC<T> = ({t}) => {
       {/* the same pair, twice */}
       {diag > 0 && (
         <g opacity={diag}>
-          <rect x={1060} y={110} width={790} height={640} rx={40} fill="#fffdf6" stroke={NAVY} strokeWidth={5} opacity={0.94} />
-          <Card t={t} x={1220} y={250} s={0.62 * popIn(t, hund + 0.4)} icon="bell" />
-          <Go a={[1320, 250]} b={[1510, 250]} p={pr(t, hund + 0.6, hund + 0.9, eo)} w={14} />
-          <Card t={t} x={1660} y={250} s={0.62 * popIn(t, hund + 0.8)} icon="bowl" />
-          <Card t={t} x={1220} y={560} s={0.62 * popIn(t, same - 0.1)} icon="phone" />
-          <Go a={[1320, 560]} b={[1510, 560]} p={pr(t, same + 0.1, same + 0.4, eo)} w={14} />
-          <Card t={t} x={1660} y={560} s={0.62 * popIn(t, same + 0.3)} icon="pizza" />
-          <Txt x={1455} y={420} s={46} c={NAVY} o={pr(t, same + 0.3, same + 0.6)}>
+          <rect x={1066} y={116} width={790} height={640} rx={40} fill="#7a3a10" opacity={0.2} />
+          <rect x={1060} y={110} width={790} height={640} rx={40} fill="#fffdf6" stroke={NAVY} strokeWidth={5} />
+          <Card t={t} x={1225} y={258} s={0.88 * popIn(t, hund + 0.4)} icon="bell" />
+          <Go a={[1330, 258]} b={[1520, 258]} p={pr(t, hund + 0.6, hund + 0.9, eo)} w={14} />
+          <Card t={t} x={1675} y={258} s={0.88 * popIn(t, hund + 0.8)} icon="bowl" />
+          <Card t={t} x={1225} y={592} s={0.88 * popIn(t, same - 0.1)} icon="phone" />
+          <Go a={[1330, 592]} b={[1520, 592]} p={pr(t, same + 0.1, same + 0.4, eo)} w={14} />
+          <Card t={t} x={1675} y={592} s={0.88 * popIn(t, same + 0.3)} icon="pizza" />
+          <Txt x={1455} y={442} s={56} c="#e8553f" o={pr(t, same + 0.3, same + 0.6)}>
             same pair
           </Txt>
         </g>
@@ -1037,7 +1086,7 @@ const S12: React.FC<T> = ({t}) => {
           })}
         </g>
       )}
-      <Word t={t} a={your} b={now + 1.2} x={960} y={150} s={64} c="#e8553f">
+      <Word t={t} a={your} b={now + 1.2} x={1460} y={190} s={64} c="#e8553f">
         your mouth?
       </Word>
     </g>
@@ -1054,11 +1103,11 @@ const S13: React.FC<T> = ({t}) => {
     silly = wd(13, 'silly'),
     ready = wd(13, 'ready'),
     food = wd(13, 'food');
-  const v = fly(t, [[L(13) - 0.4, 700, 500, 1.3], [told, 820, 520, 1.12], [right + 0.4, 960, 520, 1.04], [clas - 0.2, 960, 480, 1.04], [silly, 1080, 640, 1.2], [ready + 0.3, 1120, 680, 1.36], [LE(13) + 0.6, 1130, 690, 1.42]]);
+  const v = fly(t, [[L(13) - 0.4, 640, 500, 1.3], [told, 820, 520, 1.12], [right + 0.4, 960, 520, 1.04], [clas - 0.2, 960, 480, 1.04], [silly, 1080, 640, 1.2], [ready + 0.3, 1120, 680, 1.36], [LE(13) + 0.6, 1130, 690, 1.42]]);
   const TXt = 1180,
     TYt = 1000;
   const [cx, cy] = cheekOf('toffee_sit', TXt, TYt, H);
-  const BXt = 760,
+  const BXt = 520,
     BYt = 602;
   const arrow = pr(t, told - 0.1, told + 0.7, eio);
   const ticks = Math.floor(pr(t, told + 0.8, right + 0.3, lin) * 12);
@@ -1068,7 +1117,12 @@ const S13: React.FC<T> = ({t}) => {
       <Paint />
       <Stage id="terrace" v={v}>
         <Bell t={t} x={BXt} y={BYt} s={0.8} shadow halo={0.5 + 0.3 * sn(t, 1.4)} a={t > never && t < never + 1 ? sn(t, 0.3) * 6 : 0} />
-        <Toffee t={t} id="toffee_sit" x={TXt} y={TYt} h={H} glow={pr(t, ready - 0.3, ready + 0.3) * (0.8 + 0.2 * sn(t, 0.7))} sq={t > silly && t < silly + 0.4 ? -0.4 : 0} />
+        {/* "It is not silly": he turns and gives us a look */}
+        {t > silly - 0.25 && t < ready - 1.0 ? (
+          <Toffee t={t} id="toffee_turn" x={TXt} y={TYt} h={H} sq={t < silly + 0.15 ? 0.4 : 0} />
+        ) : (
+          <Toffee t={t} id="toffee_sit" x={TXt} y={TYt} h={H} glow={pr(t, ready - 0.3, ready + 0.3) * (0.8 + 0.2 * sn(t, 0.7))} />
+        )}
         {t > silly && <Sparks t={t} n={8} x={TXt - 300} y={TYt - 560} w={300} h={160} />}
         <Drool t={t} a={ready - 0.2} x={mouthOf('toffee_sit', TXt, TYt, H)[0]} y={mouthOf('toffee_sit', TXt, TYt, H)[1]} r={14} fall={TYt - mouthOf('toffee_sit', TXt, TYt, H)[1] - 10} />
       </Stage>
@@ -1098,9 +1152,9 @@ const S13: React.FC<T> = ({t}) => {
           {[...Array(12)].map((_, i) =>
             i < ticks ? (
               i === 7 ? (
-                <path key={i} d={`M${640 + i * 58} 386l26 26M${666 + i * 58} 386l-26 26`} stroke="#e8553f" strokeWidth={9} strokeLinecap="round" />
+                <path key={i} d={`M${592 + i * 66} 384l34 34M${626 + i * 66} 384l-34 34`} stroke="#e8553f" strokeWidth={11} strokeLinecap="round" />
               ) : (
-                <path key={i} d={`M${636 + i * 58} 398l12 14l22 -28`} stroke="#2f9a4a" strokeWidth={9} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+                <path key={i} d={`M${590 + i * 66} 402l14 17l28 -36`} stroke="#2f9a4a" strokeWidth={11} fill="none" strokeLinecap="round" strokeLinejoin="round" />
               )
             ) : null,
           )}
@@ -1120,10 +1174,10 @@ const S13: React.FC<T> = ({t}) => {
           </Pop>
         </g>
       )}
-      <Word t={t} a={silly - 0.1} b={ready - 0.3} x={600} y={240} s={60} c="#2f9a4a">
+      <Word t={t} a={silly - 0.1} b={ready - 1.0} x={1440} y={230} s={60} c="#2f9a4a">
         not silly
       </Word>
-      <Word t={t} a={ready - 0.1} x={620} y={240} s={56} c="#e8553f">
+      <Word t={t} a={ready - 0.6} x={1440} y={230} s={56} c="#e8553f">
         a body getting ready
       </Word>
     </g>
@@ -1136,28 +1190,33 @@ const S14: React.FC<T> = ({t}) => {
     two = wd(14, 'two'),
     emb = wd(14, 'embarrassed'),
     dog = wd(14, 'dog');
-  const v = fly(t, [[L(14) - 0.5, 1352, 560, 1.6], [L(14) + 1.0, 1356, 566, 1.56], [rg, 1300, 620, 1.1], [two + 0.4, 1380, 600, 1.14], [emb, 1300, 600, 1.12], [dog, 1400, 600, 1.18], [LE(14) + 4, 1420, 600, 1.24]]);
-  const MX = 1120;
-  const picked = t > rg - 0.6;
+  const v = fly(t, [[L(14) - 0.5, BX + 100, 524, 1.6], [L(14) + 1.0, BX + 104, 528, 1.56], [rg, 1300, 620, 1.1], [two + 0.4, 1380, 600, 1.14], [emb, 1300, 600, 1.12], [dog, 1400, 600, 1.18], [LE(14) + 4, 1420, 600, 1.24]]);
+  // she walks up to the table, lifts the bell and rings it, exactly as on the first evening
+  const walk = pr(t, L(14) - 0.3, rg - 0.8, eo),
+    MX = mix(640, 980, walk),
+    bob = Math.abs(Math.sin(walk * Math.PI * 4)) * 14 * (walk < 1 ? 1 : 0);
+  const lift = pr(t, rg - 0.75, rg - 0.45, eio);
+  const picked = t > rg - 0.45;
   const shy = t > two + 0.6;
-  const [hx, hy] = mAt('meher_ring', MX, 1040, H, HAND.ring[0], HAND.ring[1]);
+  const [hx, hy] = mAt('meher_ring', MX, 1040 - bob, H, HAND.ring[0], HAND.ring[1]);
   const [ox, oy] = mouthOf('toffee_sit', TX, TY, H);
-  const [lx, ly] = shy ? mAt('meher_phone', MX, 1040, H, 482, 336) : mAt('meher_ring', MX, 1040, H, 474, 316);
-  const [px, py] = mAt('meher_phone', MX, 1040, H, HAND.phone[0], HAND.phone[1]);
+  const SHX = 870; // she steps back, away from the lamp, when she goes shy
+  const [lx, ly] = shy ? mAt('meher_phone', SHX, 1040, H, 482, 336) : mAt('meher_ring', MX, 1040, H, 474, 316);
+  const [px, py] = mAt('meher_phone', SHX, 1040, H, HAND.phone[0], HAND.phone[1]);
   const swing = t > rg && t < rg + 1.6 ? Math.sin((t - rg) * 13) * 26 * (1 - (t - rg) / 1.6) : 0;
   return (
     <g>
       <Paint />
       <Stage id="dining" v={v}>
         <Clock x={1835} y={527} s={0.9} h={8} m={0} />
-        {!picked && <Bell t={t} x={BX} y={BY} s={0.62} shadow halo={0.6} />}
+        {!picked && <Bell t={t} x={mix(BX, hx, lift)} y={mix(BY, hy - 20 + 128 * 0.7, lift) - Math.sin(lift * Math.PI) * 40} s={mix(0.62, 0.7, lift)} shadow={lift < 0.1} halo={0.6 * (1 - lift)} />}
         <Toffee t={t} id="toffee_sit" x={TX} y={TY} h={H} sq={t > dog ? -0.3 * pr(t, dog, dog + 0.4) : 0} />
         {picked && !shy && <HeldBell t={t} x={hx} y={hy - 20} s={0.7} a={swing} ring={t > rg && t < rg + 1.4 ? 1 : 0} />}
-        {picked && (shy ? (
-          <Meher t={t} id="meher_phone" x={MX} y={1040} h={H} mood="worry" lx={0.6} ly={0.4} blush={pr(t, two + 0.6, emb)} />
+        {shy ? (
+          <Meher t={t} id="meher_phone" x={SHX} y={1040} h={H} mood="worry" lx={0.6} ly={0.4} blush={pr(t, two + 0.6, emb)} />
         ) : (
-          <Meher t={t} id="meher_ring" x={MX} y={1040 + 300 * (1 - pr(t, rg - 0.6, rg - 0.2, eo))} h={H} mood="sly" lx={0.8} />
-        ))}
+          <Meher t={t} id="meher_ring" x={MX} y={1040 - bob} h={H} mood={picked ? 'sly' : 'happy2'} lx={0.8} />
+        )}
         {shy && <Bell t={t} x={px + 10} y={py - 2} s={0.55} a={-20} />}
         <Ding t={t} a={rg} x={hx + 30} y={hy + 90} r={120} />
         <Drool t={t} a={two} x={ox} y={oy} r={15} fall={TY - oy - 10} />
@@ -1165,7 +1224,7 @@ const S14: React.FC<T> = ({t}) => {
         {t > dog && <Sparks t={t} n={10} x={ox - 120} y={oy - 300} w={340} h={200} />}
       </Stage>
       <Air t={t} />
-      <Word t={t} a={L(14) - 0.2} b={rg - 0.4} x={960} y={150} s={72}>
+      <Word t={t} a={L(14) - 0.2} b={rg - 0.4} x={1500} y={140} s={68}>
         8:00 PM
       </Word>
       <Word t={t} a={two} b={emb - 0.2} x={1520} y={200} s={64} c="#3a7ad8">
@@ -1173,7 +1232,7 @@ const S14: React.FC<T> = ({t}) => {
       </Word>
       <Recap
         t={t}
-        a={LE(14) + 1.8}
+        a={LE(14) + 1.2}
         rows={['Food brings drool unlearned: US, then UR.', 'A sound paired with food: CS, then CR.', 'Sound alone, again and again: extinction.', 'Similar sounds work too: generalisation.', 'The sound predicts the food.']}
       />
     </g>
@@ -1192,7 +1251,7 @@ export const SCENES: Scene[] = [
   {C: S8, k: 'dis'},
   {C: S9, from: ['#e8553f', 960, 540]},
   {C: S10, k: 'zoom'},
-  {C: S11, from: ['#ffb02e', 960, 540]},
+  {C: S11, from: ['#ffb02e', 1020, 420]},
   {C: S12, k: 'dis'},
   {C: S13, from: ['#ff9c84', 960, 540]},
   {C: S14, k: 'dis'},

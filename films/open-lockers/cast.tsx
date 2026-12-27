@@ -103,6 +103,8 @@ export const Paint: React.FC = () => (
 /* ---------- people: painted poses, faces drawn here ---------- */
 export type Mood = 'calm' | 'happy' | 'shock' | 'worry' | 'sly' | 'laugh' | 'focus' | 'grin' | 'hold';
 type Pose = {ax: number; front: boolean; fx: number; fy: number; gap: number; er: number; mx: number; my: number; dir?: number; brows: boolean; skin: string};
+/** drawn eyes and mouths are scaled up from the measured sizes so a feeling reads on a phone */
+const FACE = 1.28;
 const TSKIN = '#d9925e',
   RSKIN = '#d39468';
 export const POSES: Record<string, Pose> = {
@@ -148,7 +150,7 @@ const EyeD: React.FC<{x: number; y: number; r: number; lx: number; ly: number; s
 };
 const FaceD: React.FC<{t: number; p: Pose; mood: Mood; lx: number; ly: number; seed: number; flipped: boolean}> = ({t, p, mood, lx, ly, seed, flipped}) => {
   const shut = blink(t, seed),
-    r = p.er,
+    r = p.er * FACE,
     dirL = flipped ? -lx : lx;
   const browY = mood === 'shock' ? -2.4 : mood === 'worry' ? -1.9 : -1.75,
     tilt = mood === 'worry' ? 16 : mood === 'sly' || mood === 'focus' ? -12 : mood === 'shock' ? 4 : 0;
@@ -468,7 +470,7 @@ export const Stu: React.FC<{
       <g transform={`translate(0 ${hy}) rotate(${sn(t, 3.1, rnd(seed)) * 3}) scale(${flip ? -1 : 1} 1)`}>
         <circle r={40} fill={col} stroke={INK} strokeWidth={3} />
         <circle r={33} fill={gray > 0.5 ? '#e3e6ea' : 'url(#oBadge)'} />
-        <text y={label.length > 2 ? -2 : 1} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={label.length > 2 ? 22 : label.length > 1 ? 27 : 30} fill={NAVY}>
+        <text y={label.length > 2 ? -6 : -4} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={label.length > 2 ? 21 : label.length > 1 ? 26 : 29} fill={NAVY}>
           {label}
         </text>
         <BadgeFace t={t} feel={feel} seed={seed} look={look} />
@@ -478,28 +480,32 @@ export const Stu: React.FC<{
 };
 const BadgeFace: React.FC<{t: number; feel: Feel; seed: number; look: number}> = ({t, feel, seed, look}) => {
   const shut = blink(t, seed * 1.7 + 0.4) > 0.6 || feel === 'proud';
+  const lx = look * 1.6;
   return (
-    <g transform="translate(0 14)">
+    <g transform="translate(0 10)">
       {[-1, 1].map((d) =>
         (feel === 'wink' && d > 0) || feel === 'happy' || shut ? (
-          <path key={d} d={`M${d * 10 - 4} 0q4 ${feel === 'happy' || (feel === 'wink' && d > 0) ? -5 : 3} 8 0`} stroke={NAVY} strokeWidth={2.4} fill="none" strokeLinecap="round" />
+          <path key={d} d={`M${d * 11 - 6} 1q6 ${feel === 'happy' || (feel === 'wink' && d > 0) ? -7 : 4} 12 0`} stroke={NAVY} strokeWidth={3} fill="none" strokeLinecap="round" />
         ) : (
           <g key={d}>
-            <ellipse cx={d * 10} cy={0} rx={feel === 'shock' ? 4.2 : 3.4} ry={feel === 'shock' ? 5.2 : 4.2} fill={NAVY} />
-            {feel === 'bored' && <path d={`M${d * 10 - 5} -2h10`} stroke={NAVY} strokeWidth={2.4} />}
+            <ellipse cx={d * 11} cy={0} rx={feel === 'shock' ? 5.6 : 4.8} ry={feel === 'shock' ? 7 : 6} fill={NAVY} />
+            <circle cx={d * 11 + 1.6 + lx} cy={-2.2} r={1.7} fill="#fff" />
+            {feel === 'bored' && <path d={`M${d * 11 - 6} -2h12`} stroke={NAVY} strokeWidth={3} />}
+            {feel === 'sad' && <path d={`M${d * 11 - 6} ${-8 - d * 2}L${d * 11 + 6} ${-8 + d * 2}`} stroke={NAVY} strokeWidth={2.4} strokeLinecap="round" />}
           </g>
         ),
       )}
       {feel === 'shock' ? (
-        <ellipse cy={10} rx={3} ry={4} fill={NAVY} />
+        <ellipse cy={13} rx={4.5} ry={5.5} fill="#7a1f2a" stroke={NAVY} strokeWidth={1.6} />
       ) : feel === 'sad' ? (
-        <path d="M-5 11Q0 7 5 11" stroke={NAVY} strokeWidth={2.2} fill="none" strokeLinecap="round" />
+        <path d="M-8 16Q0 9 8 16" stroke={NAVY} strokeWidth={2.8} fill="none" strokeLinecap="round" />
       ) : feel === 'bored' ? (
-        <path d="M-4 10H4" stroke={NAVY} strokeWidth={2.2} strokeLinecap="round" />
+        <path d="M-6 13H6" stroke={NAVY} strokeWidth={2.8} strokeLinecap="round" />
+      ) : feel === 'happy' || feel === 'proud' || feel === 'wink' ? (
+        <path d="M-9 9Q0 10 9 9Q7 19 0 19Q-7 19 -9 9Z" fill="#7a1f2a" stroke={NAVY} strokeWidth={2} strokeLinejoin="round" />
       ) : (
-        <path d="M-6 7Q0 13 6 7" stroke={NAVY} strokeWidth={2.2} fill="none" strokeLinecap="round" />
+        <path d="M-8 10Q0 17 8 10" stroke={NAVY} strokeWidth={2.8} fill="none" strokeLinecap="round" />
       )}
-      {look !== 0 && null}
     </g>
   );
 };

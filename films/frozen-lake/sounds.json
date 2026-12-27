@@ -1,4 +1,6 @@
 [
+  {"on": "0:On", "plus": -0.45, "play": "whoosh", "with": [0.5], "gain": 0.35},
+  {"on": "0:three", "plus": -0.2, "play": "whoosh", "with": [0.9], "gain": 0.3},
   {"on": "0:three", "play": "pop", "with": [520, 0.12], "gain": 0.3, "times": 8, "every": 0.14},
   {"on": "0:lake", "play": "ding", "with": [784], "gain": 0.3, "pan": 0.4},
   {"on": "0:Under", "play": "splat", "gain": 0.45},

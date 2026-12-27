@@ -30,7 +30,8 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Elegant, sly Indian period comedy instrumental for an animated history film: harpsichord, sitar, tabla, pizzicato strings and shehnai at 96 BPM in D minor. Courtly and polite at first, sneaking and cunning in the middle as the plan grows, falling to a slow, quiet, sorrowful passage for the famine and the revolt, then a warm, hopeful, dignified close. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a dry, kind office comedy that turns tender, no vocals, 104 BPM, D major. Plucked strings, bansuri flute, marimba like water drops, clarinet, upright bass, soft hand percussion, light strings. 0-20s tiptoeing, sly, a clock ticking lightly; 20-60s bouncing round a table, a little more crowded each time; 60-85s proud small march with light brass, slightly too pleased with itself; 85-125s the march thins out, a single warm flute, tender and honest, never tragic; 125-145s busy and squabbling, then a sudden stop and soft raindrop marimba; 145-190s wide, warm and hopeful, flute and strings with gentle Rajasthani colour; 190-250s light and flowing, everything returns in good order, ending on one clean chord and a last water drop.",
+  "dips": [],
+  "from": "whose-river"
  }
 }

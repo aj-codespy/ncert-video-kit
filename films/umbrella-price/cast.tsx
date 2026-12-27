@@ -27,7 +27,7 @@ const FACES: Record<Pose, FaceSpec | null> = {
   kabir_slump: null, // the whole gloomy face is painted
   kabir_wise: {x: 440, y: 206, g: 36, r: 13, m: [432, 262], skin: KSKIN},
   neelam_tea: {x: 284, y: 184, g: 47, r: 11.5, m: [286, 256], skin: '#d8996a'},
-  suri_sell: {x: 392, y: 158, g: 34, r: 12.5, m: [394, 251], skin: '#d5935e'},
+  suri_sell: {x: 392, y: 158, g: 34, r: 12.5, m: [396, 263], skin: '#d5935e'},
 };
 /** some poses came out a little bigger on the sheet: this puts every head at the same size */
 const SIZE: Partial<Record<Pose, number>> = {kabir_slump: 0.84, neelam_tea: 1.0, suri_sell: 1.02};
@@ -42,7 +42,7 @@ const FaceOn: React.FC<{t: number; f: FaceSpec; mood: Mood; lx: number; ly: numb
     wo = mood === 'worry',
     cr = mood === 'cross',
     sl = mood === 'sly' || mood === 'smug',
-    r = f.r * (sh ? 1.15 : 1);
+    r = f.r * (f.k ?? 1.4) * (sh ? 1.12 : 1); // big enough to read on a phone: an eye about a sixth of the head
   const browA = wo ? 16 : cr ? -18 : sl ? -10 : 4;
   return (
     <g>
@@ -72,15 +72,15 @@ const FaceOn: React.FC<{t: number; f: FaceSpec; mood: Mood; lx: number; ly: numb
         (sh ? (
           <ellipse cx={f.m[0]} cy={f.m[1] + 4} rx={r * 0.6} ry={r * (0.8 + 0.05 * sn(t, 0.4))} fill="#5e1f2c" />
         ) : mood === 'laugh' || mood === 'grin' ? (
-          <Laugh x={f.m[0]} y={f.m[1] - r * 0.3} w={r * 3.4} h={r * 1.9} />
+          <Laugh x={f.m[0]} y={f.m[1] - r * 0.3} w={r * 3.8} h={r * 2.1} />
         ) : wo ? (
           <path d={`M${f.m[0] - r * 1.3} ${f.m[1] + 2}q${r * 0.43} ${-r * 0.6} ${r * 0.86} 0t${r * 0.86} 0t${r * 0.86} 0`} stroke="#7c2f33" strokeWidth={r * 0.34} fill="none" strokeLinecap="round" />
         ) : cr ? (
-          <Arc x={f.m[0]} y={f.m[1] + 4} w={r * 2.2} b={-r * 0.7} s={r * 0.34} c="#7c2f33" />
+          <Arc x={f.m[0]} y={f.m[1] + 4} w={r * 3} b={-r * 0.8} s={r * 0.36} c="#7c2f33" />
         ) : sl ? (
           <path d={`M${f.m[0] - r * 1.3} ${f.m[1]}Q${f.m[0]} ${f.m[1] + r * 0.9} ${f.m[0] + r * 1.5} ${f.m[1] - r * 0.5}`} stroke="#7c2f33" strokeWidth={r * 0.34} fill="none" strokeLinecap="round" />
         ) : (
-          <Arc x={f.m[0]} y={f.m[1]} w={r * 2.6} b={r * (ha ? 1.3 : 0.9)} s={r * 0.34} c="#7c2f33" />
+          <Arc x={f.m[0]} y={f.m[1]} w={r * 3.4} b={r * (ha ? 1.4 : 1)} s={r * 0.36} c="#7c2f33" />
         ))}
     </g>
   );
@@ -829,8 +829,8 @@ export const Axes: React.FC<{b: GBox; p?: number; c?: string; qLabel?: string}> 
     </g>
   );
 /** a line of the graph that draws itself as p goes 0..1 */
-export const GLine: React.FC<{b: GBox; f: (q: number) => number; p: number; c: string; q0?: number; q1?: number; w?: number; glow?: number; label?: string; lq?: number}> = ({
-  b, f, p, c, q0 = 0.02, q1 = 0.98, w = 16, glow = 0, label, lq = 0.9,
+export const GLine: React.FC<{b: GBox; f: (q: number) => number; p: number; c: string; q0?: number; q1?: number; w?: number; glow?: number; label?: string; lq?: number; left?: boolean}> = ({
+  b, f, p, c, q0 = 0.02, q1 = 0.98, w = 16, glow = 0, label, lq = 0.9, left,
 }) => {
   if (p <= 0) return null;
   const pts: string[] = [];
@@ -849,7 +849,7 @@ export const GLine: React.FC<{b: GBox; f: (q: number) => number; p: number; c: s
       <polyline points={pts.join(' ')} stroke="#ffffff" strokeWidth={w + 10} />
       <polyline points={pts.join(' ')} stroke={c} strokeWidth={w} />
       {label && p > 0.95 && (
-        <text x={lx + 24} y={ly + 14} fontFamily={F} fontWeight={800} fontSize={46} fill={c} stroke="#fff" strokeWidth={10} paintOrder="stroke">
+        <text x={left ? lx - 30 : lx + 24} y={left ? ly - 26 : ly + 14} textAnchor={left ? 'end' : 'start'} fontFamily={F} fontWeight={800} fontSize={46} fill={c} stroke="#fff" strokeWidth={10} paintOrder="stroke">
           {label}
         </text>
       )}

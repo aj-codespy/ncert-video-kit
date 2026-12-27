@@ -30,7 +30,8 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Playful, mysterious Indian festive comedy instrumental for an animated film: pizzicato strings, santoor, celesta, soft dholak and bass clarinet at 96 BPM in D minor. Tiptoeing and spooky on the dark cellar stairs, curious and bouncy as the two houses trade, a slow hush as the push fades to zero, then bright and warm in D major as the home-made torch glows, with a cheeky finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny family comedy that behaves like a spy film, no vocals, 112 BPM, D minor turning to D major. Tiptoeing pizzicato strings, upright bass, sitar plucks, light tabla, clarinet, glockenspiel, finger snaps. 0-20s sneaking, with a sudden stop; 20-45s cheeky spy theme; 45-90s curious and bouncing, a pattern passed from instrument to instrument; 90-125s plans failing one after another, short comic stops; 125-140s open air, light flute; 140-180s wonder rising, shimmering vibraphone, everything meeting on one bright chord; 180-205s warm and proud, then very quiet; 205-240s grand happy party, ending on one small, dry, playful note.",
+  "dips": [],
+  "from": "loud-whisper"
  }
 }

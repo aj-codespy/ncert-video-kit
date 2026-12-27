@@ -53,10 +53,10 @@ const walk = (u: number, pts: [number, number][]): [number, number] => {
 };
 const SideTags: React.FC<{t: number; a: number; b?: number}> = ({t, a, b = 1e9}) => (
   <g>
-    <Plaque x={170} y={150} s={34} p={hide(t, a, b)} c="#e9f0ff" fg={SAPH}>
+    <Plaque x={260} y={150} s={34} p={hide(t, a, b)} c="#e9f0ff" fg={SAPH}>
       RIGHT side
     </Plaque>
-    <Plaque x={1750} y={150} s={34} p={hide(t, a + 0.15, b)} c="#ffe9ec" fg={RUBY}>
+    <Plaque x={1660} y={150} s={34} p={hide(t, a + 0.15, b)} c="#ffe9ec" fg={RUBY}>
       LEFT side
     </Plaque>
   </g>
@@ -71,8 +71,8 @@ const S0: React.FC<T> = ({t}) => {
     th = wd(0, 'thump'),
     four = wd(0, 'four');
   const v = fly(t, [
-    [0, 1410, 290, 1.6],
-    [tara - 0.5, 1400, 330, 1.55],
+    [0, 1530, 330, 1.6],
+    [tara - 0.5, 1470, 360, 1.55],
     [tara + 0.6, 1130, 600, 1.18],
     [th + 0.4, 1110, 610, 1.24],
     [four - 0.8, 1230, 560, 1.22],
@@ -87,8 +87,21 @@ const S0: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="suite" v={kv} d={1}>
         <Night t={t} />
-        <Frame x={1610} y={250} w={130} h={96} jump={j} a={-2} />
-        <Beats t={t} a={0.5} x={1610} y={250} r={150} c="#fff3c4" />
+        <Frame x={1610} y={262} w={160} h={118} jump={j} a={-2} />
+        <Beats t={t} a={0.5} x={1610} y={262} r={170} c="#fff3c4" />
+        <Puff t={t} a={0.5 + Math.floor(Math.max(0, t - 0.5) / BEAT) * BEAT} x={1610} y={352} r={40} n={6} seed={Math.floor(t / BEAT)} />
+        {t > th + 1 && t < four - 1.2 &&
+          [0, 1, 2].map((i) => {
+            const k = Math.floor((t - 0.5) / BEAT) - i,
+              q = (t - 0.5 - k * BEAT) / (BEAT * 3);
+            const x = 1200 + rnd(k * 1.7) * 600,
+              y = 420 + rnd(k * 2.3) * 360;
+            return (
+              <text key={k} x={x} y={y - q * 50} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={44 * (0.8 + 0.4 * pr(q, 0, 0.15, back))} fill="#ffe8a8" stroke={INK} strokeWidth={7} paintOrder="stroke" opacity={1 - q} transform={`rotate(${(rnd(k) - 0.5) * 20} ${x} ${y})`}>
+                thump
+              </text>
+            );
+          })}
         {/* the hotel notepad where she keeps count */}
         <g transform={`translate(1450 300) rotate(${3 + sn(t, 4) * 0.6}) scale(${popIn(t, four - 1.6, 0.45)})`}>
           <rect x={-10} y={-10} width={330} height={420} rx={10} fill="#3a1018" opacity={0.2} />
@@ -112,8 +125,10 @@ const S0: React.FC<T> = ({t}) => {
         <Shade x={TX0} y={TY0} w={170} />
         {t < four - 1.6 ? (
           <g>
-            <Tara t={t} id="tara_phone" x={TX0} y={TY0} gh={TH0} mood={t > th - 0.2 ? 'worry' : 'calm'} lx={0.5} ly={-0.1} seed={0.3} />
-            <Phone x={px + 4} y={py} s={1.05} a={-18} glow={t > tara ? 1 : 0.3} />
+            <Tara t={t} id="tara_phone" x={TX0} y={TY0} gh={TH0} a={t > th - 0.2 ? -j * 1.2 : 0} mood={t > th - 0.2 ? 'worry' : 'calm'} lx={0.5} ly={-0.1} seed={0.3} />
+            <g transform={`rotate(${t > th - 0.2 ? -j * 1.2 : 0} ${TX0} ${TY0})`}>
+              <Phone x={px + 4} y={py} s={1.05} a={-18} glow={t > tara ? 1 : 0.3} />
+            </g>
           </g>
         ) : (
           <Tara t={t} id="tara_count" x={TX0} y={TY0} gh={TH0} mood={t > four ? 'sly' : 'calm'} lx={0.8} ly={-0.3} seed={0.3} />
@@ -126,7 +141,7 @@ const S0: React.FC<T> = ({t}) => {
       <Pop t={t} a={four + 0.1} x={1080} y={330} s={110} c="#ffffff" r={-5}>
         4000
       </Pop>
-      <Pop t={t} a={0.4} b={wd(0, 'two') - 0.1} x={760} y={250} s={96} c="#ffe08a" r={-4}>
+      <Pop t={t} a={0.4} b={wd(0, 'two') - 0.1} x={900} y={820} s={120} c="#ffe08a" r={-4}>
         knock... knock...
       </Pop>
       <Pop t={t} a={wd(0, 'two')} b={tara + 0.2} x={760} y={900} s={72} c="#e8f0ff">
@@ -156,36 +171,66 @@ const TallyDark: React.FC<{n: number}> = ({n}) => {
 };
 
 /* 1  Mr Bose, the night manager, comes up at once ... So who is knocking? */
-const Vacant: React.FC<{t: number; p: number; x: number; y: number; w: number; h: number; bed?: boolean}> = ({t, p, x, y, w, h, bed}) =>
+const Vacant: React.FC<{t: number; p: number; x: number; y: number; w: number; h: number; bed?: boolean; tag?: number}> = ({t, p, x, y, w, h, bed, tag = 1}) =>
   p <= 0 ? null : (
     <g>
       <defs>
         <linearGradient id={`vr${x}`} x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stopColor="#ffe6b0" />
-          <stop offset="1" stopColor="#f3c98a" />
+          <stop offset="0" stopColor="#fff0cc" />
+          <stop offset="1" stopColor="#f6d49a" />
+        </linearGradient>
+        <linearGradient id={`vn${x}`} x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stopColor="#3a3f86" />
+          <stop offset="1" stopColor="#9a6aa8" />
+        </linearGradient>
+        <linearGradient id={`vf${x}`} x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stopColor="#b8323f" />
+          <stop offset="1" stopColor="#8a1f2e" />
         </linearGradient>
       </defs>
+      {/* wall, wainscot and a ruby carpet */}
       <rect x={x} y={y} width={w} height={h} fill={`url(#vr${x})`} />
-      <rect x={x} y={y + h * 0.7} width={w} height={h * 0.3} fill="#c98a5a" />
-      <path d={`M${x} ${y + h * 0.7}H${x + w}`} stroke="#e8b060" strokeWidth={6} />
-      <rect x={x + w * 0.62} y={y + h * 0.12} width={w * 0.3} height={h * 0.3} rx={6} fill="#bfe0f5" stroke="#c99a5a" strokeWidth={6} />
-      <Glow x={x + w * 0.3} y={y + h * 0.3} r={w * 0.7} c="#fff4d0" o={0.9} />
-      <circle cx={x + w * 0.3} cy={y + h * 0.3} r={12} fill="#fff2b0" />
+      {[0.18, 0.5, 0.82].map((q) => (
+        <path key={q} d={`M${x + w * q} ${y}V${y + h * 0.7}`} stroke="#e8c88a" strokeWidth={3} opacity={0.6} />
+      ))}
+      <rect x={x} y={y + h * 0.58} width={w} height={h * 0.12} fill="#f0d6a8" stroke="#c99a5a" strokeWidth={3} />
+      <rect x={x} y={y + h * 0.7} width={w} height={h * 0.3} fill={`url(#vf${x})`} />
+      <path d={`M${x + 10} ${y + h * 0.76}H${x + w - 10}M${x + 10} ${y + h * 0.95}H${x + w - 10}`} stroke="#f0b84a" strokeWidth={4} opacity={0.8} />
+      {/* a tall window on the festive city at night */}
+      <g transform={`translate(${x + w * 0.62} ${y + h * 0.1})`}>
+        <rect x={-6} y={-6} width={w * 0.34 + 12} height={h * 0.34 + 12} rx={6} fill="url(#gGold)" stroke={INK} strokeWidth={3} />
+        <rect width={w * 0.34} height={h * 0.34} fill={`url(#vn${x})`} />
+        {[...Array(7)].map((_, i) => (
+          <rect key={i} x={4 + i * w * 0.045} y={h * 0.34 - 30 - rnd(i + 3) * 70} width={w * 0.04} height={100} fill="#4a3a6a" />
+        ))}
+        {[...Array(10)].map((_, i) => (
+          <rect key={'l' + i} x={8 + rnd(i * 4) * w * 0.28} y={h * 0.2 + rnd(i * 7) * h * 0.12} width={5} height={6} fill="#ffe48a" opacity={0.6 + 0.4 * Math.abs(sn(t, 2 + rnd(i), rnd(i)))} />
+        ))}
+        <path d={`M${w * 0.17} 0V${h * 0.34}M0 ${h * 0.17}H${w * 0.34}`} stroke="#c99a5a" strokeWidth={4} />
+      </g>
+      {/* a wall lamp, lit for a guest who is not there */}
+      <Glow x={x + w * 0.25} y={y + h * 0.26} r={w * 0.6} c="#fff1c4" o={0.9} />
+      <path d={`M${x + w * 0.25 - 18} ${y + h * 0.26 + 10}H${x + w * 0.25 + 18}L${x + w * 0.25 + 10} ${y + h * 0.26 - 22}H${x + w * 0.25 - 10}Z`} fill="#fff6d8" stroke={INK} strokeWidth={2.5} strokeLinejoin="round" />
       {bed && (
-        <g transform={`translate(${x + w * 0.56} ${y + h * 0.86})`} stroke={INK} strokeWidth={3} strokeLinejoin="round">
-          <path d={`M${-w * 0.4} -150V-260Q0 -320 ${w * 0.4} -260V-150Z`} fill="url(#gWood)" />
-          <rect x={-w * 0.44} y={-150} width={w * 0.88} height={110} rx={14} fill="#fffaf0" />
-          <rect x={-w * 0.44} y={-104} width={w * 0.88} height={34} fill={RUBY} />
-          <rect x={-w * 0.34} y={-186} width={w * 0.3} height={46} rx={18} fill="#fff" />
-          <rect x={w * 0.04} y={-186} width={w * 0.3} height={46} rx={18} fill="#fff" />
-          <path d={`M${-w * 0.44} -40V0M${w * 0.44} -40V0`} strokeWidth={8} stroke="#7a4a2a" />
-          <path d={`M${w * 0.08} -150l14 -22l14 22Z`} fill="#fff" />
+        <g transform={`translate(${x + w * 0.55} ${y + h * 0.9})`} stroke={INK} strokeWidth={3} strokeLinejoin="round">
+          <ellipse cx={0} cy={6} rx={w * 0.5} ry={14} fill="#3a1018" opacity={0.25} stroke="none" />
+          <path d={`M${-w * 0.42} -140V-250Q${-w * 0.42} -300 ${-w * 0.2} -300Q0 -330 ${w * 0.2} -300Q${w * 0.42} -300 ${w * 0.42} -250V-140Z`} fill="url(#gWood)" />
+          <path d={`M${-w * 0.3} -160V-240Q0 -280 ${w * 0.3} -240V-160Z`} fill="#c2213e" opacity={0.85} />
+          <rect x={-w * 0.46} y={-150} width={w * 0.92} height={112} rx={16} fill="url(#gIvory)" />
+          <path d={`M${-w * 0.46} -112H${w * 0.46}V-76H${-w * 0.46}Z`} fill={RUBY} />
+          <path d={`M${-w * 0.46} -88H${w * 0.46}`} stroke="#f0b84a" strokeWidth={3} />
+          <rect x={-w * 0.36} y={-190} width={w * 0.32} height={48} rx={20} fill="#fffaf0" />
+          <rect x={w * 0.04} y={-190} width={w * 0.32} height={48} rx={20} fill="#fffaf0" />
+          <path d={`M${-w * 0.42} -38V0M${w * 0.42} -38V0`} strokeWidth={8} stroke="#7a4a2a" />
+          {/* a folded towel swan: a perfectly made bed */}
+          <path d={`M${w * 0.02} -150q-16 -2 -12 -16q8 -8 26 -2q2 -20 -6 -30q10 -2 12 12q2 14 -4 24q14 6 8 12Z`} fill="#fff" strokeWidth={2} />
         </g>
       )}
       {/* the door leaf, swung in against the wall */}
       <path d={`M${x} ${y}L${x + w * 0.22 * (1 - p) + 6} ${y + 20}L${x + w * 0.22 * (1 - p) + 6} ${y + h - 20}L${x} ${y + h}Z`} fill="url(#gWood)" stroke={INK} strokeWidth={3} />
       <path d={`M${x} ${y}L${x + w * (1 - p * 0.78)} ${y}L${x + w * (1 - p * 0.78)} ${y + h}L${x} ${y + h}Z`} fill="url(#gWood)" stroke={INK} strokeWidth={3} opacity={1 - p} />
-      <Plaque x={x + w * 0.62} y={y + h * 0.42} s={30} p={pr(p, 0.6, 1, back)} a={sn(t, 2.2) * 4}>
+      <rect x={x - 8} y={y - 8} width={w + 16} height={h + 8} fill="none" stroke="#8a5a2a" strokeWidth={12} />
+      <Plaque x={x + w * 0.5} y={y + h * 0.5} s={32} p={pr(p, 0.6, 1, back) * tag} a={sn(t, 2.2) * 4}>
         EMPTY
       </Plaque>
     </g>
@@ -218,7 +263,7 @@ const S1: React.FC<T> = ({t}) => {
         {[[22, 205], [740, 420], [880, 420], [1075, 55], [1200, 260], [1265, 350], [1300, 410], [1540, 450], [1870, 210]].map(([x, y], i) => (
           <Glow key={i} x={x} y={y} r={110 + 10 * sn(t, 2, i * 0.2)} c="#ffd98a" o={0.75} />
         ))}
-        <Vacant t={t} p={pr(t, left - 0.15, left + 0.5, back)} x={160} y={152} w={224} h={820} bed />
+        <Vacant t={t} p={pr(t, left - 0.15, left + 0.5, back)} x={160} y={152} w={224} h={820} bed tag={1 - pr(t, right - 0.3, right)} />
         {/* the right-hand room: its door opens and lamplight spills on the carpet */}
         <g opacity={pr(t, right - 0.15, right + 0.4)}>
           <path d="M1566 270L1606 300V780L1566 800Z" fill="#ffe6b0" />
@@ -285,7 +330,7 @@ const S2: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="suite" v={v} d={1}>
         <Night t={t} o={1 - g} />
-        <Frame x={1610} y={250} w={130} h={96} jump={thump(t, L(2))} a={-2} />
+        <Frame x={1610} y={262} w={160} h={118} jump={thump(t, L(2))} a={-2} />
         {/* the first aid box on the wall */}
         <g transform="translate(1690 560)">
           <rect x={-104} y={-86} width={208} height={172} rx={16} fill="#3a1018" opacity={0.2} />
@@ -481,7 +526,9 @@ const S3: React.FC<T> = ({t}) => {
       {/* the chest: the heart between two lungs, then it opens into the house */}
       {intoHouse < 1 && (
         <g opacity={1 - intoHouse}>
-          <rect x={-100} y={-100} width={2120} height={1280} fill="#fff4e8" opacity={0.82} />
+          <rect x={-100} y={-100} width={2120} height={1280} fill="#fff4e8" opacity={0.62} />
+          <ellipse cx={960} cy={580} rx={720} ry={420} fill="#ffe4dc" opacity={0.85} />
+          <ellipse cx={960} cy={580} rx={720} ry={420} fill="none" stroke="#f2b8b0" strokeWidth={10} opacity={0.7} />
           <Rays x={960} y={540} c="#ffe2c4" o={0.5} a={t * 3} />
           {[-1, 1].map((d) => (
             <Lung key={d} x={960 + d * mix(1000, 400, lungIn)} y={580} s={1.05} flip={d > 0} o={lungIn} breath={sn(t, 3)} />
@@ -552,13 +599,13 @@ const S4: React.FC<T> = ({t}) => {
       {!onRoof && (
         <HouseSet t={t} v={v} tri={1} bi={1} pa={pr(t, pulm - 0.6, pulm, back)}>
           {/* the house rule, framed on the wall of the upper right room (the left atrium) */}
-          <g transform={`translate(1300 300) rotate(${sn(t, 3.3) * 0.8})`}>
+          <g transform={`translate(1300 300) rotate(${sn(t, 3.3) * 0.8}) scale(${popIn(t, rule - 0.4, 0.5) * (1 - pr(t, tired + 0.2, tired + 0.6, ei))})`}>
             <rect x={-170} y={-120} width={340} height={230} rx={12} fill="url(#gGold)" stroke={INK} strokeWidth={5} />
             <rect x={-150} y={-100} width={300} height={190} rx={8} fill="#fffaf0" />
             <text x={0} y={-48} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={34} fill={RUBY}>
               HOUSE RULE
             </text>
-            <text x={0} y={10} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={30} fill={INK} opacity={pr(t, wd(4, 'round') - 0.2, wd(4, 'round') + 0.2)}>
+            <text x={0} y={10} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill={INK} opacity={pr(t, wd(4, 'Every') - 0.1, wd(4, 'Every') + 0.3)}>
               go round
             </text>
             <text x={0} y={72} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={64} fill={RUBY} transform={`translate(0 ${72}) scale(${popIn(t, twice)}) translate(0 ${-72})`}>
@@ -593,7 +640,7 @@ const S4: React.FC<T> = ({t}) => {
             <Shimmer2 t={t} />
             {[0, 1, 2, 3].map((i) => {
               const a = roof - 0.3 + i * 0.18,
-                x = mix(300, 640 + i * 150, pr(t, a, a + 1.3, eo)),
+                x = mix(300 - i * 130, 640 + i * 150, pr(t, a, a + 1.3, eo)),
                 br = pr(t, breathe - 0.2 + i * 0.1, breathe + 0.6 + i * 0.1),
                 inh = Math.sin(br * Math.PI) * 0.12;
               return (
@@ -707,7 +754,7 @@ const S5: React.FC<T> = ({t}) => {
           <Plaque x={H.aoX} y={700} s={40} p={popIn(t, aorta - 0.1)}>
             AORTA
           </Plaque>
-          <Plaque x={1750} y={150} s={34} p={hide(t, wd(5, 'left') - 0.2, aorta + 0.4)} c="#ffe9ec" fg={RUBY}>
+          <Plaque x={1660} y={150} s={34} p={hide(t, wd(5, 'left') - 0.2, aorta + 0.4)} c="#ffe9ec" fg={RUBY}>
             LEFT side
           </Plaque>
         </HouseSet>
@@ -733,7 +780,8 @@ const S5: React.FC<T> = ({t}) => {
       {shot === 3 && (
         <g>
           <Place id="avenue" v={v} d={1} />
-          <rect width={1920} height={1080} fill="#fff6ea" opacity={0.78} />
+          <rect width={1920} height={1080} fill="#fff6ea" opacity={0.6} />
+          <ellipse cx={960} cy={560} rx={820} ry={500} fill="#fffaf2" opacity={0.75} />
           <Eight t={t} p={pr(t, two - 0.3, wd(5, 'loops') + 0.4, eio)} go={pr(t, dbl - 0.4, dbl)} />
           <Plaque x={960} y={100} s={38} p={popIn(t, two)}>
             LUNGS
@@ -805,7 +853,7 @@ const S6: React.FC<T> = ({t}) => {
 
 /* ---------- the hall: one big room that can squeeze ---------- */
 const HALL_LAMPS: [number, number][] = [[440, 330], [1490, 330], [660, 500], [1265, 500], [240, 620], [410, 690], [800, 690], [1115, 690], [1500, 690]];
-const HallSet: React.FC<{t: number; v: View; sq?: number; children?: any}> = ({t, v, sq = 0, children}) => {
+const HallSet: React.FC<{t: number; v: View; sq?: number; arrows?: boolean; children?: any}> = ({t, v, sq = 0, arrows = true, children}) => {
   // the squeeze: the whole room draws in (the camera's zoom stands in for the walls moving)
   const w: View = {...v, z: v.z * (1 - 0.07 * sq)};
   return (
@@ -817,7 +865,7 @@ const HallSet: React.FC<{t: number; v: View; sq?: number; children?: any}> = ({t
         <Motes t={t} n={30} c="#fff6d8" o={0.6} r={4} />
         {children}
       </Place>
-      {sq > 0.02 &&
+      {arrows && sq > 0.02 &&
         [-1, 1].map((d) => (
           <g key={d} opacity={sq} strokeLinecap="round" fill="none">
             {[380, 620].map((y) => (
@@ -976,10 +1024,10 @@ const S8: React.FC<T> = ({t}) => {
         <Plaque x={H.vrX} y={H.vY - 90} s={44} p={popIn(t, bi)} c="#ffe9ec" fg={RUBY}>
           BICUSPID
         </Plaque>
-        <Plaque x={170} y={240} s={34} p={hide(t, tri, LE(8) + 2)} c="#e9f0ff" fg={SAPH}>
+        <Plaque x={260} y={240} s={34} p={hide(t, tri, LE(8) + 2)} c="#e9f0ff" fg={SAPH}>
           RIGHT side
         </Plaque>
-        <Plaque x={1750} y={240} s={34} p={hide(t, bi, LE(8) + 2)} c="#ffe9ec" fg={RUBY}>
+        <Plaque x={1660} y={240} s={34} p={hide(t, bi, LE(8) + 2)} c="#ffe9ec" fg={RUBY}>
           LEFT side
         </Plaque>
       </HouseSet>
@@ -1035,13 +1083,13 @@ const S9: React.FC<T> = ({t}) => {
   return (
     <g>
       <Paint />
-      <HallSet t={t} v={v} sq={sq}>
-        {[...Array(12)].map((_, i) => {
+      <HallSet t={t} v={v} sq={sq} arrows={false}>
+        {[...Array(12)].map((_, i) => ({i, y: 990 + (i % 3) * 45})).sort((p, q) => p.y - q.y).map(({i, y: y0}) => {
           const a = L(9) - 0.4 + i * 0.32,
             u = pr(t, a, a + 1.7, ei),
             ret = pr(t, outside + (i % 4) * 0.1, fall + 0.3, eio),
-            x = mix(1020 + (i % 4) * 90, 1890 + (i % 3) * 30, u) - ret * (120 + (i % 4) * 30),
-            y = mix(990 + (i % 2) * 40, MY + 4, u),
+            x = mix(980 + ((i * 3) % 4) * 120, 1890 + (i % 3) * 30, u) - ret * (120 + (i % 4) * 30),
+            y = mix(y0, MY + 4, u),
             s = mix(1.3, 0.8, u);
           const out_ = u >= 1;
           const hop = out_ && t > outside && t < bang + 0.2 ? Math.abs(Math.sin((t * 2.6 + i * 0.37) * Math.PI)) * 120 : 0;
@@ -1103,9 +1151,9 @@ const S10: React.FC<T> = ({t}) => {
     [drum + 0.8, 760, 720, 1.25],
     [hotel, 980, 700, 1.2],
     [wrong + 0.5, 1050, 720, 1.24],
-    [doctors, 1180, 700, 1.3],
-    [badly, 1150, 760, 1.5],
-    [LE(10) + 1, 1120, 760, 1.55],
+    [doctors, 1180, 650, 1.25],
+    [badly, 1170, 660, 1.34],
+    [LE(10) + 1, 1160, 660, 1.38],
   ]);
   const tilt = mix(-4, 3, pr(t, hotel - 0.5, doctors, eio));
   const tx = pr(t, drum - 0.4, drum + 0.3, eo),
@@ -1304,15 +1352,18 @@ const S11: React.FC<T> = ({t}) => {
           {/* the doorman's stool: nobody on it */}
           <Glow x={1485} y={800} r={200} c="#fff6d0" o={pr(t, nobody - 0.2, nobody + 0.4)} />
           <Shade x={bx} y={by} w={150} />
-          <Bose t={t} id="bose_show" x={bx} y={by} gh={720} lean={0.5} o={pr(t, nobody - 0.9, nobody - 0.4)} />
+          <Bose t={t} id={t > myo - 0.2 ? 'bose_bow' : 'bose_show'} x={bx} y={by} gh={720} lean={0.5} o={pr(t, nobody - 0.9, nobody - 0.4)} />
           <Plaque x={1485} y={700} s={34} p={hide(t, nobody + 0.2, myo - 0.5)}>
             nobody here
           </Plaque>
         </Place>
       )}
-      <Inset t={t} a={pace} b={nobody - 0.2} x={380} y={360} r={210} id="mini" bg="#f6e6d0" title="PACEMAKER">
+      <Inset t={t} a={pace} b={myo - 0.4} x={340} y={700} r={210} id="mini" bg="#f6e6d0">
         <MiniHouse t={t} a={knot} />
       </Inset>
+      <Plaque x={340} y={440} s={44} p={hide(t, pace + 0.1, myo - 0.4)}>
+        PACEMAKER
+      </Plaque>
       <Pop t={t} a={who} b={doorman} x={960} y={110} s={84} c="#ffe08a">
         who keeps time?
       </Pop>
@@ -1375,7 +1426,7 @@ const S12: React.FC<T> = ({t}) => {
     [s72 + 0.5, 1350, 470, 1.3],
     [eight + 0.4, 1420, 470, 1.36],
     [vent, 1420, 560, 1.35],
-    [stroke + 0.3, 1420, 580, 1.42],
+    [stroke + 0.3, 1440, 600, 1.5],
     [five - 0.4, 1300, 560, 1.15],
     [LE(12) + 1, 1260, 560, 1.12],
   ]);
@@ -1403,10 +1454,10 @@ const S12: React.FC<T> = ({t}) => {
           <Beats t={t} a={cycle} x={1630} y={580} r={100} c="#fff3c4" />
         </g>
         <Shade x={1050} y={1040} w={160} />
-        <Tara t={t} id={t > five - 0.1 ? 'tara_chest' : 'tara_count'} x={1050} y={1040} gh={780} mood={t > five - 0.1 ? 'happy2' : 'calm'} lx={t > five ? 0.5 : 0.8} ly={-0.5} seed={0.4} />
+        <Tara t={t} id={t > vent - 0.2 ? 'tara_chest' : 'tara_count'} x={1050} y={1040} gh={780} mood={t > five - 0.1 ? 'shock' : t > vent - 0.2 ? 'calm' : t > eight ? 'sly' : 'calm'} lx={t > five ? 0.5 : 0.8} ly={t > vent - 0.2 && t < five ? 0.2 : -0.5} seed={0.4} />
         {/* the jugs stand on the desk */}
         <g>
-          <Jug x={1500} y={690} s={0.42 * popIn(t, seventy - 0.5)} fill={cup * 0.95} />
+          {t < five - 0.2 && <Jug x={1520} y={692} s={0.72 * popIn(t, seventy - 0.5)} fill={cup * 0.95} />}
           {t > five - 0.3 &&
             [0, 1, 2, 3, 4].map((i) => <Jug key={i} x={1360 + i * 125} y={692} s={0.62 * popIn(t, five - 0.3 + i * 0.12)} fill={pr(t, five + i * 0.12, five + 0.5 + i * 0.12)} label="1 L" />)}
         </g>
@@ -1417,9 +1468,9 @@ const S12: React.FC<T> = ({t}) => {
         <Plaque x={1610} y={760} s={40} p={popIn(t, output - 0.2)}>
           CARDIAC OUTPUT
         </Plaque>
-        <text x={1610} y={840} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={34} fill="#fff8ec" stroke={INK} strokeWidth={8} paintOrder="stroke" opacity={pr(t, output, output + 0.4)}>
+        <Plaque x={1610} y={850} s={34} p={popIn(t, output + 0.2)} c="#fff8ec">
           70 mL x 72 = 5040 mL
-        </text>
+        </Plaque>
       </Place>
       {t > counts && t < s72 && (
         <Pop t={t} a={counts + 0.1} b={s72} x={380} y={180} s={110} c="#ffffff" edge={INK}>
@@ -1573,7 +1624,7 @@ const S14: React.FC<T> = ({t}) => {
       {night ? (
         <Place id="suite" v={v} d={1}>
           <Night t={t} />
-          <Frame x={1610} y={250} w={130} h={96} jump={thump(t, L(14)) * 0.5} a={-2} />
+          <Frame x={1610} y={262} w={160} h={118} jump={thump(t, L(14)) * 0.5} a={-2} />
           <Beats t={t} a={L(14)} x={560} y={600} r={200} c="#ffe6ee" />
           <Tara t={t} id="tara_sleep" x={520} y={762} gh={760} mood="calm" shut={1} seed={0.2} />
           {[0, 1, 2].map((i) => {
@@ -1598,8 +1649,8 @@ const S14: React.FC<T> = ({t}) => {
           <DeskFront />
           <Form
             x={1330}
-            y={560}
-            s={0.6}
+            y={520}
+            s={0.66}
             a={-2 + sn(t, 6) * 0.4}
             fields={[
               ['PROBLEM', 'Knocking all night', fld(knocking - 0.1, cause - 0.3)],
@@ -1607,8 +1658,8 @@ const S14: React.FC<T> = ({t}) => {
               ['ACTION REQUESTED', 'Please never fix it', fld(please - 0.1, fix + 0.3)],
             ]}
           />
-          <Stamp x={1450} y={808} s={0.7} p={pr(t, fix + 0.1, fix + 0.4)} />
-          <Beats t={t} a={fix + 0.4} x={1330} y={560} r={420} c="#ffe6ee" per={BEAT * 1.4} />
+          <Stamp x={1440} y={815} s={0.56} p={pr(t, fix + 0.1, fix + 0.4)} />
+          <Beats t={t} a={fix + 0.4} x={1330} y={540} r={420} c="#ffe6ee" per={BEAT * 1.4} />
           {/* the house rules, framed on the lobby wall */}
           {t > end + 0.6 && (
             <g transform={`translate(600 470) scale(${popIn(t, end + 0.6, 0.6) * 0.8}) rotate(${sn(t, 5) * 0.5})`}>
@@ -1631,7 +1682,10 @@ const S14: React.FC<T> = ({t}) => {
         the next morning
       </Pop>
       {/* meanwhile, upstairs, she is still asleep */}
-      <Inset t={t} a={morning + 0.2} b={action} x={400} y={560} r={230} id="sleepy" bg="#f6e6d0" title="still asleep">
+      <Plaque x={400} y={290} s={36} p={hide(t, morning + 0.3, action)} c="#e9f0ff" fg={SAPH}>
+        still asleep
+      </Plaque>
+      <Inset t={t} a={morning + 0.2} b={action} x={400} y={560} r={230} id="sleepy" bg="#f6e6d0">
         <g transform="translate(-280 -510)">
           <g transform="translate(-60 -40) scale(1.15)">
             <Pic id="suite" x={-96} y={-54} w={2112} />

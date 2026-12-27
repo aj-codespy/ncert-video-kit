@@ -56,6 +56,7 @@ const v = fly(t, [[L(2), 960, 540, 1], [wd(2, 'wire'), 1200, 600, 1.6], [LE(2), 
 | `Place`, `Roll` | A painted place; one that rolls past for ever (walking, riding, following something) |
 | `Lit` | Light that reveals a place (needs `"lit": true` in pictures.json) |
 | `Layer`, `proj` | Things at a depth; where a point of the world is on the screen |
+| `held` | The camera as a `Place` really uses it: held back where the painting ends. A label for something inside a `Place` goes to `proj(held(v), x, y)`, or it slides away from the thing it names |
 | `Motes`, `Shimmer`, `Clouds`, `Rain` | Air, water, sky and weather that are always moving |
 | `Pop`, `Point` | Big words that jump in; a small sign with a pointer |
 

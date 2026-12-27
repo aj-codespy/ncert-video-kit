@@ -30,7 +30,8 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Warm, curious detective comedy instrumental for an animated film: pizzicato strings, celesta, marimba, soft tabla and a clarinet at 96 BPM in D minor. Light, cocky puzzle-solving bounce at first, gathering pace with every clue, a big bright chord when the last piece clicks, then a sudden hush and a single slow cello for the man on the ice, before a wide, hopeful swell under the sea and a small, cheeky final pluck. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny, elegant detective comedy in an old Indian house, no vocals, 108 BPM, D major. Pizzicato strings, clarinet, bassoon, celesta, upright piano, light brushed snare, soft tabla, a little teacup ting as a motif. 0-9s a polite butler, dry and exact, one ting; 9-40s curious, a clock ticking gently underneath; 40-65s wide-eyed and sparkling, a rising waltz, then a comic splash and a stop; 65-100s warm and sunny, light hand drums, a breath of sea air; 100-130s very stiff and correct on bassoon, slowly emptier, then one sly pause; 130-160s sly and thoughtful, plucked strings leaning to one side; 160-195s the detective theme, one instrument joins for each clue, brighter each time; 195-215s calm and clear, celesta; 215-240s tiptoe, held breath, a clock strikes, then a joyful sweeping waltz; 240-262s tender piano, the butler motif again, now warm, ending on one clean chord and one teacup ting.",
+  "dips": [],
+  "from": "two-guests"
  }
 }

@@ -113,11 +113,11 @@ const ART: Record<string, [number, number]> = {
 export type Who = keyof typeof ART;
 const RULER = 1430; // gh = how tall Kabir stands on screen
 const FACE: Partial<Record<Who, {f: [number, number, number]; size: number; tilt?: number; skin: string; brow: string; lips: string}>> = {
-  kabir_stand: {f: [450, 214, 33], size: 1.05, skin: '#d99a66', brow: '#2a1d1a', lips: '#8a3a32'},
-  kabir_read: {f: [377, 224, 27], size: 0.95, tilt: -3, skin: '#d99a66', brow: '#2a1d1a', lips: '#8a3a32'},
-  kabir_write: {f: [236, 236, 25], size: 0.92, tilt: -28, skin: '#d99a66', brow: '#2a1d1a', lips: '#8a3a32'},
-  kabir_sneeze: {f: [448, 206, 32], size: 1.02, skin: '#d99a66', brow: '#2a1d1a', lips: '#8a3a32'},
-  rukmini_stand: {f: [220, 184, 34], size: 1.05, skin: '#d4935e', brow: '#3a2a28', lips: '#9a2c40'},
+  kabir_stand: {f: [450, 214, 33], size: 1.24, skin: '#d99a66', brow: '#2a1d1a', lips: '#8a3a32'},
+  kabir_read: {f: [377, 224, 27], size: 1.12, tilt: -3, skin: '#d99a66', brow: '#2a1d1a', lips: '#8a3a32'},
+  kabir_write: {f: [236, 236, 25], size: 1.08, tilt: -28, skin: '#d99a66', brow: '#2a1d1a', lips: '#8a3a32'},
+  kabir_sneeze: {f: [448, 206, 32], size: 1.2, skin: '#d99a66', brow: '#2a1d1a', lips: '#8a3a32'},
+  rukmini_stand: {f: [220, 184, 34], size: 1.24, skin: '#d4935e', brow: '#3a2a28', lips: '#9a2c40'},
 };
 /** where a pixel of a pose lands on screen (x, y = the point between the feet) */
 export const at = (id: Who, x: number, y: number, gh: number, px: number, py: number, flip = false): P => {
@@ -160,10 +160,11 @@ export const Person: React.FC<{
         {id === 'rukmini_point' && (
           /* a face in profile: one eye, one brow, a small closed smile */
           <g>
-            <ellipse cx={566} cy={163} rx={10} ry={blink(t, seed) > 0.5 || shut > 0.5 ? 1.5 : 12} fill="#fff3d6" stroke="#2a1a1a" strokeWidth={2.4} />
-            {blink(t, seed) <= 0.5 && shut <= 0.5 && <circle cx={561} cy={164} r={6.5} fill="#2a1a2a" />}
-            <path d="M552 143Q565 134 580 140" stroke="#3a2a28" strokeWidth={6} fill="none" strokeLinecap="round" />
-            <path d="M553 229Q560 233 568 230" stroke="#9a2c40" strokeWidth={4} fill="none" strokeLinecap="round" />
+            <ellipse cx={568} cy={160} rx={15} ry={blink(t, seed) > 0.5 || shut > 0.5 ? 2 : 18} fill="#fff3d6" stroke="#2a1a1a" strokeWidth={3} />
+            {blink(t, seed) <= 0.5 && shut <= 0.5 && <circle cx={561} cy={162} r={9.5} fill="#2a1a2a" />}
+            {blink(t, seed) <= 0.5 && shut <= 0.5 && <circle cx={558} cy={158} r={3} fill="#fff" />}
+            <path d="M549 134Q566 122 586 131" stroke="#3a2a28" strokeWidth={8} fill="none" strokeLinecap="round" />
+            <path d="M549 228Q561 236 575 229" stroke="#9a2c40" strokeWidth={5.5} fill="none" strokeLinecap="round" />
             <ellipse cx={580} cy={196} rx={11} ry={7} fill="#f0584a" opacity={0.3} />
           </g>
         )}
@@ -186,18 +187,23 @@ export const Tiger: React.FC<{t: number; x: number; y: number; w: number; grow?:
       <g transform={`translate(560 560) scale(1 ${1 + b * 0.022}) translate(-560 -560)`}>
         <Pic id="tiger_sleep" x={0} y={0} w={TIGER_W} />
       </g>
-      {/* the new whisker, the one that was cooked tonight */}
-      <path
-        d={`M${nose[0] - 46} ${nose[1] + 6}Q${nose[0] - 140 - grow * 60} ${nose[1] + 4 + twitch * 8} ${nose[0] - 190 - grow * 170} ${nose[1] + 34 + twitch * 6}`}
-        stroke="#fffdf2"
-        strokeWidth={6}
-        fill="none"
-        strokeLinecap="round"
-      />
-      {grow > 0.02 && grow < 0.99 && (
-        <path d={`M${nose[0] - 46} ${nose[1] + 6}Q${nose[0] - 140 - grow * 60} ${nose[1] + 4} ${nose[0] - 190 - grow * 170} ${nose[1] + 34}`} stroke="#fff6b0" strokeWidth={18} fill="none" strokeLinecap="round" opacity={0.45 * Math.sin(grow * Math.PI)} />
-      )}
-      {grow > 0.02 && <Spark x={nose[0] - 190 - grow * 170} y={nose[1] + 34} r={18 * cl(grow * 3) * (0.6 + 0.4 * sn(t, 0.7))} c="#fff8d0" />}
+      {/* the new whisker, the one that was cooked tonight: it sticks out past the others, over the rock */}
+      {(() => {
+        const L = 150 + grow * 150,
+          x0 = 1150,
+          y0 = 398,
+          ex = x0 + L,
+          ey = y0 + 46 + grow * 18 + twitch * 10,
+          d = `M${x0} ${y0}Q${x0 + L * 0.5} ${y0 + 8 + twitch * 8} ${ex} ${ey}`;
+        return (
+          <g>
+            <path d={d} stroke="#5a3a20" strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.35} />
+            <path d={d} stroke="#fffdf2" strokeWidth={5.5} fill="none" strokeLinecap="round" />
+            {grow > 0.02 && grow < 0.99 && <path d={d} stroke="#fff6b0" strokeWidth={18} fill="none" strokeLinecap="round" opacity={0.45 * Math.sin(grow * Math.PI)} />}
+            {grow > 0.02 && <Spark x={ex} y={ey} r={18 * cl(grow * 3) * (0.6 + 0.4 * sn(t, 0.7))} c="#fff8d0" />}
+          </g>
+        );
+      })()}
       {twitch > 0 && <ellipse cx={nose[0] - 5} cy={nose[1] + 10} rx={26} ry={12} fill="#f08a8a" opacity={0.5 * twitch} />}
       {snore > 0 &&
         [0, 1, 2].map((i) => {
@@ -286,7 +292,7 @@ export const Slip: React.FC<{x: number; y: number; s: number; text: string; n?: 
         );
       })}
       {stamp > 0 && (
-        <g transform={`translate(${x + W - s * 0.6} ${y - h * 0.62}) rotate(-12) scale(${stamp})`}>
+        <g transform={`translate(${x + s * 3.2} ${y - h * 0.5 - s * 0.55}) rotate(-10) scale(${stamp * 1.5})`}>
           <rect x={-s * 1.25} y={-s * 0.36} width={s * 2.5} height={s * 0.72} rx={s * 0.14} fill="#fff8e0" stroke="#c0392b" strokeWidth={5} />
           <text y={s * 0.17} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={s * 0.44} fill="#c0392b">
             mRNA
@@ -623,11 +629,16 @@ export const Tile: React.FC<{x: number; y: number; s: number; w3: string; o?: nu
 /** a copper pan hanging from a hook at x, y, swinging by `a` degrees */
 export const Pan: React.FC<{x: number; y: number; s?: number; a?: number}> = ({x, y, s = 1, a = 0}) => (
   <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
-    <path d="M0 0V40" stroke="#b07a2a" strokeWidth={6} />
-    <circle cy={46} r={8} fill="none" stroke="#b07a2a" strokeWidth={5} />
-    <rect x={-9} y={50} width={18} height={120} rx={8} fill="#6b3a16" />
-    <ellipse cy={250} rx={96} ry={96} fill="url(#pCopper)" />
-    <ellipse cx={-34} cy={210} rx={22} ry={42} fill="#fff" opacity={0.35} stroke="none" transform="rotate(25 -34 210)" />
+    {/* an S-hook, a long iron handle, and a copper pan seen a little from the side */}
+    <path d="M0 -6C14 -6 14 16 0 16C-14 16 -14 38 0 38" fill="none" stroke="#a87a2a" strokeWidth={6} />
+    <path d="M-8 44H8L12 172H-12Z" fill="#4c4a52" />
+    <path d="M-3 52V164" stroke="#8a8890" strokeWidth={3} />
+    <circle cy={52} r={7} fill="none" stroke="#2a2a30" strokeWidth={4} />
+    <ellipse cy={252} rx={100} ry={90} fill="#7a3410" />
+    <ellipse cx={-6} cy={248} rx={88} ry={78} fill="url(#pCopper)" stroke="#6a2a08" strokeWidth={3} />
+    <ellipse cx={4} cy={258} rx={62} ry={54} fill="#c8662e" opacity={0.55} stroke="none" />
+    <path d="M-78 214A88 78 0 0 1 -20 172" stroke="#ffe0c0" strokeWidth={8} fill="none" strokeLinecap="round" opacity={0.8} />
+    <ellipse cx={-40} cy={226} rx={16} ry={30} fill="#fff" opacity={0.35} stroke="none" transform="rotate(30 -40 226)" />
   </g>
 );
 /** a marble-topped desk: x, y = middle of its top edge */
@@ -709,16 +720,39 @@ export const Window: React.FC<{t: number; x: number; y: number; r: number; o?: n
   return (
     <g transform={`translate(${x} ${y})`} opacity={cl(o)}>
       <Glow x={0} y={0} r={r * 2.2} c="#fff0b0" o={0.7 + 0.2 * sn(t, 1.4, seed)} />
-      <circle r={r} fill="url(#pWarm)" stroke={INK} strokeWidth={Math.max(3, r * 0.06)} />
+      <clipPath id={`wn${seed}`}>
+        <circle r={r * 0.95} />
+      </clipPath>
+      {/* inside: a tiny lit kitchen, with its own gold stove, a pan rail and the same code book on a shelf */}
+      <g clipPath={`url(#wn${seed})`}>
+        <circle r={r} fill="url(#pWarm)" />
+        {[...Array(7)].map((_, i) => (
+          <path key={i} d={`M${-r + i * r * 0.34} ${-r}V${r * 0.3}`} stroke="#f0c27a" strokeWidth={r * 0.015} opacity={0.6} />
+        ))}
+        <rect x={-r} y={r * 0.3} width={2 * r} height={r} fill="url(#pMarble)" stroke={INK} strokeWidth={r * 0.02} />
+        <path d={`M${-r * 0.75} ${-r * 0.62}H${r * 0.75}`} stroke="#b07a2a" strokeWidth={r * 0.04} strokeLinecap="round" />
+        {[-0.55, -0.3, 0.35, 0.6].map((u, i) => (
+          <g key={i} transform={`translate(${u * r} ${-r * 0.62}) rotate(${sn(t, 1.7, i + seed) * 6})`}>
+            <path d={`M0 0V${r * 0.12}`} stroke="#b07a2a" strokeWidth={r * 0.02} />
+            <circle cy={r * 0.22} r={r * 0.1} fill="url(#pCopper)" stroke={INK} strokeWidth={r * 0.015} />
+          </g>
+        ))}
+        {/* the stove: a gold dome on the counter */}
+        <g transform={`translate(${r * 0.38} ${r * 0.3})`} stroke={INK} strokeWidth={r * 0.018}>
+          <path d={`M${-r * 0.3} 0Q${-r * 0.3} ${-r * 0.36} 0 ${-r * 0.38}Q${r * 0.3} ${-r * 0.36} ${r * 0.3} 0Z`} fill="url(#pGold)" />
+          <circle cy={-r * 0.2} r={r * 0.06} fill="#fffaf0" />
+        </g>
+        <g transform={`translate(${-r * 0.42} ${-r * 0.12}) scale(${r / 260})`}>
+          <Book t={t} x={0} y={0} w={180} open={0} title="CODE" />
+        </g>
+        {/* a tiny waiter crossing the counter */}
+        <g transform={`translate(${((t * 40 + seed * 80) % (r * 1.6)) - r * 0.8} ${r * 0.62}) scale(${r / 420})`}>
+          <Waiter t={t} x={0} y={0} badge="UAC" k={seed} walk={1} />
+        </g>
+        <ellipse cx={-r * 0.35} cy={-r * 0.45} rx={r * 0.22} ry={r * 0.08} fill="#fff" opacity={0.45} transform={`rotate(-30 ${-r * 0.35} ${-r * 0.45})`} />
+      </g>
+      <circle r={r} fill="none" stroke={INK} strokeWidth={Math.max(3, r * 0.06) + r * 0.1} />
       <circle r={r} fill="none" stroke="url(#pGold)" strokeWidth={r * 0.1} />
-      <path d={`M${-r} 0H${r}M0 ${-r}V${r}`} stroke="#b07a2a" strokeWidth={r * 0.05} opacity={0.6} />
-      {/* a tiny waiter crossing the window */}
-      <g transform={`translate(${((t * 40 + seed * 80) % (r * 1.6)) - r * 0.8} ${r * 0.62}) scale(${r / 420})`}>
-        <Waiter t={t} x={0} y={0} badge="UAC" k={seed} />
-      </g>
-      <g transform={`translate(0 ${-r * 0.12}) scale(${r / 190})`}>
-        <Book t={t} x={0} y={0} w={180} open={0} title="CODE" />
-      </g>
     </g>
   );
 };

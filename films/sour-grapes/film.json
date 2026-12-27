@@ -29,7 +29,8 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Witty, elegant Indian wedding comedy instrumental for an animated film: pizzicato strings, santoor, shehnai, light dholak and clarinet at 104 BPM in D major. Sly and fable-like at first, a curious ticking lab groove in the middle, tense and quickening as the clock nears eight, then a joyful dance and a soft, warm finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny garden wedding comedy about a boy who must improvise a poem, no vocals, 112 BPM, D major. Clarinet, pizzicato strings, bansuri flute, light tabla and dholak, glockenspiel, and a wooden toy clack as a signature. 0-20s elegant garden waltz that trips over its own feet; 20-45s cheeky tiptoe, a clock ticking, silly rhyming answers; 45-75s neat and curious, light wooden clacks that can be counted; 75-105s proud, tender, then a comic stop; 105-125s the tune breaks in two halves that do not fit; 125-155s quiet discovery, then a click and the tune rolls again, warmer; 155-180s growing, playful, then held breath and searching; 180-215s a joyful wedding procession with dholak, everybody joining; 215-240s warm and light, one last cheeky clarinet joke, ending on one clean chord and a single wooden clack.",
+  "dips": [],
+  "from": "crocodile-toast"
  }
 }

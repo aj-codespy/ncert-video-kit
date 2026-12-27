@@ -30,7 +30,8 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Sly, elegant kitchen-caper instrumental for an animated film: pizzicato strings, santoor, tabla, muted trumpet and marimba at 108 BPM in D major. Hushed and tiptoeing at first beside a sleeping tiger, quick and clockwork as the letters are read in threes, a sudden stumble and a hush for the honest moment, a steady rising click as the protein is built, then a soft, warm lullaby finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore, no vocals, for a kitchen spy story inside a laptop, 112 BPM, E minor to E major. Spy guitar, soft synth bleeps in ones and zeros, santoor, upright bass, spoon and steel-bowl percussion. 0-40s a mystery with a ticking clock; 40-108s light and logical, switches click in rhythm; 108-136s the plot thickens in three cities; 136-177s everything untangles, santoor melody whole for the first time; 177-197s one unanswered note; 197-234s family dinner, warm, a wink.",
+  "dips": [],
+  "from": "dadi-secret"
  }
 }

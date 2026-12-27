@@ -26,6 +26,11 @@ export const Paint: React.FC = () => (
       <stop offset=".6" stopColor="#c3ccd4" />
       <stop offset="1" stopColor="#7d8995" />
     </linearGradient>
+    <linearGradient id="gMarble" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stopColor="#ffffff" />
+      <stop offset=".6" stopColor="#f6ede2" />
+      <stop offset="1" stopColor="#ddcbb6" />
+    </linearGradient>
     <linearGradient id="gWood" x1="0" x2="0" y1="0" y2="1">
       <stop offset="0" stopColor="#d38c4c" />
       <stop offset=".5" stopColor="#a65e2a" />
@@ -92,7 +97,7 @@ const realH = (id: string) => (realW(id) * hOf(id, 1000)) / 1000;
 const MFace: React.FC<{t: number; id: MId; mood: MMood; lx: number; ly: number; seed: number}> = ({t, id, mood, lx, ly, seed}) => {
   const f = FACE[id],
     g = f.g,
-    r = g * 0.36,
+    r = g * 0.54,
     shut = mood === 'happy' ? 1 : blink(t, seed),
     browY = mood === 'shock' ? -r * 2.5 : mood === 'cross' || mood === 'wince' ? -r * 1.6 : -r * 2.05;
   const brow = (x: number, d: number) => {
@@ -106,8 +111,8 @@ const MFace: React.FC<{t: number; id: MId; mood: MMood; lx: number; ly: number; 
       <Eye key={'e' + d} x={x} y={0} r={r * k * (mood === 'shock' ? 1.15 : 1)} ry={r * 1.25 * (mood === 'shock' ? 1.2 : 1)} lx={lx} ly={ly} p={mood === 'shock' ? 0.42 : 0.62} skin={SKIN} closed={shut} happy={mood === 'happy'} lid={mood === 'sly' ? 0.45 : mood === 'think' ? 0.15 : 0} pc="#24140e" w="#fffaf0" line="#1e1416" />
     );
   const mx = f.side ? g * 0.62 : 0,
-    my = g * 1.45,
-    mw = f.side ? g * 0.55 : g * 0.9;
+    my = g * 1.55,
+    mw = f.side ? g * 0.8 : g * 1.2;
   const mouth = (() => {
     const c = '#8a2a35';
     if (mood === 'grin')
@@ -117,16 +122,16 @@ const MFace: React.FC<{t: number; id: MId; mood: MMood; lx: number; ly: number; 
           <path d={`M${mx - mw * 0.6} ${my + 4}H${mx + mw * 0.6}`} stroke="#e8c8c0" strokeWidth={2} />
         </g>
       );
-    if (mood === 'wince') return <path d={`M${mx - mw * 0.5} ${my + 4}q${mw * 0.17} -8 ${mw * 0.33} 0t${mw * 0.33} 0t${mw * 0.33} 0`} stroke={c} strokeWidth={r * 0.3} fill="none" strokeLinecap="round" />;
+    if (mood === 'wince') return <path d={`M${mx - mw * 0.5} ${my + 4}q${mw * 0.17} ${-g * 0.25} ${mw * 0.33} 0t${mw * 0.33} 0t${mw * 0.33} 0`} stroke={c} strokeWidth={r * 0.3} fill="none" strokeLinecap="round" />;
     if (mood === 'shock') return <ellipse cx={mx} cy={my + 4} rx={mw * 0.2} ry={mw * 0.26} fill="#6b2230" />;
     if (mood === 'talk') {
       const o = Math.abs(Math.sin(t * 11)) * 0.7 + 0.15;
       return <ellipse cx={mx} cy={my} rx={mw * 0.3} ry={mw * 0.22 * o + 1} fill="#7a2232" stroke={c} strokeWidth={2} />;
     }
     if (mood === 'happy') return <path d={`M${mx - mw * 0.45} ${my - 3}Q${mx} ${my + mw * 0.55} ${mx + mw * 0.45} ${my - 3}Z`} fill="#7a2232" stroke={c} strokeWidth={r * 0.2} strokeLinejoin="round" />;
-    if (mood === 'cross') return <path d={`M${mx - mw * 0.35} ${my + 5}Q${mx} ${my - 6} ${mx + mw * 0.35} ${my + 5}`} stroke={c} strokeWidth={r * 0.3} fill="none" strokeLinecap="round" />;
-    if (mood === 'sly' || mood === 'think') return <path d={`M${mx - mw * 0.3} ${my}Q${mx + mw * 0.1} ${my + 10} ${mx + mw * 0.4} ${my - 6}`} stroke={c} strokeWidth={r * 0.3} fill="none" strokeLinecap="round" />;
-    return <path d={`M${mx - mw * 0.35} ${my}Q${mx} ${my + 10} ${mx + mw * 0.35} ${my}`} stroke={c} strokeWidth={r * 0.3} fill="none" strokeLinecap="round" />;
+    if (mood === 'cross') return <path d={`M${mx - mw * 0.35} ${my + 5}Q${mx} ${my - g * 0.3} ${mx + mw * 0.35} ${my + 5}`} stroke={c} strokeWidth={r * 0.3} fill="none" strokeLinecap="round" />;
+    if (mood === 'sly' || mood === 'think') return <path d={`M${mx - mw * 0.3} ${my}Q${mx + mw * 0.1} ${my + g * 0.35} ${mx + mw * 0.4} ${my - g * 0.22}`} stroke={c} strokeWidth={r * 0.3} fill="none" strokeLinecap="round" />;
+    return <path d={`M${mx - mw * 0.35} ${my}Q${mx} ${my + g * 0.4} ${mx + mw * 0.35} ${my}`} stroke={c} strokeWidth={r * 0.3} fill="none" strokeLinecap="round" />;
   })();
   if (f.side)
     return (

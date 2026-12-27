@@ -29,7 +29,8 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Crisp, playful Himalayan winter comedy instrumental for an animated film: celesta, pizzicato strings, santoor, soft bansuri and brushed tabla at 96 BPM in D major. Light and skating at first, a slow uneasy chill as the lake cools, a sparkling turn when the thermometer stops at four, then a warm, glowing New Year finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny, elegant comedy in a museum, no vocals, 106 BPM, G major. Pizzicato strings, bansuri flute, santoor, soft tabla, clarinet, light upright bass, a small brush-on-paper swish as a motif. 0-8s one tiny bell, then one very large chord; 8-35s brisk and curious, a clock ticking underneath; 35-60s tiptoe detective strings, a surprised stop; 60-80s a warm hall opens, many instruments enter one by one; 80-130s patient and glowing, one new instrument for each layer: a single plucked line, a shy flute, then full colour, then a shimmer; 130-150s playful and proud; 150-190s three dances take turns, santoor, then dholak and flute, then a small string quartet, and become one tune; 190-212s the tune stumbles, sly bassoon, a question; 212-225s one warm quiet flute; 225-240s a held breath, then a joyful swelling dance with everybody; ends on one clean chord and the tiny bell.",
+  "dips": [],
+  "from": "tiny-painting"
  }
 }

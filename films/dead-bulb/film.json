@@ -30,7 +30,8 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Bright, cheeky Indian wedding comedy instrumental for an animated film: shehnai, dhol, pizzicato strings, brass and a glittering celesta at 108 BPM in D major. Confident and strutting at first, a sudden hush when the lights go out, a curious ticking middle, a rising triumphant dhol build as the strings blaze again, then a warm, gentle finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny Indian wedding comedy in an animated explainer, no vocals, 112 BPM, D major. Light dholak and hand percussion, plucked strings, clarinet, pizzicato, small brass, finger snaps. 0-20s cheeky and busy, three little motifs that keep interrupting each other; 20-55s the three motifs tangle and trip, quicker and sillier, then stop dead; 55-85s one clear warm melody takes over, relaxed; 85-125s a playful search, then everything clicks neatly into step; 125-185s ticking, clever and light, like a friendly stopwatch, building steadily, with one lazy breath near the end; 185-215s a joyful wedding procession with dhol and brass, a tiny pause, then one confident tune; 215-245s sweet and satisfied, a warm final chord with a small bell.",
+  "dips": [],
+  "from": "three-bosses"
  }
 }
