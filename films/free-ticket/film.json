@@ -1,0 +1,30 @@
+{
+ "title": "What Does a Free Ticket Cost?",
+ "chapter": "9-iest1-08",
+ "topic": "Scarcity and Opportunity Cost",
+ "language": "en",
+ "voice": "american-female",
+ "speed": 1.05,
+ "budget": 2,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "scarcity",
+  "opportunity cost",
+  "next best thing",
+  "what to produce",
+  "how to produce",
+  "for whom to produce",
+  "trade-off"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "4": 1.0,
+  "9": 0.9,
+  "14": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for one Saturday evening with three invitations, 122 BPM, A major. City funk: clean guitar, electric piano, finger snaps, muted trumpet, a receipt printer as percussion. 0-20s excited; 20-50s three ringing themes on top of each other, then a comic collapse and a rewind; 50-95s cool and clear, one bass line; 95-140s wider, the whole city joins; 140-165s one long thinking note; 165-210s relaxed and happy, the printer has the last word."
+ }
+}
