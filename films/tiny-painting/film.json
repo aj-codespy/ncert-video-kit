@@ -1,0 +1,67 @@
+{
+ "title": "How Many Painters Fit into One Tiny Painting?",
+ "chapter": "12-lefa1-03",
+ "topic": "The making of a Mughal miniature: the court workshop and its mix of styles",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "ending": 6.5,
+ "concepts": [
+  "the court workshop",
+  "tarh, chiharanama and rangamizi: who did what",
+  "a mix of Persian, Indian and European styles",
+  "one master or many: ask the evidence"
+ ],
+ "mustSay": [
+  "miniature painting",
+  "Nigaar Khana",
+  "tarh",
+  "chiharanama",
+  "rangamizi",
+  "agate",
+  "Persian",
+  "Indian",
+  "European",
+  "Akbar",
+  "Jahangir",
+  "Mansur"
+ ],
+ "pauses": {
+  "default": 0.5,
+  "0": 0.9,
+  "4": 0.9,
+  "10": 0.8,
+  "12": 0.8,
+  "17": 1.0,
+  "19": 0.8,
+  "20": 0.9,
+  "21": 1.3
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, elegant comedy in a museum, no vocals, 106 BPM, G major. Pizzicato strings, bansuri flute, santoor, soft tabla, clarinet, light upright bass, a small brush-on-paper swish as a motif. 0-8s one tiny bell, then one very large chord; 8-35s brisk and curious, a clock ticking underneath; 35-60s tiptoe detective strings, a surprised stop; 60-80s a warm hall opens, many instruments enter one by one; 80-130s patient and glowing, one new instrument for each layer: a single plucked line, a shy flute, then full colour, then a shimmer; 130-150s playful and proud; 150-190s three dances take turns, santoor, then dholak and flute, then a small string quartet, and become one tune; 190-212s the tune stumbles, sly bassoon, a question; 212-225s one warm quiet flute; 225-240s a held breath, then a joyful swelling dance with everybody; ends on one clean chord and the tiny bell.",
+  "dips": [
+   {
+    "from": "4:margin",
+    "to": "4:end",
+    "level": 0.45
+   },
+   {
+    "from": "17:wrong",
+    "to": "17:end",
+    "level": 0.4
+   },
+   {
+    "from": "20:Could",
+    "to": "20:me",
+    "level": 0.4
+   },
+   {
+    "from": "21:Who",
+    "to": "21:it",
+    "level": 0.4
+   }
+  ]
+ }
+}

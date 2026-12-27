@@ -1,0 +1,137 @@
+{
+ "palette": "crisp white, warm cream and clear sky blue as the main colours, marigold yellow, coral red and ultramarine blue as the accents, a little rose pink and gold, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced. All Indian, with fixed clothes. SANA (the first three drawings): a young woman of eighteen, slim, glossy black shoulder-length hair with a yellow hair clip on one side, a sunny-yellow linen blazer with rolled sleeves over a white top, wide navy trousers, white sneakers, small gold stud earrings. YASH (the next three drawings): a boy of seventeen, tall and slim, thick wavy black hair swept to one side, a coral-red knitted polo shirt, cream trousers, white sneakers, a thin silver watch. DR IYER (one drawing): an elegant slim woman of about fifty, black hair with one silver streak in a neat low bun, a lilac silk saree with a thin silver border, a white elbow-sleeved blouse, small pearl earrings, flat silver sandals. THE GUEST (one drawing): a very stylish woman of about sixty-five, short silver bob, a long ivory silk coat over ivory trousers, a big sky-blue bead necklace, flat ivory shoes. THE PLANNER (two drawings): a court artist of the late sixteenth century, a man of about fifty with a neat short grey beard, a long side-tied coat of pale sky blue with tight sleeves, a white sash, slim white trousers, a small flat-wrapped white turban, bare feet when sitting, simple tan slippers when standing. THE FACE PAINTER (two drawings): a slender young court artist of about twenty-five of the same time, clean-shaven, a long side-tied coat of soft rose pink with tight sleeves, a cream sash, slim cream trousers, a small flat-wrapped cream turban, bare feet when sitting, simple tan slippers when standing. THE COLOURIST (two drawings): a broad-shouldered court artist of about forty of the same time, a black moustache, a long side-tied coat of warm marigold yellow with the sleeves pushed up, a white sash, slim white trousers, a small flat-wrapped marigold turban, deep blue powder on both hands and forearms, bare feet when sitting, simple tan slippers when standing. Everyone is polished, well-groomed, good-looking, dignified and at ease; warm natural skin, big round head, neat hair. Each person is identical in face, size, hair and clothes in every drawing. No one wears green. All hands are empty: no paper, brushes, boards, bowls, cushions or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "sanahunt",
+     "draw": "Sana, seen from the side facing right, bending far forward from the hips, one hand raised in front of her face with fingers curled as if holding a magnifying glass, the other hand on her knee, very curious"
+    },
+    {
+     "name": "sanawrite",
+     "draw": "Sana, turned three-quarters to the right, leaning in a little, one arm raised to shoulder height with fingers pinched as if writing on a small card on a wall, the other hand held flat in front of her chest, very careful"
+    },
+    {
+     "name": "sanadrop",
+     "draw": "Sana, facing the viewer, one arm stretched straight up above her head with the hand just opened as if letting something go, the other arm out to the side, up on her toes, excited"
+    },
+    {
+     "name": "yashboast",
+     "draw": "Yash, facing the viewer, chest out, one fist on his hip, the other arm raised high with an open palm facing upwards, supremely confident"
+    },
+    {
+     "name": "yashpaint",
+     "draw": "Yash, turned three-quarters to the right, in a seated position with bent knees as if on a stool, but no stool drawn, bent very low over an invisible table, one hand in front of his face with fingers pinched as if holding a tiny brush, the other forearm resting forward, completely absorbed"
+    },
+    {
+     "name": "yashask",
+     "draw": "Yash, turned three-quarters to the left, shoulders a little lowered, one arm stretched out to the left with thumb and finger pinched as if offering somebody a brush, the other hand rubbing the back of his neck, shy and sincere"
+    },
+    {
+     "name": "iyerlift",
+     "draw": "Dr Iyer, facing the viewer, standing straight and calm, both arms raised in front of her at chest height, wide apart, thumbs and fingers pinched as if lifting a picture frame by its two sides"
+    },
+    {
+     "name": "guestlean",
+     "draw": "the guest, seen from the side facing left, leaning far forward from the hips with a straight back, both hands clasped behind her back, chin forward, as if looking at something tiny on a wall"
+    },
+    {
+     "name": "plansit",
+     "draw": "the planner, turned three-quarters to the right, sitting on the floor with one knee raised and the other leg folded flat, the left hand resting on the raised knee as if holding a drawing board there, the right hand in front of it with fingers pinched as if holding a fine brush, thinking"
+    },
+    {
+     "name": "planstand",
+     "draw": "the planner, facing the viewer, standing upright, the right hand laid on his heart, the left arm relaxed a little away from his body, a slight modest bow of the head"
+    },
+    {
+     "name": "facesit",
+     "draw": "the face painter, turned three-quarters to the left, sitting on the floor with one knee raised and the other leg folded flat, bent so close that his head almost touches the raised knee, one hand near his nose with fingers pinched as if holding a very tiny brush, holding his breath"
+    },
+    {
+     "name": "facestand",
+     "draw": "the face painter, facing the viewer, standing on tiptoe, one arm raised high with fingers pinched as if holding up a very tiny brush, the other arm out to the side, delighted"
+    },
+    {
+     "name": "coloursit",
+     "draw": "the colourist, facing the viewer, kneeling on the floor and sitting on his heels, leaning forward, both blue-dusted hands together low in front of him as if turning a grinding stone, strong and cheerful"
+    },
+    {
+     "name": "colourstand",
+     "draw": "the colourist, facing the viewer, standing with his feet apart, both blue-dusted hands raised beside his shoulders with the palms open to the front, laughing with pride"
+    }
+   ]
+  },
+  {
+   "name": "museum",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "gallery",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an elegant modern museum gallery in full daylight seen straight on: a very wide EMPTY smooth white wall in the middle, one very tall open rectangular doorway to a sunny courtyard at the far right, a long skylight above, one slim pale wooden bench at the far left, a wide polished pale stone floor across the bottom quarter, NO pictures, NO frames and NO labels anywhere on the walls"
+    },
+    {
+     "name": "studio",
+     "inset": 0.03,
+     "draw": "a bright modern paper conservation studio in a museum seen straight on: tall windows with trees outside at the far left, white shelves with plain flat boxes and rolls of paper at the far right, a wide EMPTY pale-blue wall in the middle, a long white table seen exactly from the side running across the whole bottom quarter with a completely empty flat top, no chairs, no lamps in the middle"
+    },
+    {
+     "name": "cafe",
+     "inset": 0.03,
+     "draw": "the sunny garden terrace of a stylish museum café seen straight on: a white pergola with pink bougainvillea, potted lemon trees at both sides, a modern white museum building far behind, blue sky, a wide EMPTY middle, a long pale wooden table seen exactly from the side running across the whole bottom quarter with a completely empty flat top, no chairs, no cups"
+    },
+    {
+     "name": "foyer",
+     "inset": 0.03,
+     "draw": "the grand entrance hall of an elegant modern Indian museum seen straight on in sunshine: white walls, slim pale sandstone columns at both sides, one enormous open double door in the middle with a sunny garden and blue sky outside, fine carved stone screens high up on the left and right, a very wide polished pale floor across the bottom quarter, empty, no signs, no desk"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "workshop",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "an imagined painting workshop at an Indian court of the late sixteenth century seen straight on in full daylight: a long airy hall of pale sandstone with a row of wide scalloped arches along the back open to a sunny garden, soft white curtains tied to the sides, low shelves with rolled paper at the far left, small plain bowls of bright colour powder at the far right, a very wide flat floor with pale woven mats across the bottom quarter, wide EMPTY middle, no people, no tables, no easels, no pictures, not a copy of any real building"
+    },
+    {
+     "name": "pigments",
+     "inset": 0.03,
+     "draw": "a cheerful dream landscape made of painters' materials in bright daylight: smooth hills of vermilion-red powder at the far left, hills of deep ultramarine-blue powder at the far right, rough red and blue stones and big white seashells around their feet, a soft golden-yellow hill far behind, pale blue sky with small clouds, a smooth flat cream ground across the bottom quarter, wide EMPTY middle, no tools"
+    },
+    {
+     "name": "library",
+     "inset": 0.03,
+     "draw": "an imagined royal library at an Indian court of the early seventeenth century seen straight on in full daylight: white marble walls with rows of small arched niches holding plain closed books in coral, yellow and blue covers at the far left and far right, delicate flower inlay, a tall arched window with a sunny garden in the middle, a wide low marble platform with a completely empty flat top across the bottom quarter, wide EMPTY middle, no people, no writing, not a copy of any real building"
+    },
+    {
+     "name": "paperland",
+     "inset": 0.03,
+     "draw": "a bright dream landscape made entirely of thick handmade cream paper: soft paper hills with gently torn fibrous edges at the far left and far right, layers of paper terraces far behind, a few curled paper shavings, a pale blue sky with small torn-paper clouds, a smooth flat cream paper ground across the bottom quarter, a very wide EMPTY middle, absolutely no writing, no lines and no drawings on the paper"
+    }
+   ]
+  }
+ ]
+}
