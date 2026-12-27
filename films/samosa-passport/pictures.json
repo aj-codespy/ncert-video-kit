@@ -1,0 +1,125 @@
+{
+ "palette": "golden pastry yellow as the hero colour, with navy, cream, polished brass, clear sky blue, turquoise and small accents of chilli red",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Five people, twelve drawings. THE OFFICER (seven drawings): a good-looking, elegant Indian woman of about forty-five, glossy black hair in a neat low bun with one slim silver streak, perfectly fitted navy blue uniform jacket with plain round gold buttons and no badges, crisp white shirt collar, navy straight trousers, black low-heeled shoes, small pearl earrings, NO glasses. THE GIRL (one drawing): an Indian schoolgirl of fifteen, long shiny black hair in a high ponytail, coral short-sleeved linen shirt, cream wide trousers, white sneakers. THE TRADER (one drawing): a dignified Central Asian caravan merchant of long ago, about forty, short trimmed dark beard, sky-blue knee-length riding coat with a patterned cream border, leather belt, cream trousers, tall soft brown boots, soft pointed felt cap. THE MONK (one drawing): a calm Indian Buddhist monk of long ago, about thirty, shaved head, plain ochre robe over one shoulder falling to the ankles, simple sandals. THE FARMER (two drawings): a dignified Andean woman of long ago, about thirty-five, warm brown skin, two long black braids, ankle-length deep-red wrapped woollen dress with a woven belt, a cream and red striped shawl pinned with one plain silver pin, bare head, sandals. Everyone is polished, well-groomed and good-looking; warm natural skin, big round head, neat hair, clean clothes. The same person is identical in face, size, hair and clothes in every drawing. Hands are always empty: no papers, pens, food, tools, bags, counters or furniture drawn. Clear gaps between arms and body. Nobody wears anything green.",
+   "items": [
+    {
+     "name": "ask",
+     "draw": "THE OFFICER standing, turned three-quarters to the left, one arm held forward with an open palm turned up as if asking for a document, the other arm relaxed a little away from her side, very correct"
+    },
+    {
+     "name": "point",
+     "draw": "THE OFFICER standing, turned three-quarters to the left, one arm stretched straight out and slightly down to the left with a pointing finger, the other hand on her hip, chin down, not fooled"
+    },
+    {
+     "name": "read",
+     "draw": "THE OFFICER standing, turned three-quarters to the left, head bent down, both forearms held out in front of her with hands a little apart, palms up, as if holding a large open file"
+    },
+    {
+     "name": "quiet",
+     "draw": "THE OFFICER standing still, facing the viewer, head bowed a little, both hands folded together in front of her, serious and kind"
+    },
+    {
+     "name": "stamp",
+     "draw": "THE OFFICER facing the viewer, one arm raised high above her head with a closed fist as if about to bring a rubber stamp down, the other arm stretched down and a little to the side with a flat hand, up on her toes"
+    },
+    {
+     "name": "thump",
+     "draw": "THE OFFICER turned three-quarters to the left, bending forward from the waist, one arm straight down in front of her with a closed fist at the height of her hips, the other arm out behind her for balance"
+    },
+    {
+     "name": "lunch",
+     "draw": "THE OFFICER standing, turned three-quarters to the left, one hand held in front of her mouth with thumb and two fingers together as if holding a fork, the other hand flat, palm up, at the height of her waist"
+    },
+    {
+     "name": "girl",
+     "draw": "THE GIRL standing, turned three-quarters to the right, one hand held up near her mouth with fingers curled as if holding a small snack, about to take a bite, the other arm relaxed a little away from her side"
+    },
+    {
+     "name": "trader",
+     "draw": "THE TRADER walking to the right with a long steady step, seen from the side, one arm stretched out behind him to the left with a closed fist as if leading an animal by a rope, the other arm swinging forward"
+    },
+    {
+     "name": "monk",
+     "draw": "THE MONK walking calmly to the right, seen from the side, one forearm held in front of him, the other arm relaxed, robe moving a little"
+    },
+    {
+     "name": "farmer",
+     "draw": "THE FARMER kneeling on one knee, seen from the side facing right, head bent, both hands low in front of her near the ground with palms up, as if lifting something out of the soil"
+    },
+    {
+     "name": "stands",
+     "draw": "THE FARMER standing straight and still, facing the viewer, head high, both arms relaxed a little away from her sides"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a grand, elegant, sunlit public hall seen straight on: cream marble walls, tall arched windows with brilliant morning sun, polished brass lamps and rails, a row of brass-framed service windows far behind, all empty, one very long smooth white marble counter running straight across the bottom quarter from edge to edge with nothing on it, wide EMPTY cream wall in the middle, tall plants at both sides, no writing, no numbers, no emblems, no flags"
+    },
+    {
+     "name": "maproom",
+     "inset": 0.03,
+     "draw": "a beautiful bright old map room in a library seen straight on: honey-coloured wooden shelves full of rolled papers at the far left and far right, a tall ladder, a round window with sunbeams, in the middle one enormous completely BLANK sheet of pale cream paper hanging flat on the wall, a wide pale wooden table across the bottom quarter with nothing on it, no maps, no globe, no drawings, no writing"
+    },
+    {
+     "name": "desert",
+     "inset": 0.03,
+     "draw": "a wide golden caravan landscape on a bright morning, seen exactly side-on like a side-scrolling film: soft cream and peach dunes, a small oasis with poplar trees and pale mud-brick houses far away, a long line of snow-covered mountains on the horizon, huge blue sky, a completely flat smooth sandy track across the bottom quarter from edge to edge, no camels"
+    },
+    {
+     "name": "harbour",
+     "inset": 0.03,
+     "draw": "a sunny sheltered sea harbour of long ago seen side-on: a plain old pale stone quay with a few wooden posts, coils of rope and clay jars at the far left, a low green headland far away at the right, a wide EMPTY calm turquoise sea with sparkling little waves across the bottom half, big blue sky with white clouds, no ships, no boats, no buildings"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "andes",
+     "inset": 0.03,
+     "draw": "high mountain farmland in the Andes in clear morning sun seen straight on: many curved stone terraces of neat green potato plants with small white and violet flowers climbing the slopes on both sides, a few small thatched stone houses among the terraces, snowy peaks far behind, big pale blue sky, a flat field of dark soft soil with low potato plants across the bottom quarter"
+    },
+    {
+     "name": "field",
+     "inset": 0.03,
+     "draw": "a quiet, plain field by the sea in the west of Ireland under a wide pale sky seen straight on: low grey stone walls, one small whitewashed cottage with a thatched roof and a closed door at the far right, soft hills, straight low ridges of bare dark soil across the bottom third, no plants on the ridges, very simple, very calm, soft clear daylight"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a stylish modern Indian family kitchen on a sunny morning seen straight on: white and pale-blue tiles, long open wooden shelves with many empty glass jars and steel tins, a large window with a garden, brass pans, an open doorway to a sunny garden at the far right, a long clear cream stone worktop across the bottom quarter with nothing on it, no food, no labels"
+    },
+    {
+     "name": "inside",
+     "inset": 0.03,
+     "draw": "the inside of a giant crisp samosa imagined as a tall, warm, glowing cave: smooth golden pastry walls rising on both sides and meeting in a point high above, flaky layered edges, thin beams of sunlight coming through tiny gaps, soft golden steam, a smooth flat golden pastry floor across the bottom quarter, wide EMPTY middle, no filling, no vegetables, bright honey and cream colours"
+    }
+   ]
+  }
+ ]
+}
