@@ -1528,7 +1528,7 @@ const S14: React.FC<T> = ({t}) => {
                 k = pen < 0.5 ? 0 : 1,
                 txt = ['Nobody painted', 'the moths.', 'The birds were only', 'choosing breakfast.'][rows[k]],
                 n = txt.length * cl(pen * 2 - k);
-              return <Pencil x={30 + n * 21} y={-150 + rows[k] * 112 + Math.sin(t * 30) * 3} a={-40} s={1} />;
+              return <Pencil x={30 + n * 20} y={-150 + rows[k] * 112 + Math.sin(t * 30) * 3} a={-40} s={1} />;
             })()}
         </g>
       </Iris>

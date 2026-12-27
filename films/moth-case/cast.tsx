@@ -543,7 +543,7 @@ export const Notebook: React.FC<{t: number; x: number; y: number; s?: number; a?
       if (p <= 0) return null;
       const n = Math.round(r.length * cl(p));
       return (
-        <text key={i} x={i < 4 && title ? -380 : 30} y={-150 + (title ? i : i) * 112} fontFamily={fontFamily} fontWeight={800} fontSize={40} fill={ink} fontStyle="italic">
+        <text key={i} x={i < 4 && title ? -380 : 30} y={-150 + (title ? i : i) * 112} fontFamily={fontFamily} fontWeight={800} fontSize={35} fill={ink} fontStyle="italic">
           {r.slice(0, n)}
         </text>
       );
