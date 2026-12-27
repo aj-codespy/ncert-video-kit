@@ -289,7 +289,7 @@ const S2: React.FC<T> = ({t}) => {
           {[0, 1, 2, 3, 4].map((i) => {
             const z = t > famous ? (t - famous) * 2.2 : 0,
               x = HUNG[0] + 120 + i * 50 + Math.sin(z + i) * 140,
-              y = HUNG[1] + 60 + (i % 2) * 40 + Math.cos(z * 0.7 + i) * 60,
+              y = HUNG[1] - 30 + (i % 2) * 40 + Math.cos(z * 0.7 + i) * 50,
               dir = Math.cos(z + i) > 0 ? 1 : -1;
             return (
               <g key={i}>
@@ -1473,13 +1473,13 @@ const S13: React.FC<T> = ({t}) => {
           <g transform={`translate(960 160) scale(${pr(t, turned - 0.3, turned, back) * (1 - pr(t, book - 0.4, book - 0.1, ei))})`}>
             <rect x={-420} y={-90} width={840} height={180} rx={18} fill="url(#fParch)" stroke="#8a5a2a" strokeWidth={6} />
             {[0, 1, 2, 3].map((i) => (
-              <Token key={i} x={-220 + i * 70 + pr(t, turned, east + 1, eo) * 330} y={26 + (i % 2) * 18} s={1.8} dir={t > turned ? 1 : -1} t={t} seed={i * 0.2} />
+              <Token key={i} x={-220 + i * 70 + pr(t, turned, east + 1, eo) * 330} y={10 + (i % 2) * 14} s={1.8} dir={t > turned ? 1 : -1} t={t} seed={i * 0.2} />
             ))}
             <path d="M260 -40h90l-20 -18M350 -40l-20 18" stroke="#a8242c" strokeWidth={8} fill="none" strokeLinecap="round" opacity={pr(t, turned, turned + 0.3)} />
-            <Txt x={-330} y={-30} s={40} c="#4a2410">
+            <Txt x={-300} y={-36} s={40} c="#4a2410">
               Hungary
             </Txt>
-            <Txt x={300} y={68} s={40} c="#4a2410">
+            <Txt x={360} y={78} s={40} c="#4a2410">
               home
             </Txt>
           </g>
@@ -1532,8 +1532,9 @@ const S14: React.FC<T> = ({t}) => {
     [legs, SX, SY - 120, 2.0],
     [crossed, SX, 520, 1.2],
     [need, SX, 500, 1.08],
-    [every + 0.4, SX, 540, 1.04],
-    [end + 1.2, SX, 540, 1.05],
+    [every - 0.3, SX, 540, 1.04],
+    [every + 0.8, SX, 470, 1.4],
+    [end + 1.2, SX, 480, 1.38],
     [end + 2.4, 1100, 540, 1.06],
     [end + 7, 1100, 545, 1.07],
   ]);
@@ -1557,7 +1558,7 @@ const S14: React.FC<T> = ({t}) => {
                     [...Array(260)].map((_, i) => {
                       const [x, y] = onRoute(rnd(i * 1.3));
                       const q = cl((fill - rnd(i * 2.1) * 0.8) * 5);
-                      return q <= 0 ? null : <circle key={i} cx={x + (rnd(i * 3) - 0.5) * 340} cy={y + (rnd(i * 5) - 0.5) * 420} r={9 * q * (0.7 + 0.5 * Math.abs(sn(t, 1.3, rnd(i))))} fill="#ffd24a" opacity={0.85} />;
+                      return q <= 0 ? null : <circle key={i} cx={x + (rnd(i * 3) - 0.5) * 340} cy={y + (rnd(i * 5) - 0.5) * 420} r={14 * q * (0.7 + 0.5 * Math.abs(sn(t, 1.3, rnd(i))))} fill="#ffd24a" opacity={0.85} />;
                     })}
                 </ParchMap>
               </g>
