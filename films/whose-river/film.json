@@ -1,19 +1,41 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Who Does a River Belong To?",
  "chapter": "10-jess1-03",
- "topic": "",
+ "topic": "Water Resources",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-female",
  "speed": 1.05,
+ "budget": 2,
+ "ending": 6.5,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Sharing a river: upstream drinks first, downstream gets what is left",
+  "What a dam gives: a reservoir and many jobs, a multi-purpose project",
+  "What a dam costs: drowned land and homes, trapped silt, blocked fish",
+  "Rainwater harvesting: every glass from the roof is one the river keeps"
+ ],
+ "mustSay": [
+  "dam",
+  "reservoir",
+  "multi-purpose project",
+  "silt",
+  "upstream",
+  "downstream",
+  "rooftop rainwater harvesting",
+  "tanka",
+  "khadin"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.5,
+  "0": 0.8,
+  "2": 0.8,
+  "8": 0.9,
+  "9": 0.9,
+  "11": 1.0,
+  "13": 0.9,
+  "20": 0.8
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a dry, kind office comedy that turns tender, no vocals, 104 BPM, D major. Plucked strings, bansuri flute, marimba like water drops, clarinet, upright bass, soft hand percussion, light strings. 0-20s tiptoeing, sly, a clock ticking lightly; 20-60s bouncing round a table, a little more crowded each time; 60-85s proud small march with light brass, slightly too pleased with itself; 85-125s the march thins out, a single warm flute, tender and honest, never tragic; 125-145s busy and squabbling, then a sudden stop and soft raindrop marimba; 145-190s wide, warm and hopeful, flute and strings with gentle Rajasthani colour; 190-250s light and flowing, everything returns in good order, ending on one clean chord and a last water drop."
  }
 }

@@ -1,5 +1,124 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "clear turquoise as the one hero colour, kept for water; warm cream and white, pale oak, terracotta, raspberry pink, mustard yellow, and a little violet and navy for accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Four people, three drawings each. ESHA: an Indian woman of twenty-three, glossy black wavy hair cut to the shoulders with a side parting, a raspberry-pink tailored blazer over a plain white top, cream wide-leg trousers, white sneakers, small gold stud earrings. THE FARMER: a fit Indian man of about thirty-five, thick neat black hair, short trimmed beard, a crisp white linen shirt with the sleeves rolled to the elbow, a terracotta-orange cotton scarf round his neck, well-cut indigo trousers, tan leather boots. THE MAYOR: a tall elegant Indian woman of about fifty, sleek chin-length black hair with one silver streak at the front, a violet silk saree with a narrow gold border, a cream blouse, pearl earrings, gold flat sandals. THE TEACHER: a slim, upright Indian man of about sixty, neat silver hair and a neat silver moustache, a mustard-yellow long kurta, a cream sleeveless waistcoat, slim cream trousers, polished brown leather shoes. All four are polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean elegant modern clothes. Each person is identical in face, size, hair and clothes in all three drawings. Nobody wears anything green. All hands are empty: no pen, glass, shoe in the hand, box, paper, chair or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "eshaform",
+     "draw": "ESHA standing, seen three-quarters facing right, left forearm held flat in front of her as if carrying a clipboard, right hand raised just above it with fingers curled as if holding a pen, head bent slightly down"
+    },
+    {
+     "name": "eshashow",
+     "draw": "ESHA facing the viewer, both arms opened very wide and low with flat palms, as if smoothing out a huge map along a table, leaning forward, pleased with her idea"
+    },
+    {
+     "name": "eshashock",
+     "draw": "ESHA facing the viewer, leaning back on one foot, both open hands up beside her shoulders, one knee lifted, startled"
+    },
+    {
+     "name": "farmerme",
+     "draw": "THE FARMER facing the viewer, one palm flat on his own chest, the other arm raised high with an open hand as if bidding at an auction, chest out"
+    },
+    {
+     "name": "farmerclap",
+     "draw": "THE FARMER, seen three-quarters facing left, clapping with both hands together in front of his chest, up on his toes, delighted"
+    },
+    {
+     "name": "farmerask",
+     "draw": "THE FARMER facing the viewer, both arms held out to the sides with palms turned up, shoulders high in a big shrug"
+    },
+    {
+     "name": "mayorme",
+     "draw": "THE MAYOR facing the viewer, chin up, one hand laid elegantly on her own collarbone, the other arm stretched out to the side with an open palm, very sure of herself"
+    },
+    {
+     "name": "mayorbuild",
+     "draw": "THE MAYOR, seen from the side facing left, leaning forward from the waist, both arms stretched out in front of her at waist height with flat palms facing each other a little apart, as if setting down a heavy box"
+    },
+    {
+     "name": "mayorargue",
+     "draw": "THE MAYOR, seen three-quarters facing right, one arm stretched forward with a pointing finger, the other hand on her hip, in full speech"
+    },
+    {
+     "name": "teacherhand",
+     "draw": "THE TEACHER facing the viewer, standing very straight and calm, one arm raised straight up with an open hand like a pupil in class, the other arm relaxed a little away from his side"
+    },
+    {
+     "name": "teachershoes",
+     "draw": "THE TEACHER facing the viewer, BAREFOOT in this drawing only, up on his toes, both arms raised to shoulder height with closed fists as if holding one shoe in each hand, looking down past his elbow"
+    },
+    {
+     "name": "teacherglass",
+     "draw": "THE TEACHER, seen from the side facing left, leaning forward, one arm stretched far out to the left with fingers curled as if holding out a drinking glass, the other hand behind his back, peaceful"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "council",
+     "inset": 0.03,
+     "draw": "a very elegant modern meeting hall seen straight on at midday: tall white walls with one abstract pale-blue relief panel without writing, in the middle a huge floor-to-ceiling window whose two glass wings stand wide OPEN, showing broad sloping terracotta roof eaves just outside at the top, and far below a long sunny river valley that runs down to a thin strip of shining sea on the horizon; designer lamps, big potted plants at the far left and right; a wide, spotless, completely EMPTY cream carpet reaches from the window across the whole bottom third, no table and no chairs",
+     "blur": 9
+    },
+    {
+     "name": "tabletop",
+     "inset": 0.03,
+     "draw": "the same elegant hall seen from a high viewpoint looking down on its long meeting table: one very long pale oak table running perfectly level from the left edge to the right edge of the picture, its wide, completely EMPTY smooth top filling the middle half of the picture, a row of slim cream designer chairs along its far side, cream carpet and a sunlit white wall behind them, nothing at all on the table"
+    },
+    {
+     "name": "valley",
+     "inset": 0.03,
+     "draw": "a broad sunny mountain valley seen from high above its lower end, looking up the valley: steep fresh-green hills at the left and the right, blue mountains far behind; low down on the left bank, close to the valley floor, a beautiful well-kept hill village of whitewashed houses with terracotta roofs, one white school building with a small bell tower, and big round mango trees; in the centre one wide, smooth, EMPTY pale sandy river bed that winds from the far hills down to the bottom of the picture; no water, no bridge, no wall, nothing built across the valley"
+    },
+    {
+     "name": "fields",
+     "inset": 0.03,
+     "draw": "wide prosperous farmland on a bright morning seen from slightly above: a neat patchwork of golden and light-green fields, a modern white farmhouse with a deep veranda and tall trees at the far right, blue sky with small clouds, and one straight, clean, EMPTY pale stone water channel that starts wide at the bottom centre and runs away to the horizon; no vehicles"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "city",
+     "inset": 0.03,
+     "draw": "an elegant modern city where a river meets the sea, seen from the height of the rooftops on a bright day: on the left two thirds many well-kept white and pastel houses and low towers with sloping terracotta roofs and roof gardens, one large sloping plain roof close to the viewer at the bottom left; on the right third a wide, smooth, EMPTY pale sandy river mouth opening to a calm blue sea with a clean beach; blue sky, no signs, no boats"
+    },
+    {
+     "name": "riverbed",
+     "inset": 0.03,
+     "draw": "underwater in a clean, sunlit river, seen from the side: bright turquoise water with soft light rays from the rippling surface at the top, smooth rounded pastel pebbles and light-green water plants only at the far left and right, clear glowing open water in the wide EMPTY middle, a smooth flat pale sandy river floor across the bottom fifth"
+    },
+    {
+     "name": "courtyard",
+     "inset": 0.03,
+     "draw": "a clean cutaway view of an elegant old sandstone courtyard house in the desert of western Rajasthan, seen straight on under a deep blue sky: the ground line runs perfectly level across the exact middle of the picture; ABOVE it a sunny paved courtyard, finely carved honey-coloured walls and arches, and at the left one two-storey wing with a plain gently sloping roof whose lower edge points towards the courtyard; BELOW the ground line the whole lower half is one smooth, plain, completely EMPTY cross-section of pale golden earth, with no tunnels, no stones and no objects"
+    },
+    {
+     "name": "khadin",
+     "inset": 0.03,
+     "draw": "wide open farmland at the edge of the desert near Jaisalmer on a bright day, seen from slightly above: a long low ridge of bare honey-coloured rock sloping down from the left and the back, and in front of it one very large, flat, smooth, EMPTY field of pale golden soil that fills the middle and the bottom; a few graceful khejri trees at the far right, one small elegant sandstone pavilion far away, big blue sky with white clouds, no water, no walls"
+    }
+   ]
+  }
+ ]
 }
