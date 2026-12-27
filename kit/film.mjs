@@ -5,6 +5,7 @@ import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {ROOT, open, read, write, stop, py, wallet, allChapters, freeMB} from './lib.mjs';
 import {filmsOn, taken} from './syllabus.mjs';
+import {alsoKeep} from './sparse.mjs';
 
 const HELP = `
 npm run film -- <step> ...
@@ -22,7 +23,7 @@ npm run film -- <step> ...
     cut      my-film              cut the sheets into clean pictures
     grid     my-film              pictures with a pixel grid, for placing faces and props
     voice    my-film [--redo 4]   record the narration
-    time     my-film [--draft]    find when every word is spoken  (--draft guesses, free, no voice needed)
+    time     my-film [--draft]    find when every word is spoken, stop if a sentence is missing  (--draft guesses, free, no voice needed)
     music    my-film              make the music
     mix      my-film              voice + music + sound effects
 
@@ -39,6 +40,7 @@ npm run film -- <step> ...
     card     my-film [--json]     the library card: class, subject, chapter, concept, mistake, tags, bucket (free)
     done     my-film              mark the chapter as made in the syllabus
     tidy     [my-film]            free disk space; never touches sheets, voice or music
+    only     my-film              keep only this film, the starter and torch-chain in the folder  (only --all brings the others back)
 `;
 
 const argv = process.argv.slice(2),
@@ -50,7 +52,7 @@ for (let i = 0; i < argv.length; i++) {
     continue;
   }
   const k = argv[i].slice(2);
-  flags[k] = ['redo', 'at', 'part', 'text'].includes(k) && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[++i] : true;
+  flags[k] = ['redo', 'at', 'part', 'text', 'ok', 'heard'].includes(k) && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[++i] : true;
 }
 const [step, name, ...rest] = args;
 const has = (f, p) => fs.existsSync(f.at(p));
@@ -77,7 +79,7 @@ function status(film) {
       'narration recorded',
       film.lines.every((_, i) => ['pcm', 'wav'].some((e) => has(film, `work/voice/${String(i).padStart(2, '0')}.${e}`))) || !!(T && !T.draft && same),
     ],
-    ['time', 'words timed', !!(T && !T.draft && same)],
+    ['time', T?.missing ? `words timed: NOT SPOKEN in line ${[...new Set(T.missing.map((m) => m[0]))].join(', ')}, record it again with voice --redo` : 'words timed', !!(T && !T.draft && same && !T.missing)],
     ['music', 'music made', has(film, 'work/music.bin') || (!!T?.audio && !has(film, 'work/voice'))],
     ['mix', 'sound mixed', !!T?.audio],
     ['render', 'film rendered', has(film, `out/${film.name}.mp4`)],
@@ -110,6 +112,7 @@ function start(id, slug) {
       ? c.topics.map((t) => `- [ ] ${t}`).join('\n')
       : '- NCERT prints no topic list for this chapter. Read it and list the ideas here.',
   };
+  if (!/^zz-/.test(slug)) alsoKeep(slug);
   const b = path.join(dir, 'brief.md');
   fs.writeFileSync(
     b,
@@ -118,6 +121,7 @@ function start(id, slug) {
   console.log(
     `✓ films/${slug}\n\nNext: read the chapter (${c.book.page}), fill in films/${slug}/brief.md, then write films/${slug}/script.txt.\nHow to do both well: docs/CONCEPT.md`,
   );
+  if (c.class < 7) console.log('\n! The project is making films for Classes 7 to 12 at the moment (docs/HANDOFF.md). Check that this one is wanted.');
   if (others.length)
     console.log(`\n! This chapter already has ${others.map((x) => `"${x.title}" (${x.film}${x.where ? `, on ${x.where}` : ''}${x.topic ? `, topic: ${x.topic}` : ''})`).join('; ')}.\n  Go on only if your film teaches a different idea from it.`);
 }
@@ -149,7 +153,7 @@ const steps = {
   },
   grid: () => py(open(name), 'grid.py'),
   voice: async () => (await import('./voice.mjs')).voice(open(name), {redo: flags.redo}),
-  time: () => py(open(name), 'timing.py', ...(flags.draft ? ['--draft'] : [])),
+  time: () => py(open(name), 'timing.py', ...(flags.draft ? ['--draft'] : []), ...['ok', 'heard'].flatMap((k) => (typeof flags[k] === 'string' ? ['--' + k, flags[k]] : []))),
   music: async () => (await import('./music.mjs')).music(open(name), {redo: flags.redo}),
   mix: () => py(open(name), 'mix.py'),
   listen: () => py(open(name), 'listen.py'),
@@ -194,6 +198,14 @@ const steps = {
     if (f && fs.existsSync(f.at('out'))) gone.push(...fs.readdirSync(f.at('out')).filter((x) => x.endsWith('.part')).map((x) => f.at('out', x)));
     gone.forEach((p) => fs.rmSync(p, {recursive: true, force: true}));
     console.log(`✓ ${Math.max(0, Math.round(freeMB() - before))} MB freed, ${(freeMB() / 1000).toFixed(1)} GB left. Sheets, voice, music and finished films were not touched.`);
+  },
+  only: async () => {
+    const {only, everything} = await import('./sparse.mjs');
+    if (flags.all) return everything(), console.log('✓ Every film is back in films/.');
+    const f = [name, ...rest].filter(Boolean);
+    if (!f.length) stop('Which film? e.g. only my-film');
+    only(f);
+    console.log(`✓ films/ now holds only ${f.join(', ')}, _starter and torch-chain. The others are safe in git: npm run film -- only --all brings them back.`);
   },
   done: async () => {
     const f = open(name);
