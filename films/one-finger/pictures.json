@@ -1,0 +1,126 @@
+{
+ "palette": "rich burgundy and sunflower yellow as the two hero colours, with warm cream marble, polished brass, clear sky blue, honey oak, and navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Two people with fixed clothes. THE STRONGMAN (the first eight drawings): a very big, broad, handsome Indian man of thirty-five with huge shoulders and arms and a deep chest, thick glossy black hair combed neatly back, clean-shaven with no moustache and no beard, a perfectly tailored burgundy three-piece suit that is a little too tight at the arms, an open-necked cream shirt, a small sunflower-yellow pocket square, polished dark-brown leather shoes. THE GIRL (the last four drawings): an Indian girl of eleven, glossy black hair in two neat long plaits with white ribbons, a sunflower-yellow sleeveless knee-length sundress with a white collar, white sandals, and always ONE waffle cone with one round scoop of strawberry-pink ice cream held upright in the hand that is not busy. She is about three quarters of his height. Polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair. The same person is identical in face, size, hair and clothes in every drawing. Apart from the ice cream and the books that are named below, nothing else is drawn: no door, chair, plank, stool or tools. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film. The top row holds drawings 1 to 6, the bottom row drawings 7 to 12.",
+   "items": [
+    {
+     "name": "liftup",
+     "draw": "the strongman, facing the viewer, feet wide apart, both arms straight up above his head with flat open palms turned to the sky, as if holding up something huge, hands empty"
+    },
+    {
+     "name": "proud",
+     "draw": "the strongman, turned three-quarters to the right, standing tall with his chest out, one fist on his hip, the other hand holding the edge of his jacket, very pleased with himself"
+    },
+    {
+     "name": "shove",
+     "draw": "the strongman, seen exactly from the side facing right, leaning far forward and pushing with all his strength, both arms straight out in front at chest height, palms flat and upright one just above the other, back leg stretched out far behind, hands empty"
+    },
+    {
+     "name": "finger",
+     "draw": "the strongman, seen exactly from the side facing right, standing upright and delicate, one arm stretched straight out in front at chest height with only the index finger pointing forward, the other hand resting politely behind his back"
+    },
+    {
+     "name": "astride",
+     "draw": "the strongman, seen exactly from the side facing right, in a sitting pose with a straight back, thighs level, knees bent, feet flat, both hands low in front of him between his knees as if holding on to the edge of a plank, with nothing drawn under him"
+    },
+    {
+     "name": "booksin",
+     "draw": "the strongman, facing the viewer, in a sitting pose with knees together and feet tucked in, both arms folded tightly over his chest, hugging two thick closed navy-blue books with plain covers flat against his chest, with nothing drawn under him"
+    },
+    {
+     "name": "booksout",
+     "draw": "the strongman, facing the viewer, in the same sitting pose with knees together and feet tucked in, both arms stretched straight out to the left and right at shoulder height, one thick closed navy-blue book with a plain cover held in each hand, with nothing drawn under him"
+    },
+    {
+     "name": "booksback",
+     "draw": "the strongman, seen exactly from behind so that only the back of his head and jacket show, in the same sitting pose, both arms stretched straight out to the left and right at shoulder height, one thick closed navy-blue book with a plain cover held in each hand, with nothing drawn under him"
+    },
+    {
+     "name": "cone",
+     "draw": "the girl, facing the viewer, standing relaxed with her weight on one leg, the ice cream held up beside her shoulder, the other arm loose a little away from her side"
+    },
+    {
+     "name": "poke",
+     "draw": "the girl, seen exactly from the side facing left, standing upright and completely relaxed, the arm nearest the viewer stretched straight out in front at chest height with only the index finger pointing forward, the other hand holding the ice cream close to her chin"
+    },
+    {
+     "name": "perch",
+     "draw": "the girl, seen exactly from the side facing left, in a sitting pose with a straight back, thighs level, knees bent, feet dangling, one hand low in front of her as if holding on to the edge of a plank, the ice cream held up high in the other hand, with nothing drawn under her"
+    },
+    {
+     "name": "point",
+     "draw": "the girl, turned three-quarters to the left, standing on tiptoe, one arm lifted diagonally up to the left with only the index finger pointing, the ice cream in the other hand, her head tilted kindly"
+    }
+   ]
+  },
+  {
+   "name": "hotel",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "forecourt",
+     "inset": 0.03,
+     "draw": "the front of a grand cream-coloured palace hotel in India on a sparkling morning seen straight on from its drive: tall columns, balconies with sunflower-yellow awnings without writing, burgundy bougainvillea, clipped trees in white pots, a small fountain at the far left, a very wide clear pale stone drive across the bottom third, no vehicles"
+    },
+    {
+     "name": "lobby",
+     "inset": 0.03,
+     "draw": "the grand lobby of a palace hotel in India on a bright morning seen straight on: cream marble walls, very tall arched windows with sunlight pouring in, brass and crystal chandeliers hanging at the left and at the right, a curved staircase with a burgundy carpet at the far left, sunflower-yellow armchairs and tall palms at the far right, a wide completely EMPTY plain cream marble wall in the centre without any door, a clear shining pale marble floor across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "above",
+     "inset": 0.03,
+     "draw": "the same bright palace-hotel lobby seen from directly above, looking straight down as if through a glass ceiling, a perfectly flat top view: a polished floor of small square cream and very pale honey marble tiles with a thin round brass inlay in the middle, and only around the outer edges the tops of sunflower-yellow armchairs, round palms, a burgundy rug and small round tables seen from above, soft window light lying across the floor, a very wide EMPTY middle"
+    },
+    {
+     "name": "porch",
+     "inset": 0.03,
+     "draw": "the entrance hall of the palace hotel seen straight on from INSIDE, looking out to the street side: a cream marble wall with one very wide tall EMPTY rectangular opening exactly in the centre reaching down to the floor, with no door in it, through the opening a sunny drive, a fountain and blue sky, brass lanterns and lemon trees in white pots on both sides, a shining pale marble floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "rounds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "draw": "the lawn of a cream palace hotel in India at midday seen side-on: a wide flat empty mown lawn across the bottom third, burgundy and yellow flower beds, a white pavilion at the far right, clipped hedges, tall palms and the hotel far behind, a huge clear blue sky filling the upper half, no furniture and no playground in the middle",
+     "blur": 9
+    },
+    {
+     "name": "sky",
+     "inset": 0.03,
+     "draw": "a huge bright blue morning sky seen from low down looking up, big soft white clouds at different depths, a few small paper kites far away, only the very tips of palm trees and the top of one cream hotel tower with a plain burgundy flag along the bottom edge, a wide empty middle"
+    },
+    {
+     "name": "library",
+     "inset": 0.03,
+     "draw": "the sunny library of a palace hotel seen straight on: tall cream bookshelves full of plain-spined burgundy, navy and yellow books at the left and right, a rolling brass ladder at the far left, a very large round window in the centre with garden light, a globe, fresh flowers, a wide clear floor of pale honey parquet across the bottom quarter, no chairs and no tables in the middle",
+     "blur": 9
+    },
+    {
+     "name": "brass",
+     "inset": 0.03,
+     "draw": "the inside of a door hinge imagined as a gigantic bright round hall seen straight on: exactly one huge smooth upright polished brass column standing in the exact centre from floor to ceiling, thick shining brass rings far behind it, curved cream walls, daylight streaming in from tall slits on both sides, soft golden and sky-blue reflections, a flat smooth pale floor across the bottom quarter, wide empty space on both sides of the column"
+    }
+   ]
+  }
+ ]
+}

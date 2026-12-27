@@ -1,7 +1,13 @@
 {
  "title": "How Did One Finger Beat a Strongman?",
  "chapter": "11-keph1-06",
- "topic": "Torque, Moments and Angular Momentum",
+ "topic": "Torque",
+ "concepts": [
+  "Torque is force times distance from the axis",
+  "A push turns most at a right angle, and not at all along the line to the axis",
+  "Equal and opposite moments balance: the principle of moments",
+  "With no outside torque, angular momentum stays the same"
+ ],
  "language": "en",
  "voice": "american-male",
  "speed": 1.05,
