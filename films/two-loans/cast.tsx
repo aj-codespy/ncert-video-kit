@@ -350,6 +350,21 @@ export const Cushion: React.FC<{t: number; x: number; y: number; r?: number; a?:
           <path d="M0 -4L70 -84L74 -80L4 4Z" fill="url(#gSteel)" stroke="#57626b" strokeWidth={2} />
         </g>
       )}
+      {edge > 0.01 && edge < 0.99 && (() => {
+        // a bright needle racing round the border, just ahead of the small print
+        const q = (edge * 4) % 4,
+          f = q % 1,
+          side = Math.floor(q),
+          px = [mix(-224, 224, f), 228, mix(224, -224, f), -228][side],
+          py = [-222, mix(-216, 216, f), 222, mix(216, -216, f)][side];
+        return (
+          <g transform={`translate(${px} ${py}) rotate(${side * 90 - 30})`}>
+            <Glow x={0} y={0} r={34} c="#ffffff" o={0.8} />
+            <path d="M-20 0L20 0" stroke="#57626b" strokeWidth={5} strokeLinecap="round" />
+            <path d="M-20 0L20 0" stroke="#eef3f6" strokeWidth={2.5} strokeLinecap="round" />
+          </g>
+        );
+      })()}
       {sm > 0 && (
         <g>
           <path id="cushEdge" d="M-224 -216Q0 -240 224 -216Q240 0 224 216Q0 240 -224 216Q-240 0 -224 -216" fill="none" />
