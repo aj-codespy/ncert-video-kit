@@ -103,7 +103,7 @@ export const models = {
 };
 // a key pasted without its "sk-or-v1-" start still works
 const routerKey = () => key('OPENROUTER_API_KEY').replace(/^(?=[0-9a-f]{64}$)/i, 'sk-or-v1-');
-export const openrouter = (body, ms = 280000) =>
+export const openrouter = (body, ms = 1200000) =>
   fetch('https://openrouter.ai/api/v1/chat/completions', {
     method: 'POST',
     signal: AbortSignal.timeout(ms),
