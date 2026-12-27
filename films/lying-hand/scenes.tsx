@@ -675,7 +675,7 @@ const S5: React.FC<T> = ({t}) => {
               const [sx, sy] = at('wait', 1400, WL + 330 + sn(t, 2) * 5, 690, 201, 190),
                 q = pr(t, you, you + 0.25, back);
               return (
-                <g transform={`translate(${sx} ${sy - q * 62}) rotate(${-q * 8 + sn(t, 3) * 2.4})`}>
+                <g transform={`rotate(${sn(t, 3) * 2.4} 1400 ${WL + 330 + sn(t, 2) * 5}) translate(${sx} ${sy - q * 62}) rotate(${-q * 8})`}>
                   <Shades w={98} />
                 </g>
               );
@@ -1282,7 +1282,7 @@ const S10: React.FC<T> = ({t}) => {
       <Paint />
       {t < b + 0.35 && (
         <Bedroom t={t} v={v0}>
-          <Kid t={t} id="wait" {...BOY} x={1420} mood="happy2" lx={-0.9} ly={0.4} />
+          <Kid t={t} id="wait" {...BOY} x={1420} y={BOY.y + 100} mood="happy2" lx={-0.9} ly={0.4} />
           <Digi t={t} x={1130} y={1010} s={1.15} f="happy" lx={-1} arms={[-150, -250 + Math.sin(t * 10) * 10, 88, -78]} />
           {(['warm', 'cold', 'mum'] as const).map((w, i) => (
             <Hand key={w} t={t} who={w} x={890 - i * 210 - (t - L(10)) * 210} y={1016 + (i % 2) * 14} s={0.98} go={0.9} f="sad" pose={blend(LIMP, OPEN, 0.25)} lx={-0.6} ly={0.6} a={-6} />
