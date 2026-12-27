@@ -1,0 +1,59 @@
+{
+ "title": "Why Is a Very Serious Man So Funny?",
+ "chapter": "10-jhsp1-08",
+ "topic": "Irony and the narrator's voice",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "ending": 6,
+ "concepts": [
+  "The gap between words and deeds: we expect the two to fit, and when they do not we laugh, without any joke",
+  "Irony: a plan brings about its own opposite, and the reader sees it while the person inside does not",
+  "The narrator's voice: a teller who keeps a straight face and leaves the gap for the reader to find; when the gap points at something that needs mending it is satire"
+ ],
+ "mustSay": [
+  "words",
+  "deeds",
+  "gap",
+  "irony",
+  "narrator's voice",
+  "straight face",
+  "satire",
+  "Premchand"
+ ],
+ "pauses": {
+  "default": 0.4,
+  "0": 0.8,
+  "1": 0.7,
+  "5": 0.8,
+  "8": 0.7,
+  "12": 0.9,
+  "13": 0.9,
+  "16": 0.8,
+  "17": 0.7,
+  "19": 0.8,
+  "21": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, dry family comedy about a very dignified uncle and a clock, no vocals, 104 BPM, D major. A solo bassoon is the uncle, always serious; pizzicato strings, light tabla, clarinet, santoor, soft woodblock ticking like a clock. 0-16s pompous little bassoon march, a sudden stop, then a sly clarinet; 16-35s light and matter-of-fact; 35-59s the bassoon talks on and on over a patient tick, one more instrument falls asleep every few seconds; 59-78s wide, empty and polite, one shy joke, silence; 78-98s giggling pizzicato held under the breath, then a playful fall; 98-120s mechanical and curious, brass wheels, then smooth and sneaky; 120-130s too loud and showy, breaks off; 130-139s nearly silent, tender solo santoor; 139-160s thoughtful, then very plain, only tick and bass; 160-170s laughter spreading through the whole band, one happy trumpet; 170-192s warm, clear, intimate; 192-203s round and pleased with itself, the tick getting faster unnoticed; 203-216s crisp, neat march, everything in its place; 216-222s one grand golden fanfare; 222-end the bassoon march again, now cosy, a train rhythm on tabla, slowing to one last soft tick and a clean final chord.",
+  "dips": [
+   {
+    "from": "12:Only",
+    "to": "13:end",
+    "level": 0.3
+   },
+   {
+    "from": "15:Time",
+    "to": "15:end",
+    "level": 0.45
+   },
+   {
+    "from": "17:You",
+    "to": "17:end",
+    "level": 0.4
+   }
+  ]
+ }
+}

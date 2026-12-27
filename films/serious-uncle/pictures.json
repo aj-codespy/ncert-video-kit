@@ -1,0 +1,57 @@
+{
+ "palette": "marigold yellow as the hero colour, cobalt blue, coral red, soft lilac, crisp white, cream, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "shadows": true,
+   "peel": 0.6,
+   "refs": ["kit/style/people.jpg"],
+   "about": "TOP ROW: five drawings of THE UNCLE, then one drawing of THE GIRL. BOTTOM ROW: two drawings of THE GIRL, then THE MOTHER, THE GRANDMOTHER, THE LITTLE BROTHER, THE MUSICIAN. THE UNCLE: a tall slim upright dignified Indian man of about sixty, thick silver hair in a perfect side parting, clean-shaven, a cobalt-blue closed-collar bandhgala jacket with five small gold buttons, a marigold-yellow pocket square, sharply creased cream trousers, gleaming dark-brown leather lace-up shoes. THE GIRL: an Indian girl of fifteen, long glossy black hair in one loose side braid over her right shoulder with a small white ribbon, a coral-red knee-length kurta with fine white embroidery at the neck, slim white trousers, tan leather sandals. THE MOTHER: an elegant Indian woman of about forty-two, shoulder-length wavy black hair, a soft-lilac silk saree with a narrow silver border, a white blouse, small pearl earrings, silver sandals, a long cream silk scarf over one shoulder. THE GRANDMOTHER: a dignified slender Indian woman of about seventy-five, silver-white hair in a neat low bun, an ivory silk saree with a broad marigold-yellow border, an ivory blouse, a pearl necklace, gold sandals. THE LITTLE BROTHER: an eight-year-old Indian boy with short neat straight black hair, a marigold-yellow polo shirt, navy shorts, white socks, white sneakers, much shorter than the adults. THE MUSICIAN: a broad cheerful Indian man of about thirty-five from a wedding band, short black hair, clean-shaven, a spotless white band jacket with coral-red cuffs and gold braid across the chest, white trousers, black shoes, no hat. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no bags, clocks, trumpets, paper or furniture drawn. Clear gaps between arms and body, clear space between the figures. No green anywhere. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {"name": "lecture", "draw": "the uncle, standing very straight, turned three-quarters to the right, one arm raised high with the index finger pointing straight up, the other hand resting behind his back, chest out, a man giving an important speech"},
+    {"name": "ask", "draw": "the uncle, standing, facing the viewer, both arms held out a little to the sides with the palms open and turned up, shoulders slightly raised, sincerely puzzled by other people"},
+    {"name": "shoes", "draw": "the uncle, standing, turned three-quarters to the left, head bowed, looking down at his own shoes, shoulders low, both arms hanging loosely a little away from his body, quietly hurt"},
+    {"name": "laugh", "draw": "the uncle, standing, facing the viewer, leaning back in a huge helpless laugh, one hand on his stomach, the other hand raised beside one eye to wipe away a tear, one foot slightly off the ground"},
+    {"name": "proud", "draw": "the uncle, standing perfectly upright and symmetrical, facing the viewer, chin up, both hands folded together calmly in front of his waist, deeply content"},
+    {"name": "tell", "draw": "the girl, standing calm and upright, facing the viewer, one open palm held out at waist height as if laying a plain fact on a table, the other arm relaxed a little away from her side"},
+    {"name": "mimic", "draw": "the girl, turned three-quarters to the right, imitating a pompous speaker: chest pushed far out, chin very high, one arm raised with the index finger pointing up, the other hand on her hip, one knee bent, a big showy pose"},
+    {"name": "think", "draw": "the girl, standing, turned three-quarters to the left, head tilted, one hand at her chin, the other arm folded across her waist, working something out"},
+    {"name": "mother", "draw": "the mother, standing, turned three-quarters to the left, one hand pressing the end of her cream scarf over the lower part of her face, shoulders shaking upwards, trying hard not to laugh"},
+    {"name": "grandmother", "draw": "the grandmother, standing, facing the viewer, leaning a little sideways, both hands raised together in front of her chest with the fingers curled as if holding up a handbag to hide behind, clearly amused"},
+    {"name": "nikhil", "draw": "the little brother, standing, facing the viewer, one hand scratching the side of his head, the other arm held out with the palm up, thinking very seriously"},
+    {"name": "musician", "draw": "the musician, standing, turned three-quarters to the left, leaning back with laughter, one hand slapping his thigh, the other hand held out at chest height with the fingers curled as if holding a trumpet"}
+   ]
+  },
+  {
+   "name": "real",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "home", "inset": 0.03, "blur": 9, "draw": "an elegant modern Indian living room on a sunny afternoon seen straight on: a tall wide window on the far left showing trees and a pale driveway, a cream sofa and a cane armchair low on the right, brass lamps, marigolds in a vase, a wide EMPTY pale-peach wall in the middle and upper centre with nothing hanging on it, smooth pale stone floor across the bottom quarter, no clocks anywhere"},
+    {"name": "drive", "inset": 0.03, "lit": true, "draw": "the front of a modern white Indian villa in a leafy lane seen side-on in the afternoon: a white wall with bright pink bougainvillea, a wide open wooden gate on the left, tall flowering trees, blue sky, an EMPTY smooth pale driveway and lane running across the whole bottom third, no vehicles"},
+    {"name": "platform", "inset": 0.03, "draw": "a spotless, elegant Indian railway platform seen side-on in golden late-afternoon light: a high white canopy on slim cobalt-blue iron columns with graceful arches, flower baskets, two long shining EMPTY rails running straight across the lower part, a wide clean pale platform floor across the bottom quarter, open sky and trees beyond the rails, no trains, no signs, no clocks"},
+    {"name": "waiting", "inset": 0.03, "blur": 9, "draw": "a grand, bright railway waiting room seen straight on: tall arched windows with golden sunlight on both sides, cream and pale-blue walls, a patterned tile floor across the bottom quarter, two long polished wooden benches standing low at the left and right, potted palms, a wide EMPTY wall high in the centre with nothing on it, no clocks, no signs"}
+   ]
+  },
+  {
+   "name": "ideas",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "canyon", "inset": 0.03, "draw": "a cheerful fantasy landscape in bright daylight seen side-on: two tall flat-topped cliffs, the left one of smooth cream stone, the right one of warm peach stone, with one wide clean gap between them in the exact middle, the gap opening on soft white clouds and pale blue sky below, both cliff tops level with each other at half the height of the picture, flat and EMPTY, small marigold flowers along their edges"},
+    {"name": "clockwork", "inset": 0.03, "draw": "the inside of a giant friendly clock imagined as a sunlit hall: huge smooth brass and rose-gold gear wheels at the left and right edges, slim brass columns, pale cream walls, daylight pouring through round windows, a long smooth brass floor across the bottom quarter, wide EMPTY bright middle, no clock face, no hands, no numbers"},
+    {"name": "stage", "inset": 0.03, "draw": "a bright paper theatre: a giant open book lying flat as a wide stage across the bottom third, its thick cream pages perfectly blank, tall white blank pages rising and curling at the left and right like theatre curtains, a soft sky-blue and lilac paper sky with paper clouds behind, wide EMPTY middle, no letters, no lines of writing"},
+    {"name": "carriage", "inset": 0.03, "draw": "the inside of a luxurious modern Indian train carriage seen straight on from the aisle: a row of very wide clean windows showing golden evening light and distant fields, cream walls with cobalt-blue trim, polished wood, a long cobalt-blue upholstered seat running across the lower third, EMPTY, luggage racks above, also empty, no signs"}
+   ]
+  }
+ ]
+}
