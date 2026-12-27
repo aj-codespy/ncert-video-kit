@@ -5,7 +5,7 @@
  "language": "en",
  "voice": "indian-female",
  "speed": 1.05,
- "budget": 0.9,
+ "budget": 2,
  "ending": 7.5,
  "look": "bright",
  "mustSay": [

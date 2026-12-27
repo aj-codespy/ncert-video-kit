@@ -1,1 +1,92 @@
-{}
+{
+ "girlsure": [
+  699,
+  1252,
+  "webp"
+ ],
+ "girlshock": [
+  936,
+  1254,
+  "webp"
+ ],
+ "girlpeer": [
+  663,
+  1151,
+  "webp"
+ ],
+ "girlbuild": [
+  795,
+  929,
+  "webp"
+ ],
+ "girljoy": [
+  743,
+  1286,
+  "webp"
+ ],
+ "brochew": [
+  507,
+  1259,
+  "webp"
+ ],
+ "brotheory": [
+  598,
+  1270,
+  "webp"
+ ],
+ "granguard": [
+  466,
+  1326,
+  "webp"
+ ],
+ "gransneak": [
+  844,
+  1269,
+  "webp"
+ ],
+ "dining": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "dining_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "workshop": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "skylight": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "veranda": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "pier": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "memory": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "plaza": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "meadow": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
