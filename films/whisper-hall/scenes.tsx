@@ -188,8 +188,8 @@ const S1: React.FC<T> = ({t}) => {
       <HallSet t={t} v={v}>
         {/* the oval of the room drawn on the floor */}
         <path d={elPath({x: 960, y: 985, a: 900, b: 80}, pr(t, oval - 0.2, oval + 1.2, eio), Math.PI / 2)} fill="none" stroke="#fff3c0" strokeWidth={8} strokeDasharray="26 18" opacity={0.9 * (1 - pr(t, tara, tara + 1))} />
-        <Balloon t={t} x={mix(420, 1250, pr(t, L(1) - 0.4, LE(1), lin))} y={250 - pr(t, L(1), LE(1), lin) * 60} ch="8" seed={1} s={0.8} />
-        <Balloon t={t} x={mix(560, 1390, pr(t, L(1) - 0.4, LE(1), lin))} y={280 - pr(t, L(1), LE(1), lin) * 60} ch="1" seed={2} s={0.8} />
+        <Balloon t={t} x={mix(1000, 1360, pr(t, L(1) - 0.4, LE(1), lin))} y={440 - pr(t, L(1), LE(1), lin) * 60} ch="8" seed={1} s={0.7} />
+        <Balloon t={t} x={mix(1130, 1490, pr(t, L(1) - 0.4, LE(1), lin))} y={470 - pr(t, L(1), LE(1), lin) * 60} ch="1" seed={2} s={0.7} />
         <Actor t={t} id="nani_sit" x={1650} y={985} gh={330} mood={nani ? 'sly' : 'calm'} shut={nani ? 0 : 0.6} lx={-0.6} />
         <TeaTable t={t} x={1500} y={985} s={0.44} />
         {nani && <Glow x={at('nani_sit', 1650, 985, 330, 552, 232)[0]} y={at('nani_sit', 1650, 985, 330, 552, 232)[1]} r={40 + 10 * sn(t, 0.4)} c="#fff6b0" />}
@@ -281,7 +281,7 @@ const S2: React.FC<T> = ({t}) => {
             </Txt>
           </g>
         )}
-        {after && <Cake x={1085} y={330} s={1.05 * popIn(t, how - 0.1)} crack={cracked} />}
+        {after && <Cake x={1088} y={580} s={0.95 * popIn(t, how - 0.1)} crack={cracked} />}
       </TableSet>
     </g>
   );
@@ -361,7 +361,7 @@ const S3: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="above" v={{cx: 960, cy: 540, z: 1.04}} d={1} />
       <rect width={1920} height={1080} fill="#fff4dc" opacity={0.55} />
-      <Panel t={t} id="pn1" place="hall" x={X0} w={W} p={pr(t, mid - 0.5, mid + 0.1, eo)} a={mid + 0.1} fail k={0} />
+      <Panel t={t} id="pn1" place="hall" x={X0} w={W} p={pr(t, L(3) - 0.3, L(3) + 0.3, eo)} a={mid + 0.1} fail k={0} />
       <Panel t={t} id="pn2" place="door" x={X0 + W + G} w={W} p={pr(t, door - 0.5, door + 0.1, eo)} a={door + 0.05} fail k={1} />
       <Panel t={t} id="pn3" place="table" x={X0 + 2 * (W + G)} w={W} p={pr(t, back_ - 0.5, back_ + 0.1, eo)} a={dan - 0.4} fail={false} k={2} />
       <Cross2 t={t} a={n1} x={X0 + W / 2} y={190} />
@@ -410,8 +410,8 @@ const S4: React.FC<T> = ({t}) => {
   const nm = neelMouth(NX, GY, GH, true),
     ne = at('nani_whisper', AX, GY, GH * 0.98, 552, 232),
     nmouth = naniMouth('nani_whisper', AX, GY, GH * 0.98);
-  const p1 = arc3(nm, [mix(nm[0], ne[0], 0.45), 560], [ne[0], ne[1] - 6]),
-    p2 = arc3([nmouth[0] - 30, nmouth[1]], [mix(nm[0], ne[0], 0.55), 600], [nm[0] + 20, nm[1] - 30]);
+  const p1 = arc3(nm, [mix(nm[0], ne[0], 0.4), 330], [ne[0], ne[1] - 6]),
+    p2 = arc3([nmouth[0] - 30, nmouth[1]], [mix(nm[0], ne[0], 0.6), 360], [nm[0] + 20, nm[1] - 30]);
   const pulse = t > room - 0.1 ? Math.sin(cl((t - room + 0.1) / 1.4) * Math.PI) : 0;
   const bracket = (x0: number, x1: number, y: number, label: string, c: string, a: number) => {
     const p = pr(t, a, a + 0.6, eo);
@@ -441,7 +441,7 @@ const S4: React.FC<T> = ({t}) => {
         {bracket(NX, TX, 575, '3 steps', CORAL, tara - 0.1)}
         {bracket(NX, AX, 470, '30 m', ROYAL, nani - 0.1)}
         {t > noth && t < nani && (
-          <Txt x={TX + 40} y={560} s={110} c={PLUM} o={pr(t, noth, noth + 0.3)}>
+          <Txt x={TX + 120} y={700} s={110} c={PLUM} o={pr(t, noth, noth + 0.3)}>
             ?
           </Txt>
         )}
@@ -963,6 +963,9 @@ const S9: React.FC<T> = ({t}) => {
         <path d={elPath(EL)} fill="none" stroke={GOLD} strokeWidth={10 + wall * 26} opacity={0.5 + wall * 0.5} />
         <path d={elPath(EL)} fill="none" stroke={NAVY} strokeWidth={6} />
         <Ring c={F1} r={ring} o={t > spr ? 1 - pr(t, habit - 0.3, habit + 0.2) : 0} id="r9" />
+        {t > round - 0.2 && t < habit + 0.8 && (
+          <path d={elPath(EL)} fill="none" stroke="#fff" strokeWidth={14} strokeLinecap="round" strokeDasharray="160 300" strokeDashoffset={-(t - round) * 900} opacity={0.85 * (1 - pr(t, habit + 0.3, habit + 0.8))} />
+        )}
         {t > Math.min(leav, habit + 0.7) && <FocusRays t={t} s={s} />}
         <HallMarks t={t} nani={{mood: arrive > 0 ? 'laugh' : 'calm'}} />
         {arrive > 0 && <Glow x={F2[0]} y={F2[1]} r={120 + 60 * arrive + 10 * sn(t, 0.3)} c="#fff6b0" />}
@@ -1099,11 +1102,12 @@ const S11: React.FC<T> = ({t}) => {
             }
             const [hx, hy] = along(pts, u);
             sub.push([hx, hy]);
-            const fade = 1 - pr(t, drown - 0.2, drown + 0.8);
+            const ph = t < cen - 0.2 ? drown : cen + 1.2,
+              fade = t < cen - 0.2 ? 1 - pr(t, drown - 0.2, drown + 0.8) : 1 - pr(t, tara - 0.9, tara - 0.3);
             return (
               <g key={i}>
                 <path d={'M' + sub.map((q) => q.join(' ')).join('L')} fill="none" stroke={[CORAL, ROSE, PLUM, MARI][i % 4]} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" opacity={0.85 * fade} />
-                {t > drown - 0.2 && <Note x={hx} y={hy - 20 * pr(t, drown, drown + 1)} s={1.2 * pr(t, drown - 0.2, drown + 0.3, back)} c={[CORAL, ROSE, PLUM, ROYAL][i % 4]} a={sn(t, 1, i / 10) * 15} />}
+                {t > ph - 0.2 && <Note x={hx} y={hy - 20 * pr(t, ph, ph + 1)} s={1.2 * pr(t, ph - 0.2, ph + 0.3, back) * (t < cen - 0.2 ? 1 : fade + 0.3)} c={[CORAL, ROSE, PLUM, ROYAL][i % 4]} a={sn(t, 1, i / 10) * 15} />}
               </g>
             );
           })}
@@ -1210,7 +1214,7 @@ const S12: React.FC<T> = ({t}) => {
           </g>
         )}
         {t > half - 0.3 && t < sev && (
-          <Txt x={cx + A / 2} y={cy + 160} s={40} c={NAVY} o={pr(t, half - 0.3, half)}>
+          <Txt x={cx + A / 2} y={cy + 240} s={40} c={NAVY} o={pr(t, half - 0.3, half)}>
             half the major axis
           </Txt>
         )}
@@ -1399,7 +1403,7 @@ const S14: React.FC<T> = ({t}) => {
           <Actor t={t} id="tara_whisper" x={TX} y={GY} gh={GH} mood="sly" lx={0.6} />
           <TeaTable t={t} x={1500} y={GY} s={0.5} />
           <Actor t={t} id="nani_sit" x={AX} y={GY} gh={GH * 0.98} mood={t > nani ? 'sly' : 'calm'} shut={t > nani ? 0 : 0.5} lx={-0.5} />
-          {t > know - 0.3 && <Whisp t={t} pts={pts} s={go(t, know - 0.3, 1100)} r={24} len={420} />}
+          {t > know - 0.3 && <Whisp t={t} pts={pts} s={go(t, know - 0.3, 1100)} r={24} len={420} o={1 - cl((go(t, know - 0.3, 1100) - plen(pts)) / 300)} />}
         </HallSet>
         <Bubble t={t} a={know - 0.3} b={nani} x={m[0] + 240} y={m[1] - 200} tx={m[0] + 30} ty={m[1] - 10} s={60} whisper>
           I know your trick.
