@@ -157,11 +157,11 @@ export const Spot: React.FC<{t: number; x: number; y0: number; tx: number; ty: n
         <linearGradient id={id} gradientUnits="userSpaceOnUse" x1={x} y1={y0} x2={tx} y2={ty}>
           <stop offset="0" stopColor="#fff7d0" stopOpacity=".95" />
           <stop offset=".6" stopColor="#ffe59a" stopOpacity=".45" />
-          <stop offset="1" stopColor="#ffd77a" stopOpacity=".55" />
+          <stop offset="1" stopColor="#ffd77a" stopOpacity=".22" />
         </linearGradient>
       </defs>
       <path d={`M${x - top} ${y0}L${x + top} ${y0}L${tx + w} ${ty}L${tx - w} ${ty}Z`} fill={`url(#${id})`} opacity={0.75 + 0.05 * sn(t, 0.9)} />
-      <ellipse cx={tx} cy={ty} rx={w * 1.05} ry={w * 0.2} fill="#fff1b8" opacity={0.55} />
+      <ellipse cx={tx} cy={ty} rx={w * 1.05} ry={w * 0.2} fill="#fff1b8" opacity={0.22} />
       <Glow x={x} y={y0 + 20} r={150} c="#fff4c8" />
       {[...Array(16)].map((_, i) => {
         const q = (rnd(i) + t * 0.03 * (0.5 + rnd(i * 3))) % 1,
@@ -324,7 +324,7 @@ export const Plan: React.FC<{t: number; c?: number; s?: number; d?: number; h?: 
         ))}
       </g>
       {/* streets: wide pale bands at right angles */}
-      <g stroke="#fff2d4" strokeLinecap="butt" fill="none">
+      <g stroke="#ecd3a2" strokeLinecap="butt" fill="none">
         {VS.map((x, i) => (
           <path key={'v' + i} d={`M${x} 40V${mix(40, 740, cl(s * 1.5 - i * 0.2))}`} strokeWidth={46} />
         ))}
@@ -332,9 +332,12 @@ export const Plan: React.FC<{t: number; c?: number; s?: number; d?: number; h?: 
           <path key={'h' + i} d={`M350 ${y}H${mix(350, 1180, cl(s * 1.5 - i * 0.25))}`} strokeWidth={46} />
         ))}
       </g>
-      <g stroke="#c99a5c" strokeWidth={3} fill="none" opacity={cl(s * 2)}>
+      <g stroke="#b9874a" strokeWidth={3} fill="none" opacity={cl(s * 2)}>
         {VS.map((x, i) => (
           <path key={i} d={`M${x - 23} 40V${mix(40, 740, cl(s * 1.5 - i * 0.2))}M${x + 23} 40V${mix(40, 740, cl(s * 1.5 - i * 0.2))}`} />
+        ))}
+        {HS.map((y, i) => (
+          <path key={'h' + i} d={`M350 ${y - 23}H${mix(350, 1180, cl(s * 1.5 - i * 0.25))}M350 ${y + 23}H${mix(350, 1180, cl(s * 1.5 - i * 0.25))}`} />
         ))}
       </g>
       {/* drains along the streets */}
@@ -414,12 +417,12 @@ export const DrainCut: React.FC<{t: number; x0: number; x1: number; y: number; l
         return (
           <g key={i}>
             {[0, 1, 2].map((c) => (
-              <rect key={c} x={x0 + j * B + (row % 2 ? B / 2 : 0)} y={y + 40 + c * 70 + row * 210} width={B - 4} height={66} fill={c === 2 && row === 0 ? 'none' : 'url(#gBrickF)'} stroke={INK} strokeWidth={3} opacity={row === 0 && c < 2 ? 0 : 1} />
+              <rect key={c} x={x0 + j * B + ((row + c) % 2 ? B / 2 : 0)} y={y + 40 + c * 70 + row * 210} width={B - 4} height={66} fill="url(#gBrickF)" stroke={INK} strokeWidth={3} opacity={row === 0 ? 0.55 : 1} />
             ))}
           </g>
         );
       })}
-      <rect x={x0} y={y + 40} width={x1 - x0} height={210} fill="#7a4a30" opacity={0.25} />
+      <rect x={x0} y={y + 40} width={x1 - x0} height={210} fill="#6a3a5a" opacity={0.28} />
       {/* bricks of the side walls, set in mortar */}
       {[...Array(n)].map((_, j) => (
         <g key={j}>
@@ -535,7 +538,7 @@ export const SiteMap: React.FC<{t: number; x: number; y: number; w: number; h: n
             <g key={i} transform={`translate(${(mx - cx) * k} ${(my - cy) * k}) scale(${q})`}>
               <circle r={14} fill={BRICK} stroke="#fff" strokeWidth={4} />
               <g transform={`translate(0 ${-30 + sn(t, 1.6, i * 0.13) * 3})`}>
-                <Brick x={0} y={0} u={9} />
+                <Brick x={0} y={0} u={13} />
               </g>
             </g>
           );
@@ -551,9 +554,10 @@ export const SiteMap: React.FC<{t: number; x: number; y: number; w: number; h: n
 /* ---------------- the palace that is not there ---------------- */
 export const Ghost: React.FC<{kind: 'throne' | 'chest' | 'chair'; x: number; y: number; s: number; o: number}> = ({kind, x, y, s, o}) => {
   if (o <= 0) return null;
-  const st = {stroke: '#fff2b0', strokeWidth: 9, fill: '#fff6d0', fillOpacity: 0.22, strokeLinejoin: 'round' as const, strokeDasharray: '26 14'};
+  const st = {stroke: '#fff2b0', strokeWidth: 12, fill: '#fff6d0', fillOpacity: 0.42, strokeLinejoin: 'round' as const, strokeDasharray: '30 12'};
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`} opacity={o}>
+      <Glow x={0} y={-200} r={340} c="#fff6c8" o={0.7} />
       {kind === 'throne' && (
         <g {...st}>
           <path d="M-120 0V-150H120V0M-150 -150H150V-200H-150ZM-110 -200V-420Q0 -500 110 -420V-200" />
@@ -610,9 +614,9 @@ export const Beads: React.FC<{t: number; x: number; y: number; w: number; n?: nu
 export const GoldHeap: React.FC<{t: number; x: number; y: number; s: number; sag: number}> = ({t, x, y, s, sag}) => (
   <g transform={`translate(${x} ${y}) scale(${s} ${s * (1 - 0.92 * sag)})`}>
     {[...Array(34)].map((_, i) => {
-      const row = Math.floor(Math.sqrt(i * 2)),
-        rx = (rnd(i) - 0.5) * (220 - row * 30),
-        ry = -row * 34 - rnd(i * 3) * 10;
+      const row = Math.floor(Math.sqrt(i * 1.4)),
+        rx = (rnd(i) - 0.5) * (320 - row * 44),
+        ry = -row * 26 - rnd(i * 3) * 8;
       return (
         <g key={i} transform={`translate(${rx} ${ry}) rotate(${(rnd(i * 5) - 0.5) * 40})`}>
           <ellipse cy={5} rx={30} ry={13} fill="#c97c0a" stroke={INK} strokeWidth={2} />
@@ -675,9 +679,11 @@ export const Statue: React.FC<{t: number; x: number; y: number; s: number; up?: 
       <path d="M-34 -200V-226H34V-200Z" fill="#dccbaa" />
       <ellipse cx={0} cy={-290} rx={62} ry={74} fill="url(#gStone)" />
       <path d="M-62 -296H62" stroke="#b9a17c" strokeWidth={10} />
-      <circle cx={0} cy={-298} r={10} fill="#e9dcc0" />
+      <ellipse cx={0} cy={-314} rx={14} ry={9} fill="#e9dcc0" />
       {/* half-shut eyes, beard */}
-      <path d="M-34 -276q12 6 22 0M12 -276q12 6 22 0" stroke="#6e5a40" strokeWidth={4} fill="none" strokeLinecap="round" />
+      <path d="M-40 -282q14 -8 26 0M14 -282q14 -8 26 0" stroke="#6e5a40" strokeWidth={4} fill="none" strokeLinecap="round" />
+      <path d="M-38 -276q12 7 24 0M14 -276q12 7 24 0" stroke="#4a3a28" strokeWidth={6} fill="none" strokeLinecap="round" />
+      <path d="M0 -276L-6 -256H6" stroke="#8e7656" strokeWidth={3} fill="none" />
       <path d="M-50 -258Q-56 -190 0 -186Q56 -190 50 -258Q30 -236 0 -240Q-30 -236 -50 -258Z" fill="#b9a17c" />
       {[...Array(6)].map((_, i) => (
         <path key={i} d={`M${-36 + i * 14} -246v40`} stroke="#8e7656" strokeWidth={3} />
@@ -723,11 +729,12 @@ export const Seal: React.FC<{t: number; x: number; y: number; S: number; a?: num
       </g>
     ))}
     {/* a humped bull, carved */}
-    <g transform={`translate(0 ${S * 0.12}) scale(${S / 600})`} fill="#c9b48e" stroke="#6e5a40" strokeWidth={7} strokeLinejoin="round">
-      <path d="M-170 10Q-180 -60 -120 -70Q-60 -110 -20 -80Q60 -84 120 -70Q170 -60 175 -20L190 -60Q215 -60 210 -30Q205 0 180 10Q175 40 160 60L150 120H130L125 60Q60 70 -60 60L-70 120H-90L-95 55Q-150 40 -170 10Z" />
-      <path d="M-120 -70Q-100 -130 -60 -110" fill="none" />
-      <path d="M180 -55Q200 -95 230 -90" fill="none" />
-      <circle cx={175} cy={-30} r={6} fill="#6e5a40" />
+    <g transform={`translate(0 ${S * 0.12}) scale(${S / 600})`} fill="#a88a62" stroke="#5a4630" strokeWidth={8} strokeLinejoin="round">
+      <path d="M-180 20Q-190 -50 -130 -60Q-110 -60 -96 -70Q-80 -150 -20 -120Q0 -90 20 -80Q90 -84 130 -64Q150 -100 196 -96Q226 -90 220 -50Q216 -20 196 -8Q186 30 170 54L160 130H136L130 64Q60 76 -50 66L-60 130H-84L-90 60Q-160 50 -180 20Z" />
+      <path d="M150 -96Q160 -170 210 -190M178 -98Q206 -160 250 -160" fill="none" strokeWidth={10} strokeLinecap="round" />
+      <circle cx={190} cy={-58} r={8} fill="#3a2a18" />
+      <path d="M-180 20Q-220 30 -230 80" fill="none" strokeWidth={8} strokeLinecap="round" />
+      <path d="M-60 -60Q10 -50 60 -60" fill="none" stroke="#c9b48e" strokeWidth={6} />
     </g>
     {light >= 0 && (
       <g style={{mixBlendMode: 'screen'}}>
