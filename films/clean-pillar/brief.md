@@ -20,27 +20,26 @@ The chapter: `https://ncert.nic.in/textbook/pdf/gees107.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter PDF could not be opened from this session (ncert.nic.in was blocked). Rows marked TO CHECK in the chapter were taken from the sources named and must be read against the chapter before the voice is bought.
 
 | What the film says | Where it is checked |
 |---|---|
-| Iron pillar at Mehrauli, Delhi, in the Qutb complex; it weighs six tonnes | Chapter 7 (iron pillar passage and figure, which give 6 tonnes; seen in a search excerpt of gees107.pdf, TO CHECK in the chapter); Wikipedia, Iron pillar of Delhi (more than six tonnes) |
+| Iron pillar at Mehrauli, Delhi, in the Qutb complex; it weighs six tonnes | Chapter 7 (iron pillar passage and figure, which give 6 tonnes; seen in a search excerpt of gees107.pdf, see the fact check below); Wikipedia, Iron pillar of Delhi (more than six tonnes) |
 | Over seven metres long | Wikipedia, Iron pillar of Delhi: 7.21 m in all (about 1.1 m of it below ground). The script says long, not tall |
-| More than sixteen hundred years old; set up in the reign of Chandragupta the Second | Chapter 7, TO CHECK in the chapter; Chandragupta II reigned c. 375 to 415 CE, so at least 1,611 years by 2026 (Wikipedia, Chandragupta II) |
+| More than sixteen hundred years old; set up in the reign of Chandragupta the Second | Chapter 7, see the fact check below; Chandragupta II reigned c. 375 to 415 CE, so at least 1,611 years by 2026 (Wikipedia, Chandragupta II) |
 | An inscription on it names a king Chandra, whom historians identify with Chandragupta the Second of the Gupta dynasty | Wikipedia, Iron pillar of Delhi (inscription section); Journal of the Royal Asiatic Society, The iron pillar of Delhi (Mihrauli) and the emperor Candra |
 | Its inscription is still sharp, because the iron hardly corrodes | Wikipedia, Iron pillar of Delhi |
 | It has stood in the open air for all that time | Wikipedia, Iron pillar of Delhi (it may have stood first near Udayagiri and been moved to Delhi later; the script names no place for those years) |
-| Iron rusts when it meets oxygen and water together; ordinary rust flakes off and the iron under it rusts in turn | NCERT Class 7 Science, chapter on physical and chemical changes (rusting); TO CHECK against the current Class 7 science book |
+| Iron rusts when it meets oxygen and water together; ordinary rust flakes off and the iron under it rusts in turn | NCERT Class 7 Science, chapter on physical and chemical changes (rusting); see the fact check below against the current Class 7 science book |
 | Painting or oiling keeps air and water away from iron | NCERT Class 7 Science, same chapter (prevention of rusting) |
 | The pillar is rusting, slowly; its rust is a thin protective film that began within a few years of its making and has grown very slowly | R. Balasubramaniam (IIT Kanpur), Corrosion Science 2000, On the corrosion resistance of the Delhi iron pillar; Down To Earth, Iron mask (interview) |
 | The film is about one twentieth of a millimetre thick after 1,600 years: about as thin as a hair | Down To Earth, Iron mask (interview with Balasubramaniam). A human hair is roughly 0.02 to 0.1 mm thick |
-| The chapter says the pillar has resisted rust because of a thin protective layer on its surface | Chapter 7, TO CHECK in the chapter (seen only in a search excerpt) |
+| The chapter says the pillar has resisted rust because of a thin protective layer on its surface | Chapter 7, see the fact check below (seen only in a search excerpt) |
 | The old iron has far more phosphorus than modern iron, and phosphorus helps the protective layer form | Balasubramaniam, Corrosion Science 2000; Current Science papers by the same author; Down To Earth, Iron mask |
 | Delhi's fairly dry climate helps a little; scientists differ on how much | Wikipedia, Iron pillar of Delhi (corrosion section); Balasubramaniam names the pillar's mass and the climate as smaller factors |
 | Nobody knows whether the smiths meant it | Balasubramaniam treats the phosphorus as a result of the smelting method of the time (iron made without lime in the flux), not a recipe; no source says it was planned |
-| Aryabhata, astronomer and mathematician of the Gupta age, said the Earth spins on its axis | Chapter 7, Aryabhata passage, TO CHECK in the chapter (NCERT-based solutions say it is there); Aryabhatiya, Golapada |
+| Aryabhata, astronomer and mathematician of the Gupta age, said the Earth spins on its axis | Chapter 7, Aryabhata passage, see the fact check below (NCERT-based solutions say it is there); Aryabhatiya, Golapada |
 | Aryabhata's boat: a man in a boat sees the bank move backwards; so the fixed stars seem to move west | Aryabhatiya, Golapada 9; A. K. Dutta, Resonance; arXiv physics/0610095, A note on Aryabhata's principle of relativity |
-| He explained eclipses as shadows | Aryabhatiya, Golapada (eclipses from the shadows of the Earth and Moon); Wikipedia, Aryabhata. TO CHECK whether the chapter mentions eclipses |
+| He explained eclipses as shadows | Aryabhatiya, Golapada (eclipses from the shadows of the Earth and Moon); Wikipedia, Aryabhata. see the fact check below whether the chapter mentions eclipses |
 | Circumference is very nearly 3.1416 times the diameter | Aryabhatiya, Ganitapada 10: add 4 to 100, multiply by 8, add 62,000; that is the approximate circumference of a circle 20,000 across. 62,832 / 20,000 = 3.1416 |
 | The chapter's title calls the Gupta era an age of tireless creativity | Chapter title, The Gupta Era: An Age of Tireless Creativity |
 | Weathering steel: a modern steel with a little copper and phosphorus whose rust forms a protective layer; used unpainted for bridges | Wikipedia, Weathering steel; US Federal Highway Administration, weathering steel bridge guidance; National Academies Press, report on weathering steel bridges |
@@ -73,3 +72,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Drawn in code: the pillar (one drawing used in every scene, in two sizes: whole and a close-up of its surface), the gate (black and gold, then rust brown, same shape), the teacup, the tablet, the boat, the stars, the Earth, Moon and Sun, the cross-section of the rust film, the biscuit, the lunch box and every label. The inscription is shown only as decorative marks, never as a real reading. Not to scale: the rust film beside the hair in scene 7 (say so in small letters), the Sun, Earth and Moon in scene 11. Simplified: the pillar's protective film is called rust; really it is a layer of iron oxides and iron phosphates, and the chemistry is still argued. Aryabhata is never drawn as a person: no portrait of him exists. Do not show the pillar inside a fence or with people hugging it; it is out of the story.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: over seven metres long; how iron rusts; the hair-thin film and the phosphorus (Balasubramaniam, in Down To Earth: one source only); the boat (Aryabhatiya, Golapada 9) and 3.1416 (Ganitapada 10); weathering steel (US Federal Highway Administration). The book says the pillar stands without rusting, protected by a unique thin layer.

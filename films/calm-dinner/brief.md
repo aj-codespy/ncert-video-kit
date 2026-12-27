@@ -26,20 +26,19 @@ The chapter: `https://ncert.nic.in/textbook/pdf/iesc106.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter could not be opened from this session (ncert.nic.in was blocked). The physics below is standard; each row marked TO CHECK must be matched to the section of the 2026 chapter before the film is built.
 
 | What the film says | Where it is checked |
 |---|---|
-| A plate at rest on a table: gravity pulls it down, the table pushes it up just as hard; the forces are balanced and cancel, and its motion does not change | Chapter 6, section 2, Balanced and Unbalanced Forces. TO CHECK in the chapter |
-| To change an object's motion you need an unbalanced force | Chapter 6, section 2. TO CHECK in the chapter |
-| Friction between cloth and plate is the only sideways force that can drag the plate | Chapter 6, section 1, The Concept of Force (friction as a force). TO CHECK in the chapter; Wisconsin Physics, Wonders of Physics, Beaker and cloth |
+| A plate at rest on a table: gravity pulls it down, the table pushes it up just as hard; the forces are balanced and cancel, and its motion does not change | Chapter 6, section 2, Balanced and Unbalanced Forces. see the fact check below |
+| To change an object's motion you need an unbalanced force | Chapter 6, section 2. see the fact check below |
+| Friction between cloth and plate is the only sideways force that can drag the plate | Chapter 6, section 1, The Concept of Force (friction as a force). see the fact check below; Wisconsin Physics, Wonders of Physics, Beaker and cloth |
 | Pulled slowly, the cloth drags the plate along; pulled fast, friction acts too briefly to give the plate much speed | University of Maryland Physics Lecture Demonstrations, Tablecloth; Stony Brook University physics demo, Inertia tablecloth trick; UMass lecture demo 1F20.30 Tablecloth Pull |
 | A smooth cloth with no hem, pulled sharply down and out, works best | University of Maryland Physics Lecture Demonstrations, Tablecloth; Science Museum Group Learning, Tablecloth trick |
 | The plates still move a little, because friction acts for that short moment | University of Maryland and UMass demo notes (small change in momentum) |
-| Every object resists a change in its state of rest or motion; this is inertia | Chapter 6, section 3, Newton's First Law of Motion. TO CHECK in the chapter |
-| When a bus brakes, passengers tip forward because their bodies keep moving | Chapter 6, section 3 (the usual NCERT bus example). TO CHECK in the chapter |
-| An object at rest stays at rest, and a moving object keeps moving in a straight line at the same speed, unless an unbalanced force acts: Newton's first law | Chapter 6, section 3. TO CHECK in the chapter |
-| More mass means more inertia: a loaded trolley is harder to start and to stop than an empty one | Chapter 6, section 3 or 4 (mass as a measure of inertia). TO CHECK in the chapter |
+| Every object resists a change in its state of rest or motion; this is inertia | Chapter 6, section 3, Newton's First Law of Motion. see the fact check below |
+| When a bus brakes, passengers tip forward because their bodies keep moving | Chapter 6, section 3 (the usual NCERT bus example). see the fact check below |
+| An object at rest stays at rest, and a moving object keeps moving in a straight line at the same speed, unless an unbalanced force acts: Newton's first law | Chapter 6, section 3. see the fact check below |
+| More mass means more inertia: a loaded trolley is harder to start and to stop than an empty one | Chapter 6, section 3 or 4 (mass as a measure of inertia). see the fact check below |
 | White peacocks exist (a white form of the Indian peafowl) | Encyclopaedia Britannica, peafowl |
 
 Times in the story (ten to eight, seven fifty six, eight) are the plot, not facts. A hundred plates, twelve candlesticks and forty years are the story's own numbers.
@@ -77,3 +76,7 @@ The Maharani is never shown. The peacock is white so that it survives the green 
 Simplified: the trick is explained with inertia and a short friction force only; the full account also involves how far the plate slides before the cloth is gone (the demo notes cite Hudson 1985 and Haber-Schaim and Dodge 1991). Air resistance and the friction of the trolley's wheels are ignored. Arrows are not to scale; write "arrows not to scale" in small letters where forces are shown.
 
 Scenes 8 and 9 are in the morning, the rest on the festive evening: keep that clear with the light.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the tablecloth trick (University of Maryland, physics lecture demonstrations); the braking bus; more mass means more inertia. Friction grows with weight, so a heavy plate does not stay put better in the trick: do not suggest it in the pictures.

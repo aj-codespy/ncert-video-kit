@@ -120,8 +120,8 @@ const S0: React.FC<T> = ({t}) => {
         <Tara t={t} pose="stand" x={tx} y={1066} gh={620} mood={t > no2 - 0.3 ? 'sly' : 'calm'} lx={-0.7} sq={Math.max(0, Math.sin(cl((t - no2 + 0.1) / 0.3) * Math.PI)) * 0.25} />
         <Poof t={t} a={girl + 0.3} x={1560} y={1064} r={120} n={9} c="#fff2dc" />
         {t > no2 - 0.1 && t < many + 0.2 && (
-          <g transform={`translate(1700 520) scale(${popIn(t, no2 - 0.1) * (1 - pr(t, many, many + 0.2))})`}>
-            <path d="M-110 -70H110Q140 -70 140 -40V30Q140 60 110 60H-20L-70 110L-60 60H-110Q-140 60 -140 30V-40Q-140 -70 -110 -70Z" fill="#fffaf0" stroke={NAVY} strokeWidth={7} strokeLinejoin="round" />
+          <g transform={`translate(1330 470) scale(${popIn(t, no2 - 0.1) * (1 - pr(t, many, many + 0.2))})`}>
+            <path d="M-110 -70H110Q140 -70 140 -40V30Q140 60 110 60H-20L-70 110L-60 60H-110Q-140 60 -140 30V-40Q-140 -70 -110 -70Z" fill="#fffaf0" stroke={NAVY} strokeWidth={7} strokeLinejoin="round" transform="scale(-1 1)" />
             <text textAnchor="middle" y={22} fontFamily={fontFamily} fontWeight={800} fontSize={72} fill="#d10a22">
               No.
             </text>
@@ -1394,7 +1394,7 @@ const S13: React.FC<T> = ({t}) => {
   const v = fly(t, [[L(13) - 0.4, 1200, 560, 1.05], [paint - 0.3, 1000, 520, 1.2], [paint + 0.6, 960, 470, 1.5], [believe + 0.5, 960, 480, 1.55], [some, 940, 540, 1.3], [fif, 960, 540, 1.06], [LE(13) + 0.7, 940, 540, 1.08]]);
   const draw = pr(t, paint - 0.2, dotted, lin);
   const dots = pr(t, dotted - 0.1, dotted + 0.8);
-  const years = Math.round(pr(t, fif - 0.6, wd(13, 'years') + 0.2, eo) * 1500);
+  const years = Math.round(pr(t, fif - 0.6, wd(13, 'years') + 0.2, eo) * 15) * 100;
   /* a simple sketch of a standing woman in a long dotted wrap, in ochre lines, on the empty wall */
   const OCHRE = '#8a4a1a';
   const wrap = 'M905 440Q960 455 1015 440Q1040 560 1075 770Q960 800 845 770Q880 560 905 440ZM905 330Q960 318 1010 330L1020 400Q970 380 900 470L890 400Z';

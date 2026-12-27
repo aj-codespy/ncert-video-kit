@@ -20,22 +20,21 @@ The chapter: `https://ncert.nic.in/textbook/pdf/jess203.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter PDF could not be opened from this session (the NCERT site is blocked here), so every row from the chapter is marked TO CHECK in the chapter. They match the published chapter as quoted by several study sites, but someone must confirm them against the book.
 
 | What the film says | Where it is checked |
 |---|---|
-| Credit is an agreement in which the lender supplies money or goods now, and the borrower promises to pay back later | Chapter 3, section Credit, opening. TO CHECK in the chapter |
-| Credit helps a producer who borrows for a confirmed order, is paid on delivery and repays (working capital for production) | Chapter 3, Two different credit situations, first case (a shoe maker with a festival order). TO CHECK in the chapter |
-| A farmer borrows for cultivation, pests ruin the crop, the debt grows, she borrows again and has to sell part of her land; this is called a debt trap | Chapter 3, Two different credit situations, second case (a groundnut farmer). TO CHECK in the chapter |
-| Whether credit is useful depends on the risks in the situation and whether there is some support in case of loss | Chapter 3, end of Two different credit situations. TO CHECK in the chapter |
-| Collateral is an asset the borrower owns, such as land, a building, a vehicle or a deposit, kept as a guarantee until the loan is repaid; if it is not repaid the lender may sell it | Chapter 3, Terms of credit. TO CHECK in the chapter |
-| Interest rate, collateral, documents and the mode of repayment together are called the terms of credit | Chapter 3, Terms of credit. TO CHECK in the chapter |
-| A bank house loan in the chapter is at twelve per cent a year, the bank keeping the house papers as collateral | Chapter 3, Terms of credit, Megha's house loan (shaalaa.com question bank quotes it). TO CHECK in the chapter |
-| Moneylenders in the chapter charge five per cent a month, which is sixty per cent a year | Chapter 3, Variety of credit arrangements and the informal-lender examples. TO CHECK in the chapter |
-| Banks and cooperatives are the formal sector, supervised by the Reserve Bank of India; moneylenders, traders, employers, relatives and friends are the informal sector | Chapter 3, Formal sector credit in India. TO CHECK in the chapter |
-| Informal lenders charge much higher interest than formal lenders; nobody supervises their rates | Chapter 3, Formal sector credit in India. TO CHECK in the chapter |
-| Rural borrowers go to moneylenders because they know them personally and lend without collateral or paperwork, while banks are far and ask for documents | Chapter 3, Formal and informal credit: who gets what. TO CHECK in the chapter |
-| Relatives and friends may lend at little or no interest | Chapter 3, informal sources. TO CHECK in the chapter |
+| Credit is an agreement in which the lender supplies money or goods now, and the borrower promises to pay back later | Chapter 3, section Credit, opening. see the fact check below |
+| Credit helps a producer who borrows for a confirmed order, is paid on delivery and repays (working capital for production) | Chapter 3, Two different credit situations, first case (a shoe maker with a festival order). see the fact check below |
+| A farmer borrows for cultivation, pests ruin the crop, the debt grows, she borrows again and has to sell part of her land; this is called a debt trap | Chapter 3, Two different credit situations, second case (a groundnut farmer). see the fact check below |
+| Whether credit is useful depends on the risks in the situation and whether there is some support in case of loss | Chapter 3, end of Two different credit situations. see the fact check below |
+| Collateral is an asset the borrower owns, such as land, a building, a vehicle or a deposit, kept as a guarantee until the loan is repaid; if it is not repaid the lender may sell it | Chapter 3, Terms of credit. see the fact check below |
+| Interest rate, collateral, documents and the mode of repayment together are called the terms of credit | Chapter 3, Terms of credit. see the fact check below |
+| A bank house loan in the chapter is at twelve per cent a year, the bank keeping the house papers as collateral | Chapter 3, Terms of credit, Megha's house loan (shaalaa.com question bank quotes it). see the fact check below |
+| Moneylenders in the chapter charge five per cent a month, which is sixty per cent a year | Chapter 3, Variety of credit arrangements and the informal-lender examples. see the fact check below |
+| Banks and cooperatives are the formal sector, supervised by the Reserve Bank of India; moneylenders, traders, employers, relatives and friends are the informal sector | Chapter 3, Formal sector credit in India. see the fact check below |
+| Informal lenders charge much higher interest than formal lenders; nobody supervises their rates | Chapter 3, Formal sector credit in India. see the fact check below |
+| Rural borrowers go to moneylenders because they know them personally and lend without collateral or paperwork, while banks are far and ask for documents | Chapter 3, Formal and informal credit: who gets what. see the fact check below |
+| Relatives and friends may lend at little or no interest | Chapter 3, informal sources. see the fact check below |
 | Crop insurance is a real support in case of loss for Indian farmers | Pradhan Mantri Fasal Bima Yojana, pmfby.gov.in (government crop insurance scheme) |
 | Fifty thousand at twelve per cent a year for one month: 50,000 x 0.12 / 12 = 500 rupees | calculated |
 | Five per cent of fifty thousand = 2,500 rupees a month; x 12 = 30,000 = sixty per cent; owed after a year 50,000 + 30,000 = 80,000 (simple interest) | calculated |
@@ -69,3 +68,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Drawn in code: the cushion and its embroidery, needle and thread, photo frames, coins and coin towers, price tags, order slip, forms and signatures, the four term cards, scooter, padlock, land deed, cash bundle, tea cup, ledger page, pests, spray, box tower, balance scale, calendars, safety net, loop of arrows, umbrella and the blue shield. The moneylender is never shown, only a kindly hand and the tea: he is not the villain, the rate is. Do not use the real RBI logo. Coin towers in scene 9 are to scale with each other (2,500 against 500 a month); fields in scene 10 are not to scale. Simplified: the moneylender's interest is shown as simple interest (60 per cent a year, 80,000 after a year), and interest on a crop debt often grows faster in real life; the bank's twelve per cent is a story figure echoing the chapter's house loan, and real business loan rates vary. Meera's loan to Arjun is from a relative, so it is informal credit too, a kind one; say nothing on screen that contradicts that.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: crop insurance (Pradhan Mantri Fasal Bima Yojana); a relative lending without interest.

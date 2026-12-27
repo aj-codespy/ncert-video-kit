@@ -685,7 +685,7 @@ export const Crystal: React.FC<{t: number; x: number; y: number; s?: number; loc
 export const Card: React.FC<{t: number; a: number; b?: number; x: number; y: number; s?: number; c?: string; fg?: string; r?: number; children: string}> = ({t, a, b = 1e9, x, y, s = 64, c = '#fffaf0', fg = NAVY, r = 0, children}) => {
   if (t < a || t > b) return null;
   const p = pr(t, a, a + 0.4, back) * (1 - pr(t, b - 0.25, b, ei)),
-    w = [...children].reduce((n, ch) => n + (/[MW]/.test(ch) ? 0.92 : /[A-Z0-9]/.test(ch) ? 0.72 : /[iIl.,:!' ]/.test(ch) ? 0.34 : 0.58), 0) * s + s * 1.1,
+    w = [...children].reduce((n, ch) => n + (/[MWmw]/.test(ch) ? 0.96 : /[A-Z0-9]/.test(ch) ? 0.74 : /[iIl.,:!' ]/.test(ch) ? 0.34 : 0.64), 0) * s + s * 1.2,
     hh = s * 1.6;
   return (
     <g transform={`translate(${x} ${y + sn(t, 3.3) * 3}) rotate(${r + sn(t, 4.1) * 0.6}) scale(${p})`}>

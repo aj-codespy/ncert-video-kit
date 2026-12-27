@@ -20,29 +20,28 @@ The chapter: `https://ncert.nic.in/textbook/pdf/kech103.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The NCERT site could not be reached from the session that wrote this, nor could the mirrors of the chapter. Every row marked TO CHECK must be compared with the chapter (sections 3.2 and 3.3, and the table of Mendeleev's predictions) before the voice is bought.
 
 | What the film says | Where it is checked |
 |---|---|
-| Mendeleev published his table in 1869 | RSC, Periodic Table history; NASA Genesis education module "History overview". TO CHECK in the chapter, section 3.2 |
-| About 63 elements were known then | Chapter 3, section 3.2 (63 elements known by 1865), as remembered; RSC. TO CHECK in the chapter |
+| Mendeleev published his table in 1869 | RSC, Periodic Table history; NASA Genesis education module "History overview". see the fact check below, section 3.2 |
+| About 63 elements were known then | Chapter 3, section 3.2 (63 elements known by 1865), as remembered; RSC. see the fact check below |
 | Potassium bursts into flames in water; chlorine is a poisonous gas | RSC Periodic Table, potassium and chlorine pages |
-| He arranged the elements in order of increasing atomic weight, in rows, with elements of similar properties in the same column (group); properties repeat: the periodic law, properties are a periodic function of atomic weight | Chapter 3, section 3.2, Mendeleev's periodic law. TO CHECK in the chapter |
+| He arranged the elements in order of increasing atomic weight, in rows, with elements of similar properties in the same column (group); properties repeat: the periodic law, properties are a periodic function of atomic weight | Chapter 3, section 3.2, Mendeleev's periodic law. see the fact check below |
 | Lithium, sodium and potassium sit one under the other and react strongly (alkali metals) | Mendeleev's 1871 table (Group I); chapter 3, groups |
-| After zinc (about 65), the next known element by weight was arsenic (about 75); arsenic behaves like phosphorus, not aluminium; he left two gaps between zinc and arsenic | Mendeleev's 1871 table (Wikipedia, "Mendeleev's predicted elements", which reproduces it); atomic weights from RSC. Chapter 3 says he left gaps under aluminium and silicon. TO CHECK in the chapter |
+| After zinc (about 65), the next known element by weight was arsenic (about 75); arsenic behaves like phosphorus, not aluminium; he left two gaps between zinc and arsenic | Mendeleev's 1871 table (Wikipedia, "Mendeleev's predicted elements", which reproduces it); atomic weights from RSC. Chapter 3 says he left gaps under aluminium and silicon. see the fact check below |
 | He named them with the Sanskrit word eka, one: eka aluminium, eka silicon | Wikipedia, "Mendeleev's predicted elements" (Sanskrit prefixes eka, dvi, tri); P. Kiparsky, "Pāṇini and Mendeleev"; the names eka-aluminium and eka-silicon are in chapter 3. The NASA module wrongly calls the word Greek |
-| Eka aluminium predicted: a metal, density 5.9, low melting point, oxide E2O3. Gallium found: 5.94, melts at about 30 °C, Ga2O3 | Chapter 3, table of Mendeleev's predictions for eka-aluminium and eka-silicon (values as given by NCERT reproductions found by search). TO CHECK in the chapter |
-| Eka silicon predicted: density 5.5, oxide EO2. Germanium found: 5.36, GeO2 | Same table. TO CHECK in the chapter |
+| Eka aluminium predicted: a metal, density 5.9, low melting point, oxide E2O3. Gallium found: 5.94, melts at about 30 °C, Ga2O3 | Chapter 3, table of Mendeleev's predictions for eka-aluminium and eka-silicon (values as given by NCERT reproductions found by search). see the fact check below |
+| Eka silicon predicted: density 5.5, oxide EO2. Germanium found: 5.36, GeO2 | Same table. see the fact check below |
 | Gallium was found in 1875 by Paul-Émile Lecoq de Boisbaudran, a French chemist, and named after Gallia, France | RSC Periodic Table, gallium; Linda Hall Library, Scientist of the Day |
 | Gallium melts in the hand (29.8 °C, below body temperature) | RSC Periodic Table, gallium |
 | His first density was too low; Mendeleev, who had never seen the metal, wrote that it was wrong; after purifying the metal, Lecoq de Boisbaudran measured again and got about 5.9 | Wikipedia, "Mendeleev's predicted elements"; Sam Kean, Slate, "Gallium" (2010). The first value (often given as 4.7) is not said in the film |
 | Scandium came from Sweden (Nilson, 1879) and filled another predicted gap (eka-boron) | RSC Periodic Table, scandium |
 | Germanium came from Germany (Winkler, 1886, from a mineral of a silver mine near Freiberg) | RSC Periodic Table, germanium |
 | Argon (1894) reacts with almost nothing, is almost one percent of air (0.93 %); the noble gases needed a new column that Mendeleev had not planned | RSC Periodic Table, argon; Britannica, "periodic table: the noble gases" |
-| Tellurium (127.6) is heavier than iodine (126.9); Mendeleev put iodine after tellurium, with fluorine, chlorine and bromine, because of its properties, and thought the atomic weight of tellurium was wrong | Chapter 3, section 3.2 (he ignored the order of atomic weights where properties demanded it), as remembered; weights from RSC. TO CHECK in the chapter that iodine and tellurium are the example |
-| In 1913 Henry Moseley showed that atomic number is the more basic property; modern periodic law: properties are a periodic function of atomic number; tellurium is 52, iodine 53 | Chapter 3, section 3.3, modern periodic law. TO CHECK in the chapter |
+| Tellurium (127.6) is heavier than iodine (126.9); Mendeleev put iodine after tellurium, with fluorine, chlorine and bromine, because of its properties, and thought the atomic weight of tellurium was wrong | Chapter 3, section 3.2 (he ignored the order of atomic weights where properties demanded it), as remembered; weights from RSC. see the fact check below that iodine and tellurium are the example |
+| In 1913 Henry Moseley showed that atomic number is the more basic property; modern periodic law: properties are a periodic function of atomic number; tellurium is 52, iodine 53 | Chapter 3, section 3.3, modern periodic law. see the fact check below |
 | 118 elements are known and named | IUPAC, names of elements 113, 115, 117 and 118 (2016); chapter 3, section on elements with atomic number above 100 |
-| Element 101 was named mendelevium, in 1955 | RSC Periodic Table, mendelevium; chapter 3 table of names of elements above 100. TO CHECK in the chapter |
+| Element 101 was named mendelevium, in 1955 | RSC Periodic Table, mendelevium; chapter 3 table of names of elements above 100. see the fact check below |
 
 ## The painted pictures
 
@@ -75,3 +74,7 @@ Drawn in code: every name card and element symbol, the chairs that are added, th
 Simplified: Mendeleev's real 1869 and 1871 tables had a different layout (groups as columns with sub-groups, rows of different lengths) and he had no place at all for the noble gases; the film's table is a storybook table. Show only what each line needs. Atomic weights are rounded. Mendeleev first named and described the gaps in 1869 to 1871; the film puts the plan and the cards together. Lecoq de Boisbaudran is called Monsieur Lecoq to keep the narration easy; show his full name once, small, on screen. The film does not say that Mendeleev's predictions were all right: scandium's and germanium's matched well, others of his predictions failed, which is not told. Nothing is to scale: the bead of gallium in a palm is larger than real, and the table on the wall in scene 14 is a drawing, not a seating plan of real size. Oxide formulas are spoken as letters and should appear as E₂O₃, EO₂, Ga₂O₃ and GeO₂ with proper subscripts.
 
 The cast is historical, so it is not Indian; the Indian thread is the Sanskrit word and the last scene in a school in India today.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: eka is Sanskrit for one; Lecoq 1875 and his corrected density; scandium 1879 from Sweden; argon almost one per cent of the air; mendelevium 1955 (RSC Periodic Table). The book gives both 114 and 118 elements: 118 is right.

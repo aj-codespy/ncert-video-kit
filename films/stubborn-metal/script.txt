@@ -9,7 +9,7 @@ Every metal has a threshold frequency. Below it, nothing comes out, however brig
 Picture a coconut shy. Every electron is a coconut on its stand. Each photon is one ball, for one coconut. So colour decides how hard it is thrown, and brightness only how many.
 Red throws ping pong balls. Billions a second. Every coconut is hit again and again. It wobbles, and settles. But a coconut cannot save up ping pong balls.
 Violet throws cricket balls. Far fewer, but one hit is enough. Dim the torch, and fewer coconuts fall. But each still falls the moment it is hit.
-Now the numbers. A photon's energy is Planck's constant times its frequency. Violet brings about three point one electron volts, red only one point eight. Potassium grips each electron with two point three. That grip is the work function, and every metal has its own.
+Now the numbers. A photon's energy is Planck's constant times its frequency. Violet brings about three point one electron volts, red only one point eight. Potassium grips even its loosest electrons with two point three. That smallest grip is the work function, and every metal has its own.
 So red can never pay. Violet pays, with zero point eight to spare, and the fastest electrons carry exactly that. Maximum kinetic energy equals photon energy minus work function. Einstein's photoelectric equation.
 But Robert Millikan expected it to fail, and spent ten years testing it. It never did. Einstein's Nobel Prize was for this, not relativity. Light still travels as a wave. It just pays electrons in packets.
 Next Diwali, Mr Malhotra arrives with four men and a truck. In it, on a velvet cushion, lies one violet torch. Ms Rao smiles. This year, the plate is platinum. It grips more than twice as hard.

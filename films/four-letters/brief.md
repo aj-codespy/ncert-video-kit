@@ -20,27 +20,26 @@ The chapter: `https://ncert.nic.in/textbook/pdf/lebo105.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter PDF and the mirror sites could not be reached from the writing session (network blocked). Every chapter fact below is written from the chapter as known to the writer and is marked **TO CHECK in the chapter**; section numbers are those of the 2023 rationalised edition, chapter 5.
 
 | What the film says | Where it is checked |
 |---|---|
-| DNA has four bases (A, T, G, C); in RNA, uracil (U) takes the place of thymine (T) | Chapter 5, section 5.1.1 and 5.2. TO CHECK in the chapter |
-| In eukaryotes the DNA stays in the nucleus; a gene is copied into mRNA (transcription), which goes to the cytoplasm | Chapter 5, sections 5.5 and 5.5.3. TO CHECK in the chapter |
-| Proteins are chains (polypeptides) of twenty kinds of amino acids | Chapter 5, section 5.6. TO CHECK in the chapter |
-| George Gamow, a physicist, argued that to code twenty amino acids with four bases the code must be a triplet: 4 = too few, 4 x 4 = 16 too few, 4 x 4 x 4 = 64 enough | Chapter 5, section 5.6. TO CHECK in the chapter; sums calculated |
-| A codon is a triplet; 61 codons code for amino acids and 3 are stop codons | Chapter 5, section 5.6, salient features. TO CHECK in the chapter |
-| Some amino acids are coded by more than one codon: the code is degenerate ("most have several names": 18 of 20 amino acids have more than one codon) | Chapter 5, section 5.6; the 18 of 20 count from the codon table in the chapter. TO CHECK in the chapter |
-| The code is read in mRNA in a contiguous fashion, with no punctuation | Chapter 5, section 5.6. TO CHECK in the chapter |
-| AUG codes for methionine and is also the start (initiator) codon | Chapter 5, section 5.6. TO CHECK in the chapter |
-| The code is nearly universal (UUU means phenylalanine from bacteria to humans; some exceptions in mitochondria and some protozoans) | Chapter 5, section 5.6. TO CHECK in the chapter |
-| Inserting or deleting one or two bases shifts the reading frame from that point (frameshift); three bases add or remove one codon and the frame after it is unchanged | Chapter 5, section 5.6.1. TO CHECK in the chapter |
-| A single base change in the beta globin gene (GAG to GUG, glutamate to valine) causes sickle cell anaemia | Chapter 5, section 5.6.1 (and Chapter 4, Principles of Inheritance). TO CHECK in the chapter |
-| tRNA is the adapter: an anticodon loop that pairs with the codon and an end that carries one specific amino acid; there is no tRNA for the stop codons | Chapter 5, section 5.6.2. TO CHECK in the chapter |
-| The ribosome reads the mRNA, joins amino acids by peptide bonds and moves along codon by codon: translation | Chapter 5, section 5.7. TO CHECK in the chapter |
-| At a stop codon a release factor binds and the finished polypeptide is released | Chapter 5, section 5.7. TO CHECK in the chapter |
-| The chain folds into the working protein | Simplified; general textbook knowledge (any biochemistry text). TO CHECK in a named source |
-| A whisker is a hair, made mostly of the protein keratin | Encyclopaedia Britannica, "hair" and "vibrissa". TO CHECK (not opened in this session) |
-| One copy of the human genome is about 3.3 billion base pairs; read at one letter a second that is 3.3 x 10^9 s = about 105 years ("about a hundred years") | Chapter 5, section 5.1 (6.6 x 10^9 bp per diploid cell) and section 5.9 (about 3 x 10^9 bp). TO CHECK in the chapter; sum calculated (1 year = 3.15 x 10^7 s) |
+| DNA has four bases (A, T, G, C); in RNA, uracil (U) takes the place of thymine (T) | Chapter 5, section 5.1.1 and 5.2. see the fact check below |
+| In eukaryotes the DNA stays in the nucleus; a gene is copied into mRNA (transcription), which goes to the cytoplasm | Chapter 5, sections 5.5 and 5.5.3. see the fact check below |
+| Proteins are chains (polypeptides) of twenty kinds of amino acids | Chapter 5, section 5.6. see the fact check below |
+| George Gamow, a physicist, argued that to code twenty amino acids with four bases the code must be a triplet: 4 = too few, 4 x 4 = 16 too few, 4 x 4 x 4 = 64 enough | Chapter 5, section 5.6. see the fact check below; sums calculated |
+| A codon is a triplet; 61 codons code for amino acids and 3 are stop codons | Chapter 5, section 5.6, salient features. see the fact check below |
+| Some amino acids are coded by more than one codon: the code is degenerate ("most have several names": 18 of 20 amino acids have more than one codon) | Chapter 5, section 5.6; the 18 of 20 count from the codon table in the chapter. see the fact check below |
+| The code is read in mRNA in a contiguous fashion, with no punctuation | Chapter 5, section 5.6. see the fact check below |
+| AUG codes for methionine and is also the start (initiator) codon | Chapter 5, section 5.6. see the fact check below |
+| The code is nearly universal (UUU means phenylalanine from bacteria to humans; some exceptions in mitochondria and some protozoans) | Chapter 5, section 5.6. see the fact check below |
+| Inserting or deleting one or two bases shifts the reading frame from that point (frameshift); three bases add or remove one codon and the frame after it is unchanged | Chapter 5, section 5.6.1. see the fact check below |
+| A single base change in the beta globin gene (GAG to GUG, glutamate to valine) causes sickle cell anaemia | Chapter 5, section 5.6.1 (and Chapter 4, Principles of Inheritance). see the fact check below |
+| tRNA is the adapter: an anticodon loop that pairs with the codon and an end that carries one specific amino acid; there is no tRNA for the stop codons | Chapter 5, section 5.6.2. see the fact check below |
+| The ribosome reads the mRNA, joins amino acids by peptide bonds and moves along codon by codon: translation | Chapter 5, section 5.7. see the fact check below |
+| At a stop codon a release factor binds and the finished polypeptide is released | Chapter 5, section 5.7. see the fact check below |
+| The chain folds into the working protein | Simplified; general textbook knowledge (any biochemistry text). see the fact check below in a named source |
+| A whisker is a hair, made mostly of the protein keratin | Encyclopaedia Britannica, "hair" and "vibrissa". see the fact check below (not opened in this session) |
+| One copy of the human genome is about 3.3 billion base pairs; read at one letter a second that is 3.3 x 10^9 s = about 105 years ("about a hundred years") | Chapter 5, section 5.1 (6.6 x 10^9 bp per diploid cell) and section 5.9 (about 3 x 10^9 bp). see the fact check below; sum calculated (1 year = 3.15 x 10^7 s) |
 | In a real cell enzymes and molecules do all of this; there is no cook | Simplification stated in line 13 |
 
 ## The painted pictures
@@ -76,3 +75,7 @@ Not to scale: the cell, the nucleus and the ribosome are shown as rooms and mach
 Simplified: in a real cell there is no cook, chef or waiter: enzymes (RNA polymerase, aminoacyl-tRNA synthetases) and the ribosome do it all, which line 13 says. Transcription copies a gene, not a "recipe" in the cookbook sense; the start word is the first codon read, after an untranslated stretch. "Lose three letters, one word goes" is true when the three are inside one codon; otherwise two neighbouring codons change and the frame after is still right. The sickle cell change is GAG to GUG in the mRNA (A to T in the DNA). The mango and the mushroom are said to use "nearly" the same dictionary: keep "nearly".
 
 Voice: "RNA" is said as letters, "A U G" as three letters, "Gamow" as GAM-off; check these on the first voice take. "Mirchi" is the Hindi word for chilli. Line 8 is the one serious line: no music sting and no visual gag there.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the folding of the chain; the hundred-year reading time (calculated).

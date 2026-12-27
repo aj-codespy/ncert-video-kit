@@ -1392,11 +1392,11 @@ const S14: React.FC<T> = ({t}) => {
   const table = t > dinner - 0.4;
   const v = table
     ? fly(t, [
-        [dinner - 0.4, 760, 660, 1.2],
-        [reaches + 0.2, 640, 730, 1.4],
-        [then, 600, 745, 1.45],
-        [thinks + 0.3, 560, 755, 1.56],
-        [LE(14) + 7, 565, 755, 1.58],
+        [dinner - 0.4, 900, 640, 1.2],
+        [reaches + 0.2, 800, 710, 1.4],
+        [then, 770, 725, 1.45],
+        [thinks + 0.3, 740, 735, 1.56],
+        [LE(14) + 7, 745, 735, 1.58],
       ])
     : fly(t, [
         [L(14) - 0.5, 560, 470, 1.56],
@@ -1406,7 +1406,7 @@ const S14: React.FC<T> = ({t}) => {
   const lid = 1 - pr(t, closes - 0.1, closes + 0.4, eio),
     reach = pr(t, reaches - 0.3, reaches + 0.4, eo),
     mem = pr(t, second - 0.6, second + 0.3) * (1 - pr(t, LE(14) + 2.5, LE(14) + 4)),
-    [cx, cy] = [548, 938];
+    [cx, cy] = [744, 922];
   return (
     <g>
       <Paint />
@@ -1439,22 +1439,27 @@ const S14: React.FC<T> = ({t}) => {
           </g>
         ) : (
           <g>
-            {/* her chair */}
-            <g strokeLinejoin="round" stroke={INK} strokeWidth={5}>
-              <rect x={176} y={640} width={34} height={330} rx={8} fill="url(#pWood)" />
-              <rect x={176} y={640} width={110} height={30} rx={10} fill="url(#pWood)" />
-              <rect x={190} y={700} width={20} height={200} fill="#8a5428" stroke="none" />
-            </g>
+            {/* she sits at the far side: the table hides her from the waist down */}
             <clipPath id="tbl14b">
-              <rect x={-200} y={-400} width={2400} height={1362} />
+              <rect x={-200} y={-400} width={2400} height={1293} />
             </clipPath>
             <g clipPath="url(#tbl14b)">
-              <Person t={t} id="naina_table" x={N14.x + reach * 6} y={N14.y} s={N14.s} mood={t > thinks - 0.1 ? 'happy2' : 'calm'} lx={t > then ? 0.4 : 1} ly={t > then && t < thinks ? -0.4 : 0.3} seed={0.4} />
+              <g strokeLinejoin="round" stroke={INK} strokeWidth={5}>
+                <rect x={366} y={590} width={34} height={330} rx={8} fill="url(#pWood)" />
+                <rect x={366} y={590} width={110} height={30} rx={10} fill="url(#pWood)" />
+                <rect x={380} y={650} width={20} height={200} fill="#8a5428" stroke="none" />
+              </g>
             </g>
-            <Plate kind={0} x={780} y={958} w={250} />
-            <Plate kind={3} x={1010} y={935} w={110} />
-            <Plate kind={5} x={1160} y={962} w={170} />
-            <SilverBox t={t} x={640} y={952} w={56} glow={0.4 + 0.5 * mem} />
+            <clipPath id="arm14">
+              <path d="M-200 -400H2400V1010H492V893H-200Z" />
+            </clipPath>
+            <g clipPath="url(#arm14)">
+              <Person t={t} id="naina_table" x={N14.x + 190 + reach * 6} y={N14.y - 50} s={N14.s} mood={t > thinks - 0.1 ? 'happy2' : 'calm'} lx={t > then ? 0.4 : 1} ly={t > then && t < thinks ? -0.4 : 0.3} seed={0.4} />
+            </g>
+            <Plate kind={0} x={1000} y={946} w={250} />
+            <Plate kind={3} x={1230} y={926} w={110} />
+            <Plate kind={5} x={1390} y={950} w={170} />
+            <SilverBox t={t} x={838} y={938} w={56} glow={0.4 + 0.5 * mem} />
             {/* the salt: glass, and inside it, for a second, the crystals and the sea */}
             <Cellar t={t} x={cx} y={cy} s={0.5} glint={0.4 + 0.6 * mem} />
             {mem > 0 && (

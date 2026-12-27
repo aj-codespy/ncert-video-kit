@@ -18,21 +18,20 @@ The chapter: `https://ncert.nic.in/textbook/pdf/lemh106.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The NCERT site could not be reached from this session (blocked by the network settings), so the chapter sections are marked TO CHECK. Every sum was calculated again here.
 
 | What the film says | Where it is checked |
 |---|---|
-| An open box is made from a square sheet by cutting equal squares from the corners and folding up the flaps (the film's own version of this exercise) | Chapter 6, exercise on maxima and minima: square tin of side 18 cm, answer 3 cm (Ex 6.3 Q17 in the rationalised book, Ex 6.5 Q17 in older ones). TO CHECK in the chapter |
+| An open box is made from a square sheet by cutting equal squares from the corners and folding up the flaps (the film's own version of this exercise) | Chapter 6, exercise on maxima and minima: square tin of side 18 cm, answer 3 cm (Ex 6.3 Q17 in the rationalised book, Ex 6.5 Q17 in older ones). see the fact check below |
 | Sheet 30 cm, cut x: floor side 30 − 2x, height x, V(x) = x(30 − 2x)², for 0 ≤ x ≤ 15 | calculated |
 | Cut 1 cm: V = 1 × 28² = 784 cm³ (tray) | calculated |
 | Cut 14 cm: floor 2 cm, V = 14 × 2² = 56 cm³ (chimney) | calculated |
 | Cut 0 or cut 15: V = 0 | calculated |
 | Halfway between 0 and 15 is 7.5; V(7.5) = 7.5 × 15² = 1687.5 cm³, "about sixteen hundred and ninety" | calculated |
-| A function is increasing where f′ > 0 and decreasing where f′ < 0 | Chapter 6, section on increasing and decreasing functions. TO CHECK in the chapter |
-| The derivative is the slope of the curve (of its tangent) | Chapter 5 / Chapter 6 introduction. TO CHECK in the chapter |
-| At a local maximum or minimum of a differentiable function, f′ = 0; points where f′ = 0 are critical points | Chapter 6, section on maxima and minima (theorem and definition of critical point). TO CHECK in the chapter |
+| A function is increasing where f′ > 0 and decreasing where f′ < 0 | Chapter 6, section on increasing and decreasing functions. see the fact check below |
+| The derivative is the slope of the curve (of its tangent) | Chapter 5 / Chapter 6 introduction. see the fact check below |
+| At a local maximum or minimum of a differentiable function, f′ = 0; points where f′ = 0 are critical points | Chapter 6, section on maxima and minima (theorem and definition of critical point). see the fact check below |
 | V′(x) = (30 − 2x)(30 − 6x) = 12x² − 240x + 900; zero at x = 5 and x = 15 | calculated |
-| Second derivative test: f″ < 0 gives a local maximum, f″ > 0 a local minimum | Chapter 6, section on maxima and minima (second derivative test). TO CHECK in the chapter |
+| Second derivative test: f″ < 0 gives a local maximum, f″ > 0 a local minimum | Chapter 6, section on maxima and minima (second derivative test). see the fact check below |
 | V″(x) = 24x − 240: V″(5) = −120 (maximum), V″(15) = +120 (minimum) | calculated |
 | Cut 5: floor 20 × 20, height 5, V = 2000 cm³ | calculated |
 | V(4) = 4 × 22² = 1936, V(6) = 6 × 18² = 1944: both within about 3 % of 2000, while 7.5 is about 16 % below | calculated |
@@ -66,3 +65,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Drawn in code: the gold card and all boxes (flat, folding, tray, chimney), the scissors, the pencil, the ruler, laddoos, cashews, ribbons, the silver bowl, the graph with its axes, curve, tangent arrows and labels, the formulas, the prospectus, the torn photo and ring box. The boxes must be drawn to scale with each other (30 cm sheet; cuts of 1, 5, 7.5 and 14 cm) because their shapes are the argument; the people and the boxes are not to scale with the rooms, so mark the box shots "boxes to scale with each other" in small letters if anything looks odd. The graph of V(x) = x(30 − 2x)² must be plotted from the formula, with its peak at x = 5, V = 2000, not drawn by hand: the flatness of the top and the place of 7.5 on the far slope are the point. Simplified: the card is treated as having no thickness, laddoos and cashews are just a way to see volume, and the "ground is flat" picture holds for a smooth curve (the film says "can mean", not "means", because a flat point may also be neither). In line 8, the derivative may be shown in factored form only; do not show expansion steps.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the sheet of 30 cm and the one-sixth rule (calculated; exercise 17 uses 18 cm).

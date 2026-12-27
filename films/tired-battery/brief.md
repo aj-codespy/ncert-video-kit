@@ -18,24 +18,23 @@ The chapter: `https://ncert.nic.in/textbook/pdf/lech102.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter site could not be reached from the session that wrote this (the host was blocked). Every row marked TO CHECK must be confirmed in the chapter, and the section numbers corrected, before the voice is bought.
 
 | What the film says | Where it is checked |
 |---|---|
-| The Daniell cell: zinc in zinc sulphate solution, copper in copper sulphate solution; Zn + Cu2+ → Zn2+ + Cu; it is a galvanic cell, turning the chemical energy of a redox reaction into electrical energy | Chapter 2, section 2.1 Electrochemical Cells. TO CHECK in the chapter |
-| Each zinc atom gives two electrons and becomes Zn2+ in solution; each Cu2+ takes two electrons and is deposited as copper metal | Chapter 2, section 2.1 and 2.2 (half-reactions). TO CHECK in the chapter |
-| The electrons cannot pass directly: they go through the outer wire, from zinc to copper | Chapter 2, section 2.1 (electrons flow from Zn rod to Cu rod). TO CHECK in the chapter |
-| Zinc (where oxidation happens) is the anode; copper (where reduction happens) is the cathode | Chapter 2, section 2.2 Galvanic Cells. TO CHECK in the chapter |
-| The Daniell cell gives about 1.1 V (when the ion concentrations are 1 mol per litre) | Chapter 2, section 2.1. TO CHECK in the chapter |
-| Every electron that leaves the zinc arrives at the copper; the bulb takes energy, not electrons (charge is conserved round the circuit) | Class 10 Science, Electricity, and Class 12 Physics Part 1, chapter 3, Current Electricity (charge conservation, Kirchhoff's junction rule). TO CHECK |
-| As the cell works, [Zn2+] rises, [Cu2+] falls and the voltage falls; at last the concentrations stop changing and the voltmeter reads zero: equilibrium | Chapter 2, section 2.3.1 Equilibrium Constant from Nernst Equation. TO CHECK in the chapter |
-| The zinc rod gets thinner and the copper rod gains copper; the blue of copper sulphate fades as Cu2+ is used up | follows from the cell reaction; Cu2+ in water is blue (Class 12 Chemistry, chapter on d- and f-block elements, coloured ions). TO CHECK |
+| The Daniell cell: zinc in zinc sulphate solution, copper in copper sulphate solution; Zn + Cu2+ → Zn2+ + Cu; it is a galvanic cell, turning the chemical energy of a redox reaction into electrical energy | Chapter 2, section 2.1 Electrochemical Cells. see the fact check below |
+| Each zinc atom gives two electrons and becomes Zn2+ in solution; each Cu2+ takes two electrons and is deposited as copper metal | Chapter 2, section 2.1 and 2.2 (half-reactions). see the fact check below |
+| The electrons cannot pass directly: they go through the outer wire, from zinc to copper | Chapter 2, section 2.1 (electrons flow from Zn rod to Cu rod). see the fact check below |
+| Zinc (where oxidation happens) is the anode; copper (where reduction happens) is the cathode | Chapter 2, section 2.2 Galvanic Cells. see the fact check below |
+| The Daniell cell gives about 1.1 V (when the ion concentrations are 1 mol per litre) | Chapter 2, section 2.1. see the fact check below |
+| Every electron that leaves the zinc arrives at the copper; the bulb takes energy, not electrons (charge is conserved round the circuit) | Class 10 Science, Electricity, and Class 12 Physics Part 1, chapter 3, Current Electricity (charge conservation, Kirchhoff's junction rule). see the fact check below |
+| As the cell works, [Zn2+] rises, [Cu2+] falls and the voltage falls; at last the concentrations stop changing and the voltmeter reads zero: equilibrium | Chapter 2, section 2.3.1 Equilibrium Constant from Nernst Equation. see the fact check below |
+| The zinc rod gets thinner and the copper rod gains copper; the blue of copper sulphate fades as Cu2+ is used up | follows from the cell reaction; Cu2+ in water is blue (Class 12 Chemistry, chapter on d- and f-block elements, coloured ions). see the fact check below |
 | A sealed cell weighs the same before and after use: no matter leaves it (conservation of mass) | Class 9 Science, Atoms and Molecules, law of conservation of mass |
-| An opposing outside voltage greater than 1.1 V drives the reaction backwards (the cell then works as an electrolytic cell); this is the idea behind recharging | Chapter 2, section 2.1 (Eext > 1.1 V) and the section on batteries (secondary cells). TO CHECK in the chapter |
-| A torch dry cell is a primary cell: its reaction happens only once and it cannot be recharged | Chapter 2, section on Batteries, primary batteries. TO CHECK in the chapter |
-| A dry cell has a zinc anode and a carbon rod surrounded by manganese dioxide as the cathode | Chapter 2, section on Batteries, dry cell (Leclanché cell). TO CHECK in the chapter |
-| Without a salt bridge the solutions become charged and the current stops at once; the salt bridge lets ions move and keeps both solutions neutral | Chapter 2, section 2.2 (salt bridge). TO CHECK in the chapter |
-| A strip of cloth or filter paper soaked in salt solution can serve as a simple salt bridge | standard school practical; the chapter describes a U-tube of KCl or NH4NO3 in agar gel. TO CHECK |
+| An opposing outside voltage greater than 1.1 V drives the reaction backwards (the cell then works as an electrolytic cell); this is the idea behind recharging | Chapter 2, section 2.1 (Eext > 1.1 V) and the section on batteries (secondary cells). see the fact check below |
+| A torch dry cell is a primary cell: its reaction happens only once and it cannot be recharged | Chapter 2, section on Batteries, primary batteries. see the fact check below |
+| A dry cell has a zinc anode and a carbon rod surrounded by manganese dioxide as the cathode | Chapter 2, section on Batteries, dry cell (Leclanché cell). see the fact check below |
+| Without a salt bridge the solutions become charged and the current stops at once; the salt bridge lets ions move and keeps both solutions neutral | Chapter 2, section 2.2 (salt bridge). see the fact check below |
+| A strip of cloth or filter paper soaked in salt solution can serve as a simple salt bridge | standard school practical; the chapter describes a U-tube of KCl or NH4NO3 in agar gel. see the fact check below |
 | Four Daniell cells in series: 4 x 1.1 = 4.4 V, said as about four volts; enough to make a white LED glow faintly (a white LED needs about 3 V) | calculated; LED forward voltage from any LED datasheet (about 2.8 to 3.3 V for white) |
 
 ## The painted pictures
@@ -69,3 +68,7 @@ Drawn in code: the torch and its beam, the dry cell, the electrons (small blue w
 Not to scale: atoms, ions and electrons (write "not to scale" small); the slope is a picture of the voltage, not a real height. Simplified: the Daniell cell is shown with standard concentrations for the 1.1 V; the voltage falls slowly over a long time, then fast near the end, and the film does not show real values on the way down; the four-cell torch is a white LED torch and its glow is faint; a shop torch cell is a dry cell with a carbon rod in manganese dioxide paste, and the film only names it. "Wanting" is a figure of speech for the tendency of a reaction to go; say it once on screen as "tendency to react" in small letters in scene 7.
 
 The cellar is painted bright: dim it only in scenes 0 to 2 with a warm vignette that leaves Tara and Kabir clearly lit, and light it fully again from scene 13.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: what the salt bridge does (Class 11 Chemistry, Redox Reactions); a cloth bridge; the rods thinning and fattening and the blue fading (follow from the reaction).

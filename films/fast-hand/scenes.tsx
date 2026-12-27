@@ -957,7 +957,12 @@ const S6: React.FC<T> = ({t}) => {
     );
   }
   /* the whole loop, drawn on him */
-  const v = fly(t, [[cut2, 1080, 930, 1.6], [sens, 960, 910, 1.58], [cord, 800, 880, 1.58], [mot2, 860, 900, 1.58], [mus, 900, 910, 1.6], [mus + 0.5, 880, 880, 1.55], [arc - 0.3, 860, 850, 1.45], [LE(6) + 0.8, 860, 840, 1.48]]);
+  /* close on the arm, so that the whole arc can be read */
+  const [hx, hy] = kpt(770, 400),
+    [ax6, ay6] = kpt(520, 330),
+    [mx6, my6] = kpt(600, 360),
+    [ox, oy] = kpt(620, 330);
+  const v = fly(t, [[cut2, hx, hy, 2.1], [sens, hx, hy, 2.3], [cord, ax6, ay6, 2.35], [mot2, mx6, my6, 2.35], [mus, mx6, my6, 2.4], [mus + 0.5, mx6, my6, 2.35], [arc - 0.3, ox, oy, 2.1], [LE(6) + 0.8, ox, oy, 2.16]]);
   const P2 = (px: number, py: number) => pin(v, ...kpt(px, py));
   return (
     <g>

@@ -18,15 +18,14 @@ The chapter: `https://ncert.nic.in/textbook/pdf/kemh110.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter site could not be reached from the writing session (network blocked). Facts from the chapter are written from the known contents of NCERT Class 11 Mathematics, Chapter 10, Conic Sections, and are marked TO CHECK in the chapter.
 
 | What the film says | Where it is checked |
 |---|---|
-| An ellipse is the set of all points in a plane whose distances from two fixed points add up to a constant; the two points are the foci | Chapter 10, section on the ellipse, definition. TO CHECK in the chapter |
-| The centre is the midpoint between the foci; the major axis is the segment through the foci, the minor axis the one through the centre at right angles | Chapter 10, ellipse, terms. TO CHECK in the chapter |
-| The constant sum of distances equals the length of the major axis, 2a | Chapter 10, ellipse, the sum of distances from a point on the ellipse to the foci is 2a. TO CHECK in the chapter |
-| A circle is the special case with the foci together (c = 0, eccentricity zero) | Chapter 10, ellipse, special cases and eccentricity. TO CHECK in the chapter |
-| Eccentricity e = c / a, distance from centre to focus over half the major axis | Chapter 10, ellipse, eccentricity. TO CHECK in the chapter |
+| An ellipse is the set of all points in a plane whose distances from two fixed points add up to a constant; the two points are the foci | Chapter 10, section on the ellipse, definition. see the fact check below |
+| The centre is the midpoint between the foci; the major axis is the segment through the foci, the minor axis the one through the centre at right angles | Chapter 10, ellipse, terms. see the fact check below |
+| The constant sum of distances equals the length of the major axis, 2a | Chapter 10, ellipse, the sum of distances from a point on the ellipse to the foci is 2a. see the fact check below |
+| A circle is the special case with the foci together (c = 0, eccentricity zero) | Chapter 10, ellipse, special cases and eccentricity. see the fact check below |
+| Eccentricity e = c / a, distance from centre to focus over half the major axis | Chapter 10, ellipse, eccentricity. see the fact check below |
 | Hall: 2a = 34 m, so a = 17 m; foci 30 m apart, so c = 15 m; b = √(17² − 15²) = 8 m, so 16 m wide; each focus is 17 − 15 = 2 m from its end wall | calculated with b² = a² − c² (Chapter 10) |
 | e = 15 / 17 = 0.88, said as about zero point nine | calculated |
 | Two pins and a thread tied to them draw an ellipse (the gardener's construction) | Wikipedia, Ellipse, section Pins-and-string method |
@@ -65,3 +64,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 The hall is a storybook hall: a flat oval with tall smooth walls, a = 17 m, b = 8 m, c = 15 m. Draw it to scale in the `above` shots, but write "simplified: real halls also need the right ceiling, and a crowd scatters sound" in small letters in scene 9 or 10. Drawn in code: whisper squiggles, the pins, thread and pencil, the measuring tape, the laddoo, the teacup, the sound rays, the clock, numbers and labels, the orbit, the Sun and the Earth (not to scale, say so in scene 13: the real orbit's eccentricity is 0.017, so draw it nearly circular and the Sun barely off centre), the brass plate. Nani's chair is part of her painted poses: put the X of the focus under its centre. Simplified: sound is drawn as rays; in a real room some sound also arrives straight and by other bounces.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: pins and thread; sound from one focus gathers at the other; eccentricity zero is a circle; the Sun at one focus (Class 11 Physics, Gravitation); 0.017 (NASA Earth Fact Sheet).

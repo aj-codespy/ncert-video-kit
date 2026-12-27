@@ -693,10 +693,11 @@ const S6: React.FC<T> = ({t}) => {
       : fly(t, [[high - 0.3, 960, 560, 1.2], [high + 0.2, 1420, 560, 0.86], [LE(6) + 0.5, 1440, 560, 0.84]]);
   const lv = Math.cos(((2 * F) * Math.PI) / 180);
   const t0 = wd(6, 'other') - 0.3,
-    gx = (q: number) => 1220 + ((q - t0) / 5) * 600,
+    t9 = wd(6, 'Low', 2) + 0.25,
+    gx = (q: number) => 1220 + ((Math.min(q, t9) - t0) / (t9 - t0)) * 580,
     gy = (q: number) => 470 - 120 * Math.cos(((2 * FLAG6(q)) * Math.PI) / 180);
   const graph = pr(t, high - 0.1, high + 0.3);
-  const pts = [...Array(80)].map((_, i) => t0 + ((t - t0) * i) / 79);
+  const pts = [...Array(110)].map((_, i) => t0 + ((Math.min(t, t9) - t0) * i) / 109);
   return (
     <g>
       <Paint />
@@ -725,7 +726,7 @@ const S6: React.FC<T> = ({t}) => {
           <rect x={1180} y={270} width={680} height={400} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={6} opacity={0.96} />
           <path d="M1210 470H1840" stroke="#9aaac4" strokeWidth={3} strokeDasharray="10 10" />
           <path d={'M' + pts.map((q) => `${gx(q).toFixed(1)} ${gy(q).toFixed(1)}`).join('L')} fill="none" stroke="#18a8c0" strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" />
-          <circle cx={gx(t)} cy={gy(t)} r={13} fill={CORAL} stroke={INK} strokeWidth={4} />
+          <circle cx={gx(t)} cy={gy(Math.min(t, t9))} r={13} fill={CORAL} stroke={INK} strokeWidth={4} />
           {[['High', 1, 'HIGH'], ['Low', 1, 'LOW'], ['High', 2, 'HIGH'], ['Low', 2, 'LOW']].map(([w, n, txt], i) => {
             const a = wd(6, w as string, n as number);
             return t < a ? null : (

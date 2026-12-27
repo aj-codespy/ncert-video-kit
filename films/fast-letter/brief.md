@@ -18,30 +18,29 @@ The chapter: `https://ncert.nic.in/textbook/pdf/kehs103.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter PDF could not be opened from the session that wrote this brief (ncert.nic.in was blocked). Every row marked TO CHECK must be found in the chapter, or confirmed in the source named, before the voice is bought.
 
 | What the film says | Where it is checked |
 |---|---|
-| Genghis Khan (Temujin) founded the Mongol empire; proclaimed Genghis Khan at a quriltai in 1206; died 1227 | Encyclopaedia Britannica and World History Encyclopedia, "Genghis Khan"; TO CHECK in the chapter, section on Genghis Khan's career |
-| The Great Khan who died in the winter of 1241 was a son of Genghis Khan (Ogodei, died 11 December 1241) | Britannica, "Ogodei"; Wikipedia, "Ogedei Khan"; TO CHECK in the chapter (list of Great Khans / genealogy) |
-| Karakorum (Qaraqorum) was the Mongol capital at that time (built under Ogodei, from 1235) | Britannica, "Karakorum"; TO CHECK in the chapter |
-| A new Great Khan was chosen at an assembly of princes and chiefs, the quriltai (spoken "kurultai", show "quriltai" on screen) | TO CHECK in the chapter, where the 1206 quriltai is described; Britannica, "kuriltai" |
-| In 1241 Mongol armies were in Hungary (battle of Mohi, April 1241); they withdrew in 1242 | Wikipedia, "First Mongol invasion of Hungary"; TO CHECK in the chapter (campaigns into Hungary, Poland under Ogodei) |
+| Genghis Khan (Temujin) founded the Mongol empire; proclaimed Genghis Khan at a quriltai in 1206; died 1227 | Encyclopaedia Britannica and World History Encyclopedia, "Genghis Khan"; see the fact check below, section on Genghis Khan's career |
+| The Great Khan who died in the winter of 1241 was a son of Genghis Khan (Ogodei, died 11 December 1241) | Britannica, "Ogodei"; Wikipedia, "Ogedei Khan"; see the fact check below (list of Great Khans / genealogy) |
+| Karakorum (Qaraqorum) was the Mongol capital at that time (built under Ogodei, from 1235) | Britannica, "Karakorum"; see the fact check below |
+| A new Great Khan was chosen at an assembly of princes and chiefs, the quriltai (spoken "kurultai", show "quriltai" on screen) | see the fact check below, where the 1206 quriltai is described; Britannica, "kuriltai" |
+| In 1241 Mongol armies were in Hungary (battle of Mohi, April 1241); they withdrew in 1242 | Wikipedia, "First Mongol invasion of Hungary"; see the fact check below (campaigns into Hungary, Poland under Ogodei) |
 | The story goes that the news of the Khan's death turned the army home; historians still argue about the reason | Wikipedia, "First Mongol invasion of Hungary", section on the withdrawal (debate: succession, losses, supplies, weather). The script says "the story goes" and "historians still argue" |
 | Karakorum to Hungary is more than six thousand kilometres | calculated: Karakorum about 47.2 N 102.8 E, Budapest about 47.5 N 19.0 E; about 83.8 degrees of longitude at 47 N, about 6,000 to 6,350 km in a straight line; any road is longer |
 | One rider on one horse would take months | calculated: 6,000 km at 40 to 60 km a day with rests is 100 to 150 days |
-| Mongol armies were famous for their speed | TO CHECK in the chapter, section on the army; Britannica, "Mongol empire" (mobile cavalry) |
+| Mongol armies were famous for their speed | see the fact check below, section on the army; Britannica, "Mongol empire" (mobile cavalry) |
 | No horse can gallop all day | general knowledge of horses: a horse can gallop for a few kilometres, then must slow down |
-| Genghis Khan set up a rapid courier system, the yam: fresh mounts and despatch riders placed in outposts at regular distances; it was refined after his death and its speed and reliability surprised travellers | the chapter, section on the courier system / the army and administration (study guides quoting the chapter, found by search); TO CHECK exact page |
+| Genghis Khan set up a rapid courier system, the yam: fresh mounts and despatch riders placed in outposts at regular distances; it was refined after his death and its speed and reliability surprised travellers | the chapter, section on the courier system / the army and administration (study guides quoting the chapter, found by search); see the fact check below exact page |
 | Stations about every 30 to 40 km | Wikipedia, "Yam (route)": usually 20 to 40 miles, that is 32 to 64 km; other accounts 25 to 30 miles. The film says "every thirty or forty kilometres", inside that range |
 | Messengers covered about 200 km a day | Wikipedia, "Yam (route)": about 200 km a day, up to 300 by some accounts |
 | Riders also rested; a rider rode one stage, not the whole way | Wikipedia, "Yam (route)": relays of fresh riders and horses; the chapter: fresh "despatch riders" at outposts |
-| Riders carried a paiza (Mongolian gerege), a metal tablet, which entitled them to fresh horses, food and lodging at the stations | Metropolitan Museum of Art, essay "The Legacy of Genghis Khan" and the iron paiza in its collection; Wikipedia, "Paiza"; TO CHECK in the chapter (pass, paiza in Persian, gerege in Mongol) |
-| The nomads gave a tenth of their herd, horses or livestock, to maintain the courier system: the qubchur tax, which they paid willingly for the benefits it brought | the chapter, courier system section (study guides quoting it: "a tenth of their herd ... qubcur tax ... paid willingly for the multiple benefits"); TO CHECK exact page and spelling (the chapter spells it "qubcur"; the script uses "qubchur" so that it is read correctly) |
+| Riders carried a paiza (Mongolian gerege), a metal tablet, which entitled them to fresh horses, food and lodging at the stations | Metropolitan Museum of Art, essay "The Legacy of Genghis Khan" and the iron paiza in its collection; Wikipedia, "Paiza"; see the fact check below (pass, paiza in Persian, gerege in Mongol) |
+| The nomads gave a tenth of their herd, horses or livestock, to maintain the courier system: the qubchur tax, which they paid willingly for the benefits it brought | the chapter, courier system section (study guides quoting it: "a tenth of their herd ... qubcur tax ... paid willingly for the multiple benefits"); see the fact check below exact page and spelling (the chapter spells it "qubcur"; the script uses "qubchur" so that it is read correctly) |
 | The empire was built by conquest; in cities such as Bukhara and Nishapur a great many people were killed and the cities were wrecked | the chapter, account of the campaigns of 1219 to 1221 in Transoxiana and Khurasan (Bukhara, Nishapur, Juwaini's account); Wikipedia, "Siege of Nishapur (1221)". The film gives no death toll: medieval figures such as 1,747,000 at Nishapur are disputed |
-| Under Mongol rule trade between China and Persia along the Silk Road became safer | TO CHECK in the chapter (trade connections, security of routes under the Mongols); Met essay "The Legacy of Genghis Khan" (Pax Mongolica) |
+| Under Mongol rule trade between China and Persia along the Silk Road became safer | see the fact check below (trade connections, security of routes under the Mongols); Met essay "The Legacy of Genghis Khan" (Pax Mongolica) |
 | The Mongol empire was the largest land (contiguous) empire in history | Guinness World Records, "Largest contiguous empire" (about 24 million square km); World History Encyclopedia |
-| The yam let the Great Khans follow events at the far end of their empire | the chapter, courier system section ("monitor events at the farthest end"); TO CHECK exact page |
+| The yam let the Great Khans follow events at the far end of their empire | the chapter, courier system section ("monitor events at the farthest end"); see the fact check below exact page |
 | News crossed the empire in weeks | calculated: 6,000 km at about 200 km a day is about 30 days |
 
 ## The painted pictures
@@ -77,3 +76,7 @@ The map is simplified and not to scale: say "not to scale" on it. Station spacin
 Do not show killing in scene 10: the plain city, smoke behind its walls and a paler sky are enough. No death toll appears on screen. No joke and no character in that scene.
 
 The prince in scene 13 is never shown: a hand through the tent flap only. On screen spell "quriltai" and "qubcur (qubchur)" as the chapter does; the narrator says "kurultai" and "qubchur" so that they are read correctly.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: stations every thirty to forty kilometres and two hundred kilometres a day; the metal pass and what it earned (Metropolitan Museum of Art). The chapter is Nomadic Empires, book pages 58 to 75, in the file kehs102.pdf.

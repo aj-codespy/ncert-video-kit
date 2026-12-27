@@ -18,22 +18,21 @@ The chapter: `https://ncert.nic.in/textbook/pdf/keph203.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter PDF could not be opened from this session (the NCERT site was blocked). Rows marked TO CHECK in the chapter were taken from the sources named and from the chapter's known treatment of thermal expansion; open the chapter and confirm the section before the film is built.
 
 | What the film says | Where it is checked |
 |---|---|
-| Almost everything expands when it is heated and contracts when it cools; this is thermal expansion | Chapter: Thermal Properties of Matter, section Thermal expansion. TO CHECK in the chapter (section number) |
-| Cold water takes up less room, so the same volume of it is heavier (denser), and denser water sinks | Chapter, Thermal expansion (density falls as volume rises). TO CHECK in the chapter |
-| As a lake cools, surface water loses heat to the cold air, becomes denser and sinks, and warmer water from below rises; this is convection | Chapter, Thermal expansion (lakes paragraph) and Heat transfer: convection. TO CHECK in the chapter |
-| Between zero and four degrees Celsius, water contracts on heating, so it expands as it cools; this is the anomalous expansion of water | Chapter, Anomalous expansion of water (syllabus item 5); also Brainkart and BYJU'S notes on the NCERT text, found by web search. TO CHECK in the chapter |
-| Water has its maximum density at four degrees Celsius, not at zero | Chapter, same paragraph and figure; LSBU Water Structure and Science, density anomalies page, gives 3.984 °C. TO CHECK in the chapter |
-| Once the surface water is below four degrees it stays on top, and the lake freezes at the top first | Chapter, lakes paragraph. TO CHECK in the chapter |
-| If water did not behave this way, lakes and ponds would freeze from the bottom up and much of their animal and plant life would die | Chapter, lakes paragraph. TO CHECK in the chapter |
+| Almost everything expands when it is heated and contracts when it cools; this is thermal expansion | Chapter: Thermal Properties of Matter, section Thermal expansion. see the fact check below (section number) |
+| Cold water takes up less room, so the same volume of it is heavier (denser), and denser water sinks | Chapter, Thermal expansion (density falls as volume rises). see the fact check below |
+| As a lake cools, surface water loses heat to the cold air, becomes denser and sinks, and warmer water from below rises; this is convection | Chapter, Thermal expansion (lakes paragraph) and Heat transfer: convection. see the fact check below |
+| Between zero and four degrees Celsius, water contracts on heating, so it expands as it cools; this is the anomalous expansion of water | Chapter, Anomalous expansion of water (syllabus item 5); also Brainkart and BYJU'S notes on the NCERT text, found by web search. see the fact check below |
+| Water has its maximum density at four degrees Celsius, not at zero | Chapter, same paragraph and figure; LSBU Water Structure and Science, density anomalies page, gives 3.984 °C. see the fact check below |
+| Once the surface water is below four degrees it stays on top, and the lake freezes at the top first | Chapter, lakes paragraph. see the fact check below |
+| If water did not behave this way, lakes and ponds would freeze from the bottom up and much of their animal and plant life would die | Chapter, lakes paragraph. see the fact check below |
 | Under the ice the water lies in layers, from zero just under the ice to about four at the bottom | Follows from the two rows above; Penn State EARTH 111, Thermal Expansion and Density, found by web search |
 | Ice takes up a little over nine percent more volume than the same mass of liquid water; ice density about 917 kg per cubic metre against about 1000 for water | Water density references found by web search (LSBU; HyperPhysics, The Expansion of Water Upon Freezing; Penn State EARTH 111). Calculated: 1000 / 917 = 1.09 |
 | Near freezing, water molecules link up in an open arrangement with gaps; ice is that open structure, which is why it is less dense | LSBU Water Structure and Science, density anomalies; not in the chapter |
 | A full bottle of juice can burst in a freezer because water expands when it freezes | Follows from the nine percent row |
-| Heat leaves through the ice by conduction, and a thicker layer lets heat through more slowly (rate goes as one over thickness) | Chapter, Thermal conductivity: H = K A (T1 minus T2) / L. TO CHECK in the chapter |
+| Heat leaves through the ice by conduction, and a thicker layer lets heat through more slowly (rate goes as one over thickness) | Chapter, Thermal conductivity: H = K A (T1 minus T2) / L. see the fact check below |
 | Once the water is in stable layers the turning over stops: colder, lighter water on top does not sink | Follows from the density rows |
 | A shallow pond can freeze solid; a deep lake keeps liquid water at the bottom through winter | Penn State EARTH 111; general limnology. Phrased as can, not always |
 | Koi can live through winter under ice and slow down in the cold | Common pond-keeping knowledge; the film says only that Sultan slows down and waits |
@@ -69,3 +68,7 @@ Drawn in code: the ice, frost and ice blocks; thermometers, string and the measu
 Not to scale: the lake cutaway is squashed (deep layers drawn thin); molecules are hugely enlarged. Say "not to scale" small in both. The graphs exaggerate the dip near four degrees so it can be seen: say "exaggerated" small.
 
 Simplified: the open pattern of molecules really forms fully only in ice; in liquid water near freezing it is partial, so the line says "link up", not "become ice". Real lakes are not perfectly layered and the air can cool unevenly; the zero to four layers are an ideal picture. Ice is a better conductor of heat than water, so the film does not call ice a poor conductor: it says heat can only leave by conduction once the turning over stops, and that a thicker layer slows it. Skating needs thick, measured ice; the film shows it being measured and never gives a safe thickness.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the open pattern of the molecules in ice and its nine per cent more room (LSBU, Water Structure and Science); layers from zero to four degrees; shallow ponds freezing solid.

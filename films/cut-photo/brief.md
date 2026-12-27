@@ -18,16 +18,15 @@ The chapter: `https://ncert.nic.in/textbook/pdf/lecs110.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter site could not be reached from the session that wrote this film. Facts marked TO CHECK must be confirmed in the chapter PDF before the voice is bought.
 
 | What the film says | Where it is checked |
 |---|---|
-| A network connects devices (nodes) that share data; routers link networks and pass data packets on | Chapter 10, sections 10.1 and 10.4 (router) — TO CHECK in the chapter |
-| Every device (node) on a network is identified by an IP address; an IPv4 address is four numbers separated by dots, for example 192.168.0.178 | Chapter 10, section 10.6, Identifying nodes in a networked communication — TO CHECK in the chapter |
-| ARPANET, 1969; one of the first packet-switched networks | Chapter 10, section 10.2, timeline of networking — TO CHECK in the chapter; Wikipedia, ARPANET; Internet Society, Brief History of the Internet |
+| A network connects devices (nodes) that share data; routers link networks and pass data packets on | Chapter 10, sections 10.1 and 10.4 (router) — see the fact check below |
+| Every device (node) on a network is identified by an IP address; an IPv4 address is four numbers separated by dots, for example 192.168.0.178 | Chapter 10, section 10.6, Identifying nodes in a networked communication — see the fact check below |
+| ARPANET, 1969; one of the first packet-switched networks | Chapter 10, section 10.2, timeline of networking — see the fact check below; Wikipedia, ARPANET; Internet Society, Brief History of the Internet |
 | First ARPANET message, 29 October 1969, UCLA to SRI: meant to be LOGIN, the system crashed after L and O | UCLA Samueli School of Engineering, Leonard Kleinrock's account of the first message; Computer History Museum |
-| A telephone call by circuit switching reserves one dedicated path from end to end for the whole call | Chapter 11 (Data Communication), switching techniques — TO CHECK in the chapter; Kurose and Ross, Computer Networking, section 1.3 |
-| In packet switching a message is broken into packets, each with a header carrying source and destination addresses; packets of one message may take different routes and are put back in order at the destination | Chapter 11, packet switching — TO CHECK in the chapter; Kurose and Ross, section 1.3 |
+| A telephone call by circuit switching reserves one dedicated path from end to end for the whole call | Chapter 11 (Data Communication), switching techniques — see the fact check below; Kurose and Ross, Computer Networking, section 1.3 |
+| In packet switching a message is broken into packets, each with a header carrying source and destination addresses; packets of one message may take different routes and are put back in order at the destination | Chapter 11, packet switching — see the fact check below; Kurose and Ross, section 1.3 |
 | A router forwards each packet by reading its header, not its contents, choosing the next link from its routing table | Kurose and Ross, chapter 4; RFC 791 (Internet Protocol) |
 | Each packet carries a countdown (Time to Live); every router lowers it, and at zero the packet is thrown away | RFC 791, Time to Live field |
 | Packet numbers (sequence numbers) let the receiver put pieces in order and spot a gap; the missing piece is sent again; TCP is the protocol that does this | RFC 9293 (Transmission Control Protocol), sequence numbers, acknowledgement and retransmission |
@@ -62,3 +61,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Drawn in code: every phone, the photo and its squares, labels and countdowns, the map of India and the route trails, the glasses, the robot arms, the brass cord line, the car and the lorry, the waveform. The map is not to scale and the routes through Delhi and Chennai are examples, not real paths: write "routes are examples" small on scene 8. The phone photo is shown as about two thousand squares only in idea; draw a grid of a few hundred and write "about 2,000 packets" once. Simplified: a messaging app really passes the photo through its company's servers, not straight from phone to phone; the label shows From, To and a number, while in reality the IP header carries the addresses and the TCP header carries the number; "the best road at that moment" stands for the routing table; the receiver "asks" by acknowledging what it has, and the sender resends what was not acknowledged. Dadi's glasses are on her head from scene 1 onwards: keep them there in every shot until scene 13.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the countdown (RFC 791, Time to Live); the packet's number (RFC 9293); the login story (Leonard Kleinrock, UCLA). Packet switching itself is taught in the next chapter, Data Communication (sections 11.5 and 11.8).

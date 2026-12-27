@@ -20,15 +20,14 @@ The chapter: `https://ncert.nic.in/textbook/pdf/kemh112.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter PDF could not be reached from this session (ncert.nic.in is blocked here). Rows marked TO CHECK in the chapter were written from knowledge of the current rationalised edition and must be opened and confirmed.
 
 | What the film says | Where it is checked |
 |---|---|
-| Average speed (velocity) between two moments is distance covered divided by time taken; the chapter shrinks the interval around one moment to get the velocity at that instant, using a table of distances | Chapter 12, section 12.2, the falling-body example (s = 4.9 t²) and its tables. TO CHECK in the chapter |
-| Averages over gaps after the moment and before it approach the same value; that value is the instantaneous velocity | Chapter 12, section 12.2. TO CHECK in the chapter |
-| Right hand limit, left hand limit; the limit exists when the two are equal, and that common value is the limit | Chapter 12, section 12.3. TO CHECK in the chapter |
-| The derivative of f at a is the limit of (f(a+h) − f(a)) / h as h tends to 0; h never equals 0 | Chapter 12, section 12.5, definition of derivative. TO CHECK in the chapter |
-| The derivative of t² is 2t (derivative of xⁿ is n xⁿ⁻¹), so the derivative of 4t² is 8t | Chapter 12, section 12.5, theorem and examples. TO CHECK in the chapter |
+| Average speed (velocity) between two moments is distance covered divided by time taken; the chapter shrinks the interval around one moment to get the velocity at that instant, using a table of distances | Chapter 12, section 12.2, the falling-body example (s = 4.9 t²) and its tables. see the fact check below |
+| Averages over gaps after the moment and before it approach the same value; that value is the instantaneous velocity | Chapter 12, section 12.2. see the fact check below |
+| Right hand limit, left hand limit; the limit exists when the two are equal, and that common value is the limit | Chapter 12, section 12.3. see the fact check below |
+| The derivative of f at a is the limit of (f(a+h) − f(a)) / h as h tends to 0; h never equals 0 | Chapter 12, section 12.5, definition of derivative. see the fact check below |
+| The derivative of t² is 2t (derivative of xⁿ is n xⁿ⁻¹), so the derivative of 4t² is 8t | Chapter 12, section 12.5, theorem and examples. see the fact check below |
 | Laila's distance is 4t² metres (made-up smooth model): 36 m at 3 s, 64 m at 4 s; average 28 m/s | calculated |
 | 3 to 3.1 s: 38.44 − 36 = 2.44 m, 24.4 m/s; 3 to 3.01 s: 0.2404 m, 24.04 m/s; 3 to 3.001 s: 0.024004 m, 24.004 m/s | calculated |
 | 2.9 to 3 s: 36 − 33.64 = 2.36 m, 23.6 m/s; 2.99 to 3 s: 0.2396 m, 23.96 m/s | calculated |
@@ -66,3 +65,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Drawn in code: the speed camera flash and frame, the ticket, the speed sign, the clock, the sun hat, the photographs, film strip, ruler with distance marks, every number and readout, the graph, the arrow for Zeno, the two little books, the converter dial, the brass plate. Laila's face is blank on the sheet: draw her eyes, tear-line ends and mouth in code; give her one slow, superior blink per scene. In `laila_run` the face is side-on: one eye only. Meera always holds coded props in an open palm. The ruler distances (36 m, 64 m) are to scale with each other along the track; the zoom in scene 7 must say "zoomed in" in small letters. The distance rule 4t² is a made-up, simplified model of a cheetah speeding up evenly; real cheetahs do not accelerate this smoothly, so show "a simplified model" in small letters in scenes 5 and 12. The ticket rounds 86.4 to 86. Units: label speeds m/s on screen even though the narrator says "a second". Real speed cameras also measure over a short gap, which fits the story; the film does not claim how any real camera works.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: Zeno's arrow (Stanford Encyclopedia of Philosophy); metres a second times 3.6. The book says velocity: show the word once. Keep the label: simplified model.

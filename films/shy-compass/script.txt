@@ -1,10 +1,10 @@
 This compass had one job. Point north. It did it through storms at sea, long sermons and a captain's terrible singing. Then one evening in Copenhagen, in the middle of a lecture, it looked away. What could distract a compass?
 In those days, electricity and magnetism lived on different floors of science. Different books, different experts. Most people treated them as strangers. But Professor Hans Christian Oersted had a hunch that they were related.
 So, in front of his students, he tried it. A battery. A thin wire, held over the compass. He let the current flow. The needle gave a tiny twitch. The students looked at their notes. Somebody yawned.
-Only Oersted had seen it. But a twitch is not a proof. It could be the heat, or a draught. It could be a compass with a crush. He had to make it bigger, and find out why.
+Only Oersted was excited. But a twitch is not a proof. It could be the heat, or a draught. It could be a compass with a crush. He had to make it bigger, and find out why.
 So a few months later, he came back with a much bigger battery. Switch on. This time the needle swung hard. And it did something nobody expected.
-It did not point at the wire. It did not point away from it. It turned sideways, until it stood almost across the wire. As if it was trying, very politely, not to look.
-Then he put the compass under the wire. Now it swung the other way. He reversed the current. It swung back. Above or below, it turned across the wire. Never towards it.
+It did not point at the wire. It did not point away from it. It turned sideways, as if it wanted to stand right across the wire. As if it was trying, very politely, not to look.
+Then he put the compass on top of the wire. Now it swung the other way. He reversed the current. It swung back. Above or below, it turned across the wire. Never towards it.
 Every push anybody knew went in a straight line. Towards a thing, or away from it. So why was this one going round?
 Because a current makes a magnetic field around its wire, in rings, like the rings of a tree around its trunk. Draw them, and you have field lines. The needle swings to line up with its ring.
 Which way round? Grip the wire in your right hand, thumb along the current. Your fingers curl the way the field goes. That is the right-hand thumb rule. Students do it silently in exams, like a secret handshake.

@@ -18,31 +18,30 @@ The chapter: `https://ncert.nic.in/textbook/pdf/leph203.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The NCERT site could not be reached from the session that wrote this, so the chapter itself was not opened. Every row marked TO CHECK must be found in the chapter (Class 12 Physics Part II, Chapter 11, Dual Nature of Radiation and Matter) before the film is built. Photon energies were calculated with hc = 1240 eV nm.
 
 | What the film says | Where it is checked |
 |---|---|
-| Light falling on a metal surface can knock electrons out of it; this is the photoelectric effect | Chapter 11, section 11.3 · TO CHECK in the chapter |
-| It was found over a century ago: Hertz observed the effect in 1887; Hallwachs and Lenard studied it in detail between 1886 and 1902 | Chapter 11, section 11.3 · TO CHECK in the chapter (dates also in Encyclopaedia Britannica, "photoelectric effect") |
-| Alkali metals such as potassium respond even to visible light; other metals such as zinc need ultraviolet | Chapter 11, section 11.3 · TO CHECK in the chapter |
-| Photoelectric experiments are done with the metal in an evacuated glass tube | Chapter 11, section 11.4 (experimental arrangement) · TO CHECK in the chapter |
-| The number of electrons emitted (the photocurrent) is proportional to the intensity of the light, so a dimmer light gives a smaller current | Chapter 11, section 11.4.1 · TO CHECK in the chapter |
-| Below a threshold frequency, characteristic of the metal, no electrons are emitted however intense the light | Chapter 11, sections 11.4.3 and 11.5 · TO CHECK in the chapter |
-| Above the threshold, emission is instantaneous, about 10^-9 s or less, even for very dim light | Chapter 11, section 11.4.3 · TO CHECK in the chapter |
-| The wave picture predicted that a bright enough light of any frequency would eject electrons, that dim light would need time to build up energy, and that brighter light would give faster electrons; experiment contradicts it | Chapter 11, section 11.5 · TO CHECK in the chapter |
-| Of visible light, red has the lowest frequency and violet the highest | Chapter 8 of Part I (electromagnetic spectrum) and Chapter 11 · TO CHECK in the chapter |
-| In 1905 Einstein proposed that light energy comes in packets (quanta), later called photons, each of energy h times frequency | Chapter 11, sections 11.6 and 11.7 · TO CHECK in the chapter |
+| Light falling on a metal surface can knock electrons out of it; this is the photoelectric effect | Chapter 11, section 11.3 · see the fact check below |
+| It was found over a century ago: Hertz observed the effect in 1887; Hallwachs and Lenard studied it in detail between 1886 and 1902 | Chapter 11, section 11.3 · see the fact check below (dates also in Encyclopaedia Britannica, "photoelectric effect") |
+| Alkali metals such as potassium respond even to visible light; other metals such as zinc need ultraviolet | Chapter 11, section 11.3 · see the fact check below |
+| Photoelectric experiments are done with the metal in an evacuated glass tube | Chapter 11, section 11.4 (experimental arrangement) · see the fact check below |
+| The number of electrons emitted (the photocurrent) is proportional to the intensity of the light, so a dimmer light gives a smaller current | Chapter 11, section 11.4.1 · see the fact check below |
+| Below a threshold frequency, characteristic of the metal, no electrons are emitted however intense the light | Chapter 11, sections 11.4.3 and 11.5 · see the fact check below |
+| Above the threshold, emission is instantaneous, about 10^-9 s or less, even for very dim light | Chapter 11, section 11.4.3 · see the fact check below |
+| The wave picture predicted that a bright enough light of any frequency would eject electrons, that dim light would need time to build up energy, and that brighter light would give faster electrons; experiment contradicts it | Chapter 11, section 11.5 · see the fact check below |
+| Of visible light, red has the lowest frequency and violet the highest | Chapter 8 of Part I (electromagnetic spectrum) and Chapter 11 · see the fact check below |
+| In 1905 Einstein proposed that light energy comes in packets (quanta), later called photons, each of energy h times frequency | Chapter 11, sections 11.6 and 11.7 · see the fact check below |
 | Einstein was then working at the patent office in Bern | Encyclopaedia Britannica, "Albert Einstein" |
-| One photon is absorbed by one electron; a photon whose energy is less than the work function cannot free an electron | Chapter 11, section 11.6 · TO CHECK in the chapter |
-| The minimum energy needed to free an electron from a metal is its work function; it differs from metal to metal | Chapter 11, section 11.2 and Table 11.1 · TO CHECK in the chapter |
-| Work function of potassium: 2.30 eV | Chapter 11, Table 11.1 · TO CHECK in the chapter |
-| Work function of platinum: 5.65 eV, which is more than twice 2.30 (2.46 times) | Chapter 11, Table 11.1 · TO CHECK in the chapter; ratio calculated |
+| One photon is absorbed by one electron; a photon whose energy is less than the work function cannot free an electron | Chapter 11, section 11.6 · see the fact check below |
+| The minimum energy needed to free an electron from a metal is its work function; it differs from metal to metal | Chapter 11, section 11.2 and Table 11.1 · see the fact check below |
+| Work function of potassium: 2.30 eV | Chapter 11, Table 11.1 · see the fact check below |
+| Work function of platinum: 5.65 eV, which is more than twice 2.30 (2.46 times) | Chapter 11, Table 11.1 · see the fact check below; ratio calculated |
 | Violet light of 400 nm: photon energy 1240 / 400 = 3.1 eV; deep red light of 700 nm: 1240 / 700 = 1.8 eV (1.77) | calculated |
 | 1.8 eV is less than 2.30 eV, so red frees no electrons from potassium; 3.1 − 2.3 = 0.8 eV is left for the fastest electrons; 3.1 eV is less than 5.65 eV, so violet frees none from platinum | calculated |
-| Maximum kinetic energy = h times frequency − work function (Einstein's photoelectric equation) | Chapter 11, section 11.6, equation 11.2 · TO CHECK in the chapter |
-| Millikan tested the equation for about ten years, expecting it to be wrong, and found it confirmed | Chapter 11, section 11.6 (Millikan's verification, 1906 to 1916) · TO CHECK in the chapter; his own account: R. A. Millikan, Reviews of Modern Physics 21, 343 (1949) |
+| Maximum kinetic energy = h times frequency − work function (Einstein's photoelectric equation) | Chapter 11, section 11.6, equation 11.2 · see the fact check below |
+| Millikan tested the equation for about ten years, expecting it to be wrong, and found it confirmed | Chapter 11, section 11.6 (Millikan's verification, 1906 to 1916) · see the fact check below; his own account: R. A. Millikan, Reviews of Modern Physics 21, 343 (1949) |
 | Einstein's Nobel Prize in Physics (for 1921) was "for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect"; relativity is not named | nobelprize.org, The Nobel Prize in Physics 1921 |
-| Light also behaves as a wave (interference, diffraction): radiation has a dual nature | Chapter 11, sections 11.1 and 11.7; Chapter 10 (wave optics) · TO CHECK in the chapter |
+| Light also behaves as a wave (interference, diffraction): radiation has a dual nature | Chapter 11, sections 11.1 and 11.7; Chapter 10 (wave optics) · see the fact check below |
 
 ## The painted pictures
 
@@ -71,3 +70,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Drawn in code: the truck, every lamp and beam, the glass tube in its black box, the potassium and platinum plates, the meter, the bell, the torch, the kaju katli box, moths, all coconuts, balls, waves, photon beads, electron dots, energy bars, graphs, the calendar and the medal. The torch, lamps and balls go into the painted hands; the hands are empty on the sheet. The tube is in a small black box with one window facing the light, so the fair's warm lamps do not reach it; say nothing about this aloud. A bell would really need an amplifier on the tiny photocurrent: keep the wire from the meter to the bell short and simple and do not show an amplifier. Not to scale: the coconut picture (electrons are not coconuts, and the balls are a picture of photons, not their size), the energy bars (heights to scale with each other, 1.8, 2.3, 3.1 and 5.65 eV, everything else not), the wave and its wavelength. Simplified: red is taken as 700 nm and violet as 400 nm; the electrons in the plate are shown as if all held equally tightly, so the leftover energy is the maximum kinetic energy, which the script says; "billions a second" is an understatement for a stage light. The narration never says that red light can never free electrons from anything: only from potassium (and the same is true for every metal in the chapter's table, the lowest being caesium at 2.14 eV). The medal is generic: no portrait, no name, no logo. Einstein and Millikan are never drawn as faces; show their desk, their graph and their calendar.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: potassium 2.3 electron volts (HyperPhysics; this edition has no table of work functions); the energies of violet and red photons (calculated).

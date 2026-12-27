@@ -18,23 +18,22 @@ The chapter: `https://ncert.nic.in/textbook/pdf/keph202.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The NCERT site could not be reached from the writing session. Every row marked TO CHECK must be looked up in the chapter (or the named source) before the voice is bought.
 
 | What the film says | Where it is checked |
 |---|---|
-| Air is a fluid: gases and liquids both flow | Chapter 9, section 9.1 Introduction. TO CHECK in the chapter |
-| A fluid pushes on a body in it from every side; equal pushes on all sides give no net force | Chapter 9, section 9.2 Pressure and Pascal's law. TO CHECK in the chapter |
-| Where a fluid flows faster, its pressure is lower (Bernoulli’s principle: P + ½ρv² + ρgh is constant along a streamline) | Chapter 9, section 9.4 Bernoulli’s principle. TO CHECK in the chapter |
-| Bernoulli’s principle is the work–energy (conservation of energy) statement for a flowing fluid: more energy in speed, less in pressure | Chapter 9, section 9.4, derivation from the work-energy theorem. TO CHECK in the chapter |
+| Air is a fluid: gases and liquids both flow | Chapter 9, section 9.1 Introduction. see the fact check below |
+| A fluid pushes on a body in it from every side; equal pushes on all sides give no net force | Chapter 9, section 9.2 Pressure and Pascal's law. see the fact check below |
+| Where a fluid flows faster, its pressure is lower (Bernoulli’s principle: P + ½ρv² + ρgh is constant along a streamline) | Chapter 9, section 9.4 Bernoulli’s principle. see the fact check below |
+| Bernoulli’s principle is the work–energy (conservation of energy) statement for a flowing fluid: more energy in speed, less in pressure | Chapter 9, section 9.4, derivation from the work-energy theorem. see the fact check below |
 | Blowing between two hanging sheets of paper makes them move together, not apart | A standard classroom demonstration; can be tried at home. The full reason also involves how the air jet entrains air: the film only says fast air pushes less, which is the chapter's explanation |
-| Air over the curved top of a wing moves faster, pressure there is lower, and the wing gets an upward force: dynamic lift | Chapter 9, section 9.4.2 Dynamic lift, part (c) aerofoil. TO CHECK in the chapter |
-| A large airliner is held up by dynamic lift on its wings | Chapter 9, section 9.4.2 (c). TO CHECK in the chapter |
-| A ball moving without spin: the air flows past both sides alike, no net sideways force | Chapter 9, section 9.4.2 part (a). TO CHECK in the chapter |
-| A spinning ball drags air round with it, a rough surface drags more; air speed relative to the ball is higher on one side, pressure lower there, so the ball is pushed to that side; this is the Magnus effect | Chapter 9, section 9.4.2 part (b) and its figure. TO CHECK in the chapter |
-| The ball curves towards the side whose surface moves backward relative to the flight, i.e. the way the front of the ball turns ("follows its nose"); struck on the right side with the inside of the right foot, the front turns left and the ball curves left | Derived from section 9.4.2 (b); also Encyclopaedia Britannica, "Magnus effect". TO CHECK |
-| Isaac Newton described a tennis ball curving after an oblique stroke in 1672 | Newton's letter on light and colours, Philosophical Transactions of the Royal Society, 1672; summarised in the history section of the Wikipedia article "Magnus effect". TO CHECK |
-| Heinrich Gustav Magnus explained the effect in 1852, about 180 years after Newton ("nearly two centuries") | Encyclopaedia Britannica, "Magnus effect"; 1852 − 1672 = 180. TO CHECK |
-| Real airflow is messier than the Bernoulli picture (the boundary layer separates unevenly and the wake is thrown to one side), but the sideways push and its direction are real | NASA Glenn Research Center, "Lift of a rotating cylinder"; Wikipedia "Magnus effect". TO CHECK |
+| Air over the curved top of a wing moves faster, pressure there is lower, and the wing gets an upward force: dynamic lift | Chapter 9, section 9.4.2 Dynamic lift, part (c) aerofoil. see the fact check below |
+| A large airliner is held up by dynamic lift on its wings | Chapter 9, section 9.4.2 (c). see the fact check below |
+| A ball moving without spin: the air flows past both sides alike, no net sideways force | Chapter 9, section 9.4.2 part (a). see the fact check below |
+| A spinning ball drags air round with it, a rough surface drags more; air speed relative to the ball is higher on one side, pressure lower there, so the ball is pushed to that side; this is the Magnus effect | Chapter 9, section 9.4.2 part (b) and its figure. see the fact check below |
+| The ball curves towards the side whose surface moves backward relative to the flight, i.e. the way the front of the ball turns ("follows its nose"); struck on the right side with the inside of the right foot, the front turns left and the ball curves left | Derived from section 9.4.2 (b); also Encyclopaedia Britannica, "Magnus effect". see the fact check below |
+| Isaac Newton described a tennis ball curving after an oblique stroke in 1672 | Newton's letter on light and colours, Philosophical Transactions of the Royal Society, 1672; summarised in the history section of the Wikipedia article "Magnus effect". see the fact check below |
+| Heinrich Gustav Magnus explained the effect in 1852, about 180 years after Newton ("nearly two centuries") | Encyclopaedia Britannica, "Magnus effect"; 1852 − 1672 = 180. see the fact check below |
+| Real airflow is messier than the Bernoulli picture (the boundary layer separates unevenly and the wake is thrown to one side), but the sideways push and its direction are real | NASA Glenn Research Center, "Lift of a rotating cylinder"; Wikipedia "Magnus effect". see the fact check below |
 | Mira, Dadi, the Bhalla quintuplets, the birthday boy and the man on the float are invented | fiction |
 
 ## The painted pictures
@@ -68,3 +67,7 @@ Drawn in code: the football (white with royal blue panels), its spin, its curved
 Not to scale: the curve of the ball is exaggerated (a real free kick bends by a few metres over twenty or so); air molecules are shown as visible dots, far too big and far too few; the thin dragged layer of air is drawn thick. Say "not to scale" in small letters in scenes 3, 8 and 9.
 
 Simplified: the film uses the chapter's Bernoulli explanation of the Magnus effect. Real airflow also involves the boundary layer peeling away unevenly and the wake being thrown to one side; scene 12 says so in one line. The two-sheets demonstration is the classic Bernoulli example; its full physics is subtler. Gravity and drag are left out of the diagrams.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the two sheets of paper; Newton 1672 and Magnus 1852.

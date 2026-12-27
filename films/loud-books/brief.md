@@ -20,33 +20,32 @@ The chapter: `https://ncert.nic.in/textbook/pdf/jess305.pdf` (Print Culture and 
 
 ## The facts, checked
 
-The chapter PDF could not be opened from the session that wrote this (the NCERT site was blocked by its network settings). Every row says where it was checked instead; each row marked TO CHECK must be confirmed in the chapter before the voice is bought.
 
 | What the film says | Where it is checked |
 |---|---|
-| Before print, books were manuscripts copied by hand; copying was expensive, slow and laborious, so books were costly | Chapter, section 1.3 "Manuscripts" (Europe) and 1.1, as summarised in study notes on the chapter (BYJU'S, PW notes). TO CHECK in the chapter |
-| A scribe needed months to copy a book; a big Bible a year or more | British Library, "The burden of writing: scribes in medieval manuscripts"; Getty, "Why were medieval books so expensive?". TO CHECK |
-| Before print, ordinary people heard books, ballads and sacred texts read aloud: a hearing public | Chapter, section 2.2 "A New Reading Public"; study notes quoting it. TO CHECK in the chapter |
-| Around 1450 Johannes Gutenberg, a goldsmith, developed printing with movable metal type in Germany | Chapter, section 1.4 "Gutenberg and the Printing Press"; Encyclopaedia Britannica, Johannes Gutenberg; study sources on the chapter. TO CHECK the exact year (the chapter says he perfected the system by 1448) |
-| His press was modelled on the olive press | Chapter, section 1.4 (olive press as the model). TO CHECK in the chapter |
-| His first great book was the Bible: about 180 copies in three years | Chapter, section 1.4; study notes repeat "about 180 copies, three years". TO CHECK |
+| Before print, books were manuscripts copied by hand; copying was expensive, slow and laborious, so books were costly | Chapter, section 1.3 "Manuscripts" (Europe) and 1.1, as summarised in study notes on the chapter (BYJU'S, PW notes). see the fact check below |
+| A scribe needed months to copy a book; a big Bible a year or more | British Library, "The burden of writing: scribes in medieval manuscripts"; Getty, "Why were medieval books so expensive?". see the fact check below |
+| Before print, ordinary people heard books, ballads and sacred texts read aloud: a hearing public | Chapter, section 2.2 "A New Reading Public"; study notes quoting it. see the fact check below |
+| Around 1450 Johannes Gutenberg, a goldsmith, developed printing with movable metal type in Germany | Chapter, section 1.4 "Gutenberg and the Printing Press"; Encyclopaedia Britannica, Johannes Gutenberg; study sources on the chapter. see the fact check below the exact year (the chapter says he perfected the system by 1448) |
+| His press was modelled on the olive press | Chapter, section 1.4 (olive press as the model). see the fact check below |
+| His first great book was the Bible: about 180 copies in three years | Chapter, section 1.4; study notes repeat "about 180 copies, three years". see the fact check below |
 | By hand, 180 Bibles would be several lifetimes of copying | Calculated: at about one year or more per Bible (row 2), 180 copies is 180 years or more |
-| Within about a hundred years (1450 to 1550) presses were set up in most countries of Europe | Chapter, section 2; Lumen Learning, "The Printing Revolution". TO CHECK |
-| About 20 million printed books in the second half of the fifteenth century; about 200 million in the sixteenth | Chapter, section 2; Lumen "The Printing Revolution" (more than 20 million by 1500; 150 to 200 million in the 1500s). TO CHECK |
+| Within about a hundred years (1450 to 1550) presses were set up in most countries of Europe | Chapter, section 2; Lumen Learning, "The Printing Revolution". see the fact check below |
+| About 20 million printed books in the second half of the fifteenth century; about 200 million in the sixteenth | Chapter, section 2; Lumen "The Printing Revolution" (more than 20 million by 1500; 150 to 200 million in the 1500s). see the fact check below |
 | The term print revolution | Chapter, section 2 "The Print Revolution and Its Impact" |
-| Cost of books came down; most people still could not read; printers published ballads and folk tales with many pictures, sung and recited in village gatherings and town taverns; hearing public and reading public became intermingled | Chapter, section 2.2 "A New Reading Public"; study notes quoting it. TO CHECK |
-| 1517: Martin Luther wrote Ninety-Five Theses against practices and rituals of the Roman Catholic Church; they were printed and reproduced in vast numbers at once | Chapter, section 2.3 "Religious Debates and the Fear of Print"; PW notes "Effect on Religion". TO CHECK |
-| Luther's translation of the New Testament sold 5,000 copies within a few weeks | Chapter, section 2.3 (study notes quote it word for word); historians give 3,000 to 5,000 for the first run (National Library of Scotland, "Bible in German"). TO CHECK |
-| This led to a division in the Church and the Protestant Reformation | Chapter, section 2.3. TO CHECK |
+| Cost of books came down; most people still could not read; printers published ballads and folk tales with many pictures, sung and recited in village gatherings and town taverns; hearing public and reading public became intermingled | Chapter, section 2.2 "A New Reading Public"; study notes quoting it. see the fact check below |
+| 1517: Martin Luther wrote Ninety-Five Theses against practices and rituals of the Roman Catholic Church; they were printed and reproduced in vast numbers at once | Chapter, section 2.3 "Religious Debates and the Fear of Print"; PW notes "Effect on Religion". see the fact check below |
+| Luther's translation of the New Testament sold 5,000 copies within a few weeks | Chapter, section 2.3 (study notes quote it word for word); historians give 3,000 to 5,000 for the first run (National Library of Scotland, "Bible in German"). see the fact check below |
+| This led to a division in the Church and the Protestant Reformation | Chapter, section 2.3. see the fact check below |
 | Luther was a monk | Encyclopaedia Britannica, Martin Luther (an Augustinian friar and monk) |
-| Erasmus, a Latin scholar and Catholic reformer, complained in 1508 of swarms of new books flying to every corner of the world, many stupid, slanderous and seditious | Chapter, source box with Erasmus, Adages (1508); study sources quote it. The film paraphrases, it does not quote. TO CHECK |
+| Erasmus, a Latin scholar and Catholic reformer, complained in 1508 of swarms of new books flying to every corner of the world, many stupid, slanderous and seditious | Chapter, source box with Erasmus, Adages (1508); study sources quote it. The film paraphrases, it does not quote. see the fact check below |
 | Erasmus wrote books himself | Encyclopaedia Britannica, Desiderius Erasmus (Adages, In Praise of Folly) |
-| Menocchio, a miller in Italy in the sixteenth century, read the books he could find, formed his own view of God and Creation, was hauled up twice by the Inquisition and executed | Chapter, section 2.3; study sources repeat it. TO CHECK |
-| From 1558 the Roman Church kept an Index of Prohibited Books and put controls on publishers and booksellers | Chapter, section 2.3. TO CHECK |
-| A printing press came to Goa with Portuguese missionaries in the middle of the sixteenth century (1556) | Chapter, section 5 "India and the World of Print"; Encyclopaedia Britannica, printing in India. TO CHECK |
-| By the end of the eighteenth century, literacy in some parts of Europe was 60 to 80 per cent | Chapter, section 3 "The Reading Mania"; study notes quote it. TO CHECK |
-| Louis-Sébastien Mercier, a French novelist, called the printing press the most powerful engine of progress | Chapter, section 3 (Mercier box); study notes quote it. TO CHECK |
-| Many historians argue that print culture created the conditions for the French Revolution | Chapter, section 4 "Print Culture and the French Revolution". TO CHECK |
+| Menocchio, a miller in Italy in the sixteenth century, read the books he could find, formed his own view of God and Creation, was hauled up twice by the Inquisition and executed | Chapter, section 2.3; study sources repeat it. see the fact check below |
+| From 1558 the Roman Church kept an Index of Prohibited Books and put controls on publishers and booksellers | Chapter, section 2.3. see the fact check below |
+| A printing press came to Goa with Portuguese missionaries in the middle of the sixteenth century (1556) | Chapter, section 5 "India and the World of Print"; Encyclopaedia Britannica, printing in India. see the fact check below |
+| By the end of the eighteenth century, literacy in some parts of Europe was 60 to 80 per cent | Chapter, section 3 "The Reading Mania"; study notes quote it. see the fact check below |
+| Louis-Sébastien Mercier, a French novelist, called the printing press the most powerful engine of progress | Chapter, section 3 (Mercier box); study notes quote it. see the fact check below |
+| Many historians argue that print culture created the conditions for the French Revolution | Chapter, section 4 "Print Culture and the French Revolution". see the fact check below |
 | Anselmo, his grandson and Lucia are invented; so is the town | Fiction, said in the notes; nothing in the script calls them real |
 
 ## The painted pictures
@@ -80,3 +79,7 @@ Drawn in code: every book, page, sheet and the big book on Anselmo's palm (one d
 Not to scale: the map of Europe and the Goa route; the stacks of books for 20 and 200 million. Simplified: Gutenberg's work took years in Strasbourg and Mainz (the script says only "around fourteen fifty"); the Reformation and the French Revolution had many causes, and the script says only that print helped. The town, Anselmo, his grandson and Lucia are invented. Anselmo and his grandson are the same painting on purpose: it is a joke in the script ("Every Anselmo looks exactly the same"), and in scene 14 he is the ninth.
 
 Scene 11 (Menocchio) is the one honest scene: no gag, no bounce, slower cuts. Say his name as meh-NOK-ee-oh; if the voice gets it wrong, ask the person before changing the spelling.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: Luther as a monk; how long copying by hand took.

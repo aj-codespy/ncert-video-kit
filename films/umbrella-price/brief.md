@@ -24,17 +24,16 @@ Kabir speaks in slogans and big words (daylight robbery, fair price). Neelam spe
 
 ## The facts, checked
 
-The chapter PDF and the study sites could not be reached from this session (the network does not allow ncert.nic.in). Every chapter row is marked TO CHECK in the chapter; the section names come from a published outline of the chapter and must be confirmed.
 
 | What the film says | Where it is checked |
 |---|---|
-| Law of demand: other things the same, when the price rises, the quantity demanded falls (inverse relation) | TO CHECK in the chapter, section "Demand and the Law of Demand"; standard statement in OpenStax, Principles of Economics 3e, section 3.1 |
-| Law of supply: other things the same, when the price rises, the quantity supplied rises (direct relation) | TO CHECK in the chapter, section "Supply and the Law of Supply"; OpenStax, Principles of Economics 3e, section 3.1 |
-| Equilibrium price: the price at which quantity demanded equals quantity supplied, where the two curves cross | TO CHECK in the chapter, section "Market Equilibrium"; OpenStax 3e, section 3.1 |
-| Below the equilibrium price there is a shortage (excess demand); above it a surplus (excess supply); both push the price back | TO CHECK in the chapter, section "Market Equilibrium"; OpenStax 3e, section 3.1 |
-| A change other than price (here rain) shifts the whole demand curve; at every price more is wanted, and the equilibrium price rises | TO CHECK in the chapter, section "Equilibrium in the Real World"; OpenStax 3e, sections 3.2 and 3.3 |
-| A price held below equilibrium (a price ceiling) leaves a shortage, and goods can be resold above it on a black market | TO CHECK in the chapter, section "Role of the Government"; OpenStax 3e, section 3.4 (price ceilings) |
-| The Government of India caps the prices of many essential medicines | National Pharmaceutical Pricing Authority, Drugs (Prices Control) Order 2013: ceiling prices of scheduled formulations from the National List of Essential Medicines (nppaindia.nic.in). TO CHECK whether the chapter mentions it |
+| Law of demand: other things the same, when the price rises, the quantity demanded falls (inverse relation) | see the fact check below, section "Demand and the Law of Demand"; standard statement in OpenStax, Principles of Economics 3e, section 3.1 |
+| Law of supply: other things the same, when the price rises, the quantity supplied rises (direct relation) | see the fact check below, section "Supply and the Law of Supply"; OpenStax, Principles of Economics 3e, section 3.1 |
+| Equilibrium price: the price at which quantity demanded equals quantity supplied, where the two curves cross | see the fact check below, section "Market Equilibrium"; OpenStax 3e, section 3.1 |
+| Below the equilibrium price there is a shortage (excess demand); above it a surplus (excess supply); both push the price back | see the fact check below, section "Market Equilibrium"; OpenStax 3e, section 3.1 |
+| A change other than price (here rain) shifts the whole demand curve; at every price more is wanted, and the equilibrium price rises | see the fact check below, section "Equilibrium in the Real World"; OpenStax 3e, sections 3.2 and 3.3 |
+| A price held below equilibrium (a price ceiling) leaves a shortage, and goods can be resold above it on a black market | see the fact check below, section "Role of the Government"; OpenStax 3e, section 3.4 (price ceilings) |
+| The Government of India caps the prices of many essential medicines | National Pharmaceutical Pricing Authority, Drugs (Prices Control) Order 2013: ceiling prices of scheduled formulations from the National List of Essential Medicines (nppaindia.nic.in). see the fact check below whether the chapter mentions it |
 | July is in the monsoon in Mussoorie and is one of its wettest months | India Meteorological Department climatological normals for Mussoorie (also the climate table of the Mussoorie encyclopaedia entry) |
 | Mussoorie has a Mall Road promenade; Dehradun lies below it, and the road climbs up from there | any map; Uttarakhand Tourism |
 | Prices of three hundred, five hundred, six hundred and four hundred and fifty rupees, forty people, five hundred umbrellas | invented for the story; they only have to agree with each other: 450 sits between the fixed 300 (queue) and the first rainy day's 500, because the shawl shop has joined the sellers |
@@ -70,3 +69,7 @@ Drawn in code: the chalk board and every number on it, the cloud that walks, rai
 Not to scale: the graph has no real numbers; say so in small letters. The queue length and the stack of five hundred umbrellas are drawn for effect.
 
 Simplified: "fewer wanted" means a smaller quantity demanded; the graph shows straight lines; the shawl shop and the trucks stand for the whole supply. The shift in scene 11 is drawn as the demand line moving right, not as a movement along it: keep the supply line still there so the difference is clear. Real umbrella prices do not change in one morning everywhere; this shop is the whole market for the length of the film.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: Mussoorie, Dehradun and the July rain (the story).

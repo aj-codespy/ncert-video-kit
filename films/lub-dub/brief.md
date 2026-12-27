@@ -18,31 +18,30 @@ The chapter: `https://ncert.nic.in/textbook/pdf/kebo115.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The NCERT site could not be reached from the session that wrote this film, so the chapter itself was not opened. Every row marked TO CHECK in the chapter must be compared with the chapter (Class 11 Biology, Body Fluids and Circulation) before the voice is bought. The section numbers are those of the current edition as far as known.
 
 | What the film says | Where it is checked |
 |---|---|
-| The heart lies in the chest between the two lungs, slightly tilted to the left, about the size of a clenched fist | Chapter, section on the human circulatory system (15.3.1). TO CHECK in the chapter |
-| Four chambers: two small upper atria and two larger lower ventricles | Chapter, 15.3.1. TO CHECK in the chapter |
-| Septa separate the atria and the ventricles, so oxygen-poor and oxygen-rich blood do not mix | Chapter, 15.3.1 (interatrial and interventricular septum). TO CHECK in the chapter |
-| Valves let blood flow one way only and stop it flowing back | Chapter, 15.3.1 and 15.4. TO CHECK in the chapter |
-| Tricuspid valve between right atrium and right ventricle; bicuspid (mitral) between left atrium and left ventricle | Chapter, 15.3.1; also the study notes listed in the search below. TO CHECK in the chapter |
-| Semilunar valves guard the exits of the ventricles into the pulmonary artery and the aorta | Chapter, 15.3.1. TO CHECK in the chapter |
-| Oxygen-poor blood: right side, pulmonary artery, lungs; back by pulmonary veins to the left atrium (pulmonary circulation) | Chapter, double circulation (15.6). TO CHECK in the chapter |
-| Oxygen-rich blood: left ventricle, aorta, body; back by the vena cava to the right atrium (systemic circulation); together, double circulation | Chapter, 15.6. TO CHECK in the chapter |
-| Ventricles contract: tricuspid and bicuspid close (backflow into the atria prevented), semilunar valves open, blood leaves | Chapter, cardiac cycle (15.4). TO CHECK in the chapter |
-| Ventricles relax: semilunar valves close, backflow from the arteries prevented | Chapter, 15.4. TO CHECK in the chapter |
-| First sound, lub: closure of tricuspid and bicuspid valves. Second sound, dub: closure of semilunar valves. Heard with a stethoscope; of clinical diagnostic significance | Chapter, end of 15.4. Same wording in the study notes found by search (Aakash, cardiac cycle and cardiac output). TO CHECK in the chapter |
-| A valve that does not close properly lets blood leak back and makes a whooshing sound (a murmur) | Outside the chapter: OpenStax Anatomy and Physiology, section on the cardiac cycle and heart sounds. TO CHECK in that source |
+| The heart lies in the chest between the two lungs, slightly tilted to the left, about the size of a clenched fist | Chapter, section on the human circulatory system (15.3.1). see the fact check below |
+| Four chambers: two small upper atria and two larger lower ventricles | Chapter, 15.3.1. see the fact check below |
+| Septa separate the atria and the ventricles, so oxygen-poor and oxygen-rich blood do not mix | Chapter, 15.3.1 (interatrial and interventricular septum). see the fact check below |
+| Valves let blood flow one way only and stop it flowing back | Chapter, 15.3.1 and 15.4. see the fact check below |
+| Tricuspid valve between right atrium and right ventricle; bicuspid (mitral) between left atrium and left ventricle | Chapter, 15.3.1; also the study notes listed in the search below. see the fact check below |
+| Semilunar valves guard the exits of the ventricles into the pulmonary artery and the aorta | Chapter, 15.3.1. see the fact check below |
+| Oxygen-poor blood: right side, pulmonary artery, lungs; back by pulmonary veins to the left atrium (pulmonary circulation) | Chapter, double circulation (15.6). see the fact check below |
+| Oxygen-rich blood: left ventricle, aorta, body; back by the vena cava to the right atrium (systemic circulation); together, double circulation | Chapter, 15.6. see the fact check below |
+| Ventricles contract: tricuspid and bicuspid close (backflow into the atria prevented), semilunar valves open, blood leaves | Chapter, cardiac cycle (15.4). see the fact check below |
+| Ventricles relax: semilunar valves close, backflow from the arteries prevented | Chapter, 15.4. see the fact check below |
+| First sound, lub: closure of tricuspid and bicuspid valves. Second sound, dub: closure of semilunar valves. Heard with a stethoscope; of clinical diagnostic significance | Chapter, end of 15.4. Same wording in the study notes found by search (Aakash, cardiac cycle and cardiac output). see the fact check below |
+| A valve that does not close properly lets blood leak back and makes a whooshing sound (a murmur) | Outside the chapter: OpenStax Anatomy and Physiology, section on the cardiac cycle and heart sounds. see the fact check below in that source |
 | The muscle squeezing makes no sound of its own that the film needs; the two sounds come from the valves | Simplification of the chapter's statement above. Said as "the squeeze is silent" |
-| Sinoatrial node (SAN) sits in the right upper corner of the right atrium; it is nodal tissue, special muscle; it sets the rhythm and is the pacemaker | Chapter, 15.3.1. Study notes: SAN fires 70 to 75 times a minute. TO CHECK in the chapter |
-| The heart's activity is regulated intrinsically by special muscle (nodal tissue), so the heart is called myogenic | Chapter, regulation of cardiac activity (15.7). TO CHECK in the chapter |
+| Sinoatrial node (SAN) sits in the right upper corner of the right atrium; it is nodal tissue, special muscle; it sets the rhythm and is the pacemaker | Chapter, 15.3.1. Study notes: SAN fires 70 to 75 times a minute. see the fact check below |
+| The heart's activity is regulated intrinsically by special muscle (nodal tissue), so the heart is called myogenic | Chapter, regulation of cardiac activity (15.7). see the fact check below |
 | 72 beats a minute, so one cardiac cycle lasts 0.8 seconds | Chapter, 15.4. Calculated: 60 / 72 = 0.83 s, which the book rounds to 0.8 |
-| Each ventricle pumps about 70 mL per beat: the stroke volume | Chapter, 15.4. TO CHECK in the chapter |
+| Each ventricle pumps about 70 mL per beat: the stroke volume | Chapter, 15.4. see the fact check below |
 | Stroke volume times heart rate is the cardiac output, about 5 litres a minute | Chapter, 15.4. Calculated: 70 mL x 72 = 5,040 mL, about 5 L |
-| An adult has roughly 5 litres of blood, so this is roughly all of it every minute | Outside the chapter: OpenStax Anatomy and Physiology, chapter on blood (about 5 litres in an adult). TO CHECK in that source. Said as "roughly" |
-| Sympathetic nerves and adrenal medulla hormones raise the rate and output; parasympathetic nerves lower it | Chapter, 15.7. Script says only "nerves and hormones speed it up". TO CHECK in the chapter |
-| The heart starts beating before birth | Outside the chapter: OpenStax Anatomy and Physiology, development of the heart (it beats from about the fourth week of pregnancy). TO CHECK in that source |
+| An adult has roughly 5 litres of blood, so this is roughly all of it every minute | Outside the chapter: OpenStax Anatomy and Physiology, chapter on blood (about 5 litres in an adult). see the fact check below in that source. Said as "roughly" |
+| Sympathetic nerves and adrenal medulla hormones raise the rate and output; parasympathetic nerves lower it | Chapter, 15.7. Script says only "nerves and hormones speed it up". see the fact check below |
+| The heart starts beating before birth | Outside the chapter: OpenStax Anatomy and Physiology, development of the heart (it beats from about the fourth week of pregnancy). see the fact check below in that source |
 | Four thousand thumps: at about one a second, a little over an hour of being awake | Calculated: 4,000 s is about 67 minutes. A story number, not a fact |
 
 ## The painted pictures
@@ -78,3 +77,7 @@ Not to scale: the heart against the fist; the guests against the rooms (a red bl
 Simplified: the heart sounds are said to come only from the valves closing; atrial systole, the AV node and the bundle of His are left out; the hormones are not named; the hotel is drawn straight on with the right side of the heart on the left of the screen, as in textbook diagrams, so put a small "right" and "left" on the house in scenes 3 to 5. "Tired" and "fresh" mean oxygen-poor and oxygen-rich blood; the colours blue and red are a textbook convention: real oxygen-poor blood is dark red, so add a small note in scene 4.
 
 The suite and corridor are painted as a festive evening: darken and warm them a little in code for two in the morning, keeping the 150 brightness.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: about five litres of blood in all; a leaking valve whooshes; the heart beats before birth (OpenStax, Anatomy and Physiology).

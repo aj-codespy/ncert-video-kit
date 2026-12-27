@@ -20,29 +20,28 @@ Five ideas considered: (1) the seed, a weather man laughed at by professors; (2)
 
 ## The facts, checked
 
-The chapter site could not be reached from the writing session. Facts marked TO CHECK were taken from other sources and from the standard content of this chapter; open the chapter and confirm the wording and numbers.
 
 | What the film says | Where it is checked |
 |---|---|
-| The idea was put forward by Alfred Wegener, a German meteorologist, in 1912, and he called it continental drift | Chapter 4, Continental Drift (TO CHECK in the chapter); USGS This Dynamic Earth, Alfred Lothar Wegener; Wegener presented it in Frankfurt on 6 January 1912 (APS News, January 2019) |
-| All continents formed one landmass, Pangaea (all earth), surrounded by one ocean, Panthalassa (all water) | Chapter 4, Continental Drift (TO CHECK in the chapter) |
-| Pangaea began to break up about 200 million years ago; the southern part is Gondwanaland | Chapter 4, Continental Drift (TO CHECK in the chapter) |
-| The shorelines of South America and Africa fit; in 1964 Bullard fitted them by computer at the 1,000 fathom line, which fits better than the coastline | Chapter 4, Evidence: matching of continents (TO CHECK in the chapter); 1,000 fathoms = 1,829 m, so "nearly two kilometres down" (calculated) |
-| A belt of ancient rocks of 2,000 million years on the coast of Brazil matches rocks of western Africa | Chapter 4, Evidence: rocks of same age across the oceans (TO CHECK in the chapter) |
-| Rich placer deposits of gold on the Ghana coast; no source rock in the region; the gold-bearing veins are in Brazil | Chapter 4, Evidence: placer deposits (TO CHECK in the chapter); University of Hawaii, Exploring Our Fluid Earth, table 7.5 |
-| Mesosaurus was a small reptile of shallow (brackish) water; its skeletons are found only in southern Africa (Cape province) and Brazil (Iraver formation), 4,800 km apart with an ocean between | Chapter 4, Evidence: distribution of fossils (TO CHECK in the chapter, the 4,800 km figure especially) |
-| Tillite is sedimentary rock formed from glacier deposits; the Gondwana sediments of India have counterparts in six landmasses of the southern hemisphere | Chapter 4, Evidence: tillite (TO CHECK in the chapter, "six") |
+| The idea was put forward by Alfred Wegener, a German meteorologist, in 1912, and he called it continental drift | Chapter 4, Continental Drift (see the fact check below); USGS This Dynamic Earth, Alfred Lothar Wegener; Wegener presented it in Frankfurt on 6 January 1912 (APS News, January 2019) |
+| All continents formed one landmass, Pangaea (all earth), surrounded by one ocean, Panthalassa (all water) | Chapter 4, Continental Drift (see the fact check below) |
+| Pangaea began to break up about 200 million years ago; the southern part is Gondwanaland | Chapter 4, Continental Drift (see the fact check below) |
+| The shorelines of South America and Africa fit; in 1964 Bullard fitted them by computer at the 1,000 fathom line, which fits better than the coastline | Chapter 4, Evidence: matching of continents (see the fact check below); 1,000 fathoms = 1,829 m, so "nearly two kilometres down" (calculated) |
+| A belt of ancient rocks of 2,000 million years on the coast of Brazil matches rocks of western Africa | Chapter 4, Evidence: rocks of same age across the oceans (see the fact check below) |
+| Rich placer deposits of gold on the Ghana coast; no source rock in the region; the gold-bearing veins are in Brazil | Chapter 4, Evidence: placer deposits (see the fact check below); University of Hawaii, Exploring Our Fluid Earth, table 7.5 |
+| Mesosaurus was a small reptile of shallow (brackish) water; its skeletons are found only in southern Africa (Cape province) and Brazil (Iraver formation), 4,800 km apart with an ocean between | Chapter 4, Evidence: distribution of fossils (see the fact check below, the 4,800 km figure especially) |
+| Tillite is sedimentary rock formed from glacier deposits; the Gondwana sediments of India have counterparts in six landmasses of the southern hemisphere | Chapter 4, Evidence: tillite (see the fact check below, "six") |
 | Gondwana is named after the Gondwana region of central India, land of the Gonds | Eduard Suess, Das Antlitz der Erde (1885 to 1909); Freie Universitaet Berlin, Geolearning: Gondwana; the term had been used for the Indian rock sequence by H. B. Medlicott in 1872 |
-| Wegener blamed the pole-fleeing force (from the Earth's rotation) and the tidal force (pull of the Moon and Sun); these were judged far too weak | Chapter 4, Force for drifting (TO CHECK in the chapter) |
+| Wegener blamed the pole-fleeing force (from the Earth's rotation) and the tidal force (pull of the Moon and Sun); these were judged far too weak | Chapter 4, Force for drifting (see the fact check below) |
 | Wegener compared the evidence to fitting torn pieces of a newspaper and checking that the lines of print run across | Wegener, The Origin of Continents and Oceans (English translation); quoted by NASA Earth Observatory, Alfred Wegener page 4 |
 | Wegener died on the Greenland ice sheet in November 1930, aged 50, while his theory was still largely rejected | USGS This Dynamic Earth, Alfred Lothar Wegener; NASA Earth Observatory, Alfred Wegener |
-| Mapping of the ocean floor found a mid-oceanic ridge along the middle of the Atlantic | Chapter 4, Mapping of the ocean floor (TO CHECK in the chapter); USGS This Dynamic Earth, Mid-Atlantic Ridge |
-| Convection currents in the mantle: hot material rises, spreads, cools and sinks (Arthur Holmes, 1930s) | Chapter 4, Convectional current theory (TO CHECK in the chapter) |
-| New crust forms at the ridge and pushes the older floor away on both sides: sea floor spreading | Chapter 4, Concept of sea floor spreading (TO CHECK in the chapter) |
+| Mapping of the ocean floor found a mid-oceanic ridge along the middle of the Atlantic | Chapter 4, Mapping of the ocean floor (see the fact check below); USGS This Dynamic Earth, Mid-Atlantic Ridge |
+| Convection currents in the mantle: hot material rises, spreads, cools and sinks (Arthur Holmes, 1930s) | Chapter 4, Convectional current theory (see the fact check below) |
+| New crust forms at the ridge and pushes the older floor away on both sides: sea floor spreading | Chapter 4, Concept of sea floor spreading (see the fact check below) |
 | The Atlantic widens a few centimetres a year | USGS figure of about 2.5 cm a year (cited by the Wikipedia article Mid-Atlantic Ridge); NOAA Ocean Explorer gives 2 to 5 cm a year |
-| "For over a hundred million years": the South Atlantic opened from about 130 million years ago; 130 million years x 3.5 cm = about 4,500 km, the right size for the South Atlantic | calculated; date of opening from USGS This Dynamic Earth, Historical perspective (TO CHECK) |
+| "For over a hundred million years": the South Atlantic opened from about 130 million years ago; 130 million years x 3.5 cm = about 4,500 km, the right size for the South Atlantic | calculated; date of opening from USGS This Dynamic Earth, Historical perspective (see the fact check below) |
 | Two fingers, about three centimetres, is roughly one year of widening | calculated from 2.5 to 4 cm a year |
-| Continental drift later became part of plate tectonics | Chapter 4, Plate tectonics (TO CHECK in the chapter) |
+| Continental drift later became part of plate tectonics | Chapter 4, Plate tectonics (see the fact check below) |
 
 ## The painted pictures
 
@@ -75,3 +74,7 @@ Drawn in code: the world map and every continent piece, the newspaper (nonsense 
 Not to scale: the ocean in scene 2 (shelf depth is greatly exaggerated), the cutaways in scenes 11 and 13, and the map distances (say "not to scale" in small letters there). Mesosaurus is shown about one metre long, a reasonable size; do not give it a size in words.
 
 Simplified: Pangaea is shown as one map without its exact shape at each date; the Atlantic opened in stages (north and south at different times), here it is one tear. The tear of the map in scene 0 is along today's coasts, but the shelf edges in scene 2 are the real fit. Wegener's two forces are shown as cartoons. Convection is shown as tidy loops. Plate tectonics is only named, not explained. Scene 10 is a respectful pause: no person, no joke.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the depth of nearly two kilometres (1,000 fathoms); Gondwana named after the land of the Gonds; the torn newspaper, Greenland, age fifty (NASA Earth Observatory); a few centimetres a year for the Atlantic (USGS, NOAA).

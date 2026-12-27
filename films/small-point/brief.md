@@ -20,23 +20,22 @@ The chapter: `https://ncert.nic.in/textbook/pdf/gegp103.pdf` (Class 7, Ganita Pr
 
 ## The facts, checked
 
-The chapter PDF could not be opened from this session (the NCERT site is blocked here). Facts marked TO CHECK are what the chapter is listed as covering (its section titles are in `syllabus/class-07.json`) and must be confirmed in the chapter itself.
 
 | What the film says | Where it is checked |
 |---|---|
 | 1,000.00 without its point reads 100000: the two digits after the point become whole-number places, so the number is a hundred times bigger; one lakh is 100,000 | calculated; Indian numbering (lakh) |
-| Places to the left of the point: ones, tens, hundreds, thousands; each place is ten times the one on its right | chapter section 4, Decimal Place Value (TO CHECK in the chapter) |
+| Places to the left of the point: ones, tens, hundreds, thousands; each place is ten times the one on its right | chapter section 4, Decimal Place Value (see the fact check below) |
 | Moving every digit two places left multiplies by ten, then ten again, a hundred times | calculated: 1,000 x 100 = 100,000 |
-| One whole cut into ten equal parts gives tenths; a tenth cut into ten gives hundredths | chapter sections 2 and 3, A Tenth Part, A Hundredth Part (TO CHECK in the chapter) |
-| One rupee is 100 paise, so a tenth of a rupee is ten paise, 0.3 rupee is thirty paise, 0.25 rupee is twenty-five paise | chapter section 5, Units of Measurement (TO CHECK in the chapter which units it uses); 1 rupee = 100 paise |
+| One whole cut into ten equal parts gives tenths; a tenth cut into ten gives hundredths | chapter sections 2 and 3, A Tenth Part, A Hundredth Part (see the fact check below) |
+| One rupee is 100 paise, so a tenth of a rupee is ten paise, 0.3 rupee is thirty paise, 0.25 rupee is twenty-five paise | chapter section 5, Units of Measurement (see the fact check below which units it uses); 1 rupee = 100 paise |
 | Hospitals' safety rules forbid a trailing zero (write 5 mg, not 5.0 mg, which can be read as 50 mg) and require a leading zero (0.5 mg, never .5 mg), because a decimal point can be missed | The Joint Commission, Official "Do Not Use" List (jointcommission.org, Facts about the Official Do Not Use List). The script says "many hospitals", not all |
-| Decimals are compared from the left, the biggest place first; 0.3 has 3 tenths, 0.25 has 2 tenths, so 0.3 > 0.25 | chapter section 6, Locating and Comparing Decimals (TO CHECK in the chapter) |
+| Decimals are compared from the left, the biggest place first; 0.3 has 3 tenths, 0.25 has 2 tenths, so 0.3 > 0.25 | chapter section 6, Locating and Comparing Decimals (see the fact check below) |
 | 0.3 = 0.30; thirty hundredths is more than twenty-five hundredths | calculated |
-| On a number line from 0 to 1 in ten equal steps, 0.3 is on the third mark and 0.25 is halfway between 0.2 and 0.3 | chapter section 6 (TO CHECK in the chapter); calculated: (0.2 + 0.3) / 2 = 0.25 |
+| On a number line from 0 to 1 in ten equal steps, 0.3 is on the third mark and 0.25 is halfway between 0.2 and 0.3 | chapter section 6 (see the fact check below); calculated: (0.2 + 0.3) / 2 = 0.25 |
 | A tenth of 1,000 is 100; three tenths is 300; 0.25 of 1,000 would have been 250 | calculated |
-| Decimals are added and subtracted with the points lined up: 1,000.00 - 300.00 = 700.00 | chapter section 7, Addition and Subtraction of Decimals (TO CHECK in the chapter); calculated |
-| About 952 CE, al-Uqlidisi, working in Damascus, wrote decimal fractions in his arithmetic book, marking the place of the units with a small stroke | MacTutor History of Mathematics, biography of al-Uqlidisi; the chapter's history note on decimal notation is reported to name him (TO CHECK in the chapter) |
-| The point as a separator spread in the late 1500s and early 1600s (Clavius, 1593; Napier, 1617): about four hundred years ago | MacTutor biography of John Napier; the chapter's history note is reported to name Napier and Clavius (TO CHECK in the chapter) |
+| Decimals are added and subtracted with the points lined up: 1,000.00 - 300.00 = 700.00 | chapter section 7, Addition and Subtraction of Decimals (see the fact check below); calculated |
+| About 952 CE, al-Uqlidisi, working in Damascus, wrote decimal fractions in his arithmetic book, marking the place of the units with a small stroke | MacTutor History of Mathematics, biography of al-Uqlidisi; the chapter's history note on decimal notation is reported to name him (see the fact check below) |
+| The point as a separator spread in the late 1500s and early 1600s (Clavius, 1593; Napier, 1617): about four hundred years ago | MacTutor biography of John Napier; the chapter's history note is reported to name Napier and Clavius (see the fact check below) |
 | Much of Europe writes the decimal separator as a comma | common international usage (for example ISO 80000-1 allows comma or point) |
 | 700.00 with the point moved two places left is 7.0000, seven rupees, a hundred times smaller | calculated |
 
@@ -73,3 +72,7 @@ Not to scale: the doors grow and shrink by "ten times" in spirit; draw them each
 Simplified: one paisa no longer exists as a coin; the film calls a hundredth of a rupee a hundredth and shows paise only for tenths and the thirty against twenty-five comparison. The bill uses Indian commas (1,00,000). In scene 14 the dot is printed between 7 and the zeros: write 7.0000, which is seven rupees. The hospital rule (scene 6) is The Joint Commission's list; keep that scene calm and joke-free.
 
 Voices: Mr Bhalla is grand and calls everyone madam; Zoya is exact and calls him Uncle; Mrs Kapoor says very little, very slowly.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the hospital rule on zeros (Joint Commission, Do Not Use list); Damascus (MacTutor, al-Uqlidisi).

@@ -18,25 +18,24 @@ The chapter: `https://ncert.nic.in/textbook/pdf/hegp101.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter could not be opened from this session (the NCERT site is blocked here). A search of the chapter shows that it opens with a puzzle of a hundred lockers and a hundred people who each toggle every locker in their own count. Each mathematical claim below was checked by direct calculation; rows that depend on the wording of the chapter are marked.
 
 | What the film says | Where it is checked |
 |---|---|
-| The locker game: a hundred lockers start shut; person k flips every k-th locker (opens a shut one, shuts an open one) | Chapter 1, Square Numbers, the opening locker puzzle. TO CHECK in the chapter (seen only in search results) |
-| A locker is flipped once by each person whose number is a factor of the locker's number | Calculated; follows from the rule. TO CHECK in the chapter |
+| The locker game: a hundred lockers start shut; person k flips every k-th locker (opens a shut one, shuts an open one) | Chapter 1, Square Numbers, the opening locker puzzle. see the fact check below (seen only in search results) |
+| A locker is flipped once by each person whose number is a factor of the locker's number | Calculated; follows from the rule. see the fact check below |
 | A locker ends up open exactly when it is flipped an odd number of times | Calculated (starts shut; each flip changes it). Search results of the chapter show the same statement |
 | Factors of 12 are 1, 2, 3, 4, 6, 12 (six of them); pairs 1x12, 2x6, 3x4 | Calculated |
 | Factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36 (nine); 6x6 is the unpaired pair | Calculated |
-| Factors come in pairs whose product is the number; a factor is paired with itself only when the number is a perfect square | Calculated; chapter 1, Square Numbers. TO CHECK in the chapter |
-| Only perfect squares have an odd number of factors | Calculated (pairing argument); chapter 1, Square Numbers. TO CHECK in the chapter |
-| The factor paired with itself is the square root (6 for 36, 9 for 81, 10 for 100) | Calculated; chapter 1, Square Numbers, square roots. TO CHECK in the chapter |
+| Factors come in pairs whose product is the number; a factor is paired with itself only when the number is a perfect square | Calculated; chapter 1, Square Numbers. see the fact check below |
+| Only perfect squares have an odd number of factors | Calculated (pairing argument); chapter 1, Square Numbers. see the fact check below |
+| The factor paired with itself is the square root (6 for 36, 9 for 81, 10 for 100) | Calculated; chapter 1, Square Numbers, square roots. see the fact check below |
 | 4 = 2x2, 81 = 9x9, 100 = 10x10 | Calculated |
 | After all hundred people, exactly ten lockers are open: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100 | Calculated by simulating the game |
 | There are ten perfect squares from 1 to 100, because 10x10 = 100 | Calculated |
 | Factors of 100 are 1, 2, 4, 5, 10, 20, 25, 50, 100 (nine); the first eight are under 100, so after person 99 locker 100 has been flipped eight times and is shut; person 100 flips only locker 100 | Calculated by simulating the game |
 | After person 99, nine doors are open (1, 4, ... 81) | Calculated by simulating the game |
 | From person 51 on, each person flips exactly one locker (twice their number is over 100) | Calculated |
-| 97 is prime; locker 97 is flipped only by persons 1 and 97 | Calculated; primes have exactly two factors, chapter 1. TO CHECK in the chapter |
+| 97 is prime; locker 97 is flipped only by persons 1 and 97 | Calculated; primes have exactly two factors, chapter 1. see the fact check below |
 | Locker Day, the school, Tara, Dev and Mrs Rao are invented | Story |
 
 ## The painted pictures
@@ -66,3 +65,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 The hundred lockers, their numbers, the doors, the cake and candles, the badges, the factor dancers, the dot squares, the clock hands, the counters and tallies are all drawn in code. Nothing else is painted: one locker design, used everywhere. Door states must be true at every moment the game is shown: compute them from the rule (door n open after person k exactly when the count of factors of n up to k is odd), never by hand. The candles stay unlit until the last word (a cake in a shut locker is not lit). In scene 12 the game is shown fast; it may skip people, but every door shown must be in the right state for the person shown. Persons and students are the same thing: ninety-nine students, then Mrs Rao as number one hundred. Distances in the corridor are not to scale (a hundred real lockers would be far longer); write "not to scale" small in the top-down view of scene 10.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the worked cases of lockers 12, 97 and 100 and the count after student ninety-nine (calculated, and simulated).

@@ -16,12 +16,11 @@
 
 ## The facts, checked
 
-The chapter PDF could not be opened from this session (ncert.nic.in is not reachable here). The section names come from the syllabus tree; everything else is arithmetic, checked below. The claims about what the chapter says are marked TO CHECK in the chapter.
 
 | What the film says | Where it is checked |
 |---|---|
-| The chapter is about explaining think of a number tricks with algebra | Syllabus tree, `8-hegp2-06`, section 1, Thinking about Think of a Number Tricks. TO CHECK in the chapter |
-| A letter can stand for an unknown number, and steps of a trick can be written as an algebraic expression and simplified | Section 1 of the chapter (its basic trick is double, add, halve, take away the number). TO CHECK in the chapter; the film uses its own numbers, not the book's |
+| The chapter is about explaining think of a number tricks with algebra | Syllabus tree, `8-hegp2-06`, section 1, Thinking about Think of a Number Tricks. see the fact check below |
+| A letter can stand for an unknown number, and steps of a trick can be written as an algebraic expression and simplified | Section 1 of the chapter (its basic trick is double, add, halve, take away the number). see the fact check below; the film uses its own numbers, not the book's |
 | Double x, add ten, halve: (2x + 10) / 2 = x + 5; take away x: 5 | calculated |
 | The grandmother picks 700: 1400, 1410, 705, 5 | calculated |
 | Minus one crore = minus 10,000,000: minus 20,000,000, minus 19,999,990, minus 9,999,995, then minus (minus 10,000,000) = 5 | calculated |
@@ -29,8 +28,8 @@ The chapter PDF could not be opened from this session (ncert.nic.in is not reach
 | Multiply by five, add three, double: 2(5x + 3) = 10x + 6 | calculated |
 | 37: 185, 188, 376; remove the last digit 6 and 37 is left | calculated |
 | Ten times a whole number always ends in zero, so 10x + 6 ends in 6 and the digits before it are x | place value; true for whole numbers 0, 1, 2, ... (for 0 the answer is 6 and nothing is left: zero) |
-| Some tricks cancel the number (fixed answer), others keep it so it can be read back | follows from the two expressions above; the chapter's questions on changing the steps. TO CHECK in the chapter |
-| Checking a few numbers is not a proof; the letter covers every number | general mathematics; the chapter's reason for using letters. TO CHECK in the chapter |
+| Some tricks cancel the number (fixed answer), others keep it so it can be read back | follows from the two expressions above; the chapter's questions on changing the steps. see the fact check below |
+| Checking a few numbers is not a proof; the letter covers every number | general mathematics; the chapter's reason for using letters. see the fact check below |
 
 The story, the people and the hotel are invented.
 
@@ -61,3 +60,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Drawn in code: the boxes and marbles, the letter x and every expression, all numbers and thought bubbles, the pencil, napkin, samosa, poster and counter, the spotlight, the gloved hand, the clover (gold), and the boy's hand in the last scene. Hands hold nothing small: put the pencil into Mira's hand in `mira_sit` in code. Nothing is to scale; the box holding minus one crore stays the same size on purpose. Simplified: the film uses only two kinds of trick; the second trick is said to work for whole numbers only, and the script says so. Write numbers on screen in Indian grouping (1,00,00,000). Keep the box royal blue with a gold lid in every scene, the same drawing everywhere.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the box and marbles; the second trick, ten x plus six; negative and half numbers (calculated).

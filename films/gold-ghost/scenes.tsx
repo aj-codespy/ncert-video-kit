@@ -1375,7 +1375,7 @@ const S13: React.FC<T> = ({t}) => {
         <Man t={t} id="ruth_think" x={1330} y={1010} gh={780} flip mood={t > bohr ? 'happy' : 'calm'} lx={0.9} ly={-0.1} />
       </Set>
       <Motes t={t} n={24} c="#fff2c4" o={0.55} r={3.5} />
-      <Pop t={t} a={next} x={560} y={300} s={100} c={GOLD}>
+      <Pop t={t} a={next} x={400} y={280} s={78} c={GOLD}>
         the next chapter
       </Pop>
     </g>

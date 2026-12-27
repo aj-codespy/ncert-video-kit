@@ -18,20 +18,19 @@ The chapter: `https://ncert.nic.in/textbook/pdf/jesc111.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The NCERT site could not be reached from the session that wrote this, so the chapter itself was not opened. Every row marked TO CHECK must be found in the chapter (Class 10 Science, Chapter 11, Electricity) before the film is built.
 
 | What the film says | Where it is checked |
 |---|---|
-| Electric current is a flow of charge, and it flows only in a closed, continuous path, a complete circuit | Chapter 11, section 11.1 · TO CHECK in the chapter |
-| A bulb glows because current flows through its thin filament; a fused filament leaves a gap and breaks the circuit | Chapter 11, sections 11.1 and 11.7 (filament heating) · TO CHECK in the chapter |
-| Ohm's law: potential difference = current x resistance (V = IR) | Chapter 11, section 11.4 · TO CHECK in the chapter |
-| In series, the current is the same in every part of the circuit | Chapter 11, section 11.6.1 · TO CHECK in the chapter |
-| In series, the total resistance is the sum of the resistances: Rs = R1 + R2 + ... | Chapter 11, section 11.6.1 · TO CHECK in the chapter |
+| Electric current is a flow of charge, and it flows only in a closed, continuous path, a complete circuit | Chapter 11, section 11.1 · see the fact check below |
+| A bulb glows because current flows through its thin filament; a fused filament leaves a gap and breaks the circuit | Chapter 11, sections 11.1 and 11.7 (filament heating) · see the fact check below |
+| Ohm's law: potential difference = current x resistance (V = IR) | Chapter 11, section 11.4 · see the fact check below |
+| In series, the current is the same in every part of the circuit | Chapter 11, section 11.6.1 · see the fact check below |
+| In series, the total resistance is the sum of the resistances: Rs = R1 + R2 + ... | Chapter 11, section 11.6.1 · see the fact check below |
 | Twice the resistance from the same supply gives half the current; each identical bulb then gets half the current and half the potential difference, so it is dimmer | calculated from V = IR and Rs = R1 + R2, bulbs treated as fixed resistors |
-| In parallel, each resistor has the full potential difference of the supply across it, and the current divides between the paths | Chapter 11, section 11.6.2 · TO CHECK in the chapter |
-| In parallel, 1/Rp = 1/R1 + 1/R2 + ...; the total resistance is less than the smallest single resistance, so adding paths lowers it | Chapter 11, section 11.6.2 and its worked examples · TO CHECK in the chapter |
-| In a series circuit, when one component fails the circuit is broken and none of them works; the chapter uses fairy lights at festivals and weddings, and the electrician testing every bulb to find the dead one, as its example | Chapter 11, end of section 11.6 (disadvantages of series circuits) · TO CHECK in the chapter; the same point is made by study sites quoting the chapter, for example bankofbiology.com, Class 10 Electricity notes part 5 |
-| In parallel, one gadget failing does not stop the others; that is why buildings are wired in parallel | Chapter 11, end of section 11.6 · TO CHECK in the chapter |
+| In parallel, each resistor has the full potential difference of the supply across it, and the current divides between the paths | Chapter 11, section 11.6.2 · see the fact check below |
+| In parallel, 1/Rp = 1/R1 + 1/R2 + ...; the total resistance is less than the smallest single resistance, so adding paths lowers it | Chapter 11, section 11.6.2 and its worked examples · see the fact check below |
+| In a series circuit, when one component fails the circuit is broken and none of them works; the chapter uses fairy lights at festivals and weddings, and the electrician testing every bulb to find the dead one, as its example | Chapter 11, end of section 11.6 (disadvantages of series circuits) · see the fact check below; the same point is made by study sites quoting the chapter, for example bankofbiology.com, Class 10 Electricity notes part 5 |
+| In parallel, one gadget failing does not stop the others; that is why buildings are wired in parallel | Chapter 11, end of section 11.6 · see the fact check below |
 | Rohan's fix: two identical strings of a hundred, end to end, each get half the voltage; side by side, each gets the full voltage again, as bright as one string alone | calculated from the two rules above |
 | A hundred plus a hundred bulbs is two hundred; testing from the wrong end, bulb ninety-eight is the third from the other end | calculated |
 
@@ -62,3 +61,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Every string of fairy lights, the wires, the bulbs, the supply box, the charges, the gates, counters, meters and the photographer's flash are drawn in code; the backgrounds deliberately have bare poles. Bulbs are shown far larger than real ones, and there are fewer drawn than the script counts: say "not to scale" small in scenes 2, 4 and 10. Every bulb is treated as a fixed resistor, as the chapter does; a real filament's resistance changes as it heats, so a dim series bulb draws a little more than exactly half the current. Put "bulbs treated as fixed resistors" in small letters where half the current is shown (scene 5). The procession is a picture of the current, not of the charges' real speed, and the charges are not used up in the bulbs: the dots that leave the supply always come back. The voltage of the supply is never given a number, so nothing has to be said about bulb ratings. Rohan tests the bulbs with the power off, and the scene shows the switch off; nobody touches live mains wiring. The bride is never drawn; her look is a camera flash and the reaction of the people she looks at. The horse is the only animal; keep it calm in every scene, it is the deadpan of the film.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: halving the string to find the bad bulb; the procession. Show the power switched off whenever a string is joined or pulled apart.

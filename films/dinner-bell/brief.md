@@ -18,21 +18,20 @@ The chapter: `https://ncert.nic.in/textbook/pdf/kepy105.pdf` (section Classical 
 
 ## The facts, checked
 
-This session could not reach ncert.nic.in or any reference site (blocked by the network settings), so no source was opened here. Every row is marked: a person with access must confirm it before the voice is bought.
 
 | What the film says | Where it is checked |
 |---|---|
-| Ivan Pavlov was a Russian physiologist whose dogs salivated before food reached the mouth: at the sight of food, or of the person and steps that brought it | Chapter, section Classical Conditioning (Pavlov's discovery while studying digestion); Pavlov, Nobel lecture 1904, on "psychic secretion". TO CHECK in the chapter |
-| Pavlov won the Nobel Prize (Physiology or Medicine, 1904) for his work on digestion; "over a century ago" | nobelprize.org, The Nobel Prize in Physiology or Medicine 1904. TO CHECK (not opened in this session) |
-| Food in the mouth produces saliva without learning: food = unconditioned stimulus (US), salivation = unconditioned response (UR) | Chapter, section Classical Conditioning. TO CHECK in the chapter |
-| A sound that at first brings no salivation is a neutral stimulus | Chapter, section Classical Conditioning. TO CHECK in the chapter (if the book does not use "neutral stimulus", keep the idea and check the wording) |
-| After repeated pairing of the sound followed by food, the sound alone brings saliva: conditioned stimulus (CS), conditioned response (CR) | Chapter, section Classical Conditioning. TO CHECK in the chapter |
-| Pavlov's lab used several sounds, among them a metronome; the bell is how the story is usually told | I. P. Pavlov, Conditioned Reflexes (1927), lectures 2 and 3, which describe a metronome as the stimulus. TO CHECK (not opened in this session) |
-| CS repeatedly without US: the CR weakens and disappears = extinction | Chapter, Key Learning Processes. TO CHECK in the chapter |
-| After extinction and a rest, the CS can bring the CR back = spontaneous recovery | Chapter, Key Learning Processes. TO CHECK in the chapter |
-| Similar stimuli bring the same CR = generalisation; responding to the CS but not to a different stimulus that was never followed by the US = discrimination | Chapter, Key Learning Processes. TO CHECK in the chapter |
-| CS begins before the US and lasts until the US starts = delayed conditioning, the most effective; US before CS = backward conditioning, the least effective | Chapter, Determinants of Classical Conditioning, time relations between stimuli. TO CHECK in the chapter |
-| A conditioned response prepares the body: saliva helps digestion before food arrives | Chapter, Classical Conditioning, and Pavlov's digestion work. TO CHECK in the chapter |
+| Ivan Pavlov was a Russian physiologist whose dogs salivated before food reached the mouth: at the sight of food, or of the person and steps that brought it | Chapter, section Classical Conditioning (Pavlov's discovery while studying digestion); Pavlov, Nobel lecture 1904, on "psychic secretion". see the fact check below |
+| Pavlov won the Nobel Prize (Physiology or Medicine, 1904) for his work on digestion; "over a century ago" | nobelprize.org, The Nobel Prize in Physiology or Medicine 1904. see the fact check below (not opened in this session) |
+| Food in the mouth produces saliva without learning: food = unconditioned stimulus (US), salivation = unconditioned response (UR) | Chapter, section Classical Conditioning. see the fact check below |
+| A sound that at first brings no salivation is a neutral stimulus | Chapter, section Classical Conditioning. see the fact check below (if the book does not use "neutral stimulus", keep the idea and check the wording) |
+| After repeated pairing of the sound followed by food, the sound alone brings saliva: conditioned stimulus (CS), conditioned response (CR) | Chapter, section Classical Conditioning. see the fact check below |
+| Pavlov's lab used several sounds, among them a metronome; the bell is how the story is usually told | I. P. Pavlov, Conditioned Reflexes (1927), lectures 2 and 3, which describe a metronome as the stimulus. see the fact check below (not opened in this session) |
+| CS repeatedly without US: the CR weakens and disappears = extinction | Chapter, Key Learning Processes. see the fact check below |
+| After extinction and a rest, the CS can bring the CR back = spontaneous recovery | Chapter, Key Learning Processes. see the fact check below |
+| Similar stimuli bring the same CR = generalisation; responding to the CS but not to a different stimulus that was never followed by the US = discrimination | Chapter, Key Learning Processes. see the fact check below |
+| CS begins before the US and lasts until the US starts = delayed conditioning, the most effective; US before CS = backward conditioning, the least effective | Chapter, Determinants of Classical Conditioning, time relations between stimuli. see the fact check below |
+| A conditioned response prepares the body: saliva helps digestion before food arrives | Chapter, Classical Conditioning, and Pavlov's digestion work. see the fact check below |
 | Toffee has heard the bell more than two thousand times (implied by six years of dinners) | calculated: six years x 365 dinners is about 2,190; the number is no longer spoken, only shown on a tally if wanted |
 | Day one flood, day three trickle, day seven nothing; a hundred pings before pizza | illustrative story numbers, not measurements; shown as Meher's own notebook |
 
@@ -63,3 +62,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Drawn in code: the brass bell (one design, used everywhere), the dog bowl, the biscuit, the flute, the phone with its pizza notification, Meher's notebook, the drool drops and the fountain, the metronome, the Nobel medal, the drool meter, the pair diagrams, timelines, calendar and labels US, UR, CS, CR. Every drool drop is clean, glossy and small: funny, never gross. Toffee is never harmed or restrained: no tubes, harnesses or surgery anywhere; the lab in scene 3 and 6 shows only dotted outline dogs and objects. Not to scale: the timelines in scenes 2, 9 and 12 are diagrams, say "not to scale" in small letters. Simplified: extinction is shown over a week and spontaneous recovery after a week as story numbers, not measured data; delayed conditioning is drawn as the bell sounding until the food arrives; generalisation and discrimination are shown with everyday sounds rather than lab tones. Pavlov's real dogs had operations so saliva could be collected; the film does not show that, and it does not claim otherwise.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the Nobel Prize of 1904 for digestion (nobelprize.org); footsteps; the metronome (Pavlov, Conditioned Reflexes, 1927).

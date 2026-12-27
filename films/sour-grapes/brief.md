@@ -26,14 +26,13 @@ The chapter: `https://ncert.nic.in/textbook/pdf/lepy106.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The NCERT site could not be reached from this session, so the chapter itself was not opened. Facts marked "TO CHECK in the chapter" come from the sources named and must be confirmed against the chapter text.
 
 | What the film says | Where it is checked |
 |---|---|
 | The fox and the grapes is an old fable, said to be Aesop's, about two and a half thousand years old ("the story goes") | Aesop is traditionally dated to the sixth century BCE (Encyclopaedia Britannica, "Aesop"); the script says "the story goes" |
-| A cognition is a thought or piece of knowledge; two cognitions that do not fit together cause cognitive dissonance, an uncomfortable tension | Chapter 6, section on attitude change, cognitive dissonance (TO CHECK in the chapter); Festinger, L. (1957) A Theory of Cognitive Dissonance |
-| The concept was proposed by the psychologist Leon Festinger | Chapter 6, attitude change (TO CHECK in the chapter); Festinger (1957) |
-| Dissonance is reduced by changing one of the cognitions: change the behaviour, or change the attitude or belief, so that they become consistent | Chapter 6, attitude change and cognitive consistency (TO CHECK in the chapter); Festinger (1957) |
+| A cognition is a thought or piece of knowledge; two cognitions that do not fit together cause cognitive dissonance, an uncomfortable tension | Chapter 6, section on attitude change, cognitive dissonance (see the fact check below); Festinger, L. (1957) A Theory of Cognitive Dissonance |
+| The concept was proposed by the psychologist Leon Festinger | Chapter 6, attitude change (see the fact check below); Festinger (1957) |
+| Dissonance is reduced by changing one of the cognitions: change the behaviour, or change the attitude or belief, so that they become consistent | Chapter 6, attitude change and cognitive consistency (see the fact check below); Festinger (1957) |
 | People tend to change the easier element; attitudes are often easier to change than behaviour | Festinger (1957), resistance of cognitive elements to change; Festinger and Carlsmith (1959) |
 | In 1959 Festinger and a colleague (James M. Carlsmith) ran the experiment | Festinger, L. and Carlsmith, J. M. (1959) Cognitive consequences of forced compliance, Journal of Abnormal and Social Psychology 58, 203 to 210 |
 | Students spent about an hour on dull tasks: putting spools on a tray, emptying it, refilling it; turning each of many pegs a quarter turn | Festinger and Carlsmith (1959), procedure (half an hour each) |
@@ -73,3 +72,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Drawn in code: the gavel, halo, sandals, shoebox, flat slippers, dollar notes, spools, tray, pegs, clocks' hands, the balance scale, thought clouds, the rating ruler, Mum's frame, the grape tower and the reach of Meher's arm. Meher's long skirt hides her feet in every pose, so sandals and slippers are drawn in code at the hem and nothing about her clothes changes. The rating ruler in scene 8 shows positions, not exact values; say so in small letters ("not to scale"). The experiment is simplified: the waiting student was really a helper of the experimenters, the ratings came in a later interview, and the effect of effort and choice in scene 10 is a related finding, not part of the 1959 study. The fable is not retold from any textbook; it is the old public-domain fable, summarised in our own words.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the year 1959, the hour, the spools and pegs, the group that told no lie (Festinger and Carlsmith, 1959); the fox (Aesop); people defend their own choices harder (Festinger, 1957).

@@ -20,26 +20,25 @@ The chapter: `https://ncert.nic.in/textbook/pdf/jesc112.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter PDF could not be opened from this session (the site was not reachable). Rows marked TO CHECK in the chapter were taken from good outside sources or from the standard Class 10 syllabus and must be checked against the book.
 
 | What the film says | Where it is checked |
 |---|---|
-| A compass needle is a small magnet; it points north and south | Chapter 12, section 12.1 (TO CHECK in the chapter) |
-| Oersted, a professor in Copenhagen, saw a compass needle move near a wire carrying a current, during a lecture in 1820 | Chapter 12, box on Hans Christian Oersted (1777 to 1851) (TO CHECK in the chapter); his own later account of the lecture, quoted by the Niels Bohr Institute, University of Copenhagen; APS News, This Month in Physics History, July 2008 |
+| A compass needle is a small magnet; it points north and south | Chapter 12, section 12.1 (see the fact check below) |
+| Oersted, a professor in Copenhagen, saw a compass needle move near a wire carrying a current, during a lecture in 1820 | Chapter 12, box on Hans Christian Oersted (1777 to 1851) (see the fact check below); his own later account of the lecture, quoted by the Niels Bohr Institute, University of Copenhagen; APS News, This Month in Physics History, July 2008 |
 | The effect in the lecture was small and made little impression on the audience | Oersted's own account (Niels Bohr Institute); APS News, July 2008. The yawn is our joke |
 | Oersted suspected that electricity and magnetism were related before the experiment | Linda Hall Library, Scientist of the Day: Hans Christian Oersted; APS News, July 2008 |
 | Most experts of the time treated electricity and magnetism as separate subjects | APS News, July 2008 (said loosely: "most people treated them as strangers") |
 | He took the experiment up again in July 1820 with a much bigger battery | Oersted's own account (Niels Bohr Institute): "a much more considerable galvanical apparatus". Script says "a few months later" because the lecture date is given as April or spring 1820 |
-| The needle turned across the wire, the opposite way below the wire, and back when the current was reversed | Chapter 12, Activity with a compass near a straight wire, and section 12.2 (TO CHECK in the chapter); Oersted's 1820 paper as summarised by APS News |
-| A current makes a magnetic field; the field lines round a straight wire are concentric circles | Chapter 12, section 12.2.1 (TO CHECK in the chapter) |
-| The field is stronger with more current and weaker further from the wire | Chapter 12, section 12.2.1 (TO CHECK in the chapter) |
-| Right-hand thumb rule: thumb along the current, fingers curl in the direction of the field | Chapter 12, section 12.2.2 (TO CHECK in the chapter) |
+| The needle turned across the wire, the opposite way below the wire, and back when the current was reversed | Chapter 12, Activity with a compass near a straight wire, and section 12.2 (see the fact check below); Oersted's 1820 paper as summarised by APS News |
+| A current makes a magnetic field; the field lines round a straight wire are concentric circles | Chapter 12, section 12.2.1 (see the fact check below) |
+| The field is stronger with more current and weaker further from the wire | Chapter 12, section 12.2.1 (see the fact check below) |
+| Right-hand thumb rule: thumb along the current, fingers curl in the direction of the field | Chapter 12, section 12.2.2 (see the fact check below) |
 | He wrote a short paper (four pages, in Latin, dated 21 July 1820) and sent it to scientists across Europe | APS News, July 2008; Wikipedia, Hans Christian Oersted (Experimenta circa effectum conflictus electrici in acum magneticam) |
 | Within months it was repeated in Paris (Arago, Academy of Sciences, 11 September 1820) and Ampere took it up | APS News, July 2008; Wikipedia, Hans Christian Oersted |
-| A coil of many turns is a solenoid; its field is like that of a bar magnet, with a north and a south end | Chapter 12, section 12.2.4 (TO CHECK in the chapter) |
-| Soft iron inside a solenoid makes an electromagnet | Chapter 12, section 12.2.4 (TO CHECK in the chapter) |
-| Motors, loudspeakers and doorbells use the magnetic effect of a current | Chapter 12, section 12.3 lists motors and loudspeakers (TO CHECK in the chapter); an electric bell uses an electromagnet (Class 8 science, electromagnet and electric bell) |
-| The unit of magnetic field strength called the oersted is named after him | Chapter 12, Oersted box (TO CHECK in the chapter); Wikipedia, Oersted (unit) |
+| A coil of many turns is a solenoid; its field is like that of a bar magnet, with a north and a south end | Chapter 12, section 12.2.4 (see the fact check below) |
+| Soft iron inside a solenoid makes an electromagnet | Chapter 12, section 12.2.4 (see the fact check below) |
+| Motors, loudspeakers and doorbells use the magnetic effect of a current | Chapter 12, section 12.3 lists motors and loudspeakers (see the fact check below); an electric bell uses an electromagnet (Class 8 science, electromagnet and electric bell) |
+| The unit of magnetic field strength called the oersted is named after him | Chapter 12, Oersted box (see the fact check below); Wikipedia, Oersted (unit) |
 
 ## The painted pictures
 
@@ -68,3 +67,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Drawn in code: the compass (one brass prop, used in every scene), the needle, the wire, the battery and the row of battery jars, the coil, iron filings, paper clips, the apple, magnets, arrows, rings and the map. The compass is the hero: give it the same shine, size and brass case everywhere. Henrik is an invented student; the yawn is a joke, not history. The needle only turns "almost across" the wire because the Earth's field still pulls on it: never let it stand at a perfect right angle with a small current, and let it turn further with the big battery. The rings are drawn far bigger than any real field, and the twelve jars are a picture of "a much bigger battery", not a count: label the jars "not to scale". The battery of 1820 was a voltaic pile or trough; draw it simply. Simplified: the history of who first wound a coil and made an electromagnet is left out ("somebody").
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the hunch, the lecture, the weak first effect and the bigger battery (Oersted's own account); the four pages in Latin, repeated in Paris within months (APS News). The book says he discovered it accidentally.

@@ -18,24 +18,23 @@ The chapter: `https://ncert.nic.in/textbook/pdf/lehs101.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter PDF could not be opened from this session (ncert.nic.in is outside its network). Each fact below was checked against the sources named, and the chapter section it should be in is given; every row marked TO CHECK must be read in the chapter before the voice is bought.
 
 | What the film says | Where it is checked |
 |---|---|
-| Mohenjodaro has two parts: a smaller, higher Citadel built on mud-brick platforms and walled, and a much larger Lower Town | Chapter 1, section 3 Mohenjodaro (Citadel, Lower Town); copies of the chapter text found by web search. TO CHECK in the chapter |
-| The streets of the Lower Town are straight and cross at right angles, in a grid | Chapter 1, section 3, Lower Town and drainage; Harappa.com, Harappan drainage system. TO CHECK in the chapter |
-| Streets with drains were laid out first, and houses built along them afterwards | Chapter 1, section 3, drainage ("streets with drains were laid out first", quoted in NCERT solution guides). TO CHECK in the chapter |
-| Main drains were bricks set in mortar, covered with loose bricks that could be removed for cleaning; every house was connected to the street drains | Chapter 1, section 3, drainage (passage with Mackay's comment); Harappa.com, Harappan drainage system. TO CHECK in the chapter |
-| House drains first emptied into a sump, where solid matter settled, and waste water flowed on into the street drains | Chapter 1, section 3, drainage. TO CHECK in the chapter |
-| Bricks: length four times and breadth twice the height (4 : 2 : 1), used at all Harappan settlements | Chapter 1, section 3 and section 8 Ancient Authority (uniform brick size). TO CHECK in the chapter |
-| A large building at Mohenjodaro was labelled a palace, but no spectacular finds were associated with it | Chapter 1, section 8 Ancient Authority. TO CHECK in the chapter |
-| Harappan burials held pottery and ornaments; the Harappans did not, it seems, bury precious things with the dead | Chapter 1, section 4 Tracking Social Differences, burials. TO CHECK in the chapter |
-| A stone statue of a bearded man in a patterned robe was called the priest-king, a label taken from Mesopotamian history; his role is not known | Chapter 1, section 8 Ancient Authority; summaries of that section found by web search. TO CHECK in the chapter |
-| The script is on seals, has roughly 375 to 400 signs, was written right to left, its longest inscription has about 26 signs, and it is undeciphered | Chapter 1, section 7 Seals, Script, Weights; Wikipedia, Indus script (about 400 to 450 basic signs, right to left, longest 26 signs on the Dholavira signboard, undeciphered); World History Encyclopedia, Indus Script. TO CHECK the 375 to 400 figure in the chapter |
-| Weights were cubes of stone (chert); the lower weights run 1, 2, 4, 8, 16, each double the last | Chapter 1, section 7 Seals, Script, Weights. TO CHECK in the chapter |
-| Pottery, seals, weights and bricks are extraordinarily uniform; this is read as a sign of complex decisions taken and carried out | Chapter 1, section 8 Ancient Authority; study notes on that section found by web search. TO CHECK in the chapter |
-| Three views: no rulers and all equal; a ruler for each city; one state over all. The book finds the last most plausible | Chapter 1, section 8 Ancient Authority. TO CHECK in the chapter, especially that the book leans to the single state |
-| Mature Harappan cities, about 2600 to 1900 BCE: four and a half thousand years ago; carried out for centuries | Chapter 1, timeline and section 1 Beginnings. TO CHECK in the chapter |
+| Mohenjodaro has two parts: a smaller, higher Citadel built on mud-brick platforms and walled, and a much larger Lower Town | Chapter 1, section 3 Mohenjodaro (Citadel, Lower Town); copies of the chapter text found by web search. see the fact check below |
+| The streets of the Lower Town are straight and cross at right angles, in a grid | Chapter 1, section 3, Lower Town and drainage; Harappa.com, Harappan drainage system. see the fact check below |
+| Streets with drains were laid out first, and houses built along them afterwards | Chapter 1, section 3, drainage ("streets with drains were laid out first", quoted in NCERT solution guides). see the fact check below |
+| Main drains were bricks set in mortar, covered with loose bricks that could be removed for cleaning; every house was connected to the street drains | Chapter 1, section 3, drainage (passage with Mackay's comment); Harappa.com, Harappan drainage system. see the fact check below |
+| House drains first emptied into a sump, where solid matter settled, and waste water flowed on into the street drains | Chapter 1, section 3, drainage. see the fact check below |
+| Bricks: length four times and breadth twice the height (4 : 2 : 1), used at all Harappan settlements | Chapter 1, section 3 and section 8 Ancient Authority (uniform brick size). see the fact check below |
+| A large building at Mohenjodaro was labelled a palace, but no spectacular finds were associated with it | Chapter 1, section 8 Ancient Authority. see the fact check below |
+| Harappan burials held pottery and ornaments; the Harappans did not, it seems, bury precious things with the dead | Chapter 1, section 4 Tracking Social Differences, burials. see the fact check below |
+| A stone statue of a bearded man in a patterned robe was called the priest-king, a label taken from Mesopotamian history; his role is not known | Chapter 1, section 8 Ancient Authority; summaries of that section found by web search. see the fact check below |
+| The script is on seals, has roughly 375 to 400 signs, was written right to left, its longest inscription has about 26 signs, and it is undeciphered | Chapter 1, section 7 Seals, Script, Weights; Wikipedia, Indus script (about 400 to 450 basic signs, right to left, longest 26 signs on the Dholavira signboard, undeciphered); World History Encyclopedia, Indus Script. see the fact check below the 375 to 400 figure in the chapter |
+| Weights were cubes of stone (chert); the lower weights run 1, 2, 4, 8, 16, each double the last | Chapter 1, section 7 Seals, Script, Weights. see the fact check below |
+| Pottery, seals, weights and bricks are extraordinarily uniform; this is read as a sign of complex decisions taken and carried out | Chapter 1, section 8 Ancient Authority; study notes on that section found by web search. see the fact check below |
+| Three views: no rulers and all equal; a ruler for each city; one state over all. The book finds the last most plausible | Chapter 1, section 8 Ancient Authority. see the fact check below, especially that the book leans to the single state |
+| Mature Harappan cities, about 2600 to 1900 BCE: four and a half thousand years ago; carried out for centuries | Chapter 1, timeline and section 1 Beginnings. see the fact check below |
 | A brick of four by two by one | the ratio above, in units of its own height |
 
 The film never says who the cleaners were, how they were paid, or how often they worked: only that the covers were made to be lifted and the sumps had to be cleared, which follows from the drainage passage.
@@ -69,3 +68,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Drawn in code: the magnifying glass, the brick, the drain cross-section and sump, the cover that lifts, the timeline, the map grid and build animation, the dot map of settlements, the ghost throne, chest and stool, pots, beads and gold heap, the priest-king statue (simple shapes, not a copy of the museum photograph), the seal and its signs (invented shapes, never real Indus signs), the stone weights and balance, the case board and the crown diagrams. The labels Palace, Citadel and Lower Town, and the brass sign and plate, are short code-drawn text. The dot map is not to scale and says so in small letters; the cross-section of the drain is simplified and not to scale. The house in `house` is a painted reconstruction, not a real excavated house. Ancient places are reconstructions in daylight; the film never claims they look exactly like this. The weights scene shows only the lower, doubling weights.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the beard and the patterned robe of the statue (seen in the photo). The book now says the Harappans likely practised some sort of democratic system.

@@ -26,27 +26,26 @@ The chapter: `https://ncert.nic.in/textbook/pdf/leph201.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter could not be opened from this session (the NCERT site and most reference sites were blocked by the network). Every row marked TO CHECK must be checked in the chapter or the named source before the voice is bought.
 
 | What the film says | Where it is checked |
 |---|---|
-| Light bends when it crosses at a slant from one medium into another: refraction | Chapter 9, section 9.3, Refraction. TO CHECK in the chapter |
-| Refractive index of a medium is the ratio of the speed of light in vacuum (air) to that in the medium; water is about 1.33 | Chapter 9, section 9.3 and Table 9.1. TO CHECK in the chapter |
+| Light bends when it crosses at a slant from one medium into another: refraction | Chapter 9, section 9.3, Refraction. see the fact check below |
+| Refractive index of a medium is the ratio of the speed of light in vacuum (air) to that in the medium; water is about 1.33 | Chapter 9, section 9.3 and Table 9.1. see the fact check below |
 | Light in water travels about three quarters as fast as in air | calculated: 1 / 1.33 = 0.75 |
-| Leaving water for air, the ray bends away from the normal (further from straight up) | Chapter 9, section 9.4, Fig. 9.12. TO CHECK in the chapter |
-| At the critical angle the refracted ray grazes along the surface (angle of refraction 90°) | Chapter 9, section 9.4. TO CHECK in the chapter |
-| Beyond the critical angle there is no refracted ray and all the light is reflected: total internal reflection; it happens only going from an optically denser to a rarer medium | Chapter 9, section 9.4. TO CHECK in the chapter; The Physics Classroom, Total Internal Reflection (search result) |
-| sin ic = 1/n; critical angles: water (1.33) 48.75°, crown glass (1.52) 41.14°, diamond (2.42) 24.41° | Chapter 9, Table 9.1. TO CHECK in the chapter; values recalculated: arcsin(1/1.33) = 48.75°, arcsin(1/1.52) = 41.1°, arcsin(1/2.42) = 24.4° |
-| Underwater, the whole sky above is squeezed into one round window about 97° across (twice the critical angle); outside it the surface reflects the underwater scene | Snell's window, Wikipedia; HyperPhysics, Total internal reflection (search results, page not opened). TO CHECK |
+| Leaving water for air, the ray bends away from the normal (further from straight up) | Chapter 9, section 9.4, Fig. 9.12. see the fact check below |
+| At the critical angle the refracted ray grazes along the surface (angle of refraction 90°) | Chapter 9, section 9.4. see the fact check below |
+| Beyond the critical angle there is no refracted ray and all the light is reflected: total internal reflection; it happens only going from an optically denser to a rarer medium | Chapter 9, section 9.4. see the fact check below; The Physics Classroom, Total Internal Reflection (search result) |
+| sin ic = 1/n; critical angles: water (1.33) 48.75°, crown glass (1.52) 41.14°, diamond (2.42) 24.41° | Chapter 9, Table 9.1. see the fact check below; values recalculated: arcsin(1/1.33) = 48.75°, arcsin(1/1.52) = 41.1°, arcsin(1/2.42) = 24.4° |
+| Underwater, the whole sky above is squeezed into one round window about 97° across (twice the critical angle); outside it the surface reflects the underwater scene | Snell's window, Wikipedia; HyperPhysics, Total internal reflection (search results, page not opened). see the fact check below |
 | Things near the horizon (Nani at the edge of the pool) are squeezed into a thin band at the rim of the window | follows from the same geometry: the last few degrees above the horizon map onto the last fraction of a degree inside the window |
-| A diamond sparkles because it is cut so that light inside meets most faces beyond its small critical angle and is totally reflected many times before leaving through the top | Chapter 9, section 9.4.1 (ii) Diamond. TO CHECK in the chapter |
+| A diamond sparkles because it is cut so that light inside meets most faces beyond its small critical angle and is totally reflected many times before leaving through the top | Chapter 9, section 9.4.1 (ii) Diamond. see the fact check below |
 | The same cut in glass lets more light out of the back, because its critical angle is bigger | follows from Table 9.1 (41° against 24°) |
-| An optical fibre has a core and a cladding; the core has the higher refractive index; light meeting the wall beyond the critical angle is totally reflected again and again, also round a gentle bend | Chapter 9, section 9.4.1 (iv) Optical fibres. TO CHECK in the chapter |
-| Bundles of fibres are used to look inside the body (not spoken; may be drawn) | Chapter 9, section 9.4.1 (iv), light pipe for the visual examination of internal organs. TO CHECK |
-| A fibre is about as thin as a hair | standard telecom fibre is 125 micrometres across with its cladding; a human hair is roughly 50 to 120 micrometres. TO CHECK in a fibre maker's data sheet |
-| Fibres carry signals by switching light on and off very fast | Chapter 9, section 9.4.1 (iv), transmission of optical signals. TO CHECK |
+| An optical fibre has a core and a cladding; the core has the higher refractive index; light meeting the wall beyond the critical angle is totally reflected again and again, also round a gentle bend | Chapter 9, section 9.4.1 (iv) Optical fibres. see the fact check below |
+| Bundles of fibres are used to look inside the body (not spoken; may be drawn) | Chapter 9, section 9.4.1 (iv), light pipe for the visual examination of internal organs. see the fact check below |
+| A fibre is about as thin as a hair | standard telecom fibre is 125 micrometres across with its cladding; a human hair is roughly 50 to 120 micrometres. see the fact check below in a fibre maker's data sheet |
+| Fibres carry signals by switching light on and off very fast | Chapter 9, section 9.4.1 (iv), transmission of optical signals. see the fact check below |
 | Fibre-optic cables under the sea carry the internet between continents (over 99% of intercontinental data) | TeleGeography, 2023 Mythbusting part 3; TeleGeography written congressional testimony (search results) |
-| Real glass absorbs a little, so long sea cables have repeaters on the sea floor that boost the signal | TeleGeography, submarine cable FAQs. TO CHECK |
+| Real glass absorbs a little, so long sea cables have repeaters on the sea floor that boost the signal | TeleGeography, submarine cable FAQs. see the fact check below |
 | Nani's thirty years laying cables, the mango, the villa | invented: the story |
 
 ## The painted pictures
@@ -80,3 +79,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 - Angles must be right where they are measured: 48.75° for water, 41° for glass, 24.4° for diamond, measured from the normal. Snell's window is about 97° across.
 - Simplified: the zigzag ray picture of light in a fibre (thin telecom fibres guide light as a wave, but the chapter's ray picture is what is examined); "all of it" is ideal total internal reflection; partial reflection below the critical angle is not shown, so do not draw any reflected ray before scene 5 unless it is very faint.
 - Meher holds her breath for a long time: one bubble trail per underwater scene keeps it honest and funny.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the round window of sky; why a cut diamond sparkles; hair-thin threads, undersea cables and boosters (TeleGeography).

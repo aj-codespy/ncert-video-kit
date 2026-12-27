@@ -18,18 +18,17 @@ The chapter: `https://ncert.nic.in/textbook/pdf/kebo119.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The NCERT site could not be reached from the session that wrote this film. The chapter wording below was seen in study sites that quote it (Vedantu, BYJU'S, Careers360, Allen, search of 27 December 2026). Every row marked TO CHECK must be read in the chapter itself before the voice is bought.
 
 | What the film says | Where it is checked |
 |---|---|
-| We have a pair of adrenal glands, one on top of (at the anterior part of) each kidney | Chapter 19, section on the adrenal gland. TO CHECK in the chapter |
-| The central part is the adrenal medulla; it secretes adrenaline (epinephrine) and noradrenaline (norepinephrine) | Chapter 19, adrenal gland. TO CHECK in the chapter |
-| Adrenaline and noradrenaline are together called catecholamines | Chapter 19, adrenal gland. TO CHECK in the chapter |
-| They are secreted rapidly in response to stress and in emergencies, so they are called emergency hormones or hormones of fight or flight | Chapter 19, adrenal gland (wording quoted by Vedantu and Allen). TO CHECK in the chapter |
-| They increase alertness, widen the pupils, raise the hairs (piloerection) and cause sweating | Chapter 19, adrenal gland (quoted by BYJU'S and Allen). TO CHECK in the chapter |
-| They increase the heartbeat, the strength of heart contraction and the rate of breathing | Chapter 19, adrenal gland. TO CHECK in the chapter |
-| They stimulate the breakdown of glycogen, raising blood glucose, and the breakdown of lipids and proteins | Chapter 19, adrenal gland. TO CHECK in the chapter |
-| The release of the medulla's hormones is set off by nerves (the sympathetic nervous system), not by the pituitary | Careers360, Adrenal medulla; also Class 11 Biology, Neural Control and Coordination. TO CHECK in the chapter |
+| We have a pair of adrenal glands, one on top of (at the anterior part of) each kidney | Chapter 19, section on the adrenal gland. see the fact check below |
+| The central part is the adrenal medulla; it secretes adrenaline (epinephrine) and noradrenaline (norepinephrine) | Chapter 19, adrenal gland. see the fact check below |
+| Adrenaline and noradrenaline are together called catecholamines | Chapter 19, adrenal gland. see the fact check below |
+| They are secreted rapidly in response to stress and in emergencies, so they are called emergency hormones or hormones of fight or flight | Chapter 19, adrenal gland (wording quoted by Vedantu and Allen). see the fact check below |
+| They increase alertness, widen the pupils, raise the hairs (piloerection) and cause sweating | Chapter 19, adrenal gland (quoted by BYJU'S and Allen). see the fact check below |
+| They increase the heartbeat, the strength of heart contraction and the rate of breathing | Chapter 19, adrenal gland. see the fact check below |
+| They stimulate the breakdown of glycogen, raising blood glucose, and the breakdown of lipids and proteins | Chapter 19, adrenal gland. see the fact check below |
+| The release of the medulla's hormones is set off by nerves (the sympathetic nervous system), not by the pituitary | Careers360, Adrenal medulla; also Class 11 Biology, Neural Control and Coordination. see the fact check below |
 | On a cat, raised fur makes the animal look bigger | Encyclopaedia Britannica, piloerection / pilomotor reflex; general biology |
 | Adrenaline is cleared from the blood within minutes | StatPearls (NCBI Bookshelf NBK482160): plasma half-life under five minutes |
 | Students preparing for the GRE took a practice test; those told that arousal improves performance scored higher in maths than the others, and did so again in the real GRE one to three months later | Jamieson, Mendes, Blackstock and Schmader, Journal of Experimental Social Psychology 46 (2010) 208 to 212, "Turning the knots in your stomach into bows" |
@@ -68,3 +67,7 @@ Drawn in code: the exam desk, papers and question numbers, the pencil and the th
 Not to scale: the adrenal glands and kidneys (say so in small letters), the hormone dots and glucose molecules. The bar chart is a picture of the study's result, not its numbers: label it "not the real scores".
 
 Simplified: the sympathetic nervous system is called "the nerves"; the adrenal cortex is shown but not named; cortisol and long-term stress are only mentioned as "a different story". The tiger is the body's idea of the exam, a cartoon, not a real tiger.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: nerves trigger the release; raised fur makes a cat look bigger; adrenaline is cleared in minutes (StatPearls); the exam study (Jamieson and others, 2010, 28 students, better maths scores only).

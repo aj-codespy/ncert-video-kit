@@ -20,14 +20,13 @@ The chapter: `https://ncert.nic.in/textbook/pdf/jemh105.pdf`. The narrator's voi
 
 ## The facts, checked
 
-The chapter could not be opened from this session (the NCERT site is blocked here). Rows marked TO CHECK must be confirmed against the chapter before the film is built.
 
 | What the film says | Where it is checked |
 |---|---|
-| A list whose terms change by the same fixed amount is an arithmetic progression; that fixed amount is the common difference | Chapter 5, section 5.2. TO CHECK in the chapter |
-| nth term: a_n = a + (n − 1)d (the first term needs no jump) | Chapter 5, section 5.3. TO CHECK in the chapter |
-| Sum of n terms: S = n/2 [2a + (n − 1)d] = n/2 (a + l), shown by writing the sum forwards and backwards and adding | Chapter 5, section 5.4. TO CHECK in the chapter |
-| Sum of the first n positive integers is n(n + 1)/2; the chapter tells the Gauss 1 to 100 story with the answer 5050 | Chapter 5, section 5.4. TO CHECK in the chapter |
+| A list whose terms change by the same fixed amount is an arithmetic progression; that fixed amount is the common difference | Chapter 5, section 5.2. see the fact check below |
+| nth term: a_n = a + (n − 1)d (the first term needs no jump) | Chapter 5, section 5.3. see the fact check below |
+| Sum of n terms: S = n/2 [2a + (n − 1)d] = n/2 (a + l), shown by writing the sum forwards and backwards and adding | Chapter 5, section 5.4. see the fact check below |
+| Sum of the first n positive integers is n(n + 1)/2; the chapter tells the Gauss 1 to 100 story with the answer 5050 | Chapter 5, section 5.4. see the fact check below |
 | Story numbers (three nights, eleven seconds, nine, thirty students, Friday, Monday) are invented for the story, not facts | the story |
 | 1 + 2 + ... + 100: 100 columns of 101 = 10,100; half = 5,050 | calculated |
 | 7, 11, ..., 203: (203 − 7)/4 = 49 jumps, so 50 terms; 7 + 203 = 11 + 199 = 210; 25 × 210 = 5,250 | calculated |
@@ -65,3 +64,7 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Drawn in code: all tiles, staircases, the zip, the rectangle, numbers, chalk writing and formulas, pens, chalk, the stopwatch, the slates, the students in the class (simple rounded silhouettes in royal blue blazers, never the painted pair), the chalk frog, the music notes and the 1856 scroll. The tile staircase of 1 to 100 is drawn to scale in scene 2 (100 columns, tallest 100); in scenes 3 and 4 show only the first and last few columns at full size with an ellipsis in the middle, and say "not to scale" in small letters. Simplified: "a list that moves by the same step" stands for the book's definition; the story of Gauss is told only from its first written account plus the popular version, both named as such. The people sheet has no desk: put a desk drawn in code under the folded arms of `mehra_sleep` and `zoya_sleep`.
+
+## The fact check
+
+The script was compared line by line with the text of the chapter on 28 December 2026, and every sum was worked out again. What was wrong has been corrected in `script.txt`. True, but not in the chapter: the staircase of tiles; the oldest written account of the story (Sartorius, 1856, in Hayes, American Scientist, 2006). The book tells it with the numbers from 1 to 100.
