@@ -1,6 +1,6 @@
 // The cast, props and sets of "Who Kept a City Clean". People and places are painted (pictures.json); everything else is drawn here so it can act.
 import React from 'react';
-import {ASIA, Glow, RIVERS, Txt, back, blink, cl, eio, eo, fontFamily, makePeople, mapXY, mix, pr, rnd, sn, type Mood, type Person} from '@kit';
+import {ASIA, Glow, Pic, RIVERS, Txt, back, blink, cl, eio, eo, fontFamily, hOf, makePeople, mapXY, mix, pr, rnd, sc, sn, type Mood, type Person} from '@kit';
 
 export const INK = '#3b1d0e'; // the warm dark outline of the paintings
 export const NAVY = '#14213d';
@@ -20,10 +20,10 @@ export const live = (t: number, a: number, b = 1e9, d = 0.35) => (t < a || t > b
 const tara = {skin: '#c98a5e', brow: '#1d1820', lips: '#8e3b35'};
 const painted = {skin: '#d8a27c', brow: '#d8a27c', size: 0.0001, mouth: false}; // Mr Sethi's poses came with painted faces
 const PEOPLE = {
-  tara_stand: {face: [268, 166, 31], ...tara, size: 0.8},
-  tara_point: {face: [522, 150, 27], ...tara, size: 0.78},
-  tara_think: {face: [248, 147, 25], ...tara, size: 0.76},
-  tara_crouch: {face: [606, 180, 22], ...tara, size: 0.72, tilt: 16},
+  tara_stand: {face: [268, 166, 31], ...tara, size: 1.02},
+  tara_point: {face: [522, 150, 27], ...tara, size: 0.98},
+  tara_think: {face: [248, 147, 25], ...tara, size: 0.94},
+  tara_crouch: {face: [606, 180, 22], ...tara, size: 0.88, tilt: 16},
   sethi_proud: {face: [578, 200, 1], ...painted},
   sethi_worry: {face: [260, 200, 1], ...painted},
   sethi_faint: {face: [300, 200, 1], ...painted},
@@ -53,6 +53,20 @@ export const Actor: React.FC<{t: number; id: Who; x: number; y: number; gh: numb
 }) => {
   if (o <= 0) return null;
   const w = sw ?? (id.startsWith('sethi') ? gh * 0.3 : gh * 0.2);
+  if (id.startsWith('sethi')) {
+    // Mr Sethi's poses came with their faces painted on: draw the picture alone, never a second face over it
+    const W = 1 / sc(id, 1),
+      H = hOf(id, 1) * W,
+      k = gh / (hOf('tara_stand', 1) / sc('tara_stand', 1));
+    return (
+      <g opacity={cl(o)}>
+        <Shade x={x + gh * 0.04} y={y - 4} w={w} />
+        <g transform={`translate(${x} ${y}) rotate(${a + sn(t, 3.3, seed) * 0.6}) scale(${flip ? -k : k} ${k * (1 + sn(t, 2.8, seed) * 0.003)}) translate(${-W / 2} ${-H})`}>
+          <Pic id={id} x={0} y={0} w={W} />
+        </g>
+      </g>
+    );
+  }
   return (
     <g opacity={cl(o)}>
       <Shade x={x + gh * 0.04} y={y - 4} w={w} />
@@ -220,7 +234,7 @@ export const BrassSign: React.FC<{t: number; x: number; y: number; s?: number; u
             <rect x={-W / 2 + 18} y={-PH + 10} width={W - 36} height={PH - 20} rx={6} fill="none" stroke={BRASS} strokeWidth={3} />
             {lines.map((l, i) => (
               <g key={i} opacity={cl(shown - i)} transform={`translate(0 ${(1 - cl(shown - i)) * 10})`}>
-                <text x={0} y={-PH + 72 + i * 62} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={44} fill={PLUM} stroke="none">
+                <text x={0} y={-PH + 70 + i * 62} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={38} fill={PLUM} stroke="none">
                   {l}
                 </text>
               </g>
@@ -541,11 +555,16 @@ export const SiteMap: React.FC<{t: number; x: number; y: number; w: number; h: n
               <g transform={`translate(0 ${-30 + sn(t, 1.6, i * 0.13) * 3})`}>
                 <Brick x={0} y={0} u={13} />
               </g>
+              {i < 2 && (
+                <text x={30} y={i ? 10 : 44} textAnchor="start" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={NAVY} stroke="#fff" strokeWidth={8} paintOrder="stroke">
+                  {SITES[i][0]}
+                </text>
+              )}
             </g>
           );
         })}
       </g>
-      <text x={w / 2 - 24} y={h / 2 - 22} textAnchor="end" fontFamily={fontFamily} fontWeight={700} fontSize={26} fill="#24506a">
+      <text x={w / 2 - 24} y={h / 2 - 22} textAnchor="end" fontFamily={fontFamily} fontWeight={700} fontSize={32} fill="#24506a">
         simplified, not to scale
       </text>
     </g>
@@ -555,19 +574,17 @@ export const SiteMap: React.FC<{t: number; x: number; y: number; w: number; h: n
 /* ---------------- the palace that is not there ---------------- */
 export const Ghost: React.FC<{kind: 'throne' | 'chest' | 'chair'; x: number; y: number; s: number; o: number}> = ({kind, x, y, s, o}) => {
   if (o <= 0) return null;
-  const st = {stroke: '#fff2b0', strokeWidth: 12, fill: '#fff6d0', fillOpacity: 0.42, strokeLinejoin: 'round' as const, strokeDasharray: '30 12'};
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`} opacity={o}>
-      <Glow x={0} y={-200} r={340} c="#fff6c8" o={0.7} />
+  const shape = (st: any) => (
+    <g {...st} strokeLinejoin="round" strokeLinecap="round">
       {kind === 'throne' && (
-        <g {...st}>
+        <g>
           <path d="M-120 0V-150H120V0M-150 -150H150V-200H-150ZM-110 -200V-420Q0 -500 110 -420V-200" />
           <circle cy={-380} r={26} />
           <path d="M-60 -470l20-40 20 30 20-30 20 30 20-30 20 40" />
         </g>
       )}
       {kind === 'chest' && (
-        <g {...st}>
+        <g>
           <path d="M-150 0V-160H150V0ZM-150 -160Q0 -260 150 -160" />
           <path d="M-20 -120h40v40h-40z" />
           {[-90, 0, 90].map((dx) => (
@@ -575,11 +592,14 @@ export const Ghost: React.FC<{kind: 'throne' | 'chest' | 'chair'; x: number; y: 
           ))}
         </g>
       )}
-      {kind === 'chair' && (
-        <g {...st}>
-          <path d="M-70 0V-130H70V0M-70 -130V-300H70V-130M-90 -130H90" />
-        </g>
-      )}
+      {kind === 'chair' && <path d="M-70 0V-130H70V0M-70 -130V-300H70V-130M-90 -130H90" />}
+    </g>
+  );
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} opacity={o}>
+      <Glow x={0} y={-200} r={360} c="#fff1a8" o={0.85} />
+      {shape({stroke: '#8a5a12', strokeWidth: 20, fill: 'none', opacity: 0.45, strokeDasharray: '34 12'})}
+      {shape({stroke: '#ffc93a', strokeWidth: 12, fill: '#fff3b8', fillOpacity: 0.55, strokeDasharray: '34 12'})}
     </g>
   );
 };
@@ -599,13 +619,13 @@ export const Pot: React.FC<{x: number; y: number; s: number; a?: number; kind?: 
   </g>
 );
 /** a string of beads that sways: carnelian, lapis and gold */
-export const Beads: React.FC<{t: number; x: number; y: number; w: number; n?: number}> = ({t, x, y, w, n = 13}) => (
+export const Beads: React.FC<{t: number; x: number; y: number; w: number; n?: number; sag?: number}> = ({t, x, y, w, n = 13, sag = 0.45}) => (
   <g>
-    <path d={`M${x - w / 2} ${y}Q${x} ${y + w * 0.45 + sn(t, 2) * 6} ${x + w / 2} ${y}`} stroke="#6b4226" strokeWidth={3} fill="none" />
+    <path d={`M${x - w / 2} ${y}Q${x} ${y + w * sag + sn(t, 2) * 6 * sag} ${x + w / 2} ${y}`} stroke="#6b4226" strokeWidth={3} fill="none" />
     {[...Array(n)].map((_, i) => {
       const q = i / (n - 1),
         bx = x - w / 2 + q * w,
-        by = y + 4 * q * (1 - q) * (w * 0.45 + sn(t, 2) * 6) * 0.5;
+        by = y + 4 * q * (1 - q) * (w * sag + sn(t, 2) * 6 * sag) * 0.5;
       const c = ['url(#gCarn)', 'url(#gLapis)', 'url(#gCarn)', 'url(#gGold)'][i % 4];
       return <ellipse key={i} cx={bx} cy={by} rx={i % 4 === 3 ? 9 : 14} ry={i % 4 === 3 ? 9 : 11} fill={c} stroke={INK} strokeWidth={2.5} />;
     })}
@@ -660,38 +680,48 @@ export const Statue: React.FC<{t: number; x: number; y: number; s: number; up?: 
     <ellipse cy={6} rx={150} ry={22} fill="#5a2c58" opacity={0.3} stroke="none" />
     <g transform={`translate(0 ${(1 - up) * 40}) scale(1 ${0.6 + 0.4 * up})`}>
       {/* plinth */}
-      <path d="M-120 0V-40H120V0Z" fill="#6b3a22" />
-      <path d="M-120 -40H120" stroke="#a8643a" strokeWidth={6} />
-      {/* shoulders and robe, over the left shoulder */}
-      <path d="M-130 -40Q-140 -170 -60 -200L60 -200Q140 -170 130 -40Z" fill="url(#gStone)" />
-      <path d="M-130 -40Q-120 -150 -50 -195L130 -60V-40Z" fill="#efe2c6" />
-      {[...Array(9)].map((_, i) => {
-        const px = -80 + (i % 3) * 60 + Math.floor(i / 3) * 22,
-          py = -150 + Math.floor(i / 3) * 36;
-        return (
-          <g key={i} transform={`translate(${px} ${py})`} fill="#d4573a" stroke="#8e2a18" strokeWidth={2}>
-            {[0, 1, 2].map((k) => (
-              <circle key={k} cx={Math.cos((k * 2 * Math.PI) / 3 - Math.PI / 2) * 8} cy={Math.sin((k * 2 * Math.PI) / 3 - Math.PI / 2) * 8} r={8} />
-            ))}
-          </g>
-        );
-      })}
-      {/* head */}
-      <path d="M-34 -200V-226H34V-200Z" fill="#dccbaa" />
-      <ellipse cx={0} cy={-290} rx={62} ry={74} fill="url(#gStone)" />
-      <path d="M-62 -296H62" stroke="#b9a17c" strokeWidth={10} />
-      <ellipse cx={0} cy={-300} rx={12} ry={8} fill="#e2b048" />
-      {/* half-shut eyes, beard */}
-      <path d="M-40 -282q14 -8 26 0M14 -282q14 -8 26 0" stroke="#6e5a40" strokeWidth={4} fill="none" strokeLinecap="round" />
-      <path d="M-38 -276q12 7 24 0M14 -276q12 7 24 0" stroke="#4a3a28" strokeWidth={6} fill="none" strokeLinecap="round" />
-      <path d="M0 -276L-6 -256H6" stroke="#8e7656" strokeWidth={3} fill="none" />
-      <path d="M-50 -258Q-56 -190 0 -186Q56 -190 50 -258Q30 -236 0 -240Q-30 -236 -50 -258Z" fill="#b9a17c" />
-      {[...Array(6)].map((_, i) => (
-        <path key={i} d={`M${-36 + i * 14} -246v40`} stroke="#8e7656" strokeWidth={3} />
+      <path d="M-130 0V-40H130V0Z" fill="#7a4428" />
+      <path d="M-130 -40H130" stroke="#c07a48" strokeWidth={6} />
+      {/* shoulders: one bare, one under the robe */}
+      <path d="M-140 -40Q-150 -150 -80 -188Q-40 -204 0 -204Q40 -204 80 -188Q150 -150 140 -40Z" fill="url(#gStone)" />
+      <path d="M-140 -40Q-132 -100 -100 -125L-10 -160Q40 -196 80 -188Q150 -150 140 -40Z" fill="#f3e7cc" />
+      <path d="M-100 -125L-10 -160Q40 -196 80 -188" stroke="#a88a5c" strokeWidth={10} fill="none" />
+      {/* the robe's pattern of trefoils */}
+      {[[66, -150], [110, -150], [-11, -112], [33, -112], [77, -112], [121, -112], [-110, -74], [-66, -74], [-22, -74], [22, -74], [66, -74], [110, -74]].map(([px, py], i) => (
+        <g key={i} transform={`translate(${px} ${py})`} strokeWidth={2.5} stroke="#7e2414">
+          {[0, 1, 2].map((k) => (
+            <circle key={k} cx={Math.cos((k * 2 * Math.PI) / 3 - Math.PI / 2) * 9} cy={Math.sin((k * 2 * Math.PI) / 3 - Math.PI / 2) * 9} r={9} fill="#d4573a" />
+          ))}
+          <circle r={3.5} fill="#f3e7cc" />
+        </g>
       ))}
-      <path d="M-14 -250q14 -6 28 0" stroke="#6e5a40" strokeWidth={4} fill="none" />
-      <path d="M-40 -330Q-20 -350 10 -348" stroke="#fffaf0" strokeWidth={7} fill="none" strokeLinecap="round" opacity={0.8} />
-      <Glint t={t} x={36} y={-330} r={16} seed={4} per={2.8} />
+      <path d="M-120 -60Q-110 -110 -86 -130" stroke="#fffaf0" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.7} />
+      {/* neck and head */}
+      <path d="M-30 -196V-232H30V-196Z" fill="#e3d3b4" />
+      <ellipse cx={-58} cy={-282} rx={10} ry={17} fill="#e3d3b4" />
+      <ellipse cx={58} cy={-282} rx={10} ry={17} fill="#d2bd98" />
+      <ellipse cx={0} cy={-288} rx={57} ry={70} fill="url(#gStone)" />
+      {/* hair combed back, held by a band with a round ornament */}
+      <path d="M-57 -300Q-60 -364 0 -364Q60 -364 57 -300Q30 -318 0 -318Q-30 -318 -57 -300Z" fill="#cdb894" />
+      {[-36, -18, 0, 18, 36].map((hx) => (
+        <path key={hx} d={`M${hx} -322Q${hx * 1.15} -344 ${hx * 0.6} -360`} stroke="#a88a5c" strokeWidth={3} fill="none" />
+      ))}
+      <path d="M-58 -304Q0 -326 58 -304" stroke="#a88a5c" strokeWidth={9} fill="none" />
+      <circle cx={0} cy={-315} r={12} fill="#efe2c6" strokeWidth={3} />
+      <circle cx={0} cy={-315} r={4.5} fill="#a88a5c" stroke="none" />
+      {/* calm, half-shut eyes */}
+      <path d="M-38 -297Q-24 -303 -10 -297M10 -297Q24 -303 38 -297" stroke="#8e7656" strokeWidth={3.5} fill="none" strokeLinecap="round" />
+      <path d="M-37 -283Q-24 -292 -10 -283Q-24 -278 -37 -283ZM10 -283Q24 -292 37 -283Q24 -278 10 -283Z" fill="#fff6e0" stroke="#4a3a28" strokeWidth={3} />
+      <path d="M-37 -284Q-24 -293 -10 -284M10 -284Q24 -293 37 -284" stroke="#3a2a18" strokeWidth={5} fill="none" strokeLinecap="round" />
+      <path d="M0 -282L-7 -258Q0 -253 7 -258" stroke="#8e7656" strokeWidth={3.5} fill="none" strokeLinecap="round" />
+      {/* a short, combed beard; the upper lip shaved */}
+      <path d="M-55 -270Q-58 -206 0 -196Q58 -206 55 -270Q46 -246 26 -240Q0 -236 -26 -240Q-46 -246 -55 -270Z" fill="#bba57e" />
+      {[-40, -28, -16, -4, 8, 20, 32, 44].map((bx) => (
+        <path key={bx} d={`M${bx} ${-244 + Math.abs(bx) * 0.3}q-3 12 0 22t0 20`} stroke="#8e7656" strokeWidth={2.5} fill="none" />
+      ))}
+      <path d="M-15 -246Q0 -241 15 -246" stroke="#6e5a40" strokeWidth={4} fill="none" strokeLinecap="round" />
+      <path d="M-40 -336Q-22 -354 8 -352" stroke="#fffaf0" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.75} />
+      <Glint t={t} x={40} y={-334} r={16} seed={4} per={2.8} />
     </g>
   </g>
 );
@@ -729,13 +759,24 @@ export const Seal: React.FC<{t: number; x: number; y: number; S: number; a?: num
         )}
       </g>
     ))}
-    {/* a humped bull, carved */}
-    <g transform={`translate(0 ${S * 0.12}) scale(${S / 600})`} fill="#a88a62" stroke="#5a4630" strokeWidth={8} strokeLinejoin="round">
-      <path d="M-180 20Q-190 -50 -130 -60Q-110 -60 -96 -70Q-80 -150 -20 -120Q0 -90 20 -80Q90 -84 130 -64Q150 -100 196 -96Q226 -90 220 -50Q216 -20 196 -8Q186 30 170 54L160 130H136L130 64Q60 76 -50 66L-60 130H-84L-90 60Q-160 50 -180 20Z" />
-      <path d="M150 -96Q160 -170 210 -190M178 -98Q206 -160 250 -160" fill="none" strokeWidth={10} strokeLinecap="round" />
-      <circle cx={190} cy={-58} r={8} fill="#3a2a18" />
-      <path d="M-180 20Q-220 30 -230 80" fill="none" strokeWidth={8} strokeLinecap="round" />
-      <path d="M-60 -60Q10 -50 60 -60" fill="none" stroke="#c9b48e" strokeWidth={6} />
+    {/* a humped bull, carved: invented, simple shapes */}
+    <g transform={`translate(${-S * 0.03} ${S * 0.1}) scale(${S / 640})`} fill="#b99a6e" stroke="#4e3c28" strokeWidth={9} strokeLinejoin="round" strokeLinecap="round">
+      <path d="M-170 -50Q-205 -5 -192 90" fill="none" strokeWidth={8} />
+      <path d="M-204 80Q-192 104 -180 82" fill="#8e7656" strokeWidth={6} />
+      {/* far legs, a little darker */}
+      <path d="M-104 30L-96 150H-72L-70 30ZM96 30L104 150H128L122 30Z" fill="#9c8058" />
+      <path d="M-168 -40Q-176 -104 -110 -106L56 -106Q140 -106 160 -60L162 20Q150 56 106 58L-120 58Q-168 50 -168 -40Z" />
+      <path d="M30 -104Q66 -168 128 -112Z" />
+      <path d="M150 -88Q196 -104 220 -72L250 -22Q256 2 234 8L206 6Q182 -6 166 14Z" />
+      <path d="M154 10Q176 44 152 70Q138 50 142 18Z" fill="#a88a62" />
+      {/* near legs */}
+      <path d="M-140 30L-132 156H-106L-104 30ZM60 30L68 156H94L92 30Z" />
+      <path d="M-136 150H-102V164H-136ZM64 150H98V164H64Z" fill="#4e3c28" stroke="none" />
+      <path d="M206 -80Q214 -138 262 -150" fill="none" strokeWidth={14} />
+      <path d="M206 -80Q214 -138 262 -150" fill="none" stroke="#e8d8b4" strokeWidth={5} />
+      <path d="M184 -82Q170 -104 188 -100Z" />
+      <circle cx={222} cy={-50} r={7} fill="#2a1e12" stroke="none" />
+      <path d="M-110 -80Q-20 -94 40 -86" fill="none" stroke="#dcc9a2" strokeWidth={6} />
     </g>
     {light >= 0 && (
       <g style={{mixBlendMode: 'screen'}}>
