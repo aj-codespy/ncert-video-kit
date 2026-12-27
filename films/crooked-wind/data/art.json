@@ -1,1 +1,137 @@
-{}
+{
+ "kavsend": [
+  863,
+  1228,
+  "webp"
+ ],
+ "kavsend_sh": [
+  863,
+  1228,
+  "webp"
+ ],
+ "kavshock": [
+  670,
+  1267,
+  "webp"
+ ],
+ "kavshock_sh": [
+  670,
+  1267,
+  "webp"
+ ],
+ "kavpoint": [
+  709,
+  1338,
+  "webp"
+ ],
+ "kavpoint_sh": [
+  709,
+  1338,
+  "webp"
+ ],
+ "kavrun": [
+  970,
+  1212,
+  "webp"
+ ],
+ "kavrun_sh": [
+  970,
+  1212,
+  "webp"
+ ],
+ "kavhips": [
+  557,
+  1278,
+  "webp"
+ ],
+ "kavhips_sh": [
+  557,
+  1278,
+  "webp"
+ ],
+ "groomreach": [
+  995,
+  1294,
+  "webp"
+ ],
+ "groomreach_sh": [
+  995,
+  1294,
+  "webp"
+ ],
+ "groomproud": [
+  561,
+  1334,
+  "webp"
+ ],
+ "groomproud_sh": [
+  561,
+  1334,
+  "webp"
+ ],
+ "bride": [
+  878,
+  1315,
+  "webp"
+ ],
+ "bride_sh": [
+  878,
+  1315,
+  "webp"
+ ],
+ "terrace": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "terrace_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "island": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "island_lit": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "savanna": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lawn": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "highway": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "highway_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "cloudtower": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lakeside": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "mountains": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
