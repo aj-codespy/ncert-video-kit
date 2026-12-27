@@ -1,19 +1,42 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Are You Freer When There Are No Rules?",
  "chapter": "11-keps1-02",
- "topic": "",
+ "topic": "The Harm Principle",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-female",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 6,
+ "concepts": [
+  "Absence of constraints (negative liberty): nobody blocks your door",
+  "Room to develop (positive liberty): there is something behind the door",
+  "The harm principle: power against a person's will only to prevent harm to others",
+  "Serious and minor harm: the law for the first, a frown for the second"
+ ],
+ "mustSay": [
+  "freedom",
+  "absence of constraints",
+  "room to develop",
+  "negative liberty",
+  "positive liberty",
+  "John Stuart Mill",
+  "harm principle",
+  "serious harm"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.5,
+  "0": 0.8,
+  "1": 0.4,
+  "5": 0.8,
+  "8": 0.9,
+  "11": 0.9,
+  "17": 0.7,
+  "18": 0.9,
+  "21": 0.9
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
+  "prompt": "Instrumental underscore for a dry, sunny comedy about a city that loses its rule book, no vocals, 108 BPM, F major. Pizzicato strings, clarinet, light brass, upright bass, brushed snare, glockenspiel. No tuba solo, the film has its own. 0-25s prim and official, a tidy little march on tiptoe; 25-48s the march loosens into a happy swing; 48-65s everybody plays at once, crowded and cheerful, then one sudden stop; 65-105s sparse, curious, warm, a door opening onto wide strings; 105-118s quiet, held strings only, serious, never tragic; 118-190s a brisk, fair-minded courtroom swing with small stops for questions; 190-215s hopeful, rising, a village-band waltz feeling; 215-245s warm and full, then thinner, ending on one clean chord and a small wink from the clarinet.",
   "dips": []
  }
 }

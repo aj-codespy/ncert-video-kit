@@ -1,5 +1,125 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "lemon yellow as the hero colour, crisp white and warm cream, clear sky blue, cobalt blue, coral, plum for small accents, fresh leaf green for trees",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "about": "Four people, always in the same clothes. ANIKA: an Indian girl of eighteen, tall and lively, long glossy black hair in one thick side braid over her left shoulder with a white ribbon, a crisp white short-sleeved T-shirt, cobalt-blue denim dungarees whose legs end well above the ankles, bright LEMON-YELLOW socks clearly visible below them, clean white sneakers. MR RAO: a slim, very upright Indian gentleman of about sixty-five, neat silver hair with a side parting, a neat silver moustache, no glasses, a plum-coloured linen blazer, a cream shirt, a small coral bow tie, light-grey trousers, polished brown shoes. THE TEACHER: an elegant Indian woman of about forty, sleek chin-length black hair, a coral silk blouse, wide cream trousers, pearl earrings, tan flat shoes. THE SOFA MAN: a cheerful, well-groomed Indian man of about forty-five, thick wavy black hair, short trimmed beard, a sky-blue open-collared shirt, white linen trousers, tan loafers. Polished, good-looking, stylish; warm natural skin, big round head, neat hair. Each person is identical in face, size, hair, clothes and shoes in every drawing. All hands are empty: no instruments, no books, no furniture. Every pose is lively, like a key pose from an animated feature film. Leave clear gaps between arms and body.",
+   "items": [
+    {
+     "name": "anikaplay",
+     "draw": "ANIKA standing with feet apart, seen three-quarters facing right, both arms curved wide in front of her body as if hugging a very large round barrel, elbows out, chin lifted a little, chest full of air"
+    },
+    {
+     "name": "anikawalk",
+     "draw": "ANIKA walking briskly to the right, seen from the side, long step, arms swinging, chin up"
+    },
+    {
+     "name": "anikajoy",
+     "draw": "ANIKA facing the viewer, jumping, both arms thrown up in a V with open hands, knees bent, both yellow socks clearly visible"
+    },
+    {
+     "name": "anikashock",
+     "draw": "ANIKA facing the viewer, leaning back on one foot, both open hands beside her cheeks, shoulders up, startled"
+    },
+    {
+     "name": "anikaslump",
+     "draw": "ANIKA seen three-quarters facing right, sitting as if on a low invisible stool, back rounded, elbows on her knees, hands hanging down between them, head bent, discouraged"
+    },
+    {
+     "name": "anikaoffer",
+     "draw": "ANIKA standing, seen three-quarters facing right, one arm stretched forward with an open palm turned up, the other hand flat on her own chest, making an honest offer"
+    },
+    {
+     "name": "raohello",
+     "draw": "MR RAO standing very straight, seen three-quarters facing left, one arm raised with an open hand in a polite greeting, the other hand behind his back, a slight bow of the head"
+    },
+    {
+     "name": "raoread",
+     "draw": "MR RAO standing, seen three-quarters facing left, both forearms held out in front of his chest with palms turned up a little apart, as if carrying a large open book, head bent down to it"
+    },
+    {
+     "name": "raopoint",
+     "draw": "MR RAO facing the viewer, chin high, one arm raised with one finger pointing straight up, the other hand on his lapel, triumphant"
+    },
+    {
+     "name": "raofrown",
+     "draw": "MR RAO facing the viewer, body turned a little away to the right, arms folded tightly, shoulders high, chin up, deeply disapproving"
+    },
+    {
+     "name": "teacher",
+     "draw": "THE TEACHER facing the viewer, conducting an orchestra: both arms raised to shoulder height, elbows bent, fingers delicately pinched, up on her toes"
+    },
+    {
+     "name": "sofaman",
+     "draw": "THE SOFA MAN facing the viewer, sitting comfortably as if in the middle of an invisible sofa, one ankle on the other knee, both arms spread out wide sideways as if along the back of the sofa"
+    }
+   ]
+  },
+  {
+   "name": "city",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "facade",
+     "inset": 0.03,
+     "draw": "a very elegant modern cream apartment house seen straight on, filling the picture, on a brilliant morning: in the centre two wide balconies exactly one above the other, each with slim white railings, an EMPTY floor and tall glass doors standing open to a sunny pale room; the upper and the lower balcony each about a third of the picture high; lemon trees with bright yellow lemons at the far left and far right, blue sky at the top, a clean pale pavement across the bottom fifth, no lamp posts",
+     "blur": 9
+    },
+    {
+     "name": "crossing",
+     "inset": 0.03,
+     "draw": "a large city crossing seen straight on from slightly above at midday: four wide, clean, pale roads meeting in one very big, smooth, completely EMPTY open middle that fills the lower half of the picture, broad pale pavements with flower beds at the left and right edges, handsome white, sky-blue and lemon-yellow buildings with awnings and roof gardens all round, rows of lemon trees, big blue sky; no vehicles, no road markings, no traffic lights, no signs"
+    },
+    {
+     "name": "musicroom",
+     "inset": 0.03,
+     "draw": "the inside of a beautiful music school practice room seen straight on, in soft cool pale-blue shade with the tall white curtains half closed: a wide EMPTY pale wall and floor in the middle, a cream upright piano at the far left, an elegant wooden stool, a cello and a harp at the far right, two large unlit glass lamps hanging from the ceiling, smooth pale wood floor across the bottom quarter, clean and friendly",
+     "lit": true
+    },
+    {
+     "name": "townhall",
+     "inset": 0.03,
+     "draw": "the inside of a grand, airy round town hall seen straight on at midday: white curved walls, tall arched windows with blue sky and lemon trees outside, curved rows of empty pale benches rising at the left and the right, a wide EMPTY polished floor in the middle and across the bottom quarter, one long, low, pale wooden table standing far back in the centre with nothing on it, no flags, no emblems, no portraits"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "library",
+     "inset": 0.03,
+     "draw": "a magnificent bright circular library seen straight on: white curved shelves up to the ceiling full of books in pastel colours with completely blank backs, a big round skylight with sun pouring in, a slim white rolling ladder at the far left, a reading desk and a tall plant at the far right, a wide EMPTY sunlit marble floor in the middle and across the bottom quarter"
+    },
+    {
+     "name": "rulebook",
+     "inset": 0.03,
+     "draw": "a cheerful fantasy landscape made of one gigantic open book seen straight on from slightly above: its two enormous smooth cream pages, completely BLANK, rise softly to the left and the right like two gentle hills and fill the lower two thirds of the picture, a sky-blue ribbon bookmark runs down the fold in the middle like a path, tiny lemon trees grow along the far edges of the pages, blue sky with small round clouds behind"
+    },
+    {
+     "name": "square",
+     "inset": 0.03,
+     "draw": "an elegant town square seen straight on in very bright, warm early-evening sunshine: in the centre a wide white open-air bandstand with a curved shell roof and an EMPTY pale stage, three low steps in front of it, plain lemon-yellow and white bunting, handsome cream buildings with balconies and lemon trees at both sides, light-blue sky with a golden edge, a wide clear pale stone pavement across the bottom quarter, no chairs"
+    },
+    {
+     "name": "meadow",
+     "inset": 0.03,
+     "draw": "a wide, dreamlike, perfectly smooth fresh-green lawn under an enormous light-blue sky with a few round white clouds, seen straight on at midday: one pale stone path runs from the bottom centre straight to a flat, round, EMPTY pale stone terrace in the middle of the picture, low flowering hedges and lemon trees far away at the left and the right, a flat clear foreground across the bottom quarter, no buildings, no fences"
+    }
+   ]
+  }
+ ]
 }
