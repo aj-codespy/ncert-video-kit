@@ -1,0 +1,20 @@
+Five days, five tosses, five heads. And five times, her brother ate the last gulab jamun. So today, tails must be due. Or is it?
+The house rules are simple. After lunch, one sweet is always left. He calls heads, she calls tails, and a coin decides. Grandmother guards the plate.
+So on day six she comes prepared, with a silver fork and a short victory speech. Everybody knows that tails is due, except the coin.
+Up it goes, down it comes. Heads. Her brother chews very slowly, so that she can enjoy it too.
+Six heads! Either the coin is wrong, or her idea is wrong. She blames the coin. People usually do.
+Start with the word maybe. Probability measures it, from zero to one. The coin lands as a samosa? Impossible, zero. It lands as heads or tails? Certain, one. Every maybe lives somewhere in between.
+So where does tails live? Her brother has a theory: a thing happens or it doesn't, so everything is half and half. Then there is half a chance that a blue whale will come to lunch.
+Nobody sets a place for the whale. Two outcomes are not enough. They must be equally likely. A fair coin is balanced, so neither side gets a head start.
+Now you can simply count. She wants one side, out of two. One half. That is theoretical probability: worked out without touching the coin.
+She would rather touch the coin. So from a wooden spoon, a spring, and most of the kitchen clock, she builds the Maybe Machine. It tosses, catches and counts.
+Ten tosses, seven heads! Divide what happened by the number of tries, and you get experimental probability: zero point seven. Cheat, she says. The coin looks at her as if they have never met.
+But ten tosses are only gossip. After a hundred, it is zero point five five. After a thousand, zero point five one. The more you toss, the closer you tend to get to one half. That is the law of large numbers.
+So tails caught up? No. After ten tosses, heads was four ahead. After a thousand, it is twenty ahead. Nothing was paid back. The lead just got lost in the crowd.
+Now the big question. What comes straight after five heads? It happened thirty-one times. Next came heads sixteen times, and tails fifteen. That is not a debt. That is a shrug.
+The coin is not keeping score. Each toss is independent, so whatever came before changes nothing. For the coin, every day is the first day.
+But isn't six heads in a row rare? It is. Six tosses make sixty-four paths, and only one is all heads. But she had already walked five steps of it. Only two paths were left, equally likely.
+Thinking that a coin owes you something is called the gambler's fallacy. No gambling needed. It works perfectly well on dessert.
+Day seven. No speech. Just a fork, and a probability of one half. Up it goes.
+Tails! Was it due? No. It was one half, exactly as on day one. She bows to the coin. The coin has no idea why.
+Then she lifts the lid. A thousand tosses take all morning, and Grandmother got hungry. The chance of that gulab jamun is now zero. And Grandmother, just like the coin, remembers nothing.

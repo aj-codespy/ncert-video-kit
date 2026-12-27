@@ -1,0 +1,34 @@
+{
+ "title": "Five Heads in a Row. Is Tails Due?",
+ "chapter": "9-iemh1-07",
+ "topic": "Probability",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "budget": 0.9,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "probability",
+  "impossible",
+  "certain",
+  "equally likely",
+  "theoretical probability",
+  "experimental probability",
+  "law of large numbers",
+  "independent",
+  "gambler's fallacy"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "2": 0.4,
+  "3": 1.0,
+  "10": 0.9,
+  "16": 0.9,
+  "17": 1.1
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny family comedy about a coin toss and a home-made machine, no vocals, 120 BPM, D major. Pizzicato strings, bright santoor, light tabla, clarinet, upright bass, finger snaps, small clockwork ticks. 0-22s cheeky and sure of itself; 22-32s a tiny pompous fanfare; 32-48s it deflates, one sad clarinet, then suspicion; 48-100s clear, curious, bouncing like a children's puzzle, with one deep comic whale-sized note near 75s; 100-126s a clockwork machine starts up and finds its groove; 126-157s it grows wider and calmer, like a crowd filling a square; 157-180s sly, a shrug, then empty and serene; 180-205s walking upward, thoughtful, warm; 205-222s held breath, then joyful santoor and tabla; 222-242s tiptoe pizzicato, a wink, and one clean last note.",
+  "dips": []
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "palette": "bright raspberry pink and clear sky blue as the two hero colours, with warm white, soft gold, pale lilac and navy for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Three people of one Indian family, nine drawings: five in the top row, four in the bottom row. THE GIRL (the five drawings of the top row): an Indian girl of about fourteen, long glossy black hair in one high ponytail, raspberry-pink short kurta with a small white collar over slim white trousers, white sneakers. THE BROTHER (two drawings): an Indian boy of about eleven, thick wavy black hair, crisp sky-blue shirt with the sleeves rolled up, navy trousers, white sneakers. THE GRANDMOTHER (two drawings): a graceful Indian woman of about seventy, silver hair in a neat low bun, elegant pale-lilac silk sari with a thin gold border, white blouse, pearl earrings, flat gold sandals. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant clothes. Each person is identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "girlsure",
+     "draw": "the girl standing, turned three-quarters to the right, chin high, one hand on her hip, the other arm raised with an open palm as if giving a victory speech, completely sure of herself"
+    },
+    {
+     "name": "girlshock",
+     "draw": "the girl standing, facing the viewer, leaning back a little, both arms thrown out to the sides with spread fingers, shoulders up, completely astonished"
+    },
+    {
+     "name": "girlpeer",
+     "draw": "the girl seen from the side facing right, bending forward from the hips, one closed fist held up in front of her eyes as if holding something tiny to inspect it, the other hand behind her back, full of suspicion"
+    },
+    {
+     "name": "girlbuild",
+     "draw": "the girl kneeling on one knee, seen from the side facing right, both arms stretched forward with half-closed hands as if fixing something in front of her, fully concentrated"
+    },
+    {
+     "name": "girljoy",
+     "draw": "the girl jumping, facing the viewer, both arms straight up in the air, knees bent, ponytail flying, wildly happy"
+    },
+    {
+     "name": "brochew",
+     "draw": "the brother standing, facing the viewer, head tilted back a little, one closed fist held just beside his chin as if holding a small fork, the other hand resting flat on his stomach, deeply contented"
+    },
+    {
+     "name": "brotheory",
+     "draw": "the brother standing, turned three-quarters to the left, one finger pointing straight up, the other hand on his hip, explaining something with great confidence"
+    },
+    {
+     "name": "granguard",
+     "draw": "the grandmother standing very upright, facing the viewer, both hands folded neatly in front of her waist, head slightly tilted, perfectly innocent"
+    },
+    {
+     "name": "gransneak",
+     "draw": "the grandmother tiptoeing to the left, seen from the side, one knee lifted, both arms stretched forward at waist height with open hands, like a very elegant burglar"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "dining",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the dining room of a stylish modern Indian home at midday seen straight on: a wall of tall windows onto a sunny garden, a sculptural white lamp high above, a sideboard with a brass bowl and flowers at the far left, one tall raspberry-pink armchair at the far right, a wide flat pale stone floor across the bottom quarter, wide empty middle, no dining table"
+    },
+    {
+     "name": "workshop",
+     "inset": 0.03,
+     "draw": "a sunny home craft room seen straight on: big arched window with blue sky, white pegboard wall with neat tools, jars of buttons, springs and cog wheels on pale wooden shelves at both sides, a long pale wooden workbench seen exactly from the side across the bottom third with a completely empty flat top, wide empty middle"
+    },
+    {
+     "name": "skylight",
+     "inset": 0.03,
+     "draw": "looking straight up from the floor of an elegant double-height living room into a huge round glass skylight full of blue sky and small white clouds, white curved balconies with trailing plants running around it, sunbeams falling down, the centre completely empty"
+    },
+    {
+     "name": "veranda",
+     "inset": 0.03,
+     "draw": "a wide elegant garden veranda in bright morning light seen straight on: slim white columns, pink bougainvillea, a cream sofa at the far left, a lawn and a small blue pool beyond, a wide flat pale stone floor across the bottom quarter, wide empty middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "pier",
+     "inset": 0.03,
+     "draw": "a perfectly straight horizontal white pier seen exactly side-on, running from the far left edge to the far right edge over calm turquoise-blue sea, starting at a small bare white rock at the far left and ending at a large solid sunny golden island at the far right, big blue sky with little clouds, the flat top of the pier across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "memory",
+     "inset": 0.03,
+     "draw": "the inside of a coin imagined as a grand, round, completely empty museum seen straight on: curved walls of pale shining gold and warm white, many empty white picture frames, empty glass show cases at both sides, soft daylight from a round opening above, a wide flat polished cream floor across the bottom quarter"
+    },
+    {
+     "name": "plaza",
+     "inset": 0.03,
+     "draw": "an enormous sunny city square seen from a high balcony, pale smooth paving filling the lower two thirds completely empty with room for a thousand people, elegant white and sky-blue buildings with arches and small raspberry-pink awnings in the distance, blue sky"
+    },
+    {
+     "name": "meadow",
+     "inset": 0.03,
+     "draw": "a wide, gently rising, sunlit pale-green hillside garden seen from slightly above, smooth and empty like a clean canvas from the bottom edge to a far ridge near the top, low flower borders in pink and white only at the left and right edges, small round trees along the ridge, blue sky, no paths"
+    }
+   ]
+  }
+ ]
+}
