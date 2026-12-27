@@ -1,5 +1,125 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "tomato coral as the hero colour, sunflower yellow, clear sky blue, soft lilac, crisp white, cream, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "TOP ROW: four drawings of THE GIRL, then two drawings of THE UNCLE. BOTTOM ROW: THE AUNT, THE FATHER, THE GRANDMOTHER, THE LITTLE BOY, then two drawings of THE CHEF. THE GIRL: an Indian girl of seventeen, glossy black hair in a neat chin-length bob, a sunflower-yellow short jacket over a white top, sky-blue wide trousers, white sneakers. THE UNCLE: a tall broad-shouldered cheerful Indian man of about fifty, thick wavy black hair with a little grey at the sides, clean-shaven, a navy double-breasted blazer with a lilac pocket square, white shirt, cream trousers, tan leather loafers. THE AUNT: an elegant Indian woman of about forty-five, black hair in a low smooth bun, a violet silk saree with a thin silver border, a lilac blouse, small pearl earrings, silver sandals. THE FATHER: a slim Indian man of about forty-five, short neat side-parted black hair, clean-shaven, a well-cut light-grey suit, white shirt, coral-red tie, dark-brown leather shoes. THE GRANDMOTHER: a dignified slender Indian woman of about seventy-five, silver-white hair in a high bun, an ivory silk saree with a broad coral-red border, an ivory blouse, a pearl necklace, gold sandals. THE LITTLE BOY: a six-year-old Indian boy with soft curly black hair, a white shirt, coral-red shorts with matching braces, white socks, navy shoes, much shorter than the adults. THE CHEF: a tall slim Indian man of about thirty-five, a tall white chef's hat, clean-shaven, a spotless white double-breasted chef's jacket with navy buttons, a navy apron, navy trousers, black shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no spoons, bowls, bags or furniture drawn. Clear gaps between arms and body. No green anywhere. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "taste",
+     "draw": "the girl, standing, turned three-quarters to the left, one hand raised close in front of her mouth with thumb and fingertips together as if holding a spoon, the other hand held flat below it"
+    },
+    {
+     "name": "doubt",
+     "draw": "the girl, standing, facing the viewer, shoulders lifted, the fingertips of one hand touching the lower part of her face in surprise, the other arm held a little away from her body with the fingers spread"
+    },
+    {
+     "name": "think",
+     "draw": "the girl, standing, turned three-quarters to the left, head tilted, one hand at her chin, the other arm folded across her waist, clearly working something out"
+    },
+    {
+     "name": "speak",
+     "draw": "the girl, standing tall and calm, turned three-quarters to the left, one arm held out in front of her with an open palm facing up, polite and kind, the other hand flat on her chest"
+    },
+    {
+     "name": "uncle",
+     "draw": "the uncle, standing, facing the viewer, one hand raised beside his face with thumb and fingertips together as if holding a spoon, the other arm held out with the palm up, friendly and generous"
+    },
+    {
+     "name": "plan",
+     "draw": "the uncle, standing, facing the viewer, both arms thrown wide and high as if describing something enormous in the sky, delighted, feet apart"
+    },
+    {
+     "name": "aunt",
+     "draw": "the aunt, standing, turned three-quarters to the right, one hand raised with the palm out in a gracious gesture of approval, the other hand resting lightly at her collarbone"
+    },
+    {
+     "name": "father",
+     "draw": "the father, standing, turned three-quarters to the right, leaning forward a little, one finger raised as if adding one more good idea, the other hand at his jacket button"
+    },
+    {
+     "name": "grandmother",
+     "draw": "the grandmother, standing very upright, facing the viewer, chin high, one arm stretched out to the right with a firm open hand as if showing somebody the door, the other hand on her hip"
+    },
+    {
+     "name": "rohan",
+     "draw": "the little boy, standing on tiptoe, facing the viewer, one arm stretched up high holding nothing, with the hand open as if asking for something, the other hand flat on his stomach"
+    },
+    {
+     "name": "sorry",
+     "draw": "the chef, standing, turned three-quarters to the right, leaning forward, both hands pressed together in front of his chest, about to say something difficult"
+    },
+    {
+     "name": "relief",
+     "draw": "the chef, sitting upright as if on a low stool, turned three-quarters to the right, leaning back a little and laughing, one hand flat on his chest, the other hand on his knee, no stool drawn"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "dining",
+     "inset": 0.03,
+     "draw": "an elegant lakeside hotel dining room seen straight on at late morning: white arches with tall open windows showing a wide blue lake and soft hills, pale-blue and white patterned wall tiles, hanging glass lamps, tall plants in white pots at both sides, a very long table with a crisp white cloth running across the whole bottom quarter, its top completely clear and empty, no chairs in front",
+     "blur": 9
+    },
+    {
+     "name": "front",
+     "inset": 0.03,
+     "draw": "a beautiful cream-coloured palace-style hotel on the shore of a blue lake seen straight on from the water: a large plain EMPTY cream wall in the middle of the building, slim domes, white balconies with coral flowers, a white wooden jetty at the left, one elegant white wooden boat with a completely plain side moored at the right, calm sparkling water across the bottom quarter"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a spotless modern hotel kitchen seen straight on: white tiles, brushed steel and pale marble, a row of shining copper pans hanging high, one very large copper soup pot on a stove in the middle distance, baskets of red tomatoes at the left, a big sunny window at the right, a long clear marble counter across the bottom quarter"
+    },
+    {
+     "name": "press",
+     "inset": 0.03,
+     "draw": "a bright designer print studio seen straight on: one large handsome cream-and-coral printing machine with brass rollers at the left, a clear empty paper tray at its front, neat stacks of blank white cards on shelves, a large EMPTY white wall in the middle, a tall window with midday sun and a lake view at the right, pale wooden floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "soupsea",
+     "inset": 0.03,
+     "draw": "a playful fantasy sea of smooth tomato soup, warm coral-orange with creamy swirls and gentle round waves, under a bright pale-blue sky with small white clouds; tall sparkling white icebergs made of salt crystals stand at the far left and far right, a few fresh basil leaves float like little boats, empty calm soup in the middle and across the bottom quarter"
+    },
+    {
+     "name": "house",
+     "inset": 0.03,
+     "draw": "a giant white doll's house seen exactly straight on with its whole front removed, filling the picture: exactly six equal square rooms, two rows of three, divided by thick white walls and floors; every room is completely EMPTY with one plain pastel wall colour (peach, sky blue, lemon, lilac, mint, rose), one small bright window and a flat pale floor; no furniture, no stairs, no people",
+     "lit": true
+    },
+    {
+     "name": "lecture",
+     "inset": 0.03,
+     "draw": "a sunny American college classroom of the early 1950s seen straight on: tall windows with golden autumn trees, cream walls, a light wooden stand in the middle holding one large completely BLANK white card, a long light-oak table across the bottom quarter with its top completely clear, no chairs in front, no writing on any board"
+    },
+    {
+     "name": "sky",
+     "inset": 0.03,
+     "draw": "a wide view from high in the air on a clear bright day: big blue sky with soft white clouds filling the upper two thirds, far below a round blue lake with a small cream palace hotel on its shore, a little white town, gentle hills all round the edges, empty sky in the middle"
+    }
+   ]
+  }
+ ]
 }
