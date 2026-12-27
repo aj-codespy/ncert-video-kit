@@ -279,12 +279,12 @@ export const Frost: React.FC<{t: number; x0: number; x1: number; y0: number; y1:
     <g>
       <defs>
         <linearGradient id="frostG" x1="0" x2="1" y1="0" y2="0">
-          <stop offset="0" stopColor="#ffffff" stopOpacity=".35" />
-          <stop offset=".25" stopColor="#f2fbff" stopOpacity=".8" />
+          <stop offset="0" stopColor="#ffffff" stopOpacity="0" />
+          <stop offset=".3" stopColor="#f2fbff" stopOpacity=".75" />
           <stop offset="1" stopColor="#e2f5ff" stopOpacity=".88" />
         </linearGradient>
       </defs>
-      <path d={`M${x1 + 40} ${y0}L${pts.join('L')}L${x1 + 40} ${y1}Z`} fill="url(#frostG)" stroke="#ffffff" strokeWidth={4} strokeLinejoin="round" />
+      <path d={`M${x1 + 40} ${y0}L${pts.join('L')}L${x1 + 40} ${y1}Z`} fill="url(#frostG)" />
       {[...Array(10)].map((_, i) => {
         const fx = mix(x0, x1, rnd(i * 3 + seed)),
           fy = mix(y0, y1, rnd(i * 5 + seed));
@@ -413,7 +413,7 @@ export const Envelope: React.FC<{x: number; y: number; s?: number; a?: number; o
     <path d="M-120 -72L0 18L120 -72" fill="none" />
     <circle cx={0} cy={16} r={22} fill="#c0392b" />
     <path d="M-8 10l8 12l8 -12" stroke="#ffd9a0" strokeWidth={3} fill="none" />
-    <Word x={0} y={-30} s={34} c="#8e2a4a">
+    <Word x={0} y={66} s={30} c="#8e2a4a">
       SULTAN
     </Word>
   </g>
@@ -576,14 +576,19 @@ export const Bottle: React.FC<{t: number; x: number; y: number; s?: number; burs
     </Word>
     <rect x={-54} y={-280} width={14} height={240} rx={7} fill="#fff" opacity={0.5} stroke="none" />
     {burst > 0 && (
-      <path d={`M-30 -340Q${-44} ${-340 - 70 * burst} ${-10} ${-340 - 110 * burst}Q0 ${-340 - 140 * burst} ${14} ${-340 - 100 * burst}Q${46} ${-340 - 70 * burst} 30 -340Z`} fill={mixc('#ffc04a', '#fff1c8', ice)} />
+      <path d={`M-30 -340Q${-90} ${-340 - 120 * burst} ${-20} ${-340 - 200 * burst}Q0 ${-340 - 250 * burst} ${24} ${-340 - 190 * burst}Q${90} ${-340 - 120 * burst} 30 -340Z`} fill={mixc('#ffb43a', '#ffe7a8', ice * 0.6)} strokeWidth={3} />
     )}
     <g transform={`translate(${burst * 70} ${-360 - burst * 170}) rotate(${burst * 140})`}>
       <rect x={-36} y={-20} width={72} height={40} rx={8} fill="#2a9a6a" />
       <path d="M-28 -20V20M-14 -20V20M0 -20V20M14 -20V20M28 -20V20" strokeWidth={2.5} opacity={0.5} />
     </g>
-    {ice > 0 &&
-      [...Array(5)].map((_, i) => <Spark key={i} x={-60 + i * 30} y={-300 - rnd(i) * 160 * burst} r={12 * ice} c="#ffffff" />)}
+    {ice > 0 && (
+      <g stroke="none">
+        {[...Array(5)].map((_, i) => (
+          <Spark key={i} x={-60 + i * 30} y={-300 - rnd(i) * 160 * burst} r={12 * ice} c="#ffffff" />
+        ))}
+      </g>
+    )}
   </g>
 );
 
@@ -628,11 +633,11 @@ export const Wheel: React.FC<{x: number; y: number; rx: number; ry: number; spin
         tx = -Math.sin(g) * rx,
         ty = Math.cos(g) * ry,
         l = Math.hypot(tx, ty),
-        col = Math.sin(g) > 0 ? '#ff8a5c' : '#4d9ee0';
+        col = Math.cos(g0 + 0.55) > 0 ? '#4d9ee0' : '#ff8a5c';
       return (
         <g key={i}>
           <path d={'M' + pts.map((p) => p.join(' ')).join('L')} stroke={INK} strokeWidth={22} fill="none" strokeLinecap="round" />
-          <path d={'M' + pts.map((p) => p.join(' ')).join('L')} stroke={Math.sin(g0 + 0.5) > 0 ? '#4d9ee0' : '#ff8a5c'} strokeWidth={13} fill="none" strokeLinecap="round" />
+          <path d={'M' + pts.map((p) => p.join(' ')).join('L')} stroke={Math.cos(g0 + 0.55) > 0 ? '#4d9ee0' : '#ff8a5c'} strokeWidth={13} fill="none" strokeLinecap="round" />
           <path transform={`translate(${e[0]} ${e[1]}) rotate(${(Math.atan2(ty / l, tx / l) * 180) / Math.PI})`} d="M-6 -24L30 0L-6 24Z" fill={col} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
         </g>
       );
