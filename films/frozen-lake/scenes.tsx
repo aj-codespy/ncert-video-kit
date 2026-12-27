@@ -1080,7 +1080,7 @@ const S9: React.FC<T> = ({t}) => {
                   ))}
                   {[0, 1, 2].map((i) => (
                     <g key={i} opacity={door}>
-                      <Bottle t={t} x={[60, 175, 120][i]} y={[470, 470, 760][i]} s={0.6} burst={pr(t, burst - 0.3 + i * 0.25, burst + 0.1 + i * 0.25, back)} ice={1} />
+                      <Bottle t={t} x={[60, 175, 120][i]} y={[470, 470, 760][i]} s={0.5} burst={pr(t, burst - 0.3 + i * 0.25, burst + 0.1 + i * 0.25, back)} ice={1} />
                     </g>
                   ))}
                   <g transform={`translate(234 110) scale(${mix(1, -0.5, door)} 1)`}>
@@ -1380,7 +1380,7 @@ const S12: React.FC<T> = ({t}) => {
     sol = wd(12, 'solid'),
     deep = wd(12, 'deep'),
     win = wd(12, 'all');
-  const v = fly(t, [[L(12) - 0.4, 820, 560, 1.12], [bot, 800, 570, 1.18], [die + 0.2, 820, 570, 1.16], [shal - 0.2, 1060, 560, 1.06], [deep, 1040, 560, 1.04], [LE(12) + 0.6, 1020, 540, 1.03]]);
+  const v = fly(t, [[L(12) - 0.4, 920, 560, 1.08], [bot, 900, 570, 1.12], [die + 0.2, 910, 570, 1.1], [shal - 0.2, 1060, 560, 1.06], [deep, 1040, 560, 1.04], [LE(12) + 0.6, 1020, 540, 1.03]]);
   const left = pr(t, wd(12, 'freeze') - 0.3, die - 0.4, eio);
   const months = ['Dec', 'Jan', 'Feb', 'Mar'],
     mi = Math.min(3, Math.floor(cl((t - win) / 0.5) * 4));
@@ -1644,9 +1644,9 @@ export const SCENES: Scene[] = [
   {C: S2, from: ['#ffd23a', 900, 600]},
   {C: S3, k: 'dis'},
   {C: S4, k: 'zoom'},
-  {C: S5, k: 'dis'},
+  {C: S5, k: 'zoom'},
   {C: S6, from: ['#dff6ff', 960, 600]},
-  {C: S7, k: 'dis'},
+  {C: S7, k: 'zoom'},
   {C: S8, k: 'zoom'},
   {C: S9, k: 'dis'},
   {C: S10, k: 'dis'},

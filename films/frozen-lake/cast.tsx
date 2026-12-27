@@ -591,9 +591,11 @@ export const Bottle: React.FC<{t: number; x: number; y: number; s?: number; burs
     <ellipse cy={6} rx={84} ry={12} fill="#1d3550" opacity={0.2} stroke="none" />
     <path d="M-70 0V-230Q-70 -280 -30 -300V-340H30V-300Q70 -280 70 -230V0Z" fill="url(#pMango)" />
     <path d="M-70 -200H70V-90H-70Z" fill="#fffaf0" />
-    <Word x={0} y={-131} s={38} c="#e07a0a">
-      MANGO
-    </Word>
+    <g transform="translate(0 -145)">
+      <path d="M-30 6Q-34 -26 0 -30Q34 -28 30 4Q24 30 -4 30Q-28 28 -30 6Z" fill="#ffb02e" strokeWidth={4} />
+      <path d="M-18 -8Q-10 -20 6 -22" stroke="#ffffff" strokeWidth={5} fill="none" opacity={0.6} strokeLinecap="round" />
+      <path d="M2 -30Q14 -50 34 -44Q22 -28 2 -30Z" fill="#3aa35a" strokeWidth={3} />
+    </g>
     <rect x={-54} y={-280} width={14} height={240} rx={7} fill="#fff" opacity={0.5} stroke="none" />
     {burst > 0 && (
       <path d={`M-30 -340Q${-90} ${-340 - 120 * burst} ${-20} ${-340 - 200 * burst}Q0 ${-340 - 250 * burst} ${24} ${-340 - 190 * burst}Q${90} ${-340 - 120 * burst} 30 -340Z`} fill={mixc('#ffb43a', '#ffe7a8', ice * 0.6)} strokeWidth={3} />
