@@ -1,28 +1,27 @@
-import React from 'react';
-import timing from '@film/data/timing.json';
-import {Bg, Txt, cl, L, LE, type Scene} from '@kit';
-
-// Placeholder: shows each line as text, so you can watch the timing before any scene is drawn.
-// Replace it with one real scene per line. See docs/SCENES.md and films/moon-demo/scenes.tsx.
-const lines = timing.lines as {text: string}[];
-const COLORS = ['#14506a', '#7a3b2e', '#2f5d3a', '#4a3a6e'];
-
-const placeholder =
-  (i: number): React.FC<{t: number}> =>
-  ({t}) => {
-    const rows = lines[i].text.match(/.{1,42}(\s|$)/g) || [];
-    return (
-      <g>
-        <Bg id={'p' + i} a={COLORS[i % 4]} b="#07202b" />
-        <Txt x={960} y={200} s={44} o={0.6}>{`line ${i}`}</Txt>
-        {rows.map((r, k) => (
-          <Txt key={k} x={960} y={400 + k * 86} s={60}>
-            {r.trim()}
-          </Txt>
-        ))}
-        <rect x={360} y={960} width={1200 * cl((t - L(i)) / (LE(i) - L(i)))} height={10} rx={5} fill="#ffd23a" />
-      </g>
-    );
-  };
-
-export const SCENES: Scene[] = lines.map((_, i) => ({C: placeholder(i), from: [COLORS[(i + 1) % 4], 960, 540]}));
+// "Nothing Is Happening. So Why Is He So Tired?" Scene i belongs to line i of script.txt.
+import type {Scene} from '@kit';
+import {S0, S1, S2, S3, S4} from './part1';
+import {S5, S6, S7, S8, S9} from './part2';
+import {S10, S11, S12, S13, S14} from './part3';
+import {S15, S16, S17, S18} from './part4';
+export const SCENES: Scene[] = [
+  {C: S0},
+  {C: S1, from: ['#b3202e', 300, 600]},
+  {C: S2, from: ['#e9b949', 960, 420]},
+  {C: S3, from: ['#e8505c', 960, 700]},
+  {C: S4, from: ['#7fb6d9', 1500, 700]},
+  {C: S5, from: ['#e8505c', 960, 700]},
+  {C: S6, from: ['#16314b', 960, 380]},
+  {C: S7, from: ['#e9b949', 960, 700]},
+  {C: S8, from: ['#7fcbe8', 1700, 700]},
+  {C: S9, from: ['#f0b83e', 960, 400]},
+  {C: S10, from: ['#7fb6d9', 960, 400]},
+  {C: S11, from: ['#e9b949', 960, 540]},
+  {C: S12, from: ['#7fcbe8', 1700, 800]},
+  {C: S13, from: ['#b3202e', 600, 700]},
+  {C: S14, from: ['#2f7fb8', 700, 500]},
+  {C: S15, from: ['#e9b949', 500, 300]},
+  {C: S16, from: ['#7fcbe8', 960, 500]},
+  {C: S17, from: ['#16314b', 960, 380]},
+  {C: S18, from: ['#e8505c', 700, 700]},
+];
