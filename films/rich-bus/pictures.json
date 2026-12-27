@@ -1,5 +1,123 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
- "look": "bright",
- "sheets": []
+ "palette": "cherry red as the hero colour, with cobalt blue, honey yellow, clear sky blue, warm ivory, pale stone and polished brass, and navy only for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Five people with fixed clothes, six drawings in the top row and six in the bottom row. THE GUIDE (the first three drawings of the top row): a lively Indian woman of about twenty-three, short bouncy curly black hair to the chin with a honey-yellow hairband, a fitted cherry-red quilted jacket over an ivory roll-neck jumper, slim navy trousers, white trainers. THE BILLIONAIRE (the last three drawings of the top row): an invented, slim, elegant Indian man of about fifty, not resembling any real person, a tall soft cloud of curly salt-and-pepper hair, round coral-red glasses, clean-shaven, a plum-purple velvet suit whose jacket has six very large shiny mother-of-pearl buttons, an ivory roll-neck jumper, ivory leather shoes. THE TEA HOUSE OWNER (the first four drawings of the bottom row): a graceful upright Indian woman of about sixty, short wavy silver-white hair, small pearl earrings, a long cobalt-blue silk tunic with long sleeves, wide ivory trousers, a honey-yellow shawl folded over her left shoulder, flat tan shoes. THE LADY PASSENGER (one drawing): a stylish Indian woman of about thirty-five, long straight glossy black hair, a camel-coloured wool coat over a powder-blue dress, tan ankle boots. THE YOUNG MAN PASSENGER (one drawing): a cheerful Indian man of about twenty-eight, neat short black hair, short trimmed beard, a honey-yellow knitted jumper with a white shirt collar, navy trousers, tan shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean elegant modern clothes. The same person is identical in face, size, hair, clothes and shoes in every drawing. Nobody wears anything green. All hands are empty: no flag, bag, purse, cup, spoon, tray, paper, sign, chair or table drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "zoyaguide",
+     "draw": "THE GUIDE standing on her toes, turned three-quarters to the right, one arm stretched high above her head with a closed fist as if holding up a small tour flag, the other arm sweeping out in front of her with an open palm to invite everybody along"
+    },
+    {
+     "name": "zoyathink",
+     "draw": "THE GUIDE standing, facing the viewer, weight on one leg, head tilted, one hand at her chin, the other arm folded across her waist, working something out"
+    },
+    {
+     "name": "zoyawalk",
+     "draw": "THE GUIDE seen exactly from the side, walking to the right with a long careful step, leaning forward a little, one arm stretched out in front of her at waist height with the index finger pointing down as if counting things on a table, the other arm behind her"
+    },
+    {
+     "name": "richhail",
+     "draw": "THE BILLIONAIRE standing, turned three-quarters to the left, one arm raised high with an open hand as if politely stopping a bus, the other hand flat on his chest, a small bow"
+    },
+    {
+     "name": "richsorry",
+     "draw": "THE BILLIONAIRE standing, facing the viewer, shoulders lifted, both arms bent and held out to the sides with open empty palms turned up, very politely embarrassed"
+    },
+    {
+     "name": "richsit",
+     "draw": "THE BILLIONAIRE in an upright, very well-mannered sitting pose with bent knees close together, turned three-quarters to the right, both hands raised in front of his chest with the fingers curled as if holding a warm teacup, with nothing drawn under him"
+    },
+    {
+     "name": "pintosign",
+     "draw": "THE TEA HOUSE OWNER standing, seen three-quarters from the side facing right, both arms raised in front of her at head height with the hands wide apart as if turning over a large hanging signboard, chin up, proud"
+    },
+    {
+     "name": "pintoshock",
+     "draw": "THE TEA HOUSE OWNER standing, turned three-quarters to the left, leaning back, one hand flat on her chest, the other arm stretched out in front with the palm up like a stop sign, deeply shocked"
+    },
+    {
+     "name": "pintotaste",
+     "draw": "THE TEA HOUSE OWNER standing, turned three-quarters to the right, bending forward a little, one hand raised to her mouth with finger and thumb pinched as if tasting from a small spoon, the other hand on her hip"
+    },
+    {
+     "name": "pintotray",
+     "draw": "THE TEA HOUSE OWNER walking briskly to the left, seen three-quarters from the side, both forearms held out in front of her with the palms up as if carrying a wide tray, pleased with herself"
+    },
+    {
+     "name": "ladypurse",
+     "draw": "THE LADY PASSENGER standing, turned three-quarters to the right, head bent down, both hands held close together at waist height with the fingers curled as if holding open a small purse and looking into it"
+    },
+    {
+     "name": "mancheer",
+     "draw": "THE YOUNG MAN PASSENGER jumping for joy, facing the viewer, both arms thrown up high with open hands, both knees bent, feet off the ground"
+    }
+   ]
+  },
+  {
+   "name": "hill",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "coach",
+     "inset": 0.03,
+     "draw": "the inside of a spacious premium modern touring coach seen exactly side-on from the aisle on a bright cold morning: one long row of high-backed ivory leather seats with cherry-red piping standing side by side facing right across the lower half, all seats EMPTY, enormous panoramic windows behind them filling the upper half with sunny misty blue hills and a big sky, a pale ceiling with slim brass rails, a clear pale aisle floor across the bottom fifth"
+    },
+    {
+     "name": "hilltop",
+     "inset": 0.03,
+     "draw": "a sunny hilltop stopping place seen exactly side-on: at the far right the front of an elegant ivory stone tea house with cobalt-blue window frames, a glass veranda and a warm red roof, at the far left a big old flowering tree, layered blue hills and white morning mist far behind, a crisp blue sky, a low stone wall, a wide completely EMPTY smooth pale road across the bottom quarter, no vehicles, blank sign above the door"
+    },
+    {
+     "name": "tearoom",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a beautiful bright hill-station tea room seen exactly straight on: ivory walls, tall arched windows on the left and right with sunny hills outside, brass lamps, shelves with plain white teapots at the far left and far right, cobalt-blue panelling, a wide EMPTY ivory wall in the centre above, one long perfectly level pale marble counter running across the whole width in the bottom third with NOTHING on it, no signs, no clock, no cups on the counter"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a gleaming modern tea house kitchen seen exactly straight on in bright daylight: white and sky-blue tiles, polished brass pans hanging high at the far left, a large window with sunlit hills at the far right, trays of fresh ginger, lemons and pink rose petals on shelves at the two sides, a wide EMPTY white tiled wall in the centre, a long clear pale marble worktop across the bottom third with a flat black cooking plate in its middle and nothing standing on it, no pots on the plate"
+    }
+   ]
+  },
+  {
+   "name": "stairs",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "slope",
+     "inset": 0.03,
+     "draw": "a sunny terraced tea garden on a gentle hillside seen exactly side-on: soft rows of rounded tea bushes rising slowly from the lower left to the upper right far in the background, a few tall slim trees at the far left, small red and yellow flowers, a huge clear light-blue sky filling the whole centre and top, a flat smooth pale stone terrace across the bottom fifth, no stairs, wide EMPTY middle"
+    },
+    {
+     "name": "meadow",
+     "inset": 0.03,
+     "draw": "a lonely wide mountain meadow high on a hillside seen exactly side-on in brilliant sunshine: short soft grass with tiny white, red and yellow flowers, one broad flat pale stone landing across the bottom quarter, completely EMPTY, a low stone wall far behind, endless layered blue hills and a little white mist far below, a gigantic clear sky, a feeling of nobody for miles, no stairs, no hut"
+    },
+    {
+     "name": "summit",
+     "inset": 0.03,
+     "draw": "the very top of a tall mountain above the clouds seen exactly side-on: a small flat round pale stone platform at the bottom centre, EMPTY, and below and behind it an endless bright sea of soft white and pale-peach clouds reaching to the horizon, a few distant blue peaks poking through, radiant blue sky with soft sun rays, sparkling clean air"
+    },
+    {
+     "name": "mountain",
+     "inset": 0.03,
+     "draw": "one very tall friendly smooth mountain seen complete from far away and exactly from the side on a sparkling morning: its foot with a tiny red-roofed ivory tea house at the lower left, one long straight even plain slope rising steadily from the lower left corner to a rounded peak at the upper right corner, meadows and tea gardens below, pale rock above, a ring of white clouds just below the peak, a big light-blue EMPTY sky filling the upper left half, no stairs, no path, no writing"
+    }
+   ]
+  }
+ ]
 }

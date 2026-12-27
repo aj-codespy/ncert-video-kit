@@ -1,19 +1,37 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "How Did One Billionaire Make the Whole Bus Rich?",
  "chapter": "11-kest1-05",
- "topic": "",
+ "topic": "Relative Position of Arithmetic Mean, Median and Mode",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-male",
  "speed": 1.05,
+ "budget": 2,
+ "ending": 7,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Arithmetic mean: the total, shared out equally",
+  "One extreme value can drag the mean far away from everybody",
+  "Median: the middle of the line, however far away the end is",
+  "Mode: the most frequent value, and which average answers which question"
+ ],
+ "mustSay": [
+  "average",
+  "arithmetic mean",
+  "extreme value",
+  "median",
+  "mode"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.6,
+  "0": 0.9,
+  "6": 1.0,
+  "8": 0.9,
+  "11": 1.0,
+  "14": 0.9,
+  "20": 1.0
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
+  "prompt": "Instrumental underscore for a dry, sunny comedy about a tea stop on a hill, no vocals, 112 BPM, F major. Accordion, pizzicato strings, clarinet, light tabla, upright bass, teaspoons on china as percussion. 0-10s grand little fanfare that trips over itself; 10-45s cosy bus-trip bounce; 45-60s one slow wheezing low note, then sly and elegant; 60-90s puffed-up and proud, then suddenly almost empty; 90-120s airy, climbing higher and higher, a single flute far above the clouds, one long comic silence; 120-165s neat tiptoe march, closing in from both sides, then warm and sure; 165-200s busy happy kitchen; 200-240s everybody together, a polite wink, one last teaspoon ting.",
   "dips": []
  }
 }

@@ -1,0 +1,23 @@
+A billionaire gets on a bus. Suddenly, the average passenger earns more than a crore a month, and nobody on board can pay for a cup of tea. How?
+Half an hour earlier: a normal bus on a cold hill. Zoya, the guide, has promised nine passengers hot tea. They stop for fifteen minutes. Not sixteen.
+Mrs Pinto runs the fairest tea house in the hills. You write down what you earn in a month. No names. Then tea costs one rupee for every thousand the average passenger earns.
+Nine slips stand on her staircase, ten thousand rupees a step. One on step two, two on three, three on four, two on five, one on six.
+She adds them up, and shares the total equally between nine. Forty thousand each. That is the arithmetic mean: step four. So tea costs forty rupees, and the kettle goes on.
+Then a very long car gives a very small cough, and dies. Its owner needs a lift. He makes buttons. You are probably wearing some of him.
+So, a tenth slip: ten crore a month. Mrs Pinto adds again, divides by ten, and turns her sign around. One tea: ten thousand and thirty-six rupees.
+But the average passenger is rich now! Everybody feels wonderful, until they open their purses. It is cash only here, and the cash has not heard the news.
+The billionaire never carries money. He has people for that. They are in the other car.
+Is the sum wrong? No, it is perfect. The mean is what each person would get if all the money were shared equally. But look around. Nobody is sharing.
+His slip is on step ten thousand, above the clouds. The mean uses every number, so one extreme value can drag it along, past step one thousand.
+So the average passenger lives up there. Let us go and say hello. Nobody. Just a goat.
+Leave him out, says Zoya. Mrs Pinto is shocked. He is cold, he is polite, and he is on the bus. You cannot delete a person because he spoils your sum.
+Then don't ask how much. Ask who is in the middle. Ten slips line up, smallest to biggest, and Zoya walks in from both ends.
+Two are left, the fifth and the sixth. Both say forty thousand, so halfway between them is forty thousand. That is the median.
+And the billionaire? Pay him ten times more, and he is still just the last in line. The median does not even turn its head.
+So to find a typical passenger, ask the median. The sign turns again. Forty rupees! Nine people cheer. One borrows forty rupees from Zoya.
+Five minutes left, one big pot. Ginger, lemon or rose? You cannot add flavours up and divide by ten. Mrs Pinto tried once. It tasted like a wet garden.
+So count hands. Rose, two. Lemon, three. Ginger, five. The one that turns up most often is the mode. Ginger it is.
+Is the mean useless, then? Never tell a cook that. Her guests eat two samosas each, on average. Ten guests, so fry twenty. The mean gives you the total back.
+All twenty are eaten. Two each, on average. But nobody had two. Nine people had one. One person had eleven.
+At first, mean, median and mode all stood on step four, like triplets. It took one extreme value to show that they answer three different questions.
+So when somebody tells you the average, ask which one. And then ask, very politely, who else is on the bus.
