@@ -85,19 +85,31 @@ async function cloud(film) {
     }));
   const {bucketName} = await L.getOrCreateBucket({region});
   const siteName = 'ncert-' + film.name;
-  const {serveUrl} = await L.deploySite({
+  const {serveUrl} = await again(() => L.deploySite({
     entryPoint: ENTRY,
     bucketName,
     region,
     siteName,
     options: {publicDir: pub(film), webpackOverride: withFilm(film.name), enableCaching: enableCaching()},
-  });
+  }));
   // the uploaded site can be read by anyone who has its address, so it is always removed afterwards
   const clean = async () => {
     free();
     await L.deleteSite({bucketName, siteName, region});
   };
   return {L, region, functionName, bucketName, serveUrl, clean};
+}
+
+/** on a weak connection single calls fail: try again before giving up on work that is already paid for */
+async function again(job, tries = 6) {
+  for (let i = 1; ; i++) {
+    try {
+      return await job();
+    } catch (e) {
+      if (i === tries || !/socket|ECONN|ETIMEDOUT|EPIPE|ENOTFOUND|EAI_AGAIN|network|timeout|fetch failed|aborted/i.test(`${e?.name} ${e?.code} ${e?.message}`)) throw e;
+      await new Promise((r) => setTimeout(r, 1500 * i));
+    }
+  }
 }
 
 /** a finished film can be 100 MB: after a dropped connection it goes on where it stopped */
@@ -146,7 +158,7 @@ async function cloudPart(c, film, out, frames, extra = {}) {
     ...extra,
   });
   for (;;) {
-    const p = await c.L.getRenderProgress({renderId, bucketName: c.bucketName, functionName: c.functionName, region: c.region});
+    const p = await again(() => c.L.getRenderProgress({renderId, bucketName: c.bucketName, functionName: c.functionName, region: c.region}));
     if (p.fatalErrorEncountered) throw new Error(JSON.stringify(p.errors[0]).slice(0, 600));
     if (p.done) {
       await fetchFilm(c, renderId, out);
@@ -179,7 +191,7 @@ export async function look(film, {times, inCloud, full} = {}) {
     let sum = 0;
     try {
       await pool(times, 14, async (t) => {
-        const s = await c.L.renderStillOnLambda({
+        const s = await again(() => c.L.renderStillOnLambda({
           region: c.region,
           functionName: c.functionName,
           serveUrl: c.serveUrl,
@@ -188,9 +200,9 @@ export async function look(film, {times, inCloud, full} = {}) {
           privacy: 'private',
           maxRetries: 1,
           ...opt(t),
-        });
+        }));
         sum += s.estimatedPrice.accruedSoFar;
-        await c.L.downloadMedia({bucketName: c.bucketName, region: c.region, renderId: s.renderId, outPath: path.join(dir, t + '.jpg')});
+        await again(() => c.L.downloadMedia({bucketName: c.bucketName, region: c.region, renderId: s.renderId, outPath: path.join(dir, t + '.jpg')}));
       });
     } finally {
       await c.clean();
