@@ -71,6 +71,8 @@ Time the words first, then make the music: the kit asks for the exact length. De
 "dips": [{"from": "3:how", "to": "3:end", "level": 0.35}]
 ```
 
+A scene that begins inside a quiet moment also opens without the whoosh and pop of the scene change. For a whole sad scene, use `"from": "7:start"`.
+
 The music service offers pieces from 45 seconds to 5 minutes, and does not always keep to the length it is asked for. If a piece is more than about 6% short, `mix` plays a matching part of it again, keeps the ending, and prints the second where it is joined. **Listen to that second.** Up to 6% is hidden by a small stretch.
 
 To use your own music, save it as `work/music.bin` (any audio format).
