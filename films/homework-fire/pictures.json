@@ -1,0 +1,119 @@
+{
+ "palette": "clear sky blue and coral as the two hero colours, warm white, soft cream, butter yellow, lilac shade, with navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "about": "Two people with fixed clothes; five figures in the top row and five in the bottom row. THE STUDENT: a slim, good-looking Indian boy of sixteen, thick black wavy hair that is a little messy but clean, a plain navy-blue zip hoodie worn open over a plain white T-shirt, light grey slim trousers, plain white trainers. THE MOTHER: an elegant Indian woman of about forty-five, black hair in a loose low bun, a knee-length coral silk kurta with a thin cream border, cream slim trousers, small diamond stud earrings, flat tan leather slippers. Polished, well-groomed, good-looking; warm natural skin, big round head, clean stylish modern clothes. Identical in face, size, hair and clothes in every drawing. In drawings 1 to 4 the student sits on the same small cream swivel chair. All hands are empty: no paper, pencil, glass, phone or book is drawn. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "wait",
+     "draw": "the student sitting on the small cream swivel chair, facing the viewer, back very straight, arms folded, chin up, expecting something to happen"
+    },
+    {
+     "name": "write",
+     "draw": "the student sitting on the same chair, facing the viewer, leaning far forward, one hand low in front of his chest with the fingers closed as if around a pencil, the other forearm lying flat in front of him, head bent down, busy"
+    },
+    {
+     "name": "slump",
+     "draw": "the student sitting on the same chair, facing the viewer, bent forward, both elbows out in front of him at chest height, both fists under his chin, shoulders sagging, bored"
+    },
+    {
+     "name": "admire",
+     "draw": "the student sitting on the same chair, turned three-quarters to the right, one hand raised to eye level with thumb and first finger pinched as if holding up a thin pencil, the other hand on his knee, very pleased with himself"
+    },
+    {
+     "name": "read",
+     "draw": "the student standing, turned three-quarters to the right, both hands in front of his chest with the fingers curled as if holding a sheet of paper by its sides, head tilted down towards it"
+    },
+    {
+     "name": "run",
+     "draw": "the student seen from the side running hard to the right as if up a steep slope, body leaning far forward, one knee high, elbows bent"
+    },
+    {
+     "name": "stroll",
+     "draw": "the student seen from the side walking easily to the right, relaxed long step, both hands in the pockets of his hoodie, head up"
+    },
+    {
+     "name": "enter",
+     "draw": "the mother standing, turned three-quarters to the left, one arm stretched out to the side at waist height with the hand closed as if around a door handle, the other hand in front of her with fingers curled as if around a glass, calm"
+    },
+    {
+     "name": "set",
+     "draw": "the mother standing, turned three-quarters to the left, bending a little forward, one arm stretched forward and down as if putting something on a table, the other arm relaxed at her side"
+    },
+    {
+     "name": "leave",
+     "draw": "the mother seen from the side walking calmly to the right, one hand raised to shoulder height with the fingers curled as if holding a flat phone, head turned back over her shoulder to the viewer"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Three of the scenes are in one elegant modern Indian flat with white walls, pale oak and sky-blue and coral accents. Every book has a blank spine, every screen and picture frame is plain.",
+   "items": [
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a student's study late in the evening with every lamp on, so the white room is flooded with clean bright light, seen straight on: a very wide window in the middle with a clear luminous blue evening sky and hundreds of tiny golden city windows, slim white shelves with plants and blank books at both sides, round glass ceiling lamps, a wide pale-oak desk running straight across the bottom quarter from edge to edge, its top completely clear",
+     "blur": 9
+    },
+    {
+     "name": "morning",
+     "inset": 0.03,
+     "draw": "exactly the same study from exactly the same viewpoint as the TOP LEFT scene, the same window, shelves, plants, lamps and clear desk in the same positions, but early on a sunny morning: pale blue sky with small white clouds, the city in sunshine, long soft sunbeams across the white wall and the desk, lamps off"
+    },
+    {
+     "name": "doorway",
+     "inset": 0.03,
+     "draw": "the other side of a bright modern study seen straight on: a white wall with a wide OPEN empty doorway exactly in the middle, no door in it, a sunny-looking warm white corridor with a round mirror and a tall plant beyond, a low pale-oak cabinet on the left, a sky-blue armchair on the right, flat pale wooden floor across the bottom quarter"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a bright modern designer kitchen in the daytime seen straight on: on the right a tall rounded sky-blue fridge with its door wide open, clean white EMPTY glass shelves lit up inside, on the left a sunny window with herbs in pots, white tiles and pale-oak cupboards in the middle, a wide white stone counter straight across the bottom quarter, its top completely clear"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "pageland",
+     "inset": 0.03,
+     "draw": "the surface of a sheet of white paper imagined from very close as a huge pale landscape, seen side-on: long smooth rounded cream and white fibres as thick as tree trunks, crossing and looping over each other into low hills and arches, soft lilac shade between them, a few faint sky-blue threads, a big bright pale-blue sky above, a flat smooth cream plain across the bottom quarter, wide empty middle",
+     "blur": 9
+    },
+    {
+     "name": "meadow",
+     "inset": 0.03,
+     "draw": "a wide open pastel valley on a fresh cool morning seen side-on: a big pale-blue sky with small white clouds filling the upper half, very far low mint and lilac hills along the horizon, blossoming trees only at the far left and far right edges, a completely EMPTY middle, flat short light-green grass straight across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "pass",
+     "inset": 0.03,
+     "draw": "a gentle sunny garden pass seen side-on: a smooth pale path running straight across the bottom quarter, low rounded flower banks in coral and yellow behind it, a small elegant white footbridge far away, tall soft sky-blue cliffs only at the far left and right edges, bright open sky in the middle"
+    },
+    {
+     "name": "archive",
+     "inset": 0.03,
+     "draw": "an elegant bright reading room of an old library seen straight on in full daylight: tall arched windows with trees and sunshine outside, white columns, pale shelves with neat stacks of plain blank paper and blank boxes, a rolling ladder, a round skylight, a long pale marble table straight across the bottom quarter, its top completely clear"
+    }
+   ]
+  }
+ ]
+}

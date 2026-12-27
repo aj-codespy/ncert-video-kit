@@ -1,13 +1,19 @@
 {
  "title": "Why Hasn't Your Homework Caught Fire?",
  "chapter": "12-lech1-03",
- "topic": "Activation Energy, Effective Collisions and Catalysts",
+ "topic": "Temperature Dependence of the rate of a reaction",
  "language": "en",
  "voice": "american-male",
  "speed": 1.05,
  "budget": 2,
  "ending": 7.5,
  "look": "bright",
+ "concepts": [
+  "A reaction that can happen may still be far too slow to see",
+  "Molecules must collide the right way round and with enough energy: the activation energy is the hill",
+  "Ten degrees warmer lets far more molecules over the same hill",
+  "A catalyst opens another path with a lower hill, to the same end"
+ ],
  "mustSay": [
   "chemical kinetics",
   "proper orientation",
@@ -20,10 +26,10 @@
   "default": 0.7,
   "0": 0.9,
   "3": 0.9,
-  "10": 1.1,
-  "15": 0.9
+  "11": 1.1,
+  "17": 0.9
  },
  "music": {
-  "prompt": "Instrumental underscore, no vocals, for a student at midnight and the crowd on the surface of his page, 108 BPM, B-flat major. Lounge piano, lazy double bass, glass marimba, toy percussion, soft trombone. 0-30s late, sleepy, hopeful; 30-85s crowded and bouncing, runs that climb and slide back; 85-105s a shade warmer and quicker; 105-125s silence, a door, then a smooth sure groove; 125-165s busy and proud; 165-210s calm night, one last run that rolls back down."
+  "prompt": "Instrumental underscore, no vocals, for a student at midnight and the crowd on the surface of his page, 108 BPM, B-flat major. Lounge piano, lazy double bass, glass marimba, toy percussion, soft trombone. 0-38s late, sleepy, hopeful, with short expectant stops; 38-122s crowded and bouncing, runs that climb, slip and slide back; 122-144s a shade warmer and quicker; 144-152s nearly silent, a clock and one held note as a door opens; 152-196s a smooth, sure, easy groove; 196-212s tidy and proud; 212-236s calm night turning to morning, one last run that climbs and rolls back down, then a clean final chord."
  }
 }
