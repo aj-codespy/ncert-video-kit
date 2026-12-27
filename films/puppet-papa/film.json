@@ -1,0 +1,32 @@
+{
+ "title": "Why Can't a Puppet Say Papa?",
+ "chapter": "8-hsde1-13",
+ "topic": "Where Each Sound Is Made: Sthana and Karana",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.0,
+ "budget": 2,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "sthana",
+  "karana",
+  "throat",
+  "palate",
+  "roof",
+  "teeth",
+  "lips",
+  "nose"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 1.0,
+  "2": 0.9,
+  "12": 0.9,
+  "14": 1.3,
+  "16": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a rude little puppet king and the map inside a mouth, 110 BPM, G minor to G major. Bassoon for the king, tabla syllables without words, vibraphone, plucked strings. 0-25s a variety show with one thing going wrong; 25-45s a secret map opens; 45-95s five steps, each one brighter and higher; 95-125s puzzle solving; 125-145s drum roll, stop; 145-200s big show ending, then five quiet notes going back down."
+ }
+}
