@@ -13,35 +13,35 @@
    "refs": [
     "kit/style/people.jpg"
    ],
-   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced. One Indian family and their steward, with fixed clothes. NINA (the first five drawings): an Indian girl of seventeen, slim, glossy black hair in a neat high bun with a thin gold pin, a cherry-red sleeveless tailored waistcoat buttoned over an ivory silk knee-length kurta with long sleeves, slim ivory trousers, cherry-red flat shoes, small gold earrings. GRANDFATHER (the next two drawings): a tall handsome Indian man of eighty, thick wavy silver hair combed back, a cream silk knee-length sherwani jacket with small gold buttons and a navy silk pocket square, navy trousers, polished brown shoes, completely clean-shaven smooth face with no moustache and no beard, no glasses. THE STEWARD (three drawings): a tall slim Indian man of about forty, sleek side-parted black hair, clean-shaven, a perfectly fitted powder-blue tailcoat over a white waistcoat and white shirt, small navy bow tie, white gloves, navy trousers, shiny black shoes. THE AUNT (three drawings): a stately, elegant Indian woman of about fifty-five, very upright, black hair with one silver streak in a low sculpted bun, a plum-purple silk saree with a wide gold border, a gold blouse with elbow-length sleeves, a pearl necklace, gold high-heeled sandals. A COUPLE (one drawing of two people standing close together, counted as one figure): an elegant Indian aunt of about forty-five with a shoulder-length black bob in a peach silk saree, and an elegant Indian uncle of about fifty with short grey hair in a light grey suit. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair. Each person is identical in face, size, hair and clothes in every drawing. No one wears green. All hands are empty: no props, plates, trays or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced. One Indian family and their steward, with fixed clothes. NINA (the first five drawings): an Indian girl of seventeen, slim, glossy black hair in a neat high bun with a thin gold pin, a cherry-red sleeveless tailored waistcoat buttoned over an ivory silk knee-length kurta with long sleeves, slim ivory trousers, cherry-red flat shoes, small gold earrings. GRANDFATHER (the next two drawings): a tall handsome Indian man of eighty, thick wavy silver hair combed back, a cream silk knee-length sherwani jacket with small gold buttons and a navy silk pocket square, navy trousers, polished brown shoes, completely clean-shaven smooth face with no moustache and no beard, no glasses. THE STEWARD (three drawings): a tall slim Indian man of about forty, sleek side-parted black hair, clean-shaven, a perfectly fitted powder-blue tailcoat over a white waistcoat and white shirt, small navy bow tie, white gloves, navy trousers, shiny black shoes. THE AUNT (three drawings): a stately, elegant Indian woman of about fifty-five, very upright, black hair with one silver streak in a low sculpted bun, a plum-purple silk saree with a wide gold border, a gold blouse with elbow-length sleeves, a pearl necklace, gold high-heeled sandals. A COUPLE (one drawing of two people standing close together, counted as one figure): an elegant Indian aunt of about forty-five with a shoulder-length black bob in a peach silk saree, and an elegant Indian uncle of about fifty with short grey hair in a light grey suit. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair. Each person is identical in face, size, hair and clothes in every drawing: Nina ALWAYS has one high bun with a gold pin and never plaits or loose hair, ALWAYS sleeves down to the wrists and a kurta down to the knees; Grandfather's jacket ALWAYS reaches his knees. No one wears green. All hands are empty: no props, plates, trays or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
    "items": [
     {
      "name": "ninawork",
-     "draw": "Nina, turned three-quarters to the right, leaning forward from the hips, both arms stretched forward and down at waist height with curved fingers as if typing on a desk, fully concentrated"
+     "draw": "Nina, turned three-quarters to the right, leaning forward from the hips, both arms stretched forward and down at waist height with curved fingers as if typing on a desk, fully concentrated; her hair in the same high bun on top of her head with the gold pin showing, no plaits, long ivory sleeves to the wrists, knee-length kurta"
     },
     {
      "name": "ninapress",
-     "draw": "Nina, turned three-quarters to the right, one arm stretched out in front of her with one finger pointing down as if about to press a large button, the other hand on her hip, chin high, sure of herself"
+     "draw": "Nina, turned three-quarters to the right, one arm stretched out in front of her with one finger pointing down as if about to press a large button, the other hand on her hip, chin high, sure of herself; her hair in the same high bun on top of her head with the gold pin showing, no plaits, long ivory sleeves to the wrists, knee-length kurta"
     },
     {
      "name": "ninashock",
-     "draw": "Nina, facing the viewer, leaning back on one foot, both hands spread open beside her cheeks without touching them, shoulders up, completely horrified"
+     "draw": "Nina, facing the viewer, leaning back on one foot, both hands spread open beside her cheeks without touching them, shoulders up, completely horrified; her hair in the same high bun on top of her head with the gold pin showing, no plaits, long ivory sleeves to the wrists, knee-length kurta"
     },
     {
      "name": "ninaplead",
-     "draw": "Nina, seen from the side facing right, knees a little bent, palms pressed together in front of her chest, head tilted, asking very politely for a favour"
+     "draw": "Nina, seen from the side facing right, knees a little bent, palms pressed together in front of her chest, head tilted, asking very politely for a favour; her hair in the same high bun on top of her head with the gold pin showing, no plaits, long ivory sleeves to the wrists, knee-length kurta"
     },
     {
      "name": "ninahide",
-     "draw": "Nina, facing the viewer, feet apart, both arms stretched straight out to the sides with open palms turned backwards, as if hiding something large behind her, pretending to be calm"
+     "draw": "Nina, facing the viewer, feet apart, both arms stretched straight out to the sides with open palms turned backwards, as if hiding something large behind her, pretending to be calm; her hair in the same high bun on top of her head with the gold pin showing, no plaits, long ivory sleeves to the wrists, knee-length kurta"
     },
     {
      "name": "grandlaugh",
-     "draw": "Grandfather, turned three-quarters to the left, leaning back with laughter, one hand flat on his stomach, the other arm stretched out to the left at waist height with one finger pointing"
+     "draw": "Grandfather, turned three-quarters to the left, leaning back with laughter, one hand flat on his stomach, the other arm stretched out to the left at waist height with one finger pointing; the same cream jacket down to his knees"
     },
     {
      "name": "grandstand",
-     "draw": "Grandfather, facing the viewer, standing proudly for a photograph, back straight, one hand on the lapel of his jacket, the other arm relaxed a little away from his body"
+     "draw": "Grandfather, facing the viewer, standing proudly for a photograph, back straight, one hand on the lapel of his jacket, the other arm relaxed a little away from his body; the same cream jacket down to his knees"
     },
     {
      "name": "stewserve",
