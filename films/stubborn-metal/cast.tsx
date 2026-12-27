@@ -33,13 +33,13 @@ export type PoseId = keyof typeof POSES;
 export const {Kid, at} = makePeople(POSES as Record<PoseId, Person>, 'malhotra_proud');
 /* where the drawn mouth goes on each painted face: x, y, width, angle (picture pixels) */
 const MOUTH: Record<PoseId, [number, number, number, number]> = {
-  malhotra_proud: [545, 220, 32, 0],
-  malhotra_point: [404, 214, 20, -6],
-  malhotra_slump: [140, 238, 20, 4],
-  anya_torch: [298, 211, 22, 0],
-  anya_throw: [468, 211, 22, 0],
-  rao_explain: [283, 214, 24, 0],
-  rao_smile: [207, 222, 26, 0],
+  malhotra_proud: [545, 222, 48, 0],
+  malhotra_point: [404, 215, 30, -6],
+  malhotra_slump: [140, 240, 32, 4],
+  anya_torch: [298, 213, 34, 0],
+  anya_throw: [468, 213, 34, 0],
+  rao_explain: [283, 216, 36, 0],
+  rao_smile: [207, 224, 40, 0],
 };
 /* the hands that hold things, in picture pixels */
 export const HAND = {
@@ -75,7 +75,7 @@ export const Who: React.FC<{t: number; id: PoseId; x: number; y: number; gh: num
         ) : mood === 'laugh' ? (
           <path d={`M${-mw * 0.6} -2Q0 ${mw * 0.9} ${mw * 0.6} -2Z`} fill="#6b2230" stroke={POSES[id].lips} strokeWidth={3} strokeLinejoin="round" />
         ) : (
-          <path d={`M${-mw / 2} ${-smile * 2}Q0 ${smile * mw * 0.42} ${mw / 2} ${-smile * 2}`} stroke={POSES[id].lips} strokeWidth={Math.max(4.5, mw * 0.16)} fill="none" strokeLinecap="round" />
+          <path d={`M${-mw / 2} ${-smile * 2}Q0 ${smile * mw * 0.42} ${mw / 2} ${-smile * 2}`} stroke={POSES[id].lips} strokeWidth={Math.max(5, mw * 0.17)} fill="none" strokeLinecap="round" />
         )}
       </g>
       {glasses &&
@@ -590,7 +590,7 @@ export const Coconut: React.FC<{t: number; x: number; y: number; r?: number; fee
         fill={feel === 'fly' ? '#5a1a0a' : 'none'}
       />
       {tag > 0 && (
-        <g transform={`translate(34 30) scale(${tag})`}>
+        <g transform={`translate(38 32) scale(${tag * 1.35})`}>
           <circle r={19} fill="url(#pElec)" stroke={NAVY} strokeWidth={3.5} />
           <text textAnchor="middle" y={9} fontFamily={fontFamily} fontWeight={800} fontSize={28} fill={NAVY}>
             e
@@ -752,9 +752,9 @@ export const Trophy: React.FC<{x: number; y: number; s?: number; tag?: string; o
       <path d="M-44 -186Q-44 -120 -10 -100" stroke="#fff6c8" strokeWidth={9} fill="none" opacity={0.8} strokeLinecap="round" />
       {tag && (
         <g transform="rotate(12 60 -60)">
-          <path d="M40 -76L64 -100H150V-52H64Z" fill="#fffaf0" stroke={INK} strokeWidth={4} />
+          <path d="M40 -76L66 -106H184V-46H66Z" fill="#fffaf0" stroke={INK} strokeWidth={4} />
           <circle cx={62} cy={-76} r={6} fill={INK} />
-          <Txt x={106} y={-64} s={30} c="#c4122e">
+          <Txt x={124} y={-61} s={42} c="#c4122e">
             {tag}
           </Txt>
         </g>
