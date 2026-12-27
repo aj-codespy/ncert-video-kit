@@ -62,7 +62,7 @@ const S0: React.FC<T> = ({t}) => {
         })}
       </Place>
       <Layer v={v} d={1}>
-        <Man t={t} id="dmitri_host" x={440} y={1075} gh={700} mood={t > els ? 'happy2' : t > flames ? 'shock' : 'happy'} lx={0.4} a={sn(t, 3) * 1} />
+        <Man t={t} id="dmitri_host" o={1 - pr(t, wd(0, 'One') - 0.2, flames - 0.4) + pr(t, els - 0.9, els - 0.4)} x={440} y={1075} gh={700} mood={t > els ? 'happy2' : t > flames ? 'shock' : 'happy'} lx={0.4} a={sn(t, 3) * 1} />
       </Layer>
       <Motes t={t} n={30} c="#fff4c8" r={3.4} o={0.6} />
       <Pop t={t} a={0.6} b={3.0} x={960} y={160} s={110} c={GOLD}>
@@ -182,7 +182,8 @@ const S2: React.FC<T> = ({t}) => {
     per = wd(2, 'periodic');
   const at3 = [li, so, po];
   const v = fly(t, [
-    [L(2) - 0.6, 2350, 560, 1.0],
+    [L(2) - 0.8, 2350, 560, 1.0],
+    [L(2) + 0.3, 2350, 560, 1.0],
     [wd(2, 'column') - 0.4, 1780, 480, 0.66],
     [li - 0.5, 1700, 480, 0.68],
     [li - 0.1, 700, 540, 1.0],
@@ -513,6 +514,7 @@ const S5: React.FC<T> = ({t}) => {
       </BigCard>
       {/* one place after aluminium: a little arrow of seats */}
       <g opacity={pr(t, after - 0.3, after + 0.1) * (1 - pr(t, si - 0.1, si + 0.3))} transform="translate(520 190)">
+        <rect x={-270} y={-140} width={510} height={240} rx={30} fill="#fffaf0" stroke={GOLD} strokeWidth={5} opacity={0.94} />
         <TopCard t={t} x={-150} y={0} sym="Al" s={1} weight={false} />
         <Saved t={t} x={110} y={0} s={1} name="eka-Al" pulse={1} />
         <path d="M-70 -70Q-20 -120 40 -70" stroke={GOLD} strokeWidth={8} fill="none" strokeLinecap="round" />
@@ -718,14 +720,14 @@ const S7: React.FC<T> = ({t}) => {
           <Ribbon t={t} a={wd(7, 'Lecoq') - 0.2} b={gal - 0.2} x={760} y={960} s={40} sub="French chemist">
             Paul-Émile Lecoq de Boisbaudran
           </Ribbon>
-          <Pop t={t} a={gal} b={melts - 0.1} x={720} y={200} s={100} c="#fff" edge={NEVA}>
+          <Pop t={t} a={gal} b={melts - 0.1} x={960} y={130} s={100} c="#fff" edge={NEVA}>
             gallium
           </Pop>
-          <Pop t={t} a={france} b={melts - 0.1} x={720} y={330} s={58} c="#fff" edge="#d8283a">
+          <Pop t={t} a={france} b={melts - 0.1} x={960} y={250} s={58} c="#fff" edge="#d8283a">
             Gallia = France
           </Pop>
-          <Pop t={t} a={melts + 0.2} b={LE(7) + 0.6} x={700} y={190} s={84} c="#fff" edge={NEVA}>
-            melts at 30 °C
+          <Pop t={t} a={melts + 0.2} b={LE(7) + 0.6} x={960} y={140} s={84} c="#fff" edge={NEVA}>
+            melts at 29.8 °C
           </Pop>
           <g opacity={pr(t, melts, melts + 0.4)}>
             <text x={1830} y={1040} textAnchor="end" fontFamily={fontFamily} fontWeight={800} fontSize={30} fill="#fff" stroke={NAVY} strokeWidth={6} paintOrder="stroke">
@@ -1070,8 +1072,8 @@ const S11: React.FC<T> = ({t}) => {
   const v = fly(t, [[L(11) - 0.4, 960, 560, 1.05], [ar, 1100, 520, 1.2], [reacts + 0.3, 1000, 560, 1.15], [room - 0.4, 1150, 480, 1.35], [pct, 1200, 460, 1.4], [fam - 0.4, 1300, 560, 1.12], [LE(11) + 0.7, 1300, 570, 1.1]]);
   const home = pr(t, room - 0.5, room, eio),
     toSeat = pr(t, col - 0.2, col + 0.6, eio);
-  const ax = mix(mix(mix(2100, 1180, pr(t, L(11) + 0.2, ar, eo)) + sn(t, 3.2) * 30, 1264, home), 1660, toSeat),
-    ay = mix(mix(460 + sn(t, 2.6, 0.2) * 24, 426, home), 600 - 70, toSeat);
+  const ax = mix(mix(mix(2100, 1180, pr(t, L(11) + 0.2, ar, eo)) + sn(t, 3.2) * 30, 1264, home), 1555, toSeat),
+    ay = mix(mix(460 + sn(t, 2.6, 0.2) * 24, 426, home), 560, toSeat);
   const grid = pr(t, room - 0.3, room + 0.4) * (1 - pr(t, fam - 0.5, fam - 0.1));
   return (
     <g>
@@ -1085,11 +1087,11 @@ const S11: React.FC<T> = ({t}) => {
           <g>
             {['Na', 'Cl'].map((sym, i) => {
               const q = pr(t, reacts - 0.4 + i * 0.25, reacts + 0.2 + i * 0.25, back);
-              return <TentCard key={sym} t={t} x={mix(-200, 700 + i * 200, q)} y={930 - Math.abs(sn(t, 0.5, i * 0.3)) * 40} s={1.15} sym={sym} feel={t > wd(11, 'nobody', 2) ? 'worry' : 'happy'} look={1} seed={i} />;
+              return <TentCard key={sym} t={t} x={mix(-200, 700 + i * 200, q)} y={870 - Math.abs(sn(t, 0.5, i * 0.3)) * 40} s={1.1} sym={sym} feel={t > wd(11, 'nobody', 2) ? 'worry' : 'happy'} look={1} seed={i} />;
             })}
           </g>
         )}
-        <Argon t={t} x={ax} y={ay} r={A ? 70 : mix(30, 26, toSeat)} look={A && t > reacts ? 1 : -0.3} mood={A && t > reacts ? 'sly' : 'calm'} label={A} />
+        <Argon t={t} x={ax} y={ay} r={A ? 70 : mix(30, 34, toSeat)} look={A && t > reacts ? 1 : -0.3} mood={A && t > reacts ? 'sly' : 'calm'} label={A} />
         {/* one in every hundred bits of air is argon */}
         {grid > 0 && (
           <g opacity={grid}>
@@ -1209,7 +1211,7 @@ const S13: React.FC<T> = ({t}) => {
     io = wd(13, 'iodine'),
     falls = wd(13, 'falls'),
     mod = wd(13, 'modern');
-  const v = fly(t, [[L(13) - 0.4, 960, 560, 1.0], [num - 0.2, 960, 560, 1.02], [at + 0.5, 1150, 800, 1.35], [io - 0.3, 1320, 880, 1.7], [falls + 0.8, 1320, 870, 1.75], [mod - 0.3, 960, 610, 1.0], [LE(13) + 0.7, 960, 600, 1.02]]);
+  const v = fly(t, [[L(13) - 0.4, 760, 420, 1.3], [hen, 900, 500, 1.15], [num - 0.2, 960, 560, 1.02], [at + 0.5, 1150, 800, 1.35], [io - 0.3, 1320, 880, 1.7], [falls + 0.8, 1320, 870, 1.75], [mod - 0.3, 960, 610, 1.0], [LE(13) + 0.7, 960, 600, 1.02]]);
   const wave = (s: string) => {
     const z = EL[s][1];
     return pr(t, num - 0.2 + z * 0.03, num + 0.2 + z * 0.03, lin);
@@ -1220,6 +1222,13 @@ const S13: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Cloth t={t} v={v}>
+        {/* Moseley's X-rays read every guest, row by row */}
+        {t > hen - 0.3 && t < num + 0.6 && (
+          <g opacity={pr(t, hen - 0.3, hen) * (1 - pr(t, num + 0.1, num + 0.6))} style={{mixBlendMode: 'screen'}}>
+            <rect x={200} y={mix(80, 1000, pr(t, hen, num, lin)) - 50} width={1500} height={100} rx={50} fill="#bfe8ff" opacity={0.7} />
+            <rect x={200} y={mix(80, 1000, pr(t, hen, num, lin)) - 8} width={1500} height={16} rx={8} fill="#ffffff" />
+          </g>
+        )}
         <Plan t={t} filled={() => 1} num={wave} weight={t < at + 0.6} glow={(s) => (s === 'Te' || s === 'I' ? 0.6 * pr(t, io - 0.3, io) : 0)} feel={(s) => (s === 'I' && t > falls ? 'happy' : 'none')} />
         <g opacity={pr(t, falls - 0.2, falls + 0.3) * (1 - pr(t, mod - 0.5, mod - 0.1))}>
           <path d={`M${tx} ${ty + 70}Q${(tx + ix) / 2} ${ty + 140} ${ix - 10} ${iy + 74}`} stroke={ROSE} strokeWidth={9} fill="none" strokeLinecap="round" />
@@ -1262,7 +1271,7 @@ const S14: React.FC<T> = ({t}) => {
     Y0 = 150;
   const mdXY: [number, number] = [X0 + 15 * CELL + CELL / 2, Y0 + (9 - 0.6) * CELL * 1.18 + CELL / 2];
   const v = fly(t, [[L(14) - 0.4, 700, 400, 1.55], [hund, 760, 420, 1.45], [every - 0.2, 960, 520, 1.12], [nine - 0.3, 960, 540, 1.08], [saved - 0.3, mdXY[0], mdXY[1], 1.9], [el + 0.4, mdXY[0], mdXY[1] + 20, 2.0], [md - 0.6, 1180, 640, 1.22], [LE(14) + 2, 1150, 620, 1.16], [LE(14) + 7, 1130, 610, 1.2]]);
-  const taken = (z: number) => (z === 101 ? pr(t, saved - 0.2, saved + 0.3) : pr(t, hund - 0.6 + z * 0.022, hund - 0.3 + z * 0.022));
+  const taken = (z: number) => pr(t, hund - 0.6 + z * 0.019, hund - 0.3 + z * 0.019);
   const ghost = pr(t, md - 0.4, md + 0.8);
   return (
     <g>
@@ -1286,8 +1295,11 @@ const S14: React.FC<T> = ({t}) => {
         )}
       </Layer>
       <Motes t={t} n={30} c="#fff6d8" r={3.4} o={0.6} />
-      <Pop t={t} a={hund + 0.2} b={every + 1.4} x={960} y={1000} s={100} c={GOLD}>
-        118 chairs, all taken
+      <Pop t={t} a={hund + 0.2} b={every - 0.1} x={960} y={1000} s={100} c={GOLD}>
+        118 chairs
+      </Pop>
+      <Pop t={t} a={every} b={nine - 0.2} x={960} y={1000} s={100} c={GOLD}>
+        every one taken
       </Pop>
       <Pop t={t} a={nine} b={el - 0.1} x={960} y={990} s={110} c={GOLD}>
         1955
