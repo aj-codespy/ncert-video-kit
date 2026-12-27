@@ -1,0 +1,131 @@
+{
+ "palette": "clear sky blue as the hero colour, crisp white, butter yellow, coral red, soft leaf green, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "rows": 2,
+   "size": "4K",
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Six figures in the top row and six in the bottom row. Three people with fixed clothes. NIKHIL (five drawings): a tall slim handsome Indian man of about thirty-five, thick wavy black hair, clean-shaven, a sky-blue knitted button-up cardigan over a crisp white T-shirt, slim navy trousers, plain white sneakers. THE ACTOR (five drawings): an elegant trim Indian man of about sixty, neatly combed silver hair, clean-shaven, exactly the same sky-blue knitted button-up cardigan as Nikhil but over a cream collared shirt, cream trousers, plain white sneakers. REVA (two drawings): a stylish Indian woman of about thirty, black hair in a short sleek bob, a coral-red linen jumpsuit with rolled-up sleeves and a white belt, small gold hoop earrings, tan leather boots. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. Nobody wears spectacles or a hat. No beards or moustaches. IMPORTANT: hands are always empty: no racket, shuttlecock, camera, paper, pen, bag, keys, umbrella or chair drawn. Clear gaps between arms and body. No green anywhere on the people. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "recite",
+     "draw": "NIKHIL turned three-quarters to the right, chin lifted, one hand flat on his heart, the other arm stretched out gracefully in front of him with an open palm, as if reciting the most beautiful poem in the world"
+    },
+    {
+     "name": "order",
+     "draw": "NIKHIL facing the viewer, leaning forward, both arms thrown up and wide with open hands and spread fingers, calling for more, more, more"
+    },
+    {
+     "name": "write",
+     "draw": "NIKHIL seen from the side facing right, in a sitting position with knees bent as if on a chair that is not drawn, head bent down, one hand in front of him at waist height with the fingers closed as if writing with a pen that is not drawn, the other hand resting on his knee"
+    },
+    {
+     "name": "quiet",
+     "draw": "NIKHIL turned three-quarters to the left, standing very still, shoulders low, head tilted down as if looking at something on the ground beside him, one arm hanging, the other hand holding his own elbow"
+    },
+    {
+     "name": "play",
+     "draw": "NIKHIL turned three-quarters to the left, playing badminton, one arm swung high above his head with a closed fist as if holding a racket that is not drawn, the other arm out for balance, weight on the back foot, front heel lifted, alive"
+    },
+    {
+     "name": "cut",
+     "draw": "REVA turned three-quarters to the left, one arm stretched straight out in front of her with a flat open palm as a stop sign, the other hand on her hip, very calm"
+    },
+    {
+     "name": "stand",
+     "draw": "THE ACTOR facing the viewer, standing perfectly straight and still, arms hanging a little away from his sides, chin level, waiting to be told what to do"
+    },
+    {
+     "name": "declaim",
+     "draw": "THE ACTOR facing the viewer, down on one knee, head thrown back, one arm stretched up to the sky with spread fingers, the back of the other hand pressed to his forehead, hugely overacting"
+    },
+    {
+     "name": "walk",
+     "draw": "THE ACTOR seen from the side walking to the right with a long unhurried step, arms swinging gently, one hand closed as if carrying a racket that is not drawn"
+    },
+    {
+     "name": "serve",
+     "draw": "THE ACTOR seen from the side facing right, serving in badminton, one foot forward, the front arm held out at waist height with thumb and finger pinched as if about to drop a shuttlecock that is not drawn, the back arm low behind him with a closed fist as if holding a racket that is not drawn"
+    },
+    {
+     "name": "offer",
+     "draw": "THE ACTOR seen from the side facing right, standing upright, one arm stretched out straight in front of him at chest height with a closed fist as if holding out something by its handle for another person to take, the other arm relaxed, warm and patient"
+    },
+    {
+     "name": "aim",
+     "draw": "REVA seen from the side facing right, knees slightly bent, leaning forward, both hands raised in front of her at chest height with curled fingers as if turning a camera on a stand that is not drawn, concentrating"
+    }
+   ]
+  },
+  {
+   "name": "house",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lounge",
+     "inset": 0.03,
+     "draw": "a bright elegant modern Indian living room used by a small film crew in the morning, seen exactly straight on: a very large window in the middle with a sunny blue sky and treetops, a wide EMPTY pale wall to the right of it, a low white sofa at the far left, one yellow armchair at the far right, two tall studio lamps on thin stands standing unlit far behind, a high white ceiling with a simple round lamp, a smooth pale wooden floor across the whole bottom quarter, completely clear",
+     "blur": 9
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a beautiful sunlit modern kitchen seen side-on: white cabinets, butter-yellow tiles, a clean marble counter along the far left with a bowl of lemons, a wide EMPTY white wall in the middle, at the right a tall wide open glass door with bright garden light falling in, smooth pale stone floor across the whole bottom quarter, completely clear",
+     "blur": 9
+    },
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "draw": "an elegant sunny garden terrace just outside a modern white house seen side-on: at the left the white outside wall with a tall wide open glass door, in the middle a wide EMPTY view over clipped lawn to flowering coral bougainvillea and big round trees, blue sky with small white clouds, smooth pale stone paving across the whole bottom quarter, completely clear"
+    },
+    {
+     "name": "court",
+     "inset": 0.03,
+     "draw": "a private outdoor badminton court beside a garden in warm golden early-evening sunlight, seen exactly side-on: a flat smooth soft blue-green court fills the whole bottom third, completely EMPTY, with only two or three thin straight white lines, NO net, NO posts, NO rackets; behind it a low clipped hedge, big round trees full of golden light, one simple white wooden bench at the far left, a very wide EMPTY pale peach and light-blue sky, bright and calm",
+     "lit": true
+    }
+   ]
+  },
+  {
+   "name": "away",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "station",
+     "inset": 0.03,
+     "draw": "a grand, spotless, completely empty old railway station in bright morning sun seen straight on: white iron arches and a glass roof, two empty platforms with empty rails running away in the middle, a big round clock without numbers or hands high up, hanging flower baskets, a wide smooth cream platform across the whole bottom quarter, no train, no people, one large blank dark board hanging at the top centre"
+    },
+    {
+     "name": "beach",
+     "inset": 0.03,
+     "draw": "a wide clean beach on a sunny day seen straight on: turquoise sea with small white waves, a few leaning palm trees at the far left, big blue sky with soft clouds, a very wide EMPTY middle, smooth pale sand across the whole bottom quarter, no people, no boats, no umbrellas"
+    },
+    {
+     "name": "mind",
+     "inset": 0.03,
+     "draw": "a dreamy bright place that is the inside of a thought: soft round pale-blue and cream clouds like rooms, floating open white windows and small curved white staircases, long curling ribbons of blank cream paper drifting between them, warm butter-yellow light from the centre, a wide EMPTY middle, a smooth pale cloud floor across the whole bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "cinema",
+     "inset": 0.03,
+     "draw": "an elegant small modern cinema seen from the back row straight towards the front, all lights on, bright: one very large plain blank white screen in the middle taking up more than half of the picture, pale-blue curtains drawn open at both sides, cream walls with soft round lamps, two rows of empty butter-yellow velvet seats seen from behind across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

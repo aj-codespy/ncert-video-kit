@@ -1,0 +1,61 @@
+{
+ "title": "How Do You Film the Words 'He Was Sad'?",
+ "chapter": "11-kham1-04",
+ "topic": "Story and screenplay: scene headings, and showing instead of telling",
+ "language": "en",
+ "voice": "indian-male",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "concepts": [
+  "A screenplay is a story made only of what can be seen and heard",
+  "A scene heading says inside or outside, which place and what time; a new place or time is a new scene",
+  "Dialogue that names the feeling is still telling",
+  "Showing: what a person does and holds lets the viewer find the feeling"
+ ],
+ "mustSay": [
+  "screenplay",
+  "scene heading",
+  "inside",
+  "outside",
+  "place",
+  "time",
+  "new scene",
+  "telling",
+  "showing"
+ ],
+ "pauses": {
+  "default": 0.35,
+  "0": 0.7,
+  "3": 0.5,
+  "10": 0.8,
+  "11": 0.8,
+  "14": 0.9,
+  "15": 0.6,
+  "16": 9,
+  "17": 0.7,
+  "19": 0.8,
+  "21": 0.8
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, elegant, dry animated comedy about a film crew, no vocals, 100 BPM, F major. Upright bass, brushed drums, clarinet, soft piano, pizzicato strings, a few vibraphone notes. 0-26s light and curious, a crew waking up; 26-51s a small thoughtful clarinet, gentle and playful; 51-71s mock-romantic, then a dead stop, then a bustling scatter; 71-102s neat and clockwork, everything falling into place; 102-113s almost nothing, one awkward plucked note at a time; 113-144s bigger and bigger, silly, far too dramatic violins on purpose, ending in a wet collapse; 144-164s suddenly quiet and honest, solo piano; 164-182s very sparse solo piano, long spaces, tender, never sweet; 182-206s warm, clear, slowly opening; 206-227s bass and brushes return softly, hopeful, then a light bouncing pulse like a rally; 227-240s warm and simple, a quiet smile, ending on a clean F major chord.",
+  "dips": [
+   {
+    "from": "10:Action",
+    "to": "10:end",
+    "level": 0.35
+   },
+   {
+    "from": "16:stop",
+    "to": "17:start",
+    "level": 0.3
+   },
+   {
+    "from": "21:mouth",
+    "to": "21:again",
+    "level": 0.4
+   }
+  ]
+ },
+ "ending": 5
+}
