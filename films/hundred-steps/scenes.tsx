@@ -208,7 +208,11 @@ const S1: React.FC<T> = ({t}) => {
             ) : (
               <g>
                 <Shadow x={1400} y={1040} w={300} />
-                <Mehra t={t} id="mehra_peek" x={1400} y={1040} gh={GH} a={sn(t, 3) * 0.6} />
+                {t > wd(1, 'You') && t < wd(1, 'From') ? (
+                  <Mehra t={t} id="mehra_point" x={1520} y={1040} gh={GH} flip a={sn(t, 0.7) * 1.5} />
+                ) : (
+                  <Mehra t={t} id="mehra_peek" x={1400} y={1040} gh={GH} a={sn(t, 3) * 0.6} />
+                )}
               </g>
             )}
           </Place>
@@ -235,7 +239,7 @@ const S1: React.FC<T> = ({t}) => {
                     </text>
                   ) : null;
                 })}
-                <text x={-20} y={110} fontFamily={fontFamily} fontWeight={800} fontSize={66} fill="#c0392b" opacity={pr(t, wd(1, 'nine'), wd(1, 'nine') + 0.3)}>
+                <text x={-330} y={110} fontFamily={fontFamily} fontWeight={800} fontSize={66} fill="#c0392b" opacity={pr(t, wd(1, 'nine'), wd(1, 'nine') + 0.3)}>
                   ...still on 9
                 </text>
               </Page>
@@ -400,7 +404,7 @@ const S3: React.FC<T> = ({t}) => {
     dy = mix(0, -520, lift) * (1 - across) + mix(-150, -30, across) * (across >= 1 ? 1 - settle : 1) + (across >= 1 ? -30 * (1 - settle) : 0);
   const zipX = mix(SX0 - 40, SX0 + 12 * CW + GAPW + 40, pr(t, zip, zip + 0.9, lin));
   const v = knock(
-    fly(t, [[L(3) - 0.4, 1300, 520, 0.62], [build + 0.6, 1600, 560, 0.6], [down, 1500, 360, 0.6], [top, 960, 560, 0.86], [zip + 0.5, 960, 590, 0.92], [one, 700, 560, 1.12], [two - 0.3, 740, 560, 1.12], [hund - 0.6, 960, 600, 1.02], [LE(3) + 0.7, 1000, 600, 1.08]]),
+    fly(t, [[L(3) - 0.4, 1300, 520, 0.62], [build + 0.6, 1600, 560, 0.6], [down, 1500, 360, 0.6], [top, 960, 560, 0.86], [zip + 0.5, 960, 590, 0.92], [one, 860, 560, 1.04], [two - 0.3, 880, 560, 1.04], [hund - 0.6, 960, 600, 1.02], [LE(3) + 0.7, 1000, 600, 1.08]]),
     t,
     zip + 0.6,
     12,
@@ -1378,7 +1382,7 @@ const S13: React.FC<T> = ({t}) => {
           [5, 4, 3, 2, 1].map((k, j) =>
             j / 5 < bp ? (
               <g key={k} opacity={pr(t, back2 + j * 0.5, back2 + j * 0.5 + 0.3)}>
-                <text x={X13 + k * W13} y={B13 - 26 * U13 - 70} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill="#c0392b" stroke="#fff" strokeWidth={8} paintOrder="stroke">
+                <text x={X13 + k * W13} y={B13 - 26 * U13 - 76} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill="#c0392b" stroke="#fff" strokeWidth={8} paintOrder="stroke">
                   {'−4'}
                 </text>
               </g>
@@ -1387,7 +1391,7 @@ const S13: React.FC<T> = ({t}) => {
         <Card t={t} a={equal} b={front - 0.1} x={X13 + 3 * W13} y={B13 - 26 * U13 - 140} s={56}>
           equal steps
         </Card>
-        <Card t={t} a={back2 + 2.7} b={on - 0.1} x={X13 + 3 * W13} y={B13 - 26 * U13 - 150} s={56} c="#fff3c0">
+        <Card t={t} a={back2 + 2.7} b={on - 0.1} x={X13 + 3 * W13} y={B13 - 26 * U13 - 175} s={56} c="#fff3c0">
           every pair: 26
         </Card>
         {/* 1, 2, 4, 8 */}
