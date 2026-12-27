@@ -257,8 +257,8 @@ export const Brolly: React.FC<{x: number; y: number; s?: number; open?: number; 
 };
 
 /* ---------------------------------------------------------------- the cloud who goes shopping ---- */
-export const Cloudy: React.FC<{t: number; x: number; y: number; s?: number; mood?: Mood; lean?: number; rain?: number; go?: number; lx?: number; proud?: number; bag?: boolean}> = ({
-  t, x, y, s = 1, mood = 'happy', lean = 0, rain = 0, go = 0, lx = 0.3, proud = 0, bag = true,
+export const Cloudy: React.FC<{t: number; x: number; y: number; s?: number; mood?: Mood; lean?: number; rain?: number; go?: number; lx?: number; ly?: number; proud?: number; bag?: boolean}> = ({
+  t, x, y, s = 1, mood = 'happy', lean = 0, rain = 0, go = 0, lx = 0.3, ly = 0, proud = 0, bag = true,
 }) => {
   const ph = t * 2.6 * Math.PI,
     bob = Math.abs(Math.sin(ph)) * 10 * go + sn(t, 3.2) * 6,
@@ -308,7 +308,7 @@ export const Cloudy: React.FC<{t: number; x: number; y: number; s?: number; mood
             <ellipse key={'c' + d} cx={d * 66} cy={34} rx={20} ry={11} fill="#ff8aa0" opacity={0.5} />
           ))}
           {[-1, 1].map((d) => (
-            <Eye key={d} x={d * 40} y={0} r={mood === 'shock' ? 21 : 18} ry={mood === 'shock' ? 26 : 23} lx={lx} p={0.58} skin="#f6f8ff" closed={mood === 'laugh' ? 1 : blink(t, 1.3)} happy={mood === 'laugh'} lid={mood === 'sly' || mood === 'smug' ? 0.35 : 0} brow={[0.55, d * (mood === 'sly' || mood === 'smug' ? -10 : 6), 0]} bc="#5a5f8a" line={INK} />
+            <Eye key={d} x={d * 40} y={0} r={mood === 'shock' ? 21 : 18} ry={mood === 'shock' ? 26 : 23} lx={lx} ly={ly} p={0.58} skin="#f6f8ff" closed={mood === 'laugh' ? 1 : blink(t, 1.3)} happy={mood === 'laugh'} lid={mood === 'sly' || mood === 'smug' ? 0.35 : 0} brow={[0.55, d * (mood === 'sly' || mood === 'smug' ? -10 : 6), 0]} bc="#5a5f8a" line={INK} />
           ))}
           {mood === 'laugh' || mood === 'grin' ? <Laugh x={0} y={34} w={58} h={32} /> : mood === 'shock' ? <ellipse cx={0} cy={50} rx={11} ry={15} fill="#5e1f2c" /> : <Arc x={0} y={40} w={50} b={mood === 'happy' || mood === 'smug' ? 22 : 12} s={7} c={INK} />}
         </g>

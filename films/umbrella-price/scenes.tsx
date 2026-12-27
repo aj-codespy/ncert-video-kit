@@ -55,7 +55,7 @@ const Rack: React.FC<{t: number; x: number; y: number; n: number; s?: number; fl
 const Shop: React.FC<{t: number; v: View; id: string; rain: number; peek?: number; peekX?: number; children?: any}> = ({t, v, id, rain, peek, peekX, children}) => (
   <g>
     <Place id="shop" v={v} d={1}>
-      <rect x={-100} y={-60} width={2120} height={1200} fill="#fff1dc" opacity={0.13} style={{mixBlendMode: 'screen'}} />
+      <rect x={-100} y={-60} width={2120} height={1200} fill="#fff1dc" opacity={0.19} style={{mixBlendMode: 'screen'}} />
       <Glow x={960} y={560} r={1000} c="#fff6e2" o={0.3} />
       <ShopWindow t={t} id={id} rain={rain} peek={peek} peekX={peekX} />
       {children}
@@ -167,7 +167,7 @@ const NeelamAtCounter: React.FC<{t: number; mood: any; chalk?: boolean; lx?: num
 };
 const S1: React.FC<T> = ({t}) => {
   const rob = wd(1, 'robbery'),
-    op = wd(1, 'opinions'),
+    op = wd(1, 'fourteen'),
     there = wd(1, 'There') - 0.2,
     rain = wd(1, 'raining'),
     hand = wd(1, 'hands'),
@@ -301,7 +301,7 @@ const S2: React.FC<T> = ({t}) => {
         {wide && (
           <g>
             {[0, 1].map((i) => (
-              <Tourist key={i} t={t} x={mix(1450, 1950 + i * 120, pr(t, hero + 0.6 + i * 0.6, hero + 3 + i * 0.6, lin))} y={1020 - i * 20} s={1.45} seed={40 + i * 3} brolly={1} mood="happy" go={1} />
+              <Tourist key={i} t={t} x={mix(1620, 2050 + i * 120, pr(t, hero + 0.4 + i * 0.6, hero + 2.6 + i * 0.6, lin))} y={1020 - i * 20} s={1.45} seed={40 + i * 3} brolly={1} mood="happy" go={1} />
             ))}
             <Sparks t={t} n={10} x={kx - 200} y={300} w={400} h={400} seed={2} r={18} />
           </g>
@@ -622,7 +622,7 @@ const S5: React.FC<T> = ({t}) => {
             </text>
           </g>
         )}
-        <Tag t={t} a={moved} b={umb - 0.3} x={1440} y={120} s={50} c={RUBY}>
+        <Tag t={t} a={moved} b={umb - 0.3} x={1440} y={990} s={56} c={RUBY}>
           OUTSIDE
         </Tag>
       </g>
@@ -782,7 +782,7 @@ const S7: React.FC<T> = ({t}) => {
   const nx = 1250,
     ny = 990,
     nh = 760;
-  const v = fly(t, [[L(7) - 0.4, 960, 330, 1.25], [pours, 1080, 560, 1.2], [tried, 1060, 590, 1.32], [one, 1150, 560, 1.42], [watch, 960, 540, 1.04], [LE(7) + 0.6, 960, 520, 1.06]]);
+  const v = fly(t, [[L(7) - 0.4, 960, 330, 1.25], [pours, 1080, 560, 1.2], [tried, 1060, 590, 1.32], [one, 1020, 540, 1.36], [watch, 960, 540, 1.04], [LE(7) + 0.6, 960, 520, 1.06]]);
   const tilt = 22 + 14 * pr(t, pours - 0.2, pours + 0.4) * (1 - pr(t, tried + 1, tried + 1.5)),
     ts = 0.62,
     {fx, fy, sx, sy} = pourAt(nx, ny, nh, tilt, ts),
@@ -803,8 +803,8 @@ const S7: React.FC<T> = ({t}) => {
         <Teapot x={fx} y={fy} s={ts} a={tilt} />
         {/* what he tried: one shop, one price */}
         {t > tried - 0.2 && up <= 0 && (
-          <g transform={`translate(560 ${400 + sn(t, 1.6) * 6}) scale(${popIn(t, tried - 0.2)})`}>
-            {[[-30, 330, 14], [-10, 290, 22]].map(([x, y, r], i) => (
+          <g transform={`translate(820 ${330 + sn(t, 1.6) * 6}) scale(${popIn(t, tried - 0.2)})`}>
+            {[[-120, 330, 14], [-80, 270, 22]].map(([x, y, r], i) => (
               <circle key={i} cx={x} cy={y} r={r} fill="#fff" stroke={INK} strokeWidth={5} />
             ))}
             <path d="M-170 140Q-220 60 -150 10Q-140 -70 -40 -60Q20 -110 100 -60Q190 -60 180 30Q230 110 140 160Q60 220 -40 180Q-140 210 -170 140Z" fill="#fff" stroke={INK} strokeWidth={6} />
@@ -813,7 +813,7 @@ const S7: React.FC<T> = ({t}) => {
             </Board>
           </g>
         )}
-        {t > one && up <= 0 && <Cross t={t} a={one + 0.1} x={560} y={400} s={70} />}
+        {t > one && up <= 0 && <Cross t={t} a={one + 0.1} x={820} y={360} s={95} />}
         {/* the buyers and the sellers come up behind the counter */}
         {up > 0 &&
           [0, 1, 2, 3, 4, 5].map((i) => {
@@ -942,7 +942,7 @@ const S8: React.FC<T> = ({t}) => {
       </g>
     );
   }
-  const v = fly(t, [[higher - 0.3, 980, 480, 1.4], [fewer + 0.6, 960, 500, 1.26], [LE(8) + 0.6, 960, 520, 1.2]]);
+  const v = fly(t, [[higher - 0.3, 980, 520, 1.2], [fewer + 0.6, 960, 500, 1.26], [LE(8) + 0.6, 960, 520, 1.2]]);
   const pD = pr(t, fewer - 0.4, fewer + 0.8, eio);
   return (
     <g>
@@ -1005,8 +1005,8 @@ const S9: React.FC<T> = ({t}) => {
             const [x, y, a] = onRoad(pr(t, trucks - 0.4 - i * 1.1, higher + 1.6 - i * 1.1, lin));
             return <Truck key={i} t={t} x={x} y={y} s={mix(0.75, 0.3, cl((1120 - y) / 600))} a={tilt(a)} flip />;
           })}
-          <Point t={t} a={deh - 0.1} x={1700} y={1010} dx={-260} dy={-60} s={46}>
-            FROM DEHRADUN
+          <Point t={t} a={deh - 0.1} x={1560} y={1000} dx={-330} dy={-80} s={46}>
+            From Dehradun
           </Point>
         </Place>
         <Motes t={t} n={24} o={0.5} />
@@ -1076,10 +1076,10 @@ const S10: React.FC<T> = ({t}) => {
     nob = wd(10, 'Nobody'),
     every = wd(10, 'Everybody');
   const v = fly(t, [[L(10) - 0.4, 960, 900, 1.35], [low - 0.1, 1000, 560, 1.05], [pile, 1000, 540, 1.04], [eq, 1040, 520, 1.14], [LE(10) + 0.6, 1000, 540, 1.06]]);
-  const axes = pr(t, L(10), low, eo),
-    lines = pr(t, L(10) + 0.4, low + 0.4, eio);
+  const axes = pr(t, L(10) - 0.4, L(10) + 0.3, eo),
+    lines = pr(t, L(10) - 0.1, low + 0.2, eio);
   const p = kf(t, [[low - 0.2, 0.5], [low + 0.3, 0.24], [high - 0.3, 0.24], [high + 0.3, 0.8], [betw, 0.8], [eq - 0.3, 0.5]]),
-    show = pr(t, low, low + 0.3);
+    show = pr(t, low + 0.2, low + 0.5);
   const a = qS(p),
     b = qD(p),
     [, py] = gp(GB, 0, p),
@@ -1128,10 +1128,10 @@ const S10: React.FC<T> = ({t}) => {
               </g>
             );
           })}
-        <Cloudy t={t} x={1700} y={250} s={0.4} mood={settled ? 'laugh' : 'happy'} lx={-0.8} ly={p < 0.5 ? 0.6 : -0.4} bag={false} />
+        <Cloudy t={t} x={1790} y={150} s={0.34} mood={settled ? 'laugh' : 'happy'} lx={-0.8} ly={p < 0.5 ? 0.6 : -0.4} bag={false} />
       </Place>
       <Motes t={t} n={24} o={0.5} />
-      <Tag t={t} a={queue - 0.1} b={high - 0.3} x={1500} y={960} s={52} c={BLUE}>
+      <Tag t={t} a={queue - 0.1} b={pile - 0.2} x={1500} y={960} s={52} c={BLUE}>
         TOO LOW: QUEUE
       </Tag>
       <Tag t={t} a={pile - 0.1} b={betw} x={1500} y={960} s={52} c="#d0661a">
@@ -1184,7 +1184,7 @@ const S11: React.FC<T> = ({t}) => {
       <Place id="sky" v={v} d={1}>
         <SkyGraph t={t} axes={1} d={1} s={1} sh={sh} ghost={pr(t, whole - 0.1, whole + 0.3)} glow={pr(t, up - 0.4, up)} />
         {/* at every price, more people: arrows push the line right */}
-        {[0.8, 0.62, 0.44].map((p, i) => {
+        {[0.82, 0.66, 0.5].map((p, i) => {
           const a = every + 0.2 + i * 0.3,
             k = popIn(t, a) * (1 - pr(t, moves + 0.4, moves + 0.8));
           if (k <= 0) return null;
@@ -1210,10 +1210,10 @@ const S11: React.FC<T> = ({t}) => {
       </Place>
       <Silver t={t} o={0.35} seed={18} n={50} />
       <Tag t={t} a={moves - 0.1} b={up - 0.2} x={560} y={110} s={50} c={BLUE}>
-        DEMAND MOVES
+        Demand moves
       </Tag>
       <Tag t={t} a={up} x={560} y={110} s={50} c={RUBY}>
-        PRICE GOES UP
+        Price goes up
       </Tag>
     </g>
   );
