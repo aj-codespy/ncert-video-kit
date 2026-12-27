@@ -1,0 +1,31 @@
+{
+ "title": "How Do You Build a Wall Out of Nothing?",
+ "chapter": "7-gekr1-02",
+ "topic": "Mime",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 2,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "mime",
+  "mukabhinaya",
+  "use the object",
+  "size and its weight",
+  "exaggeration",
+  "imagination",
+  "body language"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "8": 1.1,
+  "14": 0.9,
+  "15": 4.0,
+  "16": 1.0,
+  "17": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a mime on an empty stage and a narrator who cannot keep quiet, 100 BPM, A minor to A major. Solo piano like a silent-film pianist, brushed snare, plucked cello. 0-30s nervous backstage; 30-70s the piano follows his hands exactly; 70-90s it stumbles and politely starts again; 90-150s bigger and braver; then four seconds of complete silence under the last scene; 165-210s soft return, one grand chord for the late truck, one small note after it."
+ }
+}
