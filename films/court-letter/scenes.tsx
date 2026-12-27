@@ -196,6 +196,9 @@ const S1: React.FC<T> = ({t}) => {
       <Pop t={t} a={never} b={wait - 0.1} x={960} y={160} s={92}>
         no trial
       </Pop>
+      <Pop t={t} a={wd(1, 'trial') - 0.15} b={lp - 0.3} x={1300} y={150} s={84}>
+        waiting for a trial
+      </Pop>
     </g>
   );
 };
