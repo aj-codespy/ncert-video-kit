@@ -540,12 +540,12 @@ export const Stool: React.FC<{x: number; y: number; top: number; w?: number}> = 
 export const WeightTag: React.FC<{t: number; x: number; y: number; s?: number; text: string; swing?: number}> = ({t, x, y, s = 1, text, swing = 0}) => (
   <g transform={`translate(${x} ${y}) rotate(${swing}) scale(${s})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
     <path d="M0 0V60" strokeWidth={5} strokeDasharray="10 6" />
-    <path d="M-120 140L-70 60H70L120 140V230Q120 250 100 250H-100Q-120 250 -120 230Z" fill="url(#pBrass)" />
+    <path d="M-170 140L-80 60H80L170 140V230Q170 250 150 250H-150Q-170 250 -170 230Z" fill="url(#pBrass)" />
     <circle cx={0} cy={86} r={12} fill="#6e4a10" />
-    <Txt x={0} y={206} s={64} c="#4a2a06">
+    <Txt x={0} y={210} s={60} c="#4a2a06">
       {text}
     </Txt>
-    <path d="M-96 150L-60 100" stroke="#fff6c0" strokeWidth={8} opacity={0.6} strokeLinecap="round" />
+    <path d="M-140 150L-90 100" stroke="#fff6c0" strokeWidth={8} opacity={0.6} strokeLinecap="round" />
   </g>
 );
 /** a gold crown */
