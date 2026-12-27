@@ -1,19 +1,53 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "How Many Ways Can Seven Relatives Sit without a Fight?",
  "chapter": "11-kemh1-06",
- "topic": "",
+ "topic": "Permutations",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-male",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 7,
+ "concepts": [
+  "One choice after another: multiply (the fundamental principle of counting)",
+  "Order matters in a row of seats: a permutation, 7! = 5040",
+  "To keep two people apart, count the orders with them together and subtract: 5040 - 1440 = 3600",
+  "Order does not matter in a team: a combination, so divide by 3!: 210 / 6 = 35"
+ ],
+ "mustSay": [
+  "fundamental principle of counting",
+  "multiply",
+  "factorial",
+  "order matters",
+  "permutation",
+  "order does not matter",
+  "combination"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.5,
+  "0": 0.9,
+  "3": 1.2,
+  "7": 0.9,
+  "12": 1.0,
+  "15": 0.8,
+  "17": 1.1,
+  "18": 0.9,
+  "19": 0.9,
+  "21": 1.1
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny family comedy on a sea terrace, inside an animated maths explainer, no vocals, 112 BPM, G major. Nylon-string guitar, pizzicato strings, clarinet, marimba, light tabla and brushes, one very formal bassoon for the grandfather. 0-16s chairs landing one by one, then a polite standstill; 16-33s a pompous little march, too sure of itself; 33-66s curious and building, one more layer with every chair; 66-85s a huge comic swell that suddenly deflates; 85-105s sly, two instruments that refuse to play together; 105-131s they are tied to one rhythm and complain; 131-153s a cheerful squabble, everybody at once, then one clear voice; 153-186s neat clockwork, six short phrases folding into one, a small question at the end; 186-199s tiptoe and a drum roll on wood; 199-210s near silence, soft guitar only; 210-226s warm surprise, then a quick joyful run; 226-end tender and golden, all instruments together at last, one clean final chord.",
+  "dips": [
+   {
+    "from": "19:quiet",
+    "to": "19:worse",
+    "level": 0.3
+   },
+   {
+    "from": "17:sure",
+    "to": "17:end",
+    "level": 0.45
+   }
+  ]
  }
 }

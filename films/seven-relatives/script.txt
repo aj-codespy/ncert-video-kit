@@ -1,0 +1,23 @@
+Seven chairs. Seven relatives. And nobody is sitting down. Why not?
+It is twenty past five. Tara wants one family photograph by the sea, and the sun goes down at six. "Sit anywhere," she says. Never say that to a family.
+Grandfather was an engineer. "One photograph of every possible order," he says. "Then we choose the best."
+"Seven people, seven chairs. Seven times seven is forty-nine. One a minute. We must hurry." He is very sure. Is he right?
+Look at the first chair. Seven people could take it. Say Grandmother does. Now six are left for the second. If Kabir goes first instead, there are six again.
+So you do not add. You multiply. Seven times six: forty-two ways already, and five chairs are still empty. One choice after another: multiply. That is the fundamental principle of counting.
+So keep multiplying: five, four, three, two. The last chair gets whoever is left. We write a seven with an exclamation mark, and say seven factorial.
+The exclamation mark is fair. It is five thousand and forty. At one a minute, three and a half days. Without lunch.
+But are they all different? Yes. If two people swap, it is a new photograph. An arrangement where the order matters is called a permutation.
+"It will be fewer," says Grandfather. "Dev and Leela never sit together." Eleven years ago, Aunt Leela borrowed Uncle Dev's lunch box. They have not spoken since.
+How many orders keep them apart? It is easier to count the disasters. So, to keep two people apart, first you tie them together.
+Now they are one very angry thing. Six things in a row, not seven: six factorial, seven hundred and twenty. But inside the ribbon, he can be on the left, or she can. Times two.
+One thousand four hundred and forty disasters. Take them away: three thousand six hundred peaceful photographs. Two and a half days. Eleven years of silence have saved this family exactly one day.
+"We only need one," says Tara. "Somebody has to pick." Seven people start picking. The fishermen can hear it.
+"Three people pick," says Tara. But which three? Grandfather writes a card for every possible team. Seven for the first name, six for the second, five for the third: two hundred and ten cards.
+Kabir, Anu, Grandmother. Anu, Grandmother, Kabir. Wait. On three chairs, a new order is a new photograph. In a team, a new order is the same team.
+Three names have three factorial orders: six. So he has written every team six times. Divide by six, and two hundred and ten cards become thirty-five.
+A choice where the order does not matter is called a combination. A row is a permutation. A team is a combination. Not sure? Let two people swap. Has anything changed?
+Thirty-five cards in a hat. Only five have both Dev and Leela. Tara pulls one out. Dev, Leela, and little Anu! What are the chances? One in seven. Better, if you look first.
+The three go into the boathouse. The door closes. It is quiet, which is worse. Then Uncle Dev comes out with his lunch box. It is not empty.
+"We two sit together," says Aunt Leela. Together? A disaster! But Tara has already counted those: one thousand four hundred and forty.
+Five to six. Any one will do. They run, they sit, and everybody is smiling. Tara counts to three.
+"Wait," says Grandmother. "Where is Tara's chair?" Eight people in a row: forty thousand three hundred and twenty ways. This time, nobody counts. Everybody just moves up.

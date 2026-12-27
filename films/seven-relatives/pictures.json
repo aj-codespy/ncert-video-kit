@@ -1,5 +1,59 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "sunlit white, warm pale sand, clear sea blue and pale aqua, with small accents of bougainvillea pink and honey-coloured wood; the strongest colours belong to the people",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced, wide gaps between them. TOP ROW: seven different relatives, each SITTING as if on an invisible dining chair, facing the viewer directly, back straight, knees together and pointing at the viewer, both feet flat on the ground side by side, a hand resting on each knee, elbows a little away from the body. No chair is drawn. BOTTOM ROW: four drawings of one girl, then three of the same relatives standing. The people and their fixed clothes, one strong colour each. THE GRANDMOTHER: an Indian woman of seventy-five, small and graceful, silver hair in a neat low bun, a lilac silk saree with a thin silver border, a white blouse, small pearl earrings, flat silver sandals. THE GRANDFATHER: an Indian man of seventy-eight, tall and thin, thick silver hair combed back, clean-shaven, a cream linen suit, a white open-collar shirt, a small navy handkerchief in the breast pocket, tan loafers. UNCLE DEV: an Indian man of forty-six, broad shoulders, short black hair with grey at the temples, clean-shaven, a cobalt-blue linen shirt with long sleeves, white trousers, brown loafers. AUNT LEELA: an Indian woman of forty-four, slim, long wavy black hair over one shoulder, a raspberry-red knee-length silk kurta with a fine gold neckline, slim white trousers, gold flat sandals. AUNT RHEA: an Indian woman of thirty-five, a sleek black chin-length bob, a pale sky-blue sleeveless midi dress, a thin white belt, white flat shoes. KABIR: an Indian man of twenty-two, tall and slim, curly black hair, a tangerine-orange polo shirt, navy chinos, white sneakers. ANU: an Indian girl of eight, small, two short black plaits with yellow ribbons, a sunny-yellow cotton dress, white sneakers. TARA (the first four drawings of the bottom row): an Indian girl of seventeen, slim, long black hair in a high ponytail, a sleeveless navy-blue jumpsuit with long wide legs over a white T-shirt, white sneakers. Everyone is polished, well-groomed and good-looking, with warm natural skin, a big round head, neat hair and clean elegant modern clothes that fit well. Nobody wears glasses or a hat. The same person is identical in face, size, hair and clothes in every drawing. All hands are empty: no props, bags, cameras or furniture drawn. Clear gaps between arms and body.",
+   "items": [
+    {"name": "granny", "draw": "the grandmother sitting, facing the viewer, very upright, a hand on each knee"},
+    {"name": "grandpa", "draw": "the grandfather sitting, facing the viewer, a hand on each knee, chin up, long legs"},
+    {"name": "dev", "draw": "Uncle Dev sitting, facing the viewer, a hand on each knee, shoulders wide"},
+    {"name": "leela", "draw": "Aunt Leela sitting, facing the viewer, a hand on each knee, elegant"},
+    {"name": "rhea", "draw": "Aunt Rhea sitting, facing the viewer, a hand on each knee, relaxed"},
+    {"name": "kabir", "draw": "Kabir sitting, facing the viewer, a hand on each knee, relaxed shoulders"},
+    {"name": "anu", "draw": "Anu sitting, facing the viewer, clearly much smaller than the others, a hand on each knee, her short legs hanging down with the feet side by side"},
+    {"name": "shoot", "draw": "Tara standing, turned three-quarters to the right, bending forward a little, both hands raised in front of her chin with curled fingers as if holding a camera, her whole head visible above her hands"},
+    {"name": "tell", "draw": "Tara standing, turned three-quarters to the right, one arm stretched out to the right at shoulder height with an open upturned palm, explaining, the other hand on her hip"},
+    {"name": "reach", "draw": "Tara standing, facing the viewer, one arm stretched far out to the side and down with fingers pinched as if taking a card out of a hat, her head turned the other way, the other hand behind her back"},
+    {"name": "tarasit", "draw": "Tara SITTING as if on an invisible chair in exactly the same way as the relatives in the top row, facing the viewer, a hand on each knee"},
+    {"name": "plan", "draw": "the grandfather standing, turned three-quarters to the left, one arm raised with one finger pointing up, the other forearm held flat in front of his waist with an open palm as if holding a notebook, very sure of himself"},
+    {"name": "devsulk", "draw": "Uncle Dev standing, turned three-quarters to the left, arms folded tightly, chin up, offended"},
+    {"name": "leelasulk", "draw": "Aunt Leela standing, turned three-quarters to the right, arms folded tightly, chin up, offended"}
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four belong to the same elegant modern beach house on the west coast of India on a clear, golden late afternoon, still full daylight. The sun itself is never in the picture. No chairs in the middle of any scene, no boats, no signs.",
+   "items": [
+    {"name": "terrace", "inset": 0.03, "blur": 9, "draw": "a wide white stone terrace high above a calm blue sea, seen straight on: a perfectly level sea horizon running across the upper middle, a low white wall along the far edge, big pots of pink bougainvillea and slim palm trees only at the far left and far right, a huge clear sky, a wide completely EMPTY smooth pale stone floor across the bottom third"},
+    {"name": "sunroom", "inset": 0.03, "blur": 9, "draw": "the airy living room of the beach house seen straight on: tall glass doors folded fully open in the centre with the blue sea behind them, white walls, honey-coloured wood, a designer sofa and a hanging lamp at the far left, shelves with shells and vases at the far right, linen curtains moving in the breeze, a wide EMPTY pale wooden floor across the bottom third"},
+    {"name": "boathouse", "inset": 0.03, "draw": "a charming well-kept white wooden boathouse with pale-aqua trim standing on clean sand, seen straight on: one wide tall open doorway exactly in the centre without any door leaves in it, the empty room inside softly lit with sunshine from a back window, neat coils of rope and two surfboards leaning at the sides, palm trees behind, smooth EMPTY sand across the bottom quarter"},
+    {"name": "shore", "inset": 0.03, "draw": "the edge of the sea seen from low down: shining wet sand with a thin line of white foam across the bottom third, calm blue water with golden sparkles, an elegant long white wooden pier far away at the right, green headland far away at the left, a wide EMPTY stretch of open water in the middle, a big clear sky"}
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four share the same seaside light and materials: white, pale sand, aqua and honey-coloured wood. Every wall, frame and surface is completely blank.",
+   "items": [
+    {"name": "prom", "inset": 0.03, "draw": "a dreamlike seaside promenade seen straight on: one very long, plain, EMPTY white wall running from the left edge to the right edge through the middle of the picture, blue sky and white clouds above it, dune grass and small round lamps only at the far left and far right, a wide empty pale wooden deck across the bottom third"},
+    {"name": "gallery", "inset": 0.03, "blur": 9, "draw": "an immense bright museum hall seen straight on: the far wall is one gigantic plain EMPTY white wall that fills almost the whole picture, a glass roof full of blue sky along the top edge, slim white columns and tall indoor palms only at the far left and far right, a narrow strip of polished pale floor at the bottom"},
+    {"name": "tabletop", "inset": 0.03, "draw": "a big honey-coloured wooden table on a sea terrace, seen from the front and slightly from above: its smooth completely EMPTY top fills the bottom two thirds, behind it a soft out-of-focus view of blue sea and sky, a glass of lemonade at the far left corner, a white bowl of shells at the far right corner"},
+    {"name": "sand", "inset": 0.03, "draw": "a clean beach seen from straight above like a map: smooth pale sand, completely EMPTY in the middle, a curved edge of white foam and clear turquoise-blue water along the top, palm-leaf shadows and a few shells only in the corners"}
+   ]
+  }
+ ]
 }
