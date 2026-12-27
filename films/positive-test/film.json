@@ -1,0 +1,29 @@
+{
+ "title": "Is Great-Grandfather a Fake?",
+ "chapter": "12-lemh2-07",
+ "topic": "Conditional Probability and Bayes' Theorem",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 1.2,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "conditional probability",
+  "multiplication rule",
+  "total probability",
+  "Bayes' theorem"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 1.0,
+  "4": 1.0,
+  "7": 1.0,
+  "13": 1.2,
+  "15": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny museum comedy with a small mystery in it, no vocals, 112 BPM, C major. Pizzicato strings, bassoon, clarinet, celesta, upright bass, light brushed snare, one polite little electronic beep used as a motif. 0-12s sly question, sudden stop; 12-45s elegant and busy, then a comic downfall on bassoon; 45-75s tiptoeing detective, curious; 75-130s patient, building march, one instrument joins for each step; 130-155s bright warm reveal, celesta rising; 155-165s quick ticking chase; 165-190s cheeky street-market swing; 190-225s tender strings, then a proud little family waltz ending on one clean chord and a wink.",
+  "dips": []
+ }
+}

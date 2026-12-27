@@ -1,0 +1,51 @@
+{
+ "palette": "warm coral and marigold as the two hero colours, with sky blue, cream, white, soft lilac and navy for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "refs": ["kit/style/people.jpg"],
+   "about": "Four people. TARA (the first four drawings): an Indian girl of about seventeen, long glossy black hair in one high ponytail, marigold-yellow blazer with sleeves pushed up over a plain white top, navy ankle-length trousers, white sneakers. THE DIRECTOR (the next two drawings): an Indian man of about fifty, neat silver-black hair combed back, clean-shaven, no glasses, slim lilac suit, white shirt, coral bow tie, polished tan shoes. GRANDMOTHER (one drawing): an elegant upright Indian woman of about seventy-five, silver hair in a neat low bun, coral silk sari with a slim gold border and a cream blouse, pearl earrings, cream flat shoes. GREAT-GRANDFATHER (one drawing): a dignified Indian gentleman of about sixty as in an old painted portrait, cream high-collared long coat with gold buttons, neatly tied coral turban, a white pocket square, NO moustache and no beard drawn. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, clean elegant clothes. Each person is identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags, frames or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film. Nobody wears green.",
+   "items": [
+    {"name": "tarahold", "draw": "Tara standing, turned three-quarters to the right, both arms stretched out in front at chest height, hands wide apart with palms facing each other as if proudly carrying a large flat picture"},
+    {"name": "tarathink", "draw": "Tara standing, facing the viewer, head tilted, one hand at her chin, the other arm folded across her waist, working something out"},
+    {"name": "tararun", "draw": "Tara running fast to the right, seen from the side, front arm stretched forward and high with a closed fist as if waving a sheet of paper, ponytail flying"},
+    {"name": "tarapoint", "draw": "Tara standing, turned three-quarters to the right, weight forward on one leg, one arm stretched out fully and pointing to the right, the other hand on her hip, triumphant"},
+    {"name": "directorproud", "draw": "the director standing very straight, turned three-quarters to the left, chin up, one arm sweeping out to the left with an open palm as if presenting something, the other hand behind his back"},
+    {"name": "directorlook", "draw": "the director bending forward from the waist, seen from the side facing left, both hands raised in front of his chest as if tilting a picture frame to look behind it, very curious"},
+    {"name": "grandmother", "draw": "Grandmother standing tall, turned three-quarters to the left, one hand on her hip, the other resting on her chest, calm and completely in charge"},
+    {"name": "greatgrand", "draw": "ONLY the head, shoulders and chest of Great-Grandfather, cut off cleanly in a straight horizontal line at the bottom of the chest with no hands, facing the viewer exactly, chin slightly raised, extremely dignified"}
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "hall", "inset": 0.03, "draw": "the grand entrance hall of an elegant city museum on a bright afternoon seen straight on: white columns, a high glass roof with blue sky, a pale staircase far at the back, tall palms in white pots at the sides, coral banners without writing, a very wide empty polished cream marble floor across the bottom quarter, no paintings"},
+    {"name": "gallery", "inset": 0.03, "draw": "a long sunlit museum gallery seen straight on: one huge smooth EMPTY pale sky-blue wall filling the middle with nothing hanging on it, white mouldings, a slim brass picture rail along the top, tall windows at the far left and far right, a low cream bench at one side, light herringbone wood floor across the bottom quarter", "blur": 9},
+    {"name": "rejectroom", "inset": 0.03, "draw": "a large airy museum storeroom under a glass roof seen straight on: pale coral walls, tidy white wooden racks and empty shelves at the left and right, a rolling ladder, a wide double door standing open to daylight at the far right, a very wide empty pale floor in the middle and across the bottom third"},
+    {"name": "stall", "inset": 0.03, "draw": "a charming sunny lane of antique stalls behind a museum seen side-on: a wide stall with a striped marigold and white awning and a long EMPTY wooden display wall and counter in the middle, brass lamps, flower pots, bunting, white museum columns far behind, clean pale stone paving across the bottom quarter, no signs, no paintings"}
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "yard", "inset": 0.03, "draw": "a vast sunny museum courtyard seen from slightly above: one very wide empty flat cream stone square in the front half, and behind it two broad pale paths, one starting at the far left edge and one at the far right edge, curving in to meet at ONE large open white archway high in the middle, low clipped hedges and flower beds between the paths, blue sky"},
+    {"name": "machine", "inset": 0.03, "draw": "a cheerful fantasy room inside a small detector machine seen straight on: glowing cream and sky-blue walls, one huge round glass lens like a window high in the middle with sunlight pouring through it, neat coloured tubes, big brass cogs and round blank dials at the sides, a wide flat smooth empty floor across the bottom quarter, no writing"},
+    {"name": "office", "inset": 0.03, "draw": "the bright elegant study of a museum director seen straight on: a tall arched window with garden view in the middle, white bookshelves, a wide EMPTY pale oak desk and a coral velvet armchair at the right, a blank round wall clock without numbers or hands at the upper left, a cream carpet on a light floor across the bottom quarter"},
+    {"name": "oldstudio", "inset": 0.03, "draw": "a sunny painter's studio in an old Indian mansion long ago seen straight on: tall open shutters with a garden of flowering trees, white arches, a big empty wooden easel at the left, a small carved platform with an empty high-backed chair at the right, jars of brushes and bright paint on a side table, patterned pale tiles across the bottom quarter, no canvas and no picture"}
+   ]
+  }
+ ]
+}

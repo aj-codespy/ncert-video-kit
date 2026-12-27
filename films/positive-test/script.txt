@@ -1,0 +1,20 @@
+The machine looks at Great-Grandfather, and says one word. Fake. The machine is right nine times out of ten. And this time, it is probably wrong. How?
+Go back ten minutes. The museum is opening a show of a thousand family portraits. Tara has brought Great-Grandfather. Grandmother arrives at seven, to see her father on the wall.
+First, every painting must pass the detector. Show it ten fakes, and it beeps at nine. Show it ten real ones, and it stays quiet for nine. It would like a medal.
+Beep. Great-Grandfather has been called many things, but never a fake. Mr Sen, the director, is ninety per cent sure. Reject room. At six, a van takes the rejects away.
+You probably agree. But here are two questions. If it is fake, will it beep? Nine in ten. If it beeped, is it fake? Nobody has asked.
+Turn a question around, and the answer can change. Every duke in this museum has a moustache. That does not make every moustache a duke. This one is a cat.
+The chance of one thing, once you know another has happened, is called conditional probability. What does Tara know? Only the beep. So she must meet everybody who got one.
+The reject room is packed. A hundred and eight portraits, all deeply offended. But the museum expects ten fakes in the whole thousand. Who are all these people?
+Follow the fakes first. One in a hundred is fake, and nine in ten of those get a beep. Multiply along the road: nine in a thousand. That is the multiplication rule.
+So nine fakes are caught. The tenth strolls in: a three-hundred-year-old duke, with a wristwatch. He is already getting compliments.
+Now the real ones. Nine hundred and ninety, and the machine slips on one in ten. Sounds small. But one tenth of a crowd is still a crowd. Ninety-nine.
+Ninety-nine honest ancestors, beeped at for nothing. An admiral is writing a complaint. Great-Grandfather has asked him to add a page.
+So two roads end in a beep. Fake, and caught: nine. Real, and unlucky: ninety-nine. On an average day, a hundred and eight. Adding up every road gives the total probability.
+Out of a hundred and eight beeps, how many are really fake? Nine. One in twelve. After a beep, this excellent machine is wrong eleven times out of twelve.
+That is Bayes' theorem. Take the road you are asking about, and divide it by all the roads to the beep. It walks you backwards, from the beep to its cause.
+Five minutes to six. The van is here. Tara runs in with her sums. Mr Sen reads them twice, and sits down. Is the machine useless?
+No. Take it to the stall outside, where half of everything is fake. In a thousand, it beeps at four hundred and fifty fakes, and fifty real ones. There, a beep is right nine times in ten.
+Same machine, same beep, different crowd. Before you trust a beep, ask how common fakes are. At that stall, the four-hundred-year-old paintings are still wet.
+And one in twelve is not zero. A beep is a reason to look again. Mr Sen looks behind the frame, and finds the painter's bill. Great-Grandfather is real. He also never paid.
+Seven o'clock. Grandmother finds her father on the wall. Then the machine looks at her, and says one word. Tara does not even do the sum. How many grandmothers are fake?
