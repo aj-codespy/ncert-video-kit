@@ -489,9 +489,9 @@ type Look = {h: number; skin: string; hair: string; cut: 'long' | 'bob' | 'short
 export const TEN: Look[] = [
   {h: 0.98, skin: '#d49a6a', hair: '#241b22', cut: 'long', hat: 'straw', hc: 'url(#gStraw)', rib: '#ef5f86', top: '#ff9fb4', low: '#ff9fb4', kind: 'dress', shoe: '#fff', add: 'dots'},
   {h: 1.06, skin: '#b97a4c', hair: '#1d181d', cut: 'short', hat: 'fedora', hc: '#f3ead8', rib: '#2c3a66', top: '#8cc6ee', low: '#efe3cb', kind: 'shirt', shoe: '#b06a34', add: 'glasses'},
-  {h: 0.93, skin: '#e0ab7c', hair: '#dfe3ea', cut: 'bun', hat: 'floppy', hc: '#ffffff', rib: '#8a6fd0', top: '#c9b6f3', low: '#ffffff', kind: 'kurta', shoe: '#e6b45c', add: 'beads'},
+  {h: 0.93, skin: '#e0ab7c', hair: '#b4bbc9', cut: 'bun', hat: 'floppy', hc: '#ffffff', rib: '#8a6fd0', top: '#c9b6f3', low: '#ffffff', kind: 'kurta', shoe: '#e6b45c', add: 'beads'},
   {h: 1.0, skin: '#a96c42', hair: '#1a1519', cut: 'bob', hat: 'bucket', hc: '#ffd35c', rib: '#f0a020', top: '#ffffff', low: '#48b3a6', kind: 'skirt', shoe: '#ff7f6a', add: 'stripes'},
-  {h: 1.09, skin: '#cc9060', hair: '#c9ced8', cut: 'grey', hat: 'boater', hc: 'url(#gStraw)', rib: '#3d63b8', top: '#ffffff', low: '#8fa6d6', kind: 'shirt', shoe: '#7c4b2c', add: 'moustache', w: 1.18},
+  {h: 1.09, skin: '#cc9060', hair: '#a4acbc', cut: 'grey', hat: 'boater', hc: 'url(#gStraw)', rib: '#3d63b8', top: '#ffffff', low: '#8fa6d6', kind: 'shirt', shoe: '#7c4b2c', add: 'moustache', w: 1.18},
   {h: 0.74, skin: '#d49a6a', hair: '#241b22', cut: 'short', hat: 'propeller', hc: '#57b7e8', rib: '#ff6f61', top: '#ffd35c', low: '#5a7fd0', kind: 'shirt', shoe: '#fff', add: 'stripes'},
   {h: 0.97, skin: '#c1835a', hair: '#3a2430', cut: 'braid', hat: 'cloche', hc: '#ff8f7a', rib: '#fff', top: '#fff0d6', low: '#ff8f7a', kind: 'skirt', shoe: '#ffffff', add: 'scarf'},
   {h: 1.03, skin: '#dba274', hair: '#2b1f22', cut: 'short', hat: 'cap', hc: '#69c08f', rib: '#fff', top: '#69c08f', low: '#fff6e4', kind: 'kurta', shoe: '#a8683a'},

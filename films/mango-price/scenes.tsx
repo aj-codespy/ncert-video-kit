@@ -1069,6 +1069,14 @@ const waitV = (t: number) => {
   return fly(t, [[home, 1160, 600, 1.12], [sat, 960, 640, 1.3], [sat + 0.6, 960, 650, 1.34], [L(8) + 0.1, 1000, 570, 1.06], [wd(8, 'sun'), 1000, 560, 1.04]]);
 };
 
+/** how high the rolling branch is above x, so that stalks reach it */
+const twigY = (x: number, X: number) => {
+  const ys = [0, 1, 2]
+    .map((k) => x - (((((k * 1500 - X * 1.25) % 4500) + 4500) % 4500) - 1500))
+    .filter((u) => u >= 560 && u <= 2200)
+    .map((u) => (u < 1310 ? 150 - ((u - 560) / 750) * 22 : 128 - ((u - 1310) / 890) ** 1.25 * 175));
+  return ys.length ? Math.max(...ys) : 200;
+};
 /* 8  The summer sun is busy ... Now there are more chairs than people. */
 const TRUCKS = ['#7fd0de', '#ff9fb4', '#a8d86a', '#ffd35c', '#c9b6f3', '#ff9d7a'];
 const S8: React.FC<T> = ({t}) => {
@@ -1131,7 +1139,17 @@ const S8: React.FC<T> = ({t}) => {
             const x = ((((i * 205 - X * 1.25) % 4920) + 4920) % 4920) - 400;
             if (x > 2150) return null;
             const p = popIn(t, ripe - 0.05 + rnd(i) * 0.12);
-            return <Mango key={i} t={t} x={x} y={370 + (i % 3) * 86} r={96 + (i % 2) * 8 + Math.max(0, p) * 12} hang arms={gold > 0.5} legs={false} mood={gold > 0.5 ? 'joy' : 'hum'} green={0.95 * (1 - gold)} seed={i * 0.7} a={sn(t, 1.9, rnd(i)) * 6 - speed * 14} sq={wob(t, ripe + rnd(i) * 0.12, 0.16)} hands={[[-134, -70], [134, -70]]} />;
+            const y = 370 + (i % 3) * 86,
+              r = 96 + (i % 2) * 8 + Math.max(0, p) * 12,
+              tilt = sn(t, 1.9, rnd(i)) * 6 - speed * 14,
+              top = twigY(x, X);
+            return (
+              <g key={i}>
+                {/* the long stalk that ties him to the branch */}
+                <path d={`M${x + Math.sin((tilt * Math.PI) / 180) * r * 1.84} ${y - Math.cos((tilt * Math.PI) / 180) * r * 1.84}Q${x + 10} ${(top + y - r * 1.84) / 2} ${x + 4} ${top}`} stroke="#6b8f35" strokeWidth={9} fill="none" strokeLinecap="round" />
+                <Mango t={t} x={x} y={y} r={r} hang arms={gold > 0.5} legs={false} mood={gold > 0.5 ? 'joy' : 'hum'} green={0.95 * (1 - gold)} seed={i * 0.7} a={tilt} sq={wob(t, ripe + rnd(i) * 0.12, 0.16)} hands={[[-134, -70], [134, -70]]} />
+              </g>
+            );
           })}
         </Layer>
         {speed > 0.05 && <Streaks t={t} n={20} v={4200} c="#fff" o={0.6 * speed} h={11} />}
