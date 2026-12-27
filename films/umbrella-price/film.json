@@ -1,0 +1,24 @@
+{
+ "title": "Why Does an Umbrella Cost More in the Rain?",
+ "chapter": "9-iest1-09",
+ "topic": "Demand, supply and price",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

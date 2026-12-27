@@ -1,0 +1,24 @@
+{
+ "title": "Were Africa and South America Once One Country?",
+ "chapter": "11-kegy2-04",
+ "topic": "Continental drift and its evidence",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "KpkcVNSAebGT2vy7uBUA",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

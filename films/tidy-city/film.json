@@ -1,0 +1,24 @@
+{
+ "title": "Who Kept a City Clean Four Thousand Years Ago?",
+ "chapter": "12-lehs1-01",
+ "topic": "The planned cities of the Harappans",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "KpkcVNSAebGT2vy7uBUA",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

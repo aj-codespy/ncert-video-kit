@@ -1,0 +1,24 @@
+{
+ "title": "Why Did the Dinner Stay on the Table?",
+ "chapter": "9-iesc1-06",
+ "topic": "Inertia and balanced and unbalanced forces",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "vYENaCJHl4vFKNDYPr8y",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

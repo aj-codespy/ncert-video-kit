@@ -1,0 +1,24 @@
+{
+ "title": "How Do You Fold the Biggest Box from One Sheet?",
+ "chapter": "12-lemh1-06",
+ "topic": "Maxima: where the slope is zero",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "9PvnT6XRzlljoaDG6Knu",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

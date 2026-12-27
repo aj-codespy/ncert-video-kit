@@ -1,0 +1,24 @@
+{
+ "title": "What Is Your Heart Slamming Shut?",
+ "chapter": "11-kebo1-15",
+ "topic": "The heart, its valves and double circulation",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "vYENaCJHl4vFKNDYPr8y",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "title": "How Can One Small Dot Cost a Fortune?",
+ "chapter": "7-gegp1-03",
+ "topic": "Decimals and place value",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

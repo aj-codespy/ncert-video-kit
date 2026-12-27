@@ -1,0 +1,24 @@
+{
+ "title": "Why Has This Iron Pillar Not Rusted Away?",
+ "chapter": "7-gees1-07",
+ "topic": "The Gupta age: metal, numbers and stars",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "MgKG6W05zBkvXijkNguO",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

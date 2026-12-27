@@ -1,0 +1,24 @@
+{
+ "title": "How Can Four Letters Write a Tiger?",
+ "chapter": "12-lebo1-05",
+ "topic": "The genetic code: from DNA to protein",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "zJrRUu1KEcKH8qdpNaPJ",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

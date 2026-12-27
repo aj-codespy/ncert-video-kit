@@ -1,0 +1,24 @@
+{
+ "title": "Why Did One Dead Bulb Darken the Whole Wedding?",
+ "chapter": "10-jesc1-11",
+ "topic": "Series and parallel circuits",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "F9ouWFOKQi80JiC8qo7i",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

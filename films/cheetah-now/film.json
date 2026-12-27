@@ -1,0 +1,24 @@
+{
+ "title": "How Fast Is the Cheetah Right Now?",
+ "chapter": "11-kemh1-12",
+ "topic": "The derivative as speed at an instant",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "bajNon13EdhNMndG3z05",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

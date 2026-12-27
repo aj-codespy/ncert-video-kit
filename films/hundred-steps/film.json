@@ -1,0 +1,24 @@
+{
+ "title": "How Do You Add a Hundred Numbers in a Breath?",
+ "chapter": "10-jemh1-05",
+ "topic": "The sum of an arithmetic progression",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "KpkcVNSAebGT2vy7uBUA",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

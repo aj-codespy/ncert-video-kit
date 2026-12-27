@@ -1,0 +1,24 @@
+{
+ "title": "How Did She Know Your Number?",
+ "chapter": "8-hegp2-06",
+ "topic": "Number tricks explained with algebra",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "zJrRUu1KEcKH8qdpNaPJ",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

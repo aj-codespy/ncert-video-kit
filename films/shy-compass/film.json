@@ -1,0 +1,24 @@
+{
+ "title": "What Made the Compass Look Away?",
+ "chapter": "10-jesc1-12",
+ "topic": "The magnetic field of an electric current",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "tTZ0TVc9Q1bbWngiduLK",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}

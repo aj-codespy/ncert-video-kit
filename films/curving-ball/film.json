@@ -1,0 +1,24 @@
+{
+ "title": "How Can a Football Turn a Corner in the Air?",
+ "chapter": "11-keph2-02",
+ "topic": "Bernoulli’s principle and the spinning ball",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "bajNon13EdhNMndG3z05",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "",
+  "dips": []
+ }
+}
