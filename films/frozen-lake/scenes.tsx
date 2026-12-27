@@ -689,7 +689,7 @@ const Panel: React.FC<{x: number; y: number; w: number; h: number; s?: number; c
   </g>
 );
 /* volume of a kilogram of water against temperature, with the dip at four drawn far deeper than it is */
-const vol = (T: number) => 0.18 * ((T - 4) / 6) ** 2 * (T < 4 ? 3.2 : 1);
+const vol = (T: number) => 0.18 * ((T - 4) / 6) ** 2 * (T < 4 ? 1.1 : 1);
 const GX = (T: number) => -400 + (T / 10) * 800,
   GY = (V: number) => 170 - V * 1200;
 
@@ -710,7 +710,7 @@ const S7: React.FC<T> = ({t}) => {
     rip = pr(t, brk, brk + 0.5, eo);
   const pts = [...Array(51)].map((_, i) => 10 - i * 0.2).filter((T) => T >= 10 - draw * 10.01),
     path = 'M' + pts.map((T) => `${GX(T)} ${GY(vol(T))}`).join('L'),
-    rise = pr(t, flo - 0.3, flo + 1, eo) * 150;
+    rise = pr(t, flo - 0.3, flo + 1, eo) * 70;
   return (
     <g>
       <Paint />
@@ -791,7 +791,7 @@ const S7: React.FC<T> = ({t}) => {
 };
 
 /* density of water from 0 to 8 °C, as bars; the differences are drawn far bigger than they are */
-const dens = (T: number) => 1 - 0.09 * Math.abs(T - 4) ** 1.3 * (T < 4 ? 1.3 : 1);
+const dens = (T: number) => 1 - 0.09 * Math.abs(T - 4) ** 1.3 * (T < 4 ? 1.03 : 1);
 const barH = (T: number) => 80 + 420 * dens(T);
 
 /* 8  So water is densest at four degrees Celsius ... piles up on the roof. */
@@ -904,7 +904,7 @@ const S9: React.FC<T> = ({t}) => {
     gaps = wd(9, 'gaps'),
     fin = wd(9, 'finished'),
     nine = wd(9, 'nine'),
-    that = wd(9, 'That') - 0.3,
+    that = wd(9, 'That', 2) - 0.3,
     mango = wd(9, 'mango'),
     burst = wd(9, 'bursting');
   const zoom = pr(t, L(9) - 0.2, near + 0.2, ei),
@@ -913,7 +913,7 @@ const S9: React.FC<T> = ({t}) => {
   const k = pr(t, link - 0.2, link + 1.4, eio),
     ice = pr(t, fin - 0.2, fin + 0.4, eo);
   const kit = pr(t, nine - 0.5, nine - 0.1, eio);
-  const kv = fly(t, [[nine - 0.5, 930, 600, 1.5], [that, 900, 610, 1.55], [that + 0.6, 420, 520, 1.3], [LE(9) + 0.6, 400, 520, 1.34]]);
+  const kv = fly(t, [[nine - 0.5, 930, 600, 1.5], [that, 900, 610, 1.55], [that + 0.6, 360, 500, 1.4], [LE(9) + 0.6, 340, 490, 1.48]]);
   const door = pr(t, mango - 0.4, mango + 0.2, back);
   return (
     <g>
@@ -989,21 +989,17 @@ const S9: React.FC<T> = ({t}) => {
                       <ellipse cy={4} rx={90} ry={10} fill="#1d3550" opacity={0.2} />
                       <rect x={-70} y={-h} width={140} height={h} rx={10} fill={i ? 'url(#pIce)' : '#5fb0e8'} stroke={INK} strokeWidth={5} />
                       <rect x={-56} y={-h + 12} width={14} height={h - 24} rx={7} fill="#fff" opacity={0.6} />
+                      <Word x={6} y={-h / 2 + 12} s={34} c={i ? '#2a74d0' : '#ffffff'}>
+                        {i ? 'ice' : 'water'}
+                      </Word>
                       {i === 1 && <Spark x={40} y={-h + 20} r={18 * Math.abs(sn(t, 1.2))} c="#ffffff" />}
                     </g>
                   );
                 })}
-                <path d="M200 -200H220V-218H200" stroke="#e8543f" strokeWidth={6} fill="none" opacity={pr(t, nine, nine + 0.4)} />
+                <path d="M200 -200H226V-218H200" stroke="#e8543f" strokeWidth={6} fill="none" opacity={pr(t, nine, nine + 0.4)} />
               </g>
             </Place>
-            <g opacity={pr(t, nine, nine + 0.3) * (1 - pr(t, that, that + 0.3))}>
-              <Tag t={t} a={nine - 0.4} x={proj(kv, 800, 700)[0]} y={proj(kv, 800, 700)[1]} c="#2a74d0" s={40}>
-                water
-              </Tag>
-              <Tag t={t} a={nine - 0.4} x={proj(kv, 1040, 700)[0]} y={proj(kv, 1040, 700)[1]} c="#5aa6cc" s={40}>
-                ice
-              </Tag>
-            </g>
+
             <Pop t={t} a={nine} b={that} x={1350} y={230} s={110} c={GOLD}>
               +9% room
             </Pop>
@@ -1020,9 +1016,9 @@ const S9: React.FC<T> = ({t}) => {
                       <Bottle t={t} x={40 + i * 50} y={300 + 180 * (i % 2) + 180} s={0.36} burst={pr(t, burst - 0.3 + i * 0.25, burst + 0.1 + i * 0.25, back)} ice={1} />
                     </g>
                   ))}
-                  <g transform={`translate(150 160) scale(${mix(1, -0.6, door)} 1)`}>
-                    <rect x={0} y={0} width={150} height={600} fill="url(#pSteel)" stroke={INK} strokeWidth={5} />
-                    <rect x={120} y={200} width={14} height={200} rx={7} fill="#7b8d98" />
+                  <g transform={`translate(150 160) scale(${mix(1, -0.45, door)} 1)`}>
+                    <rect x={-160} y={0} width={160} height={600} fill="url(#pSteel)" stroke={INK} strokeWidth={5} />
+                    <rect x={-140} y={200} width={14} height={200} rx={7} fill="#7b8d98" />
                   </g>
                 </g>
                 <Bhalla t={t} id="bhalla_quiet" x={proj(kv, 470, 1050)[0]} y={proj(kv, 470, 1050)[1]} h={980} />
@@ -1096,7 +1092,7 @@ const Layers: React.FC<{t: number; o?: number; quilt?: number; show?: (T: number
 const S10: React.FC<T> = ({t}) => {
   const frz = wd(10, 'freezes'),
     lid = wd(10, 'lid'),
-    lies = wd(10, 'The', 2) - 0.3,
+    lies = wd(10, 'lies') - 0.8,
     calm = wd(10, 'calm'),
     stops = wd(10, 'stops'),
     heat = wd(10, 'Heat') - 0.3,
@@ -1105,7 +1101,7 @@ const S10: React.FC<T> = ({t}) => {
     slow = wd(10, 'slower');
   const v1 = knock(fly(t, [[L(10) - 0.4, 960, 760, 1.25], [frz, 960, 800, 1.3], [lid, 960, 820, 1.34]]), t, lid, 14);
   const close = pr(t, lid - 0.1, lid + 0.15, eio),
-    slide = pr(t, frz - 0.2, lid, ei);
+    slide = pr(t, frz - 0.2, lid, (x) => x * x * 0.6 + x * 0.4);
   const p2 = pr(t, lies, lies + 0.5, eio),
     dv = fly(t, [[lies, 960, 500, 1.15], [stops, 960, 640, 1.06], [heat, 960, 640, 1.06]]);
   const p3 = pr(t, heat, heat + 0.5, eio);
@@ -1165,7 +1161,7 @@ const S10: React.FC<T> = ({t}) => {
                 <rect x={-200} y={-900} width={2400} height={900} />
               </clipPath>
               <g clipPath="url(#air10)">
-                <g transform="translate(0 -1160)">
+                <g transform={`translate(0 ${-th - 800})`}>
                   <Pic id="lake" x={-96} y={-54} w={2112} />
                 </g>
                 <rect x={-200} y={-900} width={2400} height={900} fill="#f4fbff" opacity={0.3} />
@@ -1176,7 +1172,12 @@ const S10: React.FC<T> = ({t}) => {
               const q = (((t - heat) * speed * (0.18 + rnd(i) * 0.1) + rnd(i * 3)) % 1),
                 y = mix(140, -th - 80, q),
                 x = 100 + rnd(i * 7) * 1720 + sn(t, 2, rnd(i)) * 16;
-              return <circle key={i} cx={x} cy={y} r={11} fill="#ff8a3a" stroke="#ffffff" strokeWidth={3} opacity={Math.sin(q * Math.PI) * 0.95} />;
+              return (
+                <g key={i} opacity={Math.sin(q * Math.PI) * 0.95}>
+                  <circle cx={x} cy={y} r={30} fill="#ffb25a" opacity={0.3} />
+                  <circle cx={x} cy={y} r={15} fill="#ff8a3a" stroke="#ffffff" strokeWidth={4} />
+                </g>
+              );
             })}
           </Layer>
           <Pop t={t} a={cond} x={960} y={150} s={110} c={GOLD}>
@@ -1206,7 +1207,7 @@ const S11: React.FC<T> = ({t}) => {
     wait = wd(11, 'waits'),
     cold = wd(11, 'Cold');
   const at = [zero, one, two, thr, four];
-  const v = fly(t, [[L(11) - 0.4, 960, 560, 1.06], [blank, 960, 540, 1.04], [zero - 0.2, 960, 420, 1.2], [one, 960, 600, 1.2], [two, 960, 800, 1.2], [thr, 960, 1000, 1.2], [four, 960, 1250, 1.2], [slows, 1000, 1360, 1.3], [LE(11) + 0.6, 1000, 1370, 1.34]]);
+  const v = fly(t, [[L(11) - 0.4, 960, 470, 1.12], [blank, 960, 520, 1.04], [zero - 0.2, 960, 420, 1.2], [one, 960, 600, 1.2], [two, 960, 800, 1.2], [thr, 960, 1000, 1.2], [four, 960, 1250, 1.2], [slows, 1000, 1360, 1.3], [LE(11) + 0.6, 1000, 1370, 1.34]]);
   return (
     <g>
       <Paint />
@@ -1214,6 +1215,12 @@ const S11: React.FC<T> = ({t}) => {
         <Depth t={t} />
         <Layers t={t} quilt={pr(t, blank - 0.2, blank + 0.6)} />
         <IceSlab t={t} x0={-120} x1={2040} y={-60} th={120} />
+        {BANDS.slice(0, 4).map((T, i) => (
+          <g key={T}>
+            <Blob t={t} x={1450 - i * 110} y={BTOP + i * BH + BH / 2 + 10} r={60} T={T} mood="sleep" scarf={T < 2} seed={i + 30} />
+            <path d={`M${1380 - i * 110} ${BTOP + i * BH + BH / 2 + 20}h140v40h-140Z`} fill={mixc(tCol(T), '#ffffff', 0.45)} stroke="#ffffff" strokeWidth={4} opacity={pr(t, blank - 0.1, blank + 0.5)} />
+          </g>
+        ))}
         <Glow x={1000} y={FLOOR - 80} r={420} c="#9fdcff" o={0.6 * pr(t, four, four + 0.6)} />
         <Sultan t={t} x={1000} y={FLOOR - 90} w={600} a={-3} beat={mix(0.8, 0.18, pr(t, slows, slows + 1))} sleep={t > wait && t < wait + 0.35 ? 1 : 0} />
         {BANDS.map((T, i) => {
@@ -1306,8 +1313,8 @@ const S12: React.FC<T> = ({t}) => {
           shallow pond
         </Tag>
         {t > win - 0.2 && (
-          <g transform={`translate(1000 200) scale(${popIn(t, win - 0.2) * 0.8})`}>
-            <Calendar t={t} x={0} y={0} flip={((t - win) / 0.5) % 1} top="winter" big={months[mi]} c="#2a74d0" />
+          <g transform={`translate(1290 250) scale(${popIn(t, win - 0.2) * 0.75})`}>
+            <Calendar t={t} x={0} y={0} flip={mi < 3 ? cl((((t - win) / 0.5) % 1) / 0.3) : 0} top="winter" big={months[mi]} c="#2a74d0" />
           </g>
         )}
         {t > deep - 0.2 && <Glow x={1000} y={800} r={230} c="#9fe0ff" o={0.5 * pr(t, deep, deep + 0.5)} />}
@@ -1334,12 +1341,12 @@ const S13: React.FC<T> = ({t}) => {
     four = wd(13, 'Four'),
     month = wd(13, 'month'),
     said = wd(13, 'said');
-  const v1 = fly(t, [[L(13) - 0.4, 1300, 760, 1.3], [back_, 1160, 760, 1.2], [meas, 900, 800, 1.18], [every, 960, 760, 1.08], [then, 960, 740, 1.08]]);
+  const v1 = fly(t, [[L(13) - 0.4, 1300, 740, 1.22], [back_, 1160, 740, 1.16], [meas, 900, 800, 1.18], [every, 960, 760, 1.08], [then, 960, 740, 1.08]]);
   const p = pr(t, then, then + 0.6, eio);
-  const v2 = fly(t, [[then, 1000, 700, 1.3], [four, 980, 640, 1.36], [LE(13) + 0.6, 990, 620, 1.4]]);
+  const v2 = fly(t, [[then, 1000, 650, 1.16], [four, 980, 640, 1.2], [LE(13) + 0.6, 990, 640, 1.22]]);
   const hx = mix(900, -1400, pr(t, wd(13, 'sends') - 0.2, meas, ei)),
     tape = pr(t, meas - 0.2, meas + 0.9, eo);
-  const fing = taraAt('tara_explain', 640, 1060, 820, 52, 222);
+  const fing = taraAt('tara_explain', 640, 1060, 720, 52, 222);
   const days = Math.min(30, 1 + Math.floor(cl((t - said + 0.3) / 1.6) * 30));
   return (
     <g>
@@ -1359,23 +1366,26 @@ const S13: React.FC<T> = ({t}) => {
                 </Word>
               </Card>
             </g>
-            {/* a hole in the ice and a measuring tape */}
+            {/* a hole in the ice and a measuring tape that runs down into it */}
             {t > meas - 0.3 && (
-              <g transform="translate(760 960)">
-                <ellipse rx={90} ry={26} fill="#1f5f8a" stroke="#ffffff" strokeWidth={6} />
-                <clipPath id="hole13">
-                  <rect x={-60} y={-600} width={120} height={600} />
-                </clipPath>
-                <g clipPath="url(#hole13)">
-                  <rect x={-24} y={-520} width={48} height={520 * (1 - tape) + 30} fill="#ffd23a" stroke={INK} strokeWidth={3} />
-                  {[...Array(10)].map((_, i) => (
-                    <rect key={i} x={-24} y={-40 - i * 50 + tape * 300} width={20} height={4} fill={INK} />
-                  ))}
+              <g transform={`translate(760 960) scale(${popIn(t, meas - 0.3)})`}>
+                <ellipse rx={110} ry={30} fill="#1f5f8a" stroke="#ffffff" strokeWidth={6} />
+                <ellipse rx={80} ry={18} fill="#174a6e" />
+                <path d={`M150 -40Q60 -90 0 -6`} stroke={INK} strokeWidth={30} fill="none" strokeLinecap="round" />
+                <path d={`M150 -40Q60 -90 0 -6`} stroke="#ffd23a" strokeWidth={22} fill="none" strokeLinecap="round" strokeDasharray="3 22" strokeDashoffset={-t * 120 * (1 - pr(t, every - 0.3, every))} />
+                <g transform="translate(190 -40)" stroke={INK} strokeWidth={5}>
+                  <rect x={-50} y={-50} width={100} height={100} rx={26} fill="#e8543f" />
+                  <circle r={22} fill="#ffd23a" />
                 </g>
-                <rect x={-50} y={-600} width={100} height={70} rx={16} fill="#e8543f" stroke={INK} strokeWidth={4} />
+                {t > every - 0.2 && (
+                  <g transform={`translate(190 -170) scale(${popIn(t, every - 0.2)})`}>
+                    <circle r={50} fill="#2fb36a" stroke="#ffffff" strokeWidth={7} />
+                    <path d="M-22 0L-6 18L24 -18" stroke="#ffffff" strokeWidth={12} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+                  </g>
+                )}
               </g>
             )}
-            <Bhalla t={t} id="bhalla_quiet" x={1500} y={1040} h={720} a={-1} />
+            <Bhalla t={t} id="bhalla_quiet" x={1500} y={1040} h={640} a={-1} />
           </Place>
           <Pop t={t} a={every} b={then} x={960} y={220} s={92} c={GOLD}>
             thick enough
@@ -1386,10 +1396,10 @@ const S13: React.FC<T> = ({t}) => {
         <Place id="lake" v={v2} d={1}>
           <LakeIce t={t} />
           <Skaters t={t} n={40} x0={60} x1={1860} y0={820} y1={900} s={1.1} />
-          <Tara t={t} id="tara_explain" x={640} y={1060} gh={820} mood={t > four ? 'happy2' : 'calm'} lx={0.7} ly={0} />
-          <Bhalla t={t} id="bhalla_quiet" x={1240} y={1060} h={940} flip />
+          <Tara t={t} id="tara_explain" x={640} y={1060} gh={720} mood={t > four ? 'happy2' : 'calm'} lx={0.7} ly={0} />
+          <Bhalla t={t} id="bhalla_quiet" x={1240} y={1060} h={800} flip />
           {t > four - 0.15 && (
-            <g transform={`translate(${fing[0] + 40} ${fing[1] - 120}) scale(${popIn(t, four - 0.15)})`}>
+            <g transform={`translate(${fing[0] + 330} ${fing[1] + 10}) scale(${popIn(t, four - 0.15) * 0.85})`}>
               <Glow x={0} y={0} r={160} c="#bfe6ff" o={0.8} />
               <circle r={92} fill="#2a74d0" stroke="#ffffff" strokeWidth={10} />
               <Word x={0} y={30} s={84} c="#ffffff">
@@ -1400,7 +1410,7 @@ const S13: React.FC<T> = ({t}) => {
         </Place>
         {t > said - 0.4 && (
           <g transform={`translate(1640 330) scale(${popIn(t, said - 0.4) * 0.95})`}>
-            <Calendar t={t} x={0} y={0} flip={((t - said + 0.3) / (1.6 / 30)) % 1 * (days < 30 ? 1 : 0)} top={`day ${days}`} big="4°C" c="#2a74d0" />
+            <Calendar t={t} x={0} y={0} flip={days < 30 ? cl(((((t - said + 0.3) / (1.6 / 30)) % 1) - 0.5) * 2) : 0} top={`day ${days}`} big="4°C" c="#2a74d0" />
           </g>
         )}
         <Pop t={t} a={month} x={1640} y={620} s={70} c={GOLD}>
@@ -1484,9 +1494,9 @@ const S14: React.FC<T> = ({t}) => {
             <IceSlab t={t} x0={-120} x1={2040} y={-70} th={140} />
             <Skaters t={t} n={30} x0={0} x1={1920} y0={-74} y1={-72} s={2} seed={5} />
             <Layers t={t} o={0.6} />
-            <Glow x={1000} y={FLOOR - 80} r={520} c="#ffd27a" o={0.55 + 0.08 * sn(t, 2)} />
+            <Glow x={1000} y={FLOOR - 80} r={640} c="#ffcf6a" o={0.95 + 0.05 * sn(t, 2)} />
             <Sultan t={t} x={1000} y={FLOOR - 90} w={600} a={-3} beat={0.2} />
-            {t > kept - 0.2 && <Reserved x={1380} y={FLOOR - 10} s={popIn(t, kept - 0.2) * 1.1} a={-3} />}
+            {t > kept - 0.2 && <Reserved x={1500} y={FLOOR - 10} s={popIn(t, kept - 0.2) * 1.1} a={-3} />}
             <Bubbles t={t} n={10} x0={700} x1={1300} y0={800} y1={FLOOR} />
           </Layer>
           <Pop t={t} a={warm} b={end} x={960} y={160} s={92} c="#ffd98a">
@@ -1499,8 +1509,8 @@ const S14: React.FC<T> = ({t}) => {
           {Dusk2(v3, true)}
           <Recap
             t={t}
-            a={end + 3}
-            rows={['Most liquids shrink and sink as they cool.', 'Water is densest at 4°C.', 'Below 4°C it swells, so it floats.', 'Lakes freeze from the top down.', 'The bottom stays near 4°C, unfrozen.']}
+            a={end + 2.4}
+            rows={['Most liquids shrink and sink as they cool.', 'Water is densest at 4°C.', 'Below 4°C it swells, so cold water and ice float.', 'Lakes freeze from the top; the floor stays near 4°C.']}
           />
         </g>
       )}

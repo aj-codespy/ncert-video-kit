@@ -10,10 +10,10 @@ const skin = '#cf8a5b',
 const POSE = {tara_explain: 1, tara_lower: 0.93, tara_feed: 0.67, tara_sit: 0.64} as const;
 const S = 0.86;
 const PEOPLE = {
-  tara_explain: {face: [322, 203, 36], skin, brow, size: S},
-  tara_lower: {face: [394, 252, 37], skin, brow, size: S / 0.93, tilt: 6},
-  tara_feed: {face: [552, 326, 50], skin, brow, size: S / 0.67, tilt: 10},
-  tara_sit: {face: [472, 366, 55], skin, brow, size: S / 0.64},
+  tara_explain: {face: [322, 210, 36], skin, brow, size: S},
+  tara_lower: {face: [386, 254, 34], skin, brow, size: S / 0.93, tilt: 6},
+  tara_feed: {face: [540, 330, 45], skin, brow, size: S / 0.67, tilt: 10},
+  tara_sit: {face: [472, 372, 55], skin, brow, size: S / 0.64},
 } satisfies Record<string, Person>;
 const people = makePeople(PEOPLE as Record<keyof typeof PEOPLE, Person>, 'tara_explain');
 export type TaraPose = keyof typeof POSE;
