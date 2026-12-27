@@ -647,11 +647,12 @@ export const Bill: React.FC<{t: number; x: number; y: number; s?: number; a?: nu
 };
 
 /** a gold one-rupee coin seen face on, cut into n slices that drift apart by `split` */
-export const Rupee: React.FC<{x: number; y: number; r: number; n?: number; split?: number; hi?: number; o?: number; label?: boolean}> = ({x, y, r, n = 1, split = 0, hi = -1, o = 1, label = true}) => {
+export const Rupee: React.FC<{x: number; y: number; r: number; n?: number; split?: number; hi?: number; o?: number; label?: boolean; spin?: number}> = ({x, y, r, n = 1, split = 0, hi = -1, o = 1, label = true, spin = 0}) => {
   if (o <= 0) return null;
   return (
     <g opacity={cl(o)} transform={`translate(${x} ${y})`}>
       <ellipse cx={0} cy={r * 1.08} rx={r * 0.9} ry={r * 0.1} fill="#5a3a40" opacity={0.25} />
+      <g transform={`rotate(${spin})`}>
       {[...Array(n)].map((_, i) => {
         const a0 = (i / n) * Math.PI * 2 - Math.PI / 2,
           a1 = ((i + 1) / n) * Math.PI * 2 - Math.PI / 2,
@@ -675,6 +676,7 @@ export const Rupee: React.FC<{x: number; y: number; r: number; n?: number; split
           ₹1
         </text>
       )}
+      </g>
       {n === 1 && <ellipse cx={-r * 0.4} cy={-r * 0.48} rx={r * 0.28} ry={r * 0.12} fill="#fff" opacity={0.6} transform={`rotate(-35 ${-r * 0.4} ${-r * 0.48})`} />}
     </g>
   );
