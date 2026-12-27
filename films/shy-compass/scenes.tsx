@@ -1315,7 +1315,7 @@ const S13: React.FC<T> = ({t}) => {
             return <path key={i} d={`M${600 + q * 900} ${200 + i * 30}q30 -20 60 0t60 0t60 0`} stroke="#ffffff" strokeWidth={6} fill="none" strokeLinecap="round" opacity={pr(t, hu - 0.4, hu) * Math.sin(q * Math.PI) * 0.8} />;
           })}
         </Place>
-        <Card t={t} a={mo} b={db - 0.3} x={inX(proj(v, 1720, 600)[0])} y={proj(v, 1720, 600)[1]} s={42}>
+        <Card t={t} a={mo} b={lo + 0.4} x={inX(proj(v, 1720, 600)[0])} y={proj(v, 1720, 600)[1]} s={42}>
           MOTOR
         </Card>
         <Card t={t} a={lo} b={db - 0.3} x={inX(proj(v, 1440, 640)[0])} y={proj(v, 1440, 640)[1]} s={42}>
@@ -1487,8 +1487,8 @@ export const SCENES: Scene[] = [
   {C: S2, from: ['#fff3c4', 960, 700]},
   {C: S3, k: 'cut'},
   {C: S4, from: ['#ffe9a0', 960, 600]},
-  {C: S5, k: 'dis'},
-  {C: S6, k: 'dis'},
+  {C: S5, from: ['#fff6e0', 960, 800]},
+  {C: S6, from: ['#fff3c4', 1390, 520]},
   {C: S7, from: ['#bfe6ff', 960, 540]},
   {C: S8, k: 'cut'},
   {C: S9, from: ['#dbe7ff', 960, 540]},
