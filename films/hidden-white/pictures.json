@@ -1,0 +1,54 @@
+{
+ "palette": "sunlit white, soft cream, clear sky blue, warm coral and straw yellow, with pale lilac as a small accent",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Two Indian people with fixed clothes. THE SEED SELLER (eight drawings): a slim, elegant woman of about forty-five, long wavy black hair falling behind her shoulders, a warm coral linen midi dress with short sleeves and a thin cream belt, a flat straw sun hat with a plain cream ribbon worn far back on her head so that her whole face, forehead and front hair are free, small pearl earrings, tan leather loafers. THE HOTEL MANAGER (two drawings): a tall, slim man of about fifty, neat silver-black hair combed back, clean-shaven, a well-cut cream three-piece suit, white shirt, sky-blue tie, polished brown leather shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant clothes. The same person is identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, plants, tools, phones or furniture drawn. Clear gaps between arms and body. Nobody wears anything green or purple. Five figures in the top row and five in the bottom row, evenly spaced. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {"name": "sellproud", "draw": "the seed seller standing, facing the viewer, both arms opened out to her sides at waist height with open palms, as if presenting something on her left and something on her right, proud"},
+    {"name": "selllens", "draw": "the seed seller seen from the side facing right, bending far forward from the waist like a detective, one closed fist held up in front of her face as if holding a magnifying glass by its handle, the other hand behind her back"},
+    {"name": "sellcall", "draw": "the seed seller turned three-quarters to the left, one closed fist held against her ear as if holding a telephone, the other hand pressed flat on top of her hat, shoulders up, knees slightly bent, alarmed"},
+    {"name": "sellthink", "draw": "the seed seller standing, facing the viewer, one arm folded across her waist, the other hand under her chin, weight on one leg, head tilted, thinking"},
+    {"name": "sellcarry", "draw": "the seed seller seen from the side walking briskly to the right, both arms stretched forward at waist height with cupped hands as if carrying a flower pot, long step"},
+    {"name": "sellwork", "draw": "the seed seller turned three-quarters to the right, leaning forward a little, both hands raised in front of her chest close together, thumb and first finger of each hand pinched as if holding something very tiny, full concentration"},
+    {"name": "sellpoint", "draw": "the seed seller turned three-quarters to the right, one arm stretched out straight to the right pointing with one finger, the other hand on her hip, chin up, triumphant"},
+    {"name": "sellbow", "draw": "the seed seller turned three-quarters to the left, making a deep formal curtsey of apology, one hand on her heart, the other arm swept out behind her, head bowed a little"},
+    {"name": "manphone", "draw": "the hotel manager standing very straight, turned three-quarters to the right, one closed fist held against his ear as if holding a telephone, the other hand behind his back, extremely polite"},
+    {"name": "manjoy", "draw": "the hotel manager facing the viewer, both arms raised with open hands beside his shoulders, up on his toes, delighted"}
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Real places that belong to one elegant sunny world. There are NO violet, purple or white flowers anywhere in these pictures: only green leaves, and a few small yellow flowers in the one picture that asks for them.",
+   "items": [
+    {"name": "glasshouse", "inset": 0.03, "blur": 9, "draw": "the inside of a beautiful Victorian glasshouse on a sunny morning seen straight on: slim white iron arches, a high curved glass roof with blue sky above, big leafy palms and ferns far behind, a round window at the end, a long clear white marble table running across the bottom quarter from edge to edge with nothing on it, wide EMPTY middle"},
+    {"name": "hotel", "inset": 0.03, "draw": "the formal front garden of a grand cream-coloured hotel seen straight on: a long elegant facade with tall windows, balconies and sky-blue awnings far behind, a small stone fountain in the middle distance, clipped hedges, exactly four long empty raised beds with plain dark soil and thin wooden climbing frames without any plants, one behind the other, filling the lower half, a flat pale gravel path across the very bottom"},
+    {"name": "bench", "inset": 0.03, "blur": 9, "draw": "a bright white-walled potting room seen straight on: huge sunny windows with garden trees outside, neat shelves with empty clay pots and folded linen cloths at both sides, a hanging glass lamp, four long empty white plant shelves like wide low steps filling the middle, one above the other, completely clear, a pale wooden worktop across the bottom quarter"},
+    {"name": "doorstep", "inset": 0.03, "draw": "the front of a charming modern cream cottage seen straight on: a sky-blue front door with a brass knob a little right of the centre, two wide pale stone steps, a round window, a neat small garden with leafy green shrubs and a few yellow flowers at the far left, an EMPTY patch of dark soil beside the door on the left, blue sky, a flat pale stone path across the bottom quarter"}
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Storybook places, softly glowing, always in daylight. No text anywhere.",
+   "items": [
+    {"name": "petalhall", "inset": 0.03, "blur": 9, "draw": "the inside of a closed flower bud imagined as a tall airy hall seen straight on: smooth pale lilac and cream petal walls with fine soft veins curving up on both sides and meeting high above like a tent, warm daylight glowing through them, a smooth pale green rounded floor across the bottom quarter, wide EMPTY middle, no stamens and no other flowers"},
+    {"name": "theatre", "inset": 0.03, "draw": "an elegant little white and gold opera stage in daylight seen straight on: cream curtains with coral tassels drawn open at both sides, a plain EMPTY pale sky-blue back wall, tall windows in the wings, round footlights, a smooth pale wooden stage floor across the bottom quarter, no seats, no people"},
+    {"name": "ballroom", "inset": 0.03, "blur": 9, "draw": "a splendid sunny ballroom ready for a masked garden party seen straight on: tall open glass doors with blue sky and trees, pale lilac and cream silk garlands, crystal chandeliers, tables with cream cloths far at the back, an empty brass coat rail with bare hangers at the far left, a wide polished cream marble floor across the bottom quarter, wide EMPTY middle, no masks, no flowers"},
+    {"name": "gallery", "inset": 0.03, "draw": "a long sunny portrait gallery in an elegant old family house seen straight on: a pale sky-blue wall with one long row of seven large oval golden picture frames of equal size at eye level, every frame completely EMPTY and showing only plain cream canvas, daylight from a glass ceiling, a slim cream sofa at the far right, polished pale wooden floor across the bottom quarter"}
+   ]
+  }
+ ]
+}

@@ -1,18 +1,18 @@
 Two violet flowers. The same colour, the same height, the same innocent face. One of them is hiding something white. Which one is lying?
-The woman between them sells pea seeds. Her packet says: Always Violet. In winter, a grand hotel planted a whole garden of them. In spring, the hotel called. Very politely. "Madam, why are some of them white?"
-Peas normally pollinate themselves. So all her seeds come from two violet plants, and each one is both mother and father. One of the two has a secret. But through her best lens: violet, violet. And no pea plant has ever confessed.
-She starts with what she knows. For flower colour, every plant carries two copies of a gene, one from each parent. The gene comes in two versions, called alleles. Capital V for violet. Small v for white.
-Two violets make a violet flower. Two whites make a white one. And one of each? You would expect something pale, in between. No. Full violet.
-The violet allele is dominant, so it does all the talking. The white one is recessive. It is there, but it is silent.
-So two flowers can look the same, and not be the same. What you see is the phenotype. What it carries is the genotype. Two of the same allele: homozygous. One of each: heterozygous. A violet coat, with something white in the pocket.
-And one day, the pocket is opened. When a plant makes pollen and egg cells, its two alleles part. Each cell gets only one. That is the law of segregation. So half of this plant's pollen carries small v.
-Now that plant pollinates itself, as peas do. Violet meets violet: violet. Violet meets white: violet again. But sometimes, white meets white. On average, one child in four. Nobody invited that flower. It had been in the family all along.
-So that is how. But she still needs to know who. And she cannot open a plant and read it. How do you unmask a flower that looks exactly like an honest one?
-You would call the best violet plant you have. She does the opposite. She fetches a white one. Everybody else at this party might be wearing a mask, but the white flower is the only honest guest.
-Small v, small v. What it shows is all it has. So she crosses it with each suspect. The white parent can give only small v, and small v covers for nobody. Now the children will tell her everything. This is a test cross.
-Weeks later, there are buds. Suspect number one: violet, violet, violet. Forty children, and every one is violet. Homozygous. Innocent. It would like an apology.
-Suspect number two: violet, white, violet, white, white. About half and half. There you are. Heterozygous. It drops a petal.
-Why forty children, and not three? Because chance is a joker. Three violets in a row can be luck. Forty in a row is evidence.
-So a hidden allele is not a lost allele. It does not fade, and it does not mix. It can wait for generations, and then come out as white as ever.
-She moves suspect number two into her own garden. She prints the packet again. Always Violet. And this time, it is not lying.
-And the white flower that solved the case? She plants it right beside her front door. The sign says: What you see is what you get.
+The woman between them sells pea seeds. Her packet says: Always Violet. In winter, a grand hotel planted a garden of them. In spring, the hotel called. Very politely. "Madam, why are some of them white?"
+All her seeds come from these two plants. Peas normally pollinate themselves, so each plant is both mother and father. One of the two has a secret. But through her best lens: violet, violet. And no pea plant has ever confessed.
+For flower colour, each plant carries two copies of a gene, one from each parent. The gene comes in two versions, called alleles. Capital V for violet. Small v for white.
+Two violets make a violet flower. Two whites, a white one. And one of each? You would expect something in between. No. Full violet.
+The violet allele is dominant, so it does all the talking. The white one is recessive. It is there, but silent.
+So two flowers can look the same, and be different. What you see is the phenotype. What it carries is the genotype. Two of the same allele: homozygous. One of each: heterozygous. A violet coat, with something white in the pocket.
+One day, the pocket is opened. When a plant makes pollen and egg cells, its two alleles part. Each cell gets only one. That is the law of segregation. So half of this plant's pollen carries small v. Half of its egg cells, too.
+Leave that plant alone, and it pollinates itself. Violet meets violet: violet. Violet meets white, either way round: violet again. But sometimes, white meets white. On average, one child in four. Nobody invited that flower. It had been in the family all along.
+So that is how. But who? No lens can read an allele. How do you unmask a flower that looks perfectly honest?
+You would call your best violet plant. But she does the opposite. She fetches a white one. Any violet guest at this party could be wearing a mask. The white flower is the one guest who cannot.
+Small v, small v. What it shows is all it has. So she takes its pollen to each suspect, by hand. It can give only small v, and small v covers for nobody. Every child will show what the suspect gave it. This is a test cross.
+Three months later, there are buds. Suspect number one: violet, violet, violet. Forty children, every one violet. Almost certainly homozygous. It is waiting for its apology.
+Suspect number two: violet, violet, white. One white child is enough. White needs a small v from both sides. There you are. Heterozygous. In the end, about half and half. It drops a petal.
+Why forty, and not three? Because chance is a joker. A liar gets three violets in a row one time in eight. Forty in a row, almost never. One white is proof. All violet is only very good evidence.
+So a hidden allele is not a lost allele. It does not fade, and it does not mix. It can wait for generations, then come out as white as ever.
+She moves suspect number two into her own garden. Now every seed comes from number one. She prints a new packet. Always Violet. This time, it is not lying.
+And the white flower that solved the case? She plants it beside her front door. The sign says: What you see is what you get.

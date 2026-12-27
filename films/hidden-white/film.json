@@ -1,7 +1,13 @@
 {
  "title": "Which Violet Flower Is Lying?",
  "chapter": "12-lebo1-04",
- "topic": "Dominance, Segregation and the Test Cross",
+ "topic": "Heredity and variation: Mendelian inheritance",
+ "concepts": [
+  "Dominant and recessive alleles",
+  "Phenotype and genotype",
+  "Law of segregation: why self-pollination gives about 3 : 1",
+  "The test cross with the recessive parent"
+ ],
  "language": "en",
  "voice": "british-female",
  "speed": 1.05,
@@ -20,7 +26,7 @@
   "test cross"
  ],
  "pauses": {
-  "default": 0.7,
+  "default": 0.6,
   "0": 0.9,
   "7": 0.9,
   "9": 0.9,
