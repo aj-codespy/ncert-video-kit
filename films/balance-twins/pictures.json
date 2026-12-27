@@ -1,0 +1,115 @@
+{
+ "palette": "raspberry pink as the hero colour, with powder blue, warm marigold yellow, soft cream, polished brass, white and lilac for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Three people with fixed clothes. THE OWNER (five drawings): an elegant Indian woman of twenty-four, glossy chin-length straight black hair, small gold hoop earrings, powder-blue linen shirt with sleeves rolled to the elbow, short plain white waist apron, cream ankle-length trousers, and shiny raspberry-pink flat shoes, always fully visible. NANI (three drawings): a graceful Indian woman of about seventy, neat silver hair in a low bun, round gold glasses frames, lilac silk saree with a thin gold border, cream blouse, tan leather sandals. THE WAITER (two drawings): a tall slim Indian man of twenty-six, neat black hair, small thin moustache, crisp white shirt, navy waistcoat and navy trousers, very large black polished shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "sweep",
+     "draw": "the owner, turned three-quarters to the right, leaning forward a little, both closed fists in front of her, one above the other, as if holding a broom, brisk and busy, no broom drawn"
+    },
+    {
+     "name": "accuse",
+     "draw": "the owner, seen from the side facing right, a big step forward, one arm stretched straight out pointing with one finger, the other fist on her hip, very sure of herself"
+    },
+    {
+     "name": "gasp",
+     "draw": "the owner, facing the viewer, leaning back on one heel, both hands spread open beside her cheeks, shoulders high, shocked"
+    },
+    {
+     "name": "shoes",
+     "draw": "the owner, facing the viewer, head bent down looking at her own feet, knees together, toes turned in, both hands clasped behind her back, deeply embarrassed"
+    },
+    {
+     "name": "welcome",
+     "draw": "the owner, turned three-quarters to the left, standing tall, both arms opened wide to welcome guests, one foot lifted behind her, proud and happy"
+    },
+    {
+     "name": "naniread",
+     "draw": "Nani, standing, turned three-quarters to the right, both forearms raised in front of her with palms up as if holding an open notebook, head bent over it, perfectly calm, no book drawn"
+    },
+    {
+     "name": "nanipoint",
+     "draw": "Nani, seen from the side facing right, standing straight, one arm stretched forward and down, pointing at the floor in front of her with one finger, the other hand behind her back, like a kind detective"
+    },
+    {
+     "name": "nanilook",
+     "draw": "Nani, turned three-quarters to the left, bending forward at the waist to look closely at something low down, one hand raised to the edge of her glasses, the other on her knee"
+    },
+    {
+     "name": "guilty",
+     "draw": "the waiter, facing the viewer, stiff as a board, shoulders pulled up to his ears, both arms pressed close but not touching his sides, fingers spread, toes pointing outwards, extremely nervous"
+    },
+    {
+     "name": "relief",
+     "draw": "the waiter, facing the viewer, melting with relief, knees soft, head tipped back, one hand on his heart, the other arm hanging loose"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "cafe",
+     "inset": 0.03,
+     "draw": "the inside of a beautiful new café on a sunny morning seen straight on: tall arched windows, cream walls with powder-blue panelling, brass lamps, hanging plants, one raspberry-pink velvet bench far behind, a wide EMPTY pale terrazzo floor across the bottom third, wide empty middle, no counter, no machines, no tables or chairs"
+    },
+    {
+     "name": "counter",
+     "inset": 0.03,
+     "draw": "a close view of an elegant café counter seen straight on: a long EMPTY white marble counter top running from edge to edge across the bottom third, raspberry-pink and cream tiles below it, behind it brass shelves with plain jars and small plants, soft window light, nothing at all standing on the marble",
+     "blur": 9
+    },
+    {
+     "name": "pantry",
+     "inset": 0.03,
+     "draw": "the bright store room of a café seen straight on from low down near the floor: white wooden shelves with plain jars, woven baskets and cream sacks along both walls, a tall window with sun streaming in at the back, a wide EMPTY smooth pale stone floor filling the bottom half, clean and clear"
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "the front of a charming café on an elegant tree-lined Indian city street on a sunny morning seen straight on: a wide raspberry-pink double door in the middle, large windows on both sides, a striped cream and pink awning without writing, brass lamps, flower pots, blue sky and bougainvillea, a flat wide pale pavement across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "boxworld",
+     "inset": 0.03,
+     "draw": "the inside of a giant cash box imagined as a sunny hall seen straight on: high smooth powder-blue metal walls with rounded corners and brass rivets, the lid open far above with blue sky and daylight pouring in, a low row of empty square compartments along the back, a wide flat raspberry-pink velvet floor across the bottom third, completely empty, no coins, no money"
+    },
+    {
+     "name": "scalehall",
+     "inset": 0.03,
+     "draw": "a grand airy hall made for weighing things seen straight on, perfectly symmetrical: tall white columns left and right, a high glass roof with blue sky, a round brass compass pattern without writing on the far wall, cream and lilac marble, a low round white platform in the centre of a wide polished floor across the bottom quarter, wide EMPTY middle, no scale"
+    },
+    {
+     "name": "ledger",
+     "inset": 0.03,
+     "draw": "a landscape made of one giant open blank book seen straight on, perfectly symmetrical: two huge smooth cream pages rising gently to the left and to the right like two hills, the fold exactly in the centre, very faint pale blue ruled lines, a raspberry-pink ribbon bookmark, bright blue sky with small white clouds behind, the flat lower part of the pages fills the bottom third, no writing"
+    },
+    {
+     "name": "beach",
+     "inset": 0.03,
+     "draw": "a wide calm beach of smooth pale cocoa-coloured powder on a bright morning seen side-on, the untouched flat powder filling the bottom third from edge to edge, soft cream dunes and giant raspberry-pink and white coffee cups lying far away like hills, powder-blue sea and sky behind, no footprints"
+    }
+   ]
+  }
+ ]
+}

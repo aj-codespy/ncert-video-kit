@@ -1,0 +1,40 @@
+{
+ "title": "Who Emptied the Cash Box?",
+ "chapter": "11-keac1-03",
+ "topic": "Accounting Equation, Debit and Credit, Double Entry",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "budget": 1.0,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "assets",
+  "liability",
+  "capital",
+  "accounting equation",
+  "debit",
+  "credit",
+  "transaction",
+  "double entry",
+  "drawings"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "3": 0.9,
+  "5": 1.0,
+  "12": 0.8,
+  "15": 1.0,
+  "17": 1.2
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny café whodunit in an animated explainer, no vocals, 112 BPM, C major with a sly minor wink. Upright bass, brushed snare, clarinet, pizzicato strings, vibraphone, accordion, and small coffee-cup and teaspoon tings. 0-31s tiptoe detective, sneaky bass, a comic stop at each new suspect; 31-54s calm and wise, then one-legged hopping rhythm; 54-86s a cheeky reveal and bright transformation; 86-121s stately and warm, balanced, a slow waltz feel; 121-164s neat left-right marching groove that gets its second foot and starts to dance; 164-193s suspense again, thinning out to a single plucked bass and near silence; 193-208s a guilty little fanfare, then relief; 208-228s happy opening-day swing, ending on one clean last chord with two light footsteps.",
+  "dips": [
+   {
+    "from": "17:slowly",
+    "to": "17:end",
+    "level": 0.35
+   }
+  ]
+ }
+}
