@@ -1,0 +1,31 @@
+{
+ "title": "The Sun That Was Not There",
+ "chapter": "10-jesc1-10",
+ "topic": "The Eye, Dispersion, Scattering and Atmospheric Refraction",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "budget": 1.0,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "retina",
+  "ciliary muscles",
+  "accommodation",
+  "prism",
+  "dispersion",
+  "scattering",
+  "atmospheric refraction"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 1.0,
+  "13": 0.9,
+  "15": 1.0,
+  "16": 1.1,
+  "18": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, funny animated story about a girl, her elegant grandmother and one photograph of a sunset by the sea, no vocals, 112 BPM, D major. Nylon guitar, light bansuri, pizzicato strings, soft hand percussion, vibraphone, small camera-click and teacup accents. 0-12s a sly riddle, almost whispered; 12-45s sunny, playful seaside morning; 45-80s neat and curious, light ticking; 80-105s sparkling and bright, glass-like runs; 105-140s bouncing taxi groove, then one empty bar for a black sky; 140-160s golden and impatient; 160-185s wide and glowing, slow strings; 185-200s a ten-second countdown that stops dead; 200-245s tender and amused, ending on one clean warm chord and a last soft teacup ting."
+ }
+}

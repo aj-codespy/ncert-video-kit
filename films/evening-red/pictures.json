@@ -1,0 +1,107 @@
+{
+ "palette": "glowing coral red as the hero colour, clear sky blue, warm ivory, soft gold, white, and cobalt and lilac for small accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Three people with fixed clothes, four figures in each row. TARA (three drawings): an Indian girl of fifteen, glossy black wavy hair cut to the chin with a small coral clip, a cobalt-blue sleeveless knee-length dress over a crisp white short-sleeved T-shirt, white sneakers, a thin gold bracelet. NANI (four drawings): a tall, slim, very elegant Indian grandmother of about seventy-two, smooth silver hair in a low bun, a warm ivory silk saree with a wide coral-red border, a coral-red blouse with elbow sleeves, one short string of pearls, round pearl earrings, flat gold sandals. YOUNG NANI (one drawing): the same woman at twenty-two, same face shape and same slim height, glossy black hair in a smooth high 1970s bun, a plain pale-cream saree with a wide dark border, the same short string of pearls. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish clothes. Tara is identical in face, size, hair and clothes in all her drawings, and so is Nani in all hers. All hands are empty: no camera, cup, bag or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "taraaim",
+     "draw": "Tara, turned three-quarters to the right, leaning forward a little, both hands raised in front of her chest with fingers curled as if holding a camera, eager"
+    },
+    {
+     "name": "tarahuff",
+     "draw": "Tara, facing the viewer, knees soft, shoulders dropped, both arms flung out low to the sides with open palms, completely exasperated"
+    },
+    {
+     "name": "tararun",
+     "draw": "Tara, seen from the side sprinting to the right, one long leap, arms pumping, hair flying back"
+    },
+    {
+     "name": "naniwait",
+     "draw": "Nani, seen from the side facing left, standing very straight, one arm stretched straight out in front of her at shoulder height with the palm flat and forward, like a calm traffic policeman, the other arm relaxed"
+    },
+    {
+     "name": "nanisip",
+     "draw": "Nani, turned three-quarters to the left, chin up, one hand raised near her mouth with fingers curled as if holding a teacup, the other hand held flat below it like a saucer, perfectly unhurried"
+    },
+    {
+     "name": "nanipose",
+     "draw": "Nani, facing the viewer, posing grandly for a photograph, chin high, one hand on her hip, the other arm held a little away from her side"
+    },
+    {
+     "name": "nanifix",
+     "draw": "Nani, turned three-quarters to the right, head tilted, both hands raised to one ear as if fastening an earring, in no hurry at all"
+    },
+    {
+     "name": "nanyoung",
+     "draw": "Young Nani, facing the viewer, posing grandly for a photograph in exactly the same pose, chin high, one hand on her hip, the other arm held a little away from her side"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "the wide stone terrace of an elegant modern white house by the sea at noon, seen straight on: a slim white railing across the picture, behind it a calm turquoise sea with a perfectly straight, level horizon just below the middle, a huge clear blue sky, coral bougainvillea and a cane chair at the far left, tall potted palms at the far right, the middle wide and EMPTY, flat pale stone floor across the bottom quarter, no Sun visible",
+     "blur": 9
+    },
+    {
+     "name": "evening",
+     "inset": 0.03,
+     "draw": "EXACTLY the same terrace as the TOP LEFT scene, same view, same railing, same plants, same level horizon at the same height, now in a glorious luminous sunset: the whole sky glowing from soft lilac high up through rose and coral to bright orange-gold along the horizon, a shining path of coral light on the sea, warm glowing stone floor, brilliant and radiant, never dark, middle EMPTY, no Sun drawn"
+    },
+    {
+     "name": "tabletop",
+     "inset": 0.03,
+     "draw": "a close view of a beautifully laid tea table on a sunny seaside terrace: a crisp white tablecloth filling the bottom third with its middle part completely clear, a fine white teapot and a small vase of coral flowers at the far left, folded ivory napkins at the far right, soft out-of-focus blue sea and white railing behind, strong clean sunlight"
+    },
+    {
+     "name": "gallery",
+     "inset": 0.03,
+     "draw": "an elegant bright sitting room seen straight on: a wide completely EMPTY warm-ivory wall in the centre with nothing hanging on it, a low cane and walnut sideboard with a coral vase below it, a tall window with the sea outside at the far left, a big healthy indoor plant and a designer lamp at the far right, pale terrazzo floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "eyehall",
+     "inset": 0.03,
+     "draw": "the inside of a human eye imagined as a vast bright round concert hall seen straight on: a smooth, softly curved, glowing coral-pink back wall like a giant blank cinema screen filling the middle, delicate branching golden lines around its rim, soft pearly light, rows of tiny round pastel seats at the sides, a smooth pearly floor across the bottom quarter, friendly and clean, nothing gory"
+    },
+    {
+     "name": "prismhall",
+     "inset": 0.03,
+     "draw": "the inside of a giant clear glass prism imagined as a crystal palace: tall sloping walls of clean pale-blue and white glass meeting high above in a sharp point, crisp facets, bright white sunlight, tiny soft sparkles, no rainbow, wide EMPTY middle, a smooth shining glass floor across the bottom quarter"
+    },
+    {
+     "name": "skyroad",
+     "inset": 0.03,
+     "draw": "high up in a dazzling clear blue midday sky seen side-on: a smooth wide ribbon of white cloud running level across the bottom quarter like a road, hundreds of tiny pale pearl-like balls floating in the air at many depths, small round clouds far below, open EMPTY middle, joyful and airy"
+    },
+    {
+     "name": "longroad",
+     "inset": 0.03,
+     "draw": "the same world of sky, clouds and tiny floating pearl-like balls seen side-on in radiant evening light: a very long level ribbon of cloud running like a road across the bottom quarter and away into the distance over a gently curved sea, clear blue sky at the far left changing smoothly through gold and orange to glowing coral red at the far right, luminous and bright, never dark, no Sun drawn, open EMPTY middle"
+    }
+   ]
+  }
+ ]
+}
