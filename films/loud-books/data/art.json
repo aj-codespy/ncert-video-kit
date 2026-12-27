@@ -1,0 +1,77 @@
+{
+ "anselmo_read": [
+  927,
+  1666,
+  "webp"
+ ],
+ "anselmo_sing": [
+  1371,
+  1649,
+  "webp"
+ ],
+ "anselmo_shock": [
+  894,
+  1603,
+  "webp"
+ ],
+ "anselmo_quiet": [
+  884,
+  1469,
+  "webp"
+ ],
+ "lucia_follow": [
+  751,
+  1351,
+  "webp"
+ ],
+ "lucia_point": [
+  961,
+  1471,
+  "webp"
+ ],
+ "lucia_read": [
+  598,
+  1462,
+  "webp"
+ ],
+ "inn": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "scriptorium": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "workshop": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "piazza": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "harbour": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "square": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "library": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "hall": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
