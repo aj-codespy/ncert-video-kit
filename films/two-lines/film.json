@@ -1,0 +1,56 @@
+{
+ "title": "How Do Two Lines Beat a Forty-Minute Speech?",
+ "chapter": "8-hhml1-05",
+ "topic": "The doha: its beats, its pictures, and saying more with less",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "ending": 6,
+ "concepts": [
+  "The doha form: two rhyming lines in four parts, counted in matras, 13 and 11 in each line",
+  "A simile says like (jaisa); a metaphor speaks of one thing as if it were another",
+  "Saying more with less: the poet gives the picture, and the reader finds what it stands for"
+ ],
+ "mustSay": [
+  "doha",
+  "rhyme",
+  "matras",
+  "soop",
+  "husk",
+  "simile",
+  "metaphor"
+ ],
+ "pauses": {
+  "default": 0.55,
+  "0": 0.8,
+  "2": 0.7,
+  "9": 0.7,
+  "13": 0.8,
+  "16": 0.8,
+  "18": 1.0,
+  "19": 0.7,
+  "20": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, elegant, very funny animated story about a speech that is too long and a poem that is very short, no vocals, no chanting, 104 BPM, D major. Bansuri flute, sitar and santoor plucks, light tabla and dholak, pizzicato strings, soft marimba, upright bass. 0-7s a pompous little brass march that has got stuck and goes round and round; 7-25s warm and lazy, slow drips on the marimba; 25-36s a nervous clock, plucked strings; 36-52s playful and clumsy, twice a wrong ending; 52-71s wonder, flute and santoor, the steady rhythm of a wooden loom; 71-85s very clear counting pulse, hand drum and wood block, almost empty; 85-108s open air, wind, wide flute melody over light dholak; 108-139s curious and clear, santoor and marimba in conversation, a little question at the end; 139-148s wide and warm; 148-168s a harvest dance, dholak and strings, whirling, then one single note; 168-180s an idea growing slowly, soft bells; 180-194s nearly silent, one held string and a santoor, for a poem; 194-205s sly and light, tiptoe pizzicato; 205-214s held breath, silence, then a happy burst; 214-225s warm and calm, the flute melody whole; 225-240s the pompous march again, now cheerful, ending on one tiny note.",
+  "dips": [
+   {
+    "from": "8:Short",
+    "to": "8:beats",
+    "level": 0.35
+   },
+   {
+    "from": "18:English",
+    "to": "18:end",
+    "level": 0.3
+   },
+   {
+    "from": "20:hall",
+    "to": "20:Kulfi",
+    "level": 0.15
+   }
+  ]
+ }
+}

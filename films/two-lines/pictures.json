@@ -1,0 +1,118 @@
+{
+ "palette": "marigold yellow and rani pink as the two hero colours, with warm cream, golden straw, clear sky blue, white and small navy accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Five figures in the top row and five in the bottom row. Three people with fixed clothes. JUHI (six drawings): a slim, lively Indian girl of thirteen in an elegant modern harvest-dance costume, one long thick black plait over her shoulder tied with a marigold-yellow ribbon, a rani-pink short-sleeved silk kurta that ends at the knee with a narrow gold border, slim marigold-yellow trousers, thin gold bangles on both wrists, small gold earrings, tan leather sandals. THE CHIEF GUEST (three drawings): a tall, upright, kind and very distinguished Indian man of about sixty-five, thick neatly combed silver hair, clean-shaven, a cream raw-silk bandhgala jacket with gold buttons and a rani-pink pocket square, navy trousers, polished brown shoes. THE COOK (one drawing): a proud, neat Indian man of about forty, trimmed black moustache, crisp white chef's jacket with a small stand-up collar, a marigold-yellow apron, navy trousers, white shoes, no hat. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. Nobody wears spectacles. Hands are always empty: no basket, paper, pen, glass, microphone, spoon, bag or furniture drawn. Clear gaps between arms and body. No green anywhere on the people. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "carry",
+     "draw": "JUHI standing, facing the viewer, both forearms stretched forward at waist height, hands wide apart with palms up and fingers slightly curled as if holding a broad flat basket by its two sides, head tilted a little, hopeful"
+    },
+    {
+     "name": "fly",
+     "draw": "JUHI facing the viewer, one arm stretched straight up above her head with the fingers spread, chasing something away, shoulders raised, one foot off the ground, the other arm bent at her side with the hand in front of her waist"
+    },
+    {
+     "name": "write",
+     "draw": "JUHI sitting cross-legged on the floor, turned three-quarters to the right, bending forward, one hand low in front of her with thumb and finger together as if holding a pencil, the other hand on her cheek, thinking hard"
+    },
+    {
+     "name": "toss",
+     "draw": "JUHI seen from the side facing right, standing on tiptoe, both arms thrown forward and up at shoulder height, hands apart with palms up as if she has just tossed something into the air from a flat basket, head tipped back, looking up"
+    },
+    {
+     "name": "idea",
+     "draw": "JUHI turned three-quarters to the right, leaning forward on one foot, one arm stretched out to the right pointing at something far away, the other hand spread open beside her cheek, struck by a sudden idea"
+    },
+    {
+     "name": "recite",
+     "draw": "JUHI facing the viewer, standing calm and upright like a poet on a stage, one hand on her heart, the other arm open to the side at waist height with the palm up"
+    },
+    {
+     "name": "lecture",
+     "draw": "THE CHIEF GUEST turned three-quarters to the left, chest out, one arm raised high with one finger pointing up, the other forearm held flat in front of him with the palm up as if a thick pile of paper lies on it, enjoying himself very much"
+    },
+    {
+     "name": "drink",
+     "draw": "THE CHIEF GUEST seen from the side facing left, very straight back, one hand raised just in front of his mouth with the fingers curled as if holding a glass, elbow high, the other hand resting behind his back"
+    },
+    {
+     "name": "laugh",
+     "draw": "THE CHIEF GUEST facing the viewer, leaning back a little and laughing with his whole heart, one hand flat on his chest, the other arm flung open to the side"
+    },
+    {
+     "name": "cook",
+     "draw": "THE COOK turned three-quarters to the left, chin up, very proud, one hand on his heart, the other arm stretched out to the left with the palm up as if presenting his masterpiece"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the stage of an elegant modern Indian school auditorium on a bright afternoon seen straight on from the audience: a wide low stage of pale polished wood across the bottom quarter, tall cream walls with slim arches, long marigold garlands hanging in neat rows at both sides, rani-pink curtains tied back, high windows with sunlight pouring in, the whole middle of the stage EMPTY, no lectern, no banner"
+    },
+    {
+     "name": "seats",
+     "inset": 0.03,
+     "draw": "the same elegant auditorium seen from the stage looking out: curved rows of EMPTY cream seats rising gently towards the back, a wide middle aisle with a pale carpet, tall windows with sunny trees on both sides, a cream balcony far behind, sunlight in broad beams, the smooth edge of a pale wooden stage across the bottom quarter"
+    },
+    {
+     "name": "wings",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the bright side room next to the stage of the same auditorium seen side-on: a tall rani-pink curtain at the far left with a strip of light beside it, a wide EMPTY cream wall in the middle, a low wooden bench, baskets of marigold flowers in the corner, at the right a large open arched glass door to a sunny terrace, pale wooden floor across the bottom quarter"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a sunny garden terrace beside a modern cream school building seen straight on: white balustrade, marigolds in tall white pots, neem trees and a clear blue sky behind, white shade sails that leave the middle in full sun, one very long low white serving counter with a completely EMPTY clear top running across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "loom",
+     "inset": 0.03,
+     "draw": "a clean, airy weaver's workshop of long ago by a wide river seen straight on, morning light: a large wooden handloom standing far back at the left with cream and golden threads, shelves of coloured yarn at the right, a big open arch in the middle with plain stone steps going down to a broad calm blue river and an EMPTY bright sky, smooth pale stone floor across the bottom quarter, no people, no boats"
+    },
+    {
+     "name": "field",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "a golden rice field at harvest time on a windy bright morning seen side-on: ripe rice bending in the wind towards the right, soft low hills far away, tall white clouds, a neat round threshing floor of smooth pale earth across the bottom quarter, two low heaps of golden grain at the far left, wide EMPTY sky in the middle"
+    },
+    {
+     "name": "weave",
+     "inset": 0.03,
+     "draw": "a dreamlike landscape inside a giant flat winnowing basket seen from very low: an enormous plain of neatly woven golden bamboo strips running to the horizon, the raised woven rim of the basket curving up like a low golden hill at the back and at both sides, bright blue sky with small white clouds above, the middle completely EMPTY"
+    },
+    {
+     "name": "milk",
+     "inset": 0.03,
+     "draw": "a dreamlike landscape in a giant shallow cooking pan: a wide, perfectly calm lake of warm creamy milk across the bottom third, the curved shining copper rim of the pan around it like a low cliff, soft white steam rising like clouds, saffron threads floating like small red boats far away, a peach and pale-blue morning sky, the middle completely EMPTY"
+    }
+   ]
+  }
+ ]
+}
