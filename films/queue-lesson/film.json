@@ -1,19 +1,35 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Who Taught You to Stand in a Queue?",
  "chapter": "11-kesy1-04",
- "topic": "",
+ "topic": "Socialization",
  "language": "en",
- "voice": "american-male",
- "speed": 1.05,
+ "voice": "british-female",
+ "speed": 1.07,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 6.5,
+ "concepts": [
+  "Norms: unwritten rules of behaviour, kept in place by sanctions",
+  "Socialisation: nobody is born with the norms, we learn them slowly",
+  "Agencies of socialisation: family first (primary), then school, peer group and mass media (secondary)",
+  "Culture is learned, so it differs and changes; judging others by your own is ethnocentrism"
+ ],
+ "mustSay": ["norm", "sanction", "socialisation", "primary", "secondary", "peer group", "mass media", "culture", "ethnocentrism"],
  "pauses": {
-  "default": 0.7
+  "default": 0.55,
+  "0": 0.8,
+  "3": 0.9,
+  "7": 0.8,
+  "14": 0.8,
+  "16": 1.2,
+  "19": 0.9,
+  "20": 1.2
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny, elegant birthday lunch comedy, no vocals, 106 BPM, D major. Light chamber jazz: clarinet, pizzicato strings, brushed snare, upright bass, celesta, small paintbrush-on-canvas swishes. 0-26s a confident strolling tune that stops, puzzled, whenever nobody smiles back; 26-52s tiptoe bass, curious, one tiny woodblock like an eyebrow; 52-88s busy and comic, a list that gets longer and longer; 88-104s warm and simple, celesta alone at first; 104-148s a gentle journey through childhood in which each new instrument adds one stroke, family, school, playground, cinema; 148-158s open and free; 158-178s far too proper, a stiff little march, ending in two dry notes and silence; 178-206s soft, wide and respectful, strings and celesta, no national or folk colour; 206-226s ticking, then nearly nothing, one held note; 226-246s the strolling tune comes back and this time everybody joins in, a short silence, and one clean final chord.",
+  "dips": [
+   {"from": "16:Who", "to": "17:rude", "level": 0.3},
+   {"from": "20:stops", "to": "21:back", "level": 0.3}
+  ]
  }
 }

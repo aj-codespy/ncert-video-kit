@@ -1,5 +1,139 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "cobalt blue as the hero colour, sunflower yellow, coral red, soft lilac and violet, crisp white, cream, clear sky blue, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "TOP ROW: five drawings of THE PAINTED MAN, then two drawings of THE GIRL. BOTTOM ROW: THE LITTLE GIRL, THE BABY, THE AUNT, THE UNCLE, THE OLD GENTLEMAN, THE OLD LADY, THE GRANDMOTHER. THE PAINTED MAN: a tall slender handsome man of about thirty, thick swept-back wavy hair painted in cobalt-blue brush strokes, clean-shaven, warm natural skin, a perfectly cut three-piece suit in cobalt blue, built from a few large flat brush-stroke shapes in three clear shades of cobalt, with one sunflower-yellow stroke along each lapel, a white shirt, a coral-red bow tie, polished cobalt-blue shoes. THE GIRL: an Indian girl of sixteen, long glossy black hair in one thick side braid, a sunflower-yellow sleeveless knee-length dress with a wide skirt, a white short jacket with the sleeves pushed up, white sneakers, one small cobalt-blue paint smudge on the skirt. THE LITTLE GIRL: the same girl when she was six, much shorter, glossy black hair in two short braids, a plain white blouse, a sunflower-yellow pinafore dress, white socks, navy shoes. THE BABY: a chubby cheerful Indian baby of eight months, a little soft black hair, a lilac romper, bare feet, very small. THE AUNT: an elegant Indian woman of about forty-five, black hair in a low smooth bun, a coral-red silk saree with a thin gold border, a cream blouse, small pearl earrings, gold sandals. THE UNCLE: a tall broad-shouldered Indian man of about fifty, thick black hair with a little grey at the sides, clean-shaven, a cream linen blazer with a high collar, a pale-lilac shirt, navy trousers, tan leather loafers. THE OLD GENTLEMAN: a slim distinguished Japanese man of about seventy, neat short silver hair, a light-grey modern suit, a white shirt, a navy knitted tie, black shoes. THE OLD LADY: a graceful Chinese woman of about seventy, silver hair in a smooth chin-length bob, a modern plum-purple long jacket over a white silk blouse, white trousers, plum shoes, a small pearl brooch. THE GRANDMOTHER: a dignified slender Indian woman of about seventy, silver-white hair in a high bun, an ivory silk saree with a broad violet border, an ivory blouse, a pearl necklace, gold sandals. Everyone is polished, well-groomed, good-looking and stylish; big round head, neat hair, elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no plates, books, bags, brushes or furniture drawn. Clear gaps between arms and body, clear gaps between the figures. No green anywhere. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "stroll",
+     "draw": "the painted man, seen from the side walking to the right with a long confident step, chest out, arms swinging, head turned a little towards the viewer"
+    },
+    {
+     "name": "note",
+     "draw": "the painted man, standing, turned three-quarters to the right, leaning forward with great curiosity, one hand held flat in front of his chest with the palm up as if holding a small open notebook, the other hand just above it with fingers pinched as if writing"
+    },
+    {
+     "name": "strict",
+     "draw": "the painted man, standing extremely upright and stiff, turned three-quarters to the left, one fist raised in front of his mouth as if giving a polite cough, the other hand pointing one finger straight up"
+    },
+    {
+     "name": "ask",
+     "draw": "the painted man, standing, turned three-quarters to the right, bowing forward a little from the waist, one open hand held out low with the palm up, the other hand flat on his chest, sincere and polite"
+    },
+    {
+     "name": "portrait",
+     "draw": "the painted man, standing calm and noble, facing the viewer, one hand holding his lapel, the other hand held out at waist height to the side with the palm flat and facing up, completely empty"
+    },
+    {
+     "name": "oops",
+     "draw": "the girl, turned three-quarters to the left, bending forward on tiptoe, one hand cupped beside her face as if whispering loudly, the other hand waving somebody back, alarmed"
+    },
+    {
+     "name": "explain",
+     "draw": "the girl, facing the viewer, relaxed and sure of herself, one hand on her hip, the other arm held out to the side with an open palm, as if showing something obvious"
+    },
+    {
+     "name": "small",
+     "draw": "the little girl, seen from the side facing right, standing very straight in a line, feet together, one arm stretched forward at shoulder height, the other arm at her side"
+    },
+    {
+     "name": "kabir",
+     "draw": "the baby, sitting upright facing the viewer, both arms thrown up in triumph, legs apart, no chair drawn"
+    },
+    {
+     "name": "aunt",
+     "draw": "the aunt, standing, turned three-quarters to the right, one hand raised in a loose fist in front of her mouth as if giving a small cough, the other hand at her waist"
+    },
+    {
+     "name": "uncle",
+     "draw": "the uncle, standing solid as a wall, his body seen from the side facing right, his head turned back to the viewer, arms folded"
+    },
+    {
+     "name": "empty",
+     "draw": "the old gentleman, standing, turned three-quarters to the right, one hand held flat in front of his waist with the palm up, the other hand laid gently on his stomach, content"
+    },
+    {
+     "name": "bite",
+     "draw": "the old lady, standing, turned three-quarters to the left, one hand held flat in front of her waist with the palm up, the other hand raised a little with the palm facing out, a gracious gesture that says enough, thank you"
+    },
+    {
+     "name": "grandmother",
+     "draw": "the grandmother, standing very upright, facing the viewer, one arm stretched up to the side with closed fingers as if pulling a curtain cord, the other hand at her pearl necklace, delighted"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an elegant wide stone terrace of a modern white villa above a calm blue sea, seen straight on in bright late-morning light: white columns with bougainvillea in coral and violet at the far left and far right, strings of small cream paper lanterns high above, a low white balustrade, a very long EMPTY pale stone floor running across the whole bottom third, no tables, no chairs"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "a grand modern hall in a white villa seen straight on in full daylight: a very large completely EMPTY pale-cream wall in the centre, two tall narrow windows with sea light at the left and right, a high ceiling with a simple glass chandelier, big white vases with coral and lilac flowers at both sides, a polished pale marble floor across the bottom quarter"
+    },
+    {
+     "name": "studio",
+     "inset": 0.03,
+     "draw": "a sunny artist's studio in a white villa seen straight on: a tall slanted skylight, a wide EMPTY white wall in the middle, shelves with jars of brushes and pots of cobalt blue, yellow, coral and violet paint at the left, blank canvases leaning at the right, colourful paint splashes on a pale wooden floor across the bottom quarter"
+    },
+    {
+     "name": "lunch",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a bright elegant garden dining room with tall open windows and a view of the blue sea, seen from very near: a long table with a crisp white cloth fills the whole bottom third, its top completely clear, low vases with coral flowers only at the far left and far right edge, soft white curtains, sunlight"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "canvas",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "the inside of an oil painting imagined as a landscape you can walk in: rolling hills, a wide path and a big sky, all made of thick broad visible brush strokes in sky blue, cream, sunflower yellow, coral and lilac, bright daylight, some parts of the sky still bare pale canvas, a wide EMPTY middle, a flat path of pale strokes across the bottom quarter"
+    },
+    {
+     "name": "home",
+     "inset": 0.03,
+     "draw": "a warm modern Indian family living room on a sunny morning seen straight on: a wide EMPTY pale-peach wall in the middle, a long cream sofa at the left, a low wooden table with toys in a basket at the right, a big window with trees, a soft rug on a pale wooden floor across the bottom quarter"
+    },
+    {
+     "name": "school",
+     "inset": 0.03,
+     "draw": "a beautiful modern school courtyard on a bright morning seen side-on: white arches with sunny yellow walls behind them, a large tree in a round white bench at the far left, blue sky, a wide EMPTY smooth pale courtyard floor across the bottom third"
+    },
+    {
+     "name": "playground",
+     "inset": 0.03,
+     "draw": "a cheerful modern playground in a leafy city park on a sunny day seen straight on: soft hills, white apartment buildings far behind, a yellow climbing frame far away at the left, a red bench at the far right, a wide EMPTY middle, soft pale-blue ground across the bottom quarter, no slide"
+    }
+   ]
+  }
+ ]
 }
