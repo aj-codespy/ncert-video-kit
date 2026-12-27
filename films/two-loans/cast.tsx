@@ -92,13 +92,13 @@ type FaceSpec = {eyes: [number, number, number][]; brow?: boolean; mouth?: [numb
 const HAIR = '#2a1a17';
 // eyes [x, y, r] and mouth [x, y, half-width], in the picture's own pixels (read off enlarged crops of each pose)
 const FACES: Record<Id, FaceSpec> = {
-  dadi_point: {eyes: [[263, 173, 8.5], [357, 173, 8.5]], mouth: [310, 238, 15], skin: '#dd9c6e', brow: false},
-  dadi_sew: {eyes: [[370, 183, 7.5], [449, 181, 6.5]], mouth: [414, 238, 12], skin: '#d8956a', brow: false},
-  meera_talk: {eyes: [[331, 153, 9.5], [388, 151, 10.5]], mouth: [352, 214, 15], skin: '#e6a06c'},
-  meera_carry: {eyes: [[463, 150, 9]], mouth: [480, 213, 8], skin: '#e6a06c', profile: true},
-  meera_read: {eyes: [[331, 168, 10], [393, 166, 10]], mouth: [362, 224, 14], skin: '#e6a06c'},
-  arjun_stand: {eyes: [[430, 152, 10], [492, 152, 10]], mouth: null, skin: '#e29e6b'},
-  arjun_kneel: {eyes: [[266, 192, 9], [318, 199, 9]], mouth: null, skin: '#e09b68'},
+  dadi_point: {eyes: [[268, 174, 18], [360, 173, 18]], mouth: [313, 246, 26], skin: '#dd9c6e', brow: false},
+  dadi_sew: {eyes: [[370, 178, 15], [438, 177, 13]], mouth: [393, 250, 19], skin: '#d8956a', brow: false},
+  meera_talk: {eyes: [[330, 156, 14], [390, 154, 14]], mouth: [357, 216, 22], skin: '#e6a06c'},
+  meera_carry: {eyes: [[466, 149, 13]], mouth: [471, 205, 11], skin: '#e6a06c', profile: true},
+  meera_read: {eyes: [[326, 176, 14], [387, 174, 14]], mouth: [357, 232, 21], skin: '#e6a06c'},
+  arjun_stand: {eyes: [[421, 156, 15], [485, 156, 15]], mouth: [453, 230, 19], skin: '#e29e6b'},
+  arjun_kneel: {eyes: [[262, 196, 13], [322, 204, 13]], mouth: [314, 266, 15], skin: '#e09b68'},
 };
 const RULER = 1444; // arjun_stand's height in pixels: every pose is on one sheet at one scale
 
@@ -296,6 +296,10 @@ export const Bubble: React.FC<{x: number; y: number; w: number; h: number; s?: n
 
 /* ------------------------------------------------------------------ Dadi's cushion ---- */
 const RULE = ['NEVER', 'BORROW', 'MONEY'];
+// widths of Montserrat ExtraBold capitals, in em: the rule is centred from these so BORROW stays inside the ivory panel
+const CAP: Record<string, number> = {N: 0.78, E: 0.62, V: 0.72, R: 0.69, B: 0.7, O: 0.8, W: 1.03, M: 0.93, Y: 0.66};
+const RS = 64;
+const capW = (w: string) => [...w].reduce((a, c) => a + (CAP[c] ?? 0.7) * RS - 2, 0);
 const SMALL = 'terms and conditions: if the risk is high and nothing protects you, think twice. ask about the interest, the collateral, the papers and the repayment. prefer banks and cooperatives. family may lend kindly. ';
 /** the cushion, about 2*r wide. letters = how many letters of the rule are stitched; edge = how much of the small print; glow = how much BORROW shines */
 export const Cushion: React.FC<{t: number; x: number; y: number; r?: number; a?: number; letters?: number; edge?: number; glow?: number; needle?: boolean}> = ({t, x, y, r = 300, a = 0, letters = 99, edge = 0, glow = 0, needle}) => {
@@ -309,7 +313,7 @@ export const Cushion: React.FC<{t: number; x: number; y: number; r?: number; a?:
   // where the needle is: just after the last stitched letter
   const row = rows.findIndex((s, i) => s.length < RULE[i].length);
   const ri = row < 0 ? 2 : row,
-    nx = (rows[ri].length - RULE[ri].length / 2) * 50 + 8,
+    nx = -capW(RULE[ri]) / 2 + capW(rows[ri]) + 6,
     ny = -92 + ri * 92;
   const sm = Math.floor(SMALL.length * 2 * cl(edge));
   return (
@@ -334,11 +338,11 @@ export const Cushion: React.FC<{t: number; x: number; y: number; r?: number; a?:
         const bright = i === 1 ? glow : 0;
         return (
           <g key={i}>
-            {bright > 0 && <rect x={-180} y={-150 + i * 92} width={360} height={86} rx={40} fill="#fff2a0" opacity={bright * (0.6 + 0.25 * sn(t, 0.6))} />}
-            <text x={-RULE[i].length * 25} y={-62 + i * 92} fontFamily={fontFamily} fontWeight={800} fontSize={78} fill={bright > 0 ? mixc(MAROON, '#e8452f', bright) : MAROON} letterSpacing={-2}>
+            {bright > 0 && <rect x={-185} y={-140 + i * 90} width={370} height={92} rx={40} fill="#fff2a0" opacity={bright * (0.6 + 0.25 * sn(t, 0.6))} />}
+            <text x={-capW(RULE[i]) / 2} y={-66 + i * 90} fontFamily={fontFamily} fontWeight={800} fontSize={RS} fill={bright > 0 ? mixc(MAROON, '#e8452f', bright) : MAROON} letterSpacing={-2}>
               {s}
             </text>
-            <text x={-RULE[i].length * 25} y={-62 + i * 92} fontFamily={fontFamily} fontWeight={800} fontSize={78} fill="none" stroke="#ffd7e8" strokeWidth={1.6} strokeDasharray="5 7" letterSpacing={-2} opacity=".85">
+            <text x={-capW(RULE[i]) / 2} y={-66 + i * 90} fontFamily={fontFamily} fontWeight={800} fontSize={RS} fill="none" stroke="#ffd7e8" strokeWidth={1.6} strokeDasharray="5 7" letterSpacing={-2} opacity=".85">
               {s}
             </text>
           </g>
@@ -440,7 +444,7 @@ export const ShopSign: React.FC<{t: number; x: number; y: number; s?: number; bi
     <path d="M-170 -110L-110 -190M170 -110L110 -190" stroke={INK} strokeWidth={5} />
     <rect x={-230} y={-110} width={460} height={150} rx={26} fill="url(#gSaffron)" stroke={INK} strokeWidth={7} />
     <rect x={-210} y={-92} width={420} height={114} rx={18} fill="none" stroke="#fff2b0" strokeWidth={4} strokeDasharray="10 8" />
-    <Txt x={0} y={-36} s={52} c={MAROON}>
+    <Txt x={0} y={-36} s={46} c={MAROON}>
       MEERA SWEETS
     </Txt>
     <Txt x={0} y={14} s={30} c="#fff">
@@ -581,7 +585,7 @@ export const Calendar: React.FC<{x: number; y: number; w?: number; text: string;
       {[-0.25, 0.25].map((q) => (
         <rect key={q} x={q * w - w * 0.04} y={-h / 2 - w * 0.08} width={w * 0.08} height={w * 0.18} rx={w * 0.04} fill="url(#gSteel)" stroke={INK} strokeWidth={w * 0.02} />
       ))}
-      <Txt x={0} y={h * 0.2} s={w * (text.length > 2 ? 0.34 : 0.48)} c={INK}>
+      <Txt x={0} y={h * 0.2} s={w * (text.length > 4 ? 0.26 : text.length > 2 ? 0.34 : 0.48)} c={INK}>
         {text}
       </Txt>
       {sub && (
@@ -639,8 +643,8 @@ export const Deed: React.FC<{x: number; y: number; s?: number; a?: number}> = ({
     <ellipse cx={-120} cy={0} rx={22} ry={60} fill="#e8cf98" stroke={INK} strokeWidth={6} />
     <ellipse cx={120} cy={0} rx={22} ry={60} fill="#e8cf98" stroke={INK} strokeWidth={6} />
     <path d="M-20 -60V60M20 -60V60" stroke="#d1342a" strokeWidth={14} />
-    <circle cx={0} cy={0} r={30} fill="#c2261e" stroke={INK} strokeWidth={5} />
-    <Txt x={0} y={11} s={26} c="#ffe1a0">
+    <circle cx={0} cy={0} r={42} fill="#c2261e" stroke={INK} strokeWidth={5} />
+    <Txt x={0} y={9} s={23} c="#ffe1a0">
       LAND
     </Txt>
   </g>
@@ -702,10 +706,10 @@ export const Ledger: React.FC<{t: number; x: number; y: number; s?: number; a?: 
     <text x={-180} y={70} fontFamily={fontFamily} fontWeight={800} fontSize={120} fill="#d1342a">
       5%
     </text>
-    <text x={36} y={66} fontFamily={fontFamily} fontWeight={600} fontSize={mix(14, 64, tiny)} fill={tiny > 0.9 ? '#d1342a' : NAVY} opacity={cl(tiny * 4)}>
+    <text x={44} y={66} fontFamily={fontFamily} fontWeight={600} fontSize={mix(14, 54, tiny)} fill={tiny > 0.9 ? '#d1342a' : NAVY} opacity={cl(tiny * 4)}>
       a month
     </text>
-    {ring > 0 && <ellipse cx={156} cy={46} rx={160} ry={62} fill="none" stroke="#d1342a" strokeWidth={8} strokeDasharray={640} strokeDashoffset={640 * (1 - ring)} transform={`rotate(${sn(t, 3) * 2} 136 52)`} />}
+    {ring > 0 && <ellipse cx={160} cy={48} rx={134} ry={58} fill="none" stroke="#d1342a" strokeWidth={8} strokeDasharray={640} strokeDashoffset={640 * (1 - ring)} transform={`rotate(${sn(t, 3) * 2} 136 52)`} />}
     <path d="M-180 150q20 -26 40 -4t30 -4" stroke={NAVY} strokeWidth={5} fill="none" strokeLinecap="round" />
   </g>
 );
@@ -898,11 +902,14 @@ export const Shield: React.FC<{t: number; x: number; y: number; s?: number; look
     <ellipse cx={0} cy={-30} rx={50} ry={32} fill="#fff" stroke={NAVY} strokeWidth={5} />
     <circle cx={look * 18} cy={-30} r={18} fill={NAVY} />
     <circle cx={look * 18 + 6} cy={-36} r={6} fill="#fff" />
-    <Txt x={0} y={38} s={26} c="#fff">
-      RESERVE BANK
+    <Txt x={0} y={34} s={30} c="#fff">
+      RESERVE
     </Txt>
-    <Txt x={0} y={70} s={26} c="#fff">
-      OF INDIA
+    <Txt x={0} y={66} s={30} c="#fff">
+      BANK OF
+    </Txt>
+    <Txt x={0} y={98} s={28} c="#fff">
+      INDIA
     </Txt>
   </g>
 );
