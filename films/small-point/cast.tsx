@@ -480,7 +480,7 @@ export const Room: React.FC<{x: number; y: number; h: number; lvl: number; open?
 /** a brass name plate */
 export const Plate: React.FC<{x: number; y: number; s?: number; text: string; o?: number; c?: string; fg?: string}> = ({x, y, s = 40, text, o = 1, c = 'url(#gGoldV)', fg = NAVY}) => {
   if (o <= 0) return null;
-  const w = [...text].reduce((n, ch) => n + (/[MW]/.test(ch) ? 0.95 : /[I1.,: ]/.test(ch) ? 0.38 : 0.74), 0) * s + s * 1.1;
+  const w = [...text].reduce((n, ch) => n + (/[MW]/.test(ch) ? 0.95 : /[I1.,: ]/.test(ch) ? 0.38 : 0.74), 0) * s + s * 1.4;
   return (
     <g opacity={cl(o)} transform={`translate(${x} ${y})`}>
       <rect x={-w / 2} y={-s * 0.82} width={w} height={s * 1.64} rx={s * 0.3} fill={c} stroke={INK} strokeWidth={Math.max(2, s * 0.08)} />

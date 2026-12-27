@@ -231,7 +231,7 @@ const S2: React.FC<T> = ({t}) => {
         {xs.map((x, i) => (
           <Guest key={i} t={t} ch={i ? '0' : '1'} x={x} y={Y} h={H * popIn(t, without + i * 0.1)} col={i ? 'plum' : 'royal'} seed={i + 1} lx={0.5} mood={t > lakh ? 'laugh' : 'calm'} bag={false} />
         ))}
-        <Comma x={443} y={Y - 36} s={210} o={popIn(t, without + 0.05)} />
+        <Comma x={426} y={Y - 36} s={210} o={popIn(t, without + 0.05)} />
         <Comma x={773} y={Y - 36} s={210} o={popIn(t, lakh - 0.05)} />
         {t > lakh - 0.05 && <Poof t={t} a={lakh - 0.05} x={773} y={Y - 30} r={70} n={8} c="#fff3c0" />}
         {after.map((x, i) => (
@@ -590,7 +590,7 @@ const Label: React.FC<{x: number; y: number; s?: number; children: any; o?: numb
       <rect x={-200} y={-118} width={410} height={250} rx={22} fill="#3b1d2a" opacity={0.12} stroke="none" />
       <rect x={-205} y={-125} width={410} height={250} rx={22} fill="#ffffff" stroke={edge} strokeWidth={5} />
       <path d="M-205 -80V-103Q-205 -125 -183 -125H183Q205 -125 205 -103V-80Z" fill="#cfe3f3" stroke="none" />
-      <text x={-180} y={-91} fontFamily={fontFamily} fontWeight={800} fontSize={26} fill="#3a6a90" stroke="none">
+      <text x={-180} y={-91} fontFamily={fontFamily} fontWeight={800} fontSize={30} fill="#3a6a90" stroke="none">
         DOSE
       </text>
       {children}
@@ -633,14 +633,14 @@ const S6: React.FC<T> = ({t}) => {
           <g transform={`translate(940 ${mix(900, 650, pr(t, serious - 0.5, serious + 0.3, eo))})`} opacity={pr(t, serious - 0.5, serious)}>
             <Label x={0} y={0} edge={t > fifty - 0.4 ? '#e05a5a' : '#9fb8d0'}>
               <g>
-              <text x={-10 * f} y={45} textAnchor="end" fontFamily={fontFamily} fontWeight={800} fontSize={big} fill={t > fifty - 0.4 ? '#c8323c' : NAVY} stroke="none">
+              <text x={-26 - 10 * f} y={45} textAnchor="end" fontFamily={fontFamily} fontWeight={800} fontSize={big} fill={t > fifty - 0.4 ? '#c8323c' : NAVY} stroke="none">
                 5
               </text>
-              <circle cx={10} cy={36} r={11} fill={NAVY} stroke="none" opacity={1 - f} />
-              <text x={22 - 32 * f} y={45} fontFamily={fontFamily} fontWeight={800} fontSize={big} fill={t > fifty - 0.4 ? '#c8323c' : NAVY} stroke="none">
+              <circle cx={-6} cy={36} r={11} fill={NAVY} stroke="none" opacity={1 - f} />
+              <text x={6 - 32 * f} y={45} fontFamily={fontFamily} fontWeight={800} fontSize={big} fill={t > fifty - 0.4 ? '#c8323c' : NAVY} stroke="none">
                 0
               </text>
-              <text x={110 - 32 * f} y={45} fontFamily={fontFamily} fontWeight={800} fontSize={54} fill="#5a6a80" stroke="none">
+              <text x={94 - 32 * f} y={45} fontFamily={fontFamily} fontWeight={800} fontSize={54} fill="#5a6a80" stroke="none">
                 mg
               </text>
               </g>
