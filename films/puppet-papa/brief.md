@@ -113,7 +113,7 @@ A glove puppet, about as tall as her head and half her body. Round wooden head, 
 
 Her own lips are drawn in code too, and they are the evidence: a still, slightly open smile for everything he says, and a hard, visible snap shut on p, b and m, with a small shock ring.
 
-Also in code: the king's crown, name cards, letters, the folded alphabet sheet, tomatoes, Dada's stick and one loose tooth, clothes peg, clock, tongue carpet, lip door, spotlights, far audience, confetti.
+Also in code: the king's crown, name cards, letters, the folded alphabet sheet, tomatoes, one loose tooth with a price tag, clothes peg, clock, tongue carpet, lip door, spotlights, far audience, confetti.
 
 ## Cast
 
@@ -154,7 +154,7 @@ Also in code: the king's crown, name cards, letters, the folded alphabet sheet, 
 
 ## Shot plan
 
-The family have one sitting pose each, so they always sit: in the front row, or carried into the palace on a cushion, a carpet, a stool or their own theatre seat. `laugh` is the only time anybody stands up, which is why it is funny.
+The family have one sitting pose each, so they always sit: in the front row, or carried into the palace on a cushion, a carpet, a stool or their own theatre seat. `laugh` is a sitting pose too, so Papa laughs in his seat and the whole row bounces with him.
 
 Bold is the spoken word that starts the move. Times are estimates from the word count.
 
@@ -190,7 +190,7 @@ Bold is the spoken word that starts the move. Times are estimates from the word 
   3. On **relatives** `explore` looks behind a pot, a slow pan along the parapet: nobody. On **Only** all the tomatoes turn and look at her. *Joke: one wears a tiny turban. The king has a cousin.*
 - **8** (1:46, 11 s)
   1. `Mouth`: on **tip** a white edge on the tip; on **teeth** it touches the back of the upper teeth, gold. त थ द ध. Next to it a faint orange mark: the place it was a moment ago.
-  2. `teeth`: on **Dada** `grandfather` between two giant teeth, tapping them with his stick, ting, ting, clack. On **own** one tooth falls over like a plank; he sets it back without looking. *Joke: a price tag still hangs on it.*
+  2. `teeth`: on **Dada** `grandfather` on a bench between two giant teeth, one marked HIS and one NOT HIS. On **own** one tooth falls over like a plank. *Joke: a price tag still hangs on it.*
 - **9** (1:57, 14 s)
   1. `Mouth`: on **Pa**, **pha**, **ba**, **bha**, **ma** the lips meet five times, the tongue flat, all five letters light. On **lips** a rose glow.
   2. `frontdoor` from inside: two big soft door leaves in the shape of lips, drawn in code. On **guess** a doorbell. On **Papa** `papa` slides out, still sitting in his theatre seat; on **Baba** the same man again with a scarf; on **Mama** `mother` glides past in hers, waving.
@@ -216,7 +216,7 @@ Bold is the spoken word that starts the move. Times are estimates from the word 
   2. On **looks** `frontrow`: the light walks along Kaka, Chacha, tomato, Dada and stops on `papa`. He straightens his jacket. On **waits** nobody breathes, the tomato either.
   3. On **opens** the king's jaw, huge. On **lips** her face: a still smile; a small `Mouth` shows the tongue doing all the work. On **Dada's** the teeth place glows. On **son** three men rise a hand's width out of their seats: Kaka, Chacha and Papa. *Joke: the king points at one of them. Two sink down again.*
 - **15** (3:18, 7 s)
-  1. `frontrow`: on **explodes** confetti, the seats bounce, `mother` and Dada shaking with laughter. On **laughs** `laugh` shoots up in front of everybody.
+  1. `frontrow`: on **explodes** confetti, the seats bounce, `mother` and Dada shaking with laughter. On **laughs** the camera goes in on `laugh`, the loudest in the row.
   2. `stage`: `triumph`, streamers. On **called** Papa writes his new title on his name card: DADA'S SON. *Joke: Dada nods. It is correct.*
 - **16** (3:25, 21 s with the ending)
   1. On **you** the king leans out of the frame and taps the screen. The five rooms again, the camera now travelling to the left: on **Papa** `frontdoor`, **Dada** `teeth`, **Tamatar** `rooftop` seen through the dome, **Chacha** `palate`, **Kaka** `throat`. In front, large, the `Mouth` makes the first sound of each word.
