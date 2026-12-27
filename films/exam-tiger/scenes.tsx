@@ -361,13 +361,14 @@ const CavePanel: React.FC<{t: number; x: number; y: number; s: number; run: numb
     ox = run * 30;
   return (
     <g transform={`translate(${x} ${y}) scale(${s}) rotate(-2)`} strokeLinejoin="round" strokeLinecap="round">
-      <ellipse cx={0} cy={140} rx={200} ry={16} fill="#5a2c0a" opacity=".15" />
+      <path d="M-120 -130L0 -230L120 -126" stroke="#8a5a2a" strokeWidth={5} fill="none" />
+      <circle cx={0} cy={-230} r={9} fill="url(#pGold)" stroke={INK} strokeWidth={3} />
       <path d="M-190 -110Q-200 -130 -170 -134L160 -128Q196 -126 192 -96L186 104Q184 128 156 130L-164 126Q-194 124 -192 96Z" fill="url(#pWoodTop)" stroke={INK} strokeWidth={6} />
       <path d="M-170 -100L170 -96L164 104L-166 100Z" fill="#f6d9a8" opacity=".75" />
       <path d="M-150 -70q40 -16 70 4M90 80q30 10 60 -6" stroke="#e8b878" strokeWidth={5} fill="none" opacity=".7" />
       <g stroke="#a8401c" strokeWidth={9} fill="none">
         {/* the runner */}
-        <g transform={`translate(${-60 - ox} 10)`}>
+        <g transform={`translate(${-60 - ox} 10) scale(-1 1)`}>
           <circle cx={0} cy={-58} r={13} fill="#a8401c" />
           <path d="M0 -44L-6 4" />
           <path d={`M-6 4L${-26 - leg} 46M-6 4L${16 + leg} 44`} />
@@ -495,7 +496,7 @@ const S2: React.FC<T> = ({t}) => {
       <Hall t={t} v={v}>
         <Tiger t={t} x={430} y={1000} gh={820} lx={0.8} ly={0.3 + nod / 20} a={nod} seed={0.1} happy={t > well} />
         <Seat t={t} pose="tanvi_panic" sx={sx} fy={fy} gh={gh} mood={t > well ? 'happy2' : 'worry'} lx={-0.7} ly={0.2} wob={1} />
-        <g transform={`translate(${cx - 60} ${cy - 40}) scale(${popIn(t, well - 0.2, 0.45) * 1.5}) rotate(${sn(t, 2) * 5})`} stroke={INK} strokeWidth={4}>
+        <g transform={`translate(${cx + 50} ${cy + 40}) scale(${popIn(t, well - 0.2, 0.45) * 1.2}) rotate(${sn(t, 2) * 5})`} stroke={INK} strokeWidth={4}>
           <path d="M-22 20L-34 80L-10 66L0 90L10 20Z" fill={CORAL} />
           <path d="M22 20L34 80L10 66L0 90L-10 20Z" fill="#d2382f" />
           {[...Array(12)].map((_, i) => (
