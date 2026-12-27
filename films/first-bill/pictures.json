@@ -1,5 +1,130 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "coral red as the one hero colour for the poet, honey-coloured clay, clean white, clear sky blue, lilac, lemon yellow and small navy accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "about": "Six figures in the top row and six in the bottom row. Five people with fixed clothes. NEEL (five drawings): a tall slim Indian man of about thirty, thick wavy black hair swept back, clean-shaven, an ivory shirt with a small band collar, a fitted coral-red waistcoat, a long marigold-yellow silk scarf loosely round his neck, navy trousers, tan leather boots. THE CLOAKROOM LADY (two drawings): a graceful Indian woman of about fifty, sleek chin-length black hair with one silver streak, an elegant lilac trouser suit, a white silk blouse, small pearl earrings, white flat shoes. THE SCRIBE (three drawings): a dignified man of ancient Mesopotamia, about forty-five, warm light-brown skin, smooth shaved head, clean-shaven, a plain ankle-length cream woollen skirt with a short fringed hem and a broad sky-blue woven belt, a plain cream woollen cloth covering his chest and one shoulder, simple leather sandals, no crown, no headband, no jewellery. THE WEAVER (one drawing): a woman of ancient Mesopotamia, about thirty, warm light-brown skin, black hair in one long smooth plait, a plain ankle-length coral-pink woollen dress with a cream border, belted, leaving one arm free, simple sandals. THE COOK (one drawing): a broad, cheerful man of ancient Mesopotamia, about forty, warm light-brown skin, short curly black beard, short curly hair, a plain knee-length ochre woollen tunic with a cream belt, simple sandals. Polished, well-groomed, good-looking; big round head, clean well-made clothes that fit. Each person is identical in face, size, hair and clothes in every drawing. Nobody wears spectacles. All hands are empty: no paper, tablet, clay, reed, pen, book, coat, ticket, basket or furniture drawn. Clear gaps between arms and body. No green anywhere on the people. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "refuse",
+     "draw": "NEEL turned three-quarters to the right, chin lifted and head turned a little away, one arm stretched out in front of him with the open palm forward, politely refusing something, the other hand resting on his scarf"
+    },
+    {
+     "name": "recite",
+     "draw": "NEEL facing the viewer like an actor in a grand moment, one hand on his heart, the other arm flung up and wide to the side with an open palm, head tilted back, one foot forward"
+    },
+    {
+     "name": "peer",
+     "draw": "NEEL seen from the side facing right, bending far forward from the waist with both hands on his knees, head pushed forward, looking closely at something small in front of him"
+    },
+    {
+     "name": "droop",
+     "draw": "NEEL turned three-quarters to the left, sinking down as if onto a low seat that is not drawn, knees bent, shoulders hanging, one hand on his forehead, the other hand hanging down limp"
+    },
+    {
+     "name": "read",
+     "draw": "NEEL facing the viewer, standing quietly upright and modest, both hands held together in front of his chest with the fingers curled as if holding a small sheet of paper, head bowed very slightly towards it"
+    },
+    {
+     "name": "ask",
+     "draw": "THE CLOAKROOM LADY turned three-quarters to the left, one hand lifted with the palm up in a polite question, the other forearm held flat in front of her waist, one shoulder a little raised, patient"
+    },
+    {
+     "name": "find",
+     "draw": "THE CLOAKROOM LADY turned three-quarters to the left, leaning forward a little, one arm stretched down in front of her with one finger pointing down as if running along a line in an open book, the other arm raised, pointing back over her shoulder to the right"
+    },
+    {
+     "name": "write",
+     "draw": "THE SCRIBE turned three-quarters to the left, one hand cupped in front of his chest with the palm up as if a small lump of clay lies in it, the other hand just above it with thumb and two fingers together as if holding a thin reed, head bent over it in deep concentration"
+    },
+    {
+     "name": "howmany",
+     "draw": "THE SCRIBE turned three-quarters to the left, looking up, upright and polite, one hand raised beside his shoulder with all five fingers spread as if counting, the other hand cupped in front of his chest with the palm up"
+    },
+    {
+     "name": "show",
+     "draw": "THE SCRIBE turned three-quarters to the left, standing proudly, one arm stretched out in front of him at shoulder height with thumb and finger together as if holding up something as small as a biscuit, the other hand behind his back"
+    },
+    {
+     "name": "weaver",
+     "draw": "THE WEAVER facing the viewer, shoulders lifted, both arms stretched out in front of her with the palms up and well apart as if somebody has just laid a very big fish across them, head leaning back"
+    },
+    {
+     "name": "cook",
+     "draw": "THE COOK turned three-quarters to the right, one fist in front of him as if stirring a large pot with a spoon, the other hand scratching his head, knees a little bent, puzzled but willing"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Every tablet, label and sign is completely blank. Ancient Mesopotamian scenes are elegant, freshly built and sunlit, with smooth pale mud-brick and white plaster. No writing, no signs, no marks and no carved pictures on any wall, tablet or label. No pyramids, no pointed arches, no statues, no winged bulls.",
+   "items": [
+    {
+     "name": "cloakroom",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the elegant cloakroom of a very modern museum seen straight on in the late afternoon: a long low pale-oak counter runs across the bottom quarter with a completely clear top; behind it a wide open floor in the middle, and on the left and right long brass rails with many beautiful coats in lilac, cream, lemon, coral and different blues; high white walls, a tall window on the far left with sunny trees; the back wall in the centre is wide, white and EMPTY; no numbers, no tickets, no people"
+    },
+    {
+     "name": "stage",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "the bright concert hall of a modern museum seen from the middle of the stalls: a wide low pale-wood stage with an EMPTY centre, soft white curved walls, a high round skylight pouring warm evening sunshine onto the stage, big flower arrangements at both sides, the rounded tops of rows of coral-red seats across the bottom, no people, no microphone, no screen"
+    },
+    {
+     "name": "layers",
+     "inset": 0.03,
+     "draw": "a clean cutaway view straight into the ground below a white modern museum building, whose floor is only a thin strip along the very top: the rest of the picture is made of many wide, gently wavy horizontal layers of sunny earth in honey, cream, peach, coral, lemon and pale lilac, like a giant layer cake, with a few plain clay jars, bricks, shells and bead necklaces buried in the layers at the far left and far right; down the exact middle runs one straight, wide, smooth, pale, completely EMPTY vertical shaft from top to bottom"
+    },
+    {
+     "name": "uruk",
+     "inset": 0.03,
+     "draw": "a splendid early city on a flat sunny plain about five thousand years ago, seen from a high rooftop: hundreds of neat flat-roofed houses of pale mud-brick with small courtyards, narrow winding lanes, a white-plastered temple with a flat roof and evenly zigzagging in-and-out outer walls standing on a high plain platform on the right, a curving blue river channel with simple wooden boats and date palms on the left, fields and huge blue sky behind; across the bottom quarter a wide, flat, clear roof terrace of smooth pale clay, EMPTY"
+    }
+   ]
+  },
+  {
+   "name": "past",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four scenes are in ancient Mesopotamia. No modern furniture, no glass windows, no lamps. Every tablet, label and jar is completely blank. Ancient Mesopotamian scenes are elegant, freshly built and sunlit, with smooth pale mud-brick and white plaster. No writing, no signs, no marks and no carved pictures on any wall, tablet or label. No pyramids, no pointed arches, no statues, no winged bulls.",
+   "items": [
+    {
+     "name": "gate",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the open courtyard in front of an ancient white-plastered temple seen straight on at midday: a high wall whose surface steps in and out at regular intervals, one wide, plain rectangular gateway at the right with deep blue sky and palms behind it, two thick round mud-brick columns at the far left covered with a mosaic of tiny round clay cones in red, white and black zigzags, a low broad clay bench by the wall, a very wide EMPTY floor of smooth pale paving across the middle and the bottom quarter"
+    },
+    {
+     "name": "store",
+     "inset": 0.03,
+     "draw": "a huge airy storeroom of an ancient temple seen straight on: sunlight falls in wide beams through openings high up under a flat roof of palm trunks; along the left and right walls tall plain clay jars, round reed baskets of golden grain, rolls of cream, coral and blue woollen cloth, neat stacks of flat round bread loaves; the whole middle and the floor across the bottom quarter are wide, clean and EMPTY"
+    },
+    {
+     "name": "tablethouse",
+     "inset": 0.03,
+     "draw": "a sunny inner courtyard where scribes work in an ancient Mesopotamian city, seen side-on: rows of low smooth clay benches along the back wall, a square clay bin full of moist grey-brown clay, a tall jar of cut reeds at the far left, a big water jar, a cream awning with soft shade, one date palm, small plain blank clay tablets drying in the sun on a low ledge at the far right; the back wall in the centre is wide, pale and EMPTY, flat clear floor across the bottom quarter"
+    },
+    {
+     "name": "library",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the grand bright tablet room of an Assyrian royal palace seen straight on, looking down its length: tall plain cream walls with one broad band of blue and white geometric tiles, high windows with sunbeams, wide wooden shelves on both sides reaching far into the distance and filled with hundreds of small plain blank rounded clay tablets and round reed baskets; a wide EMPTY aisle of pale polished stone in the middle and across the bottom quarter"
+    }
+   ]
+  }
+ ]
 }

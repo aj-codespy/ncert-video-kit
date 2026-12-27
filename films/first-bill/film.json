@@ -1,19 +1,42 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Was the First Writing a Poem or a Bill?",
  "chapter": "11-kehs1-01",
- "topic": "",
+ "topic": "The Development of Writing",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-male",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 6.5,
+ "concepts": [
+  "City life: with division of labour and a temple storeroom, nobody can remember it all",
+  "The first Mesopotamian tablets, c. 3200 BCE: picture-like signs and numbers, lists of goods",
+  "Cuneiform, by about 2600 BCE: wedges whose signs stand for syllables, so speech can be written",
+  "What followed: laws, deeds, poems and libraries, which needed lists again"
+ ],
+ "mustSay": [
+  "Mesopotamia",
+  "Uruk",
+  "division of labour",
+  "temple",
+  "tablet",
+  "scribe",
+  "cuneiform",
+  "syllable",
+  "Gilgamesh"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.5,
+  "3": 0.8,
+  "9": 1.0,
+  "12": 1.1,
+  "13": 0.8,
+  "18": 0.9,
+  "20": 1.0,
+  "21": 0.8
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
+  "prompt": "Instrumental underscore for a dry, kind comedy about a vain poet and a very patient clerk, no vocals, 102 BPM, G major. Pizzicato strings, clarinet, upright bass, soft hand drum, harp, light marimba, warm strings. 0-25s elegant and a little too proud, a clock ticking lightly; 25-55s a smooth lift ride down, then sunny and wide with plucked lyre-like harp and frame drum; 55-95s busy, bouncing, more and more things arriving at once; 95-125s cheerful confusion that tidies itself into a neat, simple pattern; 125-150s one lonely clarinet, tender and slightly silly; 150-195s the pattern returns fuller, bright, opening out, a proud moment of wonder with strings; 195-225s quick ticking hurry, then a happy arrival; 225-255s warm and gentle, everything in its place, ending on one clean chord and a last small wooden tap.",
   "dips": []
  }
 }
