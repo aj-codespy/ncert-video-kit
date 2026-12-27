@@ -530,8 +530,8 @@ const S5: React.FC<T> = ({t}) => {
     its = wd(5, 'Its'),
     say = [wd(5, 'One'), wd(5, 'two'), wd(5, 'three'), wd(5, 'four'), wd(5, 'six'), wd(5, 'twelve', 3)],
     F = [1, 2, 3, 4, 6, 12];
-  const v = fly(t, [[a, 640, 560, 1.32], [tw, 700, 540, 1.38], [who + 0.2, 930, 600, 1.18], [into, 960, 680, 1.3], [say[0] - 0.2, 985, 735, 1.48], [say[5] + 0.3, 1000, 740, 1.53], [its + 0.1, 930, 630, 1.2], [LE(5) + 0.5, 910, 610, 1.23]]);
-  const sx = (n: number) => 536 + (n - 1) * 88;
+  const v = fly(t, [[a, 640, 560, 1.32], [tw, 700, 540, 1.38], [who + 0.2, 930, 600, 1.18], [into, 960, 680, 1.3], [say[0] - 0.2, 1205, 745, 1.48], [say[5] + 0.3, 1215, 750, 1.52], [its + 0.1, 930, 630, 1.2], [LE(5) + 0.5, 910, 610, 1.23]]);
+  const sx = (n: number) => 640 + (n - 1) * 84;
   const lineUp = pr(t, who, who + 0.9, eo);
   return (
     <g>
@@ -573,7 +573,7 @@ const S5: React.FC<T> = ({t}) => {
       <Plaque t={t} a={its} x={960} y={150} s={64} c="#fffaf0" fg={NAVY}>
         FACTORS OF 12
       </Plaque>
-      <Pop t={t} a={only} b={say[0] - 0.1} x={960} y={160} s={72} c="#fff" edge={NAVY}>
+      <Pop t={t} a={only} b={into + 0.6} x={960} y={160} s={72} c="#fff" edge={NAVY}>
         GOES EXACTLY INTO 12?
       </Pop>
     </g>
@@ -745,7 +745,7 @@ const S7: React.FC<T> = ({t}) => {
           C.map(([m, n, x, at], i) => (
             <g key={i} transform={`translate(${(1 - enter) * (i - 1) * 300} 0)`}>
               {t > ev && <ellipse cx={x} cy={905} rx={130} ry={26} fill="#fff6c8" opacity={0.4} />}
-              <Couple t={t} a={m} b={n} x={x + (t > ev ? sn(t, 4, i * 0.3) * 40 : 0)} y={900} r={58} wide={1.25} from={at} seed={i} spin={i % 2 ? -1 : 1} />
+              <Couple t={t} a={m} b={n} x={x + (t > ev ? sn(t, 4, i * 0.3) * 40 : 0)} y={900} r={58} wide={0.92} from={at} seed={i} spin={i % 2 ? -1 : 1} />
               <Plaque t={t} a={at + 0.1} b={ta - 0.4} x={x} y={590} s={48} c="#fffaf0" fg={MAG}>
                 {`${m} × ${n}`}
               </Plaque>
@@ -830,7 +830,7 @@ const S8: React.FC<T> = ({t}) => {
           </g>
           {P.map(([m, n], i) => (
             <g key={i}>
-              <Couple t={t} a={m} b={n} x={250 + i * 285 + (t > six ? sn(t, 4.5, i * 0.25) * 22 : 0)} y={930 - (i % 2) * 40} r={44} wide={1.0} from={q[i]} seed={i + 4} spin={i % 2 ? 1 : -1} />
+              <Couple t={t} a={m} b={n} x={250 + i * 285 + (t > six ? sn(t, 4.5, i * 0.25) * 22 : 0)} y={930 - (i % 2) * 40} r={44} wide={0.78} from={q[i]} seed={i + 4} spin={i % 2 ? 1 : -1} />
               {/* the sums step aside while the camera goes in on six, and come back for the count */}
               <Plaque t={t} a={q[i] + 0.1} b={six - 0.1} x={250 + i * 285} y={680 - (i % 2) * 40} s={40} c="#fffaf0" fg={MAG}>
                 {`${m} × ${n}`}
@@ -844,9 +844,8 @@ const S8: React.FC<T> = ({t}) => {
           {lone > 0 && (
             <g>
               <ellipse cx={sx} cy={905} rx={110} ry={24} fill="#fff6c8" opacity={0.5} />
-              <g transform={`translate(${sx} 900) scale(${Math.cos(turn) >= 0 ? 1 : -1} 1) translate(${-sx} -900)`}>
-                <Stu t={t} n={6} x={sx} y={900 - Math.abs(Math.sin(turn)) * 12} r={52} arms={t > with6 ? 'hold' : 'down'} feel={t > own ? 'happy' : 'calm'} seed={6} />
-              </g>
+              {/* it turns on the spot; the number on its face never reads backwards */}
+              <Stu t={t} n={6} x={sx} y={900 - Math.abs(Math.sin(turn)) * 12} r={52} arms={t > with6 ? 'hold' : 'down'} feel={t > own ? 'happy' : 'calm'} seed={6} flip={Math.cos(turn) < 0} />
             </g>
           )}
           <Plaque t={t} a={with6 + 0.2} b={wide} x={sx + 210} y={760} s={46} c="#fffaf0" fg={MAG}>
@@ -1002,7 +1001,7 @@ const S9: React.FC<T> = ({t}) => {
         <g transform={`translate(1500 150) scale(${0.85 * popIn(t, root - 0.4)})`}>
           <rect x={-230} y={-95} width={460} height={190} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={5} />
           <Root x={-110} y={14} n="81" />
-          <text x={110} y={38} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={MAG}>
+          <text x={78} y={38} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={66} fill={MAG}>
             = 9
           </text>
         </g>
@@ -1171,7 +1170,7 @@ const S10: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Hall t={t} v={v} open={(n) => (SQ.includes(n) ? 1 : 0)} glow={(n) => (n === 36 ? 0.6 : SQ.includes(n) ? 0.4 : 0)} inside={(n) => (n === 36 ? <CakeIn t={t} /> : null)}>
-        <Who t={t} id="tara_panic" x={LX(36) + 250} y={FLOOR + 60} h={TH} mood="shock" seed={0.1} sq={t > worst ? 0.02 * sn(t, 0.2) : 0} />
+        <Who t={t} id="tara_panic" x={LX(36) + 300} y={FLOOR + 150 - 40 * (1 - pr(t, ta - 0.2, ta + 0.4, back))} h={TH * 1.6} mood="shock" seed={0.1} sq={t > worst ? 0.02 * sn(t, 0.2) : 0} />
         {/* the warning sign */}
         <g transform={`translate(${LX(36)} ${FLOOR - 400}) scale(${popIn(t, worst - 0.1)}) rotate(${sn(t, 0.9) * 6})`}>
           <path d="M0 -70L64 44H-64Z" fill="#ffd04a" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
@@ -1560,7 +1559,7 @@ const S14: React.FC<T> = ({t}) => {
       <Paint />
       <Hall t={t} v={v} open={(n) => (n === 100 ? 1 : open99(n))} inside={(n) => (n === 100 ? <CakeIn t={t} lit={lit} /> : null)} glow={(n) => (n === 100 ? 0.4 + lit / 50 : 0)} ribbon={0}>
         <Glow x={X - 4} y={FLOOR - 230} r={120 + lit * 3} c="#ffe9a0" o={0.15 + lit / 120} />
-        <Who t={t} id="rao_smile" x={X - 230} y={FLOOR + 60} h={TH * 1.08} mood={done ? 'happy' : 'calm'} seed={0.6} badge="100" />
+        <Who t={t} id="rao_smile" x={X - 250} y={FLOOR + 175} h={TH * 1.2} mood={done ? 'happy' : 'calm'} seed={0.6} badge="100" />
         <Who t={t} id="tara_watch" x={X + 220} y={FLOOR + 62} h={TH} mood={done ? 'happy' : 'hold'} lx={-1} seed={0.2} />
         {done && <Stu t={t} n={1} x={X + 390} y={FLOOR + 70} r={36} arms="up" feel="happy" seed={1} up={Math.abs(sn(t, 0.6)) * 18} />}
         {done && <Stu t={t} n={6} x={X - 400} y={FLOOR + 70} r={36} arms="up" feel="happy" seed={6} up={Math.abs(sn(t, 0.55, 0.3)) * 18} />}
@@ -1584,4 +1583,4 @@ const S14: React.FC<T> = ({t}) => {
   );
 };
 
-export const SCENES: Scene[] = [{C: S0}, {C: S1, k: 'cut'}, {C: S2, from: ['#ffd04a', 960, 540]}, {C: S3, from: ['#ffb02e', 700, 600]}, {C: S4, from: ['#fff1c0', 600, 600]}, {C: S5, from: ['#ffd04a', 400, 500]}, {C: S6, k: 'zoom'}, {C: S7, from: ['#ffd04a', 960, 500]}, {C: S8, k: 'dis'}, {C: S9, k: 'dis'}, {C: S10, k: 'zoom'}, {C: S11, from: ['#ffd04a', 500, 500]}, {C: S12, k: 'dis'}, {C: S13, from: ['#fff1c0', 960, 540]}, {C: S14, k: 'cut'}];
+export const SCENES: Scene[] = [{C: S0}, {C: S1, k: 'cut'}, {C: S2, from: ['#ffd04a', 960, 540]}, {C: S3, from: ['#ffb02e', 700, 600]}, {C: S4, from: ['#fff1c0', 600, 600]}, {C: S5, from: ['#ffd04a', 400, 500]}, {C: S6, k: 'zoom'}, {C: S7, from: ['#ffd04a', 960, 500]}, {C: S8, from: ['#ffd04a', 1360, 520]}, {C: S9, from: ['#fff1c0', 960, 540]}, {C: S10, k: 'zoom'}, {C: S11, from: ['#ffd04a', 500, 500]}, {C: S12, from: ['#ff9ccc', 1300, 900]}, {C: S13, from: ['#fff1c0', 960, 540]}, {C: S14, k: 'cut'}];
