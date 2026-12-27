@@ -636,8 +636,10 @@ export const Hand: React.FC<{x: number; y: number; s?: number; a?: number; grip?
   const f = plump ? 1.35 : 1;
   return (
     <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`} strokeLinejoin="round" stroke={INK} strokeWidth={6}>
-      <path d={`M-600 ${-70 * f}H-60V${70 * f}H-600Z`} fill={sleeve} />
-      <path d={`M-90 ${-78 * f}H-40V${78 * f}H-90Z`} fill={plump ? MARIGOLD : '#efe4cc'} />
+      <path d={`M-330 ${-62 * f}Q-200 ${-80 * f} -70 ${-66 * f}Q-56 0 -70 ${66 * f}Q-200 ${84 * f} -330 ${62 * f}Z`} fill={sleeve} />
+      <path d={`M-300 ${-20 * f}Q-200 ${-34 * f} -120 ${-20 * f}M-290 ${30 * f}Q-200 ${18 * f} -110 ${34 * f}`} stroke={INK} strokeWidth={3} fill="none" opacity={0.35} />
+      <path d={`M-320 ${-50 * f}Q-200 ${-66 * f} -80 ${-52 * f}`} stroke="#fff" strokeWidth={10} fill="none" opacity={0.5} strokeLinecap="round" />
+      <path d={`M-84 ${-72 * f}Q-60 0 -84 ${72 * f}H-44Q-30 0 -44 ${-72 * f}Z`} fill={plump ? MARIGOLD : '#e8d6b0'} />
       <path d={`M-44 ${-50 * f}Q40 ${-70 * f} 70 ${-40 * f}Q90 0 70 ${44 * f}Q30 ${64 * f} -44 ${50 * f}Z`} fill={skin} />
       {[-36, -12, 12, 34].map((d, i) => (
         <rect key={i} x={60 - grip * 40} y={(d - 10) * f} width={(90 - i * 8 - grip * 50) * (plump ? 0.9 : 1)} height={22 * f} rx={11 * f} fill={skin} transform={`rotate(${grip * 30} 60 ${d * f})`} />
@@ -685,10 +687,10 @@ export const Ledger: React.FC<{t: number; x: number; y: number; s?: number; a?: 
     <text x={-180} y={70} fontFamily={fontFamily} fontWeight={800} fontSize={120} fill="#d1342a">
       5%
     </text>
-    <text x={30} y={66} fontFamily={fontFamily} fontWeight={600} fontSize={mix(14, 50, tiny)} fill={NAVY} opacity={cl(tiny * 4)}>
+    <text x={36} y={66} fontFamily={fontFamily} fontWeight={600} fontSize={mix(14, 64, tiny)} fill={tiny > 0.9 ? '#d1342a' : NAVY} opacity={cl(tiny * 4)}>
       a month
     </text>
-    {ring > 0 && <ellipse cx={136} cy={52} rx={140} ry={58} fill="none" stroke="#d1342a" strokeWidth={8} strokeDasharray={640} strokeDashoffset={640 * (1 - ring)} transform={`rotate(${sn(t, 3) * 2} 136 52)`} />}
+    {ring > 0 && <ellipse cx={156} cy={46} rx={160} ry={62} fill="none" stroke="#d1342a" strokeWidth={8} strokeDasharray={640} strokeDashoffset={640 * (1 - ring)} transform={`rotate(${sn(t, 3) * 2} 136 52)`} />}
     <path d="M-180 150q20 -26 40 -4t30 -4" stroke={NAVY} strokeWidth={5} fill="none" strokeLinecap="round" />
   </g>
 );
@@ -743,16 +745,27 @@ export const Sprayer: React.FC<{t: number; x: number; y: number; s?: number; mis
 /** a few groundnut plants drawn over the painted rows; life = 1 green, 0 dry */
 export const Plant: React.FC<{t: number; x: number; y: number; s?: number; life?: number; seed?: number; grow?: number}> = ({t, x, y, s = 1, life = 1, seed = 0, grow = 1}) => {
   if (grow <= 0) return null;
-  const fill = life > 0.5 ? 'url(#gLeaf)' : 'url(#gDry)';
+  const c1 = mixc('#8fd45a', '#e8c24a', 1 - life),
+    c2 = mixc('#3f8f2c', '#a8802a', 1 - life),
+    ink = mixc('#24501a', '#6a4a14', 1 - life);
+  const stems = [-58, -30, -6, 18, 44, 66].map((g, i) => g + (rnd(seed * 7 + i) - 0.5) * 16);
   return (
-    <g transform={`translate(${x} ${y}) scale(${s * grow}) rotate(${sn(t, 2.6, seed) * 3 - (1 - life) * 12})`} strokeLinejoin="round" stroke={life > 0.5 ? '#2a5a1a' : '#7a5a1a'} strokeWidth={3}>
-      <path d="M0 0V-60" strokeWidth={5} />
-      {[[-1, -20], [1, -32], [-1, -46], [1, -60]].map(([d, h], i) => (
-        <g key={i} transform={`translate(0 ${h}) rotate(${d * (40 + (1 - life) * 50)})`}>
-          <ellipse cx={0} cy={-22} rx={11} ry={20} fill={fill} />
-          <ellipse cx={d * 8} cy={-36} rx={8} ry={14} fill={fill} transform={`rotate(${d * 30} ${d * 8} -36)`} />
-        </g>
-      ))}
+    <g transform={`translate(${x} ${y}) scale(${s * grow}) rotate(${sn(t, 2.6, seed) * 2.5})`} strokeLinejoin="round">
+      <ellipse cx={0} cy={2} rx={46} ry={7} fill="#5a3418" opacity={0.25} />
+      {stems.map((g, i) => {
+        const L = 34 + rnd(seed * 3 + i) * 16,
+          droop = (1 - life) * 40;
+        return (
+          <g key={i} transform={`rotate(${g + Math.sign(g) * droop})`}>
+            <path d={`M0 0L0 ${-L}`} stroke={ink} strokeWidth={2.4} />
+            {[-1, 1].map((d) =>
+              [0.62, 1].map((q, j) => (
+                <ellipse key={d + '' + j} cx={d * 8} cy={-L * q} rx={7.5} ry={12} fill={j ? c1 : c2} stroke={ink} strokeWidth={1.6} transform={`rotate(${d * 48} ${d * 8} ${-L * q})`} />
+              )),
+            )}
+          </g>
+        );
+      })}
     </g>
   );
 };

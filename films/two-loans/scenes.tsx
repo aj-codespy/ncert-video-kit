@@ -45,7 +45,7 @@ const S0: React.FC<T> = ({t}) => {
     land = wd(0, 'land'),
     why = wd(0, 'Why');
   const v = knock(
-    fly(t, [[0, 1180, 520, 1.45], [one, 1150, 560, 1.32], [emb - 0.2, 1000, 600, 1.12], [emb + 0.6, 520, 700, 1.5], [last - 0.2, 560, 690, 1.5], [last + 0.8, 1500, 620, 1.55], [land + 0.3, 1520, 620, 1.58], [why - 0.3, 1200, 600, 1.08], [LE(0) + 1, 1180, 590, 1.12]]),
+    fly(t, [[0, 1180, 520, 1.45], [one, 1150, 560, 1.32], [emb - 0.2, 1000, 600, 1.12], [emb + 0.6, 520, 700, 1.5], [last - 0.2, 560, 690, 1.5], [last + 0.8, 1300, 600, 1.3], [land + 0.3, 1330, 600, 1.32], [why - 0.3, 1200, 600, 1.08], [LE(0) + 1, 1180, 590, 1.12]]),
     t, broke + 0.2, 6);
   // the cushion: on the sofa, then up into a close-up while the rule is stitched
   const up = pr(t, emb - 0.1, emb + 0.7, eio) * (1 - pr(t, last - 0.3, last + 0.5, eio));
@@ -54,6 +54,8 @@ const S0: React.FC<T> = ({t}) => {
   const coin = popIn(t, rich, 0.4),
     drain = pr(t, land, land + 1.4, eio);
   const wag = t < emb ? sn(t, 0.55) * 3 : 0;
+  // the two photo frames, up close, from "Last season" until just before "Why?"
+  const fr = pr(t, last - 0.25, last + 0.45, eio) * (1 - pr(t, why - 0.55, why - 0.05, eio));
   return (
     <g>
       <Paint />
@@ -106,7 +108,33 @@ const S0: React.FC<T> = ({t}) => {
           <Cushion t={t} x={mix(300 * 1 + 0, 960, up)} y={mix(700, 560, up)} r={mix(100, 340, up)} a={mix(-8, -2, up) + sn(t, 3.5) * 1.2} letters={letters} needle={t > nev - 0.3 && t < last} />
         </g>
       )}
-      <Pop t={t} a={why} x={960} y={190} s={150} c={GOLD} edge={MAROON}>
+      {fr > 0 && (
+        <g opacity={cl(fr * 3)}>
+          <rect width={1920} height={1080} fill="#fff6e4" opacity={0.35} />
+          <g transform={`translate(0 ${(1 - fr) * 500})`}>
+            <path d="M-20 820H1940V1100H-20Z" fill="url(#gWood)" stroke={INK} strokeWidth={6} />
+            <path d="M-20 836H1940" stroke="#f2c48a" strokeWidth={8} opacity={0.7} />
+            <Frame x={720} y={840} w={300} tip={tip} id="frB0">
+              <FaceIn t={t} id="meera_talk" px={362} py={165} h={1615} y={-179} mood={t > rich ? 'joy' : t > broke ? 'sly' : 'happy'} lx={0.4} />
+            </Frame>
+            <Frame x={1200} y={840} w={300} tip={tip * 0.8} id="frB1">
+              <FaceIn t={t} id="arjun_stand" px={460} py={175} h={1442} y={-179} mood={t > land ? 'worry' : 'calm'} lx={-0.3} />
+            </Frame>
+            <CoinBurst t={t} a={rich} x={720} y={380} n={26} v={700} g={1600} up={1.1} r={26} />
+            {t > rich && <Sparks t={t} n={8} x={560} y={200} w={320} h={260} c="#fff6b0" r={20} />}
+            {t > land - 0.1 && (
+              <g transform={`translate(1200 ${330}) scale(${1.9 * popIn(t, land - 0.1)})`}>
+                <path d="M-60 0L0 -32L60 0L0 32Z" fill="#7cc24a" stroke={INK} strokeWidth={3} />
+                <path d="M-60 0L0 -32L60 0L0 32Z" fill="#c89a5a" stroke={INK} strokeWidth={3} transform={`scale(${drain})`} />
+                {[0, 1, 2, 3].map((i) => (
+                  <ellipse key={i} cx={-30 + i * 20} cy={30 + drain * 60 * (1 + i * 0.3)} rx={6} ry={10} fill="#7cc24a" stroke={INK} strokeWidth={2} opacity={1 - drain} />
+                ))}
+              </g>
+            )}
+          </g>
+        </g>
+      )}
+      <Pop t={t} a={why} x={1420} y={200} s={150} c={GOLD} edge={MAROON}>
         WHY?
       </Pop>
     </g>
@@ -137,7 +165,7 @@ const S1: React.FC<T> = ({t}) => {
   const drop = pr(t, ghee - 0.05, ghee + 0.45, ei),
     sq = t > ghee + 0.45 ? Math.exp(-(t - ghee - 0.45) * 7) * Math.sin((t - ghee - 0.45) * 30) * 0.12 : 0;
   const zeros = t < fifty ? 0 : Math.min(4, Math.floor((t - fifty) / 0.22) + 1);
-  const price = t < now ? '' : ['₹5', '₹50', '₹500', '₹5,000', '₹50,000'][zeros];
+  const price = t < fifty ? '₹ ?' : ['₹5', '₹50', '₹500', '₹5,000', '₹50,000'][zeros];
   return (
     <g>
       <Paint />
@@ -149,7 +177,7 @@ const S1: React.FC<T> = ({t}) => {
             j = i % 7;
           return p > 0 ? <Laddoo key={i} x={bx + (j - 3) * 26 + (j % 2) * 8} y={600 - Math.floor(j / 3) * 18 - p * 6} r={18 * p} /> : null;
         })}
-        <Who t={t} id="meera_talk" x={MX} y={MY} h={H} mood={t > fifty ? 'shock' : 'happy'} lx={t > ghee ? 1 : -0.6} talk={t < fifty ? 1 : 0} seed={0.7} />
+        <Who t={t} id="meera_talk" x={MX} y={MY - Math.sin(Math.PI * cl((t - fifty - 0.9) / 0.4)) * 30} h={H} a={-4 * win(t, wed, ghee, 0.4)} mood={t > fifty ? 'shock' : 'happy'} lx={t > ghee ? 1 : -0.6} talk={t < fifty ? 1 : 0} seed={0.7} />
         {/* the talk, too fast to read: dots pour out of her */}
         {t > L(1) + 0.3 && t < wed + 0.2 &&
           [...Array(12)].map((_, i) => {
@@ -202,14 +230,14 @@ const S2: React.FC<T> = ({t}) => {
       <Paint />
       <g>
         <Set id="field" v={v}>
-          <Who t={t} id="arjun_stand" x={AX} y={AY} h={H} mood={t > fine ? 'happy' : 'calm'} lx={t > money ? 0.8 : -0.3} seed={0.3} />
+          <Who t={t} id="arjun_stand" x={AX} y={AY} h={H} a={-4 * win(t, fine - 0.1, money, 0.3)} mood={t > fine ? 'happy' : 'calm'} lx={t > money ? 0.8 : -0.3} seed={0.3} />
           {/* one lonely speech dot */}
           {t > rare && t < seed + 0.3 && <Bubble x={mxh + 80} y={AY - H - 20} w={90} h={60} p={popIn(t, rare)} tx={-50} ty={60}><circle cx={0} cy={0} r={9} fill={NAVY} /></Bubble>}
           {/* the seed sack and its tag */}
           {t > seed - 0.2 && (
             <g>
               <Sack x={1200} y={mix(860, 1010, pr(t, seed - 0.2, seed + 0.2, ei))} s={0.95} full={1} />
-              <Txt x={1200} y={960} s={34} c={INK}>
+              <Txt x={1200} y={mix(810, 960, pr(t, seed - 0.2, seed + 0.2, ei))} s={34} c={INK}>
                 SEED
               </Txt>
               <PriceTag t={t} x={1260} y={790} s={0.62} text="₹50,000" />
@@ -253,7 +281,7 @@ const S2: React.FC<T> = ({t}) => {
           <g clipPath="url(#split2)">
             <Set id="kitchen" v={{cx: 760, cy: 600, z: 1.2}}>
               <Who t={t} id="meera_talk" x={560} y={1010} h={860} mood="happy" lx={0.8} talk={0.5} seed={0.7} />
-              <PriceTag t={t} x={800} y={500} s={0.62} text="₹50,000" />
+              <PriceTag t={t} x={330} y={470} s={0.62} text="₹50,000" />
             </Set>
           </g>
           <path d={`M${mix(-200, 1010, split)} 0L${mix(-200, 910, split)} 1080`} stroke="#fff" strokeWidth={18} />
@@ -296,7 +324,7 @@ const S3: React.FC<T> = ({t}) => {
     fly(t, [[L(3) - 0.4, 520, 620, 1.3], [L(3) + 2.2, 900, 600, 1.18], [oven - 0.3, 960, 560, 1.08], [keeps - 0.4, 1060, 600, 1.2], [keeps + 0.3, 1120, 560, 1.36], [sell - 0.3, 760, 460, 1.4], [fails + 0.4, 760, 460, 1.45], [coll - 0.2, 1040, 560, 1.22], [LE(3) + 1, 1060, 560, 1.26]]),
     t, keeps + 0.25, 10);
   const bob = Math.abs(Math.sin(t * 7)) * 10 * (walk < 1 ? 1 : 0);
-  const [hx, hy] = spot('meera_talk', MX, MY, H, ...HANDS.meera_talk_r);
+  const [hx, hy] = spot('meera_talk', MX, MY, H, ...HANDS.meera_talk_l, true);
   const icons = [oven, sc, op];
   const slide = pr(t, keeps - 0.6, keeps + 0.1, eio);
   const lock = t > keeps + 0.05 ? 0 : 1;
@@ -313,7 +341,7 @@ const S3: React.FC<T> = ({t}) => {
             {slide >= 1 && <Padlock x={1290} y={548} s={0.6 * popIn(t, keeps)} open={0} glow={pr(t, coll, coll + 0.3) * (0.7 + 0.3 * sn(t, 0.5))} />}
           </g>
         )}
-        <Who t={t} id="meera_talk" x={MX} y={MY - bob} h={H} mood={t > fails ? 'worry' : t > op ? 'proud' : t > what ? 'sly' : 'happy'} lx={t > keeps - 0.6 ? 1 : 0.6} talk={t > oven - 0.2 && t < keeps ? 0.8 : 0} seed={0.7} />
+        <Who t={t} id="meera_talk" x={MX} y={MY - bob} h={H} flip={t > keeps - 0.6} mood={t > fails ? 'worry' : t > op ? 'proud' : t > what ? 'sly' : 'happy'} lx={t > keeps - 0.6 ? 0.8 : 0.6} talk={t > oven - 0.2 && t < keeps ? 0.8 : 0} seed={0.7} />
         {/* what if the wedding is called off? */}
         {t > what - 0.1 && t < oven && (
           <Bubble x={1360} y={300} w={330} h={220} p={popIn(t, what - 0.1) * (1 - pr(t, oven - 0.3, oven))} tx={-60} ty={170} think>
@@ -370,7 +398,7 @@ const S3: React.FC<T> = ({t}) => {
           </g>
         </g>
       )}
-      <Pop t={t} a={coll} x={1060} y={170} s={120} c={GOLD} edge={MAROON}>
+      <Pop t={t} a={coll} x={1300} y={170} s={110} c={GOLD} edge={MAROON}>
         COLLATERAL
       </Pop>
     </g>
@@ -408,10 +436,10 @@ const S4: React.FC<T> = ({t}) => {
       <Paint />
       <Set id="bank" v={v} blur={0.25 * close + 0.35 * pr(t, int - 0.3, int + 0.3)}>
         <Who t={t} id="meera_read" x={MX} y={MY} h={H} mood={t > tw ? 'worry' : 'calm'} ly={0.6} lx={0.3} seed={0.7} />
-        <g transform={`translate(${(lx + rx) / 2} ${(ly + ry) / 2 - 50}) rotate(${sn(t, 3) * 1.5})`}>
-          <rect x={-(rx - lx) / 2 - 6} y={-80} width={rx - lx + 12} height={150} rx={5} fill="url(#gPaper)" stroke={INK} strokeWidth={3} />
-          {[...Array(6)].map((_, i) => (
-            <path key={i} d={`M${-(rx - lx) / 2 + 12} ${-60 + i * 22}H${i % 3 === 2 ? 0 : (rx - lx) / 2 - 12}`} stroke="#c9b48c" strokeWidth={5} strokeLinecap="round" />
+        <g transform={`translate(${(lx + rx) / 2} ${(ly + ry) / 2 + 6}) rotate(${sn(t, 3) * 1.5})`}>
+          <rect x={-(rx - lx) / 2 - 6} y={-66} width={rx - lx + 12} height={132} rx={5} fill="url(#gPaper)" stroke={INK} strokeWidth={3} />
+          {[...Array(5)].map((_, i) => (
+            <path key={i} d={`M${-(rx - lx) / 2 + 12} ${-46 + i * 22}H${i % 3 === 2 ? 0 : (rx - lx) / 2 - 12}`} stroke="#c9b48c" strokeWidth={5} strokeLinecap="round" />
           ))}
         </g>
         <Over id="ov4" at={[[lx, ly, 34], [rx, ry, 30]]}>
@@ -472,13 +500,13 @@ const S4: React.FC<T> = ({t}) => {
       {TERMS.map((c, i) => {
         const p = deal(i);
         if (p <= 0) return null;
-        const x = mix(mix(1800, 300 + i * 440, p), 960 + i * 14, stack),
-          y = mix(mix(1300, 600, p), 640 - i * 10, stack),
+        const x = mix(mix(1800, 300 + i * 440, p), 1450 + i * 14, stack),
+          y = mix(mix(1300, 600, p), 600 - i * 10, stack),
           a = mix(mix(30, (i - 1.5) * 4, p), (i - 1.5) * 3, stack);
         return <TermCard key={i} x={x} y={y} s={mix(0.95, 0.9, stack)} a={a} c={c.c} title={c.title} note={c.note} icon={c.icon} />;
       })}
       {stack > 0 && (
-        <g transform={`translate(960 ${260 + (1 - stack) * 30}) scale(${popIn(t, terms + 0.2)})`}>
+        <g transform={`translate(960 ${960 + (1 - stack) * 30}) scale(${popIn(t, terms + 0.2)})`}>
           <rect x={-420} y={-80} width={840} height={150} rx={40} fill={NAVY} stroke="#fff" strokeWidth={8} />
           <Txt x={0} y={22} s={78} c={GOLD}>
             TERMS OF CREDIT
@@ -553,6 +581,9 @@ const S5: React.FC<T> = ({t}) => {
           </g>
         )}
         {/* the kindly hand from the doorway */}
+        {t > tea - 0.1 && <Chai t={t} x={mix(450, px + 10, cup)} y={mix(560, py - 6, cup) - Math.sin(cup * Math.PI) * 80} s={0.55} />}
+        {t > cash && money < 1 && <Cash x={mix(450, spot('arjun_stand', AX, AY, H, 512, 455)[0], money)} y={mix(600, spot('arjun_stand', AX, AY, H, 512, 455)[1], money) - Math.sin(money * Math.PI) * 120} s={mix(0.4, 0.2, money)} label="" />}
+        <Who t={t} id="arjun_stand" x={AX} y={AY - bob - Math.sin(Math.PI * cl((t - tea) / 0.5)) * 30} h={H} mood={t > form ? 'happy' : t > tea ? 'happy' : 'calm'} lx={walk < 1 ? -0.8 : -0.6} a={-6 * win(t, kind - 0.2, kind + 1.2, 0.3) + 3 * win(t, keeps, land, 0.3)} sq={-0.02 * win(t, land, land + 0.6, 0.2)} seed={0.3} />
         <clipPath id="door5">
           <rect x={352} y={0} width={2000} height={1200} />
         </clipPath>
@@ -560,10 +591,10 @@ const S5: React.FC<T> = ({t}) => {
           {reach > 0 && <Hand x={mix(300, dx - 110, reach)} y={dy} s={0.55} grip={take ? 1 : 0} />}
           {t > keeps - 0.2 && <Deed x={dx} y={dy} s={0.42 * popIn(t, keeps - 0.2) * (1 - pr(t, land + 1.0, land + 1.3))} a={-10} />}
         </g>
-        {t > tea - 0.1 && <Chai t={t} x={mix(450, px + 10, cup)} y={mix(560, py - 6, cup) - Math.sin(cup * Math.PI) * 80} s={0.55} />}
-        {t > cash && money < 1 && <Cash x={mix(450, px + 70, money)} y={mix(600, py + 120, money) - Math.sin(money * Math.PI) * 120} s={0.4} label="" />}
-        <Who t={t} id="arjun_stand" x={AX} y={AY - bob - Math.sin(Math.PI * cl((t - tea) / 0.5)) * 30} h={H} mood={t > form ? 'happy' : t > tea ? 'happy' : 'calm'} lx={walk < 1 ? -0.8 : -0.6} a={-6 * win(t, kind - 0.2, kind + 1.2, 0.3) + 3 * win(t, keeps, land, 0.3)} sq={-0.02 * win(t, land, land + 0.6, 0.2)} seed={0.3} />
-        {money >= 1 && <Cash x={kx + 40} y={ky - 10} s={0.36} a={-70} label="" />}
+        {money >= 1 && (() => {
+          const [qx, qy] = spot('arjun_stand', AX, AY - bob, H, 512, 455);
+          return <Cash x={qx} y={qy} s={0.2} a={-80} label="" />;
+        })()}
         {t > ten - 0.2 && t < keeps && (
           <g transform={`translate(${AX + 260} 300) scale(${popIn(t, ten - 0.2) * (1 - pr(t, keeps - 0.3, keeps))})`}>
             <Watch x={0} y={0} r={110} p={cl((t - ten + 0.2) / 1.3) * (10 / 60)} />
@@ -630,7 +661,7 @@ const S6: React.FC<T> = ({t}) => {
   const v = knock(fly(t, [[L(6) - 0.4, 700, 600, 1.25], [guests, 900, 600, 1.12], [uncle - 0.3, 1150, 600, 1.2], [rest + 0.4, 1200, 600, 1.26], [lakh, 960, 560, 1.1], [rep, 820, 600, 1.2], [cred - 0.4, 760, 600, 1.25]]), t, lakh, 12);
   const [hx, hy] = spot('meera_carry', MX, MY - bob, H, ...HANDS.meera_carry),
     [tx, ty] = spot('meera_talk', MX + 40, MY, H, ...HANDS.meera_talk_l, true);
-  const carried = Math.min(9, 3 + Math.floor(Math.max(0, t - L(6)) / 0.35));
+  const carried = Math.min(5, 2 + Math.floor(Math.max(0, t - L(6)) / 0.5));
   const eaten = t < guests ? 0 : Math.round(490 * pr(t, guests, nin + 0.3, lin));
   const left = 500 - eaten - (t > uncle + 0.4 ? 10 : 0);
   const grab = kf(t, [[uncle - 0.4, 0], [uncle + 0.1, 1], [uncle + 0.4, 1], [rest + 0.6, 0]]);
@@ -681,12 +712,12 @@ const S6: React.FC<T> = ({t}) => {
           )}
           {/* the tower she carries, sitting on her forearms */}
           {t < pays &&
-            [...Array(t < guests + 0.6 ? carried : 2)].map((_, i) => <SweetBox key={i} x={hx + 20 + sn(t, 1.4, i * 0.1) * i * 0.8} y={hy - 8 - i * 30 - (1 - popIn(t, L(6) + (i - 3) * 0.35)) * 40} w={130} a={sn(t, 0.7, i * 0.2) * 1.2} />)}
+            [...Array(t < guests + 0.6 ? Math.min(5, carried) : 2)].map((_, i) => <SweetBox key={i} x={hx + 20 + sn(t, 1.4, i * 0.1) * i * 0.8} y={hy - 8 - i * 30 - (1 - popIn(t, L(6) + (i - 2) * 0.5)) * 40} w={130} a={sn(t, 0.7, i * 0.2) * 1.2} />)}
           {t < pays && <Over id="ov6" at={[[hx + 60, hy - 4, 34]]}><Who t={t} id="meera_carry" x={MX} y={MY - bob} h={H} shadow={0} seed={0.7} /></Over>}
           {/* one lakh rains down */}
           <CoinBurst t={t} a={lakh} x={1000} y={-60} n={46} v={500} g={1400} up={-0.3} r={30} />
           {t > lakh && t < rep + 0.2 && (
-            <g transform={`translate(1080 300) scale(${popIn(t, lakh) * (1 - pr(t, rep - 0.2, rep + 0.2))})`}>
+            <g transform={`translate(900 300) scale(${popIn(t, lakh) * (1 - pr(t, rep - 0.2, rep + 0.2))})`}>
               <rect x={-250} y={-70} width={500} height={140} rx={30} fill="url(#gGold)" stroke={INK} strokeWidth={6} />
               <Txt x={0} y={28} s={80} c={MAROON}>
                 ₹1,00,000
@@ -695,7 +726,7 @@ const S6: React.FC<T> = ({t}) => {
           )}
           {/* she pays back */}
           {sum > 0 && away < 1 && (
-            <g transform={`translate(${mix(1080, 2400, away)} ${mix(300, 160, away)}) scale(${sum}) rotate(${away * 10})`}>
+            <g transform={`translate(${mix(860, 2400, away)} ${mix(300, 160, away)}) scale(${sum}) rotate(${away * 10})`}>
               <rect x={-330} y={-80} width={660} height={160} rx={34} fill={IVORY} stroke={INK} strokeWidth={6} />
               <Txt x={-90} y={26} s={66} c={NAVY}>
                 ₹50,000
@@ -708,7 +739,7 @@ const S6: React.FC<T> = ({t}) => {
           {paper > 0 && (
             <g>
               <Paper x={mix(2100, tx, paper)} y={mix(200, ty - 70, paper) - Math.sin(paper * Math.PI) * 150} w={110} a={mix(30, -8, paper) + (1 - paper) * 360} title="SCOOTER" lines={3} c={MAROON} />
-              {paper > 0.6 && <Padlock x={tx + 110} y={ty - 160} s={0.5 * (1 - pr(t, back6 + 0.6, back6 + 1.1))} open={pr(t, back6, back6 + 0.3)} />}
+              {paper > 0.6 && <Padlock x={tx - 110} y={ty - 40} s={0.5 * (1 - pr(t, back6 + 0.6, back6 + 1.1))} open={pr(t, back6, back6 + 0.3)} />}
             </g>
           )}
         </Set>
@@ -774,7 +805,7 @@ const S7: React.FC<T> = ({t}) => {
         {t > pests + 0.4 && t < nob && <Over id="ov7" at={[[rx, ry - 8, 26]]}><Who t={t} id="arjun_kneel" x={AX} y={AY} h={H} shadow={0} seed={0.3} /></Over>}
       </Set>
       {t > half && t < nob - 0.2 && (
-        <g transform={`translate(1400 220) scale(${popIn(t, half)})`}>
+        <g transform={`translate(400 260) scale(${popIn(t, half)})`}>
           <circle r={110} fill={IVORY} stroke={INK} strokeWidth={6} />
           <path d={`M0 0L0 -100A100 100 0 1 1 ${Math.sin(Math.PI * 2 * 0.55) * 100} ${-Math.cos(Math.PI * 2 * 0.55) * 100}Z`} fill="#d9a83a" stroke={INK} strokeWidth={4} />
           <path d={`M0 0L${Math.sin(Math.PI * 2 * 0.55) * 100} ${-Math.cos(Math.PI * 2 * 0.55) * 100}A100 100 0 0 1 0 -100Z`} fill="#7cc24a" stroke={INK} strokeWidth={4} />
@@ -795,7 +826,7 @@ const S8: React.FC<T> = ({t}) => {
     five = wd(8, 'Five'),
     mon = wd(8, 'month');
   const close = pr(t, hid - 0.3, hid + 0.6, eio);
-  const v = fly(t, [[L(8) - 0.4, 1300, 560, 1.12], [hid - 0.3, 1020, 640, 1.5]]);
+  const v = fly(t, [[L(8) - 0.4, 1080, 620, 1.55], [not, 1060, 640, 1.58], [hid - 0.3, 1010, 680, 1.6]]);
   const lv = knock(fly(t, [[hid, 900, 560, 1.0], [five - 0.2, 760, 520, 1.15], [mon - 0.3, 1020, 560, 1.3], [mon + 0.3, 1060, 560, 1.75], [LE(8) + 1, 1060, 560, 1.85]], 0.4), t, mon, 14);
   const tiny = pr(t, mon - 0.1, mon + 0.4, back);
   return (
@@ -812,7 +843,6 @@ const S8: React.FC<T> = ({t}) => {
               </Txt>
             </Bubble>
           )}
-          <Who t={t} id="arjun_stand" x={1500} y={1000} h={800} mood="worry" lx={-1} ly={0.6} seed={0.3} />
         </Set>
       )}
       {close > 0 && (
@@ -820,9 +850,7 @@ const S8: React.FC<T> = ({t}) => {
           <Set id="lane" v={{cx: 1000, cy: 690, z: 1.55}} blur={0.55} />
           <Layer v={lv}>
             <Ledger t={t} x={960} y={560} s={1.5} a={-3} tiny={tiny} ring={pr(t, mon + 0.2, mon + 0.9)} />
-            {t > end && t < mon && <path d={`M1290 ${500 + sn(t, 0.5) * 10}l40 -40m-40 40l-40 -40`} stroke="#e8452f" strokeWidth={10} strokeLinecap="round" fill="none" opacity={0.8} />}
           </Layer>
-          {t > five - 0.1 && <Burst t={t} x={760} y={600} a={five} r={300} c="#ffb0a0" />}
           {t > mon && <Burst t={t} x={1200} y={560} a={mon} r={420} c="#e8452f" />}
         </g>
       )}
@@ -843,7 +871,7 @@ const S9: React.FC<T> = ({t}) => {
     eighty = wd(9, 'eighty');
   // twelve months tick by from "Every" to just after "twelve"; one coin = 500 rupees
   const m = cl(Math.floor(pr(t, every, mul + 0.7, lin) * 12 + (t > every ? 1 : 0)), 0, 12);
-  const v = fly(t, [[L(9) - 0.4, 900, 640, 1.35], [mul, 920, 560, 1.12], [meera, 1060, 600, 1.2], [five, 960, 560, 1.08], [ow, 960, 540, 1.04], [LE(9) + 1, 960, 520, 1.04]]);
+  const v = fly(t, [[L(9) - 0.4, 960, 600, 1.12], [mul, 920, 560, 1.12], [meera, 1060, 600, 1.2], [five, 960, 560, 1.08], [ow, 960, 540, 1.04], [LE(9) + 1, 960, 520, 1.04]]);
   const copies = pr(t, five - 0.1, price + 0.3, eio);
   const GAP = 8.4,
     BASE = 900;
@@ -899,9 +927,9 @@ const S9: React.FC<T> = ({t}) => {
       </Pop>
       {owe > 0 && (
         <g transform={`translate(960 210) scale(${owe})`}>
-          <rect x={-520} y={-90} width={1040} height={180} rx={40} fill={IVORY} stroke={INK} strokeWidth={8} />
-          <Txt x={-250} y={26} s={64} c={NAVY}>50,000 + 30,000</Txt>
-          <Txt x={290} y={30} s={90} c="#e8452f">= ₹80,000</Txt>
+          <rect x={-600} y={-90} width={1200} height={180} rx={40} fill={IVORY} stroke={INK} strokeWidth={8} />
+          <Txt x={-270} y={26} s={64} c={NAVY}>50,000 + 30,000</Txt>
+          <Txt x={310} y={30} s={90} c="#e8452f">= ₹80,000</Txt>
         </g>
       )}
     </g>
@@ -920,7 +948,7 @@ const S10: React.FC<T> = ({t}) => {
     trap = wd(10, 'trap'),
     debt = wd(10, 'debt');
   const wide = pr(t, so - 0.3, so + 0.6, eio);
-  const v = fly(t, [[L(10) - 0.4, 820, 700, 1.4], [so - 0.3, 880, 700, 1.36], [so + 0.7, 960, 640, 1.05], [a3, 960, 650, 1.08], [trap, 960, 700, 1.25], [LE(10) + 1, 960, 700, 1.3]]);
+  const v = fly(t, [[L(10) - 0.4, 820, 640, 1.3], [so - 0.3, 880, 650, 1.28], [so + 0.7, 960, 640, 1.05], [a3, 960, 650, 1.08], [trap, 960, 720, 1.22], [LE(10) + 1, 960, 720, 1.26]]);
   const turn = (t - so) * (t > a3 ? 0.55 : 0.28);
   const shrink = pr(t, a3, trap, eio);
   const plots: [number, number, number][] = [[520, 840, ag1], [1400, 820, ag2], [1250, 660, sold]];
@@ -932,7 +960,7 @@ const S10: React.FC<T> = ({t}) => {
         {/* half a harvest against what he owes */}
         <g opacity={1 - pr(t, so + 0.2, so + 0.6)}>
           <Sack x={700} y={1010} s={1.1} full={0.45} />
-          <Txt x={700} y={1080} s={40} c={INK}>
+          <Txt x={700} y={760} s={44} c={INK}>
             half a harvest
           </Txt>
           <g transform={`translate(1130 ${1010}) scale(${popIn(t, half)})`}>
@@ -989,7 +1017,7 @@ const S10: React.FC<T> = ({t}) => {
           </g>
         </g>
       )}
-      <Pop t={t} a={debt} x={960} y={190} s={150} c="#fff" edge="#c2261e">
+      <Pop t={t} a={debt} x={960} y={120} s={130} c="#fff" edge="#c2261e">
         DEBT TRAP
       </Pop>
       {t > so + 0.3 && (
@@ -1016,7 +1044,7 @@ const S11: React.FC<T> = ({t}) => {
     decides = wd(11, 'decides'),
     risk = wd(11, 'risk'),
     sup2 = wd(11, 'support', 2);
-  const v = fly(t, [[L(11) - 0.4, 1360, 600, 1.42], [her - 0.4, 1300, 600, 1.38], [her + 0.5, 960, 600, 1.06], [sup1, 1150, 640, 1.2], [decides, 960, 600, 1.06], [LE(11) + 1, 960, 590, 1.1]]);
+  const v = fly(t, [[L(11) - 0.4, 1360, 520, 1.42], [her - 0.4, 1300, 530, 1.38], [her + 0.5, 960, 600, 1.06], [sup1, 1150, 640, 1.2], [decides, 960, 600, 1.06], [LE(11) + 1, 960, 590, 1.1]]);
   const scale = pr(t, her - 0.4, her + 0.5, eio);
   const heavy = pr(t, his, months + 0.3, eio),
     net = pr(t, sup2 - 0.2, sup2 + 0.6, eo);
@@ -1107,14 +1135,14 @@ const S12: React.FC<T> = ({t}) => {
     paid = wd(12, 'paid'),
     land = wd(12, 'land'),
     home = wd(12, 'home');
-  const v = knock(fly(t, [[L(12) - 0.4, 520, 520, 1.45], [twice + 0.6, 560, 540, 1.42], [dadi - 0.2, 420, 680, 1.55], [banned + 0.5, 420, 690, 1.55], [lends - 0.2, 900, 600, 1.1], [paid, 960, 620, 1.12], [land, 900, 680, 1.3], [LE(12) + 1, 880, 690, 1.34]]), t, home, 10);
-  const MX = 600,
+  const v = knock(fly(t, [[L(12) - 0.4, 1120, 500, 1.45], [twice + 0.6, 1100, 520, 1.42], [dadi - 0.2, 520, 620, 1.45], [banned + 0.5, 500, 630, 1.48], [lends - 0.2, 960, 600, 1.1], [paid, 960, 620, 1.12], [land, 900, 680, 1.3], [LE(12) + 1, 880, 690, 1.34]]), t, home, 10);
+  const MX = 1120,
     MY = 1040,
     H = 880;
   const [lx, ly] = spot('meera_read', MX, MY, H, ...HANDS.meera_read_l),
     [rx, ry] = spot('meera_read', MX, MY, H, ...HANDS.meera_read_r);
   const flick = t > L(12) + 0.4 && t < twice + 0.8 ? (Math.floor((t - L(12)) * 2.2) % 2 ? 0.9 : -0.9) : 0.2;
-  const AX = 1430,
+  const AX = 1480,
     AY = 1040;
   const [px, py] = spot('arjun_stand', AX, AY, H, ...HANDS.arjun_palm);
   const env = pr(t, lends, no + 0.3, eio),
@@ -1142,12 +1170,12 @@ const S12: React.FC<T> = ({t}) => {
             </Over>
           </g>
         ) : (
-          <Who t={t} id="meera_talk" x={MX + 20} y={MY} h={H} flip mood={t > home ? 'joy' : 'proud'} lx={0.6} talk={t > lends && t < no + 0.6 ? 0.7 : 0} seed={0.7} />
+          <Who t={t} id="meera_talk" x={mix(MX, 900, pr(t, lends - 0.3, lends + 0.4))} y={MY} h={H} flip mood={t > home ? 'joy' : 'proud'} lx={0.6} talk={t > lends && t < no + 0.6 ? 0.7 : 0} seed={0.7} />
         )}
-        {t > dadi - 0.3 && t < lends + 0.4 && <Who t={t} id="dadi_point" x={mix(2200, 1500, popIn(t, dadi - 0.3, 0.5)) + pr(t, lends - 0.2, lends + 0.4, ei) * 700} y={1050} h={880} mood="sly" lx={-1} seed={0.2} />}
-        {t > lends - 0.4 && <Who t={t} id="arjun_stand" x={mix(2100, AX, pr(t, lends - 0.4, lends + 0.3, eo))} y={AY} h={H} mood={t > land ? 'happy' : 'calm'} lx={-0.8} seed={0.3} />}
+        {t > dadi - 0.3 && t < lends + 0.4 && <Who t={t} id="dadi_point" x={mix(-300, 640, popIn(t, dadi - 0.3, 0.5)) - pr(t, lends - 0.2, lends + 0.4, ei) * 900} y={1050} h={880} mood="sly" lx={-1} seed={0.2} />}
+        {t > lends - 0.4 && <Who t={t} id="arjun_stand" x={mix(2200, AX, pr(t, lends - 0.4, lends + 0.3, eo))} y={AY} h={H} mood={t > land ? 'happy' : 'calm'} lx={-0.8} seed={0.3} />}
         {/* the envelope: no interest */}
-        {env > 0 && <Envelope x={mix(MX + 200, px + 30, env)} y={mix(560, py - 40, env) - Math.sin(env * Math.PI) * 160} s={0.5} a={mix(-10, 6, env)} text="0%" />}
+        {env > 0 && <Envelope x={mix(1060, px + 30, env)} y={mix(560, py - 40, env) - Math.sin(env * Math.PI) * 160} s={0.5} a={mix(-10, 6, env)} text="0%" />}
         {/* the moneylender is paid: the cash flies off down the lane */}
         {t > paid - 0.2 && cashOut < 1 && <Cash x={mix(px + 40, 2200, cashOut)} y={mix(py, 200, cashOut)} s={0.4} a={cashOut * 40} label="" />}
         {/* the land papers come home, onto the table */}
@@ -1181,7 +1209,7 @@ const S13: React.FC<T> = ({t}) => {
   const v = fly(t, [[L(13) - 0.4, 700, 640, 1.3], [goes + 0.6, 900, 580, 1.15], [watched, 960, 470, 1.12], [less, 820, 600, 1.2], [insured, 760, 660, 1.35], [four, 900, 600, 1.12], [LE(13) + 1, 900, 600, 1.15]]);
   const [px, py] = spot('arjun_stand', AX, AY - bob, H, ...HANDS.arjun_palm);
   const shrink = pr(t, less - 0.2, less + 0.6, ei);
-  const stroll = pr(t, four, LE(13) + 0.4, lin);
+  const stroll = pr(t, four, LE(13) + 0.4, eo);
   return (
     <g>
       <Paint />
@@ -1189,17 +1217,17 @@ const S13: React.FC<T> = ({t}) => {
         <Glow x={956} y={600} r={380} c="#fff8dc" o={0.55 + 0.1 * sn(t, 2)} />
         {/* FORMAL SECTOR banner across the porch */}
         {t > formal - 0.2 && (
-          <g transform={`translate(1260 ${300}) scale(${popIn(t, formal - 0.2)} 1)`}>
+          <g transform={`translate(1260 ${300}) scale(${popIn(t, formal - 0.2) * (1 - pr(t, four - 0.3, four, ei))} 1)`}>
             <path d="M-330 -50H330L300 0L330 50H-330L-300 0Z" fill="#3e55b8" stroke={NAVY} strokeWidth={6} />
             <Txt x={0} y={20} s={56} c="#fff">
               FORMAL SECTOR
             </Txt>
           </g>
         )}
-        {t > watched - 0.2 && <Shield t={t} x={1700} y={170} s={0.75 * popIn(t, watched - 0.2)} look={sn(t, 1.6)} />}
+        {t > watched - 0.2 && <Shield t={t} x={1700} y={170} s={0.75 * popIn(t, watched - 0.2) * (1 - pr(t, four - 0.3, four, ei))} look={sn(t, 1.6)} />}
         {/* the old 5% a month, shrinking away */}
         {t > less - 0.6 && shrink < 1 && (
-          <g transform={`translate(${px + 20} ${py - 190}) scale(${(1 - shrink) * popIn(t, less - 0.6)}) rotate(${shrink * 40})`}>
+          <g transform={`translate(${AX + 330} ${AY - H * 0.6}) scale(${(1 - shrink) * popIn(t, less - 0.6)}) rotate(${shrink * 40})`}>
             <rect x={-170} y={-60} width={340} height={120} rx={26} fill="#e8452f" stroke="#fff" strokeWidth={6} />
             <Txt x={0} y={20} s={52} c="#fff">
               5% a month
@@ -1207,7 +1235,7 @@ const S13: React.FC<T> = ({t}) => {
           </g>
         )}
         {t > less + 0.4 && t < four && (
-          <g transform={`translate(${px + 20} ${py - 190}) scale(${popIn(t, less + 0.4)})`}>
+          <g transform={`translate(${AX + 330} ${AY - H * 0.6}) scale(${popIn(t, less + 0.4)})`}>
             <rect x={-150} y={-56} width={300} height={112} rx={26} fill="#3e9a3a" stroke="#fff" strokeWidth={6} />
             <Txt x={0} y={20} s={52} c="#fff">
               far less
@@ -1235,7 +1263,7 @@ const S13: React.FC<T> = ({t}) => {
         {/* four whole words */}
         {words.map((w, i) =>
           t > w - 0.05 ? (
-            <Bubble key={i} x={AX - 300 + i * 120} y={250 - (i % 2) * 60} w={[200, 190, 160, 230][i]} h={92} p={popIn(t, w - 0.05)} tx={i < 2 ? 60 : -20} ty={90}>
+            <Bubble key={i} x={AX - 420 + i * 270} y={170 - (i % 2) * 50} w={[200, 190, 160, 230][i]} h={92} p={popIn(t, w - 0.05)} tx={i < 2 ? 60 : -20} ty={90}>
               <Txt x={0} y={18} s={50} c={i === 3 ? FUCHSIA : NAVY}>
                 {['Next', 'time,', 'ask', 'Meera.'][i]}
               </Txt>
@@ -1245,15 +1273,15 @@ const S13: React.FC<T> = ({t}) => {
         {/* and here she comes, with sweets */}
         {t > four - 0.2 && (
           <g>
-            <Who t={t} id="meera_carry" x={mix(1500, 1780, stroll) + (1 - popIn(t, four - 0.2, 0.6)) * 600} y={1015 - Math.abs(Math.sin(t * 7)) * 10} h={H} mood={t > meera ? 'joy' : 'happy'} flip lx={0.6} seed={0.7} />
+            <Who t={t} id="meera_carry" x={mix(1500, 1620, stroll) + (1 - popIn(t, four - 0.2, 0.6)) * 600} y={1015 - Math.abs(Math.sin(t * 7)) * 10} h={H} mood={t > meera ? 'joy' : 'happy'} flip lx={0.6} seed={0.7} />
             {(() => {
-              const [bx, by] = spot('meera_carry', mix(1500, 1780, stroll) + (1 - popIn(t, four - 0.2, 0.6)) * 600, 1015 - Math.abs(Math.sin(t * 7)) * 10, H, ...HANDS.meera_carry, true);
+              const [bx, by] = spot('meera_carry', mix(1500, 1620, stroll) + (1 - popIn(t, four - 0.2, 0.6)) * 600, 1015 - Math.abs(Math.sin(t * 7)) * 10, H, ...HANDS.meera_carry, true);
               return [0, 1, 2].map((i) => <SweetBox key={i} x={bx - 20} y={by - 6 - i * 28} w={120} a={sn(t, 0.7, i * 0.2)} />);
             })()}
           </g>
         )}
       </Set>
-      <Pop t={t} a={four} b={words[0] - 0.1} x={960} y={150} s={84} c="#fff" edge={NAVY}>
+      <Pop t={t} a={four} b={words[0] - 0.1} x={1240} y={560} s={80} c="#fff" edge={NAVY} r={-3}>
         four whole words!
       </Pop>
     </g>
@@ -1340,7 +1368,7 @@ export const SCENES: Scene[] = [
   {C: S1, k: 'cut'},
   {C: S2, from: ['#a6e36a', 960, 600]},
   {C: S3, from: ['#fff6e4', 960, 540]},
-  {C: S4, k: 'zoom'},
+  {C: S4, from: ['#fff6e4', 1200, 520]},
   {C: S5, from: ['#3e55b8', 960, 600]},
   {C: S6, from: ['#ff7ab8', 960, 600]},
   {C: S7, k: 'dis'},
