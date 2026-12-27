@@ -96,6 +96,15 @@ const Card: React.FC<{x: number; y: number; w: number; h: number; children?: any
     {children}
   </g>
 );
+/** a small honest note in the corner */
+const Note: React.FC<{children: string; o?: number}> = ({children, o = 1}) => (
+  <g opacity={o}>
+    <rect x={1850 - children.length * 23 - 40} y={958} width={children.length * 23 + 40} height={64} rx={20} fill="#fffaf0" opacity={0.92} stroke={INK} strokeWidth={3} />
+    <Txt x={1850 - 20} y={1003} s={40} c={INK} anchor="end">
+      {children}
+    </Txt>
+  </g>
+);
 /* the wedding's red bulbs, along the strings in the painting */
 const BULBS: P[] = [...Array(14)].map((_, i) => [250 + i * 52, 196 + Math.sin(i * 0.45) * 26 + (i % 2) * 8] as P);
 
@@ -139,7 +148,7 @@ const S0: React.FC<T> = ({t}) => {
     8,
   );
   const lens = lampLens(lx, ly, LS, aim);
-  const mx = (i: number) => mix(1000 + i * 120, 2300 + i * 60, pr(t, moths - 0.4 + i * 0.1, moths + 2.6 + i * 0.1, lin));
+  const mx = (i: number) => mix(1180 + i * 120, 2300 + i * 60, pr(t, moths - 0.4 + i * 0.1, moths + 2.6 + i * 0.1, lin));
   return (
     <g>
       <Paint />
@@ -626,6 +635,7 @@ const S5: React.FC<T> = ({t}) => {
       <Pop t={t} a={wd(5, 'photoelectric') - 0.1} b={and + 0.2} x={1000} y={170} s={78} c="#ffffff" edge={NAVY} r={-2}>
         the photoelectric effect
       </Pop>
+      <Note o={wav}>waves not to scale</Note>
       <Pop t={t} a={wd(5, 'sea') - 0.2} b={big} x={720} y={200} s={70} c="#d8f2ff" edge="#0e3a6c" r={-3}>
         light = a wave?
       </Pop>
@@ -684,7 +694,7 @@ const S6: React.FC<T> = ({t}) => {
   }
   // the colours of light, red to violet: the waves squeeze tighter
   const sh = pr(t, red - 0.3, wd(6, 'Violet') + 0.2, eio);
-  const v = fly(t, [[red, 820, 580, 1.15], [wd(6, 'frequency') + 0.4, 880, 580, 1.15], [wd(6, 'Violet') + 0.1, 1060, 580, 1.15], [LE(6) + 0.8, 1080, 580, 1.18]]);
+  const v = fly(t, [[red, 940, 580, 1.08], [wd(6, 'Violet') + 0.1, 980, 580, 1.12], [LE(6) + 0.8, 980, 570, 1.14]]);
   return (
     <g>
       <Paint />
@@ -875,6 +885,7 @@ const S8: React.FC<T> = ({t}) => {
             </g>
           )}
         </Set>
+        <Note o={pr(t, wd(8, 'electron'), wd(8, 'electron') + 0.4)}>a picture, not to scale</Note>
         <Pop t={t} a={wd(8, 'electron')} b={wd(8, 'Each') - 0.1} x={960} y={160} s={78} c="#e0f6ff" edge={NAVY} r={-2}>
           electron = coconut
         </Pop>
@@ -967,6 +978,7 @@ const S9: React.FC<T> = ({t}) => {
           <Glow x={palm[0] + 20} y={palm[1]} r={110} c="#ff7d9a" o={t > go ? 0.8 : 0} />
         </Set>
         <Wash c="#ff6b9a" o={0.3} />
+        <Note>not to scale</Note>
         <Pop t={t} a={wd(9, 'Billions')} b={wd(9, 'wobbles') - 0.2} x={1200} y={170} s={84} c="#ffffff" edge="#8a1030" r={-3}>
           billions a second
         </Pop>
@@ -1018,8 +1030,8 @@ const S10: React.FC<T> = ({t}) => {
     GH = 860;
   const fist = at('anya_throw', AX, AY, GH, HAND.throw[0], HAND.throw[1], true);
   // when each ball is thrown, and which coconut it is for
-  const throwsA: [number, number][] = [[wd(10, 'cricket') - 0.2, 5], [wd(10, 'one') - 0.35, 3], [wd(10, 'enough') - 0.3, 1]];
-  const throwsB: [number, number][] = [[wd(10, 'fewer', 2) - 0.4, 4], [wd(10, 'falls') - 0.4, 0]];
+  const throwsA: [number, number][] = [[wd(10, 'cricket') - 0.2, 6], [wd(10, 'one') - 0.35, 4], [wd(10, 'enough') - 0.3, 2]];
+  const throwsB: [number, number][] = [[wd(10, 'fewer', 2) - 0.4, 5], [wd(10, 'falls') - 0.4, 1]];
   const all = [...throwsA, ...throwsB],
     FL = 0.4;
   const hitAt = (i: number) => {
@@ -1052,6 +1064,7 @@ const S10: React.FC<T> = ({t}) => {
         <Who t={t} id={!slow || all.some(([a]) => t > a - 0.3 && t < a + 0.15) ? 'anya_throw' : 'anya_torch'} x={AX} y={AY} gh={GH} mood={t > wd(10, 'enough') ? 'happy' : 'calm'} flip lx={-0.7} />
         {slow && <Torch t={t} x={at('anya_torch', AX, AY, GH, HAND.torch[0], HAND.torch[1], true)[0] - 20} y={at('anya_torch', AX, AY, GH, HAND.torch[0], HAND.torch[1], true)[1]} s={0.8} a={186} on={0.35} />}
       </Set>
+      <Note>not to scale</Note>
       <Pop t={t} a={wd(10, 'enough') - 0.1} b={dimA} x={760} y={170} s={84} c="#efe2ff" edge="#3a0c8a" r={-3}>
         one hit is enough
       </Pop>
@@ -1207,7 +1220,7 @@ const S12: React.FC<T> = ({t}) => {
     const sp = wd(12, 'zero') - 0.1,
       brk = pr(t, sp, sp + 0.5, eo),
       fly1 = pr(t, wd(12, 'carry') - 0.2, wd(12, 'carry') + 1.2, ei);
-    const v = fly(t, [[L(12) - 0.4, 960, 540, 1.02], [wd(12, 'red'), 1120, 620, 1.16], [wd(12, 'Violet'), 860, 600, 1.2], [sp + 0.5, 900, 520, 1.22], [mx, 960, 480, 1.12]]);
+    const v = fly(t, [[L(12) - 0.4, 960, 540, 1.02], [wd(12, 'never'), 960, 540, 1.04], [wd(12, 'pay'), 1120, 620, 1.16], [wd(12, 'Violet'), 860, 600, 1.2], [sp + 0.5, 900, 520, 1.22], [mx, 960, 480, 1.12]]);
     return (
       <g>
         <Paint />

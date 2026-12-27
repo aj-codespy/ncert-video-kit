@@ -711,7 +711,7 @@ export const Calendar: React.FC<{x: number; y: number; s?: number; year: number;
       {String(year)}
     </Txt>
     {flip > 0 && flip < 1 && (
-      <path d={`M-130 64H130V${64 + 216 * (1 - flip)}Q0 ${64 + 216 * (1 - flip) + 40} -130 ${64 + 216 * (1 - flip)}Z`} fill="#fff4dc" stroke={INK} strokeWidth={4} />
+      <path d={`M130 ${280 - 110 * Math.sin(flip * Math.PI)}L130 280L${130 - 110 * Math.sin(flip * Math.PI)} 280Z`} fill="#f2e2c0" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
     )}
   </g>
 );
