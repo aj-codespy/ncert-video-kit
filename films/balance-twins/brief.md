@@ -57,7 +57,7 @@ The chapter was read in full, from the text of `keac103.pdf` on ncert.nic.in (ma
 | Double entry | 3.3 and the summary |
 | Cash taken out by the owner is drawings: Drawings debit, Cash credit; capital falls | 3.3, Illustration 1 (x); journal illustrations in 3.4 ("withdrew cash for personal use") |
 | Cash sale: Cash debit, Sales credit | 3.3.1, increase in revenue is credited; journal illustrations in 3.4 |
-| A bank's "debited" message is written from the bank's own books (small label, line 12) | **Not in this chapter.** It follows from rule 2: your deposit is the bank's liability, and a liability that falls is debited. Drop the label if a teacher objects |
+| A bank's "debited" message is written from the bank's own books (line 12; spoken idea only, no label on screen) | **Not in this chapter.** It follows from rule 2: your deposit is the bank's liability, and a liability that falls is debited. |
 | The café, its people and all its prices | Invented for the story |
 
 **Simplified, and said on screen in the recap:** there are five kinds of accounts. The film works with assets, liabilities and capital, and only touches revenue (sales); expenses are for another day.
