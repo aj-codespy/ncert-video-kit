@@ -1,19 +1,41 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "How Can a Shop Make a Profit and Have No Money?",
  "chapter": "12-leac2-06",
- "topic": "",
+ "topic": "Preparation of Cash Flow Statement",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-female",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 7.5,
+ "concepts": [
+  "profit is not cash",
+  "operating, investing and financing activities",
+  "cash flow statement"
+ ],
+ "mustSay": [
+  "profit",
+  "cash",
+  "credit sales",
+  "trade receivables",
+  "inventory",
+  "operating activities",
+  "investing activity",
+  "financing activity",
+  "cash flow statement"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.7,
+  "2": 0.9,
+  "4": 1.1,
+  "10": 1.0,
+  "15": 1.0,
+  "18": 0.9,
+  "19": 1.1,
+  "21": 0.9
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
+  "prompt": "Instrumental underscore for a sunny, deadpan bakery comedy in an animated explainer, no vocals, 110 BPM, F major. Clarinet, pizzicato strings, upright bass, brushed snare, vibraphone, light accordion, small coin clinks and one shop bell. 0-33s a proud little parade that trips over its own feet and stops politely; 33-57s curious and tidy, ending on one tiny plucked spider tiptoe; 57-107s a smooth, over-charming hotel waltz that keeps slipping, then a silly toy march for candles; 107-120s three quiet steps down, almost empty; 120-160s hopeful and shiny, swelling as the jar fills, then dropping away to the spider tiptoe again; 160-194s clear, warm and neat, every part clicks into place, one serious low note near the end; 194-213s sly tango with a ticking clock and a long comic pause; 213-230s bright, rushing coins and full band; 230-248s relaxed victory swing, one raised-eyebrow pause, one clean last chord with the shop bell.",
   "dips": []
  }
 }

@@ -1,5 +1,129 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "clear sky blue as the hero colour, with tomato coral, soft lilac, warm cream and crisp white, navy for small accents, and gold kept only for tiny details",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Four people with fixed clothes. THE BAKER (six drawings): a tall, broad-shouldered, handsome Indian man of about forty-five, thick neat black hair with silver at the temples, short trimmed beard, a tomato-coral double-breasted baker's jacket with white buttons and sleeves folded to the elbow, a long navy apron tied at the waist, cream trousers, tan leather shoes. THE NIECE (three drawings): an elegant Indian woman of about twenty-five, long sleek black hair in a low ponytail, a sky-blue blazer over a white top, navy ankle-length trousers, white sneakers, small silver earrings. THE HOTEL MANAGER (two drawings): a slim, very polished Indian man of about fifty, smooth black hair combed back, an ivory three-piece suit, a burgundy tie, a burgundy pocket square, shiny burgundy shoes. THE CAKE SELLER (one drawing): a graceful Indian woman of about thirty, short curly black hair, a lilac knee-length shirt dress, a short white waist apron, white flat shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern clothes. Identical in face, size, hair and clothes in every drawing. All hands are empty: no cards, papers, phones, boxes or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "offer",
+     "draw": "the baker, turned three-quarters to the right, standing tall, one arm stretched straight forward at chest height with thumb and first finger pinched as if holding out a small card, the other hand on his hip, very sure of himself, no card drawn"
+    },
+    {
+     "name": "cheer",
+     "draw": "the baker, facing the viewer, both arms thrown up high and wide, one knee lifted, triumphant"
+    },
+    {
+     "name": "gasp",
+     "draw": "the baker, facing the viewer, leaning back on one heel, both hands spread open beside his cheeks, shoulders high, shocked"
+    },
+    {
+     "name": "peer",
+     "draw": "the baker, seen from the side facing right, bending far forward from the waist with both hands on his knees, head pushed forward to look closely at something in front of him"
+    },
+    {
+     "name": "polite",
+     "draw": "the baker, turned three-quarters to the right, standing straight with both hands clasped behind his back, head tipped a little to one side, extremely polite"
+    },
+    {
+     "name": "carry",
+     "draw": "the baker, seen from the side walking briskly to the right, long step, both forearms held out in front of him with palms up as if carrying a large flat box, no box drawn"
+    },
+    {
+     "name": "point",
+     "draw": "the niece, seen from the side facing right, one arm stretched forward and slightly up, pointing with one finger, the other arm bent with a fist on her hip"
+    },
+    {
+     "name": "write",
+     "draw": "the niece, turned three-quarters to the right, one forearm raised in front of her with the palm up as if holding a notebook, the other hand above it with fingers pinched as if writing, head bent a little, calm, no notebook or pen drawn"
+    },
+    {
+     "name": "wait",
+     "draw": "the niece, facing the viewer, arms folded, weight on one leg, one foot turned out, patient"
+    },
+    {
+     "name": "later",
+     "draw": "the hotel manager, turned three-quarters to the left, leaning back slightly, one hand raised in a small, easy, charming wave, the other hand behind his back"
+    },
+    {
+     "name": "hurry",
+     "draw": "the hotel manager, turned three-quarters to the left, knees bent, shoulders hunched, both hands close together in front of his chest with thumbs up as if typing very fast on a phone, in a great hurry, no phone drawn"
+    },
+    {
+     "name": "seller",
+     "draw": "the cake seller, turned three-quarters to the left, standing very straight, one forearm held out in front of her with the palm up as if offering something small on it, the other arm relaxed a little away from her side"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "cakeshop",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a small, very elegant cake shop on a sunny afternoon seen straight on: pale sky-blue panelled walls, arched shelves far behind with plain white cake stands, a tall window on the left with trees outside, coral velvet stools far to the right, a long EMPTY white marble counter top running from edge to edge across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "bakery",
+     "inset": 0.03,
+     "draw": "the inside of a beautiful modern bakery kitchen on a sunny morning seen straight on: cream tiled walls, tall arched windows on the left, pale wooden shelves with plain bowls high up on the right, hanging white lamps, one large EMPTY cream wall in the middle, smooth pale terrazzo floor across the bottom quarter, no oven, no tables, no machines"
+    },
+    {
+     "name": "storeroom",
+     "inset": 0.03,
+     "draw": "a tidy, bright storeroom seen straight down its length: tall white shelves on both sides, all of them completely EMPTY, a round skylight pouring daylight onto a pale wooden floor, soft lilac walls, a wide empty aisle in the middle, floor across the bottom quarter"
+    },
+    {
+     "name": "hotel",
+     "inset": 0.03,
+     "draw": "the grand entrance of a luxurious modern palace hotel in India on a golden, bright early evening seen straight on: white arches and columns, wide shallow steps rising to tall open glass doors in the centre, clipped round trees in white pots, coral bougainvillea, blue sky with small clouds, a wide EMPTY pale stone driveway across the bottom third, no vehicles, no people"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "injar",
+     "inset": 0.03,
+     "draw": "the inside of a giant clean empty glass jar imagined as a huge round crystal hall: curved, clear glass walls rising on both sides with soft white highlights, a blurred sunny cream and sky-blue room showing through the glass, bright daylight falling from the round open mouth high above, a smooth flat pale glass floor across the bottom quarter, completely empty"
+    },
+    {
+     "name": "ledge",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a close view of a wide pale marble window ledge in a sunny bakery seen straight on: the smooth EMPTY marble top across the bottom third, a tall bright window behind it with soft blurred green trees and blue sky, cream curtains at both sides, one small white pot with a plant at the far left, wide empty middle"
+    },
+    {
+     "name": "arches",
+     "inset": 0.03,
+     "draw": "a bright, airy round courtyard seen straight on with exactly three large, identical open archways side by side in a white wall: the left arch framed in sky blue, the middle arch framed in tomato coral, the right arch framed in soft lilac, only plain daylight visible through each arch, blue sky above, a wide EMPTY pale stone floor across the bottom third"
+    },
+    {
+     "name": "bank",
+     "inset": 0.03,
+     "draw": "the inside of a friendly, very modern bank hall in full daylight seen straight on: a high curved white ceiling with skylights, pale wood and soft lilac panels, a large round EMPTY open steel-and-white vault doorway in the centre with plain white light inside, two plants, a shining pale floor across the bottom quarter, no people, no desks"
+    }
+   ]
+  }
+ ]
 }
