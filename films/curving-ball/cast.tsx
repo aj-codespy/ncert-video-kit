@@ -16,7 +16,7 @@ const PEOPLE = {
   mira_oops: {face: [284, 270, 32], ...skin, size: 1.35, tilt: 6},
   mira_cheer: {face: [274, 292, 30], ...skin, size: 1.3, tilt: -12},
   dadi_talk: {face: [307, 162, 40], skin: '#b97c55', brow: '#8b8f98', mouth: false, size: 1},
-  dadi_blow: {face: [427, 166, 36], skin: '#b97c55', brow: '#8b8f98', mouth: false, size: 0.95},
+  dadi_blow: {face: [434, 166, 29], skin: '#b97c55', brow: '#8b8f98', mouth: false, size: 0.95},
   boy_wall: {face: [275, 196, 34], ...skin, size: 1.35},
 } satisfies Record<string, Person>;
 export type Who = keyof typeof PEOPLE;
