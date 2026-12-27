@@ -1,0 +1,57 @@
+{
+ "title": "Can a Rooftop Feed a Birthday Party?",
+ "chapter": "9-iekv1-02",
+ "topic": "Rooftop Gardening",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "ending": 4.5,
+ "concepts": [
+  "sunlight: a map of the shade",
+  "load: how much, and on how many square metres",
+  "potting mix instead of garden soil",
+  "the crop calendar: season, and counting back"
+ ],
+ "mustSay": [
+  "direct sun",
+  "square metre",
+  "beams",
+  "potting mix",
+  "compost",
+  "cocopeat",
+  "perlite",
+  "season",
+  "crop calendar"
+ ],
+ "pauses": {
+  "default": 0.6,
+  "3": 0.85,
+  "7": 0.8,
+  "12": 0.9,
+  "13": 0.9,
+  "16": 1.0,
+  "21": 0.8
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a dry, sunny comedy about a girl who promises a birthday lunch from an empty rooftop in Delhi, no vocals, 108 BPM, G major. Light acoustic guitar, pizzicato strings, clarinet, soft hand percussion, vibraphone, upright bass, a hint of bansuri. Opens cheerful and far too confident; then a lazy sleepy-chair waltz feel for the shadow map; then a comic heavy tuba and low strings when the weight is counted, ending in tiptoe pizzicato; then a neat, busy little workshop groove for the potting mix; a proud finish that stops dead when she sees the calendar, one held soft string; then a thoughtful build that adds one instrument at a time while she counts backwards; a sunrise and an early-morning harvest; the last thirty seconds a warm garden-party swing, a birthday feeling without quoting any known song, ending on one clean chord and a single small bell. Line times are set after the voice is recorded.",
+  "dips": [
+   {
+    "from": "7:Everybody",
+    "to": "7:end",
+    "level": 0.4
+   },
+   {
+    "from": "12:Then",
+    "to": "13:left",
+    "level": 0.35
+   },
+   {
+    "from": "22:Bose",
+    "to": "22:end",
+    "level": 0.4
+   }
+  ]
+ }
+}

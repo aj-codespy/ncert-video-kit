@@ -1,0 +1,54 @@
+{
+ "palette": "warm marigold yellow, clear sky blue, fresh leaf green, crisp white, soft terracotta, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "shadows": true,
+   "peel": 0.6,
+   "refs": ["kit/style/people.jpg"],
+   "about": "Three Indian people with fixed clothes, nothing green anywhere. THE GIRL: thirteen, slim, glossy black hair in one thick side braid tied with a white ribbon, a marigold-yellow short-sleeved cotton shirt dress to the knee with a white collar and a white belt, white canvas sneakers with short white socks, a thin silver bracelet. THE ENGINEER: a tall elegant woman of about fifty, neat silver-streaked black hair in a low bun, a crisp white shirt with rolled sleeves, wide navy trousers, a long sleeveless coral-red waistcoat, small gold earrings, brown leather loafers. THE GRANDFATHER: about seventy, slim and handsome, thick combed white hair, a neat white moustache, a pale sky-blue linen kurta, cream trousers, tan leather slippers. Polished, well-groomed, good-looking; warm natural skin, big round head, clean stylish clothes. Each one identical in face, hair, height and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Hands are empty unless the drawing says otherwise.",
+   "items": [
+    {"name": "carry", "draw": "the girl, seen from the side walking to the right with a long proud step, both forearms held out in front of her at waist height, palms up, as if carrying a big flowerpot, hands empty"},
+    {"name": "crouch", "draw": "the girl, turned three-quarters to the right, crouching low on her heels, one arm stretched down and forward to the ground with the fingers curled as if holding a piece of chalk, the other hand on her knee, concentrating"},
+    {"name": "oops", "draw": "the girl, facing the viewer, knees bent, shoulders up, both hands spread open beside her cheeks, leaning back in shock"},
+    {"name": "point", "draw": "the girl, standing, turned three-quarters to the left, one arm stretched out to the left at shoulder height with one finger pointing, the other hand on her hip, confident"},
+    {"name": "ask", "draw": "the engineer, standing very straight, turned three-quarters to the left, one hand under her chin, the other arm folded across her waist, looking down a little, doubtful and exact"},
+    {"name": "stop", "draw": "the engineer, facing the viewer, feet apart, one arm stretched straight out in front with the open palm raised to say stop, the other hand behind her back, calm"},
+    {"name": "sit", "draw": "the grandfather sitting back in a light folding cane garden chair, seen three-quarters from the right, legs crossed, both hands resting on his knee, completely comfortable; the chair and the man are one drawing"},
+    {"name": "shift", "draw": "the grandfather, seen from the side walking slowly to the left with small steps, carrying the same light cane garden chair folded under one arm, the other arm swinging"}
+   ]
+  },
+  {
+   "name": "rooftop",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four pictures show the same flat roof of one modern white Delhi apartment house: white walls, pale terracotta floor tiles, a solid chest-high white parapet wall with a wide coping all the way round, far tree tops and pale city buildings beyond it.",
+   "items": [
+    {"name": "roof", "inset": 0.03, "draw": "the wide flat roof seen straight on in clear morning sunshine: a big EMPTY tiled floor filling the lower half, the solid chest-high white parapet far at the back, blue sky with small clouds, tree tops and pale city buildings beyond, no pots, no plants, no furniture"},
+    {"name": "tankside", "inset": 0.03, "draw": "another side of the same roof seen from the side: a tall round white water tank on a low white brick base at the far left, a neat tap on its base, the solid chest-high white parapet behind, a wide EMPTY sunlit tiled floor in the middle and on the right, blue sky, no pots, no plants, no cast shadow of the tank on the floor"},
+    {"name": "pergola", "inset": 0.03, "draw": "a corner of the same roof under a light white wooden pergola: a long clean white work table across the bottom quarter with its top EMPTY, a white wall behind it with an EMPTY middle, at the far right an open sky-blue door to the staircase, warm striped sunlight, a few hanging glass lamps"},
+    {"name": "winter", "inset": 0.03, "draw": "the same wide flat roof seen straight on early on a cold December morning: clear pale silvery-blue light, a low pale-gold sun, a thin white haze only between the far buildings, a cool shine on the EMPTY tiled floor in the lower half, the solid chest-high white parapet at the back, still very light and bright, no pots, no plants"}
+   ]
+  },
+  {
+   "name": "below",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "kitchen", "inset": 0.03, "draw": "an elegant modern Indian family kitchen on a sunny day seen straight on, with a high ceiling that fills the top third of the picture and shows two thick straight white beams running from left to right and a plain white ceiling between them; cream cabinets, brass handles, a big window with trees, a marble counter across the bottom quarter with its top EMPTY, a wide EMPTY wall in the middle"},
+    {"name": "garden", "inset": 0.03, "draw": "the lawn of a modern white apartment house on a sunny November day seen straight on, set for a birthday lunch: a long table with a white cloth, plates and marigold flowers running across the bottom quarter, its middle part EMPTY, yellow and white paper bunting between tall trees, an open glass door at the far right with the first steps of a white staircase, wide EMPTY lawn in the middle"},
+    {"name": "crumbs", "inset": 0.03, "draw": "deep inside a flowerpot, imagined as a bright airy cave: big soft rounded crumbs in warm brown, tawny and cream lie loosely on each other at the left and right edges and along the bottom, with wide glowing open spaces between them, soft golden daylight pouring in from above, a wide EMPTY bright middle, no roots, no plants"},
+    {"name": "daypath", "inset": 0.03, "draw": "a cheerful dream landscape: one straight path made of large square cream paving stones, every stone blank and EMPTY, running level from the far left edge to the far right edge across the lower third, low rounded hills in fresh green and marigold behind it, the hills turning silvery and cool towards the far right, a huge clear blue sky, seen from the side"}
+   ]
+  }
+ ]
+}
