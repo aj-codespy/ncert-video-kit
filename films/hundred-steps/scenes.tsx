@@ -85,6 +85,7 @@ const S0: React.FC<T> = ({t}) => {
             </g>
             <NoteStream t={t} x0={1420} y0={400} x1={-100} y1={160} n={9} s={1.2} speed={0.22} />
           </Place>
+          <rect width={1920} height={1080} fill="#ffe2b0" opacity={0.22} style={{mixBlendMode: 'screen'}} />
           <Motes t={t} n={24} c="#ffe9a8" o={0.6} r={3.5} />
           <Pop t={t} a={three} b={so} x={560} y={900} s={92} c={GOLDC}>
             3 nights
@@ -137,6 +138,17 @@ const ROWS = [
 ];
 const ZSEAT = 25; // Zoya's place: the front row, third from the left
 const SEATS = ROWS.flatMap((r) => r.xs.map((x) => ({x, y: r.y, s: r.s})));
+/** Zoya at her desk in the front row: only what shows above the desk top is drawn */
+const SeatedZoya: React.FC<{t: number; mood?: any; lx?: number; ly?: number}> = ({t, mood = 'calm', lx = 0, ly = 0}) => (
+  <g>
+    <clipPath id="zseat">
+      <rect x={0} y={-200} width={1920} height={1102} />
+    </clipPath>
+    <g clipPath="url(#zseat)">
+      <Zoya t={t} id="zoya_done" x={1400} y={880 + (1516 - 560) * 0.55} gh={890} mood={mood} lx={lx} ly={ly} />
+    </g>
+  </g>
+);
 const Class: React.FC<{t: number; down?: (i: number) => number; write?: number; skip?: number[]}> = ({t, down, write = 1, skip = []}) => (
   <g>
     {SEATS.map((p, i) =>
@@ -166,6 +178,7 @@ const S1: React.FC<T> = ({t}) => {
         <g>
           <Place id="desks" v={v1} d={1}>
             <Class t={t} skip={[ZSEAT]} />
+            <SeatedZoya t={t} mood={t > wd(1, 'pen') ? 'happy2' : 'calm'} lx={0.3} ly={t > wd(1, 'pen') ? 0 : 0.8} />
             {/* Zoya's desk at the front left: a page that already says 5050 */}
             <Page x={1400} y={905} w={190} a={-6}>
               <text x={0} y={18} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={58} fill={NAVY} opacity={pr(t, pen - 0.2, pen + 0.3)}>
@@ -177,7 +190,7 @@ const S1: React.FC<T> = ({t}) => {
           </Place>
           <Motes t={t} n={26} c="#fff2c0" o={0.55} r={3.5} />
           <Stopwatch t={t} x={1640} y={220} r={120} sec={sec} />
-          <Pop t={t} a={five} b={mr + 0.2} x={960} y={300} s={110} c={GOLDC}>
+          <Pop t={t} a={five} b={mr + 0.2} x={700} y={170} s={110} c={GOLDC}>
             5050
           </Pop>
         </g>
@@ -227,7 +240,7 @@ const S1: React.FC<T> = ({t}) => {
                 </text>
               </Page>
               {/* the neighbour's pencil, stuck */}
-              <g transform={`translate(${360 + sn(t, 0.5) * 6} ${60}) rotate(${-38 + sn(t, 0.35) * 6})`}>
+              <g transform={`translate(${470 + sn(t, 0.5) * 6} ${230}) rotate(${-38 + sn(t, 0.35) * 6})`}>
                 <rect x={-12} y={-220} width={24} height={220} rx={6} fill="url(#hGold)" stroke={INK} strokeWidth={4} />
                 <path d="M-12 0L0 36L12 0Z" fill="#f6d7a8" stroke={INK} strokeWidth={4} />
                 <rect x={-12} y={-240} width={24} height={26} rx={5} fill="#f2a0a0" stroke={INK} strokeWidth={4} />
@@ -264,9 +277,9 @@ const S2: React.FC<T> = ({t}) => {
   const nCols = t < col ? 0 : t < one ? 1 : t < wd(2, 'two') ? 1 : t < wd(2, 'three') ? 2 : t < up ? 3 : 3 + Math.floor(97 * pr(t, up, hund, (x) => x * x));
   const head = X2 + (Math.max(nCols, 3) - 1) * U2;
   const vB = fly(t, [
-    [col - 0.3, X2 + 20, B2 - 30, 3.6],
-    [one, X2 + 18, B2 - 24, 3.2],
-    [up, X2 + 30, B2 - 40, 2.8],
+    [col - 0.3, X2 + 12, B2 - 20, 6.5],
+    [one, X2 + 14, B2 - 22, 6],
+    [up, X2 + 24, B2 - 34, 4.8],
     [hund - 0.3, head - 200, B2 - 420, 1.15],
     [stair + 0.1, X2 + 640, B2 - 600, 0.72],
     [LE(2) + 0.7, X2 + 660, B2 - 620, 0.7],
@@ -305,7 +318,7 @@ const S2: React.FC<T> = ({t}) => {
       )}
       {inTiles && (
         <g>
-          <Place id="tiles" v={v} d={0.25} />
+          <Place id="tiles" v={v} d={0.08} />
           <Layer v={v}>
             <ellipse cx={X2 + 600} cy={B2 + 6} rx={700} ry={30} fill="#7a6aa0" opacity={0.18 * cl(nCols / 30)} />
             {[...Array(nCols)].map((_, i) => {
@@ -320,7 +333,7 @@ const S2: React.FC<T> = ({t}) => {
                 </text>
               ) : null,
             )}
-            {t > boring - 0.6 && <TileFace t={t} x={X2 + 99 * U2 + 30} y={B2 - 100 * U2 - 110} s={150 * popIn(t, boring - 0.6)} yawn={pr(t, boring, boring + 0.4) * (1 - pr(t, LE(2), LE(2) + 0.5))} />}
+            {t > boring - 0.6 && <TileFace t={t} x={X2 + 99 * U2 + 120} y={B2 - 100 * U2 + 80} s={150 * popIn(t, boring - 0.6)} yawn={pr(t, boring, boring + 0.4) * (1 - pr(t, LE(2), LE(2) + 0.5))} />}
           </Layer>
           <Motes t={t} n={30} c="#ffffff" o={0.6} r={4} />
           <Pop t={t} a={stair} b={boring - 0.1} x={1420} y={930} s={92} c={BLUE} edge="#ffffff">
@@ -387,7 +400,7 @@ const S3: React.FC<T> = ({t}) => {
     dy = mix(0, -520, lift) * (1 - across) + mix(-150, -30, across) * (across >= 1 ? 1 - settle : 1) + (across >= 1 ? -30 * (1 - settle) : 0);
   const zipX = mix(SX0 - 40, SX0 + 12 * CW + GAPW + 40, pr(t, zip, zip + 0.9, lin));
   const v = knock(
-    fly(t, [[L(3) - 0.4, 1300, 520, 0.62], [build + 0.6, 1600, 560, 0.6], [down, 1500, 360, 0.6], [top, 960, 560, 0.86], [zip + 0.5, 960, 580, 1.0], [one, 700, 560, 1.12], [two - 0.3, 740, 560, 1.12], [hund - 0.6, 960, 600, 1.02], [LE(3) + 0.7, 1000, 600, 1.08]]),
+    fly(t, [[L(3) - 0.4, 1300, 520, 0.62], [build + 0.6, 1600, 560, 0.6], [down, 1500, 360, 0.6], [top, 960, 560, 0.86], [zip + 0.5, 960, 590, 0.92], [one, 700, 560, 1.12], [two - 0.3, 740, 560, 1.12], [hund - 0.6, 960, 600, 1.02], [LE(3) + 0.7, 1000, 600, 1.08]]),
     t,
     zip + 0.6,
     12,
@@ -454,7 +467,7 @@ const S3: React.FC<T> = ({t}) => {
         )}
       </Layer>
       <Sparks t={t} n={8} x={300} y={180} w={1300} h={600} c="#fff6c0" r={14} />
-      <text x={1840} y={1040} textAnchor="end" fontFamily={fontFamily} fontWeight={700} fontSize={36} fill={NAVY} opacity={0.75}>
+      <text x={1840} y={80} textAnchor="end" fontFamily={fontFamily} fontWeight={700} fontSize={36} fill={NAVY} opacity={0.75}>
         middle columns left out: not to scale
       </text>
     </g>
@@ -695,7 +708,7 @@ const S6: React.FC<T> = ({t}) => {
     drop = pr(t, twin - 0.2, fits + 0.2, eo),
     cy = AB - (210 * AU) / 2;
   const v = knock(
-    fly(t, [[L(6) - 0.4, 960, 520, 0.9], [fits + 0.3, 960, 560, 0.95], [wd(6, 'Seven'), 640, 560, 1.15], [ten, 900, 560, 1.0], [wd(6, 'eleven'), 820, 560, 1.12], [nn, 960, 560, 1.0], [how, 980, 620, 1.12], [LE(6) + 0.7, 980, 630, 1.2]], 0.8),
+    fly(t, [[L(6) - 0.4, 1250, 420, 1.6], [fits, 1150, 450, 1.45], [fits + 0.5, 960, 560, 0.92], [wd(6, 'Seven'), 620, 520, 1.35], [ten, 760, 540, 1.1], [wd(6, 'eleven'), 1250, 520, 1.3], [nn, 960, 560, 1.0], [how, 980, 620, 1.12], [LE(6) + 0.7, 980, 630, 1.2]], 0.8),
     t,
     fits + 0.2,
     10,
@@ -755,7 +768,7 @@ const S6: React.FC<T> = ({t}) => {
       <Pop t={t} a={nums} x={960} y={150} s={90} c={NAVY} edge="#ffffff">
         how many numbers?
       </Pop>
-      <text x={1840} y={1050} textAnchor="end" fontFamily={fontFamily} fontWeight={700} fontSize={36} fill={NAVY} opacity={0.75}>
+      <text x={1840} y={80} textAnchor="end" fontFamily={fontFamily} fontWeight={700} fontSize={36} fill={NAVY} opacity={0.75}>
         middle columns left out: not to scale
       </text>
     </g>
@@ -907,25 +920,44 @@ const S8: React.FC<T> = ({t}) => {
   const face = t > mr;
   const v = face
     ? fly(t, [[mr, 1180, 560, 1.25], [opens, 1250, 430, 1.55], [LE(8) + 0.7, 1260, 410, 1.6]])
-    : fly(t, [[L(8) - 0.4, 760, 460, 1.5], [sum - 0.3, 860, 440, 1.35], [num, 880, 440, 1.42], [last + 0.5, 960, 450, 1.4], [mr, 1060, 470, 1.3]]);
+    : fly(t, [[L(8) - 0.4, 900, 520, 1.4], [sum - 0.3, 860, 440, 1.35], [num, 880, 440, 1.42], [last + 0.5, 960, 450, 1.4], [mr, 1060, 470, 1.3]]);
   const hi: [number, number, number, number] = [pr(t, sum, sum + 0.3) * (1 - pr(t, num, num + 0.3)), pr(t, num, num + 0.3) * (1 - pr(t, first, first + 0.3)), pr(t, first, first + 0.3) * (1 - pr(t, last, last + 0.3)), pr(t, last, last + 0.3)];
-  // the half rectangle in chalk: a staircase of 8 steps, its twin dashed
-  const shrink = pr(t, L(8), half + 0.6, eio);
+  // the half rectangle in chalk: big at first, then into the corner
+  const every = wd(8, 'every'),
+    shrink = pr(t, sum - 0.9, sum - 0.1, eio),
+    flipT = pr(t, Math.min(half - 0.2, L(8) + 0.3), Math.min(half + 0.5, L(8) + 1.3), eio);
+  const Stair = ({n, w, h, a}: {n: number; w: number; h: number; a: number}) => (
+    <g>
+      {[...Array(n)].map((_, i) => (
+        <rect key={i} x={i * w} y={-(i + 1) * h} width={w - 2} height={(i + 1) * h} fill={BLUE} opacity={0.8} stroke={CHALK} strokeWidth={2} />
+      ))}
+      <g transform={`rotate(${180 * (1 - a)} ${(n * w) / 2} ${(-(n + 1) * h) / 2}) translate(0 ${(1 - a) * -60})`} opacity={cl(a * 3)}>
+        {[...Array(n)].map((_, i) => (
+          <rect key={i} x={i * w} y={-(n + 1) * h} width={w - 2} height={(n - i) * h} fill="none" stroke={CORAL} strokeWidth={3} strokeDasharray="6 5" />
+        ))}
+      </g>
+    </g>
+  );
   return (
     <g>
       <Paint />
       <Place id="classroom" v={v} d={1}>
-        <g transform={`translate(${mix(700, 560, shrink)} ${mix(560, 430, shrink)}) scale(${mix(1.4, 0.8, shrink)})`}>
-          {[...Array(8)].map((_, i) => (
-            <rect key={i} x={i * 22} y={-(i + 1) * 20} width={20} height={(i + 1) * 20} fill={BLUE} opacity={0.75} stroke={CHALK} strokeWidth={2} />
-          ))}
-          {[...Array(8)].map((_, i) => (
-            <rect key={i} x={i * 22} y={-180} width={20} height={(8 - i) * 20} fill="none" stroke={CORAL} strokeWidth={3} strokeDasharray="6 5" opacity={0.9} />
-          ))}
+        <g transform={`translate(${mix(820, 560, shrink)} ${mix(600, 430, shrink)}) scale(${mix(1.6, 0.8, shrink)})`}>
+          <Stair n={8} w={22} h={20} a={flipT} />
           <text x={88} y={46} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill={CHALK}>
             half
           </text>
         </g>
+        {t > every - 0.1 && (
+          <g opacity={1 - shrink}>
+            <g transform={`translate(1130 600) scale(${popIn(t, every - 0.1)})`}>
+              <Stair n={5} w={34} h={14} a={pr(t, every, every + 0.4)} />
+            </g>
+            <g transform={`translate(1130 330) scale(${popIn(t, every + 0.3)})`}>
+              <Stair n={12} w={12} h={8} a={pr(t, every + 0.3, every + 0.7)} />
+            </g>
+          </g>
+        )}
         <Formula t={t} a={sum - 0.2} x={780} y={440} s={92} hi={hi} />
         <Chalk t={t} a={num} d={0.4} x={984} y={565} s={44} anchor="middle" c={GOLDC}>
           terms
@@ -973,7 +1005,7 @@ const S9: React.FC<T> = ({t}) => {
   const [fx, fy] = atM('mehra_point', MX, MY, MG, 930, 60);
   const v = close
     ? fly(t, [[wd(9, 'He', 2) - 0.1, 1000, 470, 1.3], [last, 1080, 460, 1.45], [LE(9) + 0.7, 1100, 450, 1.5]])
-    : fly(t, [[L(9) - 0.4, 900, 700, 1.5], [three, 950, 640, 1.42], [forty + 0.6, 980, 600, 1.35]]);
+    : fly(t, [[L(9) - 0.4, 900, 520, 1.12], [three, 940, 500, 1.2], [forty + 0.6, 980, 480, 1.26]]);
   const board = (
     <g>
       <Chalk t={t} a={five - 0.1} d={0.4} x={1000} y={360} s={76}>a = 5</Chalk>
@@ -1004,9 +1036,9 @@ const S9: React.FC<T> = ({t}) => {
           </g>
         )}
       </Place>
-      {!close && <Rays x={1600} y={-100} n={10} c="#fff3c0" o={0.22} a={t * 2} />}
+      {!close && <Rays x={1600} y={-100} n={10} c="#fff8e0" o={0.12} a={t * 2} />}
       <Motes t={t} n={30} c="#fff2c0" o={0.6} r={3.5} />
-      <Pop t={t} a={last + 0.3} x={560} y={930} s={80} c={CORAL} edge="#ffffff">
+      <Pop t={t} a={wd(9, 'told')} x={560} y={930} s={80} c={CORAL} edge="#ffffff">
         no last term!
       </Pop>
     </g>
@@ -1026,7 +1058,7 @@ const S10: React.FC<T> = ({t}) => {
   const ZX = 420,
     ZY = 1060,
     ZG = GH * 1.08;
-  const [hx, hy] = atZ('zoya_draw', ZX, ZY, ZG, 590, 68);
+  const [hx, hy] = atZ('zoya_draw', ZX + sn(t, 1.3) * 6, ZY, ZG, 590, 68);
   // 39 hops of 3 from 5 to 122 along the top of the board
   const C0 = 640,
     C1 = 1300,
@@ -1044,8 +1076,11 @@ const S10: React.FC<T> = ({t}) => {
         <Chalk t={t} a={two + 0.3} d={0.4} x={1250} y={600} s={50} c={GOLDC}>
           l = 122
         </Chalk>
-        <Chalk t={t} a={forty} d={0.6} x={560} y={600} s={50} w={560}>
+        <Chalk t={t} a={forty} d={0.6} x={560} y={600} s={50} w={560} o={1 - pr(t, two2 + 0.5, two2 + 0.9)}>
           40 numbers: 39 jumps
+        </Chalk>
+        <Chalk t={t} a={two2 + 0.9} d={1.0} x={560} y={600} s={50} c={GOLDC}>
+          {'S = n/2 [2a + (n − 1)d]'}
         </Chalk>
         <Chalk t={t} a={five - 0.1} d={0.2} x={C0} y={330} s={52} anchor="middle" w={30}>
           5
@@ -1076,7 +1111,7 @@ const S10: React.FC<T> = ({t}) => {
           </g>
         )}
         <Shadow x={ZX} y={ZY} w={260} />
-        <Zoya t={t} id="zoya_draw" x={ZX} y={ZY} gh={ZG} mood={t > two2 ? 'happy' : 'calm'} lx={0.7} ly={-0.3} />
+        <Zoya t={t} id="zoya_draw" x={ZX + sn(t, 1.3) * 6} y={ZY} gh={ZG} mood={t > two2 ? 'happy' : 'calm'} lx={0.7} ly={-0.3} />
         <rect x={hx - 5} y={hy - 4} width={10} height={28} rx={4} fill="#fffdf2" stroke={INK} strokeWidth={2} transform={`rotate(30 ${hx} ${hy})`} />
         <Shadow x={1640} y={1060} w={300} />
         <Mehra t={t} id="mehra_peek" x={1640} y={1060} gh={GH} sag={pr(t, two2, two2 + 0.6)} a={-pr(t, two2, two2 + 0.6) * 2} />
@@ -1143,7 +1178,7 @@ const S11: React.FC<T> = ({t}) => {
             Everybody knows.
           </Card>
           {t > mr && (
-            <g transform={`translate(${760 + sn(t, 2.1) * 10} ${300 + pr(t, own, own + 1.2) * 160})`}>
+            <g transform={`translate(${520 + sn(t, 2.1) * 10} ${300 + pr(t, own, own + 1.2) * 160})`}>
               <path d={`M0 ${70 * (1 - 0.5 * pr(t, own, own + 1.2))}Q${sn(t, 0.9) * 20} 200 30 330`} stroke={INK} strokeWidth={3} fill="none" />
               <g transform={`scale(${1 - 0.55 * pr(t, own - 0.2, own + 1.2)}) rotate(${sn(t, 0.25) * 8 * pr(t, own, own + 0.4)})`}>
                 <ellipse rx={120} ry={74} fill={GOLDC} stroke={INK} strokeWidth={5} />
@@ -1159,7 +1194,7 @@ const S11: React.FC<T> = ({t}) => {
       {past && (
         <g>
           <Place id="oldtown" v={vT} d={0.9}>
-            <Carriage t={t} x={mix(-300, 2200, pr(t, gauss + 0.5, mr, lin))} y={975} s={1.1} />
+            <Carriage t={t} x={mix(-300, 2200, pr(t, gauss + 0.5, mr, lin))} y={890} s={1.0} />
             {/* the old teacher wanted some peace too: z's from an upper window */}
             {t > teacher - 0.3 && <Zzz t={t} x={330} y={430} s={80} o={pr(t, teacher - 0.3, teacher + 0.2)} />}
             {t > peace - 0.3 && <Glow x={300} y={470} r={90} c="#fff3a0" o={0.6 * pr(t, peace - 0.3, peace)} />}
@@ -1399,7 +1434,10 @@ const S13: React.FC<T> = ({t}) => {
         <Zoya t={t} id="zoya_done" x={1680} y={B13 + 10} gh={640} mood={t > fit ? 'sly' : 'calm'} lx={-0.8} ly={0.4} />
       </Layer>
       <Sparks t={t} n={8} x={200} y={150} w={1500} h={500} c="#fff6c0" r={14} />
-      <Pop t={t} a={fit} x={1060} y={170} s={90} c={CORAL} edge="#ffffff">
+      <Pop t={t} a={why} b={equal - 0.1} x={960} y={170} s={90} c={NAVY} edge="#ffffff">
+        never fails?
+      </Pop>
+      <Pop t={t} a={fit} x={800} y={170} s={86} c={CORAL} edge="#ffffff">
         no fit: not an AP
       </Pop>
     </g>
@@ -1417,7 +1455,7 @@ const S14: React.FC<T> = ({t}) => {
     heads = wd(14, 'heads'),
     desks = wd(14, 'desks');
   const shot = t < monday - 0.3 ? 1 : t < thirty ? 2 : 3;
-  const v1 = fly(t, [[L(14) - 0.4, 900, 520, 1.15], [monday - 0.3, 1000, 500, 1.25]]);
+  const v1 = fly(t, [[L(14) - 0.4, 960, 520, 1.1], [monday - 0.3, 1060, 500, 1.18]]);
   const v2 = fly(t, [[monday - 0.3, 960, 440, 1.5], [thirty, 960, 450, 1.42]]);
   const v3 = fly(t, [[thirty, 960, 560, 1.08], [five, 960, 600, 1.12], [then, 960, 560, 1.05], [desks + 1, 900, 600, 1.12], [LE(14) + 7, 820, 640, 1.22]], 0.7);
   const drop = (i: number) => pr(t, together - 0.15 + rnd(i) * 0.06, together + 0.1 + rnd(i) * 0.06, ei);
@@ -1485,9 +1523,7 @@ const S14: React.FC<T> = ({t}) => {
               <rect x={0} y={-200} width={1920} height={1104} />
             </clipPath>
             <g clipPath="url(#zdesk)">
-              {t < then ? (
-                <Student t={t} x={1400} y={900} s={1.3} seed={99} write={t < together ? 1 : 0} />
-              ) : null}
+              {t < then ? <SeatedZoya t={t} mood="happy2" ly={0.6} /> : null}
               <g opacity={t < then ? 0 : 1}>
                 <Zoya t={t} id="zoya_sleep" x={1490} y={900 + (1395 - 440) * ((820 * 1516) / 1617 / 1516)} gh={820} shut={1} mood="happy2" />
               </g>
