@@ -11,7 +11,7 @@ export const IVORY = '#fff8ea';
 export const FUR = '#ebae5c';
 
 /* ---------------- Meera: painted poses, faces drawn here ---------------- */
-const meera = {skin: '#cb8350', brow: '#231a1c', lips: '#8a3a3a', size: 1.4};
+const meera = {skin: '#cb8350', brow: '#231a1c', lips: '#8a3a3a', size: 1.55};
 const PEOPLE = {
   meera_show: {face: [440, 208, 37], ...meera, tilt: 3},
   meera_point: {face: [352, 202, 40], ...meera, tilt: 2},
@@ -128,30 +128,33 @@ export type LailaPose = 'run' | 'sit' | 'lie';
 const LP: Record<LailaPose, {id: string; w: number; h: number; eyes: [number, number, number, number][]}> = {
   // eyes: x, y, half width, tilt (degrees) in the picture's pixels; the painted eyes are closed and smug
   run: {id: 'laila_run', w: 1400, h: 536, eyes: [[1210, 136, 17, -14]]},
-  sit: {id: 'laila_sit', w: 993, h: 1034, eyes: [[226, 131, 21, 18]]},
+  sit: {id: 'laila_sit', w: 993, h: 1034, eyes: [[216, 132, 21, 18]]},
   lie: {id: 'laila_lie', w: 1400, h: 743, eyes: [[378, 122, 26, 6], [522, 122, 26, -6]]},
 };
 /** her eye, opened over the painted closed one: open 0..1, look = where the pupil points (-1..1) */
 const CatEye: React.FC<{x: number; y: number; w: number; tilt: number; open: number; look: number; flip?: boolean}> = ({x, y, w, tilt, open, look}) => {
   if (open <= 0.02) return null;
   const id = `ce${Math.round(x)}${Math.round(y)}`,
-    lid = mix(w * 0.62, -w * 0.08, open), // the upper lid stays heavy: she is never impressed
-    almond = `M${-w} 0Q${-w * 0.2} ${-w * 0.95} ${w} ${-w * 0.12}Q${w * 0.1} ${w * 0.62} ${-w} 0Z`;
+    lid = mix(w * 0.34, -w * 0.5, open), // where the upper lid sits: at 0.7 she looks bored and superior
+    almond = `M${-w} ${w * 0.05}Q${-w * 0.15} ${-w * 0.95} ${w} ${-w * 0.12}Q${w * 0.05} ${w * 0.72} ${-w} ${w * 0.05}Z`,
+    px = look * w * 0.32;
   return (
-    <g transform={`translate(${x} ${y}) rotate(${tilt})`} opacity={cl(open * 4)}>
-      <ellipse rx={w * 1.32} ry={w * 0.78} fill={FUR} filter="url(#cSoft)" />
+    <g transform={`translate(${x} ${y}) rotate(${tilt})`} opacity={cl(open * 5)}>
+      <ellipse rx={w * 1.45} ry={w * 0.95} fill={FUR} filter="url(#cSoft)" />
       <clipPath id={id}>
         <path d={almond} />
       </clipPath>
       <g clipPath={`url(#${id})`}>
-        <rect x={-w * 1.2} y={-w} width={w * 2.4} height={w * 2} fill="#fff4d0" />
-        <ellipse cx={look * w * 0.35} cy={-w * 0.1} rx={w * 0.55} ry={w * 0.58} fill="#e8a325" />
-        <ellipse cx={look * w * 0.35} cy={-w * 0.1} rx={w * 0.22} ry={w * 0.4} fill="#20140c" />
-        <circle cx={look * w * 0.35 + w * 0.16} cy={-w * 0.3} r={w * 0.11} fill="#fff" />
-        <rect x={-w * 1.2} y={-w * 1.4} width={w * 2.4} height={w * 1.4 + lid} fill={FUR} />
-        <path d={`M${-w * 1.2} ${lid}H${w * 1.2}`} stroke={INK} strokeWidth={w * 0.16} />
+        <rect x={-w * 1.2} y={-w} width={w * 2.4} height={w * 2} fill="#fffbe6" />
+        <circle cx={px} cy={-w * 0.06} r={w * 0.52} fill="#e2a024" />
+        <circle cx={px} cy={-w * 0.06} r={w * 0.52} fill="none" stroke="#8a5a10" strokeWidth={w * 0.07} />
+        <ellipse cx={px} cy={-w * 0.06} rx={w * 0.2} ry={w * 0.4} fill="#1c120a" />
+        <circle cx={px + w * 0.17} cy={-w * 0.24} r={w * 0.12} fill="#fff" />
+        <rect x={-w * 1.2} y={-w * 1.4} width={w * 2.4} height={w * 1.4 + lid} fill="#d99a48" />
+        <path d={`M${-w * 1.2} ${lid}H${w * 1.2}`} stroke="#2a1a0e" strokeWidth={w * 0.13} />
       </g>
-      <path d={almond} fill="none" stroke="#2a1a0e" strokeWidth={w * 0.14} strokeLinejoin="round" />
+      <path d={almond} fill="none" stroke="#2a1a0e" strokeWidth={w * 0.15} strokeLinejoin="round" />
+      <path d={`M${w * 0.9} ${-w * 0.1}q${w * 0.3} ${-w * 0.08} ${w * 0.42} ${-w * 0.3}`} stroke="#2a1a0e" strokeWidth={w * 0.12} fill="none" strokeLinecap="round" />
     </g>
   );
 };
@@ -184,7 +187,7 @@ export const Laila: React.FC<{
         <Pic id={P.id} x={0} y={0} w={w} />
         <g transform={`scale(${k})`}>
           {P.eyes.map(([ex, ey, ew, et], i) => (
-            <CatEye key={i} x={ex} y={ey} w={ew * 1.2} tilt={et} open={open} look={flip ? -look : look} />
+            <CatEye key={i} x={ex} y={ey} w={ew * 1.25} tilt={et} open={open} look={flip ? -look : look} />
           ))}
         </g>
       </g>

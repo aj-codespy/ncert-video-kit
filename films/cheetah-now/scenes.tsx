@@ -65,12 +65,12 @@ const S0: React.FC<T> = ({t}) => {
     no = wd(0, 'No'),
     fight = wd(0, 'fight');
   const tf = Math.min(t, fl),
-    lx = mix(-420, 760, pr(tf, 0, fl, lin)),
-    H = 290,
+    lx = mix(260, 820, pr(tf, 0, fl, lin)),
+    H = 330,
     lift = gallop(tf, H),
     tilt = sn(tf, 0.95) * 2.5;
   const v = shots(t, [
-    [0, fly(t, [[0, 620, 640, 1.2], [fl, 760, 660, 1.3], [e8, 780, 650, 1.36]])],
+    [0, fly(t, [[0, 600, 650, 1.22], [fl, 780, 660, 1.3], [e8, 800, 650, 1.36]])],
     [e8, knock(fly(t, [[e8, 1240, 640, 1.28], [will, 1340, 610, 1.4]]), t, th, 10)],
     [will, knock(fly(t, [[will, 1100, 660, 1.22], [LE(0) + 0.7, 1080, 650, 1.36]]), t, no + 0.15, 14)],
   ]);
@@ -97,11 +97,11 @@ const S0: React.FC<T> = ({t}) => {
             <Laila t={t} pose="run" x={lx} y={965} h={H} lift={lift} a={tilt} breathe={0} />
           </g>
         )}
-        <SpeedSign t={t} x={1560} y={980} s={1.05} wob={pr(t, th - 0.05, th + 0.2) * (1 - pr(t, th + 0.4, th + 1.6))} />
+        {shot > 0 && <SpeedSign t={t} x={1560} y={980} s={1.05} wob={pr(t, th - 0.05, th + 0.2) * (1 - pr(t, th + 0.4, th + 1.6))} />}
         {shot === 2 && (
           <g>
             <Laila t={t} pose="sit" x={SX} y={SY} h={SH} open={fade(t, fight + 0.2, LE(0) + 2, 0.4) * 0.8} look={-0.6} />
-            <Ticket t={t} x={px - 40} y={mix(py - 600, SY - 50, drop)} s={0.6} a={mix(-30, -8, drop)} stamp={pr(t, fight, fight + 0.35)} />
+            <Ticket t={t} x={px - 30} y={mix(py - 700, py - 70, drop)} s={0.78} a={mix(-30, -10, drop)} stamp={pr(t, fight, fight + 0.35)} />
             <Poof t={t} a={no} x={px} y={py} r={90} n={9} c="#fff8e0" />
           </g>
         )}
@@ -219,7 +219,7 @@ const S2: React.FC<T> = ({t}) => {
   const shot = at(t, [wd(2, 'This') - 0.1, st - 0.4]);
   const v = shots(t, [
     [0, fly(t, [[L(2) - 0.4, 960, 640, 1.08], [sev, 900, 650, 1.18]])],
-    [wd(2, 'This') - 0.1, fly(t, [[wd(2, 'This') - 0.1, 860, 600, 1.45], [st - 0.4, 900, 590, 1.55]])],
+    [wd(2, 'This') - 0.1, fly(t, [[wd(2, 'This') - 0.1, 840, 470, 1.42], [st - 0.4, 880, 460, 1.5]])],
     [st - 0.4, fly(t, [[st - 0.4, 1080, 600, 1.3], [resp, 1100, 590, 1.36], [LE(2) + 0.7, 1080, 580, 1.42]])],
   ]);
   const MX = 560,
@@ -230,14 +230,14 @@ const S2: React.FC<T> = ({t}) => {
   const LX = 1340,
     LY = 1010,
     lean = pr(t, st, st + 0.6) * (1 - pr(t, resp - 0.2, resp + 0.3));
-  const sec = t < thr ? '07:00:00.000' : '07:00:03.000';
+  const sec = '07:00:03.000';
   const pw = 250;
   return (
     <g>
       <Paint />
       <Place id="lodge" v={v} d={1}>
         <Laila t={t} pose="sit" x={LX} y={LY} h={440} a={-lean * 7} open={shot === 2 ? fade(t, st + 0.1, resp, 0.3) : 0} look={-1} />
-        <Meera t={t} id={pose} x={MX} y={MY} gh={GH} mood={t > mov ? 'sly' : 'calm'} lx={0.6} />
+        <Meera t={t} id={pose} x={MX} y={MY} gh={GH} mood={t > mov + 0.3 ? 'worry' : t > ph ? 'sly' : 'calm'} lx={0.6} />
         <Photo t={t} id="ph2" x={hx + 10} y={palmY(hy, pw, 30)} w={pw} fs={30} a={-4 + sn(t, 2.6) * 1.5} pos={0.5} stamp={sec} p={popIn(t, ph - 0.1)} glow={fade(t, mov, LE(2) + 1, 0.3) * 0.7} />
         {t > mov && (
           <g transform={`translate(${hx + 20} ${hy - 110}) scale(${popIn(t, mov)})`}>
@@ -251,8 +251,11 @@ const S2: React.FC<T> = ({t}) => {
       {shot === 0 && (
         <g transform={`translate(${pin(v, 1300, 0)[0]} 200) scale(${popIn(t, sev - 0.1)})`}>
           <Readout x={0} y={0} w={560} h={140} s={78}>
-            {t < thr ? '07:00:00' : '07:00:03'}
+            07:00:00
           </Readout>
+          <W x={0} y={128} s={48} c={NAVY} edge="#fff" ew={0.3}>
+            start
+          </W>
         </g>
       )}
       {shot === 1 && (
@@ -272,7 +275,7 @@ const S2: React.FC<T> = ({t}) => {
 /* ================= 3  She has a point. A perfect photo is one instant ... Laila has read him. Twice. ================= */
 const Slider: React.FC<{t: number; x: number; y: number; w: number; at3: number; glow: number}> = ({t, x, y, w, at3, glow}) => (
   <g transform={`translate(${x} ${y})`}>
-    <rect x={-w / 2 - 30} y={-60} width={w + 60} height={150} rx={40} fill="#fff8ea" opacity={0.92} stroke={INK} strokeWidth={5} />
+    <rect x={-w / 2 - 70} y={-60} width={w + 140} height={150} rx={40} fill="#fff8ea" opacity={0.92} stroke={INK} strokeWidth={5} />
     <rect x={-w / 2} y={-8} width={w} height={16} rx={8} fill="#d8c6a0" />
     <rect x={-w / 2} y={-8} width={w * at3} height={16} rx={8} fill={SAFFRON} />
     {[0, 1, 2, 3, 4].map((s) => (
@@ -366,7 +369,7 @@ const S3: React.FC<T> = ({t}) => {
               about 2500 years ago
             </W>
           </Card>
-          <Pop t={t} a={wd(3, 'arrow')} b={rd - 0.3} x={pin(v, 1020, 0)[0]} y={420} s={60} c="#ffffff" edge={NAVY}>
+          <Pop t={t} a={wd(3, 'arrow')} b={rd - 0.3} x={pin(v, 1020, 0)[0]} y={430} s={84} c="#ffffff" edge={NAVY}>
             still?
           </Pop>
         </g>
@@ -414,7 +417,8 @@ const S4: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="studio" v={v} d={1}>
         {[0, 1].map((i) => {
-          const d = pr(t, two - 0.1 + i * 0.25, two + 0.3 + i * 0.25, back);
+          const a = i ? two + 0.15 : wd(4, 'argue') - 0.2,
+            d = pr(t, a, a + 0.4, back);
           return (
             <g key={i} transform={`translate(${1060 + i * 300} ${mix(300, 708, d)}) rotate(${i ? 4 : -3})`} opacity={cl(d * 3)}>
               <rect x={-110} y={-80} width={220} height={160} rx={8} fill="#fff" stroke={INK} strokeWidth={5} />
@@ -451,7 +455,7 @@ const S5: React.FC<T> = ({t}) => {
     s64 = wd(5, 'sixty') + 0.35,
     tw = wd(5, 'twenty'),
     av = wd(5, 'average');
-  const v = fly(t, [[L(5) - 0.4, 520, 760, 1.25], [a3, 900, 740, 1.25], [f4, 1200, 740, 1.25], [s64 + 0.4, 1240, 740, 1.24], [tw, 960, 700, 1.06], [LE(5) + 0.7, 960, 680, 1.1]]);
+  const v = fly(t, [[L(5) - 0.4, 520, 760, 1.25], [a3, 900, 740, 1.25], [f4, 1200, 740, 1.25], [s64 + 0.4, 1240, 740, 1.24], [tw, 960, 700, 1.04], [LE(5) + 0.7, 960, 690, 1.06]]);
   const H = 210,
     k = H / 536;
   // the simplified model: distance = 4 t² metres
@@ -468,7 +472,7 @@ const S5: React.FC<T> = ({t}) => {
           <Laila t={t} pose="run" x={gx} y={985} h={H} lift={gallop(2.1, H)} shadow={0} breathe={0} />
         </g>
         <path d={`M${X0 + m * PX} 1000V${600}`} stroke="#fff" strokeWidth={5} strokeDasharray="10 10" />
-        <Photo t={t} id={`ph5${m}`} x={X0 + m * PX} y={500} w={230} fs={44} stamp={stamp} pos={0.55} p={popIn(t, a)} a={sn(t, 3, m) * 2} />
+        <Photo t={t} id={`ph5${m}`} x={X0 + m * PX} y={500} w={210} fs={42} stamp={stamp} pos={0.55} p={popIn(t, a)} a={sn(t, 3, m) * 2} />
       </g>
     ) : null;
   };
@@ -477,14 +481,14 @@ const S5: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="road" v={v} d={1}>
         <Blades t={t} x0={-60} x1={1980} y={905} n={50} h={60} />
-        <Tape x0={X0} y={1010} px={PX} to={70} p={pr(t, L(5) - 0.3, L(5) + 0.6)} />
+        <Tape x0={X0} y={1010} px={PX} to={68} p={pr(t, L(5) - 0.3, L(5) + 0.6)} />
         {ghost(36, a3, '3 s')}
         {ghost(64, s64, '4 s')}
         {running && <Dust t={t} x={lx - 150} y={975} s={0.8} />}
         {t > L(5) && t < s64 + 0.25 && <Laila t={t} pose="run" x={lx} y={985} h={H} lift={running ? gallop(t, H) : gallop(2.1, H)} breathe={0} a={running ? sn(t, 0.95) * 2 : 0} />}
         <Span x0={X0 + 36 * PX} x1={X0 + 64 * PX} y={760} p={pr(t, tw - 0.1, tw + 0.6)} label="28 m" s={60} />
       </Place>
-      <Card x={960} y={185} w={1180} h={230} p={popIn(t, av - 0.3)} c={SAFFRON}>
+      <Card x={1080} y={185} w={1080} h={230} p={popIn(t, av - 0.3)} c={SAFFRON}>
         <W x={0} y={-30} s={56} c={SAFFRON}>
           average speed
         </W>
@@ -512,7 +516,7 @@ const S6: React.FC<T> = ({t}) => {
   const shot = at(t, [fair - 0.15]);
   const v = shots(t, [
     [0, knock(fly(t, [[L(6) - 0.4, 1240, 640, 1.45], [sp, 1180, 620, 1.35], [fair, 1160, 630, 1.4]]), t, obj, 16)],
-    [fair - 0.15, fly(t, [[fair - 0.15, 760, 620, 1.22], [br, 800, 600, 1.28], [LE(6) + 0.7, 830, 590, 1.33]])],
+    [fair - 0.15, fly(t, [[fair - 0.15, 900, 580, 1.16], [br, 920, 560, 1.2], [LE(6) + 0.7, 930, 550, 1.24]])],
   ]);
   const LX = 1460,
     LY = 1010,
@@ -530,9 +534,10 @@ const S6: React.FC<T> = ({t}) => {
               [3, th, 0.55],
               [4, f4, 0.95],
             ].map(([s, a, w], i) => {
-              const p = pr(t, a - 0.1, a + 0.5, back);
+              const p = pr(t, a - 0.1, a + 0.5, back),
+                q = popIn(t, sp - 0.1 + i * 0.12);
               return (
-                <g key={i} transform={`translate(860 ${560 + i * 130})`}>
+                <g key={i} transform={`translate(860 ${560 + i * 130}) scale(${q})`}>
                   <W x={-20} y={22} s={52} c={NAVY} a="end" edge="#fff" ew={0.25}>
                     {`${s} s`}
                   </W>
@@ -548,7 +553,6 @@ const S6: React.FC<T> = ({t}) => {
             <Meera t={t} id={t < br - 0.2 ? 'meera_open' : 'meera_show'} x={520} y={1010} gh={780} mood="calm" lx={0.5} />
             <Photo t={t} id="ph6a" x={hx + 10} y={palmY(hy, 250, 40)} w={250} fs={40} stamp="3 s" pos={0.5} p={popIn(t, br - 0.2)} a={-4} />
             <Photo t={t} id="ph6b" x={mix(hx + 620, hx + 300, slide)} y={palmY(hy, 250, 40) - 30 - 40 * Math.sin(slide * Math.PI)} w={250} fs={40} stamp={slide < 0.5 ? '4 s' : '3.1 s'} pos={mix(0.95, 0.56, slide)} p={popIn(t, br)} a={4 - slide * 6} />
-            <Laila t={t} pose="sit" x={LX} y={LY} h={470} />
           </g>
         )}
       </Place>
@@ -616,7 +620,7 @@ const Macro: React.FC<{t: number; px: number; gap: number; bLabel: string; zoomT
           <W x={i ? 96 : -96} y={-270} s={40} c="#fff">
             {lab as string}
           </W>
-          <Photo t={t} id={'mac' + i} x={i ? 110 : -110} y={-430} w={180} pos={0.5 + (i ? 0.004 : 0)} a={i ? 3 : -3} />
+          <Photo t={t} id={'mac' + i} x={i ? 150 : -150} y={-440} w={240} pos={0.5 + (i ? 0.004 : 0)} a={i ? 3 : -3} />
           <circle r={14} fill={c as string} stroke="#fff" strokeWidth={5} />
         </g>
       ))}
@@ -635,7 +639,7 @@ const Macro: React.FC<{t: number; px: number; gap: number; bLabel: string; zoomT
 const MacroBack: React.FC<{t: number; v: View}> = ({t, v}) => (
   <g>
     <Place id="road" v={v} d={1} />
-    <rect x={-50} y={-50} width={2020} height={1180} fill="#fff8ea" opacity={0.42} />
+    <rect x={-50} y={-50} width={2020} height={1180} fill="#fff8ea" opacity={0.2} />
     <Motes t={t} n={22} c="#fffbe8" o={0.6} r={5} />
   </g>
 );
@@ -653,7 +657,7 @@ const S7: React.FC<T> = ({t}) => {
     r3 = wd(7, 'twenty', 3);
   // the gap (in metres) and the scale (px a metre), stage by stage; each zoom is ×10
   const G = [28, 2.44, 0.2404, 0.024004];
-  const z1 = pr(t, tenth - 0.6, tenth, eio), // B slides in from 64 m
+  const z1 = pr(t, L(7), d1 - 0.1, eio), // B slides in from 64 m
     s2 = pr(t, closer, closer + 0.5, eio),
     z2 = pr(t, closer + 0.5, closer + 1.1, eio),
     s3 = pr(t, tho - 0.9, tho - 0.4, eio),
@@ -670,7 +674,7 @@ const S7: React.FC<T> = ({t}) => {
   }
   const stage = t < closer + 0.5 ? 1 : t < tho - 0.4 ? 2 : 3;
   const shot = t > still && t < closer - 0.05 ? 1 : 0;
-  const v = shot ? fly(t, [[still, 1150, 720, 1.42], [closer, 1180, 700, 1.5]]) : fly(t, [[L(7) - 0.4, 820, 860, 1.45], [LE(7) + 0.7, 1060, 860, 1.5]]);
+  const v = shot ? fly(t, [[still, 1150, 760, 1.36], [closer, 1180, 760, 1.42]]) : fly(t, [[L(7) - 0.4, 820, 860, 1.45], [LE(7) + 0.7, 1060, 860, 1.5]]);
   const bLab = ['4 s', '3.1 s', '3.01 s', '3.001 s'][stage];
   const dist = ['', '2.44 m', '0.2404 m', '0.024004 m'][stage],
     time = ['', '0.1 s', '0.01 s', '0.001 s'][stage],
@@ -688,12 +692,12 @@ const S7: React.FC<T> = ({t}) => {
           {stage >= 1 && (
             <Span x0={AX} x1={AX + gap * px} y={940} p={pr(t, (stage === 1 ? d1 : stage === 2 ? hun : tho) - 0.1, (stage === 1 ? d1 : stage === 2 ? hun : tho) + 0.5)} label={dShow ? dist : ''} s={50} up={false} />
           )}
-          <Card x={960} y={165} w={1300} h={210} p={popIn(t, tenth - 0.2)} c={ROSE}>
-            <W x={0} y={-36} s={48} c={ROSE}>
+          <Card x={1010} y={148} w={1120} h={190} p={popIn(t, tenth - 0.2)} c={ROSE}>
+            <W x={0} y={-30} s={46} c={ROSE}>
               {`gap ${time}`}
             </W>
-            <W x={0} y={58} s={66} c={NAVY}>
-              {dShow ? `${dist} ÷ ${time} = ${show ? spd + ' m/s' : '…'}` : '…'}
+            <W x={0} y={54} s={stage === 3 ? 52 : 60} c={NAVY}>
+              {dShow ? `${dist} ÷ ${time} = ${show ? spd + ' m/s' : '…'}` : `${bLab} - 3 s = ${time}`}
             </W>
           </Card>
         </g>
@@ -767,7 +771,7 @@ const S8: React.FC<T> = ({t}) => {
           return (
             <g key={i}>
               {p > 0 && <path d={`M${x} ${y + cw * 0.3}V${LINE24}`} stroke={ROSE} strokeWidth={6} strokeDasharray="10 8" opacity={p} />}
-              <Photo t={t} id={'g8' + i} x={x} y={fy + fw * 0.35} w={fw * 0.86} fs={fw * 0.13} stamp={stamps[i]} pos={0.5 + [0.4, 0.04, 0.004, 0][i]} p={popIn(t, when[i] - 0.45)} />
+              <Photo t={t} id={'g8' + i} x={x} y={fy + fw * 0.35} w={fw * 0.86} fs={Math.max(26, fw * 0.17)} stamp={stamps[i]} pos={0.5 + [0.4, 0.04, 0.004, 0][i]} p={popIn(t, when[i] - 0.45)} />
               <NumCard x={x} y={y} w={cw} txt={s} c={ROSE} p={p} />
             </g>
           );
@@ -801,7 +805,7 @@ const S9: React.FC<T> = ({t}) => {
   const shot = at(t, [so - 0.1, wd(9, 'Laila', 2) - 0.2]);
   const v = shots(t, [
     [0, fly(t, [[L(9) - 0.4, 1200, 700, 1.3], [lk, 1260, 690, 1.42], [so, 1240, 680, 1.45]])],
-    [so - 0.1, fly(t, [[so - 0.1, 1400, 620, 1.5], [b1, 1240, 640, 1.48], [b2, 1000, 620, 1.38], [cl9 + 0.4, 760, 600, 1.2]])],
+    [so - 0.1, fly(t, [[so - 0.1, 1420, 600, 1.4], [b1, 1340, 620, 1.4], [b2, 1060, 610, 1.32], [cl9 + 0.4, 820, 600, 1.2]])],
     [wd(9, 'Laila', 2) - 0.2, fly(t, [[wd(9, 'Laila', 2) - 0.2, 960, 620, 1.1], [LE(9) + 0.8, 960, 640, 1.22]])],
   ]);
   const mirror = (c: any) => <g transform="translate(1920 0) scale(-1 1)">{c}</g>;
@@ -817,22 +821,22 @@ const S9: React.FC<T> = ({t}) => {
       <Paint />
       {mirror(<Place id="gallery" v={{...v, cx: 1920 - v.cx}} d={1} />)}
       <Place id="gallery" v={v} d={1} op={0}>
-        <Line24 t={t} x0={-100} x1={2020} y={LINE24} on={1} />
+        <Line24 t={t} x0={-100} x1={2020} y={LINE24} on={pr(t, so, so + 0.5)} />
         {shot === 1 &&
           below.map(([s, a, dn, st], i) => {
-            const [x, fy, fw] = F(i + 1),
-              cw = CW[i + 1],
+            const [x, fy, fw] = F(i),
+              cw = CW[i],
               p = popIn(t, a - 0.05),
               y = LINE24 + dn + cw * 0.3;
             return (
               <g key={i}>
                 {p > 0 && <path d={`M${x} ${y - cw * 0.3}V${LINE24}`} stroke={TEAL} strokeWidth={6} strokeDasharray="10 8" opacity={p} />}
-                <Photo t={t} id={'g9' + i} x={x} y={fy - fw * 0.55} w={fw * 0.86} fs={fw * 0.13} stamp={st} pos={0.46 - i * 0.03} p={popIn(t, a - 0.9)} />
+                <Photo t={t} id={'g9' + i} x={x} y={fy - fw * 0.5} w={fw * 0.8} fs={Math.max(28, fw * 0.17)} stamp={st} pos={0.46 - i * 0.03} p={popIn(t, i ? a - 0.9 : so + 0.5)} />
                 <NumCard x={x} y={y} w={cw} txt={s} c={TEAL} p={p} />
               </g>
             );
           })}
-        {shot === 1 && <Meera t={t} id="meera_point" x={1620} y={1080} gh={820} flip mood="calm" lx={-0.6} ly={-0.3} />}
+        {shot === 1 && <Meera t={t} id="meera_point" x={1640} y={1080} gh={820} flip mood={t > b2 ? 'sly' : 'calm'} lx={-0.6} ly={-0.3} />}
         {shot === 0 && <Laila t={t} pose="sit" x={1230} y={1020} h={470} flip={t > lk} open={fade(t, lk + 0.3, so, 0.3) * 0.8} look={-1} />}
         {shot === 2 && (
           <g>
@@ -840,9 +844,9 @@ const S9: React.FC<T> = ({t}) => {
             {[
               ['28', 1560, 330, ROSE],
               ['24.4', 1340, 450, ROSE],
-              ['24.04', 1170, 548, ROSE],
+              ['24.04', 1215, 540, ROSE],
               ['23.6', 330, 860, TEAL],
-              ['23.96', 590, 735, TEAL],
+              ['23.96', 560, 740, TEAL],
             ].map(([s, x, y, c], i) => {
               const side = i < 3 ? 1 : -1, // above the line from the right, below it from the left
                 X = mix((x as number) + side * 700, x as number, pinch * 0.6 + 0.4 * popIn(t, wd(9, 'Laila', 2) - 0.2 + i * 0.12));
@@ -884,7 +888,7 @@ const S10: React.FC<T> = ({t}) => {
     tw = wd(10, 'Twenty'),
     gap = wd(10, 'gap'),
     ins = wd(10, 'Instantaneous');
-  const v = fly(t, [[L(10) - 0.4, 1150, 560, 1.12], [rh + 0.5, 1150, 560, 1.18], [lh, 820, 600, 1.18], [agr, 1020, 580, 1.08], [gap - 0.5, 1020, 590, 1.12], [gap + 0.6, 1020, 610, 1.55], [ins, 1000, 600, 1.4], [LE(10) + 0.7, 1000, 600, 1.42]]);
+  const v = fly(t, [[L(10) - 0.4, 1150, 560, 1.12], [rh + 0.5, 1150, 560, 1.18], [lh, 820, 600, 1.18], [agr, 1020, 580, 1.08], [gap - 0.5, 1020, 590, 1.12], [gap + 0.8, 1020, 560, 1.3], [ins, 1010, 565, 1.28], [LE(10) + 0.7, 1010, 565, 1.3]]);
   const R = [4, 3.1, 3.01, 3.001],
     Lf = [2, 2.9, 2.99, 2.999],
     avg = (s: number) => 4 * (3 + s); // average speed of 4 t² between 3 s and s
@@ -937,7 +941,7 @@ const S10: React.FC<T> = ({t}) => {
         {t > wd(10, 'Photos') && t < lim && <path d={`M${GX(4)} ${GY(avg(4))}L${GX(sR)} ${GY(avg(sR))}`} stroke={ROSE} strokeWidth={10} strokeLinecap="round" />}
         {t > wd(10, 'Photos', 2) && t < lim && <path d={`M${GX(2)} ${GY(avg(2))}L${GX(sL)} ${GY(avg(sL))}`} stroke={TEAL} strokeWidth={10} strokeLinecap="round" />}
         {t > agr && t < ins - 0.2 && (() => {
-          const h = 0.5 * Math.exp(-2.2 * Math.max(0, t - agr)) + 0.002,
+          const h = (t > gap - 0.3 ? 0.5 * Math.exp(-1.7 * (t - gap + 0.3)) : 0.5 * Math.exp(-2.2 * Math.max(0, t - agr))) + 0.002,
             o = pr(t, agr, agr + 0.4) * (1 - pr(t, ins - 0.5, ins - 0.2));
           return (
             <g opacity={o}>
@@ -949,7 +953,7 @@ const S10: React.FC<T> = ({t}) => {
           );
         })()}
         {t > ins - 0.2 ? (
-          <Laila t={t} pose="run" x={cx + 30} y={cy + 40} h={80 * popIn(t, ins - 0.2)} shadow={0} lift={Math.abs(Math.sin(t * 6)) * 10} breathe={0} />
+          <Laila t={t} pose="run" x={cx + 30} y={cy + 52} h={118 * popIn(t, ins - 0.2)} shadow={0} lift={Math.abs(Math.sin(t * 6)) * 10} breathe={0} />
         ) : (
           <g>
             <Glow x={cx} y={cy} r={70} c="#ffd45a" o={full} />
@@ -999,7 +1003,7 @@ const S11: React.FC<T> = ({t}) => {
     [0, knock(fly(t, [[L(11) - 0.4, 900, 860, 1.45], [noth, 960, 860, 1.5]]), t, noth, 18)],
     [zen - 0.2, fly(t, [[zen - 0.2, 900, 560, 1.32], [wr, 1000, 560, 1.38], [lv, 1060, 560, 1.25], [LE(11) + 0.7, 1400, 520, 1.2]])],
   ]);
-  const close = pr(t, wd(11, 'gap') - 0.1, zero, eio);
+  const close = kf(t, [[L(11) - 0.2, 0], [wd(11, 'gap'), 0.55], [zero, 1]], eio);
   const px = 960 / 0.024004;
   const fly2 = pr(t, hd - 0.2, LE(11) + 0.6, ei);
   return (
@@ -1009,16 +1013,16 @@ const S11: React.FC<T> = ({t}) => {
         <g>
           <MacroBack t={t} v={v} />
           <Macro t={t} px={px} gap={mix(0.024004, 0, close)} bLabel={close < 1 ? '3.001 s' : '3 s'} />
-          <Card x={960} y={165} w={1100} h={210} p={popIn(t, z2 - 0.2) * (t < noth ? 1 : 0)} c={ROSE}>
-            <W x={0} y={-30} s={48} c={ROSE}>
+          <Card x={1010} y={148} w={1000} h={190} p={popIn(t, z2 - 0.2) * (t < noth ? 1 : 0)} c={ROSE}>
+            <W x={0} y={-28} s={46} c={ROSE}>
               gap 0 s
             </W>
-            <W x={0} y={58} s={72} c={NAVY}>
+            <W x={0} y={56} s={68} c={NAVY}>
               {`0 m ÷ 0 s = ${['?', '??', '!?'][Math.floor(t * 4) % 3]}`}
             </W>
           </Card>
-          <Confetti t={t} a={noth} x={960} y={190} n={70} v={1300} life={2} />
-          <Cross t={t} a={noth} x={960} y={200} s={70} />
+          <Confetti t={t} a={noth} x={1010} y={170} n={70} v={1300} life={2} />
+          <Cross t={t} a={noth} x={1010} y={170} s={70} />
         </g>
       )}
       {shot === 1 && (
@@ -1033,6 +1037,8 @@ const S11: React.FC<T> = ({t}) => {
               return <circle key={i} cx={1290 + q * (260 + i * 160)} cy={600 - Math.sin(q * Math.PI) * 30} r={14} fill={[ROSE, GOLDC, TEAL][i]} stroke="#fff" strokeWidth={4} opacity={1 - fly2} />;
             })}
             <ZArrow x={1020 + fly2 * 1300} y={600 - fly2 * 60} s={1.05} a={-2 - fly2 * 4} />
+            <Books x={800} y={950} s={0.62} n={2} />
+            <Laila t={t} pose="lie" x={470} y={958} h={280} flip open={fade(t, zen, 1e9, 0.4) * (t > hd ? 1 : 0.72)} look={t > hd ? 1 : 0.5} />
             {fly2 > 0 && [0, 1, 2].map((i) => <path key={i} d={`M${700 + fly2 * 1300 - i * 30} ${590 + i * 14}h${-120 - i * 40}`} stroke="#fff" strokeWidth={6} strokeLinecap="round" opacity={0.7 * (1 - fly2)} />)}
           </Place>
           <Finder t={t} x={pin(v, 1020, 600)[0]} y={pin(v, 1020, 600)[1]} w={760 * v.z} h={260 * v.z} p={fade(t, zen - 0.1, lv - 0.2, 0.3)} stamp="1 instant" />
@@ -1060,7 +1066,7 @@ const S12: React.FC<T> = ({t}) => {
     tw = wd(12, 'twenty');
   const shot = at(t, [th - 0.3]);
   const v = shots(t, [
-    [0, fly(t, [[L(12) - 0.4, 960, 440, 1.25], [sp, 1000, 460, 1.3], [der, 980, 470, 1.22]])],
+    [0, fly(t, [[L(12) - 0.4, 900, 440, 1.22], [sp, 930, 460, 1.26], [der, 920, 470, 1.2]])],
     [th - 0.3, fly(t, [[th - 0.3, 1020, 800, 1.4], [LE(12) + 0.7, 1060, 790, 1.48]])],
   ]);
   const term = (a: number) => popIn(t, a - 0.1);
@@ -1079,7 +1085,7 @@ const S12: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="studio" v={v} d={1}>
         <g transform="translate(760 290)">
-          <rect x={-300} y={-70} width={1200} height={420} rx={26} fill="#fffdf6" opacity={0.88} stroke={INK} strokeWidth={4} />
+          <rect x={-300} y={-70} width={1120} height={420} rx={26} fill="#fffdf6" opacity={0.9} stroke={INK} strokeWidth={4} />
           <g transform="translate(130 20)">
             <Term x={-140} a={ds} c={SAFFRON}>
               distance
@@ -1107,7 +1113,7 @@ const S12: React.FC<T> = ({t}) => {
             <Term x={300} a={wd(12, 'time', 3)}>t</Term>
           </g>
           {t > der - 0.2 && (
-            <g transform={`translate(720 230) scale(${popIn(t, der - 0.1)}) rotate(-4)`}>
+            <g transform={`translate(560 125) scale(${0.82 * popIn(t, der - 0.1)}) rotate(-4)`}>
               <rect x={-220} y={-56} width={440} height={112} rx={56} fill={NAVY} stroke="#fff" strokeWidth={6} />
               <W x={0} y={20} s={56} c={GOLDC}>
                 derivative
@@ -1118,7 +1124,7 @@ const S12: React.FC<T> = ({t}) => {
             t in seconds, distance in metres · a simplified model
           </W>
         </g>
-        <Meera t={t} id="meera_point" x={330} y={1110} gh={820} mood={t > der ? 'happy' : 'calm'} lx={0.8} ly={-0.4} />
+        <Meera t={t} id="meera_point" x={400} y={1110} gh={820} mood={t > der ? 'happy' : 'calm'} lx={0.8} ly={-0.4} />
         {shot === 1 &&
           [0, 1, 2].map((g) =>
             [...Array(8)].map((_, i) => {
@@ -1163,7 +1169,7 @@ const S13: React.FC<T> = ({t}) => {
   const v = shots(t, [
     [0, fly(t, [[L(13) - 0.4, 960, 560, 1.15], [e86, 960, 560, 1.22]])],
     [tk - 0.3, fly(t, [[tk - 0.3, 760, 600, 1.3], [lk - 0.2, 780, 600, 1.36]])],
-    [lk - 0.2, fly(t, [[lk - 0.2, 1330, 640, 1.55], [of - 0.3, 1300, 640, 1.6], [of + 0.4, 1020, 660, 1.24], [LE(13) + 0.7, 980, 660, 1.28]])],
+    [lk - 0.2, fly(t, [[lk - 0.2, 1260, 620, 1.36], [of - 0.3, 1240, 620, 1.42], [of + 0.4, 1020, 640, 1.22], [LE(13) + 0.7, 980, 650, 1.26]])],
   ]);
   const spin = kf(t, [[tm, 0], [e86, 360 * 2 + 120], [e86 + 0.6, 360 * 2 + 104]], eio);
   const push = pr(t, of, hats + 0.3, eo);
@@ -1186,16 +1192,18 @@ const S13: React.FC<T> = ({t}) => {
             <Readout x={1450} y={560} w={520} h={150} s={84} unit="km/h" p={popIn(t, e86)} c="#7dffb0">
               86.4
             </Readout>
+            <Laila t={t} pose="sit" x={1660} y={1010} h={330} open={t > e86 ? 1 : 0.7} look={t > e86 ? -0.2 : -1} />
           </g>
         )}
         {shot >= 1 && <Meera t={t} id="meera_open" x={560} y={1010} gh={780} mood={shot === 2 ? 'sly' : 'happy'} lx={0.6} />}
-        {shot === 1 && <Ticket t={t} x={1150} y={560} s={1.05} a={-5 + sn(t, 2) * 2} gold={pr(t, tk, tk + 0.6)} />}
+        {shot === 1 && <Ticket t={t} x={1010} y={470} s={0.95} a={-5 + sn(t, 2) * 2} gold={pr(t, tk, tk + 0.6)} />}
         {shot === 2 && (
           <g>
             <Laila t={t} pose="sit" x={1400} y={1010} h={460} open={fade(t, lk, of, 0.6) * 0.9} look={-1} />
-            <g opacity={pr(t, of, of + 0.4)}>
-              <Ticket t={t} x={ox + 30} y={oy - 76} s={0.6} a={-6} gold={0.4} />
-            </g>
+            {(() => {
+              const g = pr(t, of - 0.2, of + 0.6, eio);
+              return <Ticket t={t} x={mix(1010, ox + 30, g)} y={mix(470 + sn(t, 2) * 6, oy - 76, g)} s={mix(0.95, 0.6, g)} a={mix(-5, -6, g)} gold={mix(1, 0.4, g)} />;
+            })()}
             {[0, 1, 2].map((i) => (
               <SunHat key={i} x={mix(1180, 900, push)} y={1000 - i * 34} s={0.62} a={sn(t, 1.4, i * 0.3) * 2 * (1 - push)} />
             ))}
@@ -1204,7 +1212,7 @@ const S13: React.FC<T> = ({t}) => {
       </Place>
       <Motes t={t} n={22} c="#fff2c8" o={0.5} r={4} />
       {shot === 1 && (
-        <Pop t={t} a={wd(13, 'right')} x={pin(v, 1150, 0)[0]} y={150} s={96} c={GOLDC} edge={NAVY}>
+        <Pop t={t} a={wd(13, 'right')} x={pin(v, 1010, 0)[0]} y={640} s={96} c={GOLDC} edge={NAVY}>
           RIGHT
         </Pop>
       )}
@@ -1224,7 +1232,7 @@ const S14: React.FC<T> = ({t}) => {
     pf = wd(14, 'Perfectly'),
     e86 = wd(14, 'Eighty'),
     end = LE(14);
-  const v = fly(t, [[L(14) - 0.4, 960, 560, 1.08], [fr, 960, 520, 1.15], [un, 965, 540, 1.3], [e86 + 0.4, 965, 545, 1.34], [end + 1.2, 1060, 590, 1.08], [end + 6.5, 1080, 600, 1.04]]);
+  const v = fly(t, [[L(14) - 0.4, 960, 560, 1.08], [fr, 960, 520, 1.15], [un, 965, 560, 1.22], [e86 + 0.4, 965, 575, 1.24], [end + 1.2, 1060, 590, 1.08], [end + 6.5, 1080, 600, 1.04]]);
   const W0 = 600,
     H0 = 372;
   const rec = end + 1.6;
@@ -1255,8 +1263,8 @@ const S14: React.FC<T> = ({t}) => {
             </W>
           )}
         </Plate>
-        <Laila t={t} pose="lie" x={1290} y={1075} h={250} open={fade(t, e86 + 0.6, 1e9, 0.6)} look={-0.9} />
-        <SunHat x={1560} y={1070} s={0.5} a={-6} />
+        <Laila t={t} pose="lie" x={1300} y={1008} h={240} open={fade(t, e86 + 0.6, 1e9, 0.6)} look={-0.9} />
+        <SunHat x={1560} y={1004} s={0.5} a={-6} />
       </Place>
       <Rays x={2050} y={180} n={9} r={2300} c="#fff3c8" o={0.2} a={190 + sn(t, 9) * 3} />
       <Motes t={t} n={34} c="#fff4cc" o={0.6} r={4} vx={-8} vy={-6} />
