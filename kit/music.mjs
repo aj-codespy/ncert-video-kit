@@ -1,5 +1,6 @@
 // Makes the music from film.json "music.prompt": work/music.bin. Or put your own music there.
 import fs from 'node:fs';
+import {spawnSync} from 'node:child_process';
 import {made, stop, wallet, models, openrouter, audioStream, read} from './lib.mjs';
 
 export async function music(film, {redo} = {}) {
@@ -22,12 +23,14 @@ export async function music(film, {redo} = {}) {
             content: `${p}${len ? ` The piece is about ${len} seconds long and ends on a clean final chord.` : ''} Instrumental only, no vocals.`,
           },
         ],
-      }),
+      }, 420000),
     );
     cost = r.cost || 0.1;
     fs.mkdirSync(film.at('work'), {recursive: true});
     fs.writeFileSync(out, r.data);
-    console.log(`✓ music  $${cost.toFixed(2)}`);
+    const got = +spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out], {encoding: 'utf8'}).stdout || 0;
+    console.log(`✓ music  $${cost.toFixed(2)}, ${Math.round(got)} s${len ? ` for a film of ${len} s` : ''}`);
+    if (len && got && got < len * 0.92) console.log('? The piece is short. mix repeats a part of it to fill the film: listen to the join it names.');
   } finally {
     money.pay(0.15, 'music', cost);
   }
