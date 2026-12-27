@@ -1193,7 +1193,9 @@ const S13: React.FC<T> = ({t}) => {
         {shot === 2 && (
           <g>
             <Laila t={t} pose="sit" x={1400} y={1010} h={460} open={fade(t, lk, of, 0.6) * 0.9} look={-1} />
-            <Ticket t={t} x={ox + 30} y={oy - 76} s={0.6} a={-6} gold={0.4} />
+            <g opacity={pr(t, of, of + 0.4)}>
+              <Ticket t={t} x={ox + 30} y={oy - 76} s={0.6} a={-6} gold={0.4} />
+            </g>
             {[0, 1, 2].map((i) => (
               <SunHat key={i} x={mix(1180, 900, push)} y={1000 - i * 34} s={0.62} a={sn(t, 1.4, i * 0.3) * 2 * (1 - push)} />
             ))}
@@ -1202,7 +1204,7 @@ const S13: React.FC<T> = ({t}) => {
       </Place>
       <Motes t={t} n={22} c="#fff2c8" o={0.5} r={4} />
       {shot === 1 && (
-        <Pop t={t} a={wd(13, 'right')} x={pin(v, 1150, 0)[0]} y={240} s={96} c={GOLDC} edge={NAVY}>
+        <Pop t={t} a={wd(13, 'right')} x={pin(v, 1150, 0)[0]} y={150} s={96} c={GOLDC} edge={NAVY}>
           RIGHT
         </Pop>
       )}
