@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "DNA stays in the nucleus and is copied into messenger RNA",
+  "The code is read in three-letter codons: start, stop, degenerate, nearly universal",
+  "A frameshift or one changed letter changes the protein",
+  "Transfer RNA and the ribosome join amino acids into a protein"
+ ],
+ "mustSay": [
+  "transcription",
+  "amino acids",
+  "codon",
+  "frameshift",
+  "ribosome",
+  "translation"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Sly, elegant kitchen-caper instrumental for an animated film: pizzicato strings, santoor, tabla, muted trumpet and marimba at 108 BPM in D major. Hushed and tiptoeing at first beside a sleeping tiger, quick and clockwork as the letters are read in threes, a sudden stumble and a hush for the honest moment, a steady rising click as the protein is built, then a soft, warm lullaby finish. No vocals.",
   "dips": []
  }
 }

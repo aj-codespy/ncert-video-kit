@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "A planned city: Citadel, Lower Town, grid streets",
+  "Covered drains laid out before the houses",
+  "Standard bricks and weights as evidence of decisions",
+  "An unreadable script and the debate over who ruled"
+ ],
+ "mustSay": [
+  "Citadel",
+  "Lower Town",
+  "drains",
+  "sump",
+  "priest-king",
+  "weights"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Cool, sly detective comedy instrumental for an animated film: upright bass, brushed drums, muted trumpet, santoor and tabla at 96 BPM in D minor. A sneaky walking bass while the inspector searches, a hopeful lift each time a clue appears and a deflating slide when the king is not there, a warm, tender turn for the unknown cleaners, then a proud, gently funny finish. No vocals.",
   "dips": []
  }
 }

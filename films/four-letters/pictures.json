@@ -1,0 +1,106 @@
+{
+ "palette": "saffron, ruby red, royal blue, deep plum, warm gold, ivory marble and tiger orange; glowing warm kitchen light and bright sunshine",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two people and one tiger, drawn in the same style and at one scale. KABIR: an eager, slim Indian boy of sixteen with neat wavy black hair, a crisp white double-breasted chef's jacket with saffron-orange piping and gold buttons, a saffron-orange neckerchief, royal blue trousers, polished tan shoes, no hat. CHEF RUKMINI: a tall, calm, elegant Indian woman of fifty with a silver-streaked low bun and small gold earrings, a deep plum chef's coat with gold buttons, a ruby-red silk scarf, charcoal trousers, black shoes. THE TIGER: a large, sleek, handsome Bengal tiger with bright orange fur, crisp black stripes, white chest and very long white whiskers. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "kabir_stand",
+     "draw": "Kabir standing facing the viewer, bright and keen, both hands open at chest height with the palms up, empty"
+    },
+    {
+     "name": "kabir_read",
+     "draw": "Kabir side-on facing right, leaning forward, both hands held in front of his chest at the same height as if holding a large open book, empty hands, eyebrows raised, puzzled"
+    },
+    {
+     "name": "kabir_write",
+     "draw": "Kabir side-on facing right, bent over a counter that is not drawn, right hand low and forward as if writing with a pencil, left hand flat beside it, empty hands, concentrating"
+    },
+    {
+     "name": "kabir_sneeze",
+     "draw": "Kabir facing the viewer, mid-sneeze, eyes shut, head thrown back, both arms flung out to the sides with fingers spread"
+    },
+    {
+     "name": "rukmini_stand",
+     "draw": "Chef Rukmini standing facing the viewer, arms folded, chin a little raised, one eyebrow up, calm and unimpressed"
+    },
+    {
+     "name": "rukmini_point",
+     "draw": "Chef Rukmini side-on facing left, right arm stretched out pointing to the left with one finger, left hand behind her back, composed"
+    },
+    {
+     "name": "tiger_sleep",
+     "draw": "The tiger lying fast asleep on its side, side-on with its head at the right, eyes closed, paws tucked, tail curled, long whiskers spread, peaceful"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "office",
+     "inset": 0.03,
+     "draw": "a round, domed private library office seen straight on, curved walls of warm wood shelves holding hundreds of identical tall red-and-gold books, one round brass porthole door, a lectern, warm lamplight, EMPTY polished floor across the bottom third"
+    },
+    {
+     "name": "pantry",
+     "inset": 0.03,
+     "draw": "a grand walk-in pantry seen straight on, tall ivory shelves with exactly twenty large glass jars of different bright colours, marble floor, warm sunlight from a high window, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a long, luxurious professional hotel kitchen seen side-on, white marble counters, gleaming copper pans hanging in a row, saffron tiles, warm golden light, EMPTY floor and counter top across the middle and bottom"
+    },
+    {
+     "name": "stove",
+     "inset": 0.03,
+     "draw": "a huge, elegant, rounded golden cooking machine seen side-on, made of two parts, a big upper dome and a smaller lower base with a long slot running between them, brass dials, warm glow, ivory tiles, EMPTY space on both sides"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "jungle",
+     "inset": 0.03,
+     "draw": "a sunlit Indian forest clearing seen side-on beside the ruined sandstone wall of an old fort, a calm lake behind, golden grass, dappled light, a wide EMPTY flat rock ledge across the bottom third"
+    },
+    {
+     "name": "cell",
+     "inset": 0.03,
+     "draw": "a warm glowing world inside a living cell seen side-on, soft rosy and golden jelly-like space, round floating shapes far away, a large pale golden dome on the horizon, light pouring through, EMPTY middle"
+    },
+    {
+     "name": "orchard",
+     "inset": 0.03,
+     "draw": "a bright mango orchard in full fruit seen side-on, rows of glossy trees heavy with golden mangoes, a white haveli with arches far behind, blue sky, EMPTY grass path across the bottom third"
+    },
+    {
+     "name": "archive",
+     "inset": 0.03,
+     "draw": "an endless grand library hall seen straight on, shelves of identical books rising out of sight and running far into the distance, tall arched windows, sunbeams, EMPTY marble floor in the centre"
+    }
+   ]
+  }
+ ]
+}

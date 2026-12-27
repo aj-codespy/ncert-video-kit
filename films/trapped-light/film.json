@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Refraction and refractive index",
+  "The critical angle",
+  "Total internal reflection",
+  "Diamonds and optical fibres"
+ ],
+ "mustSay": [
+  "refractive index",
+  "refraction",
+  "critical angle",
+  "total internal reflection",
+  "denser medium",
+  "cladding"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Sunny, playful Goan holiday comedy instrumental for an animated film: nylon guitar, marimba, upright bass, soft brushed drums and a glassy celesta at 104 BPM in A major. Lazy and teasing by the pool at first, sparkling and curious in the middle, a wide, gliding swell as the light races under the sea, then a warm, cheeky finish. No vocals.",
   "dips": []
  }
 }

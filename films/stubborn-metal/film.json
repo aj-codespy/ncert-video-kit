@@ -11,14 +11,25 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Light ejects electrons only above a threshold frequency",
+  "Light arrives as photons of energy h times frequency",
+  "Brightness sets the number of electrons, frequency sets their energy",
+  "Einstein's photoelectric equation"
+ ],
+ "mustSay": [
+  "photoelectric effect",
+  "threshold frequency",
+  "photon",
+  "work function",
+  "kinetic energy"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Bright, cheeky Indian festival comedy instrumental for an animated film: shehnai, dholak, pizzicato strings, glockenspiel and brass at 104 BPM in D major. Pompous and brassy as the big lights arrive, a sudden tiny glockenspiel sparkle for the little torch, curious and bouncy through the puzzle and the coconut game, a warm rising swell at the discovery, then a sly playful finish. No vocals.",
   "dips": []
  }
 }

@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "A galvanic cell turns a reaction into a current",
+  "Electrons go round the circuit; they are not used up",
+  "The voltage falls as the reaction runs, and is zero at equilibrium",
+  "A salt bridge keeps both half-cells neutral"
+ ],
+ "mustSay": [
+  "galvanic cell",
+  "anode",
+  "cathode",
+  "salt bridge",
+  "equilibrium",
+  "primary cell"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Playful, mysterious Indian festive comedy instrumental for an animated film: pizzicato strings, santoor, celesta, soft dholak and bass clarinet at 96 BPM in D minor. Tiptoeing and spooky on the dark cellar stairs, curious and bouncy as the two houses trade, a slow hush as the push fades to zero, then bright and warm in D major as the home-made torch glows, with a cheeky finish. No vocals.",
   "dips": []
  }
 }

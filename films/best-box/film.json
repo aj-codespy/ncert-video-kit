@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Volume as a function of the cut",
+  "The slope is the derivative",
+  "At a maximum or minimum the derivative is zero",
+  "The second derivative tells a maximum from a minimum"
+ ],
+ "mustSay": [
+  "function",
+  "increasing",
+  "derivative",
+  "critical points",
+  "second derivative",
+  "maximum"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Warm, mischievous Diwali family comedy instrumental for an animated film: santoor, sitar, tabla, pizzicato strings and celesta at 104 BPM in D major. Sparkling and festive at the start, sneaky and curious while the sums are done, rising slowly like a hill to a bright, triumphant peak, then a soft, glowing, cheeky finish. No vocals.",
   "dips": []
  }
 }

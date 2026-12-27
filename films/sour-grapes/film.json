@@ -11,14 +11,25 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Cognitive dissonance: two clashing cognitions",
+  "Reducing dissonance by changing behaviour or attitude",
+  "Insufficient reward changes attitudes (Festinger and Carlsmith)",
+  "Choice and cost make us defend our decisions"
+ ],
+ "mustSay": [
+  "cognitions",
+  "cognitive dissonance",
+  "behaviour",
+  "attitude",
+  "consistent"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Witty, elegant Indian wedding comedy instrumental for an animated film: pizzicato strings, santoor, shehnai, light dholak and clarinet at 104 BPM in D major. Sly and fable-like at first, a curious ticking lab groove in the middle, tense and quickening as the clock nears eight, then a joyful dance and a soft, warm finish. No vocals.",
   "dips": []
  }
 }

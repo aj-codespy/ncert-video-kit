@@ -11,14 +11,26 @@
  "speed": 1,
  "budget": 1,
  "ending": 6.5,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Circuit switching books one line for the whole call",
+  "Data is cut into numbered packets with addresses",
+  "Routers send each packet on its own best route",
+  "Lost packets are asked for again by a protocol"
+ ],
+ "mustSay": [
+  "circuit switching",
+  "packets",
+  "IP addresses",
+  "router",
+  "packet switching",
+  "protocol"
+ ],
  "pauses": {
   "0": 0.9,
   "default": 0.7
  },
  "music": {
-  "prompt": "",
+  "prompt": "Warm, cheeky Indian family comedy instrumental for an animated film: santoor, pizzicato strings, light tabla, glockenspiel and clarinet at 108 BPM in D major. A tender lullaby feel at the start, a scurrying busy rhythm as the pieces race across the country, a small comic stumble when one goes missing, then a gentle swelling finish full of affection. No vocals.",
   "dips": []
  }
 }

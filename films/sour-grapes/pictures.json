@@ -1,0 +1,106 @@
+{
+ "palette": "candy pink, marigold, palace rose, ivory marble, royal blue and fox red-orange; warm Jaipur evening light",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One girl and one fox, drawn in the same style. MEHER: a lively Indian girl of sixteen with long glossy black hair in a loose side braid with a few small gold pins, small gold jhumka earrings, wearing a very bright candy-pink silk lehenga with a gold-embroidered border, a short matching pink blouse and a sheer pink dupatta over one shoulder; the floor-length skirt completely hides her feet in every pose. THE FOX: a slim, elegant red fox with a cream chest, a white-tipped bushy tail and a neat mustard-yellow silk scarf knotted at his neck, standing on four legs like a real fox. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "meher_proud",
+     "draw": "Meher standing facing the viewer, chin up, a big brave forced smile, both hands on her hips, pretending everything is perfect"
+    },
+    {
+     "name": "meher_wince",
+     "draw": "Meher seen three-quarter facing left, wobbling on one leg, face scrunched in pain, one hand clutching her knee through the skirt, the other arm flung out for balance, empty hand open"
+    },
+    {
+     "name": "meher_argue",
+     "draw": "Meher side-on facing right, leaning forward, one hand pressed to her chest and the other pointing forward with one finger, defending herself fiercely like a lawyer"
+    },
+    {
+     "name": "meher_think",
+     "draw": "Meher facing the viewer, eyes looking up and to the side, one finger raised beside her head as if she has just noticed something, a small knowing smile, the other hand relaxed at her side"
+    },
+    {
+     "name": "meher_run",
+     "draw": "Meher running fast side-on to the right, skirt flying, braid streaming behind, one arm forward and one arm back, both hands open and empty"
+    },
+    {
+     "name": "fox_jump",
+     "draw": "the fox leaping high into the air, side-on facing right, body stretched upward, front paws reaching up, jaws open, tail streaming"
+    },
+    {
+     "name": "fox_walk",
+     "draw": "the fox walking away to the left, side-on facing left, nose held high in the air, eyes half closed, smug and dignified, tail held proudly up"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "suite",
+     "inset": 0.03,
+     "draw": "a luxurious palace hotel suite in Jaipur seen side-on: carved ivory arches, rose-pink walls with gold patterns, a tall mirror, a velvet chair, a big window with sunset light, EMPTY polished marble floor across the bottom third"
+    },
+    {
+     "name": "lobby",
+     "inset": 0.03,
+     "draw": "the grand lobby of a pink palace hotel seen straight on: a glowing boutique window full of shoes on glass shelves on the right, a big ornate wall clock high on the wall, crystal chandeliers, warm evening light, EMPTY marble floor across the bottom third"
+    },
+    {
+     "name": "corridor",
+     "inset": 0.03,
+     "draw": "a very long palace corridor seen side-on: a row of scalloped arches with lanterns glowing in each, marigold garlands, warm festive evening light, EMPTY patterned stone floor running the whole width"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a palace wedding lawn at a warm festive evening seen side-on: strings of fairy lights, a decorated stage of marigolds and roses far behind, a long dessert table with a white cloth on the right, glowing lanterns, EMPTY grass in the middle and front"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "vineyard",
+     "inset": 0.03,
+     "draw": "a sunny old vineyard seen side-on: a tall wooden trellis with a high bunch of purple grapes hanging far out of reach near the top right, golden hills, blue sky, EMPTY sunny gravel path across the bottom third"
+    },
+    {
+     "name": "court",
+     "inset": 0.03,
+     "draw": "a grand sunlit courtroom seen straight on: a tall carved wooden judge's bench, brass rails, ceiling fans, tall windows with sun streaming in, rich red and gold, EMPTY wooden floor in the middle"
+    },
+    {
+     "name": "lab",
+     "inset": 0.03,
+     "draw": "a bright old university laboratory from the nineteen fifties seen side-on: wood panelling, tall sunny windows, a long empty wooden table across the middle, a wall clock, bookshelves, EMPTY floor and EMPTY table top"
+    },
+    {
+     "name": "mind",
+     "inset": 0.03,
+     "draw": "a dreamy bright imaginary space inside a mind: soft swirling peach, lilac and gold clouds, floating glowing lantern shapes, gentle sparkles, EMPTY wide middle"
+    }
+   ]
+  }
+ ]
+}
