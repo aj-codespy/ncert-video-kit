@@ -1,19 +1,44 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "How Can 'Fine' Mean Three Different Things?",
  "chapter": "7-gepr1-06",
- "topic": "",
+ "topic": "Tone, Polite Requests and Choosing Words for the Listener",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-female",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 6.5,
+ "concepts": [
+  "Tone: stress and intonation change what the same word means",
+  "Polite requests: a question on the outside, a request inside",
+  "Choosing words for the listener and the moment"
+ ],
+ "mustSay": [
+  "tone",
+  "stress",
+  "intonation",
+  "request",
+  "order",
+  "polite",
+  "listener"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.5,
+  "0": 0.9,
+  "4": 0.7,
+  "7": 0.7,
+  "10": 0.7,
+  "14": 0.2,
+  "15": 1.0,
+  "19": 0.8,
+  "21": 1.0
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore, no vocals, for a very literal little robot on its first day in a sunny seaside hotel, 104 BPM, G major. Pizzicato strings, clarinet, celesta, light marimba, brushed drums. 0-35s neat, proud, slightly too tidy hotel-lobby march; 35-90s curious and opening up, a three-note phrase that comes back sunny, then low and flat, then rising like a question; 90-150s busy and comic, everything done too well; 150-180s a sudden stop, then small and sorry, almost only celesta; 180-215s warm strings, the three-note phrase each time in a different gentle colour; 215-240s the opening march again, relaxed now, ending on one clean warm chord.",
+  "dips": [
+   {"from": "6:start", "to": "7:end", "level": 0.4},
+   {"from": "15:start", "to": "15:end", "level": 0.35},
+   {"from": "21:start", "to": "21:end", "level": 0.45}
+  ]
  }
 }

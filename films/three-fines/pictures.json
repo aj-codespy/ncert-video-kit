@@ -1,5 +1,58 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "warm coral red as the hero colour, clear sky blue, butter yellow, soft lilac, crisp white and polished brass, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "refs": ["kit/style/people.jpg"],
+   "about": "Six characters with fixed looks. BUTTON (five drawings): a friendly small hotel robot, as tall as a ten-year-old child, smooth rounded body in glossy pearl white and warm coral red, one row of three round brass buttons down the chest, a big round head with a flat, smooth, completely blank cream face plate, a tiny round coral-red bellboy cap with a brass rim, two bendy arms with soft white three-finger hands, two short sturdy legs with round coral feet. IRA (two drawings): an Indian girl of twelve, long glossy black hair in one thick plait over her shoulder, a sky-blue sleeveless jumpsuit over a white T-shirt, white sneakers. THE GRANDMOTHER (one drawing): an elegant Indian woman of about seventy, silver hair in a neat low bun, an apricot silk saree with a narrow cream border, a cream blouse, small pearl earrings, flat tan sandals. THE MAN (two drawings): an Indian man of about forty-five, neat short black hair with grey at the sides, trimmed beard, a fluffy knee-length lilac hotel dressing gown tied at the waist, worn over a white shirt collar and a navy tie, navy trousers, polished brown shoes. THE BOY (two drawings): an Indian boy of seven, short wavy black hair, a butter-yellow T-shirt with one broad white stripe, navy shorts, white canvas shoes. THE MANAGER (two drawings): a tall elegant Indian woman of about forty, sleek black hair in a low bun, a well-cut navy trouser suit, a cream silk blouse, a slim brass name pin with nothing written on it, navy flat shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair. Identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags, toys, cups or furniture drawn. Clear gaps between arms and body. No green anywhere. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {"name": "b_front", "draw": "Button standing perfectly straight and symmetrical, facing the viewer, chest out, arms a little away from its sides, very proud of its first day"},
+    {"name": "b_stride", "draw": "Button seen from the side, marching briskly to the right, one knee high, one arm swinging forward"},
+    {"name": "b_offer", "draw": "Button turned three-quarters to the right, both arms stretched forward at waist height with open palms up, bowing a little, presenting something"},
+    {"name": "b_listen", "draw": "Button turned three-quarters to the right, leaning far over to the right on one leg, one hand cupped beside its head to hear better, the other arm out behind for balance"},
+    {"name": "b_kneel", "draw": "Button seen from the side facing right, down on one knee, back straight, one arm held out low in front with an open palm, gentle"},
+    {"name": "ira_tell", "draw": "Ira turned three-quarters to the left, one hand open with the palm up, one finger of the other hand raised, explaining something kindly"},
+    {"name": "ira_run", "draw": "Ira running to the right with a long step, plait flying, one arm stretched ahead pointing the way, the other arm waving everybody after her"},
+    {"name": "granny", "draw": "the grandmother turned three-quarters to the right, both arms opened wide, chin lifted, chest full of air, completely delighted by a view"},
+    {"name": "man_shut", "draw": "the man facing the viewer, arms folded very tightly, shoulders pulled up to his ears, chin down, stiff as a cupboard"},
+    {"name": "man_open", "draw": "the man turned three-quarters to the left, shoulders relaxed, leaning forward a little, both arms held out in front with open hands, ready to take something, relieved"},
+    {"name": "boy_lost", "draw": "the boy facing the viewer, shoulders lifted, both palms turned up beside him, head tilted to one side, not sure at all"},
+    {"name": "boy_up", "draw": "the boy seen from the side facing right, standing on his toes, one arm stretched straight up, pointing high into the sky, head tipped back"},
+    {"name": "boss", "draw": "the manager facing the viewer, very straight, feet together, both hands on her hips, elbows wide, strict"},
+    {"name": "boss_sit", "draw": "the manager in a sitting position seen three-quarters from the left, knees bent as if on an invisible chair, back leaning, shoulders dropped, both hands resting open in her lap, finally at rest, no chair drawn"}
+   ]
+  },
+  {
+   "name": "hotel",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "lobby", "inset": 0.03, "blur": 9, "draw": "the bright lobby of an elegant new seaside hotel in India seen straight on in the morning: tall white arches open to blue sea and sky, pale terrazzo floor, a curved coral-red reception desk far at the left, brass lamps, big potted palms at both sides, a wide EMPTY cream wall between the arches in the middle, flat shining floor across the bottom quarter"},
+    {"name": "searoom", "inset": 0.03, "draw": "a beautiful sunny hotel bedroom seen straight on: at the left a huge closed floor-to-ceiling window with slim white frames, thin white curtains drawn to the sides, and a wide blue sea behind it, at the right a very large white bed with a plain cream headboard and NO cushions on it, pale wooden floor, an EMPTY pale-blue wall in the middle, flat floor across the bottom quarter"},
+    {"name": "terrace", "inset": 0.03, "draw": "an open-air hotel dining terrace above the sea seen straight on at midday: a long table with a smooth white cloth running across the whole bottom quarter, its top completely EMPTY, a white pergola with coral bougainvillea at both sides, a low white balustrade, and behind it a very large EMPTY pale blue sky over a calm sea"},
+    {"name": "lawn", "inset": 0.03, "draw": "a wide perfect hotel lawn on a sunny late afternoon seen straight on: smooth short grass across the bottom third, completely EMPTY, white arches of the elegant hotel far at the right, tall palms and coral flower beds at both sides, strings of plain white bunting, blue sea and warm bright sky behind"}
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "luggage", "inset": 0.03, "draw": "a huge bright luggage hall seen straight on, like a cathedral for suitcases: tall white shelves on both sides running far into the distance, filled with neat plain suitcases in coral, sky blue, lilac and butter yellow, all closed, no tags, daylight falling through a glass roof, an EMPTY bright aisle in the middle, a long smooth pale wooden counter with an EMPTY top across the bottom quarter"},
+    {"name": "sunpack", "inset": 0.03, "draw": "a dream landscape inside a giant open suitcase: quilted cream satin walls curving up at both sides like soft hills, a golden meadow of yellow flowers between them, a big warm butter-yellow sky full of light, small white clouds, a flat EMPTY strip of soft golden grass across the bottom quarter"},
+    {"name": "stormpack", "inset": 0.03, "draw": "a dream landscape inside a giant open suitcase: quilted lilac satin walls curving up at both sides like cliffs, big rolling pale-violet and white storm clouds between them, bright silver light breaking through, tall curling sky-blue waves made of folded cloth far behind, light pastel colours and NOT dark, a flat EMPTY lilac satin floor across the bottom quarter"},
+    {"name": "stairpack", "inset": 0.03, "draw": "a dream landscape inside a giant open suitcase: quilted pale-blue satin walls curving up at both sides, and between them many clean white staircases that climb in all directions and end in the open air among small clouds, no doors, bright sky-blue daylight, a flat EMPTY white floor across the bottom quarter"}
+   ]
+  }
+ ]
 }
