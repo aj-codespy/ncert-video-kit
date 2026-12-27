@@ -697,7 +697,7 @@ const S4: React.FC<T> = ({t}) => {
                   w = pr(t, t2 - 0.05, t2 + 0.35, lin);
                 return (
                   <g>
-                    <Guard t={t} x={430} y={1036} s={1.5} kind={3} feel={t > t2 + 0.1 ? 'shock' : 'grr'} pose="hold" l={[40, -10 - th * 30]} r={[72, -14 - th * 30]} />
+                    <Guard t={t} x={430} y={1036} s={1.5} kind={3} feel={t > t2 + 0.1 ? 'shock' : 'grr'} pose="hold" l={[44, 31]} r={[72, -14 - th * 30]} />
                     <Bucket x={430 + 92} y={1036 - 150 - th * 40} s={1.35} a={th * 96} full={w <= 0} />
                     {w > 0 && w < 1 && (
                       <g>
@@ -809,7 +809,7 @@ const S5: React.FC<T> = ({t}) => {
                 off = [470, 350, 235, 130][i],
                 won = t > win + 0.08;
               return (
-                <Guard key={i} t={t} x={roll - off - (won ? 0 : 0)} y={1046 + (i % 2) * 8 - (won ? Math.abs(sn(t, 0.62, i * 0.21)) * 60 : 0)} s={1.5} kind={kind} go={won ? 0 : 1} pace={3} a={won ? 0 : 12} pose={won ? 'up' : 'hold'} l={won ? undefined : [70, -14]} r={won ? undefined : [84, 12]} feel={won ? 'joy' : 'grr'} look={0.8} cap={kind === 2 && t < win + 0.2 ? 'none' : 'cap'}>
+                <Guard key={i} t={t} x={roll - off - (won ? 0 : 0)} y={1046 + (i % 2) * 8 - (won ? Math.abs(sn(t, 0.62, i * 0.21)) * 60 : 0)} s={1.5} kind={kind} go={won ? 0 : 1} pace={3} a={won ? 0 : 12} pose={won ? 'up' : 'hold'} l={won ? undefined : [66, 32]} r={won ? undefined : [84, 12]} feel={won ? 'joy' : 'grr'} look={0.8} cap={kind === 2 && t < win + 0.2 ? 'none' : 'cap'}>
                   {kind === 2 && t < win + 0.2 && (
                     <g transform="translate(0 -14)">
                       <Hat t={t} s={0.9} />
