@@ -1,5 +1,128 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "coral pink as the hero colour, butter yellow, clean white, clear sky blue, soft lilac, a little fresh gourd green in the places only, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Six figures in the top row and six in the bottom row. Four people with fixed clothes. TARA (five drawings): an Indian woman of about twenty-six, black hair in a high round bun with a soft fringe, a coral-pink knee-length shirt dress with short sleeves, a plain cream apron tied over it, white sneakers, small gold ear studs. KABIR (two drawings): a lanky Indian man of about twenty-six, thick wavy black hair, short trimmed beard, an open sky-blue shirt with rolled sleeves over a white T-shirt, navy trousers, white sneakers. ZOYA (two drawings): an Indian woman of about twenty-six, long straight dark brown hair in one low side plait, a soft lilac short kurta, slim white trousers, tan flat sandals. DEV (three drawings): a tall, kind Indian man of about fifty-five, neat silver-grey hair, a trimmed grey moustache, a cream linen suit, a white shirt, a navy waistcoat, no tie, brown leather shoes. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish modern clothes. Each person is identical in face, size, hair and clothes in every drawing. Nobody wears spectacles. Hands are always empty: no phone, paper, bag, cake, plate, keys or furniture drawn. Clear gaps between arms and body. No writing and no green anywhere on the people. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "tara_open",
+     "draw": "TARA facing the viewer, one arm sweeping out wide to the side with an open palm, the other hand on her hip, chest out, proud, like somebody showing a new shop"
+    },
+    {
+     "name": "tara_smug",
+     "draw": "TARA facing the viewer, arms loosely folded, weight on one leg, head tipped to one side, chin up, sure that she is right"
+    },
+    {
+     "name": "tara_shock",
+     "draw": "TARA facing the viewer, a small leap backwards with one foot off the ground, shoulders up, both hands spread open beside her cheeks"
+    },
+    {
+     "name": "tara_give",
+     "draw": "TARA turned three-quarters to the right, shoulders low, both hands held out flat in front of her with the palms up, giving away the last thing she has"
+    },
+    {
+     "name": "tara_stride",
+     "draw": "TARA seen from the side walking briskly to the right, long step, arms swinging"
+    },
+    {
+     "name": "kabir_call",
+     "draw": "KABIR turned three-quarters to the right, one hand beside his ear with the fingers curled as if holding a phone, the other arm thrown up in a big generous wave"
+    },
+    {
+     "name": "kabir_shrug",
+     "draw": "KABIR facing the viewer, an enormous relaxed shrug, both palms up at shoulder height, elbows out, knees a little bent, head tipped"
+    },
+    {
+     "name": "zoya_join",
+     "draw": "ZOYA facing the viewer, one arm raised high with an open hand as if volunteering, the other hand on her heart, bouncing on her toes"
+    },
+    {
+     "name": "zoya_signal",
+     "draw": "ZOYA turned three-quarters to the left, stretching up on the tips of her toes, one arm straight up with the fingers curled as if holding a phone to the sky, the other arm out for balance"
+    },
+    {
+     "name": "dev_offer",
+     "draw": "DEV turned three-quarters to the left, a small polite bow from the waist, one arm held out with an open palm up, the other arm behind his back, friendly"
+    },
+    {
+     "name": "dev_loss",
+     "draw": "DEV facing the viewer, shoulders low, head bent, both open hands held low in front of him, looking down into his empty palms, quiet and dignified"
+    },
+    {
+     "name": "dev_taste",
+     "draw": "DEV turned three-quarters to the left, leaning back a little, one hand near his mouth with thumb and finger together as if he has just taken a bite, the other hand raised flat to say no more, thank you"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "shop",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an elegant small cake shop seen straight on from inside in the morning: coral and cream walls, a tall window on the left with sunshine, a big shiny cream oven on the far right, shelves with completely empty glass cake stands, hanging glass lamps, a wide EMPTY pale wall in the middle, a long white marble counter with a clear top across the bottom quarter, no food anywhere"
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "a charming sunny shopping street seen straight on: in the centre one small coral-pink shop front with a large glass door, a big window with a striped awning, and above them a long completely BLANK cream signboard, smart pastel buildings on both sides, trees and flower tubs, a wide clean pale pavement and an EMPTY parking space across the bottom quarter, no vehicles, no signs"
+    },
+    {
+     "name": "home",
+     "inset": 0.03,
+     "draw": "a stylish modern living room in full daylight seen straight on: a cream sofa and tall plants on the far left, a wide EMPTY white wall in the middle left, on the right very large glass doors through which a sunny pale driveway with flowering bushes is seen, the driveway EMPTY, no vehicle, smooth pale wooden floor across the bottom quarter"
+    },
+    {
+     "name": "depot",
+     "inset": 0.03,
+     "draw": "a bright, beautifully kept wholesale store for bakers seen straight on: high white ceiling with skylights, tidy tall shelves with plain sacks and plain jars at both sides, wooden crates full of bumpy green bitter gourds on the left, an open loading door with blue sky on the right, a wide EMPTY pale wall in the middle, clean pale floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "backroom",
+     "inset": 0.03,
+     "draw": "the airy back room of an elegant cake shop seen straight on: one very wide, completely EMPTY plain cream wall filling the middle three quarters, with no door and no window in it, narrow shelves with folded coral aprons and plain tins at the far left and far right edges, daylight falling from a skylight above, pale terrazzo floor across the bottom quarter"
+    },
+    {
+     "name": "studio",
+     "inset": 0.03,
+     "draw": "a cheerful designer flat of a music lover seen side-on in the daytime: a sky-blue wall with an EMPTY middle, a low cream sofa on the right, round coloured rugs, a big window with treetops on the left, tall loudspeakers in pale wood at the edges, no instruments, smooth pale floor across the bottom quarter"
+    },
+    {
+     "name": "peak",
+     "inset": 0.03,
+     "draw": "a high sunny Himalayan mountain viewpoint: shining snow peaks and deep blue sky far away, pine forest far below, small white clouds beneath the viewpoint, a flat pale rocky ledge with a few lilac flowers across the bottom quarter, wide EMPTY sky in the middle"
+    },
+    {
+     "name": "registry",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "a grand, bright, modern public office hall seen straight on: tall white columns, a high glass roof with sunshine, neat walls of pastel folders at both sides, a round EMPTY pale stone platform in the middle, a long pale wooden counter on the far right, polished light floor across the bottom quarter, no flags, no emblems"
+    }
+   ]
+  }
+ ]
 }

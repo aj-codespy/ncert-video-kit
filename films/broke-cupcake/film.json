@@ -1,19 +1,33 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Who Pays When the Cupcake Shop Goes Broke?",
  "chapter": "11-kebs1-02",
- "topic": "",
+ "topic": "Choice of Form of Business",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-male",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "concepts": [
+  "Sole proprietorship: the owner and the business are one in law, so liability is unlimited",
+  "Partnership: partners are liable jointly, and each one also for the whole debt",
+  "Company: an artificial person, a separate legal entity that owns its things and owes its debts",
+  "Limited liability: the owners risk what they put in, and the unpaid rest falls on the creditor"
+ ],
+ "mustSay": [
+  "sole proprietorship",
+  "unlimited liability",
+  "partnership",
+  "company",
+  "artificial person",
+  "separate legal entity",
+  "limited liability"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.5,
+  "0": 0.9
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
+  "prompt": "Instrumental underscore for a dry, bright comedy about a hopeless cupcake shop and an extremely polite bill, no vocals, 112 BPM, F major. Pizzicato strings, clarinet, light upright bass, brushed snare, celesta, a small shop-door bell. The bill has its own tiny tiptoe tune on bassoon, the same each time it arrives. 0-38s cheerful shop opening, then a clock and the bill's tiptoe tune; 38-72s sly and sinking, one short stop; 72-108s a quick backwards swirl, then friendly and hopeful, three instruments sharing one melody; 108-135s the tiptoe tune in three keys, picking one; 135-165s another backwards swirl, then ceremonial and wondering, small brass, a stamp; 165-186s the tiptoe tune walks up to a wall and stops, then sunny relief; 186-213s quieter, honest and kind, solo clarinet, never tragic; 213-238s the opening tune again, neat and winking, ending on one clean chord and a single shop bell.",
   "dips": []
  }
 }
