@@ -1,5 +1,52 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "warm sunflower yellow as the hero colour, crisp white, soft sky blue, coral, lilac, honey-coloured wood, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "refs": ["kit/style/people.jpg"],
+   "about": "Three people with fixed clothes. TARA: an Indian girl of fifteen, long glossy black hair in one neat side braid with a yellow band, a coral light trekking jacket worn open over a white top, slim navy trekking trousers, tan leather walking boots. KABIR: her Indian brother of ten, short neat wavy black hair, a perfectly clean plain sky-blue collared shirt, cream knee-length shorts, white socks, white sneakers. GRANDMOTHER: a tall elegant Indian woman of about sixty-eight, silver hair in a smooth low bun, a lilac silk saree with a narrow gold border, a white blouse, small pearl earrings, gold flat sandals. No green anywhere on anybody. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean stylish modern clothes. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {"name": "read", "draw": "Tara, turned three-quarters to the right, both hands raised in front of her chest a shoulder-width apart as if holding a cereal box, head bent forward a little, reading closely"},
+    {"name": "twirl", "draw": "Tara, facing the viewer, one hand on her hip, the other hand raised beside her shoulder with the first finger pointing up, as if asking somebody to turn around, one knee bent"},
+    {"name": "lean", "draw": "Tara, seen from the side facing right, bending forward from the waist with both hands on her knees, looking closely at something low in front of her, curious"},
+    {"name": "present", "draw": "Kabir, facing the viewer, feet wide apart, both arms stretched up high above his head as if holding up a big trophy, bursting with pride"},
+    {"name": "smile", "draw": "Kabir, standing very straight, facing the viewer, both hands behind his back, chin up, heels together, on his best behaviour"},
+    {"name": "back", "draw": "Kabir, seen completely from behind, standing very straight, only the back of his head and the plain back of his sky-blue shirt visible, arms a little away from his sides, no face visible"},
+    {"name": "chair", "draw": "the grandmother, facing the viewer, upright and calm, both forearms held in front of her at waist height with the fingers folded together, as if behind an office desk"},
+    {"name": "ask", "draw": "the grandmother, turned three-quarters to the left, leaning forward a little, one open hand held out to the left inviting an answer, the other hand relaxed at her side"}
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "kitchen", "inset": 0.03, "blur": 9, "draw": "an elegant open family kitchen on a sunny morning seen straight on: white and honey-wood cabinets, a tall window with trees outside, hanging glass lamps, a yellow vase, a wide EMPTY pale wall in the middle, a long white stone counter running across the bottom quarter with its top completely clear"},
+    {"name": "study", "inset": 0.03, "draw": "a beautiful bright study in an Indian city home seen straight on, arranged like a kind of interview room: tall windows at both sides with sheer white curtains, low bookshelves with plain spines, a potted fig tree, a lilac armchair at the far left, a wide EMPTY cream wall in the middle, a long polished honey-wood desk across the bottom quarter with its top completely clear"},
+    {"name": "larder", "inset": 0.03, "draw": "a walk-in larder with its double doors wide open, seen straight on, full of daylight: white shelves on the left and right with plain glass jars of grains and baskets of fruit, one long EMPTY white shelf across the middle at eye level, pale yellow back wall, pale stone floor across the bottom quarter"},
+    {"name": "gate", "inset": 0.03, "draw": "the front of a modern white Indian villa on a clear winter morning seen side-on: a low white wall with an open wooden gate on the left, pink and orange bougainvillea, tall trees, blue sky with small clouds, low hills far away, a smooth wide pale road EMPTY across the bottom quarter, no vehicles"}
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "frontland", "inset": 0.03, "draw": "a gloriously perfect postcard mountain landscape: one tall snowy peak at the right, a sky-blue sky with glossy white clouds, sunbeams, rolling yellow flower meadows, a small wooden fence far away, a wide EMPTY middle, a smooth flat meadow ledge across the bottom quarter, no animals"},
+    {"name": "queuehall", "inset": 0.03, "draw": "a long bright airy hall seen side-on, like the waiting hall of a very elegant new railway station: tall white arches, a glass roof with sunshine pouring in, pale lilac and cream walls, a small open golden doorway at the far left, a wide EMPTY middle, a perfectly flat smooth cream floor with a long coral carpet running from side to side across the bottom quarter"},
+    {"name": "bowlworld", "inset": 0.03, "draw": "the inside of a giant white porcelain bowl imagined as a wide smooth sunny valley: glossy white walls curving up on both sides to a thin yellow rim, a blue sky with soft clouds above the rim, gentle sky-blue reflections, a smooth flat white floor across the bottom quarter, wide EMPTY middle"},
+    {"name": "teamfield", "inset": 0.03, "draw": "a small cheerful sports ground on a sunny morning seen straight on: white stands with yellow and coral awnings, plain bunting, trees and blue sky behind, a wide low white team platform EMPTY in the middle, smooth flat pale grass across the bottom quarter, no people"}
+   ]
+  }
+ ]
 }

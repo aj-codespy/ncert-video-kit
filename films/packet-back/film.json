@@ -1,19 +1,38 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "What Is the Front of the Packet Not Telling You?",
  "chapter": "10-jehp1-09",
- "topic": "",
+ "topic": "Dietary Considerations and Food Quality",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-female",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 6.5,
+ "concepts": [
+  "The ingredients list is a queue by weight",
+  "Numbers per serving and per 100 grams",
+  "Food quality: date, seal and FSSAI licence number",
+  "A balanced diet needs a team of foods"
+ ],
+ "mustSay": [
+  "ingredients",
+  "by weight",
+  "serving",
+  "hundred grams",
+  "food quality",
+  "use by",
+  "FSSAI licence number",
+  "balanced diet"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.7,
+  "0": 0.9,
+  "7": 1.0,
+  "17": 1.4,
+  "21": 1.0
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
+  "prompt": "Instrumental underscore for a dry, warm comedy about a job interview at a breakfast table, no vocals, 108 BPM, F major. Pizzicato strings, upright bass, clarinet, marimba, light tabla and brushed snare, a small desk bell. 0-40s cheerful and a little too grand, a tiny brass fanfare that is politely cut off; 40-90s tiptoeing detective groove, neat and curious; 90-145s busy and playful, plucky, building like a contest; 145-180s slower, thoughtful, one quiet stop; 180-215s warm and full, every instrument joining one by one like a team; 215-250s light travelling swing with a wink, ending on one clean chord and a single desk bell.",
   "dips": []
  }
 }
