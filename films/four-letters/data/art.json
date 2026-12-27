@@ -1,0 +1,77 @@
+{
+ "kabir_stand": [
+  893,
+  1430,
+  "webp"
+ ],
+ "kabir_read": [
+  706,
+  1395,
+  "webp"
+ ],
+ "kabir_write": [
+  735,
+  1296,
+  "webp"
+ ],
+ "kabir_sneeze": [
+  1076,
+  1330,
+  "webp"
+ ],
+ "rukmini_stand": [
+  438,
+  1471,
+  "webp"
+ ],
+ "rukmini_point": [
+  889,
+  1448,
+  "webp"
+ ],
+ "tiger_sleep": [
+  1400,
+  578,
+  "webp"
+ ],
+ "office": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "pantry": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "kitchen": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "stove": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "jungle": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "cell": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "orchard": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "archive": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

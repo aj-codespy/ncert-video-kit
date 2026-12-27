@@ -1,0 +1,77 @@
+{
+ "bolad_gallop": [
+  1400,
+  1258,
+  "webp"
+ ],
+ "bolad_reach": [
+  1400,
+  1294,
+  "webp"
+ ],
+ "bolad_proud": [
+  789,
+  1415,
+  "webp"
+ ],
+ "bolad_tired": [
+  1178,
+  1024,
+  "webp"
+ ],
+ "bolad_home": [
+  1028,
+  1070,
+  "webp"
+ ],
+ "horse_tired": [
+  1270,
+  1033,
+  "webp"
+ ],
+ "horse_fresh": [
+  1397,
+  1234,
+  "webp"
+ ],
+ "court": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "steppe": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "station": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "pass": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "desert": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bazaar": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "city": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "camp": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

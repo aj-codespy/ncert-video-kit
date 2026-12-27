@@ -1,0 +1,77 @@
+{
+ "tara_torch": [
+  1028,
+  1644,
+  "webp"
+ ],
+ "tara_draw": [
+  861,
+  1628,
+  "webp"
+ ],
+ "tara_explain": [
+  1066,
+  1652,
+  "webp"
+ ],
+ "tara_build": [
+  1086,
+  1227,
+  "webp"
+ ],
+ "kabir_shake": [
+  626,
+  1365,
+  "webp"
+ ],
+ "kabir_weigh": [
+  737,
+  1375,
+  "webp"
+ ],
+ "kabir_lie": [
+  1400,
+  606,
+  "webp"
+ ],
+ "stairs": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "cellar": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "court": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bedroom": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "street": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "water": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "slope": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "niche": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "tanvi_kneel": [
+  1026,
+  1030,
+  "webp"
+ ],
+ "tanvi_think": [
+  484,
+  1309,
+  "webp"
+ ],
+ "tanvi_cheer": [
+  605,
+  1317,
+  "webp"
+ ],
+ "dadaji_chair": [
+  1120,
+  1307,
+  "webp"
+ ],
+ "dadaji_stand": [
+  501,
+  1343,
+  "webp"
+ ],
+ "wegener_point": [
+  942,
+  1318,
+  "webp"
+ ],
+ "wegener_plead": [
+  780,
+  1344,
+  "webp"
+ ],
+ "library": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "rug": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "hall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "ice": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "coast": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lagoon": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "cliff": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "seabed": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

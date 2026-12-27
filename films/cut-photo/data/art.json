@@ -1,0 +1,77 @@
+{
+ "dadi_wait": [
+  778,
+  1197,
+  "webp"
+ ],
+ "dadi_pat": [
+  796,
+  1268,
+  "webp"
+ ],
+ "dadi_joy": [
+  518,
+  1328,
+  "webp"
+ ],
+ "dadi_talk": [
+  674,
+  1328,
+  "webp"
+ ],
+ "vir_send": [
+  706,
+  1326,
+  "webp"
+ ],
+ "vir_throw": [
+  970,
+  1335,
+  "webp"
+ ],
+ "vir_worry": [
+  568,
+  1315,
+  "webp"
+ ],
+ "suite": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "terrace": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "highway": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "exchange": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "routers": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "sorting": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lab": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "skyline": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

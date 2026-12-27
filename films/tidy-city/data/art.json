@@ -1,0 +1,77 @@
+{
+ "tara_stand": [
+  622,
+  1346,
+  "webp"
+ ],
+ "tara_crouch": [
+  880,
+  879,
+  "webp"
+ ],
+ "tara_point": [
+  971,
+  1318,
+  "webp"
+ ],
+ "tara_think": [
+  499,
+  1337,
+  "webp"
+ ],
+ "sethi_proud": [
+  1155,
+  1340,
+  "webp"
+ ],
+ "sethi_worry": [
+  503,
+  1325,
+  "webp"
+ ],
+ "sethi_faint": [
+  574,
+  1330,
+  "webp"
+ ],
+ "gallery": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "citadel": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "street": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "house": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "hall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "dig": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "archive": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "market": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
