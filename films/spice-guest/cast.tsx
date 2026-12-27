@@ -78,6 +78,10 @@ export const Paint: React.FC = () => (
       <stop offset="0" stopColor="#6d6fe0" />
       <stop offset="1" stopColor="#30308f" />
     </linearGradient>
+    <linearGradient id="pRoof" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stopColor="#f08a5a" />
+      <stop offset="1" stopColor="#a83a24" />
+    </linearGradient>
     <radialGradient id="pSoft">
       <stop offset="0" stopColor="#fff" stopOpacity=".9" />
       <stop offset="1" stopColor="#fff" stopOpacity="0" />
@@ -553,7 +557,7 @@ export const Soldier: React.FC<{t: number; x: number; y: number; s?: number; kin
   );
 };
 /** a waving flag on a pole: 'company' (red and white stripes, a cross in the corner) or 'nawab' (a saffron pennant) */
-export const Flag: React.FC<{t: number; x: number; y: number; s?: number; kind?: 'company' | 'nawab' | 'rebel'; up?: number; pole?: number; seed?: number; grey?: number}> = ({
+export const Flag: React.FC<{t: number; x: number; y: number; s?: number; kind?: 'company' | 'nawab' | 'rebel'; up?: number; pole?: number; seed?: number; grey?: number; bare?: boolean}> = ({
   t,
   x,
   y,
@@ -563,13 +567,14 @@ export const Flag: React.FC<{t: number; x: number; y: number; s?: number; kind?:
   pole = 260,
   seed = 0,
   grey = 0,
+  bare = false,
 }) => {
   const w = (i: number) => sn(t, 1.1, seed + i * 0.12) * 10,
     fy = -pole + (1 - up) * (pole - 70);
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={4} strokeLinejoin="round">
-      <path d={`M0 0V${-pole - 10}`} stroke="#6e3c1c" strokeWidth={8} />
-      <circle cx={0} cy={-pole - 14} r={8} fill="url(#pGold)" strokeWidth={3} />
+      {!bare && <path d={`M0 0V${-pole - 10}`} stroke="#6e3c1c" strokeWidth={8} />}
+      {!bare && <circle cx={0} cy={-pole - 14} r={8} fill="url(#pGold)" strokeWidth={3} />}
       <g transform={`translate(0 ${fy})`}>
         {kind === 'company' ? (
           <g>
@@ -593,7 +598,8 @@ export const Shed: React.FC<{x: number; y: number; s?: number; sq?: number}> = (
   <g transform={`translate(${x} ${y}) scale(${s * (1 + sq * 0.3)} ${s * (1 - sq)})`} stroke={INK} strokeWidth={5} strokeLinejoin="round">
     <ellipse cx={10} cy={4} rx={170} ry={16} fill="#3a1a08" opacity={0.22} stroke="none" />
     <rect x={-140} y={-160} width={280} height={160} fill="url(#pWall)" />
-    <path d="M-170 -150L0 -250L170 -150Z" fill="#c8553a" />
+    <rect x={60} y={-160} width={80} height={160} fill="#c9bfae" opacity={0.45} stroke="none" />
+    <path d="M-170 -150L0 -250L170 -150Z" fill="url(#pRoof)" />
     {[0, 1, 2, 3].map((i) => (
       <path key={i} d={`M${-150 + i * 20} ${-162 - i * 22}H${150 - i * 20}`} stroke="#8a3020" strokeWidth={3} />
     ))}
@@ -699,24 +705,34 @@ export const IndiaMap: React.FC<{t: number; x: number; y: number; s?: number; ma
       );
     })}
     {note && (
-      <text x={330} y={490} textAnchor="middle" fontFamily={fontFamily} fontWeight={700} fontSize={30} fill="#8a6a4a">
+      <text x={440} y={490} textAnchor="end" fontFamily={fontFamily} fontWeight={700} fontSize={32} fill="#8a6a4a">
         regions not to scale
       </text>
     )}
   </g>
 );
-/** a little wooden cradle with a seal on it; crossed 0..1 */
+/** a little wooden cradle on rockers, with a royal seal on it; crossed 0..1 */
 export const Cradle: React.FC<{t: number; x: number; y: number; s?: number; crossed?: number}> = ({t, x, y, s = 1, crossed = 0}) => (
-  <g transform={`translate(${x} ${y}) scale(${s}) rotate(${sn(t, 1.6) * 4} 0 -60)`} stroke={INK} strokeWidth={5} strokeLinejoin="round" strokeLinecap="round">
-    <path d="M-110 -10Q0 40 110 -10" fill="none" stroke="#6e3c1c" strokeWidth={10} />
-    <path d="M-90 -100Q-100 -20 0 -14Q100 -20 90 -100Z" fill="url(#pWood)" />
-    <path d="M-96 -100H96" stroke="url(#pGold)" strokeWidth={12} />
-    <path d="M-70 -80Q0 -60 70 -80" stroke="#ffe4ec" strokeWidth={22} fill="none" />
-    <g transform="translate(0 -56)">
-      <circle r={26} fill="#c0262e" strokeWidth={4} />
-      <circle r={16} fill="none" stroke="#7d1018" strokeWidth={3} />
+  <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={5} strokeLinejoin="round" strokeLinecap="round">
+    <ellipse cx={0} cy={4} rx={120} ry={12} fill="#3a1a08" opacity={0.2} stroke="none" />
+    <g transform={`rotate(${sn(t, 1.6) * 5} 0 -10)`}>
+      <path d="M-120 -30Q0 30 120 -30" fill="none" stroke="#6e3c1c" strokeWidth={12} />
+      <path d="M-120 -30Q0 30 120 -30" fill="none" stroke="#b97a40" strokeWidth={5} />
+      <path d="M-70 -14V-40M70 -14V-40" stroke="#6e3c1c" strokeWidth={10} />
+      <path d="M-100 -150Q-110 -40 0 -36Q110 -40 100 -150Z" fill="url(#pWood)" />
+      {[-60, -30, 0, 30, 60].map((d) => (
+        <path key={d} d={`M${d} -140V${-46 + Math.abs(d) * 0.1}`} stroke="#8a4f22" strokeWidth={4} />
+      ))}
+      <path d="M-104 -150H104" stroke="url(#pGold)" strokeWidth={12} />
+      <path d="M-100 -150Q-90 -220 0 -226Q60 -226 80 -190" fill="#ffd6e2" />
+      <path d="M-96 -152Q-80 -205 0 -212" fill="none" stroke="#fff0f4" strokeWidth={4} />
+      <g transform="translate(0 -96)">
+        <circle r={28} fill="#c0262e" strokeWidth={4} />
+        <circle r={17} fill="none" stroke="#7d1018" strokeWidth={3} />
+        <path d="M-9 -4L0 -12L9 -4L6 8H-6Z" fill="#7d1018" stroke="none" />
+      </g>
     </g>
-    {crossed > 0 && <path d={`M-70 -120L${-70 + 140 * crossed} ${-120 + 110 * crossed}M70 -120L${70 - 140 * cl(crossed * 2 - 1)} ${-120 + 110 * cl(crossed * 2 - 1)}`} stroke="#d0262e" strokeWidth={16} fill="none" />}
+    {crossed > 0 && <path d={`M-90 -200L${-90 + 180 * cl(crossed * 2)} ${-200 + 170 * cl(crossed * 2)}M90 -200L${90 - 180 * cl(crossed * 2 - 1)} ${-200 + 170 * cl(crossed * 2 - 1)}`} stroke="#d0262e" strokeWidth={18} fill="none" />}
   </g>
 );
 /** a small token of an army seen from above at a slant: a block of tiny tents and spears */

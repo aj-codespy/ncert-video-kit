@@ -108,7 +108,7 @@ const S0: React.FC<T> = ({t}) => {
         <Chalk x={CORNER[0]} y={CORNER[1] - 6} w={150} p={pr(t, cor - 0.05, cor + 0.6, lin)} />
         {/* the guest's shadow, which grows over the whole house */}
         {shadowUp > 0 && (
-          <g opacity={0.34 * shadowUp}>
+          <g opacity={0.28 * shadowUp}>
             <Man t={t} id="guest_ask" x={mix(760, 880, shadowUp)} y={1040} h={mix(430, 1500, shadowUp)} dark={1} shadow={false} />
           </g>
         )}
@@ -293,8 +293,8 @@ const S2: React.FC<T> = ({t}) => {
             return <SilverCoin key={i} x={x} y={y} r={15} f={0.3 + 0.6 * Math.abs(Math.cos(q * 9 + i))} />;
           })}
         <Man t={t} id="host_welcome" x={1180} y={1046} h={560} mood={t > let_ ? 'happy' : 'calm'} lx={-0.5} seed={3} o={pr(t, jah - 0.6, jah - 0.2)} />
-        {t > let_ - 0.1 && (
-          <g transform={`translate(${hand('host_welcome', 1180, 1046, 560, 'right')[0] - 50} ${hand('host_welcome', 1180, 1046, 560, 'right')[1] - 60})`}>
+        {t > let_ - 0.1 && t < paid + 0.6 && (
+          <g opacity={1 - pr(t, paid, paid + 0.6)} transform={`translate(${hand('host_welcome', 1180, 1046, 560, 'right')[0] - 50} ${hand('host_welcome', 1180, 1046, 560, 'right')[1] - 60})`}>
             <Scroll x={0} y={0} w={150} open={pr(t, let_ - 0.1, let_ + 0.3)} seal={popIn(t, let_ + 0.35, 0.3)} a={-8} lines={3} />
           </g>
         )}
@@ -447,12 +447,16 @@ const S4: React.FC<T> = ({t}) => {
           {t > mis &&
             [...Array(14)].map((_, i) => {
               const q = cl((t - mis - i * 0.09) / 1.3);
-              if (q <= 0) return null;
+              if (q <= 0 || q >= 1) return null;
               const g = -Math.PI * (0.1 + 0.8 * rnd(i)),
                 d = eo(q) * (380 + 300 * rnd(i * 3));
               const x = sx + Math.cos(g) * d * 1.5,
                 y = sy + Math.sin(g) * d * 0.7 + q * q * 260;
-              return <Pass key={i} x={x} y={y} s={0.9} a={q * 300 * (rnd(i * 5) - 0.5)} />;
+              return (
+                <g key={i} opacity={1 - pr(q, 0.75, 1)}>
+                  <Pass x={x} y={y} s={0.9} a={q * 300 * (rnd(i * 5) - 0.5)} />
+                </g>
+              );
             })}
           {t > priv &&
             [0, 1, 2, 3, 4, 5].map((i) => {
@@ -468,9 +472,9 @@ const S4: React.FC<T> = ({t}) => {
           <Man t={t} id={t < forty ? 'guest_book' : 'guest_ask'} x={t < forty ? 960 : 640} y={1050} h={600} mood={t > stop ? 'shock' : t > mis ? 'sly' : 'happy'} lx={t > sir ? 0.8 : 0} seed={6} />
           {t < forty + 0.3 && (
             <g opacity={1 - pr(t, forty, forty + 0.3)}>
-              <Scroll x={sx} y={sy - 100} w={250} open={pr(t, yr, yr + 0.5)} seal={popIn(t, yr + 0.5)} lines={4} stamp={t > free ? 'TAX-FREE' : undefined} />
+              <Scroll x={sx} y={sy - 70} w={250} open={pr(t, yr, yr + 0.5)} seal={popIn(t, yr + 0.5)} lines={4} stamp={t > free ? 'TAX-FREE' : undefined} />
               {t > free && (
-                <g transform={`translate(${sx - 14} ${sy - 46}) rotate(-12) scale(${popIn(t, free, 0.3) * (1 + 0.6 * (1 - pr(t, free, free + 0.25)))})`}>
+                <g transform={`translate(${sx - 14} ${sy - 16}) rotate(-12) scale(${popIn(t, free, 0.3) * (1 + 0.6 * (1 - pr(t, free, free + 0.25)))})`}>
                   <rect x={-112} y={-34} width={224} height={68} rx={10} fill="none" stroke="#b8452e" strokeWidth={8} opacity={0.9} />
                 </g>
               )}
@@ -485,22 +489,22 @@ const S4: React.FC<T> = ({t}) => {
           {[...Array(12)].map((_, i) => {
             const a = kept - 0.3 + i * 0.12,
               q = pr(t, a, a + 0.3, back);
-            return q <= 0 ? null : <rect key={i} x={1260 + (i % 6) * 46} y={560 - Math.floor(i / 6) * 30 - (1 - q) * 300} width={42} height={28} rx={4} fill="url(#pWall)" stroke={INK} strokeWidth={3} />;
+            return q <= 0 ? null : <rect key={i} x={1440 + (i % 6) * 46} y={598 - Math.floor(i / 6) * 30 - (1 - q) * 300} width={42} height={28} rx={4} fill="url(#pWall)" stroke={INK} strokeWidth={3} />;
           })}
-          <Flag t={t} x={1597} y={620} s={1.25} kind="nawab" pole={445} up={pr(t, took, took + 0.9, eio)} />
+          <Flag t={t} x={1619} y={620} s={1.25} kind="nawab" pole={424} up={pr(t, took, took + 0.9, eio)} bare />
         </Place>
       )}
       <Sun t={t} x={200} y={-300} />
       <Year t={t} a={yr} b={forty} x={330} y={180} n="1717" />
       <Year t={t} a={forty} b={cut} x={330} y={180} n={String(yrs)} />
       <Year t={t} a={took} x={330} y={180} n="1756" />
-      <Name t={t} a={wd(4, 'Bengal')} b={mis} x={960} y={330} s={44}>
+      <Name t={t} a={wd(4, 'Bengal')} b={mis} x={1340} y={420} s={44}>
         Bengal
       </Name>
       <Name t={t} a={sir} b={cut} x={S(v, 1330, 0)[0]} y={1000} s={40}>
         Nawab Siraj ud-Daulah
       </Name>
-      <Name t={t} a={took} x={1150} y={960} s={46} c="#ffe9c8">
+      <Name t={t} a={took} x={760} y={420} s={50} c="#ffe9c8">
         Calcutta
       </Name>
     </g>
@@ -533,13 +537,16 @@ const S5: React.FC<T> = ({t}) => {
     [watched + 0.4, 820, 820, 1.45],
     [became - 0.1, 700, 800, 1.45],
     [became + 0.6, 440, 780, 1.52],
-    [LE(5) + 0.6, 430, 770, 1.58],
+    [chosen - 0.1, 430, 770, 1.55],
+    [chosen + 0.8, 330, 700, 1.75],
+    [LE(5) + 0.6, 320, 690, 1.8],
   ]);
   const grey = pr(t, watched - 0.2, watched + 0.4),
     GX = 200,
     GY = 1000,
     GH = 470,
-    [qx, qy] = hand('guest_ask', GX, GY, GH, 'pinch');
+    bowing = t > secret - 0.15 && t < became - 0.3,
+    [qx, qy] = bowing ? hand('guest_bow', GX, GY, GH, 'palm') : hand('guest_ask', GX, GY, GH, 'pinch');
   const deal = pr(t, secret, secret + 1.2, lin),
     J: P = [1030, 880];
   const hx = 640,
@@ -573,7 +580,7 @@ const S5: React.FC<T> = ({t}) => {
           </g>
         )}
         {/* the block that just watched: a soft grey cloud of stillness */}
-        <Man t={t} id="guest_ask" x={GX} y={GY} h={GH} mood={t > secret ? 'sly' : 'calm'} lx={0.8} seed={8} />
+        <Man t={t} id={bowing ? 'guest_bow' : 'guest_ask'} x={GX} y={GY} h={GH} mood={bowing ? 'sly' : t > secret ? 'sly' : 'calm'} lx={0.8} seed={8} />
         {/* the new nawab, on strings */}
         {host > 0 && (
           <g>
@@ -590,14 +597,14 @@ const S5: React.FC<T> = ({t}) => {
         )}
       </Place>
       <Sun t={t} x={1500} y={-300} />
-      <Year t={t} a={L(5) + 0.1} x={330} y={180} n="1757" />
+      <Year t={t} a={L(5) + 0.1} x={1600} y={180} n="1757" />
       <Name t={t} a={wd(5, 'Plassey')} b={three} x={960} y={170} s={48}>
         Plassey
       </Name>
       <Name t={t} a={wd(5, 'Clive')} b={secret} x={S(v, GX, 0)[0] + 40} y={S(v, 0, GY)[1] + 40 > 1010 ? 1010 : S(v, 0, GY)[1] + 40} s={42}>
         Robert Clive
       </Name>
-      <Card t={t} a={three} b={secret} x={S(v, 356, 0)[0]} y={S(v, 0, 820)[1] - 40} s={70} c="#c8262e" r={-3}>
+      <Card t={t} a={three} b={fifty} x={S(v, 356, 0)[0]} y={S(v, 0, 820)[1] - 40} s={70} c="#c8262e" r={-3}>
         3,000
       </Card>
       <Card t={t} a={fifty} b={secret} x={1320} y={430} s={80} c="#c86a0c" r={2}>
@@ -658,10 +665,10 @@ const S6: React.FC<T> = ({t}) => {
     [960, 'Awadh', awa, 'rebel', 'nawab of Awadh'],
     [1320, 'Mughal', mug, 'nawab', 'Mughal emperor'],
   ];
-  const gx = t < sure ? 520 : t < take - 0.2 ? mix(520, 820, pr(t, sure, take - 0.2, lin)) : 820,
+  const gx = t < sure ? 520 : t < take - 0.2 ? mix(520, 820, pr(t, sure, take - 0.2, lin)) : mix(820, 690, pr(t, no + 0.3, no + 0.8)),
     gid = t < take - 0.2 ? 'guest_walk' : t < acc - 0.3 ? 'guest_ask' : 'guest_book',
     turned = t > no + 0.3 && t < acc - 0.3;
-  const BX = 760,
+  const BX = 690,
     BY = 930,
     BH = 430,
     [l1x, l1y] = hand('guest_book', BX, BY, BH, 'left'),
@@ -682,7 +689,7 @@ const S6: React.FC<T> = ({t}) => {
             </g>
             <Dust t={t} a={beat} x={330} y={1000} w={180} />
             {banners.map(([x, , a, k], i) => (
-              <g key={i} transform={`translate(${x} 990) rotate(${fall * (70 + i * 6)}) scale(${popIn(t, a - 0.1)})`}>
+              <g key={i} transform={`translate(${x} 990) rotate(${fall * (70 + i * 6)}) scale(${popIn(t, L(6) - 0.2 + i * 0.15) * (1 + 0.15 * Math.max(0, 1 - Math.abs(t - a - 0.15) / 0.25))})`}>
                 <Flag t={t} x={0} y={0} s={1} kind={k} pole={300} seed={i} />
               </g>
             ))}
@@ -782,13 +789,21 @@ const S7: React.FC<T> = ({t}) => {
             t={t}
             x={960}
             y={520 + sn(t, 3) * 6}
-            s={zoom}
+            a={(1 - pr(t, L(7) - 0.3, L(7) + 0.6, eo)) * -12}
+            s={zoom * mix(0.55, 1, pr(t, L(7) - 0.3, L(7) + 0.6, eo))}
             open={open}
             title={t > di ? 'DIWANI' : ''}
             glow={pr(t, di, di + 0.3) * 0.9}
             left={t > ben ? 'Bengal' : ''}
             right={t > bih ? 'Bihar' : ''}
           />
+          {open < 0.5 && t > wd(7, 'gave') - 0.1 && (
+            <g transform={`translate(${960 + 70 * zoom * (1 - open * 2)} ${520 + 95 * zoom}) scale(${zoom * (1 - open * 2) * popIn(t, wd(7, 'gave') - 0.1, 0.3) * (1 + 0.5 * (1 - pr(t, wd(7, 'gave') - 0.1, wd(7, 'gave') + 0.15)))} ${zoom * popIn(t, wd(7, 'gave') - 0.1, 0.3)})`}>
+              <path d="M-40 0Q-44 -34 -12 -42Q22 -48 38 -20Q50 10 22 36Q-8 48 -30 26Q-38 18 -40 0Z" fill="#c0262e" stroke={INK} strokeWidth={4} />
+              <circle r={24} fill="none" stroke="#7d1018" strokeWidth={3} />
+              <path d="M-12 -6L0 -16L12 -6L8 10H-8Z" fill="#7d1018" />
+            </g>
+          )}
           {t > odi && (
             <text x={960 + 130 * zoom} y={520 + sn(t, 3) * 6 + 40 * zoom} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={42 * zoom} fill="#5a2a10" opacity={pr(t, odi, odi + 0.3)}>
               Odisha
@@ -870,7 +885,7 @@ const S8: React.FC<T> = ({t}) => {
             const [x, y] = arc([ledger[0], ledger[1] - 120], [bales[0] + 80, bales[1] - 120], q, 140);
             return <GoldCoin key={i} x={x} y={y} r={18} f={0.3 + 0.6 * Math.abs(Math.cos(q * 8 + i))} />;
           })}
-        {t < buy && <Man t={t} id="guest_ask" x={820} y={1046} h={560} mood="sly" lx={0.5} ly={-0.2} seed={12} />}
+        {t < before + 0.35 && <Man t={t} id="guest_ask" x={820} y={1046} h={560} mood="sly" lx={0.5} ly={-0.2} seed={12} />}
         <Man t={t} id="host_stop" x={1600} y={1050} h={560} mood={t > wav ? 'calm' : 'calm'} lx={-0.8} ly={-0.2} seed={13} o={pr(t, buy - 0.4, buy)} a={t > wav ? sn(t - wav, 0.9) * 2.5 : 0} />
       </Place>
       {/* Before: the left half shows the old way */}
@@ -958,8 +973,8 @@ const S9: React.FC<T> = ({t}) => {
   // the loop
   const lap = (x: number) => x; // speed grows each lap
   const ph = t < cut ? 0 : (t - cut) * 0.25 + Math.max(0, t - won) * 0.15 + Math.max(0, t - t2) * 0.35 + Math.max(0, t - shop) * 0.6;
-  const R = 250 + 30 * pr(t, l2, l2 + 0.5) + 30 * pr(t, a2, a2 + 0.5) + 30 * pr(t, fed, fed + 0.5),
-    C: P = [800, 520];
+  const R = 230 + 22 * pr(t, l2, l2 + 0.5) + 22 * pr(t, a2, a2 + 0.5) + 22 * pr(t, fed, fed + 0.5),
+    C: P = [800, 560];
   const ST: [number, string, number[]][] = [
     [-90, 'land', [l1, l2]],
     [30, 'tax', [t1, t2]],
@@ -987,7 +1002,7 @@ const S9: React.FC<T> = ({t}) => {
             )}
           </g>
         )}
-        {t > cut && <Man t={t} id="guest_book" x={1640} y={1066} h={560} mood={t > fed ? 'happy' : 'sly'} lx={-0.7} ly={-0.3} seed={14} />}
+        {t > cut && <Man t={t} id={t > shop ? 'guest_book' : 'guest_ask'} x={1640} y={1066} h={560} mood={t > fed ? 'happy' : 'sly'} lx={-0.7} ly={-0.3} seed={14} />}
       </Place>
       {t > cut && <Haze o={0.35 * loopOn} />}
       {t > cut && (
@@ -1085,8 +1100,8 @@ const S10: React.FC<T> = ({t}) => {
             b = droop * (30 + rnd(i * 3) * 20) + sn(t, 4.2, rnd(i)) * 3;
           return (
             <g key={i}>
-              <path d={`M${x} ${y}q2 -45 ${b * 0.5} -75q${b * 0.4} -14 ${b * 0.9} ${-6 + b * 0.9}`} stroke="#6e5428" strokeWidth={10} fill="none" strokeLinecap="round" />
-              <path d={`M${x} ${y}q2 -45 ${b * 0.5} -75q${b * 0.4} -14 ${b * 0.9} ${-6 + b * 0.9}`} stroke="#c2a462" strokeWidth={5} fill="none" strokeLinecap="round" />
+              <path d={`M${x} ${y}q${b * 0.15} -40 ${b * 0.6} ${-70 + b * 0.5}M${x} ${y - 30}l${-12 - b * 0.2} ${-8 + b * 0.3}`} stroke="#6e5428" strokeWidth={9} fill="none" strokeLinecap="round" />
+              <path d={`M${x} ${y}q${b * 0.15} -40 ${b * 0.6} ${-70 + b * 0.5}M${x} ${y - 30}l${-12 - b * 0.2} ${-8 + b * 0.3}`} stroke="#c9ab6a" strokeWidth={4.5} fill="none" strokeLinecap="round" />
             </g>
           );
         })}
@@ -1179,7 +1194,7 @@ const S11: React.FC<T> = ({t}) => {
             </g>
           );
         })}
-        <Man t={t} id="guest_ask" x={GX} y={GY} h={GH} mood={t > his ? 'sly' : 'happy'} lx={0.7} ly={-0.2} seed={16} />
+        <Man t={t} id={t > keep - 0.1 && t < our - 0.1 ? 'guest_bow' : t > wd(11, 'money') - 0.1 && t < his - 0.1 ? 'guest_book' : 'guest_ask'} x={GX} y={GY} h={GH} mood={t > his ? 'sly' : t > keep - 0.1 && t < our - 0.1 ? 'shut' : 'happy'} lx={0.7} ly={-0.2} seed={16} />
         {t < keep + 0.6 && (
           <g transform={`translate(${qx + 40} ${qy - 40}) scale(${popIn(t, deal - 0.3) * (1 - pr(t, keep + 0.2, keep + 0.6))})`}>
             <Scroll x={0} y={0} w={150} open={pr(t, deal - 0.2, deal + 0.3)} seal={popIn(t, deal + 0.3)} a={8} lines={3} />
@@ -1222,9 +1237,9 @@ const S12: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="office" v={v} d={1}>
-        <Cradle t={t} x={560} y={650} s={0.8 * popIn(t, L(12) - 0.3, 0.5)} crossed={pr(t, cnt - 0.2, cnt + 0.4)} />
+        <Cradle t={t} x={560} y={652} s={0.62 * popIn(t, L(12) - 0.3, 0.5)} crossed={pr(t, cnt - 0.2, cnt + 0.4)} />
         {t > ado && <Name t={t} a={ado} b={king + 0.6} x={560} y={470} s={36}>adopted son</Name>}
-        <Man t={t} id="guest_ask" x={1010} y={1050} h={620} flip mood={t > cnt ? 'sly' : 'calm'} lx={0.8} ly={0.3} seed={17} />
+        <Man t={t} id={t > wd(12, 'Company') - 0.1 ? 'guest_book' : 'guest_ask'} x={1010} y={1050} h={620} flip={t < wd(12, 'Company') - 0.1} mood={t > cnt ? 'sly' : 'calm'} lx={0.8} ly={0.3} seed={17} />
       </Place>
       <Sun t={t} x={200} y={-300} />
       {drop > 0 && (
@@ -1406,7 +1421,7 @@ const S14: React.FC<T> = ({t}) => {
 
 export const SCENES: Scene[] = [
   {C: S0},
-  {C: S1, from: ['#c8372d', 760, 700]},
+  {C: S1, from: ['#ffe2b8', 760, 700]},
   {C: S2, from: ['#ffd23a', 700, 470]},
   {C: S3, k: 'dis'},
   {C: S4, from: ['#fff3d8', 560, 960]},
@@ -1417,7 +1432,7 @@ export const SCENES: Scene[] = [
   {C: S9, from: ['#7fd0f0', 960, 540]},
   {C: S10, k: 'dis'},
   {C: S11, k: 'dis'},
-  {C: S12, from: ['#c8372d', 960, 540]},
+  {C: S12, from: ['#ffd23a', 960, 540]},
   {C: S13, from: ['#f39c1f', 960, 540]},
   {C: S14, k: 'dis'},
 ];
