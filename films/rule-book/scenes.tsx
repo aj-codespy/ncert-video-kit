@@ -471,10 +471,10 @@ const S4: React.FC<T> = ({t}) => {
               </g>
             );
           })}
-          {/* the little circle on the path, and the girl who walks out of it into the country */}
+          {/* the little circle on the path, and the girl who walks away from it into the country (beside the book: nobody steps on a book) */}
           {small > 0.02 && [[5, 560, 985], [10, 830, 985], [0, 610, 1024], [6, 790, 1024]].map(([w, x, y], i) => <Player key={i} t={t} who={w} x={x} y={y} s={0.44} act={t > im ? 'cheer' : 'write'} feel="joy" up={t > im ? Math.abs(sn(t, 0.9, rnd(i))) * 20 : 0} dir={x < 700 ? 0.7 : -0.7} />)}
           {small > 0.02 && <Open x={700} y={1030} w={58} h={74} ky={0.45} edge={4} />}
-          {t > im && <GirlWalk t={t} x={mix(700, 1180, pr(t, im, idea + 0.6, lin))} y={1034} gh={mix(150, 430, pr(t, im, whole + 0.3))} ph={(t - im) * 2.1} />}
+          <GirlWalk t={t} x={mix(905, 1200, pr(t, im, idea + 0.6, lin))} y={1034} gh={mix(150, 430, pr(t, im, whole + 0.3))} ph={Math.max(0, t - im) * 2.1} />
           {/* the first letter, "a", in ten of the scripts people write with: they fly up like birds */}
           {FOLK.slice(0, 10).map(([, x, y, s], i) => {
             const a = many + 0.02 + i * 0.045,
