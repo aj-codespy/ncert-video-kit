@@ -439,21 +439,21 @@ export const DryCell: React.FC<{t: number; x: number; y: number; h?: number; a?:
       {cut > 0 && (
         <g opacity={cl(cut * 2)}>
           <clipPath id="dcut">
-            <rect x={0} y={-h * 1.1} width={w * 0.6 * cl(cut * 1.2)} height={h * 1.2} />
+            <rect x={-w * 0.13} y={-h * 1.1} width={w * 0.73 * cl(cut * 1.2)} height={h * 1.2} />
           </clipPath>
           <g clipPath="url(#dcut)">
             <rect x={-w / 2} y={-h * 0.92} width={w} height={h * 0.88} rx={w * 0.1} fill="url(#gZn)" stroke={INK} strokeWidth={h * 0.012} />
-            <rect x={-w * 0.4} y={-h * 0.86} width={w * 0.8} height={h * 0.78} rx={w * 0.08} fill="#2b2622" stroke={INK} strokeWidth={h * 0.01} />
+            <rect x={-w * 0.4} y={-h * 0.86} width={w * 0.8} height={h * 0.78} rx={w * 0.08} fill="#3a3330" stroke={INK} strokeWidth={h * 0.01} />
             {[...Array(14)].map((_, i) => (
               <circle key={i} cx={-w * 0.3 + rnd(i) * w * 0.6} cy={-h * 0.8 + rnd(i * 3) * h * 0.68} r={h * 0.008} fill="#6a5d52" />
             ))}
-            <rect x={-w * 0.08} y={-h * 1.02} width={w * 0.16} height={h * 0.9} rx={w * 0.05} fill="#4a4f55" stroke={INK} strokeWidth={h * 0.01} />
-            <rect x={-w * 0.06} y={-h * 0.98} width={w * 0.04} height={h * 0.8} fill="#9aa3ab" />
+            <rect x={-w * 0.1} y={-h * 1.02} width={w * 0.2} height={h * 0.9} rx={w * 0.06} fill="#7d8690" stroke={INK} strokeWidth={h * 0.01} />
+            <rect x={-w * 0.07} y={-h * 0.98} width={w * 0.04} height={h * 0.8} rx={w * 0.02} fill="#fff" opacity=".6" />
           </g>
         </g>
       )}
       {stamp > 0 && (
-        <g transform={`translate(0 ${-h * 0.5}) rotate(-12) scale(${(1.9 - 0.9 * stamp) * h / 300 * 0.72})`} opacity={cl(stamp * 3)}>
+        <g transform={`translate(0 ${-h * 0.3}) rotate(-12) scale(${(1.9 - 0.9 * stamp) * h / 300 * 0.72})`} opacity={cl(stamp * 3)}>
           <rect x={-215} y={-40} width={430} height={80} rx={10} fill="#fff" fillOpacity=".9" stroke="#d6283a" strokeWidth={8} />
           <text y={16} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={44} fill="#d6283a">
             PRIMARY CELL
@@ -587,12 +587,12 @@ export const Cousin: React.FC<{t: number; x: number; y: number; h?: number; seed
     j = Math.abs(sn(t, 0.55, rnd(seed))) * 10 * bob,
     pig = rnd(seed * 3.1) > 0.5;
   return (
-    <g transform={`translate(${x} ${y - j * k}) rotate(${lean}) scale(${k})`} opacity={o} fill="#6b3550">
+    <g transform={`translate(${x} ${y - j * k}) rotate(${lean}) scale(${k})`} opacity={o * 0.85} fill="#8466a6">
       <circle cy={-128} r={28} />
       {pig && <circle cx={-26} cy={-140} r={11} />}
       {pig && <circle cx={26} cy={-140} r={11} />}
       <path d="M-26 -98Q-34 -40 -40 0H40Q34 -40 26 -98Q0 -106 -26 -98Z" />
-      <path d={`M-24 -90L-48 ${-60 - j * 2}M24 -90L48 ${-60 - j * 2}`} stroke="#6b3550" strokeWidth={12} strokeLinecap="round" />
+      <path d={`M-24 -90L-48 ${-60 - j * 2}M24 -90L48 ${-60 - j * 2}`} stroke="#8466a6" strokeWidth={12} strokeLinecap="round" />
     </g>
   );
 };
@@ -610,21 +610,44 @@ export const Phone: React.FC<{t: number; x: number; y: number; s?: number; fill:
 );
 
 /** the kit box from under the bed */
-export const KitBox: React.FC<{x: number; y: number; s?: number; lid?: number}> = ({x, y, s = 1, lid = 0}) => (
-  <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round" stroke={INK} strokeWidth={5}>
-    <ellipse cy={6} rx={230} ry={20} fill="#2a1206" opacity=".25" stroke="none" />
-    <rect x={-210} y={-120} width={420} height={120} rx={12} fill="#2e48c9" />
-    <rect x={-210} y={-120} width={420} height={26} fill="#5f7dff" />
-    <rect x={-60} y={-86} width={120} height={50} rx={8} fill="#ffd23a" />
-    <text y={-50} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={28} fill={NAVY} stroke="none">
-      KIT
-    </text>
-    <g transform={`translate(-210 -120) rotate(${-lid * 70})`}>
-      <rect x={0} y={-24} width={420} height={28} rx={8} fill="#5f7dff" />
+export const KitBox: React.FC<{x: number; y: number; s?: number; lid?: number}> = ({x, y, s = 1, lid = 0}) => {
+  const lh = mix(0, 130, cl(lid));
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round" stroke={INK} strokeWidth={5}>
+      <defs>
+        <linearGradient id="gKit" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stopColor="#6f8cff" />
+          <stop offset=".45" stopColor="#3550d6" />
+          <stop offset="1" stopColor="#22359a" />
+        </linearGradient>
+      </defs>
+      <ellipse cy={6} rx={235} ry={20} fill="#2a1206" opacity=".25" stroke="none" />
+      {/* the open lid stands up behind the box, its lining showing */}
+      {lh > 2 && (
+        <g>
+          <path d={`M-206 -120L-196 ${-120 - lh}H196L206 -120Z`} fill="url(#gKit)" />
+          <path d={`M-186 -126L-178 ${-114 - lh}H178L186 -126Z`} fill="#ffe7a8" strokeWidth={3} />
+          <path d={`M-150 ${-120 - lh * 0.55}H150`} stroke="#e7c06a" strokeWidth={4} />
+        </g>
+      )}
+      <rect x={-210} y={-120} width={420} height={120} rx={16} fill="url(#gKit)" />
+      {lh > 2 && <rect x={-196} y={-120} width={392} height={18} rx={6} fill="#1a2a78" strokeWidth={3} />}
+      {lh <= 2 && <rect x={-214} y={-132} width={428} height={30} rx={12} fill="#6f8cff" />}
+      <rect x={-196} y={-90} width={392} height={10} rx={5} fill="#fff" opacity=".35" stroke="none" />
+      {/* brass corners and latches */}
+      {[-1, 1].map((d) => (
+        <g key={d}>
+          <path d={`M${d * 210} -40V-6Q${d * 210} 0 ${d * 204} 0H${d * 172}`} fill="none" stroke="url(#gBrass)" strokeWidth={10} strokeLinecap="round" />
+          <rect x={d * 120 - 16} y={-108} width={32} height={30} rx={6} fill="url(#gBrass)" strokeWidth={4} />
+        </g>
+      ))}
+      {/* the label: a flask, not a word */}
+      <rect x={-58} y={-82} width={116} height={64} rx={10} fill="#fff6d8" strokeWidth={4} />
+      <path d="M-10 -74H10V-60L26 -30Q28 -24 22 -24H-22Q-28 -24 -26 -30L-10 -60Z" fill="#7fd3f0" strokeWidth={4} />
+      <path d="M-18 -36H18" stroke="#3aa0e0" strokeWidth={6} />
     </g>
-    <rect x={120} y={-80} width={70} height={42} rx={4} fill="#fff6a8" transform="rotate(8 155 -59)" strokeWidth={3} />
-  </g>
-);
+  );
+};
 
 /** the handkerchief strip: from a to b, sagging between */
 export const Strip: React.FC<{a: P; b: P; sag?: number; grow?: number; wet?: number}> = ({a, b, sag = 120, grow = 1, wet = 0}) => {

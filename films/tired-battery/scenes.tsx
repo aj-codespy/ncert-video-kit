@@ -55,7 +55,7 @@ const S0: React.FC<T> = ({t}) => {
               return t > a ? (
                 <g key={i} transform={`translate(${250 - i * 40} ${893 + i * 43}) scale(${popIn(t, a)})`}>
                   <rect x={-110} y={-8} width={220} height={14} rx={7} fill="#ffd23a" opacity={0.85} />
-                  <text x={-140} y={14} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill="#ffd23a" stroke={NAVY} strokeWidth={6} paintOrder="stroke">
+                  <text x={142} y={14} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={44} fill="#ffd23a" stroke={NAVY} strokeWidth={6} paintOrder="stroke">
                     {String(i + 1)}
                   </text>
                 </g>
@@ -71,7 +71,7 @@ const S0: React.FC<T> = ({t}) => {
             <Torch t={t} x={kx} y={ky + 10} s={0.9} a={-90 + shake} />
             <Kid t={t} id="kabir_shake" x={KX} y={KY} gh={KH} shut={t > verdict ? 0 : 0.6} lx={t > verdict ? 0.2 : -0.3} mood={t > verdict ? 'calm' : 'calm'} />
             {t > shakes && t < verdict + 0.3 &&
-              [0, 1, 2].map((i) => <path key={i} d={`M${kx + 70 + i * 22} ${ky - 60 + i * 40}q22 14 0 28`} stroke="#fffaf0" strokeWidth={7} fill="none" strokeLinecap="round" opacity={Math.abs(Math.sin(t * 12 + i))} />)}
+              [0, 1, 2].map((i) => <path key={i} d={`M${kx - 60 - i * 22} ${ky - 70 + i * 34}q-22 14 0 28`} stroke="#fffaf0" strokeWidth={7} fill="none" strokeLinecap="round" opacity={Math.abs(Math.sin(t * 12 + i))} />)}
           </g>
         )}
         {shot === 2 && (
@@ -140,7 +140,7 @@ const S1: React.FC<T> = ({t}) => {
     where = wd(1, 'where');
   const A = t < so;
   const v = A
-    ? fly(t, [[L(1) - 0.5, 960, 760, 1.3], [banned, 1060, 800, 1.42], [up, 1020, 720, 1.25], [up + 1.2, 950, 500, 1.35], [so, 930, 480, 1.4]])
+    ? fly(t, [[L(1) - 0.5, 960, 720, 1.25], [banned, 1060, 740, 1.3], [up, 1020, 700, 1.22], [up + 1.2, 950, 500, 1.35], [so, 930, 480, 1.4]])
     : fly(t, [[so, 1240, 700, 1.32], [det, 1300, 690, 1.38], [quest, 1180, 640, 1.42], [LE(1) + 0.8, 1160, 630, 1.48]]);
   if (A) {
     return (
@@ -151,6 +151,9 @@ const S1: React.FC<T> = ({t}) => {
           {[...Array(22)].map((_, i) => (
             <Glow key={i} x={90 + i * 82} y={[800, 700, 330][i % 3]} r={26 + 6 * sn(t, 0.9 + rnd(i), rnd(i * 3))} c="#ffcf6a" o={0.6} />
           ))}
+          {/* the organiser herself, behind her map */}
+          <ellipse cx={1090} cy={904} rx={110} ry={14} fill="#3a1a08" opacity=".22" />
+          <Kid t={t} id="tara_draw" x={1090} y={900} gh={520} mood={t > banned ? 'sly' : 'happy2'} lx={t > banned ? 0.8 : -0.5} ly={t > up ? -0.8 : 0.2} />
           <Map t={t} x={830} y={960} p={pr(t, planned - 0.2, planned + 0.5, eo)} />
           {/* the phone basket */}
           {t > banned - 0.3 && (
@@ -174,7 +177,7 @@ const S1: React.FC<T> = ({t}) => {
           </clipPath>
           <g clipPath="url(#rail)">
             {[...Array(7)].map((_, i) => (
-              <Cousin key={i} t={t + i * 0.13} x={600 + i * 118} y={420} h={170 - (i % 3) * 16} seed={i + 2} o={0.8 * pr(t, up + 0.3 + i * 0.1, up + 0.6 + i * 0.1)} bob={t > chant - 0.2 ? 1.6 : 0.3} />
+              <Cousin key={i} t={t + i * 0.13} x={600 + i * 118} y={430} h={200 - (i % 3) * 18} seed={i + 2} o={0.95 * pr(t, up + 0.3 + i * 0.1, up + 0.6 + i * 0.1)} bob={t > chant - 0.2 ? 1.6 : 0.3} />
             ))}
           </g>
           {t > chant - 0.1 &&
@@ -262,8 +265,8 @@ const S2: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="cellar" v={v} d={1} />
-        <rect width={1920} height={1080} fill="#fff4e0" opacity={0.5} />
-        <Glow x={960} y={560} r={700} c="#fff0c8" o={0.7} />
+        <rect width={1920} height={1080} fill="#fff4e0" opacity={0.3} />
+        <Glow x={960} y={560} r={650} c="#fff0c8" o={0.75} />
         <g transform={`translate(0 ${sn(t, 3) * 6})`}>
           <DryCell t={t} x={960} y={930} h={640} turn={t * 0.35} a={sn(t, 4) * 2} />
           {/* the seam: looked at all the way round, nothing comes out */}
@@ -332,7 +335,7 @@ const S2: React.FC<T> = ({t}) => {
             </text>
           </g>
         )}
-        <Quest t={t} x={KX - 40} y={KY - KH - 120} s={0.7} p={popIn(t, gone)} />
+        <Quest t={t} x={KX + 190} y={KY - KH + 20} s={0.7} p={popIn(t, gone)} />
       </Place>
       <Vignette o={0.16} />
       <Motes t={t} n={24} c="#ffe6a0" r={4} o={0.6} />
@@ -363,7 +366,7 @@ const S3: React.FC<T> = ({t}) => {
     const g1 = pr(t, draws - 0.1, two, lin),
       g2 = pr(t, two - 0.3, road, lin),
       g3 = pr(t, road - 0.4, road + 0.3, lin);
-    const out = pr(t, dive, dive + 0.6);
+    const out = pr(t, dive + 0.2, dive + 0.6);
     return (
       <g>
         <Paint />
@@ -416,7 +419,7 @@ const S3: React.FC<T> = ({t}) => {
       </Place>
       {blur > 0 && <rect width={1920} height={1080} fill="#fffaf0" opacity={0.35} />}
       {blur > 0 && <g opacity={0.6}>{[...Array(16)].map((_, i) => <rect key={i} x={rnd(i) * 1920 - 200} y={rnd(i * 3) * 1080} width={500} height={6} rx={3} fill="#fff" />)}</g>}
-      <rect width={1920} height={1080} fill="#fffaf0" opacity={1 - pr(t, dive + 0.6, dive + 1.1)} />
+      <rect width={1920} height={1080} fill="#fffaf0" opacity={1 - pr(t, dive + 0.6, dive + 0.95)} />
       <Note o={pr(t, dive + 0.6, dive + 1)}>a picture, not to scale</Note>
     </g>
   );
@@ -433,21 +436,34 @@ const Chasm: React.FC<{p: number}> = ({p}) => {
   const L: P[] = [[952, 780], [938, 840], [948, 880], [918, 940], [930, 990], [884, 1040], [870, 1100]],
     R: P[] = [[968, 780], [990, 830], [978, 890], [1018, 940], [1006, 995], [1058, 1040], [1066, 1100]];
   const sp = (q: P, d: number): P => [960 + (q[0] - 960) * p * d, q[1]];
-  const outer = [...L.map((q) => sp(q, 1.6)), ...R.slice().reverse().map((q) => sp(q, 1.6))],
-    inner = [...L.map((q) => sp(q, 0.9)), ...R.slice().reverse().map((q) => sp(q, 0.9))];
+  const poly = (d: number, dy = 0) => [...L.map((q) => sp(q, d)), ...R.slice().reverse().map((q) => sp(q, d))].map((q) => `${q[0]},${q[1] + dy}`).join(' ');
   return (
     <g strokeLinejoin="round">
       <defs>
+        <linearGradient id="gGapEarth" x1="0" x2="1" y1="0" y2="0">
+          <stop offset="0" stopColor="#c08a58" />
+          <stop offset=".5" stopColor="#9a6a42" />
+          <stop offset="1" stopColor="#d9a874" />
+        </linearGradient>
         <linearGradient id="gGap" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stopColor="#6a5ac8" />
-          <stop offset="1" stopColor="#2a2070" />
+          <stop offset="0" stopColor="#8fb2ee" />
+          <stop offset=".6" stopColor="#4a6cc4" />
+          <stop offset="1" stopColor="#34509e" />
         </linearGradient>
       </defs>
-      <polygon points={outer.map((q) => q.join(',')).join(' ')} fill="#c9a77a" stroke={INK} strokeWidth={5} />
-      <polygon points={inner.map((q) => q.join(',')).join(' ')} fill="url(#gGap)" />
-      {[...Array(5)].map((_, i) => (
-        <circle key={i} cx={960 + (rnd(i) - 0.5) * 60 * p} cy={850 + i * 50} r={4 + 3 * rnd(i * 3)} fill="#a88a64" />
+      {/* the broken edge of the lane, its earth walls, and the cool blue depth */}
+      <polygon points={poly(1.75)} fill="#efdcb4" stroke={INK} strokeWidth={5} />
+      <polygon points={poly(1.4)} fill="url(#gGapEarth)" stroke={INK} strokeWidth={3} />
+      {[0.25, 0.5].map((f) => (
+        <polyline key={f} points={L.map((q) => sp(q, mix(1.4, 0.9, f))).map((q) => `${q[0]},${q[1] + 6}`).join(' ')} fill="none" stroke="#7a4a2a" strokeWidth={3} opacity={0.5} />
       ))}
+      <polygon points={poly(0.85, 14)} fill="url(#gGap)" />
+      <polygon points={poly(0.45, 30)} fill="#2c4590" opacity={0.55} />
+      {[...Array(6)].map((_, i) => {
+        const q = (i % 2 ? R : L)[1 + Math.floor(i / 2) * 2];
+        const [px, py] = sp(q, 1.95);
+        return <ellipse key={i} cx={px} cy={py + 4} rx={9 + 5 * rnd(i)} ry={6 + 2 * rnd(i * 2)} fill="#d9bf90" stroke={INK} strokeWidth={3} />;
+      })}
     </g>
   );
 };
@@ -518,7 +534,7 @@ const S4: React.FC<T> = ({t}) => {
               </g>
             )}
             {!turned &&
-              [0, 1].map((i) => <Electron key={i} t={t} x={mix(1100 - i * 80, 1420 + i * 60, catchP)} y={mix(760 + i * 40, 830 + i * 20, catchP) - Math.sin(catchP * Math.PI) * 80} r={30} feel={catchP > 0.9 ? 'shock' : 'go'} seed={i + 4} look={1} />)}
+              [0, 1].map((i) => <Electron key={i} t={t} x={mix(1100 - i * 80, 1460 + (i ? 92 : -92), catchP)} y={mix(760 + i * 40, 846, catchP) - Math.sin(catchP * Math.PI) * (80 + i * 90)} r={30} feel={catchP > 0.9 ? 'shock' : 'go'} seed={i + 4} look={1} />)}
           </g>
         )}
         {shot === 2 && (
@@ -589,6 +605,10 @@ const S5: React.FC<T> = ({t}) => {
             <rect x={300} y={150} width={1320} height={830} rx={40} fill="#fffaf0" stroke={NAVY} strokeWidth={8} />
             <Glass t={t} x={640} y={900} h={380} blue={0.08} strip="zn" />
             <Glass t={t} x={1280} y={900} h={380} blue={1} strip="cu" />
+            {/* the back road between the two glasses: its job is told later */}
+            <path d="M760 760V470Q760 430 800 430H1120Q1160 430 1160 470V760" fill="none" stroke="#5f8796" strokeWidth={40} strokeLinejoin="round" />
+            <path d="M760 760V470Q760 430 800 430H1120Q1160 430 1160 470V760" fill="none" stroke="#e8f6fb" strokeWidth={30} strokeLinejoin="round" />
+            <path d="M752 740V476Q752 438 790 438" fill="none" stroke="#fff" strokeWidth={6} strokeLinecap="round" opacity={0.8} />
             <Wire pts={[[640, 520], [640, 330], [900, 330]]} w={10} />
             <Wire pts={[[1020, 330], [1280, 330], [1280, 520]]} w={10} />
             <Bulb t={t} x={960} y={330 + 1.55 * 50 - 50} r={50} on={1} />
@@ -600,10 +620,10 @@ const S5: React.FC<T> = ({t}) => {
             <Txt x={1280} y={960} s={40} c={NAVY}>
               cathode
             </Txt>
-            <Txt x={460} y={760} s={34} c="#5a6a75">
+            <Txt x={420} y={760} s={38} c="#5a6a75">
               zinc
             </Txt>
-            <Txt x={1460} y={760} s={34} c="#a84a1a">
+            <Txt x={1510} y={760} s={38} c="#a84a1a">
               copper
             </Txt>
           </g>
@@ -716,7 +736,7 @@ const S6: React.FC<T> = ({t}) => {
     );
   }
   // Kabir, betrayed, and his dark torch
-  const v = fly(t, [[kab, 1420, 660, 1.5], [dark, 1400, 640, 1.58], [LE(6) + 0.8, 1390, 630, 1.6]]);
+  const v = knock(fly(t, [[kab, 1460, 700, 1.38], [betrayed, 1410, 620, 1.6], [dark, 1400, 610, 1.64], [LE(6) + 0.8, 1395, 600, 1.66]]), t, betrayed, 5);
   const KX = 1420,
     KY = 1120,
     KH = 900 * KB;
@@ -725,7 +745,7 @@ const S6: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="cellar" v={v} d={1}>
-        <Kid t={t} id="kabir_weigh" x={KX} y={KY} gh={KH} mood={t > betrayed ? 'sour' : 'calm'} lx={-0.8} ly={0.4} />
+        <Kid t={t} id="kabir_weigh" x={KX} y={KY} gh={KH} mood={t > betrayed ? 'sour' : 'worry'} lx={t > betrayed ? 0.3 : -0.8} ly={t > betrayed ? -0.2 : 0.4} />
         <Torch t={t} x={hx + 20} y={hy - 22} s={0.9} a={-8} face={t > betrayed ? 'worry' : 'calm'} />
         <Quest t={t} x={hx + 30} y={hy - 260} s={0.75} p={popIn(t, dark)} />
         {/* a cricket chirps */}
@@ -770,7 +790,7 @@ const S7: React.FC<T> = ({t}) => {
   const v =
     shot === 0
       ? fly(t, [[L(7) - 0.6, 960, 600, 1.05], [zinc, 700, 560, 1.25], [copper, 1100, 700, 1.2], [diff, 960, 640, 1.06], [drives - 0.2, 900, 600, 1.1]])
-      : fly(t, [[drives - 0.2, 640, 600, 1.32], [drives + 1.6, 1100, 760, 1.42], [volt, 1240, 640, 1.25], [LE(7) + 0.8, 1220, 600, 1.2]]);
+      : fly(t, [[drives - 0.2, 640, 600, 1.32], [drives + 1.6, 900, 700, 1.2], [volt, 980, 650, 1.1], [LE(7) + 0.8, 990, 640, 1.08]]);
   const vv = pr(t, volt, one + 0.6, eo) * 1.1;
   return (
     <g>
@@ -892,7 +912,8 @@ const S8: React.FC<T> = ({t}) => {
       <SlopeSet t={t} v={v}>
         <House t={t} x={1620} y={900} s={0.9} el="cu" />
         <House t={t} x={hx} y={hy} s={0.9} el="zn" />
-        <Elem t={t} x={1440} y={900} r={56} el="cu" arms="rest" mood="calm" lx={-0.6} />
+        <Elem t={t} x={hx + 150} y={hy + 14} r={60} el="zn" arms="give" mood={k < 0.7 ? 'worry' : 'happy2'} lx={0.7} thin={mix(0.82, 1, k)} />
+        <Elem t={t} x={1440} y={900} r={56} el="cu" arms="rest" mood={k < 0.6 ? 'calm' : 'happy2'} lx={-0.6} />
         {[0, 1, 2, 3].map((i) => {
           const sp = mix(1, 0.25, 1 - k),
             q = ((t - so) * 0.22 * sp + i * 0.25) % 1,
@@ -929,6 +950,8 @@ const S9: React.FC<T> = ({t}) => {
         <SlopeSet t={t} v={v}>
           <House t={t} x={1640} y={900} s={0.9} el="cu" light={t > equi ? 0 : 0.6} />
           <House t={t} x={hx - 40} y={hy} s={0.9} el="zn" light={t > equi ? 0 : 0.6} />
+          <Elem t={t} x={hx + 100} y={hy + 16} r={56} el="zn" arms={t > zero ? 'rest' : 'shrug'} mood={t > equi ? 'happy' : 'worry'} lx={0.5} thin={0.82} />
+          <Elem t={t} x={1800} y={930} r={56} el="cu" arms={t > zero ? 'rest' : 'shrug'} mood={t > equi ? 'happy' : 'calm'} lx={-0.6} />
           {[0, 1, 2, 3, 4].map((i) => (
             <Electron key={i} t={t} x={1390 + i * 46} y={950 - (i % 2) * 8} r={24} feel={t > nothing ? (i === 2 ? 'sleep' : 'wait') : 'tired'} seed={i} look={sn(t, 1.6, i * 0.3)} legs={1} />
           ))}
@@ -1045,7 +1068,7 @@ const S10: React.FC<T> = ({t}) => {
     // a charger pushes the electrons back up the hill; the zinc house climbs back up
     const k = mix(0.15, 0.8, pr(t, backW, phone, eio));
     const [hx, hy] = znHouse(k);
-    const v = fly(t, [[you, 1100, 760, 1.3], [backW, 900, 700, 1.15], [phone, 800, 640, 1.08], [but, 780, 620, 1.1]]);
+    const v = fly(t, [[you, 1100, 760, 1.38], [backW, 980, 720, 1.32], [phone, 900, 680, 1.22], [but, 880, 660, 1.22]]);
     const up = mix(0.22, 0.85, pr(t, backW - 0.2, phone + 0.3, lin));
     const [px, py] = along(HILL_PATH, pathLen(HILL_PATH) * (1 - up * 0.75));
     return (
@@ -1080,8 +1103,8 @@ const S10: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="stairs" v={v} d={1} />
-      <rect width={1920} height={1080} fill="#fff4e0" opacity={0.55} />
-      <Glow x={760} y={540} r={700} c="#fff0c8" o={0.7} />
+      <rect width={1920} height={1080} fill="#fff4e0" opacity={0.3} />
+      <Glow x={760} y={540} r={650} c="#fff0c8" o={0.75} />
       <DryCell t={t} x={760} y={930} h={640} turn={t * 0.3} stamp={pr(t, primary - 0.05, primary + 0.25, ei)} face={t > primary ? 'worry' : 'calm'} />
       {sign > 0 && (
         <g transform={`translate(1380 980) scale(1 ${sign})`}>
@@ -1106,8 +1129,8 @@ const Bottle: React.FC<{x: number; y: number; blue: boolean; s?: number}> = ({x,
     <ellipse cy={4} rx={50} ry={9} fill="#2a1206" opacity=".25" />
     <path d="M-44 0V-120Q-44 -150 -18 -160V-196H18V-160Q44 -150 44 -120V0Z" fill={blue ? '#3aa0e0' : '#eaf7fb'} stroke="#3c6474" strokeWidth={5} opacity={0.95} />
     <rect x={-22} y={-224} width={44} height={30} rx={6} fill={blue ? '#1f5fa8' : '#c9d3dc'} stroke={INK} strokeWidth={4} />
-    <rect x={-34} y={-104} width={68} height={50} rx={6} fill="#fffaf0" stroke={INK} strokeWidth={3} />
-    <text y={-70} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={22} fill={NAVY}>
+    <rect x={-40} y={-106} width={80} height={52} rx={6} fill="#fffaf0" stroke={INK} strokeWidth={3} />
+    <text y={-72} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={19} fill={NAVY}>
       {blue ? 'CuSO4' : 'ZnSO4'}
     </text>
     <path d="M-30 -130Q-34 -60 -30 -14" stroke="#fff" strokeWidth={7} strokeLinecap="round" opacity=".7" fill="none" />
@@ -1147,10 +1170,10 @@ const S11: React.FC<T> = ({t}) => {
         {[...Array(14)].map((_, i) => (
           <Glow key={i} x={1340 + i * 42} y={100 + Math.sin(i * 0.7) * 20} r={22 + 6 * sn(t, 1.1, rnd(i))} c="#ffe08a" o={0.7} />
         ))}
-        <g transform={`translate(${mix(860, 1080, box)} ${RUG_Y - 10})`}>
+                <g transform={`translate(${mix(860, 1080, box)} ${RUG_Y - 10})`}>
           <KitBox x={0} y={0} s={0.7} lid={pr(t, mother + 0.6, mother + 1.1, back)} />
           {t > mother && (
-            <g transform={`translate(-60 -150) rotate(-10) scale(${popIn(t, mother)})`}>
+            <g transform={`translate(-60 -150) rotate(-10) scale(${popIn(t, mother) * (1 - pr(t, zinc, zinc + 0.3))})`}>
               <rect x={-110} y={-36} width={220} height={72} rx={10} fill="#fffaf0" stroke="#d6283a" strokeWidth={7} />
               <text y={14} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill="#d6283a">
                 SECRET
@@ -1167,9 +1190,10 @@ const S11: React.FC<T> = ({t}) => {
               <Strips x={1020} y={RUG_Y + 10} el="zn" />
             </g>
             {t > copper && <Strips x={1180} y={RUG_Y + 10} el="cu" />}
-            {t > blue && <Bottle x={850} y={RUG_Y + 10} blue s={0.75 * popIn(t, blue)} />}
-            {t > clear && <Bottle x={1330} y={RUG_Y + 6} blue={false} s={0.75 * popIn(t, clear)} />}
-            {[...Array(8)].map((_, i) => (t > eight + i * 0.1 ? <Glass key={i} t={t} x={830 + i * 76} y={RUG_Y + 96} h={96 * popIn(t, eight + i * 0.1)} /> : null))}
+            {t > blue && <Bottle x={840} y={RUG_Y + 10} blue s={1.05 * popIn(t, blue)} />}
+            {t > clear && <Bottle x={1330} y={RUG_Y + 6} blue={false} s={1.05 * popIn(t, clear)} />}
+            {[...Array(8)].map((_, i) => (t > eight + i * 0.1 ? <Glass key={i} t={t} x={770 + i * 78} y={RUG_Y + 52} h={92 * popIn(t, eight + i * 0.1)} /> : null))}
+            
           </g>
         )}
       </Place>
@@ -1282,7 +1306,7 @@ const S12: React.FC<T> = ({t}) => {
       : fly(t, [[ions, 1170, 780, 1.45], [walk, 1170, 760, 1.5], [neutral, 1170, 780, 1.45], [bridge, 1170, 800, 1.35], [LE(12) + 0.8, 1170, 800, 1.3]]);
   const sPlus = shot === 0 ? pr(t, plus - 0.3, plus + 0.6) : 1 - pr(t, walk, neutral + 0.3);
   const sMinus = shot === 0 ? pr(t, minus - 0.3, minus + 0.6) : 1 - pr(t, walk, neutral + 0.3);
-  const halt = shot === 0 ? (t < stops ? mix(1, 0.4, pr(t, plus, stops)) : 0) : pr(t, neutral - 0.2, neutral + 0.3);
+  const halt = shot === 0 ? (t < stops ? mix(0.6, 0.15, pr(t, L(12), stops)) * (0.85 + 0.15 * Math.abs(sn(t, 0.17))) : 0) : pr(t, neutral - 0.2, neutral + 0.3);
   // the electrons keep an exact position: they slow, stop, and later go on
   const flowAt = (tt: number) => {
     const a = L(12) - 1;
@@ -1337,22 +1361,22 @@ const S13: React.FC<T> = ({t}) => {
           <ellipse cx={1700} cy={1070} rx={200} ry={20} fill="#3a1a08" opacity=".25" />
           <Kid t={t} id="tara_build" x={1720} y={1090} gh={760} mood={t > proudly ? 'laugh' : 'happy2'} lx={-0.7} ly={0.4} />
           {xs.map((x, i) => (
-            <g key={i} transform={`scale(${1})`} opacity={popIn(t, four - 0.4 + i * 0.15)}>
-              <Glass t={t} x={x - 60} y={1050} h={150} blue={0.06} strip="zn" />
-              <Glass t={t} x={x + 60} y={1050} h={150} blue={1} strip="cu" />
-              <Strip a={[x - 34, 1000]} b={[x + 34, 1000]} sag={-90} wet={1} />
-              {i < 3 && <Wire pts={[[x + 60, 895], [x + 60, 860], [x + 180, 860], [x + 180, 895]]} w={6} />}
+            <g key={i} opacity={popIn(t, four - 0.4 + i * 0.15)}>
+              <Glass t={t} x={x - 60} y={965} h={150} blue={0.06} strip="zn" />
+              <Glass t={t} x={x + 60} y={965} h={150} blue={1} strip="cu" />
+              <Strip a={[x - 34, 915]} b={[x + 34, 915]} sag={-90} wet={1} />
+              {i < 3 && <Wire pts={[[x + 60, 810], [x + 60, 775], [x + 180, 775], [x + 180, 810]]} w={6} />}
             </g>
           ))}
-          <Wire pts={[[580, 895], [580, 780], [960, 780]]} w={6} />
-          <Wire pts={[[1420, 895], [1420, 830], [1540, 830], [1540, 1010]]} w={6} />
+          <Wire pts={[[580, 810], [580, 640], [916, 640]]} w={6} />
+          <Wire pts={[[1420, 810], [1420, 760], [1540, 760], [1540, 1010]]} w={6} />
           <Torch t={t} x={1520} y={1036} s={0.9} a={180} on={glow * 1.4} beam={620} face={t > proudly ? 'happy2' : 'calm'} />
-          <g transform={`translate(1060 700) scale(${popIn(t, volts - 0.3) * 0.6})`}>
+          <g transform={`translate(1060 600) scale(${popIn(t, volts - 0.3) * 0.9})`}>
             <Meter t={t} x={0} y={0} v={4.4 * pr(t, volts - 0.3, volts + 0.6, eo)} max={5} ticks={[0, 1, 2, 3, 4, 5]} digits={t > volts + 0.6} />
           </g>
           {t > glows && <Glow x={1720} y={760} r={260} c="#fff0b0" o={glow * 0.8} />}
         </Place>
-        <Note o={pr(t, volts, volts + 0.4)}>4 × 1.1 V = 4.4 V: a white LED torch glows faintly</Note>
+        <Note x={1000} y={1050} o={pr(t, volts, volts + 0.4)}>4 × 1.1 V = 4.4 V: a white LED torch glows faintly</Note>
       </g>
     );
   }
@@ -1364,8 +1388,8 @@ const S13: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="bedroom" v={v} d={1} />
-        <rect width={1920} height={1080} fill="#fff4e0" opacity={0.55} />
-        <Glow x={800} y={560} r={700} c="#fff0c8" o={0.7} />
+        <rect width={1920} height={1080} fill="#fff4e0" opacity={0.3} />
+        <Glow x={800} y={560} r={650} c="#fff0c8" o={0.75} />
         <DryCell t={t} x={800} y={930} h={660} cut={cutP} turn={0.15} />
         {cutP > 0.9 && (
           <g>
@@ -1376,7 +1400,7 @@ const S13: React.FC<T> = ({t}) => {
             <Txt x={1320} y={470} s={44} c={NAVY} anchor="start" o={pr(t, shop + 1.3, shop + 1.6)}>
               carbon rod
             </Txt>
-            <path d="M1300 460L830 520" stroke={NAVY} strokeWidth={5} opacity={pr(t, shop + 1.3, shop + 1.6)} />
+            <path d="M1300 460L815 520" stroke={NAVY} strokeWidth={5} opacity={pr(t, shop + 1.3, shop + 1.6)} />
             <Txt x={1320} y={640} s={44} c="#b0302a" anchor="start" o={pr(t, mang, mang + 0.3)}>
               manganese dioxide
             </Txt>
@@ -1522,8 +1546,9 @@ const S14: React.FC<T> = ({t}) => {
       {lean > 0 &&
         [...Array(7)].map((_, i) => {
           const right = i >= 3,
-            k = right ? i - 3 : i;
-          return <Cousin key={i} t={t} x={right ? 2060 - 300 * lean - k * 120 : -140 + 300 * lean + k * 120} y={1180 - (k % 2) * 30} h={480 - k * 40} seed={i + 4} o={0.5 * lean} bob={0.15} lean={right ? -14 : 14} />;
+            k = right ? i - 3 : i,
+            ln = lean * (1 - pr(t, no - 0.6, no));
+          return ln <= 0 ? null : <Cousin key={i} t={t} x={right ? 2060 - 300 * ln - k * 120 : -140 + 300 * ln + k * 120} y={1180 - (k % 2) * 30} h={480 - k * 40} seed={i + 4} o={0.6 * ln} bob={0.15} lean={right ? -14 : 14} />;
         })}
       {t > dead && t < no && <Quest t={t} x={1400} y={420} s={0.7} p={popIn(t, dead)} />}
       <Pop t={t} a={eq} b={recap - 0.1} x={1320} y={300} s={92} c="#ffd23a">
