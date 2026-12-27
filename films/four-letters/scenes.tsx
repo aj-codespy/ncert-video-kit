@@ -37,8 +37,8 @@ const Island: React.FC<{v: View}> = ({v}) => (
 /** warm lamplight laid over the wooden office, so it stays bright */
 const Warm: React.FC = () => (
   <g style={{mixBlendMode: 'screen'}} pointerEvents="none">
-    <rect x={-200} y={-200} width={2400} height={1500} fill="#ffe7b8" opacity={0.16} />
-    <Rays x={960} y={-60} n={10} r={1500} c="#fff2cc" o={0.13} a={0} w={0.5} />
+    <rect x={-200} y={-200} width={2400} height={1500} fill="#ffe7b8" opacity={0.24} />
+    <Glow x={960} y={60} r={900} c="#fff4d8" o={0.5} />
   </g>
 );
 /** a steaming copper pot and a bowl of saffron, for close-ups on the counter */
@@ -348,7 +348,7 @@ const S2: React.FC<T> = ({t}) => {
         <Point t={t} a={nuc - 0.15} x={proj(v, 565, 385)[0]} y={proj(v, 565, 385)[1]} dy={-110} s={48} c="#fff7e2">
           NUCLEUS
         </Point>
-        <Card t={t} a={W(2, 'leaves') + 0.1} b={nuc - 0.2} x={960} y={140} s={50} c="#b3203a">
+        <Card t={t} a={W(2, 'leaves') + 0.1} b={nuc - 0.2} x={760} y={990} s={54} c="#b3203a">
           the book stays here
         </Card>
       </g>
@@ -375,16 +375,19 @@ const S2: React.FC<T> = ({t}) => {
           <Person t={t} id="kabir_write" x={1180} y={1080} gh={gh} mood={t > hs ? 'happy' : 'calm'} lx={-0.6} ly={0.8} />
         </g>
       </Layer>
-      <Pop t={t} a={tr} b={mes} x={960} y={150} s={84} c="#fff" edge="#2c63d6">
+      <Pop t={t} a={tr} b={W(2, 'messenger') - 0.05} x={960} y={150} s={84} c="#fff" edge="#2c63d6">
         transcription
       </Pop>
-      <Card t={t} a={mes + 0.3} x={960} y={150} s={56} c="#e0344e">
+      <Card t={t} a={W(2, 'messenger')} x={960} y={150} s={56} c="#e0344e">
         messenger RNA
       </Card>
       {t > ev && (
-        <g>
-          <Letter x={960} y={340} s={110} ch="T" o={1 - pr(t, ev + 0.4, ev + 0.9)} />
-          <Letter x={960} y={340} s={110} ch="T" flip={pr(t, ev + 0.4, ev + 1.0)} o={pr(t, ev + 0.4, ev + 0.5)} />
+        <g transform={`translate(960 340) scale(${popIn(t, ev)})`}>
+          <Letter x={-150} y={0} s={110} ch="T" />
+          <path d="M-70 0H50" stroke={INK} strokeWidth={22} strokeLinecap="round" />
+          <path d="M-70 0H50" stroke={GOLDC} strokeWidth={12} strokeLinecap="round" />
+          <path d="M40 -30L80 0L40 30Z" fill={GOLDC} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+          <Letter x={160} y={0} s={110} ch="T" flip={pr(t, W(2, 'T') - 0.1, W(2, 'U') + 0.1)} />
         </g>
       )}
     </g>
@@ -577,7 +580,7 @@ const S4: React.FC<T> = ({t}) => {
           {stage === 1 ? '4' : stage === 2 ? '16' : '64'}
         </Pop>
       )}
-      {stage === 2 && <Pop t={t} a={still} b={three - 0.15} x={1640} y={420} s={64} c="#fff" edge="#e0344e">short</Pop>}
+      {stage === 2 && <Pop t={t} a={still} b={three - 0.15} x={1750} y={440} s={58} c="#fff" edge="#e0344e">short</Pop>}
       {t > snack - 0.2 && t < two - 0.1 && (
         <g transform={`translate(${mix(2300, 1500, pr(t, snack - 0.2, snack + 0.3, eo))} 860)`}>
           <Samosa x={0} y={0} s={1.1} />
@@ -638,14 +641,14 @@ const S5: React.FC<T> = ({t}) => {
             j = JARS[Math.floor(rnd(i * 3.1) * 18)];
           if (p <= 0 || p >= 1) return null;
           const c = 'AUGC'[Math.floor(rnd(i) * 4)] + 'AUGC'[Math.floor(rnd(i * 2) * 4)] + 'AUGC'[Math.floor(rnd(i * 5) * 4)];
-          return <Tile key={i} x={mix(-100, j[0], p)} y={mix(900 - i * 10, j[1], p) - Math.sin(p * Math.PI) * 200} s={22} w3={c} a={(1 - p) * 40} o={1 - pr(p, 0.85, 1)} />;
+          return <Tile key={i} x={mix(-100, j[0], p)} y={mix(900 - i * 10, j[1], p) - Math.sin(p * Math.PI) * 200} s={32} w3={c} a={(1 - p) * 40} o={1 - pr(p, 0.85, 1)} />;
         })}
         {/* several names for one ingredient */}
         <Glow x={ALA[0]} y={ALA[1]} r={120} c="#fff2a0" o={pr(t, sev - 0.2, sev + 0.2) * (1 - pr(t, two, two + 0.4))} />
         {['GCU', 'GCC', 'GCA', 'GCG'].map((c, i) => {
           const p = pr(t, sev - 0.3 + i * 0.15, sev + 0.3 + i * 0.15, eo),
-            a = ((-150 + i * 40) * Math.PI) / 180;
-          return p > 0 ? <Tile key={c} x={mix(-200, ALA[0] + Math.cos(a) * 150, p)} y={mix(700, ALA[1] + Math.sin(a) * 120 - 20, p)} s={26} w3={c} o={1 - pr(t, two, two + 0.4)} /> : null;
+            a = ((-160 + i * 47) * Math.PI) / 180;
+          return p > 0 ? <Tile key={c} x={mix(-200, ALA[0] + Math.cos(a) * 190, p)} y={mix(700, ALA[1] + Math.sin(a) * 150 - 30, p)} s={40} w3={c} o={1 - pr(t, two, two + 0.4)} /> : null;
         })}
         {[
           ['chilli', chi, -1],
@@ -655,8 +658,8 @@ const S5: React.FC<T> = ({t}) => {
           return p > 0 ? (
             <g key={w} transform={`translate(${CHI[0] + d * 75} ${CHI[1] - 115}) rotate(${d * 12 + sn(t, 1.3, d) * 5}) scale(${p})`} opacity={1 - pr(t, two, two + 0.4)}>
               <path d={`M${-d * 50} -30L0 20`} stroke={INK} strokeWidth={3} />
-              <rect x={-62} y={18} width={124} height={50} rx={12} fill="#fffaf0" stroke="#25a05a" strokeWidth={4} />
-              <text y={53} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={30} fill="#1d7a45">
+              <rect x={-80} y={14} width={160} height={62} rx={14} fill="#fffaf0" stroke="#25a05a" strokeWidth={4} />
+              <text y={58} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill="#1d7a45">
                 {w}
               </text>
             </g>
@@ -673,7 +676,7 @@ const S5: React.FC<T> = ({t}) => {
             s = pr(t, stp - 0.1, stp + 0.2, back);
           return p > 0 ? (
             <g key={c}>
-              <Tile x={x} y={y + 120 * s} s={34} w3={c} red />
+              <Tile x={x} y={y + 130 * s} s={44} w3={c} red />
               <Stop x={x} y={y - 30} r={80 * s} />
             </g>
           ) : null;
@@ -682,7 +685,7 @@ const S5: React.FC<T> = ({t}) => {
       <Pop t={t} a={deg} b={thr - 0.2} x={760} y={260} s={96} c="#fff" edge="#8a3fc0" r={-3}>
         degenerate
       </Pop>
-      <Card t={t} a={tru} b={thr - 0.2} x={760} y={400} s={46} c="#8a3fc0">
+      <Card t={t} a={tru - 0.6} b={W(5, 'nothing') - 0.1} x={760} y={400} s={46} c="#8a3fc0">
         many codons, one amino acid
       </Card>
       <Card t={t} a={W(5, 'nothing')} b={stp - 0.1} x={960} y={150} s={52} c="#d62839">
@@ -719,7 +722,7 @@ const S6: React.FC<T> = ({t}) => {
           {/* the slip on the marble counter */}
           <rect x={-200} y={sy + 70} width={2400} height={500} fill="url(#pMarble)" stroke={INK} strokeWidth={4} />
           <path d={`M-200 ${sy + 120}Q300 ${sy + 160} 700 ${sy + 130}T1500 ${sy + 150}T2200 ${sy + 120}`} stroke="#d8ccbc" strokeWidth={3} fill="none" />
-          <CounterProps t={t} x={1500} y={sy + 60} />
+          <CounterProps t={t} x={1500} y={sy + 330} />
           <Slip x={sx} y={sy} s={s} text={RNA} look={(i) => (i >= START && i < START + 3 && t > word ? {glow: pr(t, word, word + 0.3), dy: -Math.abs(sn(t, 0.6)) * 4} : undefined)} />
           {/* a comma tries to drop in, and bounces off */}
           {(() => {
@@ -801,7 +804,7 @@ const S7: React.FC<T> = ({t}) => {
             <Person t={t} id="kabir_read" x={1460} y={1090} gh={760} mood={t > snz ? 'worry' : 'happy'} lx={-0.6} ly={0.6} flip />
           )}
           <Slip x={x0} y={y0} s={s2} text={RNA.slice(0, 25)} look={(i) => (i === lost ? {dx: fly1 * -260, dy: -fly1 * 380 + fly1 * fly1 * 200, rot: fly1 * 540, o: 1 - pr(fly1, 0.8, 1)} : i >= START && i < START + 3 ? {glow: 0.5} : undefined)} />
-          {sneezing && (
+          {t > snz && t < snz + 1.2 && (
             <g>
               {[...Array(18)].map((_, i) => {
                 const a = rnd(i) * Math.PI * 2,
@@ -812,7 +815,7 @@ const S7: React.FC<T> = ({t}) => {
             </g>
           )}
         </Set>
-        {sneezing && <Pop t={t} a={snz} b={snz + 1.1} x={1100} y={200} s={130} c="#fff" edge="#2c63d6" r={-8}>ACHOO!</Pop>}
+        {t > snz && <Pop t={t} a={snz} b={snz + 1.1} x={1100} y={200} s={130} c="#fff" edge="#2c63d6" r={-8}>ACHOO!</Pop>}
       </g>
     );
   }
@@ -831,6 +834,7 @@ const S7: React.FC<T> = ({t}) => {
         <Layer v={v}>
           <rect x={-100} y={ys + 80} width={2200} height={700} fill="url(#pMarble)" stroke={INK} strokeWidth={4} />
           <path d={`M-100 ${ys + 420}Q500 ${ys + 460} 1000 ${ys + 430}T2100 ${ys + 440}`} stroke="#d8ccbc" strokeWidth={3} fill="none" />
+          <CounterProps t={t} x={1640} y={ys + 640} />
           <Slip x={xs} y={ys} s={s} text={sh.slice(0, 25)} look={(i) => (i >= START + 3 ? {c: mixc2(wrong(Math.floor((i - START) / 3) - 1)), dy: Math.sin(t * 9 + i) * 3 * wrong(Math.floor((i - START) / 3) - 1)} : undefined)} />
           {[0, 1, 2, 3, 4, 5].map((i) => (
             <Bracket key={i} x={xs + (START + 3 * i) * s} y={ys} s={s} c={i === 0 ? GOLDC : wrong(i - 1) > 0.5 ? '#e0344e' : GOLDC} />
@@ -855,10 +859,10 @@ const S7: React.FC<T> = ({t}) => {
             <path d="M0 0L-16 -28H16Z" fill="#e0344e" stroke={INK} strokeWidth={3} />
           </g>
         </Layer>
-        <Card t={t} a={W(7, 'reading')} b={fs - 0.1} x={960} y={130} s={54} c="#e0344e">
+        <Card t={t} a={W(7, 'reading')} b={fs - 0.1} x={760} y={930} s={60} c="#e0344e">
           the reading frame slips
         </Card>
-        <Pop t={t} a={fs} b={l3 - 0.3} x={960} y={150} s={110} c="#fff" edge="#e0344e" r={-3}>
+        <Pop t={t} a={fs} b={l3 - 0.3} x={760} y={930} s={120} c="#fff" edge="#e0344e" r={-3}>
           FRAMESHIFT
         </Pop>
       </g>
@@ -920,16 +924,16 @@ const S8: React.FC<T> = ({t}) => {
     const [lx, ly] = at('kabir_stand', 900, 1100, 700, 60, 430),
       [rx, ry] = at('kabir_stand', 900, 1100, 700, 830, 430);
     const p = pr(t, hand - 0.2, hand + 1.0, eio);
-    const sx = mix(1500, (lx + rx) / 2, p),
-      sy = mix(780, ly + 40, p) + Math.sin(p * Math.PI) * 80;
+    const sx = mix(1500, rx - 30, p),
+      sy = mix(780, ry - 26, p) - Math.sin(p * Math.PI) * 40;
     return (
       <g>
         <Paint />
         <Set id="kitchen" v={v}>
           <Person t={t} id="kabir_stand" x={900} y={1100} gh={700} mood={t > hand + 1 ? 'calm' : 'worry'} lx={0.6} ly={0.1} />
           <Person t={t} id="rukmini_stand" x={1560} y={1090} gh={720} mood="calm" lx={-0.6} />
-          <g transform={`translate(${sx} ${sy}) rotate(${(1 - p) * -14})`}>
-            <Slip x={-mix(140, (rx - lx) / 2 - 20, p)} y={0} s={mix(20, 50, p)} text={RNA.slice(0, 15)} n={Math.round(mix(14, 13, p))} tail={0.3} />
+          <g transform={`translate(${sx} ${sy}) rotate(${-14 + p * 4})`}>
+            <Slip x={-100} y={0} s={25} text={RNA.slice(0, 8)} tail={0.3} />
           </g>
         </Set>
       </g>
@@ -947,14 +951,14 @@ const S8: React.FC<T> = ({t}) => {
         <Place id="kitchen" v={v} d={0.3} />
         <Layer v={v}>
           <rect x={-100} y={740} width={2200} height={600} fill="url(#pMarble)" stroke={INK} strokeWidth={4} />
-          <CounterProps t={t} x={1560} y={800} />
+          <CounterProps t={t} x={1680} y={1010} />
           <Slip x={x0} y={680} s={s} text="GCUGAGUUU" look={(i) => (i === 4 ? {flip: ch, glow: 0.7} : i >= 3 && i < 6 ? {glow: 0.4} : undefined)} />
           <Bracket x={x0 + 3 * s} y={680} s={s} />
           <path d="M960 600V470" stroke="#c9a878" strokeWidth={6} strokeDasharray="8 8" />
           <Bead x={960} y={370} r={90} k={ch > 0.5 ? 7 : 3} />
-          <Txt x={1080} y={390} s={60} c={ch > 0.5 ? '#e0344e' : NAVY} anchor="start">
+          <text x={1080} y={392} fontFamily={fontFamily} fontWeight={800} fontSize={64} fill={ch > 0.5 ? '#b3203a' : NAVY} stroke="#fffaf0" strokeWidth={12} paintOrder="stroke">
             {ch > 0.5 ? 'valine' : 'glutamate'}
-          </Txt>
+          </text>
         </Layer>
         <Card t={t} a={wr} x={960} y={150} s={56} c={NAVY}>
           one changed letter
@@ -981,7 +985,7 @@ const S8: React.FC<T> = ({t}) => {
               y = 410 + rnd(i * 3) * 260;
             return i === 5 ? null : <Blood key={i} x={x} y={y} r={46} a={rnd(i) * 40} />;
           })}
-          <Blood x={mix(820, 1080, pr(t, hae, LE(8) + 0.6, lin))} y={560 + sn(t, 3) * 20} r={58} a={-10 + sn(t, 4) * 6} sick />
+          <Blood x={mix(820, 1080, pr(t, hae, LE(8) + 0.6, lin))} y={560 + sn(t, 3) * 20} r={80} a={-10 + sn(t, 4) * 6} sick />
         </g>
         <circle cx={960} cy={540} r={404} fill="none" stroke={GOLDC} strokeWidth={10} />
       </g>
@@ -1068,7 +1072,7 @@ const S9: React.FC<T> = ({t}) => {
           </g>
         )}
       </Layer>
-      <Point t={t} a={rib} b={wai} x={proj(v, 960, 280)[0]} y={proj(v, 960, 280)[1] - 70} dx={0} dy={-120} s={56} c="#fff7e2">
+      <Point t={t} a={rib} b={wai} x={proj(v, 960, 280)[0]} y={proj(v, 960, 280)[1]} dx={-430} dy={-60} s={56} c="#fff7e2">
         RIBOSOME
       </Point>
       <NotScale o={pr(t, rib, rib + 0.4) * (1 - pr(t, wai, wai + 0.3))} />
@@ -1452,26 +1456,28 @@ const S13: React.FC<T> = ({t}) => {
   const peel = pr(t, kab - 0.2, kab + 0.6, ei);
   const s = 60,
     x0 = 260,
-    y0 = 820;
+    y0 = 990;
   const kc = (t - mol) * 2;
   return (
     <g>
       <Paint />
       <Set id="archive" v={v}>
-        <Slip x={x0 - Math.max(0, kc) * 3 * s} y={y0} s={s} text={RNA + RNA} />
         {peel < 1 && (
           <g transform={`translate(1200 1100) scale(${1 - peel} 1) rotate(${peel * 8}) translate(-1200 -1100)`}>
             <Person t={t} id="kabir_stand" x={1200} y={1100} gh={700} mood="happy" lx={-0.4} />
           </g>
         )}
-        {peel > 0 && peel < 1 && <path d={`M${1200 - (1 - peel) * 300} 400V1100`} stroke="#fff" strokeWidth={6} opacity={0.8} />}
+        <Slip x={x0 - Math.max(0, kc) * 3 * s} y={y0} s={s} text={RNA + RNA} />
         {t > mol - 0.3 && (
           <g opacity={pr(t, mol - 0.3, mol + 0.3)}>
             {/* the ribosome as molecules really are: two rounded parts, no stove, no cook */}
             <g transform={`translate(960 ${y0})`} stroke={INK} strokeWidth={5}>
-              <ellipse cy={-110} rx={190} ry={120} fill="#c9a6ff" />
-              <ellipse cy={40} rx={150} ry={70} fill="#9ad6ff" />
-              <ellipse cx={-60} cy={-150} rx={50} ry={22} fill="#fff" opacity={0.4} stroke="none" />
+              <path d="M-190 -100Q-200 -230 -60 -240Q20 -270 100 -230Q210 -210 195 -100Q180 -10 0 -6Q-170 -10 -190 -100Z" fill="url(#pLobeA)" />
+              <path d="M-150 30Q-160 -40 -40 -40H60Q160 -40 150 30Q130 100 0 104Q-130 100 -150 30Z" fill="url(#pLobeB)" />
+              {[[-90, -170], [30, -200], [120, -130], [-140, -90]].map(([a, b], i) => (
+                <circle key={i} cx={a} cy={b} r={16} fill="#fff" opacity={0.25} stroke="none" />
+              ))}
+              <ellipse cx={-70} cy={-190} rx={50} ry={20} fill="#fff" opacity={0.45} stroke="none" transform="rotate(-15 -70 -190)" />
             </g>
             {[0, 1].map((i) => {
               const q = ((t - mol) * 0.6 + i * 0.5) % 1;

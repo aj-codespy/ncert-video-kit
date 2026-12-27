@@ -83,6 +83,16 @@ export const Paint: React.FC = () => (
       <stop offset=".55" stopColor="#ffb020" />
       <stop offset="1" stopColor="#e2620e" />
     </radialGradient>
+    <radialGradient id="pLobeA" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stopColor="#f1e4ff" />
+      <stop offset=".55" stopColor="#c9a6ff" />
+      <stop offset="1" stopColor="#8a5fd0" />
+    </radialGradient>
+    <radialGradient id="pLobeB" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stopColor="#e6f7ff" />
+      <stop offset=".55" stopColor="#9ad6ff" />
+      <stop offset="1" stopColor="#4a92c8" />
+    </radialGradient>
     <radialGradient id="pWarm" cx=".5" cy=".5" r=".6">
       <stop offset="0" stopColor="#fff4cf" />
       <stop offset=".7" stopColor="#ffd98a" />
@@ -199,7 +209,7 @@ export const Tiger: React.FC<{t: number; x: number; y: number; w: number; grow?:
               y={250 - q * 220}
               fontFamily={fontFamily}
               fontWeight={800}
-              fontSize={40 + q * 50}
+              fontSize={64 + q * 70}
               fill="#fffaf0"
               stroke={NAVY}
               strokeWidth={6}
@@ -487,7 +497,7 @@ export const Book: React.FC<{t: number; x: number; y: number; w: number; open?: 
     );
   };
   return (
-    <g transform={`translate(${x} ${y}) rotate(${tilt})`}>
+    <g transform={`translate(${x - (pw / 2) * (1 - cl(open * 2))} ${y}) rotate(${tilt})`}>
       <ellipse cy={h / 2 + 10} rx={w * 0.55} ry={16} fill="#5a3010" opacity={0.25} />
       {open > 0.02 && (
         <g opacity={cl(open * 4)}>
@@ -706,7 +716,7 @@ export const Window: React.FC<{t: number; x: number; y: number; r: number; o?: n
       <g transform={`translate(${((t * 40 + seed * 80) % (r * 1.6)) - r * 0.8} ${r * 0.62}) scale(${r / 420})`}>
         <Waiter t={t} x={0} y={0} badge="UAC" k={seed} />
       </g>
-      <g transform={`translate(0 ${-r * 0.1}) scale(${r / 300})`}>
+      <g transform={`translate(0 ${-r * 0.12}) scale(${r / 190})`}>
         <Book t={t} x={0} y={0} w={180} open={0} title="CODE" />
       </g>
     </g>
