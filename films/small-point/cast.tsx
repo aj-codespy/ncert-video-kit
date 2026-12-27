@@ -104,13 +104,13 @@ const KAP = {skin: '#d99a6c', brow: '#7d6b66'},
   BHA = {skin: '#d2905f'},
   ZOY = {skin: '#d9946a', brow: '#2a1a1a'};
 export const POSES = {
-  kapoor_sit: {k: 0.95, skin: KAP.skin, hand: [455, 470], f: {e: [[302, 172], [352, 168]], r: 11, brows: true, brow: KAP.brow, mouth: [334, 232, 24], blush: true}},
-  kapoor_stand: {k: 0.95, skin: KAP.skin, hand: [60, 330], f: {e: [[372, 168], [432, 168]], r: 12, brows: true, brow: KAP.brow, mouth: [402, 230, 28], blush: true}},
-  bhalla_smile: {k: 1, skin: BHA.skin, hand: [900, 440], f: {e: [[466, 152], [551, 152]], r: 13, brows: false, mouth: [510, 256, 34]}},
+  kapoor_sit: {k: 0.95, skin: KAP.skin, hand: [455, 470], f: {e: [[302, 172], [352, 168]], r: 13, brows: true, brow: KAP.brow, mouth: [334, 232, 32], blush: true}},
+  kapoor_stand: {k: 0.95, skin: KAP.skin, hand: [60, 330], f: {e: [[372, 168], [432, 168]], r: 15, brows: true, brow: KAP.brow, mouth: [402, 232, 40], blush: true}},
+  bhalla_smile: {k: 1, skin: BHA.skin, hand: [900, 440], f: {e: [[466, 152], [551, 152]], r: 16, brows: false, mouth: [510, 258, 46]}},
   bhalla_bow: {k: 1, skin: BHA.skin, hand: [80, 600], f: {e: [[272, 213], [345, 190]], r: 0, brows: false, mouth: null}},
-  bhalla_shock: {k: 1, skin: BHA.skin, f: {e: [[374, 108], [452, 131]], r: 14, brows: false, mouth: [392, 228, 30]}},
-  zoya_point: {k: 0.8, skin: ZOY.skin, hand: [762, 62], f: {e: [[300, 170], [354, 165]], r: 12, brows: true, brow: ZOY.brow, mouth: [330, 228, 24], blush: true}},
-  zoya_sit: {k: 0.8, skin: ZOY.skin, f: {e: [[318, 252], [400, 252]], r: 14, brows: true, brow: ZOY.brow, mouth: [359, 312, 30], blush: true}},
+  bhalla_shock: {k: 1, skin: BHA.skin, f: {e: [[374, 108], [452, 131]], r: 16, brows: false, mouth: [392, 230, 36]}},
+  zoya_point: {k: 0.8, skin: ZOY.skin, hand: [762, 62], f: {e: [[300, 170], [354, 165]], r: 13.5, brows: true, brow: ZOY.brow, mouth: [330, 230, 34], blush: true}},
+  zoya_sit: {k: 0.8, skin: ZOY.skin, f: {e: [[318, 252], [400, 252]], r: 16.5, brows: true, brow: ZOY.brow, mouth: [359, 314, 42], blush: true}},
 } satisfies Record<string, Pose>;
 export type Id = keyof typeof POSES;
 const RULER = 1425; // Mr Bhalla standing, in picture pixels
@@ -172,9 +172,8 @@ const PFace: React.FC<{t: number; id: Id; mood: Mood; lx: number; ly: number; se
           const bha = id.startsWith('bhalla');
           if (sh) return <ellipse cx={X} cy={Y} rx={w * 0.26} ry={w * (0.36 + 0.03 * sn(t, 0.4))} fill="#5e1b2a" stroke="#3a0f18" strokeWidth={2} />;
           if (la) return <Laugh x={X} y={Y - w * 0.15} w={w * 1.2} h={w * 0.7} />;
-          if (bha && mood !== 'happy') return null;
           if (wo) return <path d={`M${X - w / 2} ${Y}q${w / 6} ${-w / 5} ${w / 3} 0t${w / 3} 0t${w / 3} 0`} stroke="#7a2a30" strokeWidth={w * 0.13} fill="none" strokeLinecap="round" />;
-          const bend = mood === 'happy' || mood === 'smug' ? 0.45 : sl ? 0.3 : 0.25;
+          const bend = mood === 'happy' || mood === 'smug' ? 0.45 : sl ? 0.3 : bha ? 0.35 : 0.25;
           return (
             <path
               d={sl ? `M${X - w / 2} ${Y + w * 0.05}Q${X} ${Y + w * bend} ${X + w / 2} ${Y - w * 0.18}` : `M${X - w / 2} ${Y}Q${X} ${Y + w * bend} ${X + w / 2} ${Y}`}
