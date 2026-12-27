@@ -1,5 +1,126 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "ivory white, pale pearl blue, soft sky blue, butter yellow, fresh leaf green, honey-coloured wood, silver, navy for small accents. Red, pink, orange and coral are reserved: they appear nowhere unless one single scene asks for red by name",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "TOP ROW: the first five drawings are the same person, TARA, a painter: an Indian woman of twenty-five, slim, warm brown skin, glossy black hair in a neat chin-length wavy bob, a crisp ivory-white shirt with the sleeves rolled to the elbow, a long clean denim-blue painter's apron over it, slim white trousers, white sneakers. The sixth drawing of the top row and the first three drawings of the bottom row are the same person, THE COOK: an Indian man of fifty, tall and dignified, warm brown skin, clean-shaven, short neat black hair with grey temples, a tall white chef's hat, a spotless white double-breasted chef's jacket with navy buttons, navy trousers, polished black shoes. The last three drawings of the bottom row are the same person, THE MAHARANI: an elegant Indian lady of sixty, upright, warm brown skin, black hair with one silver streak in a low round bun, a pale grey-blue silk saree with a narrow silver border draped over her left shoulder, a long-sleeved ivory blouse, a pearl necklace, small pearl earrings, flat silver sandals. All are polished, well-groomed, good-looking and stylish, with a big round head and clean elegant clothes. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no brushes, palettes, trays, cups, telephones, umbrellas, furniture or ground drawn. Clear gaps between arms and body. No green, red, pink or orange anywhere on them, no paint stains. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "paint",
+     "draw": "Tara seen from the side facing right, on tiptoe, the near arm stretched high and forward with a closed fist as if holding a long paintbrush against a tall wall, the other arm held back for balance"
+    },
+    {
+     "name": "think",
+     "draw": "Tara standing, turned three-quarters to the right, leaning back a little, head tilted, one hand at her chin, the other arm folded across her waist"
+    },
+    {
+     "name": "gasp",
+     "draw": "Tara standing, facing the viewer, knees a little bent, both hands on top of her head, elbows wide"
+    },
+    {
+     "name": "point",
+     "draw": "Tara standing, turned three-quarters to the right, one straight arm stretched out to the right at shoulder height with a pointing finger, the other hand on her hip, sure of herself"
+    },
+    {
+     "name": "mix",
+     "draw": "Tara standing, facing the viewer, one forearm held flat in front of her waist with an open palm as if carrying a paint palette, the other fist just above it as if stirring with a brush, chin up"
+    },
+    {
+     "name": "phone",
+     "draw": "the cook standing, turned three-quarters to the left, one closed fist held against his ear as if holding a telephone, the other hand cupped beside his mouth, leaning forward, delighted to share news"
+    },
+    {
+     "name": "serve",
+     "draw": "the cook seen from the side walking to the right, back very straight, both forearms stretched forward at waist height with open palms turned up as if carrying a tray, chin lifted to look up"
+    },
+    {
+     "name": "stare",
+     "draw": "the cook standing, seen from the side facing right, both hands folded behind his back, leaning forward from the hips, chin pushed out, studying something very closely"
+    },
+    {
+     "name": "bow",
+     "draw": "the cook seen from the side facing right, in a very deep formal bow, back flat like a table, both forearms still stretched forward with open palms turned up as if carrying a tray, hat firmly on"
+    },
+    {
+     "name": "regal",
+     "draw": "the Maharani standing very upright, facing the viewer, shoulders back, both hands folded in front of her waist"
+    },
+    {
+     "name": "admire",
+     "draw": "the Maharani standing, seen from the side facing right, head lifted to look up at something high, one hand resting on her pearl necklace, the other arm relaxed"
+    },
+    {
+     "name": "stroll",
+     "draw": "the Maharani walking towards the viewer, turned slightly to the right, one closed fist raised beside her shoulder as if holding an umbrella handle upright, the other hand giving a small wave"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four are parts of the same sunny, well-kept Indian palace: ivory walls, scalloped arches, pale marble, honey-coloured wood. No red, pink or orange anywhere, no paintings and no picture frames anywhere.",
+   "items": [
+    {
+     "name": "gallery",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a grand palace gallery seen exactly straight on: one huge plain smooth pearl-white wall filling the whole middle, completely EMPTY, slim ivory columns and tall arched windows with morning sun only at the far left and far right edges, a potted palm at the left, a low wooden step ladder standing far right, polished pale marble floor across the bottom fifth"
+    },
+    {
+     "name": "doors",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "the same gallery looking the other way, towards its entrance: a pair of very tall carved ivory double doors standing wide open in the centre, bright daylight and a soft garden behind them, a wide plain EMPTY ivory wall above the doors, no clock, an empty brass umbrella stand at the right, a long pale blue carpet running towards the viewer over marble"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a large elegant palace kitchen seen side-on: cream and pale-blue tiles, gleaming silver pots on a high rail, big window with sunlight, bowls of lemons and herbs on a long honey-coloured wooden counter that crosses the bottom quarter, an EMPTY pale wall in the middle, no telephone"
+    },
+    {
+     "name": "drive",
+     "inset": 0.03,
+     "draw": "the palace seen from its garden gate: a very wide straight pale stone path running from the bottom edge up to white palace steps and arches in the distance, clipped green hedges, lawns, silver fountains and tall trees along both sides, a huge light sky with soft pearly clouds, the whole path EMPTY"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "table",
+     "inset": 0.03,
+     "draw": "a painter's large white enamel worktable seen from straight above in clear daylight: the whole wide middle plain, white and EMPTY, and only along the outer edges a few glass jars of water, clean brushes, a folded pale blue cloth and small dishes of pale blue, ivory, butter-yellow and green paint, no red, pink or orange"
+    },
+    {
+     "name": "poppies",
+     "inset": 0.03,
+     "draw": "this is the one scene that asks for red: an endless sunny field so densely packed with fully open bright scarlet-red poppies that the flowers touch and overlap everywhere and hardly any green shows between them, seen from slightly above, filling the picture from the bottom edge up to a thin strip of clear pale-blue sky at the very top, no other flowers, no animals"
+    },
+    {
+     "name": "lake",
+     "inset": 0.03,
+     "draw": "a calm, dreamy, misty morning lake painted only in very pale grey-blues, pearl and white: layered soft blue hills far behind, a low elegant white arched footbridge crossing the right half at middle height with its top EMPTY, smooth pale water filling the lower half, everything gentle and low in contrast but light and luminous, no birds, no strong colour, nothing dark"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a formal palace sculpture garden seen exactly side-on: a perfectly flat smooth light-green lawn across the bottom third, completely EMPTY, one low white marble plinth exactly in the centre, a long clipped hedge and a row of round trees far behind, a wide open light-blue sky with small clouds, no red, pink or orange"
+    }
+   ]
+  }
+ ]
 }

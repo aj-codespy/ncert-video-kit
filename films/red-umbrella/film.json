@@ -1,19 +1,57 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Why Does Everyone Look at the Red Umbrella First?",
  "chapter": "8-hekr1-15",
- "topic": "",
+ "topic": "Principles of Visual Art and Design",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-female",
  "speed": 1.05,
+ "budget": 2,
+ "ending": 7,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "Contrast: the eye goes to what is different from its surroundings",
+  "Emphasis: choosing one thing and making it stand out",
+  "Balance: visual weight on both sides, symmetrical or asymmetrical",
+  "Hierarchy: the order of importance in a picture"
+ ],
+ "mustSay": [
+  "contrast",
+  "emphasis",
+  "visual weight",
+  "balance",
+  "symmetrical balance",
+  "asymmetrical balance",
+  "hierarchy"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.5,
+  "0": 0.9,
+  "7": 0.9,
+  "9": 1.4,
+  "11": 0.8,
+  "13": 0.9,
+  "17": 0.9,
+  "19": 1.0,
+  "20": 1.0
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a dry, elegant comedy about a painting in a sunny Indian palace, in an animated art explainer, no vocals, 106 BPM, D major. Small chamber group: pizzicato strings, clarinet, santoor, light tabla, celesta, a soft muted trumpet for the grand lady. One tiny celesta motif of three notes belongs to the umbrella and keeps coming back. 0-12s stately and grand, interrupted by the three notes; 12-50s sly, tiptoeing, a politely ticking clock; 50-85s curious and clear, a little questioning; 85-105s every instrument at once, comically too much, then a sudden stop; 105-135s one single warm melody over almost nothing; 135-180s a gentle see-saw between low and high instruments, first lopsided, then mirrored, then many small plucks; 180-200s everything falls into place, the three notes return softly; 200-215s hushed, wide and proud; 215-240s light rain-like plucks, a happy walk home, ending on the three celesta notes.",
+  "dips": [
+   {
+    "from": "9:quickly",
+    "to": "9:end",
+    "level": 0.35
+   },
+   {
+    "from": "19:doors",
+    "to": "19:end",
+    "level": 0.4
+   },
+   {
+    "from": "21:who",
+    "to": "21:end",
+    "level": 0.4
+   }
+  ]
  }
 }
