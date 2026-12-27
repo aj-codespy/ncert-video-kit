@@ -191,9 +191,9 @@ const S1: React.FC<T> = ({t}) => {
       </g>
       {items.map((it) => it.el)}
       <Glints t={t} pts={[pj(-0.36, 2)[0] + 20, pj(0.36, 3.1)[0] - 10].map((x, i) => [x, pj(0, 2 + i)[1] - 20] as [number, number])} r={22} />
-      {c1 !== null && <Word x={960} y={190} s={110} c={SAFFRON}>{`${c1} plates`}</Word>}
-      {c2 !== null && <Word x={960} y={190} s={110} c={ROYAL}>{`${c2} glasses`}</Word>}
-      {c3 !== null && <Word x={960} y={190} s={110} c="#7a8391">{`${c3} candlesticks`}</Word>}
+      {c1 !== null && <Word x={960} y={190} s={110} c={SAFFRON}>{`${c1} plate${c1 === 1 ? '' : 's'}`}</Word>}
+      {c2 !== null && <Word x={960} y={190} s={110} c={ROYAL}>{`${c2} glass${c2 === 1 ? '' : 'es'}`}</Word>}
+      {c3 !== null && <Word x={960} y={190} s={110} c="#7a8391">{`${c3} candlestick${c3 === 1 ? '' : 's'}`}</Word>}
       {t > ma - 0.3 && t < q + 0.2 && (
         <g transform={`translate(1600 ${270}) scale(${popIn(t, ma - 0.3) * (1 - pr(t, q - 0.1, q + 0.2))})`}>
           <circle r={165} fill="#fff8ea" stroke={NAVY} strokeWidth={6} />
@@ -437,9 +437,9 @@ const S4: React.FC<T> = ({t}) => {
     gp = W(4, 'grip');
   const macro = t > th - 0.1;
   if (!macro) {
-    const v = fly(t, [[L(4) - 0.4, 960, 640, 1.2], [un, 1000, 700, 1.35], [th, 1080, 700, 1.4]]);
+    const v = fly(t, [[L(4) - 0.4, 960, 640, 1.2], [un, 1000, 690, 1.26], [nc, 1060, 690, 1.2], [th, 1060, 690, 1.2]]);
     const push = pr(t, un + 0.1, un + 0.5, back),
-      slide = pr(t, un + 0.2, un + 1.1, eo) * 260 * (1 - pr(t, nc + 0.4, th - 0.2, eio));
+      slide = pr(t, un + 0.2, un + 1.1, eo) * 160 * (1 - pr(t, nc + 0.4, th - 0.2, eio));
     return (
       <g>
         <Paint />
@@ -452,12 +452,12 @@ const S4: React.FC<T> = ({t}) => {
           {/* nothing on the other side */}
           {t > nc - 0.1 && (
             <g opacity={pr(t, nc - 0.1, nc + 0.2) * (1 - pr(t, th - 0.5, th - 0.2))}>
-              <Force x={PX + PS / 2 + 330 + slide} y={PY - 10} ang={180} len={290} c={ROSE} w={46} dash />
-              <g transform={`translate(${PX + PS / 2 + 185 + slide} ${PY - 10}) scale(${popIn(t, nc)})`} strokeLinecap="round">
+              <Force x={PX + PS / 2 + 300 + slide} y={PY - 10} ang={180} len={260} c={ROSE} w={46} dash />
+              <g transform={`translate(${PX + PS / 2 + 170 + slide} ${PY - 10}) scale(${popIn(t, nc)})`} strokeLinecap="round">
                 <path d="M-60 -60L60 60M60 -60L-60 60" stroke="#fff" strokeWidth={40} />
                 <path d="M-60 -60L60 60M60 -60L-60 60" stroke={NAVY} strokeWidth={22} />
               </g>
-              <Word x={PX + PS / 2 + 185 + slide} y={PY - 110} s={50} c={NAVY}>
+              <Word x={PX + PS / 2 + 170 + slide} y={PY - 110} s={50} c={NAVY}>
                 nothing
               </Word>
             </g>
@@ -580,7 +580,7 @@ const S5: React.FC<T> = ({t}) => {
   const fx = fallen ? mix(plx, catchX, pr(t, tf, ca - 0.05, eo)) : plx,
     fy = fallen ? mix(STOP - 8, catchY, fallP) : STOP - 8,
     fa = fallen ? 150 * pr(t, tf, ca - 0.05) * (back2 ? 0 : 1) : 0;
-  const bx = t < ed - 0.3 ? -500 : mix(-500, catchX - 188, pr(t, ed - 0.3, ed + 0.3, eo)) + (t > ed + 0.3 && t < ca - 0.2 ? sn(t, 0.5) * 6 : 0);
+  const bx = t < ed - 0.3 ? 240 : mix(240, catchX - 188, pr(t, ed - 0.3, ed + 0.3, eo)) + (t > ed + 0.3 && t < ca - 0.2 ? sn(t, 0.5) * 6 : 0);
   const pullX = edgeX + 10 + dx;
   const v = back2 ? fly(t, [[nt - 0.1, 800, 620, 1.35], [LE(5) + 0.6, 760, 600, 1.45]]) : knock(fly(t, [[L(5) - 0.4, 980, 640, 1.15], [sl, 1000, 650, 1.25], [ed, 1080, 680, 1.4], [ov, 1100, 700, 1.3], [ca, 1060, 700, 1.32]]), t, ca - 0.15, 12);
   const [fx2] = at('tara_pull', 0, 0, 760, 190, 510);
@@ -601,9 +601,14 @@ const S5: React.FC<T> = ({t}) => {
           {back2 ? (
             <Actor t={t} id="bhandari_proud" x={640} y={SF + 14} h={760} look="smug" lx={0.6} />
           ) : (
-            t > ed - 0.3 && <Actor t={t} id="bhandari_catch" x={bx} y={SF + 20} h={760} look={t > ca - 0.1 ? 'calm' : t > ov ? 'shock' : 'sour'} lx={0.6} ly={t > ov ? -0.6 : 0} />
+            t < ed - 0.3 ? (
+              <Actor t={t} id="bhandari_proud" x={240} y={SF + 14} h={760} look={t > W(5, 'rides') ? 'shock' : 'sour'} lx={0.8} a={sn(t, 1.1) * 1.2} />
+            ) : (
+              <Actor t={t} id="bhandari_catch" x={bx} y={SF + 20} h={760} look={t > ca - 0.1 ? 'calm' : t > ov ? 'shock' : 'sour'} lx={0.6} ly={t > ov ? -0.6 : 0} />
+            )
           )}
           <Poof t={t} a={ed + 0.25} x={catchX - 300} y={SF + 10} r={110} n={9} c="#fff3dc" />
+          <Poof t={t} a={ed - 0.3} x={240} y={SF + 10} r={90} n={7} c="#fff3dc" seed={4} />
           <Glints t={t} pts={t > nt ? [[SX + 60, STOP - 30], [SX - 50, STOP - 20]] : []} r={26} />
         </Layer>
       </Pantry>
@@ -771,7 +776,7 @@ const S8: React.FC<T> = ({t}) => {
         {t > wh - 0.1 && (
           <g opacity={pr(t, wh - 0.1, wh + 0.2)}>
             <Force x={330} y={560} ang={0} len={300} c={ROSE} w={60} dash />
-            <Word x={470} y={450} s={150} c="#fff" edge={ROSE}>
+            <Word x={470} y={450} s={150} c="#fff" edge={ROSE} o={1 - pr(t, no - 0.2, no)}>
               ?
             </Word>
             {t > no && (
@@ -867,8 +872,8 @@ const S9: React.FC<T> = ({t}) => {
             )}
           </g>
         )}
-        {phase === 2 && (
-          <g>
+        {phase >= 2 && (
+          <g opacity={phase === 3 ? 1 - pr(t, ne + 0.4, ne + 1.2) : 1}>
             <path d={`M600 ${mY - 2}H${mX}`} stroke="#fff" strokeWidth={6} strokeDasharray="20 16" opacity={0.8} />
             <rect x={KX} y={mY - 92} width={120} height={96} rx={12} fill="#e7c49d" stroke="#5b3a22" strokeWidth={5} />
             <path d={`M${KX + 12} ${mY - 78}h96`} stroke="#fff1dc" strokeWidth={6} />
@@ -879,8 +884,8 @@ const S9: React.FC<T> = ({t}) => {
                 same speed
               </Word>
             )}
-            {mstop && <Force x={KX - 10} y={mY - 50} ang={180} len={170} p={pr(t, kerb, kerb + 0.3, back)} c={ROSE} w={34} />}
-            {mstop && (
+            {mstop && phase === 2 && <Force x={KX - 10} y={mY - 50} ang={180} len={170} p={pr(t, kerb, kerb + 0.3, back)} c={ROSE} w={34} />}
+            {mstop && phase === 2 && (
               <Word x={KX - 120} y={mY - 170} s={50} c={ROSE} o={pr(t, kerb, kerb + 0.3)}>
                 unbalanced force
               </Word>
@@ -1166,7 +1171,7 @@ const S12: React.FC<T> = ({t}) => {
   const go = two + 0.05,
     gone = t > go;
   const [fx] = at('tara_pull', 0, 0, 640, 190, 510);
-  const v = knock(fly(t, [[L(12) - 0.4, 980, 600, 1.03], [go, 980, 600, 1.03], [sa, 960, 560, 1.06], [hu, 700, 640, 1.15], [ex + 0.5, 300, 660, 1.3], [ba + 0.6, 480, 690, 1.45], [LE(12) + 0.6, 520, 640, 1.3]]), t, go, 10);
+  const v = knock(fly(t, [[L(12) - 0.4, 980, 600, 1.03], [go, 980, 600, 1.03], [sa, 960, 560, 1.06], [hu, 760, 600, 1.12], [ex + 0.5, 420, 560, 1.25], [ba + 0.6, 520, 590, 1.32], [LE(12) + 0.6, 560, 560, 1.22]]), t, go, 10);
   const tug = gone ? 1 : 0;
   return (
     <g>
@@ -1308,7 +1313,7 @@ const S14: React.FC<T> = ({t}) => {
       <Terrace t={t} v={v} />
       <Layer v={v} d={0.4}>
         {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
-          <Burst key={i} t={t} a={ne + 0.2 + i * 0.55} x={600 + rnd(i * 3) * 800} y={260 + rnd(i * 7) * 200} r={200 + rnd(i) * 120} c={['#ffb000', '#ff3d8b', '#3d7bff'][i % 3]} seed={i} />
+          <Burst key={i} t={t} a={nv - 0.4 + i * 0.5} x={600 + rnd(i * 3) * 800} y={260 + rnd(i * 7) * 200} r={200 + rnd(i) * 120} c={['#ffb000', '#ff3d8b', '#3d7bff'][i % 3]} seed={i} />
         ))}
       </Layer>
       <Layer v={v}>
