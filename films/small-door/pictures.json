@@ -1,0 +1,120 @@
+{
+ "palette": "warm cream and white walls, turquoise painted wood, marigold yellow and raspberry pink for people, coral, clear sky blue and soft violet kept for small accents, navy for tiny accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "TOP ROW: five drawings of THE GIRL. BOTTOM ROW: one more drawing of THE GIRL, then three drawings of THE AUNT, then one drawing of THE GUEST. THE GIRL: an Indian girl of fifteen, glossy black hair in one thick side braid over her left shoulder with a white band at the end, a raspberry-pink knee-length cotton kurta with sleeves to the elbow and a thin white line at the neck, white slim trousers, white sneakers. THE AUNT: a tall elegant Indian woman of about forty-five, black wavy hair in a chin-length bob with one silver streak at the front, a marigold-yellow silk shirt with the sleeves neatly rolled to the elbow, wide ivory trousers, small round gold earrings, tan leather loafers. THE GUEST: a tall slim Indian man of about thirty, short neat black hair, a trimmed beard, a sky-blue linen jacket over a white shirt, cream trousers, tan leather shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no tiles, brushes, flowers, ladders, bags or furniture drawn. Clear gaps between arms and body. No green anywhere. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "reach",
+     "draw": "the girl, standing on tiptoe, turned three-quarters to the right, both arms stretched up high in front of her with palms forward as if pressing something onto a wall above her head"
+    },
+    {
+     "name": "paint",
+     "draw": "the girl, seen from the side facing right, leaning forward from the waist, one hand held out in front of her at waist height with thumb and fingertips together as if holding a thin brush, the other arm a little back for balance, very concentrated"
+    },
+    {
+     "name": "run",
+     "draw": "the girl, seen from the side running fast to the right, long stride, one arm forward and one arm back, the braid flying behind her"
+    },
+    {
+     "name": "think",
+     "draw": "the girl, standing, facing the viewer, head tilted, one hand at her chin, the other arm folded across her waist, puzzled"
+    },
+    {
+     "name": "listen",
+     "draw": "the girl, standing very still, facing the viewer, head level, the fingertips of one hand resting on her collarbone, the other hand cupped behind her ear, listening hard"
+    },
+    {
+     "name": "tell",
+     "draw": "the girl, standing tall, turned three-quarters to the right, one arm raised and pointing up to the right with an open hand, the other hand on her hip, proud and happy"
+    },
+    {
+     "name": "argue",
+     "draw": "the aunt, seen from the side facing left, leaning forward, one hand on her hip, the other hand wagging one raised finger at something at the height of her chest, strict but funny"
+    },
+    {
+     "name": "point",
+     "draw": "the aunt, standing, turned three-quarters to the left, one arm stretched out straight in front of her at shoulder height, pointing with one finger, the other arm relaxed, amused"
+    },
+    {
+     "name": "read",
+     "draw": "the aunt, standing, turned three-quarters to the left, arms folded, chin lifted as if reading something high on a wall, head tilted a little to one side, full of doubt"
+    },
+    {
+     "name": "bow",
+     "draw": "the guest, seen from the side facing right, bending low and politely from the waist to go under something low, one hand flat on his chest, the other arm a little behind him, stepping forward"
+    }
+   ]
+  },
+  {
+   "name": "house",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "front",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the outside of a beautiful two-hundred-year-old Indian house on a sunny morning, now an elegant small hotel, seen exactly straight on: a smooth cream lime-washed wall, one small low arched doorway in the centre with a carved turquoise wooden frame, standing open with soft daylight inside, and above the doorway a wide, long, completely plain and EMPTY flat pale stone panel, big clay pots of marigolds on both sides, a little pink bougainvillea in the top corners, clean pale stone paving across the bottom quarter, no steps"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "the bright entrance hall of the same elegant old house seen exactly straight on from inside: cream walls, the same small low arched doorway with a carved turquoise frame in the centre, open onto a sunny garden, and above it a wide, long, completely plain and EMPTY flat pale stone panel, a slim console table on the far left, tall windows at both sides, a polished cream and turquoise patterned floor across the bottom quarter"
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a sunny upstairs landing with one small low turquoise wooden door in the centre, open into a bright cosy study with a desk by a window and shelves of plain books, above the door a wide completely plain EMPTY flat pale panel, cream walls, a cane chair on the far right, pale wooden floor across the bottom quarter"
+    },
+    {
+     "name": "sunroom",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "an elegant airy bedroom with a very large arched window in the centre looking east over low hills under a soft clear sky, no sun visible, white curtains tied back at the sides, cream walls with a wide EMPTY area to the left of the window, a neat white bed at the far right edge, pale wooden floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bench",
+     "inset": 0.03,
+     "draw": "a sunny craft table in a garden courtyard seen from the front and slightly above: a long pale wooden table top filling the bottom third, its middle completely clear, a few small glass jars of plain coral, blue and violet paint at the far left edge, blurred cream arches and flowering trees behind"
+    },
+    {
+     "name": "stairs",
+     "inset": 0.03,
+     "draw": "a bright sweeping white staircase with a carved turquoise handrail seen side-on, rising from the lower left to the upper right across a cream hall, tall arched windows with sunshine, potted palms, a flat pale floor along the bottom, nobody there"
+    },
+    {
+     "name": "mouth",
+     "inset": 0.03,
+     "draw": "the inside of a friendly imaginary mouth painted as a clean pastel concert hall, looking from the back out towards the front: a smooth soft pink domed ceiling, a round rosy arch far away in the centre like an open doorway full of bright daylight, two neat rows of rounded pearly-white shapes along the sides like low balconies, a smooth soft pink floor across the bottom third, wide EMPTY middle, charming and tidy, not medical"
+    },
+    {
+     "name": "bridge",
+     "inset": 0.03,
+     "draw": "a cheerful dreamlike garden terrace high among small white clouds seen exactly straight on: one path of pale stone comes in from the left and one from the right, and they meet in the centre in front of one small round-topped freestanding turquoise doorway with bright sky showing through it, soft hills far below, flat pale stone across the bottom quarter, wide clear space on both sides"
+    }
+   ]
+  }
+ ]
+}

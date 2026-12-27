@@ -1,0 +1,44 @@
+{
+ "title": "What Happens When Two Vowels Shake Hands?",
+ "chapter": "10-jhva1-03",
+ "topic": "स्‍वर (अच्) सन्धि",
+ "language": "en",
+ "voice": "british-female",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "concepts": [
+  "Dirgha sandhi: two vowels of the same kind become one long one",
+  "Guna sandhi: an a and a following u become o",
+  "Yan sandhi: a u before a different vowel becomes v, so the order matters",
+  "Undoing sandhi: finding the two words again"
+ ],
+ "mustSay": [
+  "sandhi",
+  "vowel",
+  "joining",
+  "vidyarthi",
+  "Suryodayah",
+  "svagatam"
+ ],
+ "pauses": {
+  "default": 0.65,
+  "5": 0.9,
+  "10": 0.9,
+  "13": 0.9,
+  "15": 1.1,
+  "17": 0.9,
+  "20": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a sunny comedy about a stubborn sign over a very small door, 108 BPM, D major. Santoor and nylon guitar, pizzicato strings, clarinet, light hand percussion, upright bass, small wooden clicks like tiles. 0-24s neat and hopeful, a ticking clock; 24-60s tiptoe comedy, the same four-note phrase that always has one note too many, stopping short each time; 60-82s curious and warm, a secret is told; 82-106s two clarinets in thirds that melt into one long note; 106-116s a puzzled stop; 116-148s sunrise, bright rising strings, then a proud little march that trips; 148-158s dry and patient; 158-182s very light, only plucked strings and breath, getting faster; 182-192s the four-note phrase, complete at last, full band; 192-228s easy swing played as if running backwards and tidy again; 228-246s warm and smiling, one last click of a tile and a clean final chord.",
+  "dips": [
+   {
+    "from": "15:listens",
+    "to": "16:it",
+    "level": 0.35
+   }
+  ]
+ },
+ "ending": 7.5
+}
