@@ -680,10 +680,10 @@ const S5: React.FC<T> = ({t}) => {
       </Tag>
       {t > step && t < go + 0.3 && (
         <g>
-          <Point t={t} a={step + 0.25} b={go + 0.3} x={pin(v, sp[0], sp[1])[0]} y={pin(v, sp[0], sp[1])[1] - 20} dx={-250} dy={-130} s={48} c="#ffe48a">
+          <Point t={t} a={step + 0.25} b={go + 0.3} x={pin(v, sp[0], sp[1])[0] - 50} y={pin(v, sp[0], sp[1])[1] - 36} dx={-200} dy={-114} s={48} c="#ffe48a">
             Sun
           </Point>
-          <Point t={t} a={step + 0.4} b={go + 0.3} x={pin(v, ep[0], ep[1])[0]} y={pin(v, ep[0], ep[1])[1] - 6} dx={270} dy={-120} s={48} c="#cfeaff">
+          <Point t={t} a={step + 0.4} b={go + 0.3} x={pin(v, ep[0], ep[1])[0] + 28} y={pin(v, ep[0], ep[1])[1] - 22} dx={242} dy={-104} s={48} c="#cfeaff">
             Earth
           </Point>
         </g>
@@ -1370,7 +1370,7 @@ const S10: React.FC<T> = ({t}) => {
         </g>
       }
       front={
-        <g>
+        <g opacity={1 - pr(t, rec - 0.1, rec + 0.15)}>
           <Cat t={t} x={1500} y={1064} s={1.05} lx={-0.6} ly={-0.4 + 0.4 * sn(t, 2)} tip={-7} mood="wide" flip paw={0.5 + 0.5 * sn(t, 1.1)} />
         </g>
       }
