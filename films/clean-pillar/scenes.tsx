@@ -1172,10 +1172,16 @@ const S11: React.FC<T> = ({t}) => {
         {cross && <Who t={t} id="kapoor_cross" x={700} y={1062} gh={600} mood="sour" lx={0.7} />}
         {!cross && (
           <g>
-            <path d={`M${px} ${py}Q${mix(px + 60, 1000, unwrap)} ${mix(py + 120, 620, unwrap)} ${mix(1000, 1350, unwrap)} ${mix(724, 600, unwrap)}`} stroke="#e0a030" strokeWidth={5} fill="none" />
-            {unwrap > 0.5 &&
+            <path d={`M${px} ${py}Q${mix(px + 60, 1000, unwrap)} ${mix(py + 120, 620, unwrap)} ${mix(1000, 1346, unwrap)} ${mix(724, 600, unwrap)}`} stroke="#e0a030" strokeWidth={5} fill="none" />
+            {unwrap > 0.6 && <circle cx={1000} cy={600} r={9} fill="#e5484d" stroke={INK} strokeWidth={3} />}
+            {unwrap > 0.3 &&
               [0, 1, 2].map((k) => (
-                <path key={k} d={`M${1000 + k * 100} ${590}v24`} stroke={NAVY} strokeWidth={4} opacity={pr(t, works - 0.6 + k * 0.1, works - 0.4 + k * 0.1)} />
+                <g key={k} opacity={pr(t, works - 1.2 + k * 0.25, works - 0.9 + k * 0.25)}>
+                  <rect x={1000 + k * 110} y={608} width={106} height={16} rx={8} fill={k % 2 ? '#7aa8f0' : SAPPHIRE} stroke={INK} strokeWidth={3} />
+                  <Txt x={1053 + k * 110} y={660} s={40} c={NAVY}>
+                    {String(k + 1)}
+                  </Txt>
+                </g>
               ))}
           </g>
         )}
@@ -1243,10 +1249,10 @@ const S12: React.FC<T> = ({t}) => {
         {[0, 1, 2].map((i) => {
           const a = [metal, numbers, stars][i],
             gone = pr(t, look - 0.6, look - 0.1);
-          return <Badge key={i} t={t} x={[480, 960, 1440][i]} y={mix(330, 220, pr(t, trick, trick + 0.6))} s={popIn(t, a - 0.1) * 0.85 * (1 - gone)} kind={(['metal', 'numbers', 'stars'] as const)[i]} />;
+          return <Badge key={i} t={t} x={[400, 1180, 1560][i]} y={mix(300, 230, pr(t, trick, trick + 0.6))} s={popIn(t, a - 0.1) * 0.78 * (1 - gone)} kind={(['metal', 'numbers', 'stars'] as const)[i]} />;
         })}
         {t > tire - 0.1 && t < look - 0.2 && (
-          <g transform={`translate(960 ${mix(560, 480, pr(t, trick, trick + 0.6))}) scale(${popIn(t, tire - 0.1) * (1 - pr(t, look - 0.5, look - 0.2))})`}>
+          <g transform={`translate(960 ${mix(930, 900, pr(t, trick, trick + 0.6))}) scale(${popIn(t, tire - 0.1) * (1 - pr(t, look - 0.5, look - 0.2))})`}>
             <path d="M-560 -60H560L520 0L560 60H-560L-520 0Z" fill="#e5484d" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
             <Txt x={0} y={20} s={56}>
               an age of tireless creativity
@@ -1295,7 +1301,7 @@ const S13: React.FC<T> = ({t}) => {
         <Clouds t={t} y={150} n={3} c="#ffffff" o={0.5} v={18} />
         {sweep > 0 && sweep < 1 && <Glow x={mix(160, 1700, sweep)} y={mix(520, 520, sweep) - Math.sin(sweep * Math.PI) * 150} r={200} c="#fff6c0" o={0.9} />}
         <Shimmer t={t} y0={640} y1={860} x0={500} x1={1700} n={40} c="#ffffff" o={0.45} />
-        <Who t={t} id="neel_explain" x={mix(-100, 520, pr(t, L(13) - 0.4, plan, eo))} y={1078} gh={600} />
+        <Who t={t} id="neel_explain" x={mix(-100, 520, pr(t, L(13) - 0.4, plan, eo)) + pr(t, modern, bridges, eio) * 360} y={1078} gh={600} />
       </Place>
       {t > plan - 0.2 && t < modern + 0.3 && (
         <g transform={`translate(1300 360) rotate(${-4 + sn(t, 3)}) scale(${popIn(t, plan - 0.2) * (1 - pr(t, modern, modern + 0.3))})`}>
@@ -1364,7 +1370,7 @@ const S14: React.FC<T> = ({t}) => {
       </Place>
       <Motes t={t} n={30} c="#fff3c0" o={0.6} />
       {t < brown && (
-        <g transform={`translate(960 160) scale(${popIn(t, L(14) - 0.2) * (1 - pr(t, brown - 0.3, brown))})`}>
+        <g transform={`translate(1380 150) scale(${popIn(t, L(14) - 0.2) * (1 - pr(t, brown - 0.3, brown))})`}>
           <Card x={0} y={0} w={560} text="A MONTH LATER" s={60} />
         </g>
       )}
@@ -1375,7 +1381,7 @@ const S14: React.FC<T> = ({t}) => {
       <Recap
         t={t}
         a={end + 1.6}
-        rows={['Iron rusts when it meets oxygen and water.', 'Loose rust flakes off; a tight rust skin protects.', 'Iron pillar: Chandragupta II, Gupta age.', 'Aryabhata: the Earth spins on its axis.', 'Eclipses are shadows; circle = 3.1416 × width.']}
+        rows={['Iron rusts when it meets oxygen and water.', 'Loose rust flakes off; a tight rust skin protects.', 'Iron pillar: Chandragupta II, Gupta age.', 'Aryabhata: the Earth spins on its axis.', 'Eclipses are shadows. Round a circle: 3.1416 × width.']}
       />
     </g>
   );

@@ -17,10 +17,10 @@ const POSE = {
   neel_explain: {},
   neel_shrug: {},
   neel_sit: {},
-  kapoor_point: {face: [565, 143, 33], tilt: 0, size: 0.95},
-  kapoor_cross: {face: [186, 162, 46], tilt: -10, size: 1.12},
-  kapoor_cup: {face: [393, 170, 31], tilt: 4, size: 0.95},
-  kapoor_proud: {face: [233, 159, 46], tilt: 7, size: 1.12},
+  kapoor_point: {face: [565, 143, 33], tilt: 0, size: 0.85},
+  kapoor_cross: {face: [186, 162, 46], tilt: -10, size: 1.0},
+  kapoor_cup: {face: [393, 170, 31], tilt: 4, size: 0.85},
+  kapoor_proud: {face: [233, 159, 46], tilt: 7, size: 1.0},
 } as Record<string, {face?: [number, number, number]; tilt?: number; size?: number}>;
 export type Pose = 'neel_explain' | 'neel_shrug' | 'neel_sit' | 'kapoor_point' | 'kapoor_cross' | 'kapoor_cup' | 'kapoor_proud';
 const STAND = 1345; // a standing pose is this many pixels tall on the sheet: gh means its height on screen
