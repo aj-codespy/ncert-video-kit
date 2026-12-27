@@ -686,13 +686,13 @@ export const Isle: React.FC<{which: 'greenland' | 'africa'; x: number; y: number
 
 /* ---- animals ---- */
 /** deadpan. It faces left; origin = its eye. aim = where the tail points, in degrees */
-export const Whale: React.FC<{t: number; x: number; y: number; s?: number; look?: number; ly?: number; lid?: number; swim?: number; aim?: number; flip?: boolean}> = ({t, x, y, s = 1, look = 0, ly = 0, lid = 0.44, swim = 1, aim, flip}) => {
+export const Whale: React.FC<{t: number; x: number; y: number; s?: number; look?: number; ly?: number; lid?: number; swim?: number; aim?: number; flip?: boolean; up?: boolean}> = ({t, x, y, s = 1, look = 0, ly = 0, lid = 0.44, swim = 1, aim, flip, up}) => {
   const w = sn(t, 2.8) * 5 * swim,
     tail = aim ?? w * 1.8;
   return (
     <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s}) rotate(${w * 0.16})`} strokeLinejoin="round" strokeLinecap="round" stroke="#1d4766" strokeWidth={7}>
-      {/* tail */}
-      <g transform={`translate(640 -20) rotate(${tail * 0.55})`}>
+      {/* tail; up = it stands out of the water instead, see Fluke */}
+      <g transform={`translate(640 -20) rotate(${tail * 0.55})`} display={up ? 'none' : undefined}>
         <path d="M-60 -92Q90 -66 190 -20L190 14Q60 40 -60 78Z" fill="url(#gWhale)" />
         <g transform={`translate(186 -4) rotate(${tail * 0.6})`}>
           <path d="M-14 -18Q30 -40 60 -110Q130 -170 214 -160Q176 -104 128 -64Q92 -30 78 0Q96 30 134 62Q180 100 214 150Q128 158 62 100Q30 40 -14 18Z" fill="url(#gWhale)" />
@@ -1114,7 +1114,7 @@ export const Card: React.FC<{t: number; a: number; x: number; y: number; s: numb
 };
 
 /** the bottle on flat, calm, painted water: it stands on its own mirror image. y = the water line */
-export const Dip: React.FC<{t: number; x: number; y: number; s?: number; a?: number; mood?: BMood; lx?: number; ly?: number; hat?: number; sx?: number; sy?: number; cork?: number; wake?: number; o?: number}> = ({t, x, y, s = 1, a = 8, wake = 1, o = 1, ...b}) => {
+export const Dip: React.FC<{t: number; x: number; y: number; s?: number; a?: number; mood?: BMood; lx?: number; ly?: number; hat?: number; sx?: number; sy?: number; cork?: number; wake?: number; o?: number; mirror?: number}> = ({t, x, y, s = 1, a = 8, wake = 1, o = 1, mirror = 1, ...b}) => {
   const bob = sn(t, 2.6) * 6 * s,
     lean = a + sn(t, 3.1) * 4,
     id = `dip${Math.round(s * 100)}`;
@@ -1126,7 +1126,7 @@ export const Dip: React.FC<{t: number; x: number; y: number; s?: number; a?: num
       <clipPath id={id + 'r'}>
         <rect x={-3000} y={y + 6} width={8000} height={3000} />
       </clipPath>
-      <g clipPath={`url(#${id}r)`} opacity=".34">
+      <g clipPath={`url(#${id}r)`} opacity={0.34 * mirror}>
         <g transform={`translate(0 ${2 * y}) scale(1 -1)`}>
           <Bottle t={t} x={x} y={y - 72 * s + bob} s={s} a={lean} {...b} />
         </g>
@@ -1163,7 +1163,7 @@ export const DeepWord: React.FC<{t: number; x: number; y: number; s?: number; o?
 /** the tail of the whale, standing up out of the water like a signpost. a = where it points */
 export const Fluke: React.FC<{x: number; y: number; s?: number; a?: number}> = ({x, y, s = 1, a = 0}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} stroke="#1d4766" strokeWidth={7} strokeLinejoin="round" strokeLinecap="round">
-    <path d={`M-66 260Q-50 60 ${a * 0.9 - 26} -60L${a * 0.9 + 26} -52Q60 70 70 260Z`} fill="url(#gWhale)" />
+    <path d={`M-84 450Q-50 90 ${a * 0.9 - 26} -60L${a * 0.9 + 26} -52Q50 90 116 450Z`} fill="url(#gWhale)" />
     <g transform={`translate(${a * 0.9} -60) rotate(${a})`}>
       <path d="M-26 18Q-40 -30 -104 -58Q-176 -96 -190 -170Q-120 -166 -62 -128Q-20 -100 0 -84Q20 -100 62 -128Q120 -166 190 -170Q176 -96 104 -58Q40 -30 26 18Z" fill="url(#gWhale)" />
       <path d="M-150 -134Q-100 -110 -70 -84M150 -134Q100 -110 70 -84" fill="none" stroke="#a9d3ea" strokeWidth={7} />

@@ -341,7 +341,7 @@ const S2: React.FC<T> = ({t}) => {
               <ellipse cy={-56} rx={27} ry={7.5} fill="#f3cb92" />
             </g>
             {inn < 1 && (
-              <g transform={`translate(${mix(mix(700, 760, curl), 1080, pr(t, wd(2, 'a', 2), wd(2, 'bottle,') - 0.04))} ${mix(mix(560, 540, curl), 330, pr(t, wd(2, 'a', 2), wd(2, 'bottle,') - 0.04, eo)) + inn * 330}) rotate(${mix(-6, 0, curl)}) scale(${1.9 * kf(inn, [[0, 1], [0.12, 0.52], [0.6, 0.52], [0.85, 1]])} 1.9)`}>
+              <g transform={`translate(${mix(mix(700, 760, curl), 1080, pr(t, wd(2, 'a', 2), wd(2, 'bottle,') - 0.04))} ${mix(mix(560, 540, curl), 330, pr(t, wd(2, 'a', 2), wd(2, 'bottle,') - 0.04, eo)) + inn * 330}) rotate(${mix(-6, 0, curl)}) scale(${1.9 * kf(inn, [[0, mix(1, 0.52, cl((pr(t, wd(2, 'a', 2), wd(2, 'bottle,') - 0.04) - 0.55) / 0.3))], [0.12, 0.52], [0.6, 0.52], [0.85, 1]])} 1.9)`}>
                 {curl < 1 && (
                   <g opacity={cl((1 - curl) * 3)} transform={`scale(${mix(1, 0.3, curl)} 1)`} stroke="#8a5a26" strokeWidth={5} strokeLinejoin="round">
                     <path d="M-160 -118H160V126H-160Z" fill="#fff8e6" />
@@ -393,7 +393,7 @@ const S2: React.FC<T> = ({t}) => {
             <Shimmer t={t} y0={735} y1={900} x0={800} x1={1900} n={60} c="#ffffff" o={0.6} />
             <SeaWord t={t} x={1480} word="INDIAN" s={98} row={0} dy={-10} amp={1.6} rise={pr(t, ix - 0.25, ix + 0.8, lin)} />
             <SeaWord t={t} x={1480} word="OCEAN" s={70} row={1} dy={66} amp={1.4} rise={pr(t, ix + 0.15, ix + 1.1, lin)} />
-            <Dip t={t} x={bX} y={bY} s={mix(0.5, 0.27, q)} mood="joy" lx={-0.9} cork={t < c3 + 0.9 ? Math.abs(sn(t, 0.9)) * 26 : 0} a={12} />
+            <Dip t={t} x={bX} y={bY} s={mix(0.5, 0.27, q)} mood="joy" lx={-0.9} cork={t < c3 + 0.9 ? Math.abs(sn(t, 0.9)) * 26 : 0} a={12} mirror={cl((q - 0.35) * 3)} />
             <Actor t={t} id="wave" x={430} y={1046} k={0.62} up={j} a={sn(t, 1.0) * 3} />
           </Place>
           <Where t={t} a={wd(2, 'across')} b={LE(2) + 0.65} leg={0.8} />
@@ -613,7 +613,8 @@ const S4: React.FC<T> = ({t}) => {
               top={<Bottle t={t} x={560} y={300 + sn(t, 2.4) * 10} s={0.92} a={8 + sn(t, 2.9) * 5} mood={t < rise + 0.2 ? 'hope' : t < rise + 1 ? 'wow' : 'happy'} lx={t < rise ? 0.6 : t > dir ? sn(t, 0.6) : 0.7} ly={t < rise ? 0 : t > dir ? -0.4 : 0.9} />}
               under={
                 <g>
-                  <Whale t={t} x={940} y={wy} s={2.05} look={-0.9} ly={-0.9} />
+                  {t > dir - 0.2 && <Fluke x={1560} y={mix(620, 262, popIn(t, dir - 0.2, 0.3))} s={0.86} a={aim} />}
+                  <Whale t={t} x={760} y={wy} s={1.25} look={-0.9} ly={-0.9} up={t > dir - 0.2} aim={t > dir - 0.45 ? kf(t, [[dir - 0.45, 0], [dir - 0.2, -70]]) : undefined} />
                   {[...Array(14)].map((_, i) => {
                     const z = (t * 0.6 + rnd(i)) % 1;
                     return <Bubble key={i} x={520 + rnd(i * 3) * 1300} y={1080 - z * 740} r={8 + rnd(i * 7) * 16} o={Math.sin(z * Math.PI)} />;
