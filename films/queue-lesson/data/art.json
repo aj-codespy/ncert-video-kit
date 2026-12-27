@@ -1,1 +1,202 @@
-{}
+{
+ "stroll": [
+  606,
+  1322,
+  "webp"
+ ],
+ "stroll_sh": [
+  606,
+  1322,
+  "webp"
+ ],
+ "note": [
+  615,
+  1259,
+  "webp"
+ ],
+ "note_sh": [
+  615,
+  1259,
+  "webp"
+ ],
+ "strict": [
+  566,
+  1324,
+  "webp"
+ ],
+ "strict_sh": [
+  566,
+  1324,
+  "webp"
+ ],
+ "ask": [
+  622,
+  1242,
+  "webp"
+ ],
+ "ask_sh": [
+  622,
+  1242,
+  "webp"
+ ],
+ "portrait": [
+  719,
+  1333,
+  "webp"
+ ],
+ "portrait_sh": [
+  719,
+  1333,
+  "webp"
+ ],
+ "oops": [
+  615,
+  1178,
+  "webp"
+ ],
+ "oops_sh": [
+  615,
+  1178,
+  "webp"
+ ],
+ "explain": [
+  646,
+  1247,
+  "webp"
+ ],
+ "explain_sh": [
+  646,
+  1247,
+  "webp"
+ ],
+ "small": [
+  632,
+  974,
+  "webp"
+ ],
+ "small_sh": [
+  632,
+  974,
+  "webp"
+ ],
+ "kabir": [
+  530,
+  595,
+  "webp"
+ ],
+ "kabir_sh": [
+  530,
+  595,
+  "webp"
+ ],
+ "aunt": [
+  443,
+  1303,
+  "webp"
+ ],
+ "aunt_sh": [
+  443,
+  1303,
+  "webp"
+ ],
+ "uncle": [
+  448,
+  1359,
+  "webp"
+ ],
+ "uncle_sh": [
+  448,
+  1359,
+  "webp"
+ ],
+ "empty": [
+  665,
+  1319,
+  "webp"
+ ],
+ "empty_sh": [
+  665,
+  1319,
+  "webp"
+ ],
+ "bite": [
+  564,
+  1264,
+  "webp"
+ ],
+ "bite_sh": [
+  564,
+  1264,
+  "webp"
+ ],
+ "grandmother": [
+  615,
+  1297,
+  "webp"
+ ],
+ "grandmother_sh": [
+  615,
+  1297,
+  "webp"
+ ],
+ "terrace": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "terrace_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "hall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "hall_lit": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "studio": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lunch": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lunch_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "canvas": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "canvas_lit": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "home": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "school": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "playground": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
