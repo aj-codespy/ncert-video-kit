@@ -1,19 +1,54 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Can a Lettuce Live without Soil?",
  "chapter": "8-hekb1-01",
- "topic": "",
+ "topic": "Hydroponics: Growing Plants without Soil",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-male",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 5,
+ "concepts": [
+  "plants make their own food",
+  "minerals and the nutrient solution",
+  "roots need oxygen",
+  "what hydroponics costs"
+ ],
+ "mustSay": [
+  "photosynthesis",
+  "carbon dioxide",
+  "minerals",
+  "nutrient solution",
+  "hydroponics",
+  "oxygen",
+  "pH"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.65,
+  "4": 0.9,
+  "7": 0.9,
+  "12": 1.0,
+  "16": 1.0,
+  "19": 1.0
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a dry, sunny comedy about a proud lettuce living in an elegant high-rise flat, no vocals, 110 BPM, F major. Light hotel-lobby swing: pizzicato strings, clarinet, muted trumpet, upright bass, vibraphone, brushed snare, small water-drop plinks. Opens elegant and slightly smug, like a lift arriving; then a small baroque harpsichord dance for an old experiment; then a proud little chef's fanfare; then tidy and hopeful; two slow deflations when he goes pale and when he droops; light bubbling vibraphone when he recovers; near the three-quarter mark everything stops but one soft held string, then a determined hand-to-hand groove that adds one instrument at a time into a warm sunrise; the last thirty seconds a polite garden-lunch swing that winks, ending on one clean chord and a single small bell. Line times are set after the voice is recorded.",
+  "dips": [
+   {
+    "from": "12:What",
+    "to": "12:end",
+    "level": 0.35
+   },
+   {
+    "from": "16:quiet",
+    "to": "16:end",
+    "level": 0.35
+   },
+   {
+    "from": "19:How",
+    "to": "19:end",
+    "level": 0.4
+   }
+  ]
  }
 }

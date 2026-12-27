@@ -1,5 +1,54 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "clear sky blue, sunny yellow, coral, crisp white, soft lilac shade and a little polished brass for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "refs": ["kit/style/people.jpg"],
+   "about": "Two people with fixed clothes, eight figures: four in the top row, four in the bottom row. TARA (all four drawings of the top row and the first drawing of the bottom row): a slim Indian girl of thirteen, glossy black hair in a neat chin-length bob with a small sunny-yellow hair clip on one side, a coral short-sleeved linen shirt, crisp white cropped wide-leg trousers, white sneakers with coral laces, a thin gold bracelet. THE GRANDMOTHER (the last three drawings of the bottom row): a tall, slim, elegant Indian woman of about sixty-eight, silver hair in a smooth low bun, a sky-blue silk saree with a narrow gold border, a white blouse with elbow sleeves, small pearl earrings, flat gold sandals. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean elegant clothes. Each person is identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, plants, jugs, food or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film. Nobody wears green.",
+   "items": [
+    {"name": "carry", "draw": "Tara seen from the side walking happily to the right, both forearms stretched out in front at chest height with palms up and fingers curled as if carrying one small precious cup, long light step"},
+    {"name": "peer", "draw": "Tara turned three-quarters to the right, bending forward from the waist with one hand on her knee, the other hand near her chin, looking very closely at something small in front of her, worried"},
+    {"name": "pour", "draw": "Tara turned three-quarters to the right, one arm raised in front at shoulder height with a closed fist tipped forward as if pouring from a jug by its handle, the other arm stretched low in front with an open palm up as if holding a bowl, one foot forward, concentrating"},
+    {"name": "oops", "draw": "Tara facing the viewer, leaning back on one heel, shoulders up, both hands spread open beside her cheeks, horrified"},
+    {"name": "cheer", "draw": "Tara facing the viewer, up on her toes, both arms thrown high in the air with open hands, delighted"},
+    {"name": "doubt", "draw": "the grandmother turned three-quarters to the left, standing very upright, arms folded, chin lifted, head tipped to one side, politely not believing a word"},
+    {"name": "torch", "draw": "the grandmother seen from the side facing left, one arm stretched straight forward at shoulder height with a closed fist as if holding a torch, the other hand holding the end of her saree neatly at her waist, very upright"},
+    {"name": "bite", "draw": "the grandmother facing the viewer, both hands held close together just below her chin with fingers curled as if holding a sandwich, elbows out a little, leaning forward slightly, about to be impressed"}
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Leaves and plants are fresh lettuce green. The first three scenes belong to one elegant modern Indian city home: a white high-rise tower and its own garden, on sunny days. The fourth is four hundred years older.",
+   "items": [
+    {"name": "flat", "inset": 0.03, "blur": 9, "lit": true, "draw": "a stylish living room on the twentieth floor seen straight on: a very large window across the whole middle with only blue sky, small white clouds and tiny far-away city rooftops and trees below, thin white curtains at both sides, a cane armchair at the far left, a tall floor lamp and a slim bookshelf at the far right, one long low white window bench running straight across the lower third with its top completely EMPTY, pale wooden floor, no plants"},
+    {"name": "garden", "inset": 0.03, "draw": "a lovely kitchen garden at the foot of a tall white modern tower seen straight on on a sunny morning: one long raised white bed full of dark soft crumbly soil running across the bottom third, its middle part EMPTY with no plants, neat rows of leafy vegetables only at its far left and far right ends, a white garden path and a brass watering tap behind it, yellow and coral flowers, a white garden bench, the tower rising far up into blue sky behind"},
+    {"name": "kitchen", "inset": 0.03, "draw": "the bright open kitchen and dining corner of the same flat seen straight on: a long pale marble counter across the bottom third with its top completely EMPTY, white cupboards, brass lamps hanging, a tall window at the left with blue sky, a wide EMPTY pale-yellow wall in the middle, a round breakfast table with two chairs at the far right, no plants, no food"},
+    {"name": "courtyard", "inset": 0.03, "draw": "a sunny walled courtyard of an old Flemish brick house around the year 1640 seen straight on: stepped gable roofs, tall leaded windows, climbing pink roses, a small stone well at the far left, a wooden door at the far right, wide EMPTY pale paving in the middle and across the bottom third, blue sky with white clouds"}
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Four glowing, clean, beautiful fantasy places, bright as daylight, shaped like smooth architecture, never dark, never dirty, never slimy.",
+   "items": [
+    {"name": "leafhall", "inset": 0.03, "draw": "the inside of a lettuce leaf imagined as a grand sunny kitchen hall: tall walls and arches of pale green glass with fine branching veins like the ribs of a cathedral, strong golden sunlight falling through the glass roof, small round open windows in the floor at the left, a long smooth EMPTY pale-green counter across the bottom third, wide EMPTY middle, no pots, no tools"},
+    {"name": "crumbs", "inset": 0.03, "draw": "the inside of good garden soil imagined as a cosy bright underground world cut open and seen from the side: big soft rounded honey-brown and cinnamon crumbs stacked loosely like smooth boulders, about half of the picture open spaces between them, some spaces filled with pale glowing air, some lined with clear blue water, a large EMPTY open cave in the middle, warm golden light coming down from the top, a thin line of grass and sky at the very top"},
+    {"name": "tubsea", "inset": 0.03, "draw": "the inside of a large clean water tub imagined as a calm clear turquoise sea seen from the side under water: a bright flat water surface near the very top with sunlight rays coming through, smooth curved white walls far away at both sides, a smooth pale floor across the bottom quarter, wide EMPTY clear water in the middle, no fish, no plants, no bubbles"},
+    {"name": "pipe", "inset": 0.03, "draw": "the inside of a long wide white pipe imagined as an elegant bright tunnel seen from the side, sloping gently down to the right, its round white ceiling with four evenly spaced round openings through which sunlight falls, a smooth EMPTY floor with only a very thin shining layer of clear blue water along it, plenty of open air above, no plants"}
+   ]
+  }
+ ]
 }
