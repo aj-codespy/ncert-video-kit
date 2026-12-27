@@ -1,0 +1,42 @@
+{
+ "title": "Nani Heard That",
+ "chapter": "9-iesc1-10",
+ "topic": "Sound Waves, Loudness, Pitch and Reflection",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "budget": 1.0,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "vibration",
+  "compression",
+  "rarefaction",
+  "sound wave",
+  "medium",
+  "amplitude",
+  "loudness",
+  "frequency",
+  "pitch",
+  "reflection"
+ ],
+ "pauses": {
+  "default": 0.6,
+  "0": 0.9,
+  "2": 0.8,
+  "3": 0.9,
+  "7": 0.8,
+  "9": 0.8,
+  "11": 0.9,
+  "16": 0.8,
+  "17": 1.0,
+  "18": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny family comedy that behaves like a spy film, no vocals, 112 BPM, D minor turning to D major. Tiptoeing pizzicato strings, upright bass, sitar plucks, light tabla, clarinet, glockenspiel, finger snaps. 0-20s sneaking, with a sudden stop; 20-45s cheeky spy theme; 45-90s curious and bouncing, a pattern passed from instrument to instrument; 90-125s plans failing one after another, short comic stops; 125-140s open air, light flute; 140-180s wonder rising, shimmering vibraphone, everything meeting on one bright chord; 180-205s warm and proud, then very quiet; 205-240s grand happy party, ending on one small, dry, playful note.",
+  "dips": [
+   {"from": "17:sorry", "to": "17:end", "level": 0.35},
+   {"from": "19:across", "to": "19:end", "level": 0.35}
+  ]
+ }
+}

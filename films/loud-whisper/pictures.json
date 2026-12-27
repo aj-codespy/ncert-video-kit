@@ -1,0 +1,108 @@
+{
+ "palette": "royal purple as the one hero colour, with marigold yellow, warm cream, sky blue and soft gold for accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Four people from one family with fixed clothes. TARA (four drawings): an Indian girl of about fourteen, long glossy black hair in one neat thick side braid, marigold-yellow silk kurta reaching the knee with a thin cream border, slim cream trousers, flat gold sandals, small gold earrings. HER BROTHER (one drawing): an Indian boy of about eleven, tidy short black hair, sky-blue silk kurta, white slim trousers, tan leather sandals. HER UNCLE (one drawing): a cheerful round Indian man of about forty-five, neat black moustache, combed black hair, cream kurta, light grey waistcoat, cream trousers, brown leather sandals. NANI, the grandmother (two drawings): an elegant plump Indian woman of seventy, silver hair in a large neat bun, royal-purple silk saree with a broad gold border, cream blouse, pearl necklace, gold bangles, no glasses. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant clothes. Identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags, chairs or furniture drawn. Clear gaps between arms and body. Nobody wears anything green. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "tarawhisper",
+     "draw": "Tara seen from the side facing right, on tiptoe, leaning forward from the waist, one hand cupped beside her mouth as if whispering a secret, the other arm stretched back for balance"
+    },
+    {
+     "name": "tarashock",
+     "draw": "Tara facing the viewer, shoulders up to her ears, both hands spread wide open at shoulder height, knees bent, one foot off the floor, caught red-handed"
+    },
+    {
+     "name": "taraup",
+     "draw": "Tara turned three-quarters to the right, head tipped far back looking straight up, one arm pointing high above her, the other hand resting on top of her head, amazed"
+    },
+    {
+     "name": "taraears",
+     "draw": "Tara facing the viewer, standing very straight with feet together, elbows wide out, both hands pressed over her ears, shoulders raised"
+    },
+    {
+     "name": "brother",
+     "draw": "the brother seen from the side facing left, bending forward with one hand cupped behind his ear, listening hard, the other hand on his knee"
+    },
+    {
+     "name": "uncle",
+     "draw": "the uncle facing the viewer, standing with both arms raised high above his head as if hanging up a garland, chin lifted, belly forward, on his toes"
+    },
+    {
+     "name": "nanisit",
+     "draw": "Nani in a seated pose as if on an invisible chair, turned three-quarters to the left, back very straight, one hand resting on her lap, the other raised in front of her chest with fingers curled as if holding a teacup, no chair and no cup drawn"
+    },
+    {
+     "name": "nanising",
+     "draw": "Nani in a seated pose as if on an invisible chair, turned three-quarters to the left, chest proud, chin high, one arm flung out wide with an open palm and the other hand on her heart, singing like an opera star, no chair drawn"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a magnificent sunlit palace ballroom seen perfectly straight on and symmetrical, in daylight: ONE single huge smooth plain cream ceiling vault that sweeps in one unbroken low oval curve from the far left edge up over the top and down to the far right edge, with a thin gold rim, no beams, no chandeliers and no panels on it; a back wall with a row of tall arched windows full of blue sky, slim gold pillars far behind, garlands of marigold flowers, a wide polished pale marble floor across the bottom quarter, completely empty middle, no furniture",
+     "blur": 9
+    },
+    {
+     "name": "arcade",
+     "inset": 0.03,
+     "draw": "the left end of a sunny palace ballroom seen straight on: cream carved arches with a soft purple silk curtain tied back on the left, tall brass vases of marigold flowers, morning light falling in stripes, a plain empty cream wall in the middle, polished pale marble floor across the bottom quarter, no furniture"
+    },
+    {
+     "name": "bay",
+     "inset": 0.03,
+     "draw": "the right end of a sunny palace ballroom seen straight on: a wide curved bay of tall windows with sheer white curtains and blue sky and garden trees outside, potted palms at both sides, a round purple and cream carpet on a polished pale marble floor across the bottom quarter, an EMPTY space in the middle where a chair could stand, no furniture"
+    },
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "draw": "a very wide open palace lawn at midday seen side-on: a huge clear blue sky with a few small white clouds, a low cream palace with purple bougainvillea far away, clipped hedges and tall trees far behind, nothing in the middle, a flat smooth pale stone terrace path across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "airworld",
+     "inset": 0.03,
+     "draw": "a dreamy bright world inside the air itself: endless soft layers of pale sky blue, cream and light lilac haze with sun rays and tiny floating specks of golden dust, gentle cloud banks at the sides, a flat soft cloud floor across the bottom quarter, wide empty middle",
+     "blur": 9
+    },
+    {
+     "name": "drumland",
+     "inset": 0.03,
+     "draw": "a fantasy landscape on top of a giant drum seen from the side: a perfectly flat smooth cream drum skin fills the bottom quarter from edge to edge like a wide plain, a thick purple and gold rim far behind it, giant golden guitar strings rising straight up at the far left and far right like tall slim towers, bright sky blue with small clouds, wide empty middle"
+    },
+    {
+     "name": "ceiling",
+     "inset": 0.03,
+     "draw": "high up just below a gigantic smooth plain cream oval vault with a thin gold rim, seen from the side like a bright shining sky: the smooth curve fills the upper half and bends down at the left and right edges, glowing daylight from windows below, garlands of marigold flowers along the bottom edge, wide empty middle, no beams, no chandeliers, no paintings"
+    },
+    {
+     "name": "gumbaz",
+     "inset": 0.03,
+     "draw": "the inside of a vast historic round stone dome in India in bright morning light, seen from its high circular gallery: smooth pale honey-coloured curved wall sweeping all the way around, a narrow round walkway with a low stone parapet across the bottom quarter, small arched openings with sunbeams, very grand and airy, completely empty, no writing"
+    }
+   ]
+  }
+ ]
+}
