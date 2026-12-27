@@ -1,0 +1,63 @@
+{
+ "title": "How Does a Whole Drama Fit into One Room?",
+ "chapter": "9-ihga1-06",
+ "topic": "The one-act play: dialogue and stage directions",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "concepts": [
+  "A one-act play (ekanki) has one act, and usually one place, one short stretch of time, a few people and one problem",
+  "On a stage nobody tells you what a person feels: the people must show it in natural dialogue that moves the problem on",
+  "Words can lie, so stage directions, in brackets, tell the actors what to do, and tell the reader and the director where and when it happens"
+ ],
+ "mustSay": [
+  "one-act play",
+  "ekanki",
+  "dialogue",
+  "samvad",
+  "stage direction",
+  "brackets"
+ ],
+ "pauses": {
+  "default": 0.55,
+  "0": 0.8,
+  "3": 0.7,
+  "7": 0.7,
+  "11": 0.9,
+  "12": 0.9,
+  "13": 0.9,
+  "14": 0.7,
+  "16": 0.8,
+  "18": 0.9,
+  "19": 1.1,
+  "20": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore for an elegant backstage comedy about a play with no scenery, no vocals, 112 BPM, F major. Pizzicato strings, clarinet, upright bass, brushed drums, piano, light tabla, glockenspiel. No trumpet or other brass anywhere. 0-10s a grand royal curtain-raiser that slips and stops; 10-47s busy and breathless, a ticking clock, three tiny mock-epic flourishes for a ship, a horse and a moon; 47-60s everything falls away to one clean, simple tune; 60-96s cheeky tiptoe pizzicato with small sudden stops; 96-122s curious question and answer between clarinet and bass; 122-143s suspicious, thin, very few notes; 143-154s a room opens, warm shimmering glockenspiel; 154-194s hushed comic suspense, soft heartbeat bass, lots of space; 194-205s a quick tumble, then silence; 205-215s one tender piano line; 215-230s warm and clear, the simple tune complete; 230-246s the royal curtain-raiser again, now small and sunny, ending on one light, dry pizzicato note.",
+  "dips": [
+   {
+    "from": "12:Of",
+    "to": "12:end",
+    "level": 0.25
+   },
+   {
+    "from": "17:plays",
+    "to": "17:end",
+    "level": 0.3
+   },
+   {
+    "from": "19:Then",
+    "to": "19:end",
+    "level": 0.3
+   },
+   {
+    "from": "20:start",
+    "to": "20:yet",
+    "level": 0.35
+   }
+  ]
+ },
+ "ending": 6
+}

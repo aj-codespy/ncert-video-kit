@@ -1,0 +1,119 @@
+{
+ "palette": "raspberry pink as the one hero colour, with clear sky blue, cobalt, sunflower yellow, warm cream, crisp white, honey-coloured wood and small navy accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Five figures in the top row and five in the bottom row, with wide gaps between them. Three Indian teenagers with fixed clothes. ZOYA (three drawings): a tall slim girl of sixteen, sleek black hair in a high round bun, a cobalt-blue sleeveless jumpsuit with wide legs over a crisp white T-shirt, white sneakers, small gold hoop earrings. DEV (four drawings): a tall slim boy of seventeen, thick wavy black hair swept back, a perfectly plain pure white knee-length kurta with a small stand-up collar and long sleeves, sand-coloured slim trousers, tan leather mojari shoes, nothing drawn on the kurta. ANU (three drawings): a lively girl of fifteen, shorter than the other two, shoulder-length curly black hair with a white hairband, a sunflower-yellow short kurta with a fine white border, wide white trousers, tan flat sandals. Polished, well-groomed, good-looking, warm natural skin, big round head, neat hair. Identical in face, height, hair, clothes and shoes in every drawing. All hands are empty. No chair, sofa or any other object is drawn. Nothing on the sheet is green. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "zoyapoint",
+     "draw": "ZOYA turned three-quarters to the right, a big confident step forward, one arm stretched out to the right pointing like a general, the other hand on her hip"
+    },
+    {
+     "name": "zoyadespair",
+     "draw": "ZOYA facing the viewer, both hands pressed on top of her head, elbows wide out, knees a little bent, a disaster has happened"
+    },
+    {
+     "name": "zoyawrite",
+     "draw": "ZOYA seen from the side facing right, leaning forward, one arm raised in front of her at shoulder height with thumb and fingers together as if holding a pencil against a wall, the other hand on her knee, concentrating"
+    },
+    {
+     "name": "devsit",
+     "draw": "DEV in a seated pose facing the viewer as if on an invisible low sofa, back very straight, knees together, both hands flat on his knees, shoulders a little raised, as if he must not move"
+    },
+    {
+     "name": "devgrand",
+     "draw": "DEV turned three-quarters to the right, standing like a great actor of the old school, chest out, chin high, one arm flung up high to the right with the palm open, the other hand on his heart"
+    },
+    {
+     "name": "devshrug",
+     "draw": "DEV facing the viewer, standing, shoulders up to his ears, both forearms out to the sides with the palms up, the picture of innocence"
+    },
+    {
+     "name": "devback",
+     "draw": "DEV seen exactly from behind, standing straight with feet apart, arms held away from his sides so that the whole back of the plain white kurta is visible from collar to hem, his head turned to look back over his right shoulder"
+    },
+    {
+     "name": "anusit",
+     "draw": "ANU in a seated pose as if on an invisible low sofa, turned three-quarters to the left, back very straight, legs neatly crossed, one hand pressed flat on the seat beside her, the other hand lifted in a polite gesture as if saying after you"
+    },
+    {
+     "name": "anuhunt",
+     "draw": "ANU seen from the side facing left, bending far forward from the waist, one hand flat above her brow like a searching sailor, the other hand on her knee, looking for something low down"
+    },
+    {
+     "name": "anuhips",
+     "draw": "ANU turned three-quarters to the left, standing with feet apart, one hand on her hip, the other arm stretched out with the open palm up as if asking a question, head tipped to one side"
+    }
+   ]
+  },
+  {
+   "name": "theatre",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "stage",
+     "inset": 0.03,
+     "blur": 9,
+     "lit": true,
+     "draw": "a modern theatre stage seen exactly straight on from the middle of the audience in bright daylight-coloured light: tall sky-blue velvet curtains drawn open at the far left and far right, a wide completely EMPTY pale cream back wall, a slim honey-coloured wooden frame around the stage, a smooth honey-coloured wooden floor across the bottom quarter, completely clear, no furniture and no props"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "the inside of an elegant modern theatre seen from the stage looking out at the audience side: curved rows of empty cream seats rising gently, honey-coloured wooden walls, two white balconies, round skylights pouring in soft daylight, the front row large and clear, a strip of the wooden stage floor across the bottom quarter, completely clear, nobody there"
+    },
+    {
+     "name": "workshop",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a big sunny backstage workshop of a theatre seen straight on: tall windows at the far left, a wide EMPTY white wall in the middle, at the far right a rail of colourful costumes and a mirror with round light bulbs, coils of rope and rolled canvas along the edges, a pale wooden floor across the bottom quarter, completely clear, no sofa"
+    },
+    {
+     "name": "front",
+     "inset": 0.03,
+     "draw": "the wide sunny forecourt of a beautiful modern theatre in Jaipur seen straight on: a building of smooth rose-pink sandstone with a row of simple tall arches and a glass front, bougainvillea and trimmed trees at the sides, clear blue sky, a very wide EMPTY pale stone driveway across the bottom third, no vehicles, no signs"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "palace",
+     "inset": 0.03,
+     "draw": "a splendid imaginary royal palace hall seen exactly straight on and perfectly symmetrical, in bright morning light: slender cream and gold columns, scalloped arches, raspberry-pink silk hangings, tall windows with blue sky, in the centre a low round white marble platform with two steps, its top EMPTY, a shining pale marble floor across the bottom quarter, no throne and no furniture"
+    },
+    {
+     "name": "room",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an elegant modern Indian drawing room in warm golden early-evening light, still very bright, seen exactly straight on: a wide EMPTY cream wall in the middle, a white door with a round brass handle at the far left, a tall window with a peach and lilac evening sky at the far right, a slim brass floor lamp glowing beside the window, a big potted plant, a honey-coloured wooden floor across the bottom quarter, completely clear, no sofa, no chairs, no table, no pictures on the wall"
+    },
+    {
+     "name": "mind",
+     "inset": 0.03,
+     "draw": "the inside of a boy's head imagined as a bright round attic: a soft peach and lilac domed ceiling like the inside of a balloon, two large round windows side by side in the far wall like a pair of eyes with bright sky behind them, small white drawers and shelves curving along both sides, fluffy cream clouds near the ceiling, a flat pale floor across the bottom quarter, completely clear"
+    },
+    {
+     "name": "pageland",
+     "inset": 0.03,
+     "draw": "a fantasy landscape made entirely of clean blank white and cream paper: gentle hills of stacked paper sheets, folded paper cliffs at the far left and far right, one enormous blank upright sheet of paper as a wide EMPTY wall in the middle, a clear sky-blue paper sky with a few paper clouds, a flat smooth white paper floor across the bottom quarter, absolutely no writing, lines or marks on any paper"
+    }
+   ]
+  }
+ ]
+}
