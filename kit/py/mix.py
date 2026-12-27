@@ -81,7 +81,9 @@ def put(t, y, g=1.0, pan=0.0):
     fx[s:s + len(y), 0] += y * g * (1 - max(0, pan)); fx[s:s + len(y), 1] += y * g * (1 + min(0, pan))
 
 
-for l in LINES[1:]:                                          # the scene change, at the moment Film.tsx wipes
+QUIET = [(when(d['from']) - .2, when(d['to']) + .3, d.get('level', .4)) for d in film.get('music', {}).get('dips', [])]  # quiet moments: {"from": "3:how", "to": "3:end", "level": 0.35}
+for l in LINES[1:]:                                          # the scene change, at the moment Film.tsx wipes; a scene that opens in a quiet moment opens without it
+    if any(a <= l['a'] <= b for a, b, _ in QUIET): print(f"line {LINES.index(l)} opens quietly"); continue
     put(l['a'] - .30, whoosh(), .45); put(l['a'] - .06, pop(330, .18), .35)
 for c in cues:
     if c['play'] not in SOUNDS: raise SystemExit(f"sounds: no sound called \"{c['play']}\". There is: {', '.join(SOUNDS)}")
@@ -130,9 +132,9 @@ if os.path.exists('work/music.bin'):
     mu *= .1 / np.sqrt((mu ** 2).mean())
     end = last / rate
     print(f'music plays until {end:.0f} s of {D:.0f} s' + ('   <- it ends early: ask for a longer piece' if end < D - 6 else ''))
-    for d in film.get('music', {}).get('dips', []):          # quiet moments: {"from": "3:how", "to": "3:end", "level": 0.35}
-        t = np.arange(N) / SR; a, b = when(d['from']) - .2, when(d['to']) + .3
-        mu *= (1 - (1 - d.get('level', .4)) * np.clip(np.minimum((t - a) / .25, (b - t) / .25), 0, 1))[:, None]
+    for a, b, level in QUIET:
+        t = np.arange(N) / SR
+        mu *= (1 - (1 - level) * np.clip(np.minimum((t - a) / .25, (b - t) / .25), 0, 1))[:, None]
 else:
     print('No music yet (work/music.bin): mixing the voice and the sounds only.')
 
