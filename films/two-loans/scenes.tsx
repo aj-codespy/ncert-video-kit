@@ -681,7 +681,8 @@ const S6: React.FC<T> = ({t}) => {
   const eaten = t < guests ? 0 : Math.round(490 * pr(t, guests, nin + 0.3, lin));
   const left = 500 - eaten - (t > uncle + 0.4 ? 10 : 0);
   const grab = kf(t, [[uncle - 0.4, 0], [uncle + 0.1, 1], [uncle + 0.4, 1], [rest + 0.6, 0]]);
-  const sum = pr(t, rep - 0.1, rep + 0.4, eo),
+  const sum = pr(t, rep + 0.15, rep + 0.6, eo),
+    wq = pr(t, int - 0.15, int + 0.25, eo),
     away = pr(t, int + 0.4, int + 1.1, ei);
   const paper = pr(t, sc, back6 + 0.3, eio);
   return (
@@ -743,12 +744,12 @@ const S6: React.FC<T> = ({t}) => {
           {/* she pays back */}
           {sum > 0 && away < 1 && (
             <g transform={`translate(${mix(1250, 2400, away)} ${mix(330, 160, away)}) scale(${0.8 * sum}) rotate(${away * 10})`}>
-              <rect x={-330} y={-80} width={660} height={160} rx={34} fill={IVORY} stroke={INK} strokeWidth={6} />
-              <Txt x={-90} y={26} s={66} c={NAVY}>
+              <rect x={-mix(210, 330, wq)} y={-80} width={mix(420, 660, wq)} height={160} rx={34} fill={IVORY} stroke={INK} strokeWidth={6} />
+              <Txt x={mix(0, -90, wq)} y={26} s={66} c={NAVY}>
                 ₹50,000
               </Txt>
               <Txt x={190} y={26} s={66} c="#e8452f">
-                {t > int - 0.1 ? '+ ₹500' : ''}
+                {wq > 0.5 ? '+ ₹500' : ''}
               </Txt>
             </g>
           )}
@@ -866,6 +867,25 @@ const S8: React.FC<T> = ({t}) => {
           <Set id="lane" v={{cx: 1000, cy: 690, z: 1.55}} blur={0.28} />
           <Layer v={lv}>
             <Ledger t={t} x={960} y={560} s={1.5} a={-3} tiny={tiny} ring={pr(t, mon + 0.2, mon + 0.9)} />
+            {/* the end of the line is folded under: it flips open on "month" */}
+            {(() => {
+              const op = pr(t, mon - 0.3, mon + 0.05, ei),
+                lift = op > 0 ? 0 : Math.abs(sn(t, 0.9)) * 0.04 * pr(t, end - 0.3, end + 0.3);
+              if (op >= 1) return null;
+              const k = 1 - op - lift;
+              return (
+                <g transform="translate(960 560) rotate(-3) scale(1.5)">
+                  <g transform={`translate(300 0) scale(${k} 1) translate(-300 0)`}>
+                    <rect x={30} y={8} width={270} height={190} fill="#f6eed2" stroke={INK} strokeWidth={5} />
+                    <rect x={30} y={8} width={34} height={190} fill="#e2d5ae" opacity={0.8} />
+                    {[0, 1, 2].map((i) => (
+                      <path key={i} d={`M70 ${68 + i * 56}H290`} stroke="#bcd3e6" strokeWidth={3} />
+                    ))}
+                  </g>
+                  <rect x={300 - 270 * k - 30} y={8} width={30} height={190} fill="#5a3418" opacity={0.12 * k} />
+                </g>
+              );
+            })()}
           </Layer>
           {t > mon && <Burst t={t} x={1200} y={560} a={mon} r={420} c="#e8452f" />}
         </g>
@@ -918,7 +938,7 @@ const S9: React.FC<T> = ({t}) => {
           </g>
         )}
         {t > tw && (
-          <g transform={`translate(1180 690) scale(${popIn(t, tw) * (1 - pr(t, eighty - 0.3, eighty))})`}>
+          <g transform={`translate(1130 690) scale(${popIn(t, tw) * (1 - pr(t, eighty - 0.3, eighty))})`}>
             <rect x={-190} y={-60} width={380} height={120} rx={30} fill={FUCHSIA} stroke="#fff" strokeWidth={6} />
             <Txt x={0} y={22} s={62} c="#fff">12% a year</Txt>
           </g>
@@ -1234,6 +1254,18 @@ const S13: React.FC<T> = ({t}) => {
       <Paint />
       <Set id="coop" v={v}>
         <Glow x={956} y={600} r={380} c="#fff8dc" o={0.55 + 0.1 * sn(t, 2)} />
+        {/* the cooperative bank's own sign over the door */}
+        {t > wd(13, 'cooperative') - 0.2 && t < formal && (
+          <g transform={`translate(1250 ${440 + sn(t, 3) * 2}) scale(${popIn(t, wd(13, 'cooperative') - 0.2, 0.45) * (1 - pr(t, formal - 0.5, formal - 0.1, ei))})`} strokeLinejoin="round">
+            <path d="M-120 -44L-90 -92M120 -44L90 -92" stroke={INK} strokeWidth={5} />
+            <rect x={-200} y={-46} width={400} height={92} rx={20} fill="url(#gIndigo)" stroke={NAVY} strokeWidth={6} />
+            <rect x={-186} y={-34} width={372} height={68} rx={14} fill="none" stroke="#cfe0ff" strokeWidth={3} strokeDasharray="8 7" />
+            <Txt x={0} y={16} s={46} c="#fff">
+              CO-OP BANK
+            </Txt>
+            <Sparks t={t} n={6} x={-200} y={-80} w={400} h={160} c="#ffffff" r={14 * (1 - pr(t, wd(13, 'cooperative') + 0.4, wd(13, 'cooperative') + 1.6))} />
+          </g>
+        )}
         {/* FORMAL SECTOR banner across the porch */}
         {t > formal - 0.2 && (
           <g transform={`translate(1160 ${300}) scale(${popIn(t, formal - 0.2) * (1 - pr(t, four - 0.3, four, ei))} 1)`}>
@@ -1243,10 +1275,10 @@ const S13: React.FC<T> = ({t}) => {
             </Txt>
           </g>
         )}
-        {t > watched - 0.2 && <Shield t={t} x={1430} y={560} s={0.9 * popIn(t, watched - 0.2) * (1 - pr(t, four - 0.3, four, ei))} look={sn(t, 1.6)} />}
+        {t > watched - 0.2 && <Shield t={t} x={1478} y={560} s={0.76 * popIn(t, watched - 0.2) * (1 - pr(t, four - 0.3, four, ei))} look={sn(t, 1.6)} />}
         {/* the old 5% a month, shrinking away */}
         {t > less - 0.6 && shrink < 1 && (
-          <g transform={`translate(${AX + 390} ${AY - H * 0.6}) scale(${(1 - shrink) * popIn(t, less - 0.6)}) rotate(${shrink * 40})`}>
+          <g transform={`translate(${AX + 382} ${AY - H * 0.6}) scale(${(1 - shrink) * popIn(t, less - 0.6)}) rotate(${shrink * 40})`}>
             <rect x={-170} y={-60} width={340} height={120} rx={26} fill="#e8452f" stroke="#fff" strokeWidth={6} />
             <Txt x={0} y={20} s={52} c="#fff">
               5% a month
@@ -1254,7 +1286,7 @@ const S13: React.FC<T> = ({t}) => {
           </g>
         )}
         {t > less + 0.4 && t < four && (
-          <g transform={`translate(${AX + 330} ${AY - H * 0.6}) scale(${popIn(t, less + 0.4)})`}>
+          <g transform={`translate(${AX + 345} ${AY - H * 0.6}) scale(${popIn(t, less + 0.4)})`}>
             <rect x={-150} y={-56} width={300} height={112} rx={26} fill="#3e9a3a" stroke="#fff" strokeWidth={6} />
             <Txt x={0} y={20} s={52} c="#fff">
               far less
