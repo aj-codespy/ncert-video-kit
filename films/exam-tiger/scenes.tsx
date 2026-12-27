@@ -154,7 +154,7 @@ const S0: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Hall t={t} v={v} h={8} m={52 + pr(t, 0, cutB) * 6}>
-          {fl > 0 && fl < 0.55 && <Tiger t={t} x={tx} y={ty} gh={gh * mix(0.35, 0.85, eo(fl))} pose="leap" lx={-0.8} a={mix(-18, 6, fl)} shadow={0} />}
+          {fl > 0 && fl < 0.85 && <Tiger t={t} x={tx} y={ty} gh={gh * mix(0.35, 0.85, eo(fl))} pose="leap" lx={-0.8} a={mix(-18, 6, fl)} shadow={0} />}
           <Seat t={t} pose={t < tg + 0.05 ? 'tanvi_write' : 'tanvi_panic'} sx={sx} fy={fy} gh={gh} mood={t < tg + 0.05 ? (t > wd(0, 'seen') ? 'worry' : 'calm') : 'shock'} lx={t > tg ? -0.9 : t > wd(0, 'seen') ? 0.9 : 0.4} ly={t > tg ? -0.4 : 0.5} wob={t > tg - 0.7 ? 1 : 0} paper={rise <= 0} />
           {rise > 0 && (
             <g transform={`translate(${px} ${py}) scale(${rise} ${rise}) rotate(${rattle})`}>
@@ -170,13 +170,10 @@ const S0: React.FC<T> = ({t}) => {
               <path d={`M${-d.w * 0.3} 0H${d.w * 0.2}`} stroke="#fffdf5" strokeWidth={10} />
             </g>
           )}
-          {fl >= 0.55 && <Tiger t={t} x={tx} y={ty} gh={gh * mix(0.35, 0.85, eo(fl))} pose="leap" lx={-0.8} happy a={mix(-18, 6, fl)} shadow={0} />}
+          {fl >= 0.85 && <Tiger t={t} x={tx} y={ty} gh={gh * mix(0.35, 0.85, eo(fl))} pose="leap" lx={-0.8} happy a={mix(-18, 6, fl)} shadow={0} />}
           <Poof t={t} a={tg} x={px} y={py - 160} r={150} c="#fff8e0" />
           <Poof t={t} a={tg + 0.85} x={360} y={1030} r={200} c="#ffe8c0" seed={3} />
         </Hall>
-        <Pop t={t} a={wd(0, 'seen')} b={tg - 0.05} x={1360} y={190} s={64} c="#fffaf0" edge={NAVY}>
-          9 AM, room silent
-        </Pop>
       </g>
     );
   }
@@ -357,6 +354,41 @@ const S1: React.FC<T> = ({t}) => {
   );
 };
 
+/** a sandstone slab with an ochre rock painting: a person running from a tiger, the oldest version of this story */
+const CavePanel: React.FC<{t: number; x: number; y: number; s: number; run: number}> = ({t, x, y, s, run}) => {
+  if (s <= 0) return null;
+  const leg = Math.sin(t * 14) * 16,
+    ox = run * 30;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s}) rotate(-2)`} strokeLinejoin="round" strokeLinecap="round">
+      <ellipse cx={0} cy={140} rx={200} ry={16} fill="#5a2c0a" opacity=".15" />
+      <path d="M-190 -110Q-200 -130 -170 -134L160 -128Q196 -126 192 -96L186 104Q184 128 156 130L-164 126Q-194 124 -192 96Z" fill="url(#pWoodTop)" stroke={INK} strokeWidth={6} />
+      <path d="M-170 -100L170 -96L164 104L-166 100Z" fill="#f6d9a8" opacity=".75" />
+      <path d="M-150 -70q40 -16 70 4M90 80q30 10 60 -6" stroke="#e8b878" strokeWidth={5} fill="none" opacity=".7" />
+      <g stroke="#a8401c" strokeWidth={9} fill="none">
+        {/* the runner */}
+        <g transform={`translate(${-60 - ox} 10)`}>
+          <circle cx={0} cy={-58} r={13} fill="#a8401c" />
+          <path d="M0 -44L-6 4" />
+          <path d={`M-6 4L${-26 - leg} 46M-6 4L${16 + leg} 44`} />
+          <path d="M-2 -32L-34 -14M-2 -32L28 -46" />
+        </g>
+        {/* the tiger, a few strokes */}
+        <g transform={`translate(${86 - ox * 0.6} 22)`}>
+          <path d="M-70 -10Q-10 -34 46 -14" strokeWidth={14} />
+          <circle cx={-78} cy={-22} r={16} fill="#a8401c" />
+          <path d="M-90 -34l-4 -16 12 8M-68 -36l6 -14 4 14" fill="#a8401c" strokeWidth={5} />
+          <path d={`M-58 -6L${-74 + leg} 34M-30 -14L${-24 - leg} 32M20 -14L${12 + leg} 32M40 -14L${48 - leg} 32`} />
+          <path d="M46 -14Q80 -40 74 -70" />
+          {[-40, -14, 12].map((k) => (
+            <path key={k} d={`M${k} -32l6 18`} stroke="#f6d9a8" strokeWidth={5} />
+          ))}
+        </g>
+      </g>
+    </g>
+  );
+};
+
 /* 2  Tanvi draws the obvious conclusion ... extremely well. */
 const S2: React.FC<T> = ({t}) => {
   const draws = wd(2, 'draws'),
@@ -473,6 +505,7 @@ const S2: React.FC<T> = ({t}) => {
           <path transform="scale(18)" d="M0-1L.3-.3 1-.3.45.15.6.9 0 .45-.6.9-.45.15-1-.3-.3-.3Z" fill="#fff6c0" strokeWidth={0.15} />
         </g>
         <Sparks t={t} n={t > well ? 8 : 0} x={cx - 200} y={cy - 200} w={300} h={260} />
+        <CavePanel t={t} x={1310} y={390} s={popIn(t, old - 0.25, 0.5)} run={pr(t, old, LE(2) + 0.6, lin)} />
       </Hall>
       <Pop t={t} a={nothing} b={old - 0.2} x={540} y={100} s={84} c="#7ee08f" edge={NAVY}>
         nothing wrong
@@ -974,7 +1007,7 @@ const S7: React.FC<T> = ({t}) => {
     );
   }
   /* B and C: the camera cranes up; she glows; a trophy rises; four badges */
-  const v = t < cutC ? fly(t, [[cutB, 940, 860, 1.4], [most, 920, 620, 1.12], [cutC, 900, 560, 1.04]]) : fly(t, [[cutC, 920, 600, 1.06], [prep2 - 0.2, 940, 620, 1.1], [qn, 1000, 640, 1.16], [LE(7) + 0.6, 1020, 650, 1.18]]);
+  const v = t < cutC ? fly(t, [[cutB, 940, 700, 1.3], [most, 920, 620, 1.12], [cutC, 900, 560, 1.04]]) : fly(t, [[cutC, 920, 600, 1.06], [prep2 - 0.2, 940, 620, 1.1], [qn, 1000, 640, 1.16], [LE(7) + 0.6, 1020, 650, 1.18]]);
   const tro = pr(t, most - 0.1, room, back),
     shoe = pr(t, wrong - 0.2, wrong + 0.35, eio),
     pose: Pose = t > prep2 ? 'tanvi_fight' : t > not ? 'tanvi_write' : 'tanvi_panic',
@@ -1018,7 +1051,7 @@ const S7: React.FC<T> = ({t}) => {
       <Pop t={t} a={most} b={cutC} x={1380} y={150} s={84} c={GOLD} edge={NAVY}>
         most prepared
       </Pop>
-      <Pop t={t} a={wrong + 0.1} x={560} y={140} s={76} c="#fffaf0" edge={CORAL}>
+      <Pop t={t} a={wrong + 0.1} x={1560} y={760} s={70} c="#fffaf0" edge={CORAL}>
         wrong race
       </Pop>
     </g>
@@ -1794,5 +1827,5 @@ export const SCENES: Scene[] = [
   {C: S11, k: 'dis'},
   {C: S12, from: ['#fff3c0', 960, 540]},
   {C: S13, k: 'dis'},
-  {C: S14, from: ['#ffd23a', 765, 195]},
+  {C: S14, k: 'dis'},
 ];
