@@ -730,7 +730,7 @@ const S6: React.FC<T> = ({t}) => {
         <Quest t={t} x={hx + 30} y={hy - 260} s={0.75} p={popIn(t, dark)} />
         {/* a cricket chirps */}
         {t > betrayed + 0.4 && (
-          <g transform={`translate(1700 990)`}>
+          <g transform={`translate(1150 930)`}>
             <path d="M-30 0Q0 -24 34 -4Q10 10 -30 0Z" fill="#6a8a3a" stroke={INK} strokeWidth={4} />
             <path d="M24 -10l26 -40M18 -12l10 -46" stroke={INK} strokeWidth={3} />
             {[0, 1].map((i) => (
@@ -769,8 +769,8 @@ const S7: React.FC<T> = ({t}) => {
   };
   const v =
     shot === 0
-      ? fly(t, [[L(7) - 0.6, 960, 600, 1.05], [zinc, 700, 560, 1.25], [copper, 1200, 720, 1.25], [diff, 960, 640, 1.06], [drives - 0.2, 900, 600, 1.1]])
-      : fly(t, [[drives - 0.2, 700, 620, 1.4], [drives + 1.6, 1100, 760, 1.45], [volt, 1240, 640, 1.25], [LE(7) + 0.8, 1220, 600, 1.2]]);
+      ? fly(t, [[L(7) - 0.6, 960, 600, 1.05], [zinc, 700, 560, 1.25], [copper, 1100, 700, 1.2], [diff, 960, 640, 1.06], [drives - 0.2, 900, 600, 1.1]])
+      : fly(t, [[drives - 0.2, 640, 600, 1.32], [drives + 1.6, 1100, 760, 1.42], [volt, 1240, 640, 1.25], [LE(7) + 0.8, 1220, 600, 1.2]]);
   const vv = pr(t, volt, one + 0.6, eo) * 1.1;
   return (
     <g>
@@ -801,7 +801,7 @@ const S7: React.FC<T> = ({t}) => {
       </SlopeSet>
       {t > volt - 0.2 && (
         <g transform={`translate(1500 330) scale(${popIn(t, volt - 0.2) * 1.1})`}>
-          <Meter t={t} x={0} y={0} v={vv} />
+          <Meter t={t} x={0} y={0} v={vv} digits={vv > 1.09} />
         </g>
       )}
       <Txt x={900} y={1040} s={30} c="#fffaf0" o={pr(t, wants, wants + 0.5) * (shot === 0 ? 1 : 0)}>
@@ -1082,7 +1082,7 @@ const S10: React.FC<T> = ({t}) => {
       <Place id="stairs" v={v} d={1} />
       <rect width={1920} height={1080} fill="#fff4e0" opacity={0.55} />
       <Glow x={760} y={540} r={700} c="#fff0c8" o={0.7} />
-      <DryCell t={t} x={760} y={930} h={640} turn={t * 0.3} stamp={pr(t, primary - 0.05, primary + 0.25, ei)} face="sour" />
+      <DryCell t={t} x={760} y={930} h={640} turn={t * 0.3} stamp={pr(t, primary - 0.05, primary + 0.25, ei)} face={t > primary ? 'worry' : 'calm'} />
       {sign > 0 && (
         <g transform={`translate(1380 980) scale(1 ${sign})`}>
           <rect x={-12} y={-560} width={24} height={560} fill="url(#gSteel)" stroke={INK} strokeWidth={4} />
@@ -1169,7 +1169,7 @@ const S11: React.FC<T> = ({t}) => {
             {t > copper && <Strips x={1180} y={RUG_Y + 10} el="cu" />}
             {t > blue && <Bottle x={850} y={RUG_Y + 10} blue s={0.75 * popIn(t, blue)} />}
             {t > clear && <Bottle x={1330} y={RUG_Y + 6} blue={false} s={0.75 * popIn(t, clear)} />}
-            {[...Array(8)].map((_, i) => (t > eight + i * 0.1 ? <Glass key={i} t={t} x={780 + i * 92} y={RUG_Y + 60} h={110 * popIn(t, eight + i * 0.1)} /> : null))}
+            {[...Array(8)].map((_, i) => (t > eight + i * 0.1 ? <Glass key={i} t={t} x={830 + i * 76} y={RUG_Y + 96} h={96 * popIn(t, eight + i * 0.1)} /> : null))}
           </g>
         )}
       </Place>
@@ -1346,9 +1346,9 @@ const S13: React.FC<T> = ({t}) => {
           ))}
           <Wire pts={[[580, 895], [580, 780], [960, 780]]} w={6} />
           <Wire pts={[[1420, 895], [1420, 830], [1540, 830], [1540, 1010]]} w={6} />
-          <Torch t={t} x={1520} y={1036} s={0.9} a={180} on={glow} beam={520} face={t > proudly ? 'happy2' : 'calm'} />
+          <Torch t={t} x={1520} y={1036} s={0.9} a={180} on={glow * 1.4} beam={620} face={t > proudly ? 'happy2' : 'calm'} />
           <g transform={`translate(1060 700) scale(${popIn(t, volts - 0.3) * 0.6})`}>
-            <Meter t={t} x={0} y={0} v={4.4 * pr(t, volts - 0.3, volts + 0.6, eo)} max={5} ticks={[0, 1, 2, 3, 4, 5]} />
+            <Meter t={t} x={0} y={0} v={4.4 * pr(t, volts - 0.3, volts + 0.6, eo)} max={5} ticks={[0, 1, 2, 3, 4, 5]} digits={t > volts + 0.6} />
           </g>
           {t > glows && <Glow x={1720} y={760} r={260} c="#fff0b0" o={glow * 0.8} />}
         </Place>
@@ -1446,7 +1446,7 @@ const S14: React.FC<T> = ({t}) => {
       )}
     </g>
   );
-  const nAte = Math.min(11, Math.max(0, Math.floor((t - eats - 0.3) * 2.4)));
+  const nAte = Math.min(11, Math.max(0, Math.floor(((t - eats - 0.2) * 11) / Math.max(0.6, eleven + 0.3 - eats - 0.2)) + 1));
   if (shot === 0) {
     const v = fly(t, [[L(14) - 0.6, 960, 600, 1.1], [find, 960, 620, 1.2], [coins, 960, 600, 1.3], [eats, 960, 620, 1.32]]);
     return (
@@ -1477,7 +1477,7 @@ const S14: React.FC<T> = ({t}) => {
         <Place id="niche" v={v} d={1}>
           {ChestOpen}
           {[...Array(nAte)].map((_, i) => {
-            const a = eats + 0.3 + i / 2.4,
+            const a = eats + 0.2 + ((i - 1) * Math.max(0.6, eleven + 0.3 - eats - 0.2)) / 11,
               d = t - a;
             return d < 1.2 ? <Wrapper key={i} x={kx - 80 - d * 400 * (0.6 + rnd(i))} y={ky - 40 - d * 500 + d * d * 600} r={24} a={d * 400} /> : <Wrapper key={i} x={kx - 80 - 1.2 * 400 * (0.6 + rnd(i))} y={1060 - rnd(i * 3) * 30} r={24} a={rnd(i) * 360} />;
           })}
@@ -1523,7 +1523,7 @@ const S14: React.FC<T> = ({t}) => {
         [...Array(7)].map((_, i) => {
           const right = i >= 3,
             k = right ? i - 3 : i;
-          return <Cousin key={i} t={t} x={right ? 2060 - 300 * lean - k * 120 : -140 + 300 * lean + k * 120} y={1180 - (k % 2) * 30} h={480 - k * 40} seed={i + 4} o={0.7 * lean} bob={0.15} lean={right ? -14 : 14} />;
+          return <Cousin key={i} t={t} x={right ? 2060 - 300 * lean - k * 120 : -140 + 300 * lean + k * 120} y={1180 - (k % 2) * 30} h={480 - k * 40} seed={i + 4} o={0.5 * lean} bob={0.15} lean={right ? -14 : 14} />;
         })}
       {t > dead && t < no && <Quest t={t} x={1400} y={420} s={0.7} p={popIn(t, dead)} />}
       <Pop t={t} a={eq} b={recap - 0.1} x={1320} y={300} s={92} c="#ffd23a">

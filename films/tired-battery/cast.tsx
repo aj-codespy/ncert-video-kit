@@ -587,12 +587,12 @@ export const Cousin: React.FC<{t: number; x: number; y: number; h?: number; seed
     j = Math.abs(sn(t, 0.55, rnd(seed))) * 10 * bob,
     pig = rnd(seed * 3.1) > 0.5;
   return (
-    <g transform={`translate(${x} ${y - j * k}) rotate(${lean}) scale(${k})`} opacity={o} fill="#8a4a5a">
+    <g transform={`translate(${x} ${y - j * k}) rotate(${lean}) scale(${k})`} opacity={o} fill="#6b3550">
       <circle cy={-128} r={28} />
       {pig && <circle cx={-26} cy={-140} r={11} />}
       {pig && <circle cx={26} cy={-140} r={11} />}
       <path d="M-26 -98Q-34 -40 -40 0H40Q34 -40 26 -98Q0 -106 -26 -98Z" />
-      <path d={`M-24 -90L-48 ${-60 - j * 2}M24 -90L48 ${-60 - j * 2}`} stroke="#8a4a5a" strokeWidth={12} strokeLinecap="round" />
+      <path d={`M-24 -90L-48 ${-60 - j * 2}M24 -90L48 ${-60 - j * 2}`} stroke="#6b3550" strokeWidth={12} strokeLinecap="round" />
     </g>
   );
 };
