@@ -1,19 +1,53 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "How Does a Story Hide the Answer in Front of You?",
  "chapter": "8-hepr1-07",
- "topic": "",
+ "topic": "Clues, false trails and inference",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-female",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "concepts": [
+  "A clue is a detail that points to the answer",
+  "Fair play: the reader must be shown every clue, so a good story hides it in plain sight",
+  "A false trail is an honest detail that leads the reader the wrong way",
+  "Inference: what you are told, plus what you already know, gives you what nobody has said"
+ ],
+ "mustSay": [
+  "clue",
+  "fair play",
+  "false trail",
+  "inference",
+  "infer"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.55,
+  "0": 0.8,
+  "1": 0.8,
+  "6": 0.8,
+  "9": 0.35,
+  "12": 0.9,
+  "14": 0.8,
+  "15": 0.9,
+  "16": 0.9,
+  "17": 1.0,
+  "19": 0.9,
+  "21": 0.8
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
- }
+  "prompt": "Instrumental underscore for a sunny, elegant, very funny animated detective comedy, no vocals, 112 BPM, D minor turning to D major. Tiptoe swing: upright bass, brushed drums, muted trumpet, clarinet, vibraphone, soft typewriter clicks used as percussion. 0-8s a confident accusation, one brass stab, then a light flutter; 8-29s sly walking bass, curious; 29-54s mock-serious, too loud on purpose; 54-75s a cheeky trick, a dead stop, then a small stamping tantrum; 75-107s airy and thoughtful, vibraphone, paper-light; 107-128s a wild false chase with trumpet, ending on a sweet puppy-sized clarinet; 128-149s ticking, suspicious, bass alone; 149-181s clear and bright, one idea after another, steadily rising; 181-191s almost silent, single vibraphone notes; 191-210s sly bass again, very polite; 210-228s joyful full swing; 228-244s warm and slow, one last wink, ending on a clean D major chord.",
+  "dips": [
+   {
+    "from": "17:unfolds",
+    "to": "17:end",
+    "level": 0.3
+   },
+   {
+    "from": "19:Read",
+    "to": "19:end",
+    "level": 0.35
+   }
+  ]
+ },
+ "ending": 6
 }

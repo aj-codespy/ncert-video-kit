@@ -1,5 +1,130 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "sunflower yellow as the hero colour, crisp paper white, clear sky blue, coral red, fresh leaf green, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "rows": 2,
+   "size": "4K",
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Six figures in the top row and six in the bottom row. Six people with fixed clothes. NOOR (four drawings): a tall slim elegant Indian woman of about forty, glossy black hair in a loose high bun with one plain yellow pencil stuck through it, a sunflower-yellow long open linen jacket over a white top, wide navy trousers, tan leather loafers. TARA (four drawings): her niece, a small lively Indian girl of ten who reaches up to Noor's elbow, two short black plaits with coral ribbons, a sky-blue sleeveless pinafore dress with two white buttons over a white short-sleeved shirt, white knee socks, red canvas shoes. THE BRIDE (one drawing): an elegant Indian woman of about twenty-seven, black hair in a low bun with white flowers, a coral-red silk lehenga and blouse with fine gold borders, a sheer gold dupatta over one shoulder, gold bangles, small gold earrings, gold sandals. THE MAN IN THE LONG COAT (one drawing): a tall thin Indian man of about thirty-five, neatly combed black hair, clean-shaven, a long caramel-brown coat buttoned to the neck that reaches his ankles, polished navy shoes. GRANDFATHER (one drawing): a small round cheerful Indian man of about seventy-five, neat silver hair, clean-shaven, an ivory silk knee-length bandhgala jacket, navy trousers, brown leather shoes. MRS SEN (one drawing): an upright stylish Indian woman of about sixty-five, short silver bob, a wide white sun hat, a lilac linen kurta, white trousers, white canvas shoes. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. Nobody wears spectacles. No moustaches or beards are drawn. IMPORTANT: hands are always empty: no book, paper, bird, biscuit, binoculars, bag, bouquet, chair or cushion drawn. Clear gaps between arms and body. No green anywhere on the people. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "type",
+     "draw": "NOOR seen from the side facing right, in a sitting position with knees bent as if on a chair that is not drawn, back straight, both forearms stretched forward at waist height with the fingers bent as if typing fast on a machine that is not drawn"
+    },
+    {
+     "name": "think",
+     "draw": "NOOR turned three-quarters to the right, standing like a detective, one hand under her chin, the other arm folded across her waist, head a little lowered and tilted, concentrating"
+    },
+    {
+     "name": "unfold",
+     "draw": "NOOR turned three-quarters to the left, both hands raised in front of her chest at the same height, a hand's width apart, thumbs and first fingers pinched as if gently pulling a small piece of paper open"
+    },
+    {
+     "name": "sly",
+     "draw": "NOOR facing the viewer, very calm, arms loosely folded, chin a little up, weight on one hip, one foot crossed in front of the other, somebody who knows something"
+    },
+    {
+     "name": "accuse",
+     "draw": "TARA turned three-quarters to the left, feet apart, one arm stretched out straight to the left with a pointing finger, the other arm bent in front of her with the palm up and flat as if an open book lies on it, triumphant"
+    },
+    {
+     "name": "read",
+     "draw": "TARA facing the viewer, sitting cross-legged on the ground, head bent down, both hands in front of her chest a book's width apart with the palms turned towards her as if holding an open book"
+    },
+    {
+     "name": "fold",
+     "draw": "TARA seen from the side facing right, kneeling on both knees and sitting back on her heels, head bent, both hands close together in front of her at chest height, fingertips touching as if making a sharp crease in a small piece of paper"
+    },
+    {
+     "name": "dash",
+     "draw": "TARA seen from the side facing right, running as fast as she can, one leg far in front and one far behind, plaits flying, one arm stretched forward, the other fist up behind her, outraged and excited"
+    },
+    {
+     "name": "bride",
+     "draw": "THE BRIDE turned three-quarters to the right, politely refusing food, one hand raised in front of her with the open palm forward, the other hand resting on her stomach, head tilted, very graceful"
+    },
+    {
+     "name": "coat",
+     "draw": "THE MAN IN THE LONG COAT, body facing the viewer, head turned sharply to the left to look over his shoulder, shoulders high, both arms wrapped across his chest and stomach holding the coat tightly shut, knees slightly bent, very suspicious"
+    },
+    {
+     "name": "grandpa",
+     "draw": "GRANDFATHER turned three-quarters to the left, leaning forward a little, both hands held out in front of him close together with the palms up like an empty bowl, pleading for something to eat"
+    },
+    {
+     "name": "sen",
+     "draw": "MRS SEN seen from the side facing left, leaning forward with great interest, both hands raised to the front of her face with curled fingers as if holding binoculars, elbows out"
+    }
+   ]
+  },
+  {
+   "name": "real",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "the bright study of a successful writer on a sunny afternoon seen exactly straight on: tall white bookshelves with plain coloured spines at the far left and far right, a wide EMPTY pale cream wall in the middle with one long narrow empty white shelf high up on it, a round window with blue sky at the right, a hanging yellow glass lamp, a healthy tall plant, a long clean pale wooden desk running across the whole bottom quarter, its top completely clear, no computer, no machine, no papers",
+     "blur": 9
+    },
+    {
+     "name": "nook",
+     "inset": 0.03,
+     "draw": "a cosy, elegant reading corner in a modern Indian home in warm afternoon sunlight seen side-on: a very low window seat with sky-blue cushions along the left, a large bay window with leafy treetops outside, at the far right a small low round white side table with a clear top, a white wall with an EMPTY middle, a hanging cane lamp, a pale smooth wooden floor across the bottom quarter with nothing lying on it",
+     "lit": true
+    },
+    {
+     "name": "window",
+     "inset": 0.03,
+     "draw": "the view from an upper-floor window across a small sunny garden to the house next door, seen straight on: on the right an elegant modern white house with one wide open balcony full of flower pots, its floor clear, on the left the round leafy top of a big old tree with one thick EMPTY branch reaching into the middle, a big blue sky with small white clouds, a smooth broad white window sill across the bottom quarter, its top clear"
+    },
+    {
+     "name": "press",
+     "inset": 0.03,
+     "draw": "a cheerful modern book-printing hall seen straight on in bright daylight from a glass roof: tall friendly rounded cream and yellow machines at the left and right, long ribbons of blank white paper running high overhead between shiny rollers, neat stacks of blank paper far behind, a wide EMPTY middle, a flat pale conveyor belt running across the whole bottom quarter, its top clear"
+    }
+   ]
+  },
+  {
+   "name": "story",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "wedding",
+     "inset": 0.03,
+     "draw": "an elegant garden wedding lunch at midday seen exactly straight on: a white open tent with coral and yellow flower garlands, sunny lawn, tall trees and a graceful white mansion far behind, hanging glass lanterns, a wide EMPTY space in the middle, one very long table with a crisp white cloth running across the whole bottom quarter, its top completely clear, no plates, no food, no cake"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "the grand sunny entrance hall of a white mansion decorated for a wedding seen straight on: one enormous carved coral-red double door, closed, at the left, a sweeping white staircase with yellow flower garlands at the far right, tall arched windows, a wide EMPTY cream wall in the middle, a polished pale marble floor across the bottom quarter"
+    },
+    {
+     "name": "fork",
+     "inset": 0.03,
+     "draw": "a fairy-tale topiary garden on a bright morning seen straight on from a little above: one broad pale path comes from the front and splits in two; the left path runs to a huge splendid golden archway with coral flowers and fluttering plain ribbons, the right path runs to a very small plain wooden gate, half hidden in a tall clipped hedge; round clipped bushes, big blue sky, the front of the pale path fills the bottom quarter, empty and flat"
+    },
+    {
+     "name": "paperland",
+     "inset": 0.03,
+     "draw": "a dreamy bright landscape in which everything is made of crisp folded paper with sharp creases: rolling white and pale-blue hills like half-opened origami, sunflower-yellow folded trees, a zigzag paper river, far away tall pale mountains like standing sheets with a fold in the middle, folded clouds in a clear blue sky, a wide EMPTY middle, one smooth flat white paper plain across the bottom quarter",
+     "lit": true
+    }
+   ]
+  }
+ ]
 }
