@@ -483,9 +483,9 @@ export const Katli: React.FC<{t: number; x: number; y: number; s?: number; open?
     <ellipse cx={0} cy={4} rx={190} ry={14} fill="#2a0e04" opacity={0.3} />
     {/* the lid, hinged at the back: it stands up behind the sweets as it opens */}
     <g transform={`translate(0 ${-70 - open * 10})`}>
-      <path d={`M-170 0V${-24 - open * 120}H170V0Z`} fill="url(#pVelvet)" stroke={INK} strokeWidth={6} />
-      <path d={`M-150 ${-16 - open * 100}H150`} stroke="#ffd0e0" strokeWidth={6} opacity={0.6} />
-      <path d={`M-20 ${-12 - open * 60}Q0 ${-40 - open * 60} 20 ${-12 - open * 60}`} fill="none" stroke={MARI} strokeWidth={7} />
+      <path d={`M-170 0V${-24 - open * 70}H170V0Z`} fill="url(#pVelvet)" stroke={INK} strokeWidth={6} />
+      <path d={`M-150 ${-16 - open * 58}H150`} stroke="#ffd0e0" strokeWidth={6} opacity={0.6} />
+      <path d={`M-20 ${-12 - open * 36}Q0 ${-40 - open * 36} 20 ${-12 - open * 36}`} fill="none" stroke={MARI} strokeWidth={7} />
     </g>
     <path d="M-170 0V-70H170V0Z" fill="url(#pBrass)" stroke={INK} strokeWidth={6} />
     <path d="M-160 -60H160" stroke="#fff4c0" strokeWidth={6} opacity={0.7} />
@@ -751,10 +751,9 @@ export const Trophy: React.FC<{x: number; y: number; s?: number; tag?: string; o
       <path d="M-70 -180Q-110 -180 -100 -140Q-92 -116 -56 -112M70 -180Q110 -180 100 -140Q92 -116 56 -112" fill="none" stroke="#e8aa36" strokeWidth={7} />
       <path d="M-44 -186Q-44 -120 -10 -100" stroke="#fff6c8" strokeWidth={9} fill="none" opacity={0.8} strokeLinecap="round" />
       {tag && (
-        <g transform="rotate(12 60 -60)">
-          <path d="M40 -76L66 -106H184V-46H66Z" fill="#fffaf0" stroke={INK} strokeWidth={4} />
-          <circle cx={62} cy={-76} r={6} fill={INK} />
-          <Txt x={124} y={-61} s={42} c="#c4122e">
+        <g transform="translate(0 -142) rotate(-14)">
+          <rect x={-62} y={-28} width={124} height={56} rx={8} fill="#fffaf0" fillOpacity={0.85} stroke="#d4162e" strokeWidth={6} />
+          <Txt x={0} y={14} s={40} c="#d4162e">
             {tag}
           </Txt>
         </g>
