@@ -28,7 +28,7 @@ export const S15: React.FC<T> = ({t}) => {
       <Paint />
       <Shots t={t} s={[
         [0, () => (
-          <Ballroom v={fly(t, [[L(15) - 0.4, 780, 620, 1.3], [rings, 760, 590, 1.22], [thirty + 0.4, 900, 600, 1.08]])}>
+          <Ballroom v={fly(t, [[L(15) - 0.4, 790, 640, 1.22], [rings, 760, 620, 1.18], [thirty + 0.4, 900, 600, 1.08]])}>
             <Dancers t={t} n={24} show={(i) => ({id: i * 5 + 1, x: 900 + (i % 6) * 168 + (Math.floor(i / 6) % 2) * 80, y: [870, 910, 960, 1030][Math.floor(i / 6)], feel: t > rings ? 'shock' : 'joy', dance: t > rings ? 0.2 : 1, look: t > rings ? -1 : 0})} />
             <Shade x={570} y={1050} w={210} />
             <Kid t={t} id="bell" x={560} y={1052} gh={640} mood={t > rings ? 'laugh' : 'sly'} lx={0.6} a={sn(t, 1.9) * 0.7 + Math.sin(t * 21) * 0.5 * cl(ring)} />

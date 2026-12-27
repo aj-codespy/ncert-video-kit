@@ -23,7 +23,7 @@ Book: [Chemistry Part I, Unit 6](https://ncert.nic.in/textbook.php?kech1=0-6) (R
 
 **Voice.** `british-male`, dry and polite, like a concierge who has seen everything. Check three words in the recording: "Le Chatelier" (luh SHAT-ul-yay), "vapour", "ammonia".
 
-**Length.** 579 words, 19 scenes. `data/timing.json` is still a draft guess (250 s); at the speed this voice had in seven recorded films (about 2.8 words a second) the whole film comes to about 3 min 52 s, closing card included. If it passes 4 minutes, shorten `ending` first.
+**Length.** 579 words, 19 scenes. The recording makes the film 3 min 53 s, closing card included.
 
 ## The facts, checked
 
@@ -66,26 +66,29 @@ Rule: with one door, each minute 1/10 of the lobby goes in and 1/5 of the ballro
 | Thirty dancers go to lunch: 120 | 100 | 20 | 20 | 8 |
 | About 6 minutes later: balance | 80 | 40 | 16 | 16 |
 
-Hats: 40 hats start in the ballroom. Hats follow the same rule as people, so after ten minutes about 26 are in the lobby and 14 in the ballroom. "Most" is right, and there are still 40 hats.
+Hats: 40 hats start in the ballroom. Hats follow the same rule as people, so after ten minutes about 26 are in the lobby and 14 in the ballroom (the film's own guests, counted one by one, come to 27 and 13). "Most" is right, and there are still 40 hats.
 
 ## Where every picture works
 
 | Place | Scenes |
 |---|---|
-| `lobby` | 0, 1, 2, 4, 6, 8, 10, 12, 17, 18 |
-| `ballroom` | 2, 3, 4, 10, 15 |
+| `lobby` | 0, 1, 2, 4, 6, 8, 11, 12, 14, 16, 17, 18 |
+| `lobby_blur` | 1, 2, 5, 7, 11, 12, 14 |
+| `ballroom` | 2, 3, 4, 10, 15, and through the lobby's door |
 | `porch` | 2, 12 |
-| `suite` | 10, 11, 17 |
-| `cutaway` | 3, 5, 7, 11, 13, 14, 15, 18 |
+| `suite` | 10, 11 |
+| `cutaway` | 3, 4, 5, 6, 7, 10, 11, 13, 14, 15, 18 |
 | `bottle` | 8, 14 |
 | `vessel` | 9, 10, 16 |
 | `factory` | 14, 16 |
 
-Poses: `push` 0, 3, 4, 11, 13 · `tired` 0, 12, 16 · `almost` 1, 6, 12 · `offer` 10, 12 · `bell` 14, 15 · `sit` 1 (his daydream), 18 · `shock` 6, 11, 12 · `auntphone` 10, 11 · `auntcome` 17 · `auntpush` 17, 18 · `pearls` 4, 6, 18 · `dancer` 3, 15.
+Poses: `push` in most scenes, 0 to 17 · `tired` 0, 12, 16 · `almost` 6, 12, 18 · `offer` 2, 6, 10, 12 · `bell` 14, 15 · `sit` 1 (his daydream), 18 · `shock` 6, 11, 12, 17 · `auntphone` 10, 11 · `auntcome` 1, 17 · `auntpush` 17, 18 · `pearls` 4, 6, 7, 18 · `dancer` 3, 15.
 
 In code: the brass revolving door (four glass wings, it really turns, and it turns faster as the rates rise), the board (two flip numbers, LOBBY and BALLROOM, and two small arrows with IN and OUT per minute), the velvet chair (ruby, gold legs, small and patient, it can lean and sigh), the guests (small rounded characters, all different, each one keeps its look), hats, rain, the bus, the bell, soup, water and gas molecules (nitrogen blue, hydrogen white, deuterium gold), rate graph.
 
 ## Movement, scene by scene
+
+This was the plan. Where the built scene differs, `part1.tsx` to `part4.tsx` are right.
 
 Bold = the spoken word that starts it.
 

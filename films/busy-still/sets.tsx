@@ -121,7 +121,7 @@ export const Lobby: React.FC<LobbyProps> = ({t, v, C, two = 0, drop = two, hats 
     const e = show ? show(w) : {};
     if (e === null) continue;
     // nobody walks through the air between the floor and the gallery or the stairs
-    const air = w.walk > 0 ? Math.max(cl((w.x - 1290) / 60) * cl((895 - w.y) / 30) * cl((w.y - 392) / 24), cl((w.x - 285) / 40) * cl((620 - w.x) / 60) * cl((890 - w.y) / 30)) : 0;
+    const air = w.walk > 0 ? Math.max(cl((w.x - 1070) / 50) * cl((912 - w.y) / 16) * cl((w.y - 392) / 24), cl((w.x - 285) / 40) * cl((850 - w.x) / 40) * cl((900 - w.y) / 20)) : 0;
     if (air > 0.95) continue;
     const up = w.x > 1500 && w.y < 420,
       onStairs = w.x < 400 && w.y < 990,

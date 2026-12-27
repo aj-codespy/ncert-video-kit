@@ -280,7 +280,7 @@ export const S8: React.FC<T> = ({t}) => {
                 return <g key={i} opacity={0.92}><WaterIn t={t} i={i} x={150 + (i % 13) * 136 + (r % 2) * 62 + sn(t, 2.3, rnd(i)) * 16} y={955 + r * 50 + sn(t, 1.8, rnd(i * 3)) * 9} /></g>;
               })}
               <rect x={-96} y={905} width={2112} height={230} fill="#7fcbe8" opacity={0.28} />
-              <Vapour t={t} a={leap - 3.2} n={16} mood={t > not ? 'joy' : undefined} />
+              <Vapour t={t} a={leap - 3.2} n={16} lo={480} hi={1440} mood={t > not ? 'joy' : undefined} />
               {t > level && <path d="M230 893H1690" stroke={NAVY} strokeWidth={8} strokeDasharray="26 18" opacity={0.85 * pr(t, level, level + 0.4)} />}
               {/* the level wears a sleeping mask */}
               {mask > 0 && (

@@ -43,7 +43,7 @@ export const S10: React.FC<T> = ({t}) => {
     chem = wd(10, 'Chemists') - 0.25,
     heavy = wd(10, 'heavy') - 0.1;
   const C = clock([[ten, 24], [ten + 0.35, 24.05], [most + 0.1, 34], [most + 10, 36.4]]);
-  const h = SIM.hats(C.m(t));
+  const h = SIM.hats(C.m(chem)); // one count for the whole shot, so that the numbers can be read
   // four of the five sets of nitrogen and hydrogen start with one molecule of heavy hydrogen: eight gold atoms from beginning to end
   const gold = (i: number) => (swapping(chem - 0.9, i, 0.9) < 0.5 && i !== 6 ? [true, true] : []);
   return (
@@ -184,7 +184,7 @@ export const S11: React.FC<T> = ({t}) => {
                   </g>
                 )}
               </Graph>
-              <Pop t={t} a={same} x={1330} y={86} s={88} c={NAVY} edge={CREAM}>same place</Pop>
+              <Pop t={t} a={same} x={860} y={580} s={78} c={NAVY} edge={CREAM}>same place</Pop>
             </Layer>
           </g>
         )],
@@ -224,8 +224,10 @@ export const S12: React.FC<T> = ({t}) => {
             <Bus t={t} x={bx} y={1084} s={0.92} roll={bx * 0.9} broken={t > stop ? pr(t, stop, stop + 0.6) : 0} open={pr(t, open - 0.3, open)} full={1 - pr(t, open, inn + 0.4)} />
             {[...Array(12)].map((_, i) => {
               const a = open - 0.05 + i * 0.12,
-                q = pr(t, a, a + 1.05, lin);
-              return q > 0 && q < 1 ? <Guest key={i} t={t} x={mix(1470, 960, q)} y={mix(1066, 852, Math.pow(q, 1.3)) - Math.abs(Math.sin(q * 14)) * 14} h={mix(236, 140, q)} id={120 + i} walk={1} dir={-1} feel="wet" wet arms={0.7} pace={3.4} /> : null;
+                q = pr(t, a, a + 1.2, lin),
+                up = cl((q - 0.45) / 0.55), // along the pavement past the front of the bus, then up the steps
+                gx = q < 0.45 ? mix(1490, 1170, q / 0.45) : mix(1170, 960, up);
+              return q > 0 && q < 1 ? <Guest key={i} t={t} x={gx} y={mix(1094, 852, up) - Math.abs(Math.sin(q * 14)) * 8} h={mix(236, 140, up)} id={120 + i} walk={1} dir={-1} feel="wet" wet arms={0.7} pace={3.4} /> : null;
             })}
           </Porch>
         )],

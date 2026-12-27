@@ -123,15 +123,15 @@ export const swapping = (t: number, i: number, beat = 1.05, n = 7) => {
 };
 
 /** water molecules above the water of the bottle: p = how much of the traffic has started. As many leave as come back at every moment. */
-export const Vapour: React.FC<{t: number; a: number; n?: number; mood?: any; top?: number; fast?: number; level?: number}> = ({t, a, n = 16, mood, top = 300, fast = 1, level = 905}) => (
+export const Vapour: React.FC<{t: number; a: number; n?: number; mood?: any; top?: number; fast?: number; level?: number; lo?: number; hi?: number}> = ({t, a, n = 16, mood, top = 300, fast = 1, level = 905, lo = 300, hi = 1620}) => (
   <g>
     {[...Array(n)].map((_, i) => {
       const T = 4.6 / fast,
         u = (t - a) / T + i / n,
         k = Math.floor(u),
         q = u - k,
-        x0 = 300 + ((i * 0.618 + k * 0.377 + rnd(i) * 0.05) % 1) * 1320,
-        x1 = x0 + (rnd(i * 2.7 + k) - 0.5) * 340,
+        x0 = lo + ((i * 0.618 + k * 0.377 + rnd(i) * 0.05) % 1) * (hi - lo),
+        x1 = cl(x0 + (rnd(i * 2.7 + k) - 0.5) * 340, lo, hi),
         H = top + rnd(i * 3.9 + k * 7) * 330;
       const y = q < 0.26 ? mix(level + 70, H, eo(q / 0.26)) : q > 0.76 ? mix(H + 30, level + 70, Math.pow((q - 0.76) / 0.24, 1.8)) : H + ((q - 0.26) / 0.5) * 30 + sn(t, 2.4, rnd(i)) * 8,
         x = mix(x0, x1, q);

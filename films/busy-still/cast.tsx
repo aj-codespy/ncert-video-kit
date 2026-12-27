@@ -215,7 +215,8 @@ export const Guest: React.FC<GProps> = ({t, x, y, h, id, feel = 'calm', walk = 0
   const trouser = s.lady ? s.c2 : s.suit === 1 ? '#f7efdc' : mixc(s.c, '#22324a', s.suit ? 0.45 : 0.72);
   const shut = feel === 'joy' ? 0 : blink(t, rnd(id) * 2.2),
     e = feel === 'shock' ? 1.3 : 1;
-  const skirt = s.lady && s.suit < 2;
+  const skirt = s.lady && s.suit < 2,
+    toe = dir < 0 ? -1 : 1;
   return (
     <g transform={`translate(${x} ${y}) scale(${k})`} opacity={o}>
       <ellipse cy={0} rx={19} ry={4} fill="#5a4030" opacity={0.24} />
@@ -227,7 +228,9 @@ export const Guest: React.FC<GProps> = ({t, x, y, h, id, feel = 'calm', walk = 0
             <g key={d}>
               {!skirt && <path d={`M${d * 5} ${-36 - bob}Q${(d * 5 + fx) / 2 + 2 * walk} ${-20 + fy / 2} ${fx} ${fy - 2}`} stroke={LINE} strokeWidth={10} fill="none" strokeLinecap="round" />}
               {!skirt && <path d={`M${d * 5} ${-36 - bob}Q${(d * 5 + fx) / 2 + 2 * walk} ${-20 + fy / 2} ${fx} ${fy - 2}`} stroke={trouser} strokeWidth={6.8} fill="none" strokeLinecap="round" />}
-              <path d={`M${fx - 4.5} ${fy + 3}Q${fx - 5} ${fy - 3} ${fx} ${fy - 3}Q${fx + (dir < 0 ? -9 : 8)} ${fy - 1} ${fx + (dir < 0 ? -8 : 8)} ${fy + 3}Z`} fill={s.lady ? '#c9862c' : '#3a2620'} {...st} strokeWidth={1.4} />
+              {skirt && <path d={`M${d * 5} ${-22 - bob}L${fx} ${fy - 2}`} stroke={LINE} strokeWidth={8.4} strokeLinecap="round" />}
+              {skirt && <path d={`M${d * 5} ${-22 - bob}L${fx} ${fy - 2}`} stroke={s.skin} strokeWidth={5.2} strokeLinecap="round" />}
+              <path d={`M${fx - 4.5 * toe} ${fy + 3}Q${fx - 5 * toe} ${fy - 3} ${fx} ${fy - 3}Q${fx + 8 * toe} ${fy - 1} ${fx + 8 * toe} ${fy + 3}Z`} fill={s.lady ? '#c9862c' : '#3a2620'} {...st} strokeWidth={1.4} />
             </g>
           );
         })}
