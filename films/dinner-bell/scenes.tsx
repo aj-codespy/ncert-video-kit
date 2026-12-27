@@ -143,8 +143,8 @@ const S1: React.FC<T> = ({t}) => {
         <Drool t={t} a={ring + 0.3} x={ox} y={oy} r={11} fall={TY - oy - 10} />
       </Stage>
       <Air t={t} />
-      <Bubble t={t} x={380} y={330} r={200} p={pr(t, cook - 0.3, cook + 0.1, back) * (1 - pr(t, arg + 0.3, arg + 0.6))} from={[720, 330]}>
-        <g>
+      <Bubble t={t} x={330} y={330} r={165} p={pr(t, cook - 0.3, cook + 0.1, back) * (1 - pr(t, arg + 0.3, arg + 0.6))} from={[560, 300]}>
+        <g transform="scale(.8)">
           {[-50, -15, 20, 55].map((d, i) => (
             <path key={d} d={`M${d - 12} 112q12 ${-30 - 8 * sn(t, 0.3, i / 4)} 24 0Z`} fill="#5d8cf0" stroke="#2a4ab0" strokeWidth={2} />
           ))}
@@ -461,7 +461,7 @@ const S6: React.FC<T> = ({t}) => {
     alone = wd(6, 'alone'),
     cs = wd(6, 'stimulus'),
     cr = wd(6, 'response');
-  const v = fly(t, [[L(6) - 0.4, 900, 520, 1.2], [pair + 0.4, 960, 580, 1.06], [again, 1060, 620, 1.1], [met - 0.5, 700, 520, 1.12], [met + 0.3, 560, 460, 1.25], [soon - 0.3, 960, 580, 1.08], [alone + 0.4, 1330, 700, 1.36], [cs - 0.3, 1300, 680, 1.3], [cs + 0.3, 1060, 620, 1.1], [LE(6) + 0.6, 1080, 620, 1.12]]);
+  const v = fly(t, [[L(6) - 0.4, 900, 520, 1.2], [pair + 0.4, 960, 580, 1.06], [again, 1060, 620, 1.1], [met - 0.5, 1150, 500, 1.12], [met + 0.3, 1300, 450, 1.25], [soon - 0.3, 960, 580, 1.08], [alone + 0.4, 1330, 700, 1.36], [cs - 0.3, 1300, 680, 1.3], [cs + 0.3, 1060, 620, 1.1], [LE(6) + 0.6, 1080, 620, 1.12]]);
   const W = 230,
     SP = 290,
     NOW = 1390,
@@ -612,10 +612,10 @@ const S7: React.FC<T> = ({t}) => {
       </Stage>
       <Air t={t} lift={0.08} />
       <Glow x={0} y={0} r={1} c="#ffffff" o={0} />
-      <Word t={t} a={inn - 0.1} b={week - 0.2} x={960} y={140} s={64} c="#2f9a4a">
+      <Word t={t} a={inn - 0.1} b={week - 0.2} x={1420} y={190} s={64} c="#2f9a4a">
         innocent?
       </Word>
-      <Word t={t} a={food - 0.2} b={sil - 0.3} x={960} y={140} s={60} c="#e8553f">
+      <Word t={t} a={food - 0.2} b={sil - 0.3} x={1380} y={170} s={60} c="#e8553f">
         bell, no food
       </Word>
       <Mute x={1500} y={300} s={popIn(t, sil - 0.1) * (1 - pr(t, one - 0.6, one - 0.3))} />
@@ -920,7 +920,12 @@ const S10: React.FC<T> = ({t}) => {
             <Glow x={1893} y={182} r={200} c="#bcd4ff" o={0.5 * pr(t, chime - 0.2, chime + 0.2)} />
             <Ding t={t} a={chime - 0.1} x={1893} y={182} r={170} c="#3a4a9c" n={3} deep w={7} />
             <Ding t={t} a={chime + 1.1} x={1893} y={182} r={150} c="#3a4a9c" n={2} deep w={7} />
-            <Toffee t={t} id="toffee_tilt" x={1380} y={1030} h={H * 1.02} />
+            {/* he hears the chime and yawns: nothing to do with dinner */}
+            <g transform={`rotate(${t > noth - 0.3 ? -4 * pr(t, noth - 0.3, noth + 0.2, back) : 0} 1380 730)`}>
+              <Toffee t={t} id="toffee_tilt" x={1380} y={1030} h={H * 1.02} sq={t > noth - 0.3 && t < noth + 1.2 ? -0.35 * Math.sin(pr(t, noth - 0.3, noth + 1.2) * Math.PI) : 0} />
+            </g>
+            {t > noth && <Txt x={1520} y={560 - pr(t, noth, LE(10) + 1) * 80} s={48} c={NAVY} o={Math.sin(pr(t, noth, noth + 1.6) * Math.PI)}>z</Txt>}
+            {t > noth + 0.4 && <Txt x={1560} y={520 - pr(t, noth + 0.4, LE(10) + 1) * 90} s={62} c={NAVY} o={Math.sin(pr(t, noth + 0.4, noth + 2.0) * Math.PI)}>z</Txt>}
             <Meter t={t} x={1080} y={1030} h={300} level={0.03} />
             
           </Stage>
@@ -1040,11 +1045,12 @@ const S12: React.FC<T> = ({t}) => {
         })}
       </Stage>
       <Air t={t} lift={0.1} />
-      <Bubble t={t} x={1460} y={300} r={210} p={pr(t, L(12), L(12) + 0.4, back) * (1 - pr(t, hund - 1.2, hund - 0.9))} from={[1080, 360]}>
+      <Bubble t={t} x={1560} y={300} r={210} p={pr(t, L(12), L(12) + 0.4, back) * (1 - pr(t, hund - 1.2, hund - 0.9))} from={[1080, 360]}>
         <g>
           <ellipse cx={-10} cy={50} rx={130} ry={34} fill="#3a4a56" stroke={NAVY} strokeWidth={5} />
           <rect x={110} y={40} width={110} height={20} rx={10} fill="#3a4a56" stroke={NAVY} strokeWidth={4} />
-          <Phone t={t} x={-10} y={20} s={0.42} a={80} on={1} />
+          <Phone t={t} x={-10} y={-40} s={0.85} a={-8} on={1} ping={1} />
+          <path d="M-60 40q6 -18 0 -36M44 40q6 -18 0 -36" stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.7} />
           <No t={t} a={cook} x={-10} y={10} s={0.8} />
         </g>
       </Bubble>
@@ -1245,7 +1251,7 @@ export const SCENES: Scene[] = [
   {C: S8, k: 'dis'},
   {C: S9, from: ['#e8553f', 960, 540]},
   {C: S10, k: 'zoom'},
-  {C: S11, from: ['#ffb02e', 960, 540]},
+  {C: S11, from: ['#ffb02e', 1020, 420]},
   {C: S12, k: 'dis'},
   {C: S13, from: ['#ff9c84', 960, 540]},
   {C: S14, k: 'dis'},
