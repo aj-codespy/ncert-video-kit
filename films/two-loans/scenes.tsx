@@ -1,6 +1,6 @@
 // "Why Did One Loan Help and the Other Hurt?"  One scene per line of script.txt.
 import React from 'react';
-import {CoinBurst, Confetti, GOLD, Glow, L, LE, Layer, Motes, Place, Poof, Pop, Sparks, Streaks, Txt, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, rnd, sn, wd, type Scene, type View} from '@kit';
+import {CoinBurst, Confetti, Recap, GOLD, Glow, L, LE, Layer, Motes, Place, Poof, Pop, Sparks, Streaks, Txt, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, rnd, sn, wd, type Scene, type View} from '@kit';
 import {
   Balance, Bubble, Bug, Burst, Calendar, Cash, Chai, Cloud, Cushion, Deed, Envelope, Frame, GheeTin, Hand, HANDS, INK, IVORY, Laddoo, Ledger, Loop, MAROON, MARIGOLD, NAVY, Net,
   OrderSlip, Oven, Padlock, Paint, Paper, Petals, Plant, PriceTag, FUCHSIA, SAFFRON, Sack, Scooter, Shadow, Shield, ShopSign, Sold, Sprayer, SweetBox, TermCard, Tower, Umbrella, Watch, Who, Word,
@@ -908,23 +908,432 @@ const S9: React.FC<T> = ({t}) => {
   );
 };
 
-/* placeholders for the scenes still to build */
-const Stub = (i: number, id: string, who: Id): React.FC<T> => ({t}) => {
-  const v = fly(t, [[L(i), 960, 560, 1.1], [LE(i), 1000, 560, 1.2]]);
+/* 10  Half a harvest cannot pay that ... That is called a debt trap. */
+const S10: React.FC<T> = ({t}) => {
+  const half = wd(10, 'Half'),
+    so = wd(10, 'So'),
+    ag1 = wd(10, 'again'),
+    ag2 = wd(10, 'again', 2),
+    sold = wd(10, 'sold'),
+    a3 = wd(10, 'loan', 2) - 0.25,
+    way = wd(10, 'way'),
+    trap = wd(10, 'trap'),
+    debt = wd(10, 'debt');
+  const wide = pr(t, so - 0.3, so + 0.6, eio);
+  const v = fly(t, [[L(10) - 0.4, 820, 700, 1.4], [so - 0.3, 880, 700, 1.36], [so + 0.7, 960, 640, 1.05], [a3, 960, 650, 1.08], [trap, 960, 700, 1.25], [LE(10) + 1, 960, 700, 1.3]]);
+  const turn = (t - so) * (t > a3 ? 0.55 : 0.28);
+  const shrink = pr(t, a3, trap, eio);
+  const plots: [number, number, number][] = [[520, 840, ag1], [1400, 820, ag2], [1250, 660, sold]];
+  const dream = wide * (1 - pr(t, a3 - 0.2, a3 + 0.4));
   return (
     <g>
       <Paint />
-      <Set id={id} v={v}>
-        <Who t={t} id={who} x={960} y={1010} h={820} />
+      <Set id="field" v={v}>
+        {/* half a harvest against what he owes */}
+        <g opacity={1 - pr(t, so + 0.2, so + 0.6)}>
+          <Sack x={700} y={1010} s={1.1} full={0.45} />
+          <Txt x={700} y={1080} s={40} c={INK}>
+            half a harvest
+          </Txt>
+          <g transform={`translate(1130 ${1010}) scale(${popIn(t, half)})`}>
+            <rect x={-150} y={-420} width={300} height={420} rx={20} fill={IVORY} stroke={INK} strokeWidth={6} />
+            <rect x={-150} y={-420} width={300} height={80} rx={20} fill="#e8452f" stroke={INK} strokeWidth={6} />
+            <Txt x={0} y={-366} s={40} c="#fff">
+              OWED
+            </Txt>
+            <Txt x={0} y={-200} s={70} c="#e8452f">
+              ₹80,000
+            </Txt>
+            {[0, 1, 2].map((i) => (
+              <path key={i} d={`M-100 ${-120 + i * 34}H100`} stroke="#d9c8a6" strokeWidth={8} strokeLinecap="round" />
+            ))}
+          </g>
+          <Who t={t} id="arjun_stand" x={420} y={1030} h={760} mood="worry" lx={0.8} seed={0.3} />
+        </g>
+        {/* the loop that would follow: new loan, old loan, new loan */}
+        {wide > 0 && (
+          <g opacity={wide}>
+            {plots.map(([x, y, a], i) => (
+              <g key={i}>
+                {t > a && <rect x={x - 140} y={y - 60} width={280} height={120} fill="#c89a5a" opacity={0.45 * pr(t, a, a + 0.5)} style={{mixBlendMode: 'multiply'}} />}
+                <Sold x={x} y={y + 40} s={0.8} p={popIn(t, a)} />
+              </g>
+            ))}
+            <Loop t={t} x={960} y={mix(780, 820, shrink)} rx={mix(820, 330, shrink)} ry={mix(240, 150, shrink)} turn={turn} close={pr(t, debt - 0.2, trap + 0.2)} />
+            {t > a3 - 0.3 && <Who t={t} id="arjun_stand" x={960} y={850} h={mix(300, 420, shrink)} mood={t > way ? 'shock' : 'worry'} lx={sn(t, 0.8) * 0.9} seed={0.3} />}
+            {[0, 1].map((i) => {
+              const g = turn * Math.PI * 2 + i * Math.PI + 0.5,
+                rx = mix(820, 330, shrink),
+                ry = mix(240, 150, shrink);
+              return (
+                <g key={i} transform={`translate(${960 + Math.cos(g) * rx} ${mix(780, 820, shrink) + Math.sin(g) * ry - 70})`} opacity={1 - pr(t, debt - 0.3, debt)}>
+                  <rect x={-120} y={-34} width={240} height={68} rx={34} fill={i ? IVORY : '#e8452f'} stroke={INK} strokeWidth={5} />
+                  <Txt x={0} y={14} s={38} c={i ? '#e8452f' : '#fff'}>
+                    {i ? 'old loan' : 'new loan'}
+                  </Txt>
+                </g>
+              );
+            })}
+          </g>
+        )}
+      </Set>
+      {/* a dream frame: this is what would happen */}
+      {dream > 0 && (
+        <g opacity={dream}>
+          <rect x={40} y={40} width={1840} height={1000} rx={60} fill="none" stroke="#fff" strokeWidth={26} strokeDasharray="1 46" strokeLinecap="round" />
+          <g transform="translate(220 120)">
+            <rect x={-140} y={-44} width={280} height={88} rx={44} fill={NAVY} />
+            <Txt x={0} y={16} s={46} c="#fff">
+              what if...
+            </Txt>
+          </g>
+        </g>
+      )}
+      <Pop t={t} a={debt} x={960} y={190} s={150} c="#fff" edge="#c2261e">
+        DEBT TRAP
+      </Pop>
+      {t > so + 0.3 && (
+        <Txt x={1720} y={1040} s={26} c={NAVY} o={0.85 * pr(t, so + 0.3, so + 0.8)}>
+          not to scale
+        </Txt>
+      )}
+    </g>
+  );
+};
+
+/* 11  So was Meera just lucky? ... The risk, and the support. */
+const S11: React.FC<T> = ({t}) => {
+  const lucky = wd(11, 'lucky'),
+    notq = wd(11, 'Not'),
+    her = wd(11, 'Her'),
+    month = wd(11, 'month'),
+    order = wd(11, 'order'),
+    his = wd(11, 'His'),
+    pests = wd(11, 'pests'),
+    weather = wd(11, 'weather'),
+    months = wd(11, 'months'),
+    sup1 = wd(11, 'support'),
+    decides = wd(11, 'decides'),
+    risk = wd(11, 'risk'),
+    sup2 = wd(11, 'support', 2);
+  const v = fly(t, [[L(11) - 0.4, 1360, 600, 1.42], [her - 0.4, 1300, 600, 1.38], [her + 0.5, 960, 600, 1.06], [sup1, 1150, 640, 1.2], [decides, 960, 600, 1.06], [LE(11) + 1, 960, 590, 1.1]]);
+  const scale = pr(t, her - 0.4, her + 0.5, eio);
+  const heavy = pr(t, his, months + 0.3, eio),
+    net = pr(t, sup2 - 0.2, sup2 + 0.6, eo);
+  const tilt = (-6 + 22 * heavy - 10 * net) * scale + sn(t, 1.6) * 1.2;
+  const [cx, cy] = [1580, 250];
+  const BY = 360,
+    g = (tilt * Math.PI) / 180,
+    rpx = 820 + Math.cos(g) * 360 * 0.82,
+    rpy = BY + Math.sin(g) * 360 * 0.82 + 290 * 0.82;
+  return (
+    <g>
+      <Paint />
+      <Set id="terrace" v={v}>
+        <Glow x={1000} y={300} r={600} c="#fff1c0" o={0.5} />
+        <Who t={t} id="meera_talk" x={mix(1400, 1660, scale)} y={1050 - Math.sin(Math.PI * cl((t - notq) / 0.45)) * 36} h={mix(900, 760, scale)} a={-5 * win(t, decides, LE(11) + 1, 0.4)} mood={t > notq ? 'sly' : 'happy'} lx={-0.7} ly={-0.3} talk={t < notq + 0.8 ? 0.6 : 0} seed={0.7} />
+        {/* lucky? a four-leaf clover, then not quite */}
+        {t > lucky - 0.2 && t < her && (
+          <g transform={`translate(${cx - 480} ${cy + 60}) scale(${popIn(t, lucky - 0.2) * (1 - pr(t, her - 0.3, her))}) rotate(${sn(t, 1) * 8})`}>
+            <Glow x={0} y={0} r={130} c="#e8ffd0" />
+            {[0, 90, 180, 270].map((g) => (
+              <path key={g} d="M0 0C-40 -20 -40 -70 0 -56C40 -70 40 -20 0 0Z" fill="url(#gLeaf)" stroke="#2a5a1a" strokeWidth={5} transform={`rotate(${g})`} />
+            ))}
+            <path d="M0 0Q20 50 6 90" stroke="#2a5a1a" strokeWidth={8} fill="none" strokeLinecap="round" />
+            {t > notq && <path d="M-90 -90L90 90" stroke="#e8452f" strokeWidth={20 * pr(t, notq, notq + 0.25)} strokeLinecap="round" />}
+          </g>
+        )}
+        {scale > 0 && (
+          <g opacity={cl(scale * 2)}>
+            <Balance
+              x={820}
+              y={mix(1100, BY, scale)}
+              s={0.82}
+              tilt={tilt}
+              left={
+                <g>
+                  {t > month - 0.1 && <Calendar x={-60} y={-80} w={110} text="1" sub="MONTH" a={-6} c={FUCHSIA} />}
+                  {t > order - 0.1 && <OrderSlip x={60} y={-90} s={0.38 * popIn(t, order - 0.1)} a={8} />}
+                </g>
+              }
+              right={
+                <g>
+                  {t > his && <Calendar x={-80} y={-80} w={110} text="6" sub="MONTHS" a={4} c={SAFFRON} />}
+                  {t > pests - 0.1 && <Bug t={t} x={40} y={-30} s={1.3 * popIn(t, pests - 0.1)} mood="munch" />}
+                  {t > weather - 0.1 && <Cloud t={t} x={40} y={-190} s={0.7 * popIn(t, weather - 0.1)} rain={1} />}
+                </g>
+              }
+            />
+            {/* under his pan: nothing, then the net */}
+            {t > sup1 - 0.2 && net < 1 && (
+              <g opacity={pr(t, sup1 - 0.2, sup1 + 0.2) * (1 - net)}>
+                <path d={`M${rpx - 140} ${rpy + 60}q35 -30 70 0t70 0t70 0t70 0`} stroke="#e8452f" strokeWidth={6} fill="none" strokeDasharray="10 12" />
+                <Word x={rpx} y={rpy + 140} s={46} c="#e8452f">
+                  no support
+                </Word>
+              </g>
+            )}
+            <Net x={rpx} y={rpy + 70} w={340} p={net} />
+          </g>
+        )}
+      </Set>
+      {t > risk - 0.1 && (
+        <g transform={`translate(1200 150) scale(${popIn(t, risk - 0.1)})`}>
+          <rect x={-150} y={-56} width={300} height={112} rx={30} fill="#e8452f" stroke="#fff" strokeWidth={7} />
+          <Txt x={0} y={22} s={64} c="#fff">
+            RISK
+          </Txt>
+        </g>
+      )}
+      {t > sup2 - 0.1 && (
+        <g transform={`translate(1200 290) scale(${popIn(t, sup2 - 0.1)})`}>
+          <rect x={-210} y={-56} width={420} height={112} rx={30} fill="#3e9a3a" stroke="#fff" strokeWidth={7} />
+          <Txt x={0} y={22} s={64} c="#fff">
+            SUPPORT
+          </Txt>
+        </g>
+      )}
+    </g>
+  );
+};
+
+/* 12  Meera reads his terms twice ... and the land papers come home. */
+const S12: React.FC<T> = ({t}) => {
+  const twice = wd(12, 'twice'),
+    dadi = wd(12, 'Dadi'),
+    banned = wd(12, 'banned'),
+    lends = wd(12, 'lends'),
+    no = wd(12, 'no'),
+    paid = wd(12, 'paid'),
+    land = wd(12, 'land'),
+    home = wd(12, 'home');
+  const v = knock(fly(t, [[L(12) - 0.4, 520, 520, 1.45], [twice + 0.6, 560, 540, 1.42], [dadi - 0.2, 420, 680, 1.55], [banned + 0.5, 420, 690, 1.55], [lends - 0.2, 900, 600, 1.1], [paid, 960, 620, 1.12], [land, 900, 680, 1.3], [LE(12) + 1, 880, 690, 1.34]]), t, home, 10);
+  const MX = 600,
+    MY = 1040,
+    H = 880;
+  const [lx, ly] = spot('meera_read', MX, MY, H, ...HANDS.meera_read_l),
+    [rx, ry] = spot('meera_read', MX, MY, H, ...HANDS.meera_read_r);
+  const flick = t > L(12) + 0.4 && t < twice + 0.8 ? (Math.floor((t - L(12)) * 2.2) % 2 ? 0.9 : -0.9) : 0.2;
+  const AX = 1430,
+    AY = 1040;
+  const [px, py] = spot('arjun_stand', AX, AY, H, ...HANDS.arjun_palm);
+  const env = pr(t, lends, no + 0.3, eio),
+    cashOut = pr(t, paid - 0.2, paid + 0.8, ei),
+    deed = pr(t, land - 0.1, home + 0.1, eio);
+  const showRead = t < lends - 0.2;
+  return (
+    <g>
+      <Paint />
+      <Set id="haveli" v={v}>
+        <Cushion t={t} x={300} y={700} r={68} a={-8} glow={win(t, dadi - 0.1, lends, 0.4)} />
+        {t > dadi - 0.2 && t < lends + 0.2 && (
+          <g opacity={win(t, dadi - 0.2, lends + 0.2, 0.3)}>
+            <Word x={250} y={585} s={34} c="#3e9a3a">
+              lend? not banned
+            </Word>
+          </g>
+        )}
+        {showRead ? (
+          <g>
+            <Who t={t} id="meera_read" x={MX} y={MY} h={H} mood={t > twice ? 'sly' : 'worry'} lx={flick} ly={0.6} seed={0.7} />
+            <Ledger t={t} x={(lx + rx) / 2} y={(ly + ry) / 2 - 40} s={((rx - lx) + 30) / 600} a={sn(t, 3) * 2} tiny={1} />
+            <Over id="ov12" at={[[lx, ly, 30], [rx, ry, 28]]}>
+              <Who t={t} id="meera_read" x={MX} y={MY} h={H} shadow={0} seed={0.7} />
+            </Over>
+          </g>
+        ) : (
+          <Who t={t} id="meera_talk" x={MX + 20} y={MY} h={H} flip mood={t > home ? 'joy' : 'proud'} lx={0.6} talk={t > lends && t < no + 0.6 ? 0.7 : 0} seed={0.7} />
+        )}
+        {t > dadi - 0.3 && t < lends + 0.4 && <Who t={t} id="dadi_point" x={mix(2200, 1500, popIn(t, dadi - 0.3, 0.5)) + pr(t, lends - 0.2, lends + 0.4, ei) * 700} y={1050} h={880} mood="sly" lx={-1} seed={0.2} />}
+        {t > lends - 0.4 && <Who t={t} id="arjun_stand" x={mix(2100, AX, pr(t, lends - 0.4, lends + 0.3, eo))} y={AY} h={H} mood={t > land ? 'happy' : 'calm'} lx={-0.8} seed={0.3} />}
+        {/* the envelope: no interest */}
+        {env > 0 && <Envelope x={mix(MX + 200, px + 30, env)} y={mix(560, py - 40, env) - Math.sin(env * Math.PI) * 160} s={0.5} a={mix(-10, 6, env)} text="0%" />}
+        {/* the moneylender is paid: the cash flies off down the lane */}
+        {t > paid - 0.2 && cashOut < 1 && <Cash x={mix(px + 40, 2200, cashOut)} y={mix(py, 200, cashOut)} s={0.4} a={cashOut * 40} label="" />}
+        {/* the land papers come home, onto the table */}
+        {deed > 0 && (
+          <g>
+            <Deed x={mix(2100, 728, deed)} y={mix(200, 760, deed) - Math.sin(deed * Math.PI) * 200} s={0.42} a={mix(60, -6, deed) + (1 - deed) * 360} />
+            {deed >= 1 && <Sparks t={t} n={10} x={620} y={660} w={220} h={140} c="#fff6b0" r={18} />}
+            <Burst t={t} x={728} y={760} a={home + 0.1} r={200} />
+          </g>
+        )}
       </Set>
     </g>
   );
 };
-const S10 = Stub(10, 'field', 'arjun_stand'),
-  S11 = Stub(11, 'terrace', 'meera_talk'),
-  S12 = Stub(12, 'haveli', 'meera_read'),
-  S13 = Stub(13, 'coop', 'arjun_stand'),
-  S14 = Stub(14, 'haveli', 'dadi_sew');
+
+/* 13  So next season, Arjun goes to the cooperative bank ... Next time, ask Meera. */
+const S13: React.FC<T> = ({t}) => {
+  const goes = wd(13, 'goes'),
+    formal = wd(13, 'formal'),
+    watched = wd(13, 'watched'),
+    less = wd(13, 'less'),
+    insured = wd(13, 'insured'),
+    four = wd(13, 'four'),
+    words = ['Next', 'time', 'ask', 'Meera'].map((w, i) => wd(13, w, i === 0 ? 2 : 1)),
+    meera = wd(13, 'Meera');
+  const walk = pr(t, goes - 0.6, formal - 0.2, eio);
+  const AX = mix(300, 760, walk),
+    AY = 1010,
+    H = 780;
+  const bob = walk > 0 && walk < 1 ? Math.abs(Math.sin(t * 6.5)) * 12 : 0;
+  const v = fly(t, [[L(13) - 0.4, 700, 640, 1.3], [goes + 0.6, 900, 580, 1.15], [watched, 960, 470, 1.12], [less, 820, 600, 1.2], [insured, 760, 660, 1.35], [four, 900, 600, 1.12], [LE(13) + 1, 900, 600, 1.15]]);
+  const [px, py] = spot('arjun_stand', AX, AY - bob, H, ...HANDS.arjun_palm);
+  const shrink = pr(t, less - 0.2, less + 0.6, ei);
+  const stroll = pr(t, four, LE(13) + 0.4, lin);
+  return (
+    <g>
+      <Paint />
+      <Set id="coop" v={v}>
+        <Glow x={956} y={600} r={380} c="#fff8dc" o={0.55 + 0.1 * sn(t, 2)} />
+        {/* FORMAL SECTOR banner across the porch */}
+        {t > formal - 0.2 && (
+          <g transform={`translate(1260 ${300}) scale(${popIn(t, formal - 0.2)} 1)`}>
+            <path d="M-330 -50H330L300 0L330 50H-330L-300 0Z" fill="#3e55b8" stroke={NAVY} strokeWidth={6} />
+            <Txt x={0} y={20} s={56} c="#fff">
+              FORMAL SECTOR
+            </Txt>
+          </g>
+        )}
+        {t > watched - 0.2 && <Shield t={t} x={1700} y={170} s={0.75 * popIn(t, watched - 0.2)} look={sn(t, 1.6)} />}
+        {/* the old 5% a month, shrinking away */}
+        {t > less - 0.6 && shrink < 1 && (
+          <g transform={`translate(${px + 20} ${py - 190}) scale(${(1 - shrink) * popIn(t, less - 0.6)}) rotate(${shrink * 40})`}>
+            <rect x={-170} y={-60} width={340} height={120} rx={26} fill="#e8452f" stroke="#fff" strokeWidth={6} />
+            <Txt x={0} y={20} s={52} c="#fff">
+              5% a month
+            </Txt>
+          </g>
+        )}
+        {t > less + 0.4 && t < four && (
+          <g transform={`translate(${px + 20} ${py - 190}) scale(${popIn(t, less + 0.4)})`}>
+            <rect x={-150} y={-56} width={300} height={112} rx={26} fill="#3e9a3a" stroke="#fff" strokeWidth={6} />
+            <Txt x={0} y={20} s={52} c="#fff">
+              far less
+            </Txt>
+          </g>
+        )}
+        {/* the crop, insured */}
+        {t > insured - 0.6 && (
+          <g>
+            <g transform="translate(1120 1000)">
+              <rect x={-130} y={-30} width={260} height={50} rx={14} fill="#a8602a" stroke={INK} strokeWidth={5} />
+              {[-80, -26, 28, 82].map((d, i) => (
+                <Plant key={i} t={t} x={d} y={-24} s={0.9 * popIn(t, insured - 0.6 + i * 0.08)} seed={i} />
+              ))}
+              <Umbrella x={0} y={-40} s={1.1} open={pr(t, insured - 0.1, insured + 0.4, back)} />
+            </g>
+            {t > insured + 0.2 && t < four + 0.2 && (
+              <Word x={1120} y={720} s={46} c={SAFFRON} o={win(t, insured + 0.2, four + 0.2)}>
+                insured
+              </Word>
+            )}
+          </g>
+        )}
+        <Who t={t} id="arjun_stand" x={AX} y={AY - bob} h={H} mood={t > four ? 'proud' : 'happy'} lx={t > meera ? 0.9 : t > watched && t < less ? 0.5 : 0} ly={t > watched && t < less ? -0.8 : 0} talk={t > words[0] - 0.1 && t < meera + 0.5 ? 1 : 0} seed={0.3} />
+        {/* four whole words */}
+        {words.map((w, i) =>
+          t > w - 0.05 ? (
+            <Bubble key={i} x={AX - 300 + i * 120} y={250 - (i % 2) * 60} w={[200, 190, 160, 230][i]} h={92} p={popIn(t, w - 0.05)} tx={i < 2 ? 60 : -20} ty={90}>
+              <Txt x={0} y={18} s={50} c={i === 3 ? FUCHSIA : NAVY}>
+                {['Next', 'time,', 'ask', 'Meera.'][i]}
+              </Txt>
+            </Bubble>
+          ) : null,
+        )}
+        {/* and here she comes, with sweets */}
+        {t > four - 0.2 && (
+          <g>
+            <Who t={t} id="meera_carry" x={mix(1500, 1780, stroll) + (1 - popIn(t, four - 0.2, 0.6)) * 600} y={1015 - Math.abs(Math.sin(t * 7)) * 10} h={H} mood={t > meera ? 'joy' : 'happy'} flip lx={0.6} seed={0.7} />
+            {(() => {
+              const [bx, by] = spot('meera_carry', mix(1500, 1780, stroll) + (1 - popIn(t, four - 0.2, 0.6)) * 600, 1015 - Math.abs(Math.sin(t * 7)) * 10, H, ...HANDS.meera_carry, true);
+              return [0, 1, 2].map((i) => <SweetBox key={i} x={bx - 20} y={by - 6 - i * 28} w={120} a={sn(t, 0.7, i * 0.2)} />);
+            })()}
+          </g>
+        )}
+      </Set>
+      <Pop t={t} a={four} b={words[0] - 0.1} x={960} y={150} s={84} c="#fff" edge={NAVY}>
+        four whole words!
+      </Pop>
+    </g>
+  );
+};
+
+/* 14  Dadi hears it all, and takes out her needle ... there are terms and conditions. */
+const S14: React.FC<T> = ({t}) => {
+  const needle = wd(14, 'needle'),
+    cush = wd(14, 'cushion'),
+    very = wd(14, 'very'),
+    edge = wd(14, 'edge'),
+    terms = wd(14, 'terms'),
+    end = LE(14);
+  const v = fly(t, [[L(14) - 0.4, 960, 560, 1.05], [needle, 1200, 520, 1.3], [cush - 0.2, 1240, 560, 1.36], [cush + 0.6, 1240, 560, 1.4], [end + 8, 1260, 560, 1.46]]);
+  const DX = 1270,
+    DY = 1010,
+    H = 900;
+  const [ax, ay] = spot('dadi_sew', DX, DY, H, ...HANDS.dadi_sew_l),
+    [bx, by] = spot('dadi_sew', DX, DY, H, ...HANDS.dadi_sew_r);
+  const close = pr(t, cush - 0.2, cush + 0.6, eio);
+  const stitch = pr(t, very - 0.2, edge + 0.6, lin);
+  const lens = pr(t, terms - 0.3, terms + 0.4, eo);
+  const pull = sn(t, 0.9);
+  return (
+    <g>
+      <Paint />
+      <Set id="haveli" v={v} blur={0.3 * close}>
+        <Glow x={560} y={420} r={420} c="#fff1c4" o={0.55} />
+        <Cushion t={t} x={300} y={700} r={68} a={-8} />
+        <Who t={t} id="dadi_sew" x={DX} y={DY} h={H} mood={t > terms ? 'sly' : 'happy'} lx={0.8} ly={0.4} seed={0.2} />
+        {t > needle - 0.1 && (
+          <g opacity={popIn(t, needle - 0.1)}>
+            <path d={`M${ax} ${ay}Q${(ax + bx) / 2} ${(ay + by) / 2 + 30 + pull * 14} ${bx} ${by}`} stroke={MAROON} strokeWidth={3} fill="none" />
+            <path d={`M${bx - 4} ${by + 4}L${bx + 46} ${by - 46}`} stroke="#57626b" strokeWidth={6} strokeLinecap="round" />
+            <path d={`M${bx - 4} ${by + 4}L${bx + 46} ${by - 46}`} stroke="#eef3f6" strokeWidth={3} strokeLinecap="round" />
+            <Glow x={bx + 46} y={by - 46} r={40} c="#ffffff" o={0.6 + 0.3 * sn(t, 0.5)} />
+          </g>
+        )}
+        <Over id="ov14" at={[[bx, by, 22]]}>
+          <Who t={t} id="dadi_sew" x={DX} y={DY} h={H} shadow={0} seed={0.2} />
+        </Over>
+      </Set>
+      {close > 0 && (
+        <g opacity={cl(close * 3)}>
+          <Motes t={t} n={26} c="#fff6d0" o={0.7} r={5} />
+          <Petals t={t} n={10} o={0.8} />
+          <Cushion t={t} x={mix(300, 960, close)} y={mix(700, 560 + sn(t, 5) * 6, close)} r={mix(90, 380, close)} a={-2 + sn(t, 4.5) * 1.5} edge={stitch} needle={t > very - 0.2 && t < edge + 0.6} />
+          {lens > 0 && (
+            <g transform={`translate(${mix(1900, 1160, lens)} ${mix(1000, 790, lens)}) rotate(-20)`}>
+              <circle r={150} fill="#fff" opacity=".2" />
+              <clipPath id="lens14">
+                <circle r={140} />
+              </clipPath>
+              <g clipPath="url(#lens14)">
+                <circle r={140} fill={IVORY} opacity={0.92} />
+                <g transform="rotate(20)">
+                  <Txt x={0} y={-12} s={40} c={MAROON}>
+                    terms and
+                  </Txt>
+                  <Txt x={0} y={40} s={40} c={MAROON}>
+                    conditions
+                  </Txt>
+                </g>
+              </g>
+              <circle r={146} fill="none" stroke="url(#gGold)" strokeWidth={22} />
+              <circle r={146} fill="none" stroke={INK} strokeWidth={3} />
+              <rect x={-20} y={150} width={40} height={180} rx={18} fill="url(#gWood)" stroke={INK} strokeWidth={5} />
+            </g>
+          )}
+        </g>
+      )}
+      <Recap
+        t={t}
+        a={end + 1.6}
+        rows={['Credit: money now, paid back later.', 'Terms: interest, collateral, papers, repayment.', 'Risk and support decide if credit helps.', 'A loan to pay a loan is a debt trap.', 'Formal credit costs less; the RBI watches it.']}
+      />
+    </g>
+  );
+};
 
 export const SCENES: Scene[] = [
   {C: S0},
