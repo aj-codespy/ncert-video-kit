@@ -1,0 +1,31 @@
+{
+ "title": "Who Put Water in the Salad?",
+ "chapter": "9-iesc1-02",
+ "topic": "Osmosis, the Cell Membrane and the Cell Wall",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 2,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "cell membrane",
+  "selectively permeable",
+  "osmosis",
+  "hypotonic",
+  "hypertonic",
+  "isotonic",
+  "cell wall"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "3": 1.1,
+  "8": 0.9,
+  "11": 0.9,
+  "16": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for two cucumber slices at a luxury spa, 100 BPM, F major. Spa harp and singing bowls that keep turning into light bossa nova, marimba drops, upright bass, flute. 0-30s a tiny kitchen mystery, then perfect calm; 30-45s calm again, but one theme is thin and wobbly; 45-100s inside the cell: many small drops in rhythm; 100-135s swap: the two themes change places; 135-180s wider and warm; 180-220s everything clicks, peace, then one grain of salt."
+ }
+}
