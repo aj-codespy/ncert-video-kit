@@ -1,7 +1,7 @@
 // "How Did She Know Your Number?"  One scene per line of script.txt.
 import React from 'react';
-import {Confetti, Cross, GOLD, Point, Glow, L, LE, Layer, Motes, Place, Poof, Pop, Recap, Spark, Sparks, Txt, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, proj, rnd, sn, sweat, wd, type Scene, type View} from '@kit';
-import {Actor, Beam, Big, BoyHand, Box, Bubble, Burst, ChairBack, Clover, Crown, Dust, Glove, Gold, Ink, Marble, NAVY, Napkin, Paint, PartyHat, Pencil, Poster, ROSE, RUBY, Samosa, Sketch, Stick, Tile, at, popIn} from './cast';
+import {Confetti, Cross, GOLD, Point, fontFamily, Glow, L, LE, Layer, Motes, Place, Poof, Pop, Recap, Spark, Sparks, Txt, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, proj, rnd, sn, sweat, wd, type Scene, type View} from '@kit';
+import {Actor, Beam, Big, BoyHand, Box, Bubble, Burst, Clover, Crown, Dust, Glove, Gold, Ink, Marble, NAVY, Napkin, Paint, PartyHat, Pencil, Poster, ROSE, RUBY, Samosa, Sketch, Stick, Tile, at, popIn} from './cast';
 
 type T = {t: number};
 const lin = (x: number) => x;
@@ -38,13 +38,13 @@ const Balloon: React.FC<{t: number; x: number; y: number; c: string; s?: number;
 };
 const SPOT = '#fff4c8';
 /** lifts a dark painting (the red stage) towards a sunny film: a warm light laid over it */
-const Lift: React.FC<{o?: number}> = ({o = 1}) => <rect x={-50} y={-50} width={2020} height={1180} fill="#5a4630" opacity={o} style={{mixBlendMode: 'screen'}} />;
+const Lift: React.FC<{o?: number}> = ({o = 1}) => <rect x={-50} y={-50} width={2020} height={1180} fill="#6a553a" opacity={o} style={{mixBlendMode: 'screen'}} />;
 
 /* 0  Nobody has ever caught the Great Bhaskar ... a girl of thirteen has brought a pencil. */
 const S0: React.FC<T> = ({t}) => {
   const four = wd(0, 'four'),
-    today = wd(0, 'Today') - 0.25,
-    front = wd(0, 'front') - 0.25,
+    today = wd(0, 'parties') + 0.45,
+    front = wd(0, 'girl') - 0.35,
     pen = wd(0, 'pencil'),
     k = shot(t, [0, today, front]);
   if (k === 0) {
@@ -67,7 +67,7 @@ const S0: React.FC<T> = ({t}) => {
     );
   }
   if (k === 1) {
-    const v = fly(t, [[today, 960, 600, 1.1], [front, 965, 520, 1.5]]);
+    const v = fly(t, [[today, 965, 520, 1.42], [wd(0, 'front'), 930, 600, 1.2], [front, 640, 760, 1.42]]);
     return (
       <g>
         <Paint />
@@ -179,8 +179,8 @@ const S1: React.FC<T> = ({t}) => {
   if (k === 2) {
     // the steps, as sparkles over his hand
     const v = fly(t, [[dbl, 900, 470, 1.3], [halve, 960, 450, 1.36], [your, 1000, 440, 1.32]]);
-    const ox = 1190,
-      oy = 300,
+    const ox = 1290,
+      oy = 260,
       split = pr(t, wd(1, 'Double'), wd(1, 'Double') + 0.5, back),
       tens = (i: number) => popIn(t, add + 0.25 + i * 0.07),
       half = pr(t, halve + 0.1, halve + 0.7, eio),
@@ -219,13 +219,13 @@ const S1: React.FC<T> = ({t}) => {
         <Lift />
       <Layer v={v} d={0.9}>
         <Beam x1={BX} y1={-80} x2={BX} y2={BY} w={320} o={0.9} />
-        <Burst t={t} x={BX + 430} y={330} p={pr(t, five, five + 0.6)} r={600} />
+        <Burst t={t} x={BX + 560} y={430} p={pr(t, five, five + 0.6)} r={600} />
         <Actor t={t} id="bhaskar_grand" x={BX} y={BY} gh={GH} mood={t > five ? 'laugh' : 'sly'} />
-        <Big x={BX + 430} y={330 - (1 - p) * 120} s={260} c={GOLD} edge={NAVY} k={p}>
+        <Big x={BX + 560} y={430 - (1 - p) * 120} s={260} c={GOLD} edge={NAVY} k={p}>
           5
         </Big>
       </Layer>
-      <Confetti t={t} a={five + 0.1} x={BX + 430} y={330} n={70} v={1300} life={3} />
+      <Confetti t={t} a={five + 0.1} x={BX + 560} y={430} n={70} v={1300} life={3} />
       <Flash t={t} a={your} o={0.3} />
     </g>
   );
@@ -296,11 +296,6 @@ const S2: React.FC<T> = ({t}) => {
               <Crown x={50} y={-62} s={1} a={14 + sn(t, 1.5) * 4} />
             </g>
           ), 1680, 640, 92)}
-          {t > seven && t < pride + 0.6 && (
-            <Txt x={1500} y={330} s={60} c={RUBY} o={1 - pr(t, pride, pride + 0.6)}>
-              {'700!'}
-            </Txt>
-          )}
           {/* even the chandelier thinks five */}
           {B(820, 70, pride + 0.4, 2, five(70), 700, 120, 60)}
         </Layer>
@@ -436,7 +431,7 @@ const S3: React.FC<T> = ({t}) => {
       <Place id="seats" v={v} d={0.6} />
       <Layer v={v}>
         <Actor t={t} id="mira_sit" x={MX} y={MY} gh={GH} mood={t > nobody ? 'worry' : 'calm'} lx={t > nobody ? 0.2 : 0.7} ly={0.1} />
-        {[[860, 230], [1060, 420], [820, 610], [140, 180], [1160, 170]].map(([x, y], i) => {
+        {[[820, 330], [1010, 480], [800, 650], [200, 330], [1040, 250]].map(([x, y], i) => {
           const shut = pr(t, nobody + i * 0.08, nobody + 0.25 + i * 0.08, ei);
           return (
             <Bubble key={i} t={t} x={x} y={y} r={70} p={popIn(t, but + i * 0.12)} seed={i}>
@@ -499,9 +494,9 @@ const S4: React.FC<T> = ({t}) => {
         <Velvet t={t} v={v}>
           {t < close + 0.2 && (
             <g>
-              <Glow x={960} y={orbY} r={120} c="#ffe48a" o={0.9} />
-              <circle cx={960} cy={orbY} r={42} fill="#fff6d0" stroke="#c98a10" strokeWidth={5} />
-              <Txt x={960} y={orbY + 18} s={52} c="#c98a10">
+              <Glow x={960} y={orbY} r={190} c="#ffe48a" o={0.9} />
+              <circle cx={960} cy={orbY} r={66} fill="#fff6d0" stroke="#c98a10" strokeWidth={6} />
+              <Txt x={960} y={orbY + 28} s={80} c="#c98a10">
                 ?
               </Txt>
             </g>
@@ -533,7 +528,7 @@ const S4: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Velvet t={t} v={v}>
-        <Box t={t} x={960} y={VY} s={1.7} lift={t > every - 0.2 ? 40 + sn(t, 0.5) * 8 : 0} mood="happy2" glow={pr(t, every, every + 1.5) * 0.9} />
+        <Box t={t} x={960} y={VY} s={1.7} lift={t > every - 0.2 ? 30 + sn(t, 0.5) * 6 : 0} tilt={t > every - 0.2 ? -24 : 0} mood="happy2" glow={pr(t, every, every + 1.5) * 0.9} />
         {ns.map((n, i) => {
           const g = (i / ns.length) * Math.PI * 2 + 0.3,
             a = every - 0.1 + i * 0.16,
@@ -615,7 +610,7 @@ const S5: React.FC<T> = ({t}) => {
     );
   }
   if (k === 1) {
-    const v = fly(t, [[now, 520, 740, 1.5], [lift, 560, 700, 1.42], [five2, 600, 700, 1.3], [always, 620, 700, 1.28]]);
+    const v = fly(t, [[now, 560, 840, 1.5], [lift, 590, 790, 1.42], [five2, 620, 780, 1.32], [always, 640, 780, 1.3]]);
     return (
       <g>
         <Paint />
@@ -746,7 +741,7 @@ const S6: React.FC<T> = ({t}) => {
           </g>
         )}
         {strike > 0.5 && <Sparks t={t} n={5} x={1060} y={Y - 120} w={400} h={120} r={18} c={GOLD} />}
-        <Burst t={t} x={1565} y={Y - 30} p={pr(t, simp, simp + 0.6)} r={340} />
+        <Burst t={t} x={1565} y={Y - 30} p={pr(t, simp, simp + 0.6)} r={240} n={12} />
         <Ink x={1488} y={Y} s={92} p={eq} w={140} id="eq5" c={RUBY}>
           = 5
         </Ink>
@@ -805,7 +800,7 @@ const S7: React.FC<T> = ({t}) => {
     k = shot(t, [0, crore + 0.35, nani, the]);
   const OPS = ['× 2', '+ 10', '÷ 2', '− it'];
   if (k === 0) {
-    const v = fly(t, [[L(7) - 0.5, 1100, 760, 1.3], [minus, 1450, 700, 1.46], [crore + 0.35, 1500, 680, 1.5]]);
+    const v = fly(t, [[L(7) - 0.5, 1100, 760, 1.3], [minus, 1380, 680, 1.4], [crore + 0.35, 1420, 660, 1.45]]);
     const fly2 = pr(t, crore, crore + 0.35, ei);
     return (
       <g>
@@ -820,7 +815,7 @@ const S7: React.FC<T> = ({t}) => {
                 </Txt>
               </Bubble>
             ))}
-          <g transform={`translate(${mix(1600, 1500, fly2)} ${mix(470, 560, fly2)}) scale(${1 + fly2 * 3})`} opacity={1 - fly2 * 0.3}>
+          <g transform={`translate(${mix(1460, 1420, fly2)} ${mix(540, 600, fly2)}) scale(${1 + fly2 * 3})`} opacity={1 - fly2 * 0.3}>
             <Bubble t={t} x={0} y={0} r={190} p={popIn(t, minus - 0.2)} c="#ffe1e1" seed={3}>
               <Txt x={0} y={22} s={60} c={RUBY}>
                 −1,00,00,000
@@ -854,7 +849,7 @@ const S7: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Velvet t={t} v={v}>
-          <Box t={t} x={BX} y={VY - 80} s={1.4} lift={t < land ? 60 : mix(60, 0, pr(t, land, land + 0.15))} mood={t > end ? 'happy2' : t > land ? 'shock' : 'sly'} sq={t > land ? Math.max(0, 1 - (t - land) * 4) : 0} />
+          <Box t={t} x={BX} y={VY - 80} s={1.4} lift={t < land ? 40 : mix(40, 0, pr(t, land, land + 0.15))} tilt={t < land ? -24 : mix(-24, 0, pr(t, land, land + 0.15))} mood={t > end ? 'happy2' : t > land ? 'shock' : 'sly'} sq={t > land ? Math.max(0, 1 - (t - land) * 4) : 0} />
           {fall < 1 && (
             <g transform={`translate(${sethi ? BX : mix(-200, BX, pr(t, start, land - 0.3, eo))} ${mix(sethi ? -200 : 380, VY - 280, fall)}) scale(${1 - fall * 0.6})`}>
               <Big x={0} y={0} s={sethi ? 100 : 130} c={sethi ? RUBY : GOLD} edge={NAVY}>
@@ -879,7 +874,7 @@ const S7: React.FC<T> = ({t}) => {
       <Paint />
       <Velvet t={t} v={v}>
         <Burst t={t} x={BX} y={VY - 150} p={pr(t, every, every + 0.8)} r={560} />
-        <Box t={t} x={BX} y={VY - 40} s={1.4} lift={t > every - 0.3 ? 70 : shrug * 30} tilt={shrug * -12} sq={-shrug * 0.6} mood={t > every ? 'happy2' : 'sly'} lx={shrug ? 0.8 : 0} glow={pr(t, every, every + 1) * 0.9} />
+        <Box t={t} x={BX} y={VY - 40} s={1.4} lift={t > every - 0.3 ? 30 : shrug * 30} tilt={t > every - 0.3 ? -26 : shrug * -12} sq={-shrug * 0.6} mood={t > every ? 'happy2' : 'sly'} lx={shrug ? 0.8 : 0} glow={pr(t, every, every + 1) * 0.9} />
         {t > every - 0.3 &&
           [...Array(14)].map((_, i) => {
             // a queue that walks from the right, hops up and drops in through the open lid
@@ -887,9 +882,9 @@ const S7: React.FC<T> = ({t}) => {
             if (q < 0 || q > 1) return null;
             const x = mix(2100, BX + 20, cl(q / 0.85)),
               hop = q > 0.85 ? (q - 0.85) / 0.15 : 0,
-              y = VY + 60 - Math.abs(Math.sin(q * 30)) * 30 - Math.sin(hop * Math.PI) * 260 + hop * 120;
+              y = VY + 60 - Math.abs(Math.sin(q * 30)) * 30 * (1 - hop) - Math.sin((hop * Math.PI) / 2) * 400;
             return (
-              <Big key={i} x={x} y={y} s={70} c={GOLD} edge={NAVY} k={1 - hop * 0.7}>
+              <Big key={i} x={x} y={y} s={70} c={GOLD} edge={NAVY} k={1 - hop * 0.75} o={1 - cl((hop - 0.6) * 2.5)}>
                 {Q[i % Q.length]}
               </Big>
             );
@@ -923,7 +918,7 @@ const S8: React.FC<T> = ({t}) => {
           {open && <Spark x={1500} y={560} r={70 * Math.sin(pr(t, notice, notice + 0.8, lin) * Math.PI)} c="#fff" />}
           {open && <Glow x={1500} y={560} r={160} c="#fff6c0" o={1 - pr(t, notice + 0.4, notice + 1.2)} />}
         </Layer>
-        <Pop t={t} a={notice + 0.1} x={1240} y={210} s={120} c={RUBY} r={6}>
+        <Pop t={t} a={notice + 0.1} x={1240} y={230} s={190} c={RUBY} r={6}>
           !
         </Pop>
       </g>
@@ -955,11 +950,11 @@ const S8: React.FC<T> = ({t}) => {
         <Place id="seats" v={v} d={0.7} />
         <Layer v={v}>
           <Beam x1={900} y1={-100} x2={mix(1200, MX, pr(t, four, four + 0.8, eo))} y2={1010} w={240} o={0.9} />
-          {[...Array(12)].map((_, i) => {
-            const x = 300 + i * 140 + (i % 2) * 30,
-              y = 520 + (i % 3) * 60;
+          {[...Array(20)].map((_, i) => {
+            const x = 1700 - i * 80 + (i % 2) * 30,
+              y = 470 + (i % 4) * 70 + rnd(i) * 30;
             return (
-              <Bubble key={i} t={t} x={x} y={y} r={38} p={popIn(t, four + 0.3 + i * 0.07)} seed={i}>
+              <Bubble key={i} t={t} x={x} y={y} r={36} p={popIn(t, four + 0.2 + i * 0.06)} seed={i}>
                 <Txt x={0} y={22} s={60} c={RUBY}>
                   !
                 </Txt>
@@ -967,17 +962,17 @@ const S8: React.FC<T> = ({t}) => {
             );
           })}
         </Layer>
-        <Layer v={v} d={1.5}>
-          {[...Array(9)].map((_, i) => (
-            <ChairBack key={i} x={-60 + i * 260} y={1260} s={1.25} turn={pr(t, four + i * 0.1, four + 0.5 + i * 0.1, eio)} />
-          ))}
-        </Layer>
+        {/* a wave of heads turning: streaks sweep across the room towards her */}
+        {[...Array(10)].map((_, i) => {
+          const q = pr(t, four + i * 0.05, four + 0.9 + i * 0.05, lin);
+          return q > 0 && q < 1 ? <rect key={i} x={2000 - q * 2400} y={300 + rnd(i * 3) * 600} width={300 + rnd(i) * 200} height={8} rx={4} fill="#ffffff" opacity={0.7 * Math.sin(q * Math.PI)} /> : null;
+        })}
         <Flash t={t} a={four} o={0.3} />
       </g>
     );
   }
   if (k === 3) {
-    const v = fly(t, [[mira, 520, 640, 1.18], [sam, 480, 560, 1.36]]);
+    const v = fly(t, [[mira, 520, 660, 1.16], [sam, 480, 620, 1.3]]);
     const rise = pr(t, wd(8, 'stands') - 0.1, wd(8, 'stands') + 0.45, back);
     return (
       <g>
@@ -985,7 +980,7 @@ const S8: React.FC<T> = ({t}) => {
         <Place id="seats" v={v} d={0.7} />
         <Layer v={v}>
           <Beam x1={900} y1={-100} x2={MX} y2={MY} w={240} o={0.9} />
-          <Actor t={t} id="mira_stand" x={MX} y={MY + (1 - rise) * 260} gh={1250} mood="calm" lx={0.3} sh={rise} />
+          <Actor t={t} id="mira_stand" x={MX} y={MY + (1 - rise) * 260} gh={1080} mood="calm" lx={0.3} sh={rise} />
         </Layer>
         <Dust t={t} n={18} x={MX - 260} y={200} w={520} h={800} r={9} />
       </g>
@@ -1017,7 +1012,7 @@ const S9: React.FC<T> = ({t}) => {
     k = shot(t, [0, mult, what]);
   if (k === 0) {
     const v = fly(t, [[L(9) - 0.5, 960, 560, 1.1], [whole, 900, 520, 1.18], [mult, 880, 520, 1.2]]);
-    const [hx, hy] = at('mira_stand', 600, 1010, 1100, 66, 240);
+    const [hx, hy] = at('mira_stand', 600, 1010, 980, 66, 240);
     return (
       <g>
         <Paint />
@@ -1026,8 +1021,8 @@ const S9: React.FC<T> = ({t}) => {
         <Layer v={v} d={0.9}>
           <Beam x1={600} y1={-80} x2={600} y2={1010} w={240} o={0.8} />
           <Beam x1={1250} y1={-80} x2={1250} y2={1010} w={260} o={0.6} />
-          <Actor t={t} id="mira_stand" x={600} y={1010} gh={1100} mood="happy2" lx={0.6} />
-          <Actor t={t} id="bhaskar_mind" x={1250} y={1010} gh={1100} flip shut={t > whole ? 1 : 0} lx={-0.8} />
+          <Actor t={t} id="mira_stand" x={600} y={1010} gh={980} mood="happy2" lx={0.6} />
+          <Actor t={t} id="bhaskar_mind" x={1250} y={1010} gh={980} flip shut={t > whole ? 1 : 0} lx={-0.8} />
           <g transform={`translate(${hx} ${hy - 30 + sn(t, 1.4) * 8})`}>
             <Box t={t} x={0} y={0} s={0.72 * popIn(t, safe - 0.3)} mood="happy" shadow={false} glow={0.6} />
           </g>
@@ -1035,14 +1030,14 @@ const S9: React.FC<T> = ({t}) => {
             <Box t={t} x={0} y={50} s={0.55} q shadow={false} />
           </Bubble>
         </Layer>
-        <Pop t={t} a={whole} x={960} y={950} s={84} c={GOLD} r={-3}>
+        <Pop t={t} a={whole} x={480} y={110} s={72} c={GOLD} r={-3}>
           a whole number
         </Pop>
       </g>
     );
   }
   if (k === 1) {
-    const v = fly(t, [[mult, 900, 560, 1.22], [dbl, 960, 600, 1.16], [what, 960, 620, 1.12]]);
+    const v = fly(t, [[mult, 960, 560, 1.22], [dbl, 960, 600, 1.16], [what, 960, 620, 1.12]]);
     const dp = pr(t, dbl + 0.1, dbl + 0.8, eo);
     const row = (dy: number, o: number, key: string) => (
       <g key={key} transform={`translate(0 ${dy})`} opacity={o}>
@@ -1055,7 +1050,7 @@ const S9: React.FC<T> = ({t}) => {
         })}
       </g>
     );
-    const busy = t < three ? [520 + cl((t - five) / 0.6) * 600, 520] : t < dbl ? [1330 + cl((t - three) / 0.6) * 184, 500] : [mix(500, 1500, dp), 780];
+    const busy = t < three ? [520 + cl((t - five) / 0.6) * 600, 550] : t < dbl ? [1330 + cl((t - three) / 0.6) * 184, 520] : [mix(500, 1500, dp), 790];
     return (
       <g>
         <Paint />
@@ -1063,8 +1058,8 @@ const S9: React.FC<T> = ({t}) => {
         <Layer v={v}>
           <Napkin x={960} y={600} w={1260} h={760} a={-2} p={popIn(t, mult - 0.1)} />
           <g transform="rotate(-2 960 600)">
-            {row(-90, 1, 'a')}
-            {dp > 0 && row(150 * dp + 0 - 90 + 90 * dp, dp, 'b')}
+            {row(-60, 1, 'a')}
+            {dp > 0 && row(-60 + 240 * dp, dp, 'b')}
           </g>
           <Pencil x={busy[0]} y={busy[1] - 20 + sn(t, 0.2) * 12} a={-62} />
         </Layer>
@@ -1084,8 +1079,8 @@ const S9: React.FC<T> = ({t}) => {
       <Layer v={v} d={0.9}>
         <Beam x1={600} y1={-80} x2={600} y2={1010} w={260} o={0.7} />
         <Beam x1={1360} y1={-80} x2={1360} y2={1010} w={240} o={0.8} />
-        <Actor t={t} id="bhaskar_mind" x={600} y={1010} gh={1100} shut={0} mood="worry" lx={0.9} />
-        <Actor t={t} id="mira_reveal" x={1360} y={1010} gh={1100} mood="sly" lx={-0.8} />
+        <Actor t={t} id="bhaskar_mind" x={600} y={1010} gh={980} shut={0} mood="worry" lx={0.9} />
+        <Actor t={t} id="mira_reveal" x={1360} y={1010} gh={980} mood="sly" lx={-0.8} />
       </Layer>
       <Pop t={t} a={get} x={980} y={180} s={130} c={ROSE}>
         ?
@@ -1095,21 +1090,528 @@ const S9: React.FC<T> = ({t}) => {
   );
 };
 
-const STUB: React.FC<T> = ({t}) => <S9 t={t} />;
+/* 10  Three hundred and seventy-six, says the Great Bhaskar, a little nervously. You thought of thirty-seven, says Mira. He had. */
+const S10: React.FC<T> = ({t}) => {
+  const three = wd(10, 'Three'),
+    nerv = wd(10, 'nervously'),
+    you = wd(10, 'You') - 0.15,
+    tsv = wd(10, 'thirtyseven'),
+    he = wd(10, 'He') - 0.15,
+    k = shot(t, [0, you, he]);
+  if (k === 0) {
+    const v = fly(t, [[L(10) - 0.5, 960, 420, 1.3], [nerv, 940, 360, 1.45], [you, 930, 350, 1.5]]);
+    const [fx, fy] = at('bhaskar_nervous', 900, 1010, 1000, 360, 210);
+    return (
+      <g>
+        <Paint />
+        <Place id="stage" v={v} d={0.9} />
+        <Lift />
+        <Layer v={v} d={0.9}>
+          <Beam x1={900} y1={-80} x2={900} y2={1010} w={300} o={0.8} />
+          <Actor t={t} id="bhaskar_nervous" x={900} y={1010} gh={1000} mood="worry" lx={0.4} a={sn(t, 0.25) * (t > nerv ? 0.8 : 0)} />
+          {t > nerv - 0.3 && [0, 1].map((i) => sweat(t, fx + i * 14, fy + i * 30, 9, i))}
+          <g transform={`translate(1230 300) scale(${popIn(t, three)}) rotate(${sn(t, 0.3) * 2})`}>
+            <rect x={-160} y={-70} width={320} height={140} rx={30} fill="#fff8e8" stroke={NAVY} strokeWidth={6} />
+            <Txt x={0} y={34} s={96} c={NAVY}>
+              376
+            </Txt>
+          </g>
+        </Layer>
+      </g>
+    );
+  }
+  if (k === 1) {
+    const v = knock(fly(t, [[you, 1300, 520, 1.36], [tsv, 1080, 500, 1.24], [he, 1060, 490, 1.26]]), t, tsv, 14);
+    const p = pr(t, tsv, tsv + 0.45, back);
+    return (
+      <g>
+        <Paint />
+        <Place id="stage" v={v} d={0.9} />
+        <Lift />
+        <Layer v={v} d={0.9}>
+          <Beam x1={1380} y1={-80} x2={1380} y2={1010} w={280} o={0.85} />
+          <Burst t={t} x={760} y={380} p={pr(t, tsv, tsv + 0.6)} r={520} />
+          <Actor t={t} id="mira_reveal" x={1380} y={1010} gh={1000} mood={t > tsv ? 'happy2' : 'sly'} lx={-0.8} />
+          <Big x={760} y={380 - (1 - p) * 140} s={280} c={GOLD} edge={NAVY} k={p}>
+            37
+          </Big>
+        </Layer>
+        <Flash t={t} a={you} o={0.35} />
+      </g>
+    );
+  }
+  const v = fly(t, [[he, 960, 520, 1.1], [LE(10) + 0.7, 820, 470, 1.24]]);
+  const open = pr(t, he + 0.3, he + 0.8, back);
+  return (
+    <g>
+      <Paint />
+      <Place id="stage" v={v} d={0.9} />
+      <Lift />
+      <Layer v={v} d={0.9}>
+        <Beam x1={620} y1={-80} x2={620} y2={1010} w={260} o={0.8} />
+        <Beam x1={1380} y1={-80} x2={1380} y2={1010} w={240} o={0.7} />
+        <Actor t={t} id="bhaskar_nervous" x={620} y={1010} gh={960} mood="shock" lx={0.7} />
+        <Actor t={t} id="mira_reveal" x={1380} y={1010} gh={960} mood="happy2" lx={-0.8} />
+        <Bubble t={t} x={980} y={260} r={160} p={popIn(t, he)} tx={740} ty={380} seed={2} c="#fff6cc">
+          <Box t={t} x={0} y={90} s={0.6} lift={open * 70} shadow={false} glow={open} />
+          {open > 0 && (
+            <Big x={0} y={-40 - open * 30} s={96} c={GOLD} edge={NAVY} k={open}>
+              37
+            </Big>
+          )}
+        </Bubble>
+      </Layer>
+      <Confetti t={t} a={he + 0.4} x={960} y={250} n={50} v={900} life={2.6} />
+      <Flash t={t} a={he} o={0.3} />
+    </g>
+  );
+};
+
+/* 11  Watch the box. Five boxes. Add three marbles. Double everything ... Cover the six, and there it is. */
+const S11: React.FC<T> = ({t}) => {
+  const box = wd(11, 'box'),
+    five = wd(11, 'Five'),
+    three = wd(11, 'three'),
+    dbl = wd(11, 'Double'),
+    tenx = wd(11, 'Ten', 2) - 0.15,
+    times = wd(11, 'Ten', 3),
+    zero = wd(11, 'zero'),
+    answer = wd(11, 'answer'),
+    six3 = wd(11, 'six', 3),
+    cover = wd(11, 'Cover'),
+    there = wd(11, 'there'),
+    k = shot(t, [0, tenx]);
+  if (k === 0) {
+    const drop = pr(t, box - 0.2, box + 0.15, ei),
+      dp = pr(t, dbl + 0.1, dbl + 0.8, eo);
+    const v = knock(fly(t, [[L(11) - 0.5, 520, 860, 1.5], [three, 560, 860, 1.45], [dbl, 600, 860, 1.4], [dbl + 0.9, 980, 820, 1.06], [tenx, 980, 800, 1.08]]), t, box + 0.15, 10);
+    const group = (gx: number, o: number, key: string) => (
+      <g key={key} opacity={o}>
+        {[0, 1, 2, 3, 4].map((i) => {
+          const q = i === 0 ? 1 : popIn(t, five + i * 0.08);
+          return q > 0 ? <Box key={i} t={t} x={gx + i * 106} y={i === 0 && key === 'a' ? mix(-200, VY, drop) : VY} s={0.58 * q} mood={i % 2 ? 'happy' : 'happy2'} lx={0.3} /> : null;
+        })}
+        {[0, 1, 2].map((i) => {
+          const q = pr(t, three + 0.1 + i * 0.12, three + 0.6 + i * 0.12, eo);
+          return q > 0 ? <Marble key={i} x={mix(2300, gx + 560 + i * 54, q)} y={VY - 24} r={24} c={i + 1} spin={(1 - q) * 800} /> : null;
+        })}
+      </g>
+    );
+    const label = t < five ? '' : t < three + 0.3 ? '5x' : t < dbl + 0.3 ? '5x + 3' : '2 × (5x + 3)';
+    return (
+      <g>
+        <Paint />
+        <Velvet t={t} v={v}>
+          {group(220, 1, 'a')}
+          {dp > 0 && <g transform={`translate(${(1 - dp) * 500} 0)`}>{group(1040, dp, 'b')}</g>}
+        </Velvet>
+        {label && (
+          <Pop t={t} a={t < three + 0.3 ? five : t < dbl + 0.3 ? three + 0.3 : dbl + 0.3} x={960} y={170} s={110} c={GOLD}>
+            {label}
+          </Pop>
+        )}
+      </g>
+    );
+  }
+  // the scoreboard: ten times anything ends in zero; the six goes on the end; cover it, and there is your number
+  const v = fly(t, [[tenx, 960, 520, 1.2], [zero, 960, 500, 1.28], [cover, 980, 470, 1.36], [LE(11) + 0.7, 980, 460, 1.4]]);
+  const z0 = pr(t, times - 0.2, times + 0.3),
+    six = pr(t, six3 - 0.1, six3 + 0.3),
+    cv = pr(t, cover, cover + 0.45, eo),
+    rv = pr(t, there - 0.5, there, eio);
+  const ex = ['10 × 8 = 80', '10 × 37 = 370', '10 × 512 = 5120'],
+    ei2 = Math.min(2, Math.max(0, Math.floor((t - times) / 0.9)));
+  return (
+    <g>
+      <Paint />
+      <Place id="stage" v={v} d={0.9} />
+      <Lift />
+      <Layer v={v} d={0.9}>
+        <Beam x1={960} y1={-80} x2={960} y2={1000} w={520} o={0.6} />
+        <g transform={`translate(960 520) scale(${popIn(t, tenx, 0.45)})`}>
+          {/* brass board */}
+          <rect x={-420} y={-230} width={840} height={460} rx={40} fill="url(#pGold)" stroke={NAVY} strokeWidth={8} />
+          <rect x={-396} y={-206} width={792} height={412} rx={28} fill="#16205a" stroke={NAVY} strokeWidth={4} />
+          {/* the wide tile: the box, then 37 */}
+          <g transform="translate(-140 0)">
+            <rect x={-190} y={-150} width={380} height={300} rx={22} fill={NAVY} />
+            <g transform={`scale(1 ${Math.max(0.02, Math.abs(Math.cos(rv * Math.PI)))})`}>
+              <rect x={-180} y={-140} width={360} height={280} rx={18} fill="#2b3a7a" />
+              {rv < 0.5 ? (
+                <g transform="translate(0 80)">
+                  <Box t={t} x={0} y={0} s={1.05} mood={t > cover ? 'happy2' : 'calm'} shadow={false} />
+                </g>
+              ) : (
+                <Txt x={0} y={74} s={210} c={GOLD}>
+                  37
+                </Txt>
+              )}
+            </g>
+            <rect x={-190} y={-4} width={380} height={8} fill={NAVY} />
+          </g>
+          <Tile t={t} x={200} y={0} s={1.08} d={z0 < 0.5 ? '?' : six < 0.5 ? '0' : '6'} f={t < six3 - 0.1 ? Math.abs(1 - 2 * z0) : Math.abs(1 - 2 * six)} hi={t > times && t < answer ? 0.8 + 0.2 * sn(t, 0.5) : 0} />
+          {/* the gold card that covers the six */}
+          {cv > 0 && (
+            <g transform={`translate(${mix(700, 200, cv)} 0) rotate(${(1 - cv) * 12})`}>
+              <rect x={-104} y={-150} width={208} height={300} rx={20} fill="url(#pGold)" stroke={NAVY} strokeWidth={7} />
+              <rect x={-84} y={-130} width={168} height={260} rx={14} fill="none" stroke="#fff3c0" strokeWidth={4} />
+              <Spark x={0} y={0} r={50} c="#fff8d8" />
+            </g>
+          )}
+        </g>
+        {t > times && t < answer && (
+          <g transform={`translate(960 880) scale(${popIn(t, times + ei2 * 0.9)})`}>
+            <rect x={-300} y={-58} width={600} height={116} rx={58} fill="#fff8e8" stroke={NAVY} strokeWidth={6} />
+            <text x={0} y={24} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={64} fill={NAVY}>
+              {ex[ei2].slice(0, -1)}
+              <tspan fill={RUBY}>0</tspan>
+            </text>
+          </g>
+        )}
+        {t > answer - 0.2 && (
+          <g transform={`translate(960 205) scale(${popIn(t, answer - 0.2)})`}>
+            <Txt x={-28} y={30} s={92} c={t > there ? RUBY : NAVY}>
+              37
+            </Txt>
+            <Txt x={56} y={30} s={92} c={NAVY} o={t > there ? 0.35 : 1}>
+              6
+            </Txt>
+            {t > there && <path d="M30 40L84 -40" stroke={RUBY} strokeWidth={9} strokeLinecap="round" />}
+          </g>
+        )}
+        {t > there && <Burst t={t} x={820} y={520} p={pr(t, there, there + 0.6)} r={360} n={12} />}
+      </Layer>
+      {t > there && <Confetti t={t} a={there} x={820} y={420} n={60} v={1200} life={3} />}
+      <Flash t={t} a={tenx} o={0.35} />
+    </g>
+  );
+};
+
+/* 12  Bhaskar bows very low, holding on to his turban ... let algebra do the rest. */
+const S12: React.FC<T> = ({t}) => {
+  const low = wd(12, 'low'),
+    then = wd(12, 'Then') - 0.15,
+    how = wd(12, 'how'),
+    one = wd(12, 'One') - 0.15,
+    box = wd(12, 'box'),
+    alg = wd(12, 'algebra'),
+    k = shot(t, [0, then, one]);
+  const MX = 560,
+    BX = 1240,
+    Y = 1040,
+    GH = 920;
+  const dip = Math.sin(pr(t, low - 0.3, low + 0.8, lin) * Math.PI) * 6,
+    wob = t > low ? sn(t, 0.45) * 2.5 * Math.max(0, 1 - (t - low) * 0.3) : 0;
+  const people = (mm: any, ml: number) => (
+    <g>
+      <Actor t={t} id="mira_stand" x={MX} y={Y} gh={GH} mood={mm} lx={ml} />
+      <Actor t={t} id="bhaskar_bow" x={BX} y={Y} gh={GH} a={-dip + wob} mood="calm" shut={t < then ? 1 : 0} ly={0.6} lx={-0.3} />
+    </g>
+  );
+  if (k === 0) {
+    const v = fly(t, [[L(12) - 0.5, 1060, 640, 1.1], [low, 980, 660, 1.16], [then, 940, 640, 1.2]]);
+    return (
+      <g>
+        <Paint />
+        <Place id="terrace" v={v} d={0.7} />
+        <Layer v={v}>{people('calm', 0.7)}</Layer>
+        <Motes t={t} n={22} c="#ffffff" r={3.5} o={0.5} />
+      </g>
+    );
+  }
+  if (k === 1) {
+    const [hx, hy] = at('bhaskar_bow', BX, Y, GH, 280, 260);
+    const v = fly(t, [[then, hx - 80, hy + 60, 1.4], [one, hx - 160, hy + 40, 1.5]]);
+    return (
+      <g>
+        <Paint />
+        <Place id="terrace" v={v} d={0.7} />
+        <Layer v={v}>
+          {people('calm', 0.7)}
+          <Bubble t={t} x={hx - 250} y={hy - 210} r={95} p={popIn(t, how - 0.1)} tx={hx - 80} ty={hy - 60} seed={1}>
+            <Txt x={0} y={22} s={64} c={NAVY}>
+              how?
+            </Txt>
+          </Bubble>
+        </Layer>
+        <Flash t={t} a={then} o={0.3} />
+      </g>
+    );
+  }
+  const v = fly(t, [[one, 760, 520, 1.36], [box, 840, 500, 1.3], [LE(12) + 0.7, 900, 520, 1.18]]);
+  const toBox = pr(t, box - 0.2, box + 0.3, eio) * (1 - pr(t, alg - 0.2, alg + 0.3, eio)),
+    X = 780,
+    Yx = 360 + sn(t, 1.6) * 12;
+  return (
+    <g>
+      <Paint />
+      <Place id="terrace" v={v} d={0.7} />
+      <Layer v={v}>
+        {t > alg && <Burst t={t} x={X} y={Yx} p={pr(t, alg, alg + 0.6)} r={260} n={12} />}
+        {people('happy2', 0.8)}
+        <Glow x={X} y={Yx} r={200} c="#fff2b0" o={popIn(t, one + 0.2)} />
+        <g transform={`translate(${X} ${Yx}) scale(${popIn(t, one + 0.2)})`}>
+          <g opacity={1 - toBox} transform={`scale(${1 - toBox * 0.5})`}>
+            <Gold x={0} y={-10} s={220}>
+              x
+            </Gold>
+          </g>
+          <Box t={t} x={0} y={80} s={toBox * 1.1} mood="happy2" shadow={false} />
+        </g>
+        <Sparks t={t} n={8} x={X - 200} y={Yx - 200} w={400} h={400} r={18} c={GOLD} />
+      </Layer>
+      <Motes t={t} n={22} c="#ffffff" r={3.5} o={0.5} />
+      <Flash t={t} a={one} o={0.3} />
+    </g>
+  );
+};
+
+/* an ivory plinth with a gold rim, standing on the lawn */
+const Plinth: React.FC<{x: number; y: number; h: number}> = ({x, y, h}) =>
+  h <= 0 ? null : (
+    <g transform={`translate(${x} ${y})`} stroke={NAVY} strokeWidth={5} strokeLinejoin="round">
+      <ellipse cy={4} rx={150} ry={20} fill="#2f5a1a" opacity=".3" stroke="none" />
+      <rect x={-120} y={-40} width={240} height={40} rx={8} fill="url(#pIvory)" />
+      {h > 90 && <rect x={-90} y={-h + 40} width={180} height={h - 80} fill="url(#pIvory)" />}
+      {h > 110 && <path d={`M-60 ${-h + 50}V-50M0 ${-h + 50}V-50M60 ${-h + 50}V-50`} stroke="#e4d6b8" strokeWidth={6} />}
+      {h > 60 && <rect x={-125} y={-h} width={250} height={42} rx={8} fill="url(#pGold)" />}
+    </g>
+  );
+
+/* 13  Tricks like this work one of two ways ... A trick that only works for seven is not magic. It is luck. */
+const S13: React.FC<T> = ({t}) => {
+  const two = wd(13, 'two'),
+    vanish = wd(13, 'vanish'),
+    lands = wd(13, 'lands'),
+    others = wd(13, 'Others') - 0.15,
+    read = wd(13, 'read'),
+    so3 = wd(13, 'So', 3) - 0.15,
+    letter = wd(13, 'letter'),
+    only = wd(13, 'only') - 0.5,
+    seven = wd(13, 'seven'),
+    not = wd(13, 'not'),
+    luck = wd(13, 'luck'),
+    k = shot(t, [0, others, so3, only]);
+  const PY = 1010,
+    PH = 240,
+    LX = 640,
+    RX = 1300,
+    rise = (a: number) => pr(t, a, a + 0.5, back),
+    top = PY - PH;
+  const plinths = (
+    <g>
+      <Plinth x={LX} y={PY} h={PH * rise(L(13) + 0.2)} />
+      <Plinth x={RX} y={PY} h={PH * rise(L(13) + 0.5)} />
+    </g>
+  );
+  if (k <= 1) {
+    const v = k === 0 ? fly(t, [[L(13) - 0.5, 960, 640, 1.08], [vanish, 760, 640, 1.3], [others, 720, 620, 1.34]]) : fly(t, [[others, 1180, 640, 1.3], [read, 1300, 600, 1.42], [so3, 1310, 600, 1.44]]);
+    const gone = t > vanish;
+    const win = pr(t, read - 0.3, read + 0.2, eo);
+    return (
+      <g>
+        <Paint />
+        <Place id="lawn" v={v} d={0.8} />
+        <Layer v={v}>
+          {plinths}
+          {/* left: the box vanishes, and every number lands on 5 */}
+          {!gone && <Box t={t} x={LX} y={top} s={rise(two - 0.2)} mood="sly" />}
+          {gone && <Poof t={t} a={vanish} x={LX} y={top - 70} r={170} c="#ffe48a" />}
+          {gone && <Dust t={t - vanish} n={14} x={LX - 150} y={top - 400} w={300} h={400} r={12} />}
+          {['3', '700', '12', '8'].map((n, i) => {
+            const a = lands - 0.6 + i * 0.25,
+              q = pr(t, a, a + 0.45, ei);
+            if (t < a) return null;
+            const turned = t > a + 0.5;
+            return (
+              <g key={i} transform={`translate(${LX - 75 + (i % 2) * 150} ${mix(-200, top - 50 - Math.floor(i / 2) * 110, q)})`}>
+                <Big x={0} y={0} s={turned ? 96 : 80} c={turned ? GOLD : '#ffffff'} edge={NAVY}>
+                  {turned ? '5' : n}
+                </Big>
+              </g>
+            );
+          })}
+          {/* right: the box keeps the number, behind a window */}
+          <Box t={t} x={RX} y={top} s={rise(two + 0.1)} mood={win > 0.5 ? null : 'happy'} win={win > 0.5 ? '37' : undefined} glow={win * 0.6} />
+        </Layer>
+        <Motes t={t} n={20} c="#ffffff" r={3.5} o={0.5} />
+        {k === 1 && <Flash t={t} a={others} o={0.25} />}
+      </g>
+    );
+  }
+  if (k === 2) {
+    const v = fly(t, [[so3, 960, 600, 1.18], [letter, 960, 540, 1.3], [only, 980, 540, 1.34]]);
+    const [hx, hy] = at('mira_stand', 960, 1060, 1150, 66, 230);
+    const p = pr(t, letter - 0.1, letter + 0.35, back);
+    return (
+      <g>
+        <Paint />
+        <Place id="lawn" v={v} d={0.8} />
+        <Layer v={v}>
+          <g opacity={0.9}>{plinths}</g>
+          <Box t={t} x={RX} y={top} s={1} win="37" />
+          <Actor t={t} id="mira_stand" x={960} y={1060} gh={1150} mood="happy2" lx={0.3} />
+          <Glow x={hx} y={hy - 90} r={160} c="#fff2b0" o={p} />
+          <Gold x={hx} y={hy - 100} s={160} k={p}>
+            x
+          </Gold>
+        </Layer>
+        <Motes t={t} n={20} c="#ffffff" r={3.5} o={0.5} />
+        <Flash t={t} a={so3} o={0.25} />
+      </g>
+    );
+  }
+  // a little gold arch: a 7 hops through and sparkles; a 9 hops through and the trick breaks
+  const v = fly(t, [[only, 1120, 640, 1.22], [luck, 1040, 600, 1.2], [LE(13) + 0.7, 1000, 580, 1.16]]);
+  const AX = 1150,
+    AY = 1000,
+    hopper = (n: string, a: number, ok: boolean) => {
+      const q = pr(t, a, a + 1.4, lin);
+      if (t < a) return null;
+      const x = mix(560, ok ? 1700 : AX + 30, q),
+        y = AY - 70 - Math.abs(Math.sin(q * Math.PI * 4)) * 90;
+      const fall = !ok && q > 0.9 ? (q - 0.9) * 10 : 0;
+      return (
+        <g transform={`translate(${x} ${y + fall * 60}) rotate(${fall * 80})`} opacity={ok ? 1 - cl((q - 0.85) * 6) : 1}>
+          <Big x={0} y={0} s={130} c={ok ? GOLD : '#c9d3e6'} edge={NAVY}>
+            {n}
+          </Big>
+        </g>
+      );
+    };
+  const okT = seven + 0.4,
+    badT = not + 0.2;
+  return (
+    <g>
+      <Paint />
+      <Place id="lawn" v={v} d={0.8} />
+      <Layer v={v}>
+        <g stroke={NAVY} strokeWidth={6}>
+          <ellipse cx={AX} cy={AY + 6} rx={170} ry={22} fill="#2f5a1a" opacity={0.3} stroke="none" />
+          <path d={`M${AX - 130} ${AY}V${AY - 220}A130 130 0 0 1 ${AX + 130} ${AY - 220}V${AY}`} fill="none" stroke="#8d5a12" strokeWidth={36} />
+          <path d={`M${AX - 130} ${AY}V${AY - 220}A130 130 0 0 1 ${AX + 130} ${AY - 220}V${AY}`} fill="none" stroke="url(#pGoldH)" strokeWidth={24} />
+          {[...Array(7)].map((_, i) => (
+            <circle key={i} cx={AX + Math.cos(Math.PI + (i / 6) * Math.PI) * 130} cy={AY - 220 + Math.sin(Math.PI + (i / 6) * Math.PI) * 130} r={12} fill={i % 2 ? ROSE : '#fff4c0'} />
+          ))}
+        </g>
+        {hopper('7', seven - 1.0, true)}
+        {t > okT && t < okT + 1.2 && <Sparks t={t} n={10} x={AX - 150} y={AY - 400} w={300} h={300} r={24} c={GOLD} />}
+        {hopper('9', not - 1.1, false)}
+        {t > badT && <Poof t={t} a={badT} x={AX} y={AY - 120} r={200} c="#b9c0cc" />}
+        <Cross t={t} a={badT} b={luck - 0.1} x={AX} y={AY - 420} s={80} />
+        {t > luck - 0.1 && (
+          <g>
+            <Glow x={AX - 200} y={420} r={260} c="#fff2b0" o={popIn(t, luck - 0.1)} />
+            <Clover x={AX - 200} y={420} s={1.5 * popIn(t, luck - 0.1, 0.45)} a={sn(t, 2) * 8} />
+            <Sparks t={t} n={8} x={AX - 420} y={200} w={440} h={420} r={20} c={GOLD} />
+          </g>
+        )}
+      </Layer>
+      <Pop t={t} a={luck} x={1340} y={240} s={110} c={GOLD} r={-4}>
+        luck!
+      </Pop>
+      <Motes t={t} n={20} c="#ffffff" r={3.5} o={0.5} />
+      <Flash t={t} a={only} o={0.25} />
+    </g>
+  );
+};
+
+/* 14  A year later, Bhaskar has a new trick, and a new assistant ... He is going to need one. */
+const S14: React.FC<T> = ({t}) => {
+  const trick = wd(14, 'trick'),
+    and = wd(14, 'and') - 0.15,
+    inn = wd(14, 'In') - 0.15,
+    pen = wd(14, 'pencil'),
+    mira = wd(14, 'Mira') - 0.15,
+    smiles = wd(14, 'smiles'),
+    k = shot(t, [0, and, inn, mira]);
+  if (k === 0) {
+    const v = fly(t, [[L(14) - 0.5, 1240, 560, 1.42], [and, 980, 590, 1.34]]);
+    return (
+      <g>
+        <Paint />
+        <Place id="lobby" v={v} d={0.5} />
+        <Shafts t={t} x={60} o={0.18} a={-18} />
+        <Layer v={v}>
+          <Poster t={t} x={1130} y={1000} s={0.8} n={t < trick + 0.2 ? 465 : 466} flip={pr(t, trick, trick + 0.4, lin)} duo />
+        </Layer>
+        <Motes t={t} n={30} c="#fff0c0" r={3.5} o={0.6} />
+      </g>
+    );
+  }
+  if (k === 1) {
+    const v = fly(t, [[and, 965, 520, 1.3], [inn, 965, 500, 1.5]]);
+    return (
+      <g>
+        <Paint />
+        <Place id="ballroom" v={v} d={0.8} />
+        <Layer v={v} d={0.8}>
+          <Beam x1={965} y1={-60} x2={965} y2={640} w={150} o={0.9} />
+          <Actor t={t} id="bhaskar_grand" x={925} y={642} gh={190} mood="happy2" />
+          <Actor t={t} id="mira_stand" x={1040} y={642} gh={190} mood="happy" />
+          <Confetti t={t} a={wd(14, 'assistant')} x={965} y={300} n={50} v={900} life={3} />
+        </Layer>
+        <Shafts t={t} x={-40} o={0.14} a={-14} />
+        <Flash t={t} a={and} o={0.3} />
+      </g>
+    );
+  }
+  if (k === 2) {
+    const v = fly(t, [[inn, 500, 760, 1.32], [pen, 380, 740, 1.5], [mira, 360, 740, 1.52]]);
+    const reach = pr(t, inn + 0.3, pen - 0.1, eo);
+    return (
+      <g>
+        <Paint />
+        <Place id="seats" v={v} d={1} />
+        <Layer v={v}>
+          <BoyHand x={mix(-300, 150, reach) + sn(t, 1.2) * 6} y={780} s={0.8} a={-14} />
+          {t > pen && <Glow x={236} y={640} r={110} c="#fff6c0" o={popIn(t, pen)} />}
+          {t > pen && t < pen + 1.4 && <Spark x={236} y={650} r={60 * Math.sin(pr(t, pen, pen + 1.4, lin) * Math.PI)} c="#fff" />}
+        </Layer>
+        <Motes t={t} n={24} c="#fff0c0" r={3.5} o={0.6} />
+        <Flash t={t} a={inn} o={0.3} />
+      </g>
+    );
+  }
+  const v = fly(t, [[mira, 1050, 600, 1.15], [smiles, 1160, 520, 1.38], [LE(14), 1150, 520, 1.4], [LE(14) + 6, 1060, 560, 1.25]]);
+  return (
+    <g>
+      <Paint />
+      <Place id="stage" v={v} d={0.9} />
+      <Lift />
+      <Layer v={v} d={0.9}>
+        <Beam x1={700} y1={-80} x2={700} y2={1010} w={260} o={0.7} />
+        <Beam x1={1240} y1={-80} x2={1240} y2={1010} w={240} o={0.9} />
+        <Actor t={t} id="bhaskar_grand" x={720} y={1010} gh={880} mood="happy2" lx={0.5} />
+        <Actor t={t} id="mira_stand" x={1240} y={1010} gh={880} mood={t > smiles ? 'happy2' : 'calm'} lx={-0.5} ly={0.6} />
+        {t > smiles && t < smiles + 1.2 && <Spark x={1190} y={420} r={60 * Math.sin(pr(t, smiles, smiles + 1.2, lin) * Math.PI)} c="#fff" />}
+        <Dust t={t} n={26} x={500} y={0} w={1000} h={1000} r={10} />
+      </Layer>
+      <Motes t={t} n={30} c="#fff0c0" r={3.5} o={0.6} />
+      <Recap
+        t={t}
+        a={LE(14) + 1.4}
+        rows={['A letter stands for every number at once.', 'Write each step as an algebraic expression.', '(2x + 10) ÷ 2 − x simplifies to 5.', '10x + 6 keeps x: the number can be read back.', 'Test a trick with a letter, not a few numbers.']}
+      />
+      <Flash t={t} a={mira} o={0.3} />
+    </g>
+  );
+};
+
 export const SCENES: Scene[] = [
   {C: S0},
   {C: S1, from: [GOLD, 960, 540]},
   {C: S2, k: 'dis'},
-  {C: S3, from: ['#ffffff', 960, 400]},
+  {C: S3, k: 'dis'},
   {C: S4, k: 'zoom'},
   {C: S5, k: 'dis'},
-  {C: S6, from: ['#ffffff', 1330, 560]},
+  {C: S6, k: 'dis'},
   {C: S7, k: 'zoom'},
   {C: S8, from: [GOLD, 820, 300]},
   {C: S9, k: 'dis'},
-  {C: STUB},
-  {C: STUB},
-  {C: STUB},
-  {C: STUB},
-  {C: STUB},
+  {C: S10, from: ['#fff6cc', 1240, 230]},
+  {C: S11, k: 'zoom'},
+  {C: S12, from: ['#bfe6ff', 960, 300]},
+  {C: S13, k: 'dis'},
+  {C: S14, from: [GOLD, 960, 540]},
 ];

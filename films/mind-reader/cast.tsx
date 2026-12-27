@@ -196,7 +196,7 @@ export const Big: React.FC<{x: number; y: number; s: number; c?: string; edge?: 
     </g>
   );
 /** gold lettering with a navy edge: a sum that lives on the velvet or the page */
-export const Gold: React.FC<{x: number; y: number; s: number; children: any; o?: number; k?: number; anchor?: string}> = ({x, y, s, children, o = 1, k = 1, anchor = 'middle'}) =>
+export const Gold: React.FC<{x: number; y: number; s: number; children: any; o?: number; k?: number; anchor?: 'middle' | 'start' | 'end'}> = ({x, y, s, children, o = 1, k = 1, anchor = 'middle'}) =>
   o <= 0 || k <= 0 ? null : (
     <g transform={`translate(${x} ${y}) scale(${k})`} opacity={o}>
       <text textAnchor={anchor} y={s * 0.36} fontFamily={fontFamily} fontWeight={800} fontSize={s} fill="url(#pGold)" stroke={NAVY} strokeWidth={s * 0.1} strokeLinejoin="round" paintOrder="stroke">
@@ -205,7 +205,7 @@ export const Gold: React.FC<{x: number; y: number; s: number; children: any; o?:
     </g>
   );
 /** writing on paper that appears from left to right as p goes from 0 to 1 */
-export const Ink: React.FC<{x: number; y: number; s: number; p: number; w: number; c?: string; children: any; id: string; anchor?: string}> = ({x, y, s, p, w, c = '#27305e', children, id, anchor = 'start'}) => {
+export const Ink: React.FC<{x: number; y: number; s: number; p: number; w: number; c?: string; children: any; id: string; anchor?: 'middle' | 'start' | 'end'}> = ({x, y, s, p, w, c = '#27305e', children, id, anchor = 'start'}) => {
   if (p <= 0) return null;
   const x0 = anchor === 'middle' ? x - w / 2 : x;
   return (
@@ -406,7 +406,6 @@ export const Sketch: React.FC<{x: number; y: number; s?: number; p: number; c?: 
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`} fill="none" stroke={c} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round">
       <path d="M-60 0H60V-90H-60Z M-66 -90H66V-112H-66Z" strokeDasharray={`${L * p} ${L}`} />
-      {p > 0.9 && <path d="M-50 -10L50 -80" stroke={c} strokeWidth={2} opacity={0.3} />}
     </g>
   );
 };
@@ -415,8 +414,9 @@ export const Sketch: React.FC<{x: number; y: number; s?: number; p: number; c?: 
 export const BoyHand: React.FC<{x: number; y: number; s?: number; a?: number}> = ({x, y, s = 1, a = 0}) => (
   <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`} stroke={NAVY} strokeWidth={5} strokeLinejoin="round">
     <Pencil x={40} y={-110} a={70} s={0.55} />
-    <path d="M-600 -60H-80V60H-600Z" fill="#3c8be0" />
-    <path d="M-600 -60H-80" stroke="#7bb6ff" strokeWidth={10} />
+    <path d="M-600 -60H-80V60H-600Z" fill="url(#pBox)" />
+    <path d="M-560 -44H-100" stroke="#8fb0ff" strokeWidth={8} strokeLinecap="round" opacity={0.6} />
+    <path d="M-300 -60Q-290 0 -300 60M-420 -60Q-410 0 -420 60" stroke="#152a86" strokeWidth={4} fill="none" />
     <rect x={-110} y={-70} width={50} height={140} rx={14} fill="#ffffff" />
     <path d="M-62 -50Q-10 -70 40 -56Q72 -44 70 -14Q68 8 40 10Q60 24 50 44Q36 64 0 58Q-40 60 -62 48Z" fill="url(#pSkin)" />
     <path d="M-4 -60Q14 -96 34 -96Q48 -92 42 -70Q36 -54 22 -48" fill="url(#pSkin)" />
