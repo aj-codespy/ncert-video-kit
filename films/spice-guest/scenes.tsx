@@ -1083,11 +1083,16 @@ const S10: React.FC<T> = ({t}) => {
           const x = 980 + i * 42 + (rnd(i) - 0.5) * 20,
             y = 880 + (i % 3) * 22,
             b = droop * (30 + rnd(i * 3) * 20) + sn(t, 4.2, rnd(i)) * 3;
-          return <path key={i} d={`M${x} ${y}q2 -30 ${b * 0.4} -50q${b * 0.3} -10 ${b * 0.6} ${-4 + b * 0.6}`} stroke="#a88a52" strokeWidth={5} fill="none" strokeLinecap="round" />;
+          return (
+            <g key={i}>
+              <path d={`M${x} ${y}q2 -45 ${b * 0.5} -75q${b * 0.4} -14 ${b * 0.9} ${-6 + b * 0.9}`} stroke="#6e5428" strokeWidth={10} fill="none" strokeLinecap="round" />
+              <path d={`M${x} ${y}q2 -45 ${b * 0.5} -75q${b * 0.4} -14 ${b * 0.9} ${-6 + b * 0.9}`} stroke="#c2a462" strokeWidth={5} fill="none" strokeLinecap="round" />
+            </g>
+          );
         })}
         {/* the account book, at the edge of the frame */}
-        <g opacity={pr(t, dem - 0.6, dem)}>
-          <Ledger t={t} x={1610} y={930} s={0.5} open={open > 0.5 ? 1 : 1 - open * 2} right="" left="" />
+        <g opacity={pr(t, dem - 0.6, dem) * (1 - pr(t, fam + 0.5, fam + 1.1))}>
+          <Ledger t={t} x={1610} y={900} s={0.5} open={open} right="" left="" />
           {open > 0.5 && (
             <g>
               <path d={`M1640 950L1680 ${935 - up * 10}L1720 ${925 - up * 40}L1745 ${920 - up * 70}`} stroke="#b8262e" strokeWidth={6} fill="none" strokeLinecap="round" strokeLinejoin="round" />
@@ -1100,8 +1105,8 @@ const S10: React.FC<T> = ({t}) => {
           const on = (i + 1) % 3 === 0 ? 1 - pr(t, three + i * 0.05, three + 0.3 + i * 0.05) : 1;
           return (
             <g key={i}>
-              <Diya t={t} x={560 + i * 110} y={1030} s={0.62 * popIn(t, near - 0.2 + i * 0.07, 0.4)} on={on} seed={i} />
-              {(i + 1) % 3 === 0 && <Smoke x={560 + i * 110 + 50} y={995} age={t - three - 0.3 - i * 0.05} />}
+              <Diya t={t} x={500 + i * 135} y={985} s={0.95 * popIn(t, near - 0.3 + i * 0.07, 0.4)} on={on} seed={i} />
+              {(i + 1) % 3 === 0 && <Smoke x={500 + i * 135 + 76} y={935} age={t - three - 0.3 - i * 0.05} />}
             </g>
           );
         })}
@@ -1188,9 +1193,6 @@ const S11: React.FC<T> = ({t}) => {
       <Card t={t} a={sub} b={LE(11) + 1} x={1240} y={160} s={64} c="#8a2a1a" r={-2}>
         subsidiary alliance
       </Card>
-      <Name t={t} a={yg} b={LE(11) + 1} x={1240} y={300} s={40}>
-        his soldiers, your money
-      </Name>
       {ord > 1e9 && null}
     </g>
   );
@@ -1233,9 +1235,9 @@ const S12: React.FC<T> = ({t}) => {
             y={0}
             s={0.86}
             marks={[
-              {lon: 74.0, lat: 17.7, name: 'Satara 1848', owned: own(sat), r: 44, lx: -150, ly: 14},
-              {lon: 78.6, lat: 25.4, name: 'Jhansi 1853', owned: own(jha), r: 44, lx: 0, ly: -60},
-              {lon: 79.1, lat: 21.1, name: 'Nagpur 1854', owned: own(nag), r: 44, lx: 165, ly: 14},
+              {lon: 74.0, lat: 17.7, name: 'Satara 1848', owned: own(sat), r: 44, lx: -175, ly: 14},
+              {lon: 78.6, lat: 25.4, name: 'Jhansi 1853', owned: own(jha), r: 44, lx: -150, ly: -40},
+              {lon: 79.1, lat: 21.1, name: 'Nagpur 1854', owned: own(nag), r: 44, lx: 190, ly: 14},
             ]}
           />
           {[
@@ -1293,7 +1295,6 @@ const S13: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="jhansi" v={v} d={1}>
-        <Clouds t={t} y={140} n={4} c="#ffffff" o={0.35} v={10} />
         {RAMP.map(([x, y], i) => (
           <Flag key={i} t={t} x={x} y={y} s={0.7} kind="rebel" pole={150} up={pr(t, reb - 0.2 + i * 0.15, reb + 0.7 + i * 0.15, eo) * (1 - fall)} seed={i} />
         ))}
@@ -1372,8 +1373,8 @@ const S14: React.FC<T> = ({t}) => {
         <Box x={CORNER[0]} y={CORNER[1]} s={44} />
         {/* the crown's shadow across the doorway */}
         {shade > 0 && (
-          <g opacity={0.3 * shade}>
-            <Crown x={960} y={mix(-300, 640, shade)} s={3.2} shade />
+          <g opacity={0.24 * shade}>
+            <Crown x={960} y={mix(-300, 560, shade)} s={3.6} shade />
           </g>
         )}
         {!stand && <Man t={t} id="host_sit" x={560} y={812} h={400} mood={t > fam ? 'calm' : 'worry'} lx={t > shown && t < fam + 1 ? -0.6 : 0.5} ly={0.2} seed={18} />}
