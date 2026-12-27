@@ -263,8 +263,8 @@ const S2: React.FC<T> = ({t}) => {
     [months + 0.3, KARA[0] - 200, KARA[1] + 60, 1.5],
     [famous + 0.3, HUNG[0] + 300, HUNG[1] + 60, 1.35],
     [so - 0.2, HUNG[0] + 380, HUNG[1] + 60, 1.3],
-    [so + 0.6, MC[0], 520, 0.98],
-    [LE(2) + 0.8, MC[0] - 20, 530, 1.02],
+    [so + 0.6, 950, 520, 0.95],
+    [LE(2) + 0.8, 940, 530, 0.98],
   ]);
   const route = pr(t, wd(2, 'about'), wd(2, 'away'), eio);
   const wig = pr(t, road, wd(2, 'road') + 0.3, lin);
@@ -678,8 +678,8 @@ const S6: React.FC<T> = ({t}) => {
   const v =
     t < horses - 0.2
       ? fly(t, [
-          [a - 0.6, (p0x + p1x) / 2, (p0y + p1y) / 2, 4.2],
-          [across - 0.2, (p0x + p1x) / 2, (p0y + p1y) / 2 + 4, 4.0],
+          [a - 0.6, (p0x + p1x) / 2, (p0y + p1y) / 2 - 4, 8.6],
+          [across - 0.2, (p0x + p1x) / 2, (p0y + p1y) / 2 - 2, 8.0],
           [stn + 0.4, 1060, 520, 0.92],
           [horses, 1040, 520, 0.95],
         ])
@@ -701,7 +701,7 @@ const S6: React.FC<T> = ({t}) => {
           <Layer v={v}>
             <Table />
             <Tilted>
-              <ParchMap t={t} lit={t > tog - 0.3 ? 1.1 : lit} labels={t > across}>
+              <ParchMap t={t} lit={t > tog - 0.3 ? 1.1 : lit} labels={t > stn - 0.3}>
                 {t > tog - 0.3 && (
                   <path
                     d={(() => {
@@ -723,8 +723,9 @@ const S6: React.FC<T> = ({t}) => {
             </Tilted>
             {t < across + 0.3 && t > thirty - 0.4 && (
               <g opacity={1 - pr(t, across, across + 0.3)}>
-                <path d={`M${p0x} ${p0y - 14}Q${(p0x + p1x) / 2} ${(p0y + p1y) / 2 - 34} ${p1x} ${p1y - 14}`} fill="none" stroke={CRIMSON} strokeWidth={1.6} strokeLinecap="round" strokeDasharray="3 2" />
-                <text x={(p0x + p1x) / 2} y={(p0y + p1y) / 2 - 40} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={12} fill={CRIMSON} stroke="#fff6dc" strokeWidth={3} paintOrder="stroke">
+                <path d={`M${p0x} ${p0y - 16}Q${(p0x + p1x) / 2} ${(p0y + p1y) / 2 - 30} ${p1x} ${p1y - 16}`} fill="none" stroke={CRIMSON} strokeWidth={1} strokeLinecap="round" strokeDasharray="2 1.4" />
+                <path d={`M${p0x} ${p0y - 12}v-8M${p1x} ${p1y - 12}v-8`} stroke={CRIMSON} strokeWidth={0.8} strokeLinecap="round" />
+                <text x={(p0x + p1x) / 2} y={(p0y + p1y) / 2 - 31} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={7} fill={CRIMSON} stroke="#fff6dc" strokeWidth={1.6} paintOrder="stroke">
                   30-40 km
                 </text>
               </g>
@@ -1240,7 +1241,8 @@ const S11: React.FC<T> = ({t}) => {
     const id = ['desert', 'pass', 'pass'][shot],
       s0 = [a - 0.8, mtn - 0.05, snow - 0.05][shot];
     const v = fly(t, [[s0, [900, 1000, 860][shot], 600, 1.2], [s0 + 1.2, [1000, 900, 940][shot], 610, 1.26]], 0.5);
-    const rx = mix(-450, 2300, pr(t, s0, s0 + [1.6, 1.0, 1.8][shot], lin));
+    const r0 = [wd(11, 'Desert') - 0.45, mtn - 0.05, snow - 0.05][shot];
+    const rx = mix(-450, 2300, pr(t, r0, r0 + [1.25, 1.0, 1.8][shot], lin));
     return (
       <g>
         <Paint />
@@ -1565,13 +1567,13 @@ const S14: React.FC<T> = ({t}) => {
     [a - 0.6, SX, SY - 72 * S, 20],
     [a + 0.4, SX, SY - 72 * S, 18],
     [legs, SX, SY - 120, 2.0],
-    [crossed, SX, 520, 1.2],
-    [need, SX, 500, 1.08],
-    [every - 0.3, SX, 540, 1.04],
-    [every + 0.8, SX, 470, 1.4],
-    [end + 1.2, SX, 480, 1.38],
-    [end + 2.4, 1100, 540, 1.06],
-    [end + 7, 1100, 545, 1.07],
+    [crossed, SX, 520, 1.5],
+    [need, SX, 505, 1.42],
+    [every - 0.3, SX, 500, 1.5],
+    [every + 0.8, SX, 490, 1.55],
+    [end + 1.2, SX, 495, 1.52],
+    [end + 2.4, 1180, 540, 1.06],
+    [end + 7, 1180, 545, 1.07],
   ]);
   const mapIn = pr(t, legs + 0.2, crossed + 0.3, eio);
   const fill = pr(t, every - 0.3, end + 1.2, eo);
@@ -1593,7 +1595,7 @@ const S14: React.FC<T> = ({t}) => {
                     [...Array(260)].map((_, i) => {
                       const [x, y] = onRoute(rnd(i * 1.3));
                       const q = cl((fill - rnd(i * 2.1) * 0.8) * 5);
-                      return q <= 0 ? null : <circle key={i} cx={x + (rnd(i * 3) - 0.5) * 340} cy={y + (rnd(i * 5) - 0.5) * 420} r={14 * q * (0.7 + 0.5 * Math.abs(sn(t, 1.3, rnd(i))))} fill="#ffd24a" opacity={0.85} />;
+                      return q <= 0 ? null : <circle key={i} cx={x + (rnd(i * 3) - 0.5) * 340} cy={y + (rnd(i * 5) - 0.5) * 420} r={26 * q * (0.7 + 0.5 * Math.abs(sn(t, 1.3, rnd(i))))} fill="#ffd24a" stroke="#fff6c8" strokeWidth={6} opacity={0.9} />;
                     })}
                 </ParchMap>
               </g>

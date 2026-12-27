@@ -412,7 +412,7 @@ export const ParchMap: React.FC<{
           <Txt x={HUNG[0] + 40} y={HUNG[1] + 74} s={60} c="#4a2410">
             Hungary
           </Txt>
-          <Txt x={1090} y={Y1 - 42} s={46} c="#8a5a2a">
+          <Txt x={1080} y={Y1 - 40} s={54} c="#8a5a2a">
             not to scale
           </Txt>
         </g>
