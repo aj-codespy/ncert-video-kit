@@ -1,5 +1,126 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "raspberry pink as the one hero colour, with clear sky blue, soft apricot, crisp white, pale lilac, sunny gold and navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two people with fixed clothes, eleven figures: six in the top row, five in the bottom row. NANI (all six drawings of the top row): a small, upright, commanding, elegant Indian grandmother of about sixty-eight, silver hair in a smooth low bun, a raspberry-pink silk saree with a narrow gold border, a cream blouse with elbow sleeves, small pearl earrings, two thin gold bangles on the left wrist, tan leather sandals. TARA (all five drawings of the bottom row): a tall, athletic, relaxed Indian girl of seventeen, glossy black wavy hair cut to the chin, a pale lilac short-sleeved knitted top, crisp white straight trousers, coral-orange sneakers, a slim silver watch on the left wrist. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean elegant clothes. Each person is identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags, glasses, furniture or medicine drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film. Nobody wears green.",
+   "items": [
+    {
+     "name": "bag",
+     "draw": "Nani marching briskly to the right, seen from the side, long determined step, chin up, the near forearm held up level in front of her with a closed fist as if a handbag hung from it, the other arm swinging"
+    },
+    {
+     "name": "peer",
+     "draw": "Nani seen from the side facing right, bending far forward from the waist, one hand raised beside her temple with thumb and finger pinched as if adjusting glasses, the other hand behind her back, inspecting something very small"
+    },
+    {
+     "name": "rude",
+     "draw": "Nani facing the viewer, leaning back, both hands thrown up beside her shoulders with fingers spread, deeply offended"
+    },
+    {
+     "name": "stern",
+     "draw": "Nani standing perfectly straight and symmetrical, facing the viewer, head level, arms folded across her chest, completely unconvinced"
+    },
+    {
+     "name": "heart",
+     "draw": "Nani turned three-quarters to the right, one hand flat on her heart, head tilted, the other hand open in front of her at waist height, moved and trying not to show it"
+    },
+    {
+     "name": "lend",
+     "draw": "Nani turned three-quarters to the right, one arm stretched out in front of her at chest height with thumb and fingers pinched as if holding out one sheet of paper, the other hand on her hip"
+    },
+    {
+     "name": "tell",
+     "draw": "Tara turned three-quarters to the left, standing at ease, one arm open to the side with the palm up as if presenting something, the other hand relaxed at her side"
+    },
+    {
+     "name": "push",
+     "draw": "Tara seen from the side facing right, leaning forward with one leg back, both arms straight in front of her, palms flat, pushing something through a slot"
+    },
+    {
+     "name": "think",
+     "draw": "Tara facing the viewer, one arm across her waist, the other elbow resting on it, a finger on her chin, head tilted, working something out"
+    },
+    {
+     "name": "cheer",
+     "draw": "Tara facing the viewer, both arms thrown high, on the tips of her toes, delighted, a winner"
+    },
+    {
+     "name": "point",
+     "draw": "Tara seen from behind at three-quarters, face turned to the right in profile, one arm stretched up and to the right, pointing at something high above her"
+    }
+   ]
+  },
+  {
+   "name": "home",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a bright, elegant modern Indian family kitchen and dining room seen straight on at noon: cream walls, a pale marble island and a long light-wood table running across the bottom quarter with a clear top, brass pots, a tall window with garden and sunshine on the left, hanging glass lamps, blue and white tiles, potted herbs, an EMPTY pale wall in the middle",
+     "blur": 9
+    },
+    {
+     "name": "lounge",
+     "inset": 0.03,
+     "draw": "a sunny designer living room seen side-on: white walls, tall windows with a balcony and flowering trees on the right, a raspberry-pink armchair at the far left and a sky-blue armchair at the far right, a low pale round table between them with a clear top, a wide EMPTY wall in the middle, pale terrazzo floor across the bottom quarter"
+    },
+    {
+     "name": "city",
+     "inset": 0.03,
+     "draw": "a beautiful modern Indian city on a hillside in warm golden late-afternoon light seen from a high terrace: many cream, pink and white apartment houses with big windows, balconies and roof gardens, flowering trees, a blue sky with small pink clouds, a clean pale terrace floor across the bottom quarter"
+    },
+    {
+     "name": "lab",
+     "inset": 0.03,
+     "draw": "a cheerful, very modern bright laboratory seen straight on: a long clean white bench with a clear top across the bottom quarter, large windows with trees and sky, pale blue and cream walls, two rounded polished steel tanks far back on the right, a few simple empty glass vessels far back on the left, a wide EMPTY middle",
+     "blur": 9
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "door",
+     "inset": 0.03,
+     "draw": "a fantasy landscape in the world of the very small: one huge smooth rounded capsule-shaped building of soft apricot colour, lying on its side like a giant pill, covered in short soft velvety hairs, filling the right half, with one small round closed door low in its wall near the centre; around it a glowing pastel meadow of round lilac and sky-blue bubbles, bright pale-blue sky with light, a smooth pale path across the bottom quarter leading to the door"
+    },
+    {
+     "name": "cell",
+     "inset": 0.03,
+     "draw": "the inside of a giant soft capsule imagined as one long, single, cosy round-ended hall: smooth glowing apricot walls curving overhead and closing at both ends, hundreds of small cream and coral bead-like balls floating at the edges, no rooms and no inner walls, warm bright daylight shining through the walls, a wide EMPTY middle, a soft flat peach floor across the bottom quarter",
+     "blur": 9
+    },
+    {
+     "name": "bookhall",
+     "inset": 0.03,
+     "draw": "an enormous bright library imagined inside a living cell: gigantic open blank cream pages standing in rows like tall sails to both sides, two long ribbons winding up into the light like a spiral staircase far in the middle distance, soft lilac and raspberry-pink light, white floor across the bottom quarter, wide EMPTY middle, all pages completely blank"
+    },
+    {
+     "name": "broth",
+     "inset": 0.03,
+     "draw": "a vast bright sunlit underwater-like world of clear pale-golden liquid seen from the side: soft light rays from above, gentle rounded pastel hills far away at the bottom, tiny pearly bubbles rising, a faint curved wall of glass and polished steel far away on both sides, wide completely EMPTY middle, no living things"
+    }
+   ]
+  }
+ ]
 }

@@ -1,19 +1,53 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "How Do You Get a Bacterium to Make Insulin?",
  "chapter": "12-lebt1-01",
- "topic": "",
+ "topic": "An Overview of Recombinant DNA Technology",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-female",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 5,
+ "concepts": [
+  "vectors",
+  "cutting and joining DNA",
+  "host cells",
+  "gene cloning: copies as the cells divide"
+ ],
+ "mustSay": [
+  "insulin",
+  "gene",
+  "DNA",
+  "restriction enzymes",
+  "plasmid",
+  "vector",
+  "sticky ends",
+  "DNA ligase",
+  "recombinant DNA",
+  "host",
+  "genetic code",
+  "gene cloning"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.7,
+  "0": 0.9,
+  "9": 1.1,
+  "15": 0.9,
+  "18": 0.8
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a dry, warm comedy about a very strict grandmother who inspects a very small kitchen, no vocals, 108 BPM, F major. Light chamber jazz with an Indian touch: pizzicato strings, clarinet, bansuri, soft tabla, upright bass, celesta, small wooden spoon and teacup taps. 0-20s proud and scandalised, a tiptoe march with a handbag; 20-45s wide and curious, then tender and steady, never sad; 45-65s a small bow to the past, then a cheeky clarinet for the cook; 65-85s two comic refusals, paper snips, a little deflation; 85-105s a sly discovery, then one silent second; 105-137s neat and precise, a clockwork groove, two clicks and a warm chord as the ring closes; 137-168s a door opens, a polite waltz, one tiny celesta note alone; 168-200s one instrument becomes two, then four, then eight, a joyful growing round; 200-213s a comic wedding band that stops short; 213-223s calm and honest, soft bansuri; 223-240s full, homely, happy tune passed from one instrument to the next, ending on one clean chord and a single spoon tap.",
+  "dips": [
+   {
+    "from": "9:Nani",
+    "to": "9:end",
+    "level": 0.3
+   },
+   {
+    "from": "3:treatment",
+    "to": "3:cure",
+    "level": 0.5
+   }
+  ]
  }
 }
