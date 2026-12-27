@@ -1,0 +1,43 @@
+{
+ "title": "How Does Throwing Half of It Away Make a Story Better?",
+ "chapter": "12-khsr2-04",
+ "topic": "Proof Reading and Editing",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "ending": 7,
+ "concepts": [
+  "editing is more than proofreading",
+  "sense and order before spelling",
+  "cutting words that do no work",
+  "clarity: keep what the reader would miss"
+ ],
+ "mustSay": [
+  "editing",
+  "proofreading",
+  "sense",
+  "order",
+  "clear",
+  "reader",
+  "paragraph"
+ ],
+ "pauses": {
+  "default": 0.65,
+  "0": 0.9,
+  "2": 0.9,
+  "4": 0.9,
+  "9": 0.8,
+  "13": 0.9,
+  "14": 1.1,
+  "18": 1.0,
+  "19": 1.2,
+  "20": 1.2,
+  "21": 1.1
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, elegant comedy in an old hill hotel with a telegraph, no vocals, 106 BPM, F major. Pizzicato strings, clarinet, vibraphone, upright bass, brushed snare, a dry woodblock tapping like a telegraph key as the motif, one small lift bell. 0-10s dry and exact, a tap for each word; 10-45s curious and light, a clock ticking gently underneath; 45-75s crowded and fussy, more and more instruments squeezed together; 75-125s instruments leave one by one and the tune becomes clearer each time; 125-150s giddy and too fast, then so thin that only a bass and one sly low clarinet are left; 150-190s warm again, the missing notes return one after another; 190-210s quiet and spacious, almost only vibraphone, so that a paragraph can be read aloud; 210-228s held breath, the woodblock taps three times; 228-250s joyful full tune, ending on one clean chord and one lift bell.",
+  "dips": []
+ }
+}

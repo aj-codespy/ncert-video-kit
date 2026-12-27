@@ -1,0 +1,137 @@
+{
+ "palette": "fresh sky blue and warm cream as the main colours, coral and sunny yellow as the accents, polished brass, soft lilac, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced. Three Indian people and one tiger, with fixed clothes. TARA (the first six drawings): a girl of seventeen, slim, wavy black shoulder-length hair with a yellow hairband, a sky-blue knitted sweater over a white collar, wide cream trousers, coral sneakers, a thin gold bracelet. MR RAO (the next three drawings): a tall, thin, dignified man of about sixty-five, neat silver hair, a trimmed silver moustache, a white shirt with coral sleeve garters, a navy waistcoat with brass buttons, a small navy bow tie, cream trousers, polished brown shoes. NANI (the next two drawings): an elegant slim woman of about seventy, silver hair in a low bun, a coral-red silk saree with a thin gold border, a cream blouse with elbow-length sleeves, pearl earrings, flat gold sandals. THE TIGER (the last three drawings): a friendly, elegant adult tiger who walks upright on his hind legs like a gentleman, a full head taller than Mr Rao, broad shoulders, orange fur with neat dark stripes, white chest and white cheeks, round ears, a long striped tail, a slim lilac waistcoat, a gold wristwatch on his left wrist, no trousers, no shoes, no hat, claws never visible. The tiger's face is a blank white and orange mask with stripes only at the edges. Everyone is polished, well-groomed and at ease; big round head. Each one is identical in face, size, hair and clothes in every drawing. No one wears green. All hands and paws are empty: no paper, pens, scissors, bags, napkins, desks or machines drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "tarawrite",
+     "draw": "Tara, turned three-quarters to the right, bending forward from the hips, one arm resting forward at waist height as if on a desk, the other hand in front of it with fingers pinched as if holding a pen, absorbed"
+    },
+    {
+     "name": "taraoffer",
+     "draw": "Tara, seen from the side facing right, standing tall, both arms stretched forward at chest height, palms up and a little apart as if handing over a sheet of paper, very proud"
+    },
+    {
+     "name": "tarahunt",
+     "draw": "Tara, seen from the side facing right, creeping forward on bent knees, one fist raised in front of her face as if looking through a magnifying glass, the other arm out behind her for balance"
+    },
+    {
+     "name": "tarashock",
+     "draw": "Tara, facing the viewer, leaning back on one foot, both hands spread open beside her cheeks without touching them, shoulders up, horrified"
+    },
+    {
+     "name": "tarasnip",
+     "draw": "Tara, facing the viewer, feet wide apart, both arms raised high and wide in a big V with closed fists as if holding the two handles of giant garden scissors, wildly enjoying herself"
+    },
+    {
+     "name": "tarahope",
+     "draw": "Tara, facing the viewer, standing very straight with feet together, both hands clasped tightly under her chin, holding her breath"
+    },
+    {
+     "name": "raocount",
+     "draw": "Mr Rao, turned three-quarters to the left, very upright, one arm behind his back, the other arm stretched forward to the left at chest height with one long finger pointing slightly down as if counting words one by one"
+    },
+    {
+     "name": "raoread",
+     "draw": "Mr Rao, facing the viewer, very upright, both hands raised in front of his chest a little apart with thumbs up and fingers curled as if holding a sheet of paper open, completely neutral"
+    },
+    {
+     "name": "raotap",
+     "draw": "Mr Rao, seen from the side facing left, leaning forward a little from the waist, one arm stretched forward at waist height with two fingers pressing down as if on a telegraph key, the other hand raised beside his ear, listening"
+    },
+    {
+     "name": "nanistand",
+     "draw": "Nani, turned three-quarters to the right, standing calmly with a very straight back, one arm hanging down with a closed fist as if holding the handles of a heavy shopping bag, the other hand resting at her waist, chin lifted as if looking up at somebody tall"
+    },
+    {
+     "name": "nanimove",
+     "draw": "Nani, seen from the side facing left, taking one neat step to the left and leaning a little, both arms stretched low in front of her with closed fists as if swinging a heavy bag out of the way"
+    },
+    {
+     "name": "tigerwalk",
+     "draw": "the tiger, seen from the side facing left, walking upright with one long relaxed step, arms swinging, tail in an elegant curve behind him"
+    },
+    {
+     "name": "tigerwatch",
+     "draw": "the tiger, turned three-quarters to the left, standing upright, his left arm bent in front of his chest so that the gold wristwatch is clearly visible, head bent down towards it, the other arm at his side, worried about the time"
+    },
+    {
+     "name": "tigernapkin",
+     "draw": "the tiger, facing the viewer, standing upright with elbows out to both sides and both paws together at the front of his neck as if tying on a napkin, leaning forward a little, delighted"
+    }
+   ]
+  },
+  {
+   "name": "hotel",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "office",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the sunny telegraph room of an elegant old hill hotel seen straight on: cream panelled walls, a wall of small polished brass pigeonholes at the far left, a tall open window with blue mountains and white clouds at the far right, a wide EMPTY cream wall in the middle, a long polished pale wooden counter seen exactly from the side running across the whole bottom quarter with a completely empty flat top, no machine, no clock, no chairs"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "the wide stone terrace of an elegant white hill hotel on a bright morning after rain seen straight on: huge view of layered blue and green mountains, white clouds lying in the valley, flowering trees and coral bougainvillea at both sides, one row of slim old wooden telegraph poles with a single wire leading far away down the valley on the right, a wide flat pale stone floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "landing",
+     "inset": 0.03,
+     "draw": "an elegant upper corridor of an old hill hotel seen straight on in full daylight: pale blue walls with white mouldings, tall windows with mountains at the far left and far right, potted palms, and exactly in the middle one large old-fashioned lift doorway with an ornate polished brass frame, its opening completely empty and filled with plain soft cream light, a flat polished pale floor across the bottom quarter, no numbers"
+    },
+    {
+     "name": "city",
+     "inset": 0.03,
+     "draw": "a bright modern publisher's office high up in a big Indian city seen straight on: floor-to-ceiling windows with a sunny skyline and blue sky, white shelves of plain coloured books at the far left and far right, hanging lamps, a wide clear middle, a long white desk seen exactly from the side across the whole bottom quarter with a completely empty flat top, no chairs, no screens"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lift",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the inside of a large elegant old hotel lift seen straight on: back wall of cream panels with a big plain pale-blue mirror-like panel in the middle, polished brass handrails, a row of blank round brass buttons on the far right wall, a glowing round ceiling lamp, bright daylight, a wide flat cream and coral tiled floor across the bottom quarter, wide empty middle, no numbers"
+    },
+    {
+     "name": "shaft",
+     "inset": 0.03,
+     "draw": "a bright glass atrium of a grand hotel seen straight on with a tall open lift shaft of slim polished brass bars exactly in the middle, running from the very top to the very bottom, completely empty with no cabin inside, cream galleries with plants on several floors at the left and right, sunshine from a glass roof, a flat pale floor across the bottom eighth"
+    },
+    {
+     "name": "pageland",
+     "inset": 0.03,
+     "draw": "a cheerful dream landscape made of giant blank sheets of cream paper: rounded paper hills with torn soft edges, a smooth winding paper path from the front to the far distance, paper clouds in a sky-blue sky, a wide smooth flat cream paper ground across the bottom quarter, wide empty middle, absolutely no writing and no lines"
+    },
+    {
+     "name": "bin",
+     "inset": 0.03,
+     "draw": "the inside of a gigantic elegant wicker wastepaper basket imagined as a sunny round valley: high curved walls of woven pale golden cane at the left and right with sunlight shining through the gaps, blue sky as a big round opening above, soft hills of crumpled blank cream and pale coral paper balls, a flat clear floor of smooth cream paper across the bottom quarter, wide empty middle, no writing"
+    }
+   ]
+  }
+ ]
+}
