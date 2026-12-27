@@ -126,7 +126,7 @@ Same face, hair and clothes in every drawing.
 - **Mrs Pinto**, tea house owner, 60: silver-white waves, long cobalt-blue tunic, yellow shawl. Habit: turns her price sign with great ceremony.
 - **The billionaire**, about 50, invented, and he looks like nobody we know: a cloud of salt-and-pepper curls, coral glasses, plum velvet suit with six huge pearl buttons. Habit: perfect manners. He has no name in the film. He is never greedy or mean, only not used to the world.
 - **The lady** in the camel coat and **the young man** in the yellow jumper: two of the nine passengers.
-- **The other seven** are always the same seven woolly hats, seen from behind, with mittens that match: red, blue, yellow, white with a pompom, lilac, striped, one with ear flaps. Drawn in code, never a face.
+- **The other seven** are always the same seven woolly hats, wrapped up to the eyes in scarves, with mittens that match: red, blue, yellow, white with a pompom, lilac, striped, one with ear flaps. Drawn in code: eyes, never a whole face.
 
 **In code:** ten identical white cups with faces and short legs, each carrying one folded slip like a sail; the three flags; the stairs; the price sign; the teapot; the cherry-red bus with a friendly face; the long plum-coloured car and a second one like it; the goat; buttons; a round clock with a fifteen-minute slice; the big pot and three smaller tea packets; samosas; clouds.
 
@@ -137,30 +137,30 @@ Same face, hair and clothes in every drawing.
 | `tearoom` (and its blur) | 2, 4, 6, 7, 8, 9, 12, 13, 14, 15, 16, 20 |
 | `kitchen` | 17, 18, 19 |
 | `slope` | 3, 4, 10, 16, 21 |
-| `meadow` | 11, 22 |
+| `meadow` | 10, 11, 22 |
 | `summit` | 10, 15 |
 | `mountain` | 1, 10, 11, 21 |
 
 | Pose | Scenes |
 |---|---|
-| `zoyaguide` | 1, 5, 16, 22 |
-| `zoyathink` | 2, 9, 12, 13 |
-| `zoyawalk` | 11, 13, 14 |
-| `richhail` | 0, 5, 22 |
-| `richsorry` | 8, 12, 20 |
-| `richsit` | 0, 5, 12, 15, 16 |
-| `pintosign` | 2, 6, 16 |
+| `zoyaguide` | 1, 5, 11, 16, 22 |
+| `zoyathink` | 2, 9, 13 |
+| `zoyawalk` | 8, 11, 12, 13, 14 |
+| `richhail` | 0, 5, 15, 22 |
+| `richsorry` | 8, 12, 16, 20 |
+| `richsit` | 0, 5, 12, 22 |
+| `pintosign` | 2, 4, 6, 16 |
 | `pintoshock` | 12, 19 |
 | `pintotaste` | 17, 18 |
-| `pintotray` | 4, 19, 20 |
-| `ladypurse` | 7, 16, 20 |
-| `mancheer` | 7, 16 |
+| `pintotray` | 9, 19, 20 |
+| `ladypurse` | 1, 7, 16, 20 |
+| `mancheer` | 1, 7, 16, 20 |
 
 **Voice.** `indian-male` at 1.05, dry and warm: the film is full of lakhs, crores and rupees. Listen to: "crore", "ten thousand and thirty-six", "Mrs Pinto", the pause before "Just a goat".
 
 ## 11. Movement, scene by scene
 
-Scene number = line number in `script.txt`, from 0. **Bold** = the spoken word that starts it. `names` are painted places and poses. Times are guesses until the voice exists.
+Scene number = line number in `script.txt`, from 0. **Bold** = the spoken word that starts it. `names` are painted places and poses. Times are guesses from before the voice existed. Where the finished `scenes.tsx` differs from this plan, `scenes.tsx` is right; the shots that changed are corrected here.
 
 **0** · 0:00, 11 s
 - `hilltop`, low and close to the road: `richhail`, polished ivory shoes first, steps up into the red bus on **billionaire**. The bus sinks a little and looks surprised.
@@ -246,25 +246,25 @@ Scene number = line number in `script.txt`, from 0. **Bold** = the spoken word t
 
 **14** · 2:28, 8 s
 - `tearoom_blur`, very close: `zoyawalk` and her mirror image stop, one finger each. On **fifth** and **sixth** the last two cups look at each other. Both slips open on **Both**: ₹40,000 and ₹40,000.
-- Pull back along the counter: on **halfway** a blue thread between them, and at its middle ₹40,000. On **median** the blue flag plants itself there: MEDIAN. Five cups on its left, five on its right, and they are counted with small ticks.
-- *Joke: the two cups have a short argument about who is more in the middle.*
+- Pull back along the counter: on **halfway** a blue thread between them, and at its middle ₹40,000. On **median** the blue flag plants itself there: MEDIAN. Five cups before it, five after it.
+- *Joke: the two cups look at each other: you too?*
 
 **15** · 2:37, 9 s
-- Along the counter to the right end: `richsit` behind cup ten, drinking air. On **ten** its slip unrolls over the edge: ₹100,00,00,000.
+- Along the counter to the right end: `richhail` behind cup ten, greeting everybody. On **ten** its slip unrolls: ₹1,00,00,00,000.
 - `summit`: the cup shoots up far past the last step, through a second layer of clouds, on **still** cut back to `tearoom`: it is standing in the same place in the line. Number ten.
-- On **head** the blue flag, close, looking straight ahead, one eye closing slowly. A nap.
+- On **head** the blue flag, close, looking straight ahead, while cup ten waves at it. Its eyes close slowly. A nap.
 - *Joke: up there, the cup says good morning to an astronaut's glove.*
 
 **16** · 2:46, 9 s
 - `slope`: on **typical** step four, and the blue flag exactly there with the crowd.
 - `tearoom`: on **turns** `pintosign` flips the sign, one turn, done: ₹40 on **Forty**. On **cheer** `mancheer`, and seven hats fly up; `ladypurse` closes her purse with a click.
-- Close: on **borrows** two fingers and a plum velvet sleeve; `zoyaguide` lays four ten-rupee notes on his palm. `richsit` looks at them as others look at a butterfly.
+- Close: on **borrows** two fingers and a plum velvet sleeve; `zoyaguide` lays four ten-rupee notes on his palm. `richsorry` holds out his hand for them.
 - *Joke: he holds one note up to the light. So this is it.*
 
 **17** · 2:55, 11 s
 - `kitchen`, wide: on **Five** the clock slides in, a thin red slice. On **pot** one huge pot lands on the plate, bang. On **Ginger**, **lemon**, **rose** three tea packets step forward with three small sounds.
 - Close: on **add** the red MEAN flag arrives, puffing, holding a plus sign and a ÷10. It tries to stack the packets. They fall over.
-- On **once** a memory in a soft white frame: `pintotaste`, one sip. On **garden** a snail, a wet leaf and one drop of rain come out of the cup.
+- On **once** a memory in a soft white frame: `pintotaste`, one sip. On **garden** a snail and a wet leaf come out of the cup, under a small rain cloud of their own.
 - *Joke: the snail asks for sugar.*
 
 **18** · 3:06, 8 s
@@ -274,25 +274,25 @@ Scene number = line number in `script.txt`, from 0. **Bold** = the spoken word t
 
 **19** · 3:15, 11 s
 - `kitchen`: on **useless** the red flag sits on a flour bag, very small. On **cook** `pintoshock` steps between it and us.
-- On **two** a plate with two samosas; on **Ten** ten plates; on **twenty** the two become a grid of 2 × 10, and twenty samosas jump into the pan. On **total** the red flag pulls its threads together and holds all twenty, proud: 2 × 10 = 20.
+- On **two** a plate with two samosas; on **Ten** ten plates; on **fry** two samosas land on each: a grid of 2 × 10. On **total** the red flag pulls its threads together and holds all twenty, proud: 2 × 10 = 20.
 - `pintotray` carries out the mountain of samosas.
-- *Joke: one samosa is counted twice and is very flattered.*
+- *Joke: one samosa has a face, and is proud to be an average.*
 
 **20** · 3:27, 7 s, then a pause
 - `tearoom`, wide: `pintotray` sets down the tray; on **eaten** a cloud of crumbs, then an empty tray. On **average** the red flag puts a card on it: 2 EACH.
 - Slow, along the plates from left to right: on **nobody** each plate shows its crumbs. One, one, one, `ladypurse`, one, ... on **eleven** the last plate, and behind it `richsorry`. His pile of eleven tiny paper cases is taller than the teapot.
-- *Joke: two small cards join in at the end: MEDIAN 1, MODE 1. The red flag hides behind the teapot.*
+- *Joke: two small cards join in at the end: MEDIAN 1, MODE 1. *
 
 **21** · 3:35, 10 s
 - `slope`, the same framing as in scene 4: on **mean**, **median** and **mode** the three flags take their old places on step four, arm in arm, on **triplets** they blink together.
-- On **extreme** the tenth cup walks through the picture, says sorry, and goes up. The thread: MEAN is off, over `mountain`, up to 1,003.6; the other two hold their hats. It stays there.
+- On **extreme** the tenth cup walks through the picture, says sorry, and goes up. The thread: MEAN is off, out of the picture; the other two watch. Then it stands on its own step, 1,003.6, marked as not to scale.
 - On **questions** each holds up its own card. MEAN: SHARED EQUALLY? MEDIAN: WHO IS IN THE MIDDLE? MODE: WHAT IS MOST COMMON?
-- *Joke: MEAN has to shout its question down the mountain.*
+- *Joke: the cup says sorry on its way through.*
 
 **22** · 3:46, 8 s, then about 7 s to the end
 - `hilltop`: honk. `zoyaguide` counts everybody in on **average**. On **which** the three flags look at each other out of three windows. `richhail` gives Zoya one pearl button for the forty rupees.
-- `coach`, a slow walk along the aisle: on **who** hat, hat, the lady, the young man, hat; on **bus** the last seat: the goat, seat belt on, eating the old sign. ₹10,0 is left of it.
-- `meadow`, wide: the bus drives away below, the three questions print as a recap: MEAN = TOTAL SHARED EQUALLY · MEDIAN = THE MIDDLE OF THE LINE · MODE = THE MOST COMMON · ONE EXTREME VALUE DRAGS THE MEAN.
+- `coach`, a slow walk along the aisle: on **who** hat, hat, the billionaire, hat; on **bus** the last seat: the goat, seat belt on, eating the old sign. 0,036 is left of it.
+- `meadow`, wide: the bus drives away below, then the recap: mean = the total, shared equally · median = the middle of the line · mode = the most common · one extreme value drags the mean.
 - *Joke: the average passenger has finally got on the bus.*
 
 ## 12. Must be right
