@@ -303,13 +303,13 @@ export const Sheet: React.FC<{x: number; y: number; w: number; a?: number; title
           let X = -240,
             Y = -30;
           return q3.map((wd, i) => {
-            const w = [...wd].reduce((n, ch) => n + (/[A-Z]/.test(ch) ? 52 : /[il.,!']/.test(ch) ? 22 : /[mw]/.test(ch) ? 60 : 42), 0);
+            const w = [...wd].reduce((n, ch) => n + (/[A-Z]/.test(ch) ? 52 : /[il.,!']/.test(ch) ? 22 : /[mw]/.test(ch) ? 60 : 44), 0);
             if (X + w > 420) {
               X = -240;
               Y += 100;
             }
             const x0 = X;
-            X += w + 34;
+            X += w + 44;
             return (
               <g key={i}>
                 {i === hi && glow > 0 && <rect x={x0 - 16} y={Y - 62} width={w + 32} height={86} rx={20} fill="#ffd23a" opacity={glow} />}
@@ -453,29 +453,23 @@ export const Kidney: React.FC<{t: number; x: number; y: number; s?: number; flip
   );
 };
 /** an adrenal gland, like a little cap. open (0 to 1) splits it to show the pale outer layer and the glowing middle */
-export const Gland: React.FC<{open?: number; s?: number; spread?: number}> = ({open = 0, s = 1, spread = 1}) => {
+export const Gland: React.FC<{open?: number; s?: number; spread?: number; t?: number}> = ({open = 0, s = 1, t = 0}) => {
   const cap = 'M-95 10C-90 -40 -50 -78 0 -84C50 -78 90 -40 95 10C50 -6 -50 -6 -95 10Z';
+  const k = open;
   return (
     <g transform={`scale(${s})`} stroke={INK} strokeWidth={6} strokeLinejoin="round">
-      {open < 0.02 ? (
+      <path d={cap} fill="url(#pCortex)" />
+      {k > 0.01 && (
         <g>
-          <path d={cap} fill="url(#pCortex)" />
-          <path d="M-60 -30Q-30 -62 10 -66" stroke="#fffbe0" strokeWidth={8} fill="none" strokeLinecap="round" opacity=".8" />
-          <path d="M-8 -84Q0 -110 18 -112" stroke="#d68a18" strokeWidth={8} fill="none" strokeLinecap="round" />
-        </g>
-      ) : (
-        [-1, 1].map((d) => (
-          <g key={d} transform={`translate(${d * open * 70 * spread} ${-open * 30 * spread}) rotate(${d * open * 22 * spread})`}>
-            <clipPath id={`gh${d}`}>
-              <rect x={d < 0 ? -120 : 0} y={-130} width={120} height={160} />
-            </clipPath>
-            <g clipPath={`url(#gh${d})`}>
-              <path d={cap} fill="url(#pCortex)" />
-              <path d="M-62 2C-58 -28 -32 -54 0 -58C32 -54 58 -28 62 2C30 -8 -30 -8 -62 2Z" fill="url(#pMedulla)" strokeWidth={4} />
-            </g>
+          <g transform={`translate(0 -2) scale(${k})`}>
+            <path d="M-64 2C-60 -28 -34 -56 0 -60C34 -56 60 -28 64 2C30 -8 -30 -8 -64 2Z" fill="url(#pMedulla)" strokeWidth={4} />
+            <path d="M-40 -18Q-20 -42 10 -44" stroke="#fff6c8" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.6 + 0.3 * Math.sin(t * 4)} />
           </g>
-        ))
+          <path d={cap} fill="none" stroke="#fff3b0" strokeWidth={3} opacity={0.6} transform="scale(.9) translate(0 -2)" />
+        </g>
       )}
+      {k < 0.02 && <path d="M-60 -30Q-30 -62 10 -66" stroke="#fffbe0" strokeWidth={8} fill="none" strokeLinecap="round" opacity=".8" />}
+      <path d="M-8 -84Q0 -110 18 -112" stroke="#d68a18" strokeWidth={8} fill="none" strokeLinecap="round" />
     </g>
   );
 };

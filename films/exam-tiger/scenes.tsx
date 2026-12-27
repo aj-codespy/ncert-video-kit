@@ -86,6 +86,7 @@ const Hall: React.FC<{t: number; v: View; h?: number; m?: number; children?: any
       <Shafts t={t} />
       {children}
     </Place>
+    <rect width={1920} height={1080} fill="#fff8ea" opacity={0.07} />
     <Motes t={t} n={34} c="#fff0c0" o={0.55} r={3.2} />
   </g>
 );
@@ -122,7 +123,7 @@ const S0: React.FC<T> = ({t}) => {
     cutC = chem - 0.15;
   /* A: writing calmly; the paper bursts open and a tiger leaps out */
   if (t < cutB) {
-    const v = knock(fly(t, [[0, 1180, 640, 1.42], [tg - 0.1, 1220, 620, 1.5], [tg + 0.25, 1060, 560, 1.12], [cutB, 1000, 560, 1.08]]), t, tg, 18);
+    const v = knock(fly(t, [[0, 1180, 540, 1.34], [tg - 0.1, 1220, 530, 1.4], [tg + 0.25, 1060, 560, 1.12], [cutB, 1000, 560, 1.08]]), t, tg, 18);
     const sx = 860,
       fy = 1060,
       gh = 940,
@@ -299,6 +300,7 @@ const S1: React.FC<T> = ({t}) => {
               tipY = y - Math.cos((ang * Math.PI) / 180) * l * a;
             return a <= 0 ? null : (
               <g key={i}>
+                <path d={`M${x} ${y}Q${x + 4} ${y - l * 0.5 * a} ${tipX} ${tipY}`} stroke="#fff6e0" strokeWidth={11} fill="none" strokeLinecap="round" />
                 <path d={`M${x} ${y}Q${x + 4} ${y - l * 0.5 * a} ${tipX} ${tipY}`} stroke="#1d1820" strokeWidth={5} fill="none" strokeLinecap="round" />
                 {lean > 0.3 && i % 2 === 0 && (
                   <g transform={`translate(${tipX} ${tipY}) scale(${lean * 1.3})`}>
@@ -453,7 +455,7 @@ const S2: React.FC<T> = ({t}) => {
         </g>
         <Sparks t={t} n={t > well ? 8 : 0} x={cx - 200} y={cy - 200} w={300} h={260} />
       </Hall>
-      <Pop t={t} a={nothing} b={old - 0.2} x={1400} y={120} s={90} c="#7ee08f" edge={NAVY}>
+      <Pop t={t} a={nothing} b={old - 0.2} x={520} y={140} s={90} c="#7ee08f" edge={NAVY}>
         nothing wrong
       </Pop>
     </g>
@@ -515,21 +517,22 @@ const S3: React.FC<T> = ({t}) => {
       <rect width={1920} height={1080} fill="#fff4ea" opacity={0.18} />
       <Motes t={t} n={40} c="#ffe0d0" o={0.7} r={4} vy={-20} />
       <Layer v={v}>
-        <Glow x={960} y={400} r={560} c="#ffe08a" o={op * 0.9} />
-        <g transform={`translate(960 ${470 - op * 20})`}>
-          <Gland open={op} s={2.6} spread={0.45} />
+        <Kidney t={t} x={930} y={880} s={2.4} cap={0} mood={op > 0.5 ? 'happy' : 'calm'} />
+        <Glow x={960} y={430} r={560} c="#ffe08a" o={op * 0.9} />
+        <g transform={`translate(960 ${560})`}>
+          <Gland open={op} s={3.0} t={t} />
         </g>
         {t > keeps - 0.2 && (
           <g opacity={pr(t, keeps - 0.2, keeps + 0.2)}>
             {[...Array(10)].map((_, i) => (
-              <Drop key={i} t={t} x={960 + Math.cos(t * 0.8 + i) * 90} y={380 + Math.sin(t * 1.1 + i * 2) * 36} r={20} seed={i} mood="sleep" />
+              <Drop key={i} t={t} x={960 + Math.cos(t * 0.8 + i) * 100} y={480 + Math.sin(t * 1.1 + i * 2) * 30} r={22} seed={i} mood="sleep" />
             ))}
           </g>
         )}
         {j1 > 0 && <Jar t={t} x={mix(960, 620, j1)} y={960} s={0.95 * j1} label="adrenaline" />}
         {j2 > 0 && <Jar t={t} x={mix(960, 1300, j2)} y={960} s={0.95 * j2} label="noradrenaline" />}
       </Layer>
-      <Point t={t} a={med} b={book - 0.2} x={1010} y={380} dx={420} dy={-200} s={50}>
+      <Point t={t} a={med} b={book - 0.2} x={1060} y={470} dx={400} dy={-220} s={50}>
         adrenal medulla
       </Point>
       {bk > 0 && (
@@ -591,8 +594,8 @@ const S4: React.FC<T> = ({t}) => {
         <Layer v={knock(v, t, hit, 10)}>
           <Stream y={880} h={230} speed={260} />
           <Nerve t={t} pts={NERVE} p={p} />
-          <g transform="translate(1320 470)">
-            <Gland open={1} s={2.1} spread={0.4} />
+          <g transform="translate(1320 520)">
+            <Gland open={1} s={2.1} t={t} />
           </g>
           <Glow x={1290} y={480} r={260} c="#fff27a" o={(1 - pr(t, hit, hit + 0.6)) * (t > hit ? 1 : 0)} />
           <Jar t={t} x={1120} y={830} s={0.82} label="adrenaline" tip={-tip} fill={1 - pr(t, pour, blood + 0.4) * 0.7} />
@@ -719,10 +722,10 @@ const S5: React.FC<T> = ({t}) => {
             })}
         </Place>
         <Motes t={t} n={30} c="#fff3c0" o={0.6} r={3.5} />
-        <Pop t={t} a={faster} b={breath - 0.1} x={900} y={180} s={90} c="#ff8a7a" edge={NAVY}>
+        <Pop t={t} a={faster} b={breath - 0.1} x={1250} y={140} s={90} c="#ff8a7a" edge={NAVY}>
           faster, harder
         </Pop>
-        <Pop t={t} a={breath + 0.4} b={cutB} x={1000} y={180} s={90} c="#bfe9ff" edge={NAVY}>
+        <Pop t={t} a={breath + 0.4} b={cutB} x={1250} y={140} s={90} c="#bfe9ff" edge={NAVY}>
           in out in out
         </Pop>
       </g>
@@ -749,7 +752,7 @@ const S5: React.FC<T> = ({t}) => {
   /* C: the raised hairs have a plan: the cat looks bigger */
   if (t < cutD) {
     const v = fly(t, [[cutC, 1200, 640, 1.3], [cat, 1150, 620, 1.2], [bigger, 1100, 560, 1.06], [cutD, 1100, 560, 1.04]]);
-    const pf = pr(t, bigger - 0.6, bigger + 0.1, back);
+    const pf = 0.12 * pr(t, raised, raised + 0.6) * (1 + 0.3 * sn(t, 0.25)) + 0.88 * pr(t, bigger - 0.6, bigger + 0.1, back);
     return (
       <g>
         <Paint />
@@ -829,7 +832,7 @@ const S6: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="track" v={v} d={1}>
-          <path d={`M-200 1080L-200 ${1000 - fl * 120}Q400 ${960 - fl * 150} 1100 ${1000 - fl * 100}L2200 1080Z`} fill="#e8434a" opacity={0.5 * fl} />
+          <path d={`M-200 1080L-200 ${1000 - fl * 120}Q400 ${960 - fl * 150} 1100 ${1000 - fl * 100}L2200 1080Z`} fill="#e8434a" opacity={0.72 * fl} stroke={INK} strokeWidth={6} />
           <Glycogen t={t} x={560} y={780} s={1.05} brk={brk} fly={fly2} />
         </Place>
         <Motes t={t} n={24} c="#ffffff" o={0.5} r={3} />
@@ -897,8 +900,7 @@ const S6: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="track" v={v} d={1}>
         <g transform={`translate(${880 + go * 1600} 1000)`}>
-          <path d="M-230 0L-200 -70H-170L-150 0Z" fill="#2f6fd6" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
-          <path d="M-250 4H-130" stroke="#7d8f9c" strokeWidth={14} strokeLinecap="round" />
+          <path d="M-170 10L-150 -14H170L150 10Z" fill="#ffffff" opacity=".9" />
           <Tiffin t={t} x={0} y={0} s={1.0} open={t < lunch ? 1 : open} full={full} />
         </g>
         {t < lunch &&
@@ -1128,7 +1130,7 @@ const S8: React.FC<T> = ({t}) => {
       <Bubble t={t} a={does} b={matters + 0.2} x={1420} y={260} s={64} tail={[90, 120]}>
         matter?
       </Bubble>
-      <Pop t={t} a={deal - 0.2} x={700} y={190} s={90} c={GOLD} edge={NAVY}>
+      <Pop t={t} a={deal - 0.2} x={1380} y={980} s={90} c={GOLD} edge={NAVY}>
         a great deal
       </Pop>
     </g>
@@ -1149,18 +1151,18 @@ const S9: React.FC<T> = ({t}) => {
     cutC = tiger2 - 0.35;
   /* A: eyes shut, "calm down"; with each one the tiger behind her grows */
   if (t < cutB) {
-    const v = fly(t, [[L(9) - 0.4, 820, 560, 1.18], [calm2, 860, 540, 1.26], [cutB, 880, 540, 1.3]]);
+    const v = fly(t, [[L(9) - 0.4, 860, 560, 1.16], [calm2, 900, 540, 1.24], [cutB, 920, 540, 1.27]]);
     const g = 700 * (1 + 0.18 * popIn(t, calm + 0.3) + 0.22 * popIn(t, calm2 + 0.3));
     return (
       <g>
         <Paint />
         <Hall t={t} v={v}>
-          <Tiger t={t} x={1580} y={1010} gh={g} lx={-0.6} ly={0.3} seed={0.7} />
-          <Seat t={t} pose="tanvi_panic" sx={760} fy={1040} gh={800} mood="worry" shut={t > calm - 0.2 ? 1 : 0} wob={1} />
-          <Bubble t={t} a={calm} b={calm2 - 0.1} x={540} y={290} s={56} tail={[100, 110]}>
+          <Tiger t={t} x={1440} y={1010} gh={g} lx={-0.6} ly={0.3} seed={0.7} />
+          <Seat t={t} pose="tanvi_panic" sx={620} fy={1040} gh={800} mood="worry" shut={t > calm - 0.2 ? 1 : 0} wob={1} />
+          <Bubble t={t} a={calm} b={calm2 - 0.1} x={430} y={290} s={56} tail={[100, 110]}>
             calm down
           </Bubble>
-          <Bubble t={t} a={calm2} b={cutB} x={540} y={290} s={64} tail={[100, 110]}>
+          <Bubble t={t} a={calm2} b={cutB} x={470} y={290} s={64} tail={[100, 110]}>
             CALM DOWN!
           </Bubble>
         </Hall>
@@ -1205,7 +1207,7 @@ const S9: React.FC<T> = ({t}) => {
 };
 
 /* 10  Then she tells herself the opposite ... they did it again. */
-const Board: React.FC<{t: number; x: number; y: number; bars: [number, number][]; titles: string[]; legend?: number}> = ({t, x, y, bars, titles, legend = 0}) => (
+const Board: React.FC<{t: number; x: number; y: number; bars: [number, number][]; titles: string[]; legend?: number; crowd?: number; told?: number}> = ({t, x, y, bars, titles, legend = 0, crowd = 0, told = 0}) => (
   <g transform={`translate(${x} ${y})`} stroke={INK} strokeWidth={6} strokeLinejoin="round">
     <ellipse cx={0} cy={430} rx={560} ry={26} fill="#5a2c0a" opacity=".2" stroke="none" />
     <path d="M-420 430L-360 -260M420 430L360 -260" stroke="#8a4a1a" strokeWidth={22} strokeLinecap="round" />
@@ -1224,7 +1226,17 @@ const Board: React.FC<{t: number; x: number; y: number; bars: [number, number][]
       return (
         <g key={i}>
           <rect x={cx - 60} y={200 - h} width={120} height={h} rx={8} fill={i % 2 ? 'url(#pGold)' : '#b8c2d0'} />
-          {i % 2 === 1 && k > 0.9 && <Heart t={t} x={cx} y={150 - h} r={30} rate={1.8} mood="happy" />}
+          {crowd > 0 &&
+            (i < 2 || k > 0.01) &&
+            [-1, 0, 1].map((j) => (
+              <g key={j} transform={`translate(${cx + j * 40} ${200 - h - 50 - (j === 0 ? 20 : 0)}) scale(${crowd * 1.5})`} stroke={INK} strokeWidth={3}>
+                <rect x={-17} y={-22} width={34} height={44} rx={4} fill={i % 2 && told > 0.5 ? '#fff3c0' : '#eef1f5'} />
+                <circle cx={-6} cy={-4} r={2.6} fill={INK} stroke="none" />
+                <circle cx={6} cy={-4} r={2.6} fill={INK} stroke="none" />
+                <path d={i % 2 && told > 0.5 ? 'M-7 6Q0 13 7 6' : 'M-6 8H6'} fill="none" strokeLinecap="round" />
+              </g>
+            ))}
+          {i % 2 === 1 && told > 0.5 && (i < 2 || k > 0.01) && <Heart t={t} x={cx} y={200 - h - 150} r={26} rate={2.2} mood="happy" />}
         </g>
       );
     })}
@@ -1299,6 +1311,8 @@ const S10: React.FC<T> = ({t}) => {
           y={560}
           titles={['PRACTICE TEST', b2 > 0 ? 'REAL EXAM' : '']}
           legend={pr(t, wd(10, 'some') - 0.2, told + 0.2)}
+          crowd={popIn(t, wd(10, 'students') - 0.1, 0.4)}
+          told={pr(t, told, told + 0.3)}
           bars={[
             [200, b1],
             [330, b1],
@@ -1400,7 +1414,7 @@ const S11: React.FC<T> = ({t}) => {
   const v = fly(t, [[cutC, 820, 520, 1.25], [brain, 800, 500, 1.2], [LE(11) + 0.6, 790, 490, 1.18]]);
   const [cx, cy] = chestOf('tanvi_fight', sx, fy, gh),
     bx = cx - 80,
-    by = 150,
+    by = 200,
     lit = pr(t, brain - 0.2, brain + 0.2);
   return (
     <g>
@@ -1595,7 +1609,7 @@ const S13: React.FC<T> = ({t}) => {
     );
   }
   /* B and C: out on the lawn; steady hands, a slow heart; three pens and a request */
-  const v = fly(t, [[cutB, 760, 660, 1.3], [heart, 820, 640, 1.26], [boy, 1000, 640, 1.2], [LE(13) + 0.6, 1040, 640, 1.22]]);
+  const v = fly(t, [[cutB, 1000, 600, 1.08], [heart, 820, 560, 1.32], [boy, 1000, 640, 1.2], [LE(13) + 0.6, 1040, 640, 1.22]]);
   const X = 760,
     fy = 1040,
     gh = 820,
@@ -1606,6 +1620,11 @@ const S13: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="lawn" v={v} d={1}>
+        {t < boy && <Tiger t={t} x={mix(1300, 1760, pr(t, cutB, boy, lin))} y={760 - Math.abs(Math.sin((t - cutB) * 3)) * 40} gh={200} pose="leap" flip happy shadow={0} />}
+        {[...Array(10)].map((_, i) => {
+          const q = ((t - cutB) * 0.12 + rnd(i)) % 1;
+          return <ellipse key={i} cx={300 + rnd(i * 3) * 1400 + sn(t, 2 + rnd(i), i * 0.2) * 40} cy={-40 + q * 1150} rx={11} ry={7} fill="#f0532e" opacity={0.85} transform={`rotate(${t * 90 + i * 40} ${300 + rnd(i * 3) * 1400} ${-40 + q * 1150})`} />;
+        })}
         <Kid t={t} id="tanvi_smile" x={X} y={fy} gh={gh} mood={t > borrow ? 'laugh' : 'happy2'} lx={t > boy ? 0.9 : 0} />
         <Heart t={t} x={hx} y={hy} r={34 * popIn(t, heart - 0.2)} rate={t > slow ? 0.9 : 1.4} mood="happy" />
         <g transform={`translate(${mix(2200, 1430, pin)} ${640 + sn(t, 1.3) * 6}) rotate(-20)`}>
