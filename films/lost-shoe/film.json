@@ -1,0 +1,65 @@
+{
+ "title": "How Do You Find One Guest in Ten Thousand with One Sentence?",
+ "chapter": "11-keip1-08",
+ "topic": "SQL for Data Query",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "ending": 7.5,
+ "concepts": [
+  "A table: rows and columns",
+  "SELECT, FROM and WHERE",
+  "AND, OR and IN",
+  "NULL and IS NULL"
+ ],
+ "mustSay": [
+  "table",
+  "row",
+  "column",
+  "SQL",
+  "Structured Query Language",
+  "query",
+  "SELECT",
+  "FROM",
+  "semicolon",
+  "WHERE",
+  "condition",
+  "AND",
+  "OR",
+  "IN",
+  "NULL",
+  "IS NULL"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "6": 0.9,
+  "10": 0.9,
+  "14": 1.0,
+  "18": 1.0,
+  "19": 1.0,
+  "21": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore for an elegant, funny detective story at a sunny palace dance, no vocals, 116 BPM, G major. Playful light orchestra with an Indian colour: pizzicato strings, clarinet, sitar plucks, santoor, light tabla and dholak, and small polite silver-bell tings. 0-22s a lively garden dance interrupted by one comic splat; 22-62s tiptoeing curiosity, neat and tidy like a filing cabinet; 62-81s a held breath, then a grand comic march of far too many guests; 81-135s brisk clockwork, with short stops for two dry jokes; 135-146s the dance returns faster, with a ticking urgency; 146-187s puzzled and hushed, soft santoor, bright and misty; 187-199s one long confident build; 199-217s a very quiet reveal, then a warm chuckle; 217-247s the full happy garden dance, one last big kick, ending on one clean chord and a single silver-bell ting.",
+  "dips": [
+   {
+    "from": "6:nothing",
+    "to": "6:end",
+    "level": 0.35
+   },
+   {
+    "from": "14:how",
+    "to": "15:end",
+    "level": 0.45
+   },
+   {
+    "from": "19:start",
+    "to": "19:end",
+    "level": 0.4
+   }
+  ]
+ }
+}

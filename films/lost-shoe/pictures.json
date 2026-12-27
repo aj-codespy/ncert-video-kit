@@ -1,0 +1,117 @@
+{
+ "palette": "cool palace whites, clear turquoise, sky blue, royal blue and polished silver, with fresh lemon for small accents; no red and no gold anywhere",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "magenta",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Four people with fixed clothes. TARA (four drawings): an Indian girl of sixteen, long thick wavy black hair in a half-up style with a small silver clip, a turquoise silk kurta to the knee with fine silver embroidery at the neck and cuffs, slim white trousers, flat silver sandals, a thin silver bracelet. THE CLERK (three drawings): a tall slim Indian man of about thirty, neatly combed short black hair, a small tidy moustache, an ivory-white bandhgala jacket with silver buttons, slim navy-blue trousers, polished navy shoes, spotless white gloves, always perfectly upright and perfectly polite. THE GRANDMOTHER (two drawings): a small, lively, elegant Indian woman of about seventy-five, silver-white hair in a high round bun, large pearl earrings, a lemon-yellow silk saree with a broad white border that reaches the ground, a white blouse, both feet bare. THE MAHARANI (one drawing): a tall stately Indian woman of about forty-five, glossy black hair in a low bun, a royal-blue silk saree with a wide silver border, a silver blouse, a fine silver necklace with one sapphire, silver sandals. No crowns and no turbans. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean elegant clothes. Each person is identical in face, size, hair and clothes in every drawing. Hands are always empty: no props and no furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "run",
+     "draw": "Tara running to the right, seen from the side, a long urgent stride, one arm forward, hair flying behind her"
+    },
+    {
+     "name": "order",
+     "draw": "Tara turned three-quarters to the right, standing tall, one arm stretched straight out to the right with the palm up, giving a clear instruction, the other hand on her hip"
+    },
+    {
+     "name": "shock",
+     "draw": "Tara facing the viewer, leaning back, shoulders up, both hands thrown open beside her head, one foot off the ground"
+    },
+    {
+     "name": "count",
+     "draw": "Tara turned three-quarters to the right, bending forward from the waist with her knees slightly bent, one finger pointing down at the floor in front of her, the other hand on her knee, counting something very carefully"
+    },
+    {
+     "name": "wait",
+     "draw": "the clerk facing the viewer, perfectly straight, heels together, one hand raised beside his shoulder with thumb and first finger pinched together as if holding a pen in the air, the other arm folded behind his back"
+    },
+    {
+     "name": "tray",
+     "draw": "the clerk turned three-quarters to the left, making a small bow, one arm stretched out to the left at chest height with a flat open palm facing up as if presenting a tray, the other arm folded behind his back"
+    },
+    {
+     "name": "stride",
+     "draw": "the clerk marching to the right, seen from the side, one very long precise step, back perfectly straight, both forearms held out in front of him as if carrying a tall pile"
+    },
+    {
+     "name": "lift",
+     "draw": "the grandmother turned three-quarters to the left, calm and pleased with herself, one hand lifting the front edge of her saree just above her ankles so that both bare feet can be seen, the other hand raised in a small friendly wave"
+    },
+    {
+     "name": "kick",
+     "draw": "the grandmother seen from the side facing right, dancing, both arms thrown up in joy, standing on one bare foot, the other leg kicked straight out in front of her at knee height with a pointed bare foot, saree flying"
+    },
+    {
+     "name": "queen",
+     "draw": "the Maharani turned three-quarters to the left, chin high, one arm stretched out to the left with a pointing finger, the other hand on her hip, not to be argued with"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a vast palace garden on a sunny afternoon seen straight on: a graceful white marble palace with rows of arches and turquoise domes far behind, tall trees, long strings of white and blue bunting, a small empty bandstand far at the left, a very wide EMPTY flat lawn of short grass across the bottom third"
+    },
+    {
+     "name": "cakes",
+     "inset": 0.03,
+     "draw": "a shady white marble terrace beside the palace garden seen straight on: slim white arches with turquoise tiles, blue sky and trees behind them, big silver vases of white flowers at both sides, one very long table with a crisp white cloth running across the bottom quarter, its top completely clear",
+     "blur": 9
+    },
+    {
+     "name": "gate",
+     "inset": 0.03,
+     "draw": "the entrance court of the same white marble palace seen side-on on a bright morning: a tall open archway with turquoise tiles at the far right, walls covered with neat rows of small EMPTY shelves like a very elegant shoe cupboard, a long low white marble counter at the left with a clear top, wide EMPTY pale floor across the bottom quarter"
+    },
+    {
+     "name": "office",
+     "inset": 0.03,
+     "draw": "the clerk's room in the same white palace seen straight on: a grand, spotless, sunny round room with a high window in the middle, tall white cabinets with hundreds of small closed drawers in perfectly straight rows at both sides, a broad turquoise desk with a clear top across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "grid",
+     "inset": 0.03,
+     "draw": "a bright fantasy hall seen straight on whose whole far wall is one enormous plain grid of empty white rectangular boxes in perfectly straight rows and columns with thin silver edges, turquoise pillars at both sides, daylight from above, a smooth pale EMPTY floor across the bottom quarter"
+    },
+    {
+     "name": "doors",
+     "inset": 0.03,
+     "draw": "a gigantic sunny palace hall seen straight on: two enormous white and silver doors standing wide open in the far middle with blazing daylight between them, turquoise curtains, high windows, a very wide EMPTY shining white marble floor across the bottom third"
+    },
+    {
+     "name": "bridge",
+     "inset": 0.03,
+     "draw": "a long slim white marble bridge high in a clear blue sky with small clouds, seen exactly side-on, crossing the whole picture as a flat EMPTY path in the bottom quarter, with one single slender white archway standing on it in the middle, and turquoise domes far below"
+    },
+    {
+     "name": "blank",
+     "inset": 0.03,
+     "draw": "a quiet dreamlike gallery seen straight on, very pale and full of soft white mist and sunshine: a long wall of large empty arched niches in one straight row, every niche completely bare and glowing softly sky blue, a smooth pale EMPTY floor across the bottom quarter",
+     "lit": true
+    }
+   ]
+  }
+ ]
+}

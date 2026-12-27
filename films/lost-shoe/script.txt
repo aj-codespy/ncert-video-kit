@@ -1,0 +1,23 @@
+A shoe lands in the Maharani's cake. It is red and gold, size five, and nobody is in it.
+Ten thousand guests are dancing, and the party was Tara's idea. "Find the owner before the last song," says her mother, "or wash the plates." But how do you find one guest in ten thousand?
+"I can help," says Grandmother. "Not now," says Tara, and runs to the palace clerk. He is fast, exact, and never guesses what you mean.
+The palace lent everyone dancing shoes, and he wrote it down in a table. Every row is one guest. Every column is one kind of fact: name, shoe size, shoe colour, lawn.
+"Whose shoe is this?" asks Tara. He blinks. He is our picture of a database, and databases do not take hints.
+He wants SQL, Structured Query Language. A question in SQL is a query. SELECT the columns you want, FROM their table.
+So she tries: SELECT star FROM GUEST. The star means every column. But nothing happens. The clerk waits, politely, for the semicolon.
+She adds it. The doors burst open, and in come all ten thousand guests. It is not what she meant. It is exactly what she said.
+She needs one more word: WHERE. It sets a condition, and he tests it on every row. If it is true, the row stays. WHERE Size equals five leaves one thousand two hundred and fifty.
+Still a crowd. But notice, she never told him how to search. You say what you want. Finding it is his problem.
+Now the colour: red and gold. So she says: Colour equals red, AND Colour equals gold. The clerk returns with a silver tray. On it, beautifully arranged, is nobody.
+Why? He checks one row at a time, and each row holds one colour. AND needs both to be true in the same row.
+But she meant OR: either one is enough. IN is even shorter, with a list: Colour IN red, gold. Same two thousand guests, less breath.
+So: size five, AND Colour in red or gold, AND Lawn equals East, where the shoe flew from. Ten thousand guests become twelve, as the last song begins.
+The shoe fits all twelve. But they are already wearing two shoes each, so the owner is not in the answer. How? She asked for size five. Unless the list does not know.
+Look at the Size column. Forty boxes are empty. SQL calls that NULL. It does not mean zero. It means missing, or unknown.
+Is unknown equal to five? He cannot say yes, so he left those forty guests out. Did he tell her? She never asked.
+So, Size equals NULL? Empty tray. He cannot say that two unknown things are equal, either. SQL has its own words here: IS NULL.
+Now the last chorus. One breath, one sentence. SELECT the name FROM GUEST, WHERE Size IS NULL, AND Colour IN red, gold, AND Lawn equals East. And yes, the semicolon.
+One row. Guest number one. Then, very slowly, Tara turns round. Grandmother lifts the edge of her saree. One shoe, and five bare toes.
+"They asked my size at the gate," says Grandmother. "I told them to mind their own business. But I did offer to help."
+And who washes the plates? "The guests," the Maharani tells the clerk. She does not say which guests. He does not ask.
+So one sentence can find one guest in ten thousand, if it says exactly what you mean. The band plays on, Grandmother kicks, and this time nobody asks whose shoe is in the cake.
