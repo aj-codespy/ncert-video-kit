@@ -1329,7 +1329,8 @@ const S12: React.FC<T> = ({t}) => {
     out = wd(12, 'out'),
     no = wd(12, 'No'),
     free = wd(12, 'free');
-  const u = upM(t),
+  // the close look at Moti goes up with the counting: 1, then 5, then 10 cm on the ruler
+  const u = kf(t, [[L(12) - 0.3, 0.001], [one + 0.1, 0.002], [one + 0.6, 0.01], [five - 0.05, 0.012], [five + 0.3, 0.05], [ten - 0.05, 0.053], [ten + 0.35, 0.1]]),
     sth = sinTh(t),
     E = endT(sth),
     E0 = endT(S0TH);
@@ -1344,7 +1345,12 @@ const S12: React.FC<T> = ({t}) => {
       {[...Array(13)].map((_, i) => (
         <path key={i} d={`M${LX + 120} ${CY - i * 2.77}h${i % 5 ? 14 : 26}`} stroke={NAVY} strokeWidth={i % 5 ? 1.5 : 2.5} />
       ))}
-      <path d={`M${LX + 100} ${CY - u * PPC}H${LX + 190}`} stroke="#e8473c" strokeWidth={3} />
+      {[5, 10].map((n) => (
+        <text key={n} x={LX + 152} y={CY - n * 2.77 + 4} fontFamily={fontFamily} fontWeight={800} fontSize={12} fill={NAVY}>
+          {n}
+        </text>
+      ))}
+      <path d={`M${LX + 100} ${CY - u * PPC}H${LX + 149}`} stroke="#e8473c" strokeWidth={3} />
     </g>
   );
   const bricksIn = Math.floor(60 * pr(t, three - 0.1, inW + 0.2, (x) => x)),

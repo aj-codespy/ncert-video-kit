@@ -502,9 +502,12 @@ const S3: React.FC<T> = ({t}) => {
             </g>
           );
         })()}
-        <Txt x={1320} y={200} s={46} c={NAVY} o={pr(t, per + 0.4, per + 0.8)}>
-          the theory
-        </Txt>
+        <g opacity={pr(t, per + 0.4, per + 0.8)}>
+          <rect x={1190} y={152} width={260} height={66} rx={33} fill="#fffaf0" stroke={NAVY} strokeWidth={4} />
+          <Txt x={1320} y={200} s={42} c={NAVY}>
+            the theory
+          </Txt>
+        </g>
       </Bubble>
     </g>
   );

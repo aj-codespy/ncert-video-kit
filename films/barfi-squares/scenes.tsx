@@ -1608,7 +1608,7 @@ const S12: React.FC<T> = ({t}) => {
             </text>
           </g>
           <Twinkle t={t} a={right} x={C[0]} y={C[1]} r={90} n={8} />
-          <Txt x={C[0] + 4 * U * Math.sin(g) * 0.5 + 60} y={C[1] - 4 * U * Math.cos(g) * 0.5 - 60} s={46} c={NAVY} o={1 - exact}>
+          <Txt x={C[0] + 1.15 * U * Math.sin(g / 2)} y={C[1] - 1.15 * U * Math.cos(g / 2) + 16} s={46} c={NAVY} o={1 - exact}>
             {`${Math.round(th)}°`}
           </Txt>
         </Layer>

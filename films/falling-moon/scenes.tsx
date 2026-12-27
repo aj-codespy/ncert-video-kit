@@ -1402,7 +1402,7 @@ const S13: React.FC<T> = ({t}) => {
             <Earth t={t} x={E[0]} y={E[1]} r={er} lat={14} lon={80} id="w13" />
             <CBall t={t} x={bx} y={by} r={30} spin={t * 900} mood={t > never ? 'happy' : 'grit'} wave={t > never ? 1 : 0} seed={131} trail={0.6} dir={(Math.atan2(by - pts[38][1], bx - pts[38][0]) * 180) / Math.PI} />
           </Layer>
-          <Card t={t} a={wd(13, 'back') - 0.2} x={1500} y={900} s={60}>
+          <Card t={t} a={wd(13, 'back') - 0.2} x={1240} y={945} s={60}>
             never comes back
           </Card>
           <NotToScale t={t} a={rel + 0.8} x={300} y={990} />

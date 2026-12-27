@@ -1324,7 +1324,7 @@ const S9: React.FC<T> = ({t}) => {
           if (!showN(i) || t < same - 0.4) return null;
           const T = tri_(sizes[i]);
           const y = i === 2 ? 210 : (T.B[1] + T.C[1]) / 2;
-          return <Card key={i} t={t} a={same - 0.4} x={T.B[0] + (i ? 90 : 70)} y={i === 0 ? T.B[1] - 60 : y} s={i === 0 ? 30 : 44} c={i === 1 ? '#ffd29a' : i ? '#bfe9ff' : TURM}>{ratio(sizes[i]).toFixed(2)}</Card>;
+          return <Card key={i} t={t} a={same - 0.4} x={T.B[0] + (i ? 90 : 70)} y={i === 0 ? T.B[1] + 52 : y} s={i === 0 ? 34 : 44} c={i === 1 ? '#ffd29a' : i ? '#bfe9ff' : TURM}>{ratio(sizes[i]).toFixed(2)}</Card>;
         })}
         {t > tanW - 0.2 && (
           <g>
@@ -1398,7 +1398,7 @@ const S10: React.FC<T> = ({t}) => {
           tan 45° = 1
         </Card>
         <Card t={t} a={p73 - 0.4} b={so} x={1000} y={170} s={64}>
-          tan 60° ≈ 1.73
+          tan 60° = 1.73…
         </Card>
       </g>
     );
@@ -1461,7 +1461,7 @@ const Plate: React.FC<{x: number; y: number; s: number; t: number}> = ({x, y, s,
     <path d="M-40 0L-30 -120H30L40 0Z" fill="url(#pStone)" stroke={INK} strokeWidth={4} />
     <rect x={-300} y={-330} width={600} height={230} rx={22} fill="url(#pBrass)" stroke={INK} strokeWidth={6} />
     <rect x={-280} y={-310} width={560} height={190} rx={14} fill="none" stroke="#fff3c0" strokeWidth={4} opacity={0.7} />
-    <text y={-236} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={50} fill="#5a3208">RADHANATH SIKDAR</text>
+    <text y={-236} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={45} fill="#5a3208">RADHANATH SIKDAR</text>
     <text y={-160} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={58} fill="#5a3208">1852</text>
     <path d={`M${-240 + ((t * 120) % 600)} -320l60 0l-90 210l-60 0Z`} fill="#fff" opacity={0.25} />
   </g>

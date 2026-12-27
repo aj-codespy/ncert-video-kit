@@ -355,7 +355,7 @@ const S3: React.FC<T> = ({t}) => {
           const at = wd(3, w) - 0.2;
           if (t < at || t > a + 0.6) return null;
           return (
-            <g key={w} transform={`translate(${1060 + i * 300} 300) scale(${popIn(t, at)}) rotate(${sn(t, 2, i) * 4})`}>
+            <g key={w} transform={`translate(${890 + i * 300} 300) scale(${popIn(t, at)}) rotate(${sn(t, 2, i) * 4})`}>
               {i === 0 ? (
                 <g stroke={INK} strokeWidth={5} strokeLinejoin="round">
                   <rect x={-110} y={-56} width={220} height={112} rx={44} fill="#e8f4ff" />
@@ -722,7 +722,7 @@ const S6: React.FC<T> = ({t}) => {
             const x = 560 + i * 420 - dist,
               n = 550000 + i * 50000,
               hero = i === 4;
-            if (x < -300 || x > 2300) return null;
+            if (x < -300 || x > 2300 || (!hero && t > big - 0.1)) return null;
             return (
               <g key={i}>
                 {hero ? (
@@ -883,9 +883,9 @@ const S8: React.FC<T> = ({t}) => {
           const g = Math.floor(i / 5),
             j = i % 5;
           return j === 4 ? (
-            <path key={i} d={`M${1010 + g * 110 - 8} 890L${1010 + g * 110 + 74} 850`} stroke={TOMATO} strokeWidth={8} strokeLinecap="round" />
+            <path key={i} d={`M${1090 + g * 110 - 8} 890L${1090 + g * 110 + 74} 850`} stroke={TOMATO} strokeWidth={8} strokeLinecap="round" />
           ) : (
-            <path key={i} d={`M${1010 + g * 110 + j * 18} 840V900`} stroke={INK} strokeWidth={7} strokeLinecap="round" />
+            <path key={i} d={`M${1090 + g * 110 + j * 18} 840V900`} stroke={INK} strokeWidth={7} strokeLinecap="round" />
           );
         })}
         {/* the ribbon that is cut in half again and again */}
@@ -1043,11 +1043,11 @@ const S10: React.FC<T> = ({t}) => {
       <Place id="hall" v={v} d={1}>
         <Shafts t={t} x0={250} />
         <path d="M960 560V1100" stroke="#fff" strokeWidth={6} strokeDasharray="14 18" opacity={0.7} />
-        <Actor t={t} id="lal_walk" x={560} y={1050} h={640} mood="worry" lx={0.6} seed={0.7} a={sn(t, 0.6) * 1.5} />
+        <Actor t={t} id="lal_walk" x={690} y={1050} h={640} mood="worry" lx={0.6} seed={0.7} a={sn(t, 0.6) * 1.5} />
         <Actor t={t} id="bina_stop" x={1420} y={1052} h={640} mood={t > one ? 'happy2' : 'calm'} lx={-0.4} seed={0.4} />
       </Place>
       <Motes t={t} n={26} />
-      <g transform={`translate(250 300) scale(${popIn(t, days - 0.35) * 0.85})`}>
+      <g transform={`translate(215 290) scale(${popIn(t, days - 0.35) * 0.85})`}>
         <Calendar t={t} x={0} y={0} day={d} top="+ DAYS" />
       </g>
       <g transform={`translate(1460 250)`}>
