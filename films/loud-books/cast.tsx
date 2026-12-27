@@ -30,7 +30,7 @@ export const HOLD = {
   readPalm: [600, 588] as P, // the open left palm of anselmo_read: the big book rests here
   readUp: [858, 98] as P,
   quietLap: [612, 778] as P,
-  followLap: [300, 722] as P,
+  followLap: [336, 722] as P,
   pointTip: [22, 414] as P,
   pointPalm: [884, 652] as P,
   readHands: [296, 586] as P,
@@ -346,7 +346,12 @@ export const Folk: React.FC<{t: number; x: number; y: number; s?: number; seed?:
           </g>
         )}
         {hat === 1 && <path d="M-62 30Q-70 -70 0 -74Q70 -70 62 30Q30 10 0 12Q-30 10 -62 30Z" fill={c} stroke={INKY} strokeWidth={4} />}
-        {hat === 2 && <path d="M-62 24Q-66 -66 0 -70Q66 -66 62 24Q54 70 34 80H-34Q-54 70 -62 24Z" fill="#fffaf0" stroke={INKY} strokeWidth={4} />}
+        {hat === 2 && (
+          <g stroke={INKY} strokeWidth={4}>
+            <path d="M-62 24Q-66 -66 0 -70Q66 -66 62 24Q54 70 34 80H-34Q-54 70 -62 24Z" fill="#efe2c8" />
+            <path d="M0 -68V76M-40 40Q0 56 40 40" fill="none" stroke="#c8b48e" strokeWidth={4} />
+          </g>
+        )}
         {hat === 3 && (
           <g stroke={INKY} strokeWidth={4}>
             <path d="M-58 -16Q-60 -76 0 -78Q60 -76 58 -16Q30 -32 0 -30Q-30 -32 -58 -16Z" fill={mixc(c, '#ffffff', 0.15)} />
@@ -358,7 +363,7 @@ export const Folk: React.FC<{t: number; x: number; y: number; s?: number; seed?:
       </g>
       {q > 0 && (
         <g transform={`translate(${hx + 30} ${-290 * hh - q * 20 + sn(t, 1.3, rnd(seed)) * 5}) scale(${back(cl(q))}) rotate(${sn(t, 2, rnd(seed)) * 10})`}>
-          <text textAnchor="middle" y={30} fontSize={110} fontWeight={800} fontFamily={fontFamily} fill={SAFF} stroke={INKY} strokeWidth={14} paintOrder="stroke" strokeLinejoin="round">
+          <text textAnchor="middle" y={40} fontSize={150} fontWeight={800} fontFamily={fontFamily} fill={SAFF} stroke={INKY} strokeWidth={14} paintOrder="stroke" strokeLinejoin="round">
             ?
           </text>
         </g>
@@ -447,8 +452,8 @@ export const TaleIcon: React.FC<{t: number; kind: Tale; s?: number}> = ({t, kind
 export const Bubble: React.FC<{t: number; x: number; y: number; r?: number; tx: number; ty: number; kind: Tale; p?: number; c?: string; jag?: boolean}> = ({t, x, y, r = 120, tx, ty, kind, p = 1, c = '#fffaf0', jag}) => {
   if (p <= 0) return null;
   const a = Math.atan2(ty - y, tx - x),
-    b1: P = [x + Math.cos(a - 0.3) * r * 0.8, y + Math.sin(a - 0.3) * r * 0.66],
-    b2: P = [x + Math.cos(a + 0.3) * r * 0.8, y + Math.sin(a + 0.3) * r * 0.66];
+    b1: P = [x + Math.cos(a - 0.45) * r * 0.8, y + Math.sin(a - 0.45) * r * 0.66],
+    b2: P = [x + Math.cos(a + 0.45) * r * 0.8, y + Math.sin(a + 0.45) * r * 0.66];
   const edge = jag
     ? 'M' + [...Array(18)].map((_, i) => {
         const g = (i / 18) * Math.PI * 2,
