@@ -11,9 +11,9 @@ export const IVORY = '#fff8ea';
 export const FUR = '#ebae5c';
 
 /* ---------------- Meera: painted poses, faces drawn here ---------------- */
-const meera = {skin: '#cb8350', brow: '#231a1c', lips: '#8a3a3a', size: 1.55};
+const meera = {skin: '#cb8350', brow: '#231a1c', lips: '#8a3a3a', size: 1.4};
 const PEOPLE = {
-  meera_show: {face: [452, 206, 40], ...meera, tilt: 3},
+  meera_show: {face: [440, 208, 37], ...meera, tilt: 3},
   meera_point: {face: [352, 202, 40], ...meera, tilt: 2},
   meera_think: {face: [250, 206, 46], ...meera, mouth: true},
   meera_open: {face: [495, 212, 49], ...meera},
@@ -387,10 +387,8 @@ export const FilmStrip: React.FC<{t: number; x: number; y: number; n: number; fw
             {[-1, 1].map((d) => [0, 1, 2].map((j) => <rect key={d + '' + j} x={fx + j * fw * 0.34 + fw * 0.06} y={d * fh * 0.6 - 7} width={fw * 0.16} height={14} rx={3} fill="#f5eedd" />))}
             <rect x={fx} y={-fh / 2} width={fw} height={fh} fill="#f8dca0" />
             <rect x={fx} y={fh * 0.1} width={fw} height={fh * 0.4} fill="#e8c48a" />
-            <g transform={`translate(${fx + fw * (0.15 + i * 0.07)} ${fh * 0.18})`}>
-              <ellipse cx={fw * 0.2} cy={0} rx={fw * 0.26} ry={fh * 0.09} fill="#c77a2a" />
-              <circle cx={fw * 0.46} cy={-fh * 0.05} r={fh * 0.08} fill="#c77a2a" />
-            </g>
+            <rect x={fx} y={-fh / 2} width={fw} height={fh * 0.35} fill="#bfe3f2" />
+            <Laila t={0} pose="run" x={fx + fw * (0.3 + (i % 7) * 0.06)} y={fh * 0.36} h={fh * 0.34} lift={fh * 0.06} shadow={0.2} breathe={0} />
           </g>
         );
       })}

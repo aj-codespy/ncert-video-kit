@@ -114,7 +114,7 @@ const S0: React.FC<T> = ({t}) => {
           <Ticket t={t} x={mix(-300, 620, pr(t, e8, e8 + 0.5, eo))} y={400 + sn(t, 2.3) * 8} s={1.5} a={mix(-25, -5, pr(t, e8, e8 + 0.6, back))} />
           {t > th && (
             <g transform={`translate(${pin(v, 1560, 520)[0]} ${pin(v, 1560, 520)[1]})`}>
-              <circle r={190 + 30 * sn(t, 0.5)} fill="none" stroke="#ff5a4a" strokeWidth={10} opacity={0.6 * (1 - pr(t, th + 1.5, will))} />
+              <circle r={190 + 30 * sn(t, 0.5)} fill="none" stroke="#ff5a4a" strokeWidth={10} opacity={0.6 * (1 - pr(t, will - 0.25, will))} />
             </g>
           )}
         </g>
@@ -220,7 +220,7 @@ const S2: React.FC<T> = ({t}) => {
   const v = shots(t, [
     [0, fly(t, [[L(2) - 0.4, 960, 640, 1.08], [sev, 900, 650, 1.18]])],
     [wd(2, 'This') - 0.1, fly(t, [[wd(2, 'This') - 0.1, 860, 600, 1.45], [st - 0.4, 900, 590, 1.55]])],
-    [st - 0.4, fly(t, [[st - 0.4, 1120, 680, 1.4], [resp, 1180, 660, 1.5], [LE(2) + 0.7, 1150, 650, 1.58]])],
+    [st - 0.4, fly(t, [[st - 0.4, 1080, 600, 1.3], [resp, 1100, 590, 1.36], [LE(2) + 0.7, 1080, 580, 1.42]])],
   ]);
   const MX = 560,
     MY = 1010,
@@ -257,10 +257,10 @@ const S2: React.FC<T> = ({t}) => {
       )}
       {shot === 1 && (
         <g>
-          <Readout x={960} y={170} w={600} h={140} s={78} c={t > thr ? '#7dffb0' : GOLDC}>
+          <Readout x={1400} y={200} w={600} h={140} s={78} c={t > thr ? '#7dffb0' : GOLDC}>
             {t < thr ? '07:00:00' : '07:00:03'}
           </Readout>
-          <Pop t={t} a={thr + 0.15} x={960} y={330} s={70} c="#ffffff" edge={NAVY}>
+          <Pop t={t} a={thr + 0.15} x={1400} y={350} s={70} c="#ffffff" edge={NAVY}>
             +3 seconds
           </Pop>
         </g>
@@ -341,7 +341,7 @@ const S3: React.FC<T> = ({t}) => {
               <Readout x={960} y={250} w={720} h={170} s={100} p={popIn(t, so)} unit="m/s">
                 {t < now ? '?' : ['?', '??', '?!'][Math.floor(t * 3) % 3]}
               </Readout>
-              <Pop t={t} a={now} x={560} y={430} s={84} c="#ffffff" edge={NAVY}>
+              <Pop t={t} a={now} x={560} y={395} s={84} c="#ffffff" edge={NAVY}>
                 right now?
               </Pop>
             </g>
@@ -492,7 +492,7 @@ const S5: React.FC<T> = ({t}) => {
           28 m ÷ 1 s = 28 m/s
         </W>
       </Card>
-      <W x={70} y={100} s={36} c="#fff" a="start" edge={NAVY} ew={0.3}>
+      <W x={80} y={150} s={36} c="#fff" a="start" edge={NAVY} ew={0.3}>
         a simplified model
       </W>
     </g>
@@ -512,7 +512,7 @@ const S6: React.FC<T> = ({t}) => {
   const shot = at(t, [fair - 0.15]);
   const v = shots(t, [
     [0, knock(fly(t, [[L(6) - 0.4, 1240, 640, 1.45], [sp, 1180, 620, 1.35], [fair, 1160, 630, 1.4]]), t, obj, 16)],
-    [fair - 0.15, fly(t, [[fair - 0.15, 760, 600, 1.3], [br, 820, 560, 1.42], [LE(6) + 0.7, 860, 540, 1.5]])],
+    [fair - 0.15, fly(t, [[fair - 0.15, 760, 620, 1.22], [br, 800, 600, 1.28], [LE(6) + 0.7, 830, 590, 1.33]])],
   ]);
   const LX = 1460,
     LY = 1010,
@@ -557,7 +557,7 @@ const S6: React.FC<T> = ({t}) => {
           <Pop t={t} a={obj} b={sp - 0.1} x={pin(v, LX - 160, 0)[0]} y={250} s={110} c={GOLDC} edge={NAVY} r={-5}>
             OBJECTION!
           </Pop>
-          <Pop t={t} a={sp} b={avg} x={pin(v, 1040, 0)[0]} y={260} s={80} c="#ffffff" edge={NAVY}>
+          <Pop t={t} a={sp} b={avg - 0.25} x={pin(v, 1040, 0)[0]} y={260} s={80} c="#ffffff" edge={NAVY}>
             speeding up
           </Pop>
           {t > avg - 0.2 && (
@@ -766,8 +766,8 @@ const S8: React.FC<T> = ({t}) => {
             y = LINE24 - OFF[i] - cw * 0.3;
           return (
             <g key={i}>
-              <Photo t={t} id={'g8' + i} x={x} y={fy - fw * 0.15} w={fw * 0.86} fs={fw * 0.12} stamp={stamps[i]} pos={0.5 + [0.4, 0.04, 0.004, 0][i]} p={popIn(t, when[i] - 0.45)} />
               {p > 0 && <path d={`M${x} ${y + cw * 0.3}V${LINE24}`} stroke={ROSE} strokeWidth={6} strokeDasharray="10 8" opacity={p} />}
+              <Photo t={t} id={'g8' + i} x={x} y={fy + fw * 0.35} w={fw * 0.86} fs={fw * 0.13} stamp={stamps[i]} pos={0.5 + [0.4, 0.04, 0.004, 0][i]} p={popIn(t, when[i] - 0.45)} />
               <NumCard x={x} y={y} w={cw} txt={s} c={ROSE} p={p} />
             </g>
           );
@@ -818,7 +818,7 @@ const S9: React.FC<T> = ({t}) => {
       {mirror(<Place id="gallery" v={{...v, cx: 1920 - v.cx}} d={1} />)}
       <Place id="gallery" v={v} d={1} op={0}>
         <Line24 t={t} x0={-100} x1={2020} y={LINE24} on={1} />
-        {shot >= 1 &&
+        {shot === 1 &&
           below.map(([s, a, dn, st], i) => {
             const [x, fy, fw] = F(i + 1),
               cw = CW[i + 1],
@@ -826,8 +826,8 @@ const S9: React.FC<T> = ({t}) => {
               y = LINE24 + dn + cw * 0.3;
             return (
               <g key={i}>
-                <Photo t={t} id={'g9' + i} x={x} y={fy - fw * 0.15} w={fw * 0.86} fs={fw * 0.12} stamp={st} pos={0.46 - i * 0.03} p={popIn(t, a - 0.9)} />
                 {p > 0 && <path d={`M${x} ${y - cw * 0.3}V${LINE24}`} stroke={TEAL} strokeWidth={6} strokeDasharray="10 8" opacity={p} />}
+                <Photo t={t} id={'g9' + i} x={x} y={fy - fw * 0.55} w={fw * 0.86} fs={fw * 0.13} stamp={st} pos={0.46 - i * 0.03} p={popIn(t, a - 0.9)} />
                 <NumCard x={x} y={y} w={cw} txt={s} c={TEAL} p={p} />
               </g>
             );
@@ -941,8 +941,8 @@ const S10: React.FC<T> = ({t}) => {
             o = pr(t, agr, agr + 0.4) * (1 - pr(t, ins - 0.5, ins - 0.2));
           return (
             <g opacity={o}>
-              <path d={`M${GX(3 - h)} ${GY(20) + 30}H${GX(3 + h)}`} stroke={NAVY} strokeWidth={6} />
-              <path d={`M${GX(3 - h)} ${GY(20) + 14}v32M${GX(3 + h)} ${GY(20) + 14}v32`} stroke={NAVY} strokeWidth={6} strokeLinecap="round" />
+              <path d={`M${GX(3 - h)} ${GY(20) - 30}H${GX(3 + h)}`} stroke={NAVY} strokeWidth={6} />
+              <path d={`M${GX(3 - h)} ${GY(20) - 46}v32M${GX(3 + h)} ${GY(20) - 46}v32`} stroke={NAVY} strokeWidth={6} strokeLinecap="round" />
               <circle cx={GX(3 + h)} cy={GY(avg(3 + h))} r={15} fill={ROSE} stroke="#fff" strokeWidth={5} />
               <circle cx={GX(3 - h)} cy={GY(avg(3 - h))} r={15} fill={TEAL} stroke="#fff" strokeWidth={5} />
             </g>
@@ -1080,7 +1080,7 @@ const S12: React.FC<T> = ({t}) => {
       <Place id="studio" v={v} d={1}>
         <g transform="translate(760 290)">
           <rect x={-300} y={-70} width={1200} height={420} rx={26} fill="#fffdf6" opacity={0.88} stroke={INK} strokeWidth={4} />
-          <g transform="translate(0 20)">
+          <g transform="translate(130 20)">
             <Term x={-140} a={ds} c={SAFFRON}>
               distance
             </Term>
@@ -1092,12 +1092,12 @@ const S12: React.FC<T> = ({t}) => {
             <Term x={440} a={wd(12, 'time', 2)}>t</Term>
           </g>
           {t > sp - 0.2 && (
-            <g transform={`translate(150 105) scale(${popIn(t, sp - 0.2)})`}>
+            <g transform={`translate(280 105) scale(${popIn(t, sp - 0.2)})`}>
               <path d="M0 -30V40" stroke={ROSE} strokeWidth={12} strokeLinecap="round" />
               <path d="M-26 22L0 56L26 22Z" fill={ROSE} stroke={ROSE} strokeWidth={6} strokeLinejoin="round" />
             </g>
           )}
-          <g transform="translate(0 230)">
+          <g transform="translate(130 230)">
             <Term x={-140} a={sp} c={ROSE}>
               speed
             </Term>
@@ -1107,7 +1107,7 @@ const S12: React.FC<T> = ({t}) => {
             <Term x={300} a={wd(12, 'time', 3)}>t</Term>
           </g>
           {t > der - 0.2 && (
-            <g transform={`translate(700 150) scale(${popIn(t, der - 0.1)}) rotate(-4)`}>
+            <g transform={`translate(720 230) scale(${popIn(t, der - 0.1)}) rotate(-4)`}>
               <rect x={-220} y={-56} width={440} height={112} rx={56} fill={NAVY} stroke="#fff" strokeWidth={6} />
               <W x={0} y={20} s={56} c={GOLDC}>
                 derivative
@@ -1207,7 +1207,7 @@ const S13: React.FC<T> = ({t}) => {
         </Pop>
       )}
       {shot === 2 && (
-        <Pop t={t} a={hats} x={pin(v, 1400, 0)[0] - 60} y={pin(v, 0, 470)[1]} s={72} c="#ffffff" edge={ROSE}>
+        <Pop t={t} a={hats} x={pin(v, 1130, 0)[0]} y={pin(v, 0, 400)[1]} s={72} c="#ffffff" edge={ROSE}>
           3 sun hats?
         </Pop>
       )}
@@ -1222,7 +1222,7 @@ const S14: React.FC<T> = ({t}) => {
     pf = wd(14, 'Perfectly'),
     e86 = wd(14, 'Eighty'),
     end = LE(14);
-  const v = fly(t, [[L(14) - 0.4, 960, 560, 1.08], [fr, 960, 520, 1.15], [un, 965, 560, 1.38], [e86 + 0.4, 965, 560, 1.45], [end + 1.2, 1060, 590, 1.08], [end + 6.5, 1080, 600, 1.04]]);
+  const v = fly(t, [[L(14) - 0.4, 960, 560, 1.08], [fr, 960, 520, 1.15], [un, 965, 540, 1.3], [e86 + 0.4, 965, 545, 1.34], [end + 1.2, 1060, 590, 1.08], [end + 6.5, 1080, 600, 1.04]]);
   const W0 = 600,
     H0 = 372;
   const rec = end + 1.6;
