@@ -243,11 +243,11 @@ export const Box: React.FC<{
       d = pts.reduce((m, q) => m + P(q).d, 0) / pts.length;
     quads.push({pts, inner, d, kind, k, op});
   };
-  face([[-h, -h, 0], [h, -h, 0], [h, h, 0], [-h, h, 0]], 'floor', 0);
+  if (h > 0.05) face([[-h, -h, 0], [h, -h, 0], [h, h, 0], [-h, h, 0]], 'floor', 0);
   if (c > 0.01)
     for (let k = 0; k < 4; k++) {
       const base: V3[] = [[h, -h, 0], [h + c * Math.cos(th), -h, c * Math.sin(th)], [h + c * Math.cos(th), h, c * Math.sin(th)], [h, h, 0]];
-      face(base.map((q) => rotZ(q, k)), 'flap', k);
+      if (h > 0.05) face(base.map((q) => rotZ(q, k)), 'flap', k);
       if (show && f < 0.02) {
         const p = snip ? snip[k] : 0;
         if (p < 1) {
@@ -483,11 +483,22 @@ export const Firework: React.FC<{t: number; a: number; x: number; y: number; r?:
     return <circle cx={x} cy={y + (1 - q) * 500} r={5} fill="#fff6c0" opacity={0.9} />;
   }
   const e = 1 - Math.exp(-4 * d),
-    fade = cl(1 - (d - 1.3) / 1.3),
+    fade = shape ? cl(1 - (d - 2.0) / 0.6) : cl(1 - (d - 1.3) / 1.3),
     m = shape ? shape.length : n;
   return (
     <g opacity={fade} style={{mixBlendMode: 'screen'}}>
       <Glow x={x} y={y} r={r * 1.2 * e} c={c} o={0.5 * cl(1 - d)} />
+      {shape && (
+        <path
+          d={shape.map((q, i) => `${i ? 'L' : 'M'}${mix(x, q[0], e).toFixed(1)} ${(mix(y, q[1], e) + d * d * 24).toFixed(1)}`).join('')}
+          stroke="#fff6c8"
+          strokeWidth={6}
+          fill="none"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          opacity={0.85 * e}
+        />
+      )}
       {[...Array(m)].map((_, i) => {
         const g = (i / m) * Math.PI * 2 + rnd(i + seed) * 0.2,
           tx = shape ? shape[i][0] : x + Math.cos(g) * r * (0.75 + 0.25 * rnd(i * 3 + seed)),
