@@ -1,0 +1,124 @@
+{
+ "palette": "bright raspberry pink as the hero colour, with cobalt blue, saffron orange, honey-coloured wood, cream, white and clear sky blue",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "TOP ROW: six drawings of the same person, IRA: an Indian girl of twelve, glossy black hair in one thick neat side braid with a white ribbon, a clean white short-sleeved T-shirt under cobalt-blue cotton dungarees with long legs, white sneakers. BOTTOM ROW: six drawings of the same person, VEER, her grown-up brother: an Indian man of twenty, tall and slim, stylish thick wavy black hair, clean-shaven, a crisp saffron-orange overshirt open over a white T-shirt, slim cream chinos, white sneakers. In every drawing Veer is clearly a head taller than Ira. Both are polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant modern outdoor clothes. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no sticks, ropes, bags, plants, ground or furniture drawn. Clear gaps between arms and body. No green and no pink anywhere on them. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "gasp",
+     "draw": "Ira standing, facing the viewer, knees a little bent, both hands on top of her head, elbows wide, shocked"
+    },
+    {
+     "name": "kneel",
+     "draw": "Ira down on one knee, seen from the side facing right, leaning forward, both arms stretched forward and low with closed fists, as if tying a knot near the ground"
+    },
+    {
+     "name": "think",
+     "draw": "Ira standing, turned three-quarters to the right, head tilted, one hand at her chin, the other arm folded across her waist, thinking hard"
+    },
+    {
+     "name": "show",
+     "draw": "Ira standing, turned three-quarters to the right, one straight arm stretched out to the right at shoulder height with an open palm, the other hand on her hip, sure of herself"
+    },
+    {
+     "name": "sit",
+     "draw": "Ira sitting on the ground with crossed legs, facing the viewer, back straight, both hands resting on her knees, calm and content"
+    },
+    {
+     "name": "cheer",
+     "draw": "Ira jumping for joy, facing the viewer, both arms thrown high and wide apart, both feet off the ground"
+    },
+    {
+     "name": "sure",
+     "draw": "Veer standing proudly, facing the viewer, chest out, chin up, both fists on his hips, feet apart"
+    },
+    {
+     "name": "tie",
+     "draw": "Veer down on one knee, seen from the side facing left, leaning forward, both arms stretched forward and low with closed fists, as if tying a knot near the ground"
+    },
+    {
+     "name": "push",
+     "draw": "Veer seen from the side facing right, leaning far forward with a long step, both arms stretched straight out in front of him at waist height with closed fists, as if pushing something heavy to the right"
+    },
+    {
+     "name": "carry",
+     "draw": "Veer seen from the side striding to the right, chin up, the near arm bent with a closed fist just above his shoulder as if holding a long pole that rests on the shoulder, the other arm swinging"
+    },
+    {
+     "name": "shrug",
+     "draw": "Veer standing, facing the viewer, shoulders high, both arms bent with open palms turned up, puzzled, head tilted"
+    },
+    {
+     "name": "squeeze",
+     "draw": "Veer sitting on the ground, facing the viewer, knees pulled up close to his chest, both arms wrapped round his knees, shoulders and head bent low as if under a very low ceiling"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "meadow",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a sunny hilltop meadow in the Indian hills seen straight on at the height of a sitting child: one big round shady tree at the far left, a smooth grassy earth bank as high as a table rising at the far right edge, soft blue mountains and a wide valley far behind, wild flowers only at the sides, a wide, flat, EMPTY strip of short clean grass across the whole bottom third, no tent, no sticks"
+    },
+    {
+     "name": "forest",
+     "inset": 0.03,
+     "draw": "a bright airy forest of tall slim birch and pine trees seen side-on like a side-scrolling film: sunbeams, ferns and little white flowers, a clear flat pale path across the bottom quarter, wide gaps between the trees, no loose branches on the path"
+    },
+    {
+     "name": "valley",
+     "inset": 0.03,
+     "draw": "a wide view over a broad green valley in the Indian hills on a clear day: a shining river winding across the middle from side to side, a tiny elegant hill town with white houses and red roofs on the far bank, layered blue hills behind, a huge open pale-blue sky with no clouds filling the upper half, a flat grassy ledge along the very bottom"
+    },
+    {
+     "name": "above",
+     "inset": 0.03,
+     "draw": "a hilltop meadow seen from straight above like a map: one huge plain light-green lawn filling the whole middle, completely EMPTY, the round crown of one big tree at the top right corner, an open wicker picnic basket on a small cream blanket at the bottom centre, tiny flowers only along the edges"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "burrow",
+     "inset": 0.03,
+     "draw": "a cheerful cutaway view into a low grassy hill, seen exactly from the side: at the far left edge the open sunny meadow and blue sky, then the steep grassy face of the hill, and filling all the rest a warm peach-coloured and cream cross-section of soft earth with a thin strip of green grass on top, smooth round pebbles, pale curly roots and little glowing crystals near the edges, lit brightly like a cosy toy world, the wide middle plain smooth peach earth with no tunnel and no objects"
+    },
+    {
+     "name": "peaks",
+     "inset": 0.03,
+     "draw": "a playful pastel fantasy land seen straight on in bright daylight in which everything is shaped like a simple triangle: pointed pink, cream and sky-blue mountains, triangular fir trees, little triangular boats on a blue lake at the sides, a wide EMPTY pale sky in the middle, a smooth flat cream path across the bottom quarter"
+    },
+    {
+     "name": "desk",
+     "inset": 0.03,
+     "draw": "the top of a large elegant pale oak desk seen from straight above in morning sunlight: one very large completely blank white sheet of drawing paper filling the whole middle, a school compass, a pencil and a small plant lying only at the outer edges, soft leaf shadows in one corner, no writing, no ruler marks"
+    },
+    {
+     "name": "den",
+     "inset": 0.03,
+     "draw": "the cosy inside of a low tent seen straight on: softly glowing raspberry-pink cloth filling the whole back wall and sloping down on both sides, cream rugs and plump cobalt-blue and white cushions on the floor along both sides, a small round unlit brass lantern at the far left, no opening, no poles, no window, a wide flat clear rug across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

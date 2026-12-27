@@ -1,0 +1,55 @@
+{
+ "title": "Can Any Three Sticks Make a Triangle?",
+ "chapter": "7-gegp1-07",
+ "topic": "Constructing a Triangle When its Sides are Given",
+ "language": "en",
+ "voice": "british-female",
+ "speed": 1.05,
+ "budget": 2,
+ "ending": 7.5,
+ "look": "bright",
+ "concepts": [
+  "Three lengths do not always meet",
+  "The direct way between two points is the shortest way",
+  "The two shorter sides together must be longer than the longest: the triangle inequality",
+  "Exactly equal gives a flat line, not a triangle"
+ ],
+ "mustSay": [
+  "triangle",
+  "sides",
+  "corners",
+  "direct",
+  "shortest",
+  "longest side",
+  "triangle inequality"
+ ],
+ "pauses": {
+  "default": 0.55,
+  "0": 0.8,
+  "4": 0.8,
+  "5": 0.8,
+  "10": 0.8,
+  "13": 0.9,
+  "17": 1.4
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny outdoor comedy with a very small, very serious dog, in an animated maths explainer, no vocals, 108 BPM, F major. Acoustic guitar, pizzicato strings, clarinet, bassoon for the dog, wooden sticks and claves, light brushes, glockenspiel. 0-10s a cheeky tiptoe that suddenly stops; 10-45s a jaunty walk through a forest, wooden percussion counting steps; 45-75s confident build-ups that politely collapse, twice; 75-120s clear, light and curious, each phrase answering the last, landing on one bright chord; 120-140s a silly march that is far too confident, then one lonely bassoon; 140-185s digging music, quick low pizzicato, hopeful, a flat little let-down, then faster; 185-200s a joyful opening-up, rising strings and glockenspiel; 200-215s a playful quiz with ticking claves and a short silence; 215-240s warm and cosy with soft rain-like plucks, ending on one proud final bassoon note and a small bell.",
+  "dips": [
+   {
+    "from": "8:start",
+    "to": "8:end",
+    "level": 0.5
+   },
+   {
+    "from": "10:start",
+    "to": "10:end",
+    "level": 0.45
+   },
+   {
+    "from": "17:turn",
+    "to": "17:end",
+    "level": 0.35
+   }
+  ]
+ }
+}
