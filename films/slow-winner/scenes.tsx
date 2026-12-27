@@ -817,7 +817,7 @@ const S6: React.FC<T> = ({t}) => {
     </Toy>
   );
   // she crosses behind him at her own steady speed; at minute twenty she is exactly at signpost 4
-  const m3 = kf(t, [[ice, 14.6], [wd(6, 'past'), 20], [LE(6) + 0.6, 25.6]], lin),
+  const m3 = Math.min(25, kf(t, [[ice, 14.6], [wd(6, 'past'), 20], [LE(6) + 0.6, 25.6]], lin)), // he rides on at minute 25, so this shot ends there
     hisM = Math.max(m3, 15),
     PX = 1070,
     gx = PX + (sheAt(m3) - 4) * KM;
