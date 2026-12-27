@@ -13,6 +13,8 @@ import {sections, facts} from './brief.mjs';
 import {card, bucket} from './card.mjs';
 import {framesPerPart, slot} from './render.mjs';
 import {direction} from './voice.mjs';
+import os from 'node:os';
+import {only as keepOnly, everything, alsoKeep} from './sparse.mjs';
 
 const run = (...a) => spawnSync('node', ['kit/film.mjs', ...a], {cwd: ROOT, encoding: 'utf8'});
 // films that have reached the scene step. FILMS=warm-cola,spoon-flip npm test  looks at those only
@@ -217,6 +219,14 @@ test(
     assert.match(m.stdout, /plays again/);
     const end = +m.stdout.match(/music plays until (\d+) s/)[1];
     assert.ok(Math.abs(end - T.length) <= 6, `music ends at ${end} s of ${T.length} s`);
+    // a scene that opens in a quiet moment has no whoosh and pop; the others keep theirs
+    assert.doesNotMatch(m.stdout, /opens quietly/);
+    const film = path.join(dir, 'film.json'),
+      conf = read(film);
+    write(film, {...conf, music: {...conf.music, dips: [{from: '3:start', to: '4:end', level: 0.3}]}});
+    const q = run('mix', 'zz-short-music');
+    assert.equal(q.status, 0, q.stdout + q.stderr);
+    assert.deepEqual(q.stdout.match(/line \d+ opens quietly/g), ['line 3 opens quietly', 'line 4 opens quietly']);
   }),
 );
 
@@ -304,5 +314,152 @@ test(
       const o = (820 * 1920 + 120 + i * 260) * 3;
       assert.ok(px[o] < 80 && px[o + 1] > 170, `${n}: no (colour ${[...px.subarray(o, o + 3)]})`);
     });
+  }),
+);
+
+test('a small copy holds one film, the starter and the example, and nothing is lost', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'kit-sparse-')),
+    git = (...a) => spawnSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@example.com', ...a], {cwd: dir, encoding: 'utf8'}),
+    here = () => fs.readdirSync(path.join(dir, 'films')).sort();
+  const put = (f) => {
+    fs.mkdirSync(path.join(dir, 'films', f, 'public/art'), {recursive: true});
+    fs.writeFileSync(path.join(dir, 'films', f, 'public/art/a.jpg'), 'x');
+  };
+  try {
+    git('init', '-q');
+    ['_starter', 'torch-chain', 'one', 'two'].forEach(put);
+    fs.writeFileSync(path.join(dir, 'README.md'), 'x');
+    fs.writeFileSync(path.join(dir, '.gitignore'), 'films/*/work\n');
+    git('add', '-A');
+    assert.equal(git('commit', '-qm', 'x').status, 0);
+    keepOnly(['one'], dir);
+    assert.deepEqual(here(), ['_starter', 'one', 'torch-chain']);
+    assert.ok(fs.existsSync(path.join(dir, 'README.md')) && fs.existsSync(path.join(dir, 'films/one/public/art/a.jpg')));
+    // what was paid for is not in git, so it must stay even when its film is put away
+    everything(dir);
+    fs.mkdirSync(path.join(dir, 'films/two/work'));
+    fs.writeFileSync(path.join(dir, 'films/two/work/voice.pcm'), 'paid');
+    keepOnly(['one'], dir);
+    assert.ok(fs.existsSync(path.join(dir, 'films/two/work/voice.pcm')) && !fs.existsSync(path.join(dir, 'films/two/public')));
+    // a film started in the small copy can be committed
+    alsoKeep('three', dir);
+    put('three');
+    assert.equal(git('add', 'films/three').status, 0);
+    assert.match(git('status', '--short').stdout, /A  films\/three/);
+    assert.throws(() => keepOnly(['one'], dir), /not committed/);
+    git('commit', '-qm', 'y');
+    everything(dir);
+    assert.deepEqual(here(), ['_starter', 'one', 'three', 'torch-chain', 'two']);
+  } finally {
+    fs.rmSync(dir, {recursive: true, force: true});
+  }
+});
+
+test(
+  'cut says so when a picture cannot be written',
+  scratch('zz-full', (dir) => {
+    run('new', '7-gecu1-10', 'zz-full');
+    write(path.join(dir, 'pictures.json'), {sheets: [{name: 's', kind: 'places', grid: '2x1', items: [{name: 'a', draw: 'x'}, {name: 'b', draw: 'y'}]}]});
+    fs.mkdirSync(path.join(dir, 'work/sheets'), {recursive: true});
+    spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=0x88bbee:s=1600x450', '-frames:v', '1', path.join(dir, 'work/sheets/s.png')]);
+    fs.mkdirSync(path.join(dir, 'public/art/a.jpg'), {recursive: true}); // something is in the way
+    const c = run('cut', 'zz-full');
+    assert.equal(c.status, 1);
+    assert.match(c.stderr, /public\/art\/a\.jpg could not be written: .*\d+ MB free/);
+    assert.doesNotMatch(c.stderr, /Traceback/);
+  }),
+);
+
+test('the list of next films: real chapters of Classes 7 to 12, one or more linked concepts', () => {
+  const ids = new Map(allChapters().map((c) => [c.id, c]));
+  const list = read(path.join(ROOT, 'syllabus/next-films.json'));
+  assert.ok(list.length > 0);
+  for (const f of list) {
+    const c = ids.get(f.chapter);
+    assert.ok(c, `${f.title}: no chapter ${f.chapter}`);
+    assert.ok(c.class === f.class && f.class >= 7 && f.concepts.length && f.mistake, `${f.title} is incomplete`);
+  }
+});
+
+// made-up heard words: no model, no recording of a voice, no money
+const listenTo = (text, heard, again = heard) => {
+  const code = `import json,sys;sys.path.insert(0,'kit/py');from heard import line,split
+a=json.load(sys.stdin);h=lambda t:[(i,n) for i,w in enumerate(t.split()) for n in split(w)]
+print(json.dumps([line(t,h(x),lambda:h(y))[2:] for t,x,y in a]))`;
+  const r = spawnSync('python3', ['-c', code], {cwd: ROOT, encoding: 'utf8', input: JSON.stringify([[text, heard, again]]), env: {...process.env, PYTHONDONTWRITEBYTECODE: '1'}});
+  assert.equal(r.status, 0, r.stderr);
+  const [[notes, missing]] = JSON.parse(r.stdout);
+  return {notes, missing};
+};
+
+test('narration: a sentence that was not spoken is found, a misheard word is only a note', () => {
+  const missing = (...a) => listenTo(...a).missing;
+  assert.deepEqual(missing('So who wins? The horse is quicker.', 'so who wins'), ['The horse is quicker.']);
+  assert.deepEqual(missing('She lets go. The horse relaxes.', 'she lets go her'), ['The horse relaxes.'], 'one stray word does not hide it');
+  assert.deepEqual(missing('It costs twenty rupees. The horse is quicker.', 'it costs ₹20'), ['The horse is quicker.'], 'nor does a number');
+  assert.deepEqual(missing('Is it fast? Yes. It is.', 'is it fast it is'), ['Yes.'], 'a sentence of one word');
+  assert.deepEqual(missing('Right numbers, wrong book. Nonsense.', 'right numbers wrong book the'), ['Nonsense.'], 'nor does a stray word stand in for it');
+  assert.deepEqual(missing('She says one word. Mime.', 'she says one word mine'), [], 'but nearly the same word does');
+  assert.deepEqual(missing('He walked out of the big room.', 'he walked the big room'), ['out of'], 'two words in a row');
+  // the model skips words in a long recording: what it hears the second time is there
+  assert.deepEqual(missing('So who wins? The horse is quicker.', 'so who wins', 'so who wins the horse is quicker'), []);
+  // a number written in digits was spoken, also when it is a sentence of its own; another word was not
+  for (const [say, heard] of [['Ten to five. She needs somebody.', '10 to 5 she needs somebody'], ['How many marks? Eighty.', 'how many marks 80'], ['One. That is all.', '1 that is all']]) {
+    assert.deepEqual(listenTo(say, heard).missing, [], say);
+  }
+  assert.deepEqual(listenTo('How many marks? Eighty.', 'how many marks okay').missing, ['Eighty.']);
+  // one word misheard: a note
+  assert.deepEqual(listenTo('Papa tosses, she waits.', 'papa doses she waits'), {notes: ['"tosses," was heard as "doses"'], missing: []});
+  assert.deepEqual(missing('Look at it. He sits.', 'look at it he blorb'), [], 'also in a sentence of two words');
+  // the same thing written in another way
+  for (const [say, heard] of [
+    ['Forty per cent of them left.', '40% of them left'],
+    ['It runs at sixty kilometres per hour today.', 'it runs at 60 km/h today'],
+    ['Three times minus two is minus six.', '3 x -2 is -6'],
+    ['In eighteen fifty seven it began.', 'in 1857 it began'],
+    ['Well-known H2O is here.', 'well known h 2 o is here'],
+  ])
+    assert.deepEqual(missing(say, heard), [], say);
+});
+
+test(
+  'time stops with an error, and nothing can be built or rendered, when the narrator left a sentence out',
+  scratch('zz-gap', async (dir) => {
+    run('new', '7-gecu1-10', 'zz-gap');
+    const [a, b] = ['Two carts roll down the hill together.', 'So who wins the race? The horse is quicker.'];
+    fs.writeFileSync(path.join(dir, 'script.txt'), `${a}\n${b}\n`);
+    fs.mkdirSync(path.join(dir, 'work/voice'), {recursive: true});
+    for (const i of ['00', '01']) spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'sine=300:r=24000:d=3', '-ac', '1', '-f', 's16le', path.join(dir, `work/voice/${i}.pcm`)]);
+    const hears = (first, second) => {
+      const at = (text, t) => text.split(' ').map((w, k) => [t + k * 0.2, w]);
+      write(path.join(dir, 'work/heard.json'), [...at(first, 0.6), ...at(second, 5)]);
+      return run('time', 'zz-gap', '--heard', 'work/heard.json');
+    };
+    fs.writeFileSync(path.join(dir, 'work/heard.json'), '[]');
+    run('time', 'zz-gap', '--heard', 'work/heard.json');
+    const start = read(path.join(dir, 'data/timing.json')).lines[1].a;
+    assert.ok(start > 2 && start < 5, `line 1 starts at ${start}`);
+    let t = hears(a, 'so who wins the race');
+    assert.equal(t.status, 1);
+    assert.match(t.stdout, /✗ line 1: not heard: "The horse is quicker\."/);
+    assert.match(t.stdout, /npm run film -- voice zz-gap --redo 1\n/);
+    assert.doesNotMatch(t.stdout, /line 0/);
+    // its files are written, and everything after it knows
+    const T = read(path.join(dir, 'data/timing.json'));
+    assert.deepEqual(T.missing, [[1, 'The horse is quicker.']]);
+    assert.equal(T.words.length, 16); // also the missing ones have a time
+    assert.match(run('status', 'zz-gap').stdout, /· words timed: NOT SPOKEN in line 1/);
+    assert.match((await checkScenes(open('zz-gap'))).problems.join(), /Line 1: the narrator does not say "The horse is quicker\."/);
+    const r = run('render', 'zz-gap');
+    assert.equal(r.status, 1);
+    assert.match(r.stderr, /does not say: "The horse is quicker\." \(line 1\)/);
+    // a person listened, and it is there after all
+    t = run('time', 'zz-gap', '--heard', 'work/heard.json', '--ok', '1');
+    assert.equal(t.status, 0, t.stdout + t.stderr);
+    assert.equal(read(path.join(dir, 'data/timing.json')).missing, undefined);
+    // recorded again, only one word misheard: a note, no error
+    t = hears(a, 'so who wins the race the house is quicker');
+    assert.equal(t.status, 0, t.stdout + t.stderr);
+    assert.doesNotMatch(t.stdout, /✗/);
   }),
 );

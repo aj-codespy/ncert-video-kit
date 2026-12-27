@@ -1,6 +1,7 @@
 """Joins the stills in work/stills into contact sheets with the time written on each: work/check/look_1.jpg ..."""
 import glob, json, os, re, sys
 import cv2, numpy as np
+from save import save
 
 os.makedirs('work/check', exist_ok=True)
 for f in glob.glob('work/check/look_*.jpg'):
@@ -18,7 +19,7 @@ for p in range(0, len(fs), per):
         y, x = i // cols * 364, i % cols * 644
         S[y:y + 360, x:x + 640] = im
     out = f'work/check/look_{p // per + 1}.jpg'
-    cv2.imwrite(out, S, [cv2.IMWRITE_JPEG_QUALITY, 88])
+    save(out, S, [cv2.IMWRITE_JPEG_QUALITY, 88])
     print(out)
 if light:
     mean, dark = sum(x for x, _ in light) / len(light), [t for x, t in light if x < 110]

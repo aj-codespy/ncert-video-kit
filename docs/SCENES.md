@@ -76,7 +76,7 @@ These are the things people notice when a film feels like low effort:
 
 ## Bright films
 
-`"look": "bright"` in `film.json` (and on the place sheets in `pictures.json`) means a sunny film. `look` prints the brightness: the whole film must average **150 or more** of 255, and no more than one short scene may be darker than 110.
+`"look": "bright"` in `film.json` (and on the place sheets in `pictures.json`) means a sunny film. It is the default, and about 8 films in 10 should be bright. `look` prints the brightness: the whole film must average **150 or more** of 255, and no more than one short scene may be darker than 110.
 
 - Daylight, open sky, white and pastel walls, clear saturated colour. Shade is blue or lilac, never black or brown.
 - Do not lay dark sheets, dark vignettes or night skies over the picture to make something stand out. Use a white glow, a pale burst, a soft blur of the background, or size.
@@ -93,6 +93,22 @@ The sheets are the only thing a film pays for, so work them hard. `check` lists 
 - Put things **into** the painting: characters stand behind its table, water runs along its floor, a drawn door opens in its wall. A picture that is only wallpaper is wasted.
 - One person has many poses: swap them on spoken words, flip them, lean and squash them, crop to a big close-up for a reaction.
 - When something is finished, let it stay and matter later: the glass from scene 2 is still on the table in scene 9.
+
+## Long films
+
+A film of three or four minutes is not a short one stretched. Twenty scenes have room for repetition, and repetition is what makes people leave.
+
+- **Plan it as three or four short films that hand something over.** Each concept gets its own place, its own colour and its own kind of movement; the main person and one object go through all of them.
+- **Change the rhythm.** After a fast scene, a quiet one. One silent second before the turn.
+- **Never the same framing twice.** Write down the shot for every scene before you build, and look at the list: wide, close, from above, following, inside.
+- **Bring things back.** What went wrong in minute one is still lying there in minute three.
+- **Recap at most five lines**, one for each concept and one for the exam.
+
+## Lettering
+
+The kit carries its own fonts, so a film looks the same on every computer and in the cloud: Montserrat for English letters, digits and common signs, and Noto Sans for Devanagari (with its conjuncts), ₹ and Sanskrit in Latin letters (saṃskṛtam). Always write `fontFamily={fontFamily}` with the one from `@kit`, or use `Txt`, `Label` and `Pop`: a font name typed by hand loses the Devanagari.
+
+They do **not** have → and ←, √, π, ≤, ≥, ≠, ∞, or raised digits above ³. `check` names any of these that your scenes use. Draw them instead: an arrow with `Arrow`, a small number raised by hand for an exponent, a root sign as a path. `Label` guesses its width from the number of letters, so look at the frame when the word is in Devanagari.
 
 ## 4K
 

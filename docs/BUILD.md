@@ -40,11 +40,13 @@ npm run film -- grid <name>        # writes work/check/heads.jpg and place_*.jpg
 2. `cast.tsx`: the faces (read `[x, y, gap]` from `heads.jpg`), then the hero characters and props of this film, drawn in code with gradients, outlines, shadows and moods. Spend real effort here: these are what people remember.
 3. `scenes.tsx`: one scene per line. After every two or three scenes run `npm run film -- check <name>` and `look <name> --at 3,5.5,8` and **open the pictures**. Fix what you see before you go on.
 4. `sounds.json`: about four to six sounds per line, each on a spoken word (format in `docs/VOICES.md`; `films/torch-chain/sounds.json` is an example).
-5. Types: `sed "s#films/light-corner#films/<name>#g" tsconfig.json > tsconfig.tmp.json && npx tsc -p tsconfig.tmp.json; rm tsconfig.tmp.json`
+5. Types: `sed "s#films/torch-chain#films/<name>#g" tsconfig.json > tsconfig.tmp.json && npx tsc -p tsconfig.tmp.json; rm tsconfig.tmp.json`
 
 ## Review as a hard-to-please student
 
 Look at a frame at least every second and a half of the whole film (`look <name> --at ...`, about twelve frames at a time), and at doubtful ones with `--full`. Go through `docs/REVIEW.md`. Look above all for: a face that is off the head or upside down, hands that miss what they hold, feet that float, labels on top of each other or cut off, things that pop in from nowhere, an empty or plain screen, wrong science, a frame that would bore you. Fix, then look again at the same moments. Do two full rounds.
+
+The stills do not show movement or sound. Play the film as well (`preview <name>`), or say in your report that you could not.
 
 If `film.json` says `"look": "bright"`, read "Bright films" in `docs/SCENES.md` first and keep the brightness that `look` prints at 150 or more.
 

@@ -49,6 +49,8 @@ const pub = (film) => {
   return film.at('public');
 };
 
+const PATIENCE = {timeoutInMilliseconds: 120000}; // a slow or busy computer needs more than the usual 30 seconds to load the film
+
 async function local(film) {
   const {bundle} = await import('@remotion/bundler');
   const r = await import('@remotion/renderer');
@@ -57,7 +59,7 @@ async function local(film) {
     chromeMode = browserExecutable && !/shell/.test(browserExecutable) ? 'chrome-for-testing' : 'headless-shell';
   await r.ensureBrowser({browserExecutable, chromeMode});
   const serveUrl = await bundle({entryPoint: ENTRY, publicDir: pub(film), webpackOverride: withFilm(film.name), enableCaching: enableCaching()});
-  const composition = await r.selectComposition({serveUrl, id: 'Film', browserExecutable, chromeMode});
+  const composition = await r.selectComposition({serveUrl, id: 'Film', browserExecutable, chromeMode, ...PATIENCE});
   return {r, serveUrl, composition, chrome: {browserExecutable, chromeMode}, clean: () => fs.rmSync(serveUrl, {recursive: true, force: true})};
 }
 
@@ -85,13 +87,13 @@ async function cloud(film) {
     }));
   const {bucketName} = await L.getOrCreateBucket({region});
   const siteName = 'ncert-' + film.name;
-  const {serveUrl} = await L.deploySite({
+  const {serveUrl} = await again(() => L.deploySite({
     entryPoint: ENTRY,
     bucketName,
     region,
     siteName,
     options: {publicDir: pub(film), webpackOverride: withFilm(film.name), enableCaching: enableCaching()},
-  });
+  }));
   // the uploaded site can be read by anyone who has its address, so it is always removed afterwards
   const clean = async () => {
     free();
@@ -100,23 +102,47 @@ async function cloud(film) {
   return {L, region, functionName, bucketName, serveUrl, clean};
 }
 
+/** on a weak connection single calls fail: try again before giving up on work that is already paid for */
+async function again(job, tries = 6) {
+  for (let i = 1; ; i++) {
+    try {
+      return await job();
+    } catch (e) {
+      if (i === tries || !/socket|ECONN|ETIMEDOUT|EPIPE|ENOTFOUND|EAI_AGAIN|network|timeout|fetch failed|aborted/i.test(`${e?.name} ${e?.code} ${e?.message}`)) throw e;
+      await new Promise((r) => setTimeout(r, 1500 * i));
+    }
+  }
+}
+
 /** a finished film can be 100 MB: after a dropped connection it goes on where it stopped */
 async function fetchFilm(c, renderId, out) {
-  const tmp = out + '.part',
+  const tmp = `${out}.${renderId}.part`, // named after the render: a later try goes on from here
     size = () => (fs.existsSync(tmp) ? fs.statSync(tmp).size : 0);
-  fs.rmSync(tmp, {force: true});
   for (let i = 0, whole = Infinity; size() < whole; i++) {
-    if (i === 12) stop(`The film is rendered but did not arrive. Get it later:  npm run film -- fetch ${path.basename(out, '.mp4')} ${renderId}`);
+    if (i === 40) stop(`The film is rendered but did not arrive. Get it later:  npm run film -- fetch ${path.basename(out, '.mp4')} ${renderId}`);
+    const quiet = new AbortController();
+    let timer;
+    const alive = () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => quiet.abort(new Error('nothing came for 40 seconds')), 40000);
+    };
     try {
+      alive();
       const url = await c.L.presignUrl({region: c.region, bucketName: c.bucketName, objectKey: `renders/${renderId}/out.mp4`, expiresInSeconds: 3600});
       const have = size(),
-        res = await fetch(url, {headers: {Range: `bytes=${have}-`}, signal: AbortSignal.timeout(300000)});
+        res = await fetch(url, {headers: {Range: `bytes=${have}-`}, signal: quiet.signal});
+      if (res.status === 416) break; // every byte is already here
       if (!res.ok) throw new Error('status ' + res.status);
       whole = have + Number(res.headers.get('content-length'));
-      for await (const part of res.body) fs.appendFileSync(tmp, part);
+      for await (const part of res.body) {
+        alive();
+        fs.appendFileSync(tmp, part);
+      }
     } catch (e) {
       console.log(`! download stopped (${e.message}), going on from ${Math.round(size() / 1e6)} MB`);
       await new Promise((r) => setTimeout(r, 4000));
+    } finally {
+      clearTimeout(timer);
     }
   }
   fs.renameSync(tmp, out);
@@ -146,7 +172,7 @@ async function cloudPart(c, film, out, frames, extra = {}) {
     ...extra,
   });
   for (;;) {
-    const p = await c.L.getRenderProgress({renderId, bucketName: c.bucketName, functionName: c.functionName, region: c.region});
+    const p = await again(() => c.L.getRenderProgress({renderId, bucketName: c.bucketName, functionName: c.functionName, region: c.region}));
     if (p.fatalErrorEncountered) throw new Error(JSON.stringify(p.errors[0]).slice(0, 600));
     if (p.done) {
       await fetchFilm(c, renderId, out);
@@ -179,7 +205,7 @@ export async function look(film, {times, inCloud, full} = {}) {
     let sum = 0;
     try {
       await pool(times, 14, async (t) => {
-        const s = await c.L.renderStillOnLambda({
+        const s = await again(() => c.L.renderStillOnLambda({
           region: c.region,
           functionName: c.functionName,
           serveUrl: c.serveUrl,
@@ -188,9 +214,9 @@ export async function look(film, {times, inCloud, full} = {}) {
           privacy: 'private',
           maxRetries: 1,
           ...opt(t),
-        });
+        }));
         sum += s.estimatedPrice.accruedSoFar;
-        await c.L.downloadMedia({bucketName: c.bucketName, region: c.region, renderId: s.renderId, outPath: path.join(dir, t + '.jpg')});
+        await again(() => c.L.downloadMedia({bucketName: c.bucketName, region: c.region, renderId: s.renderId, outPath: path.join(dir, t + '.jpg')}));
       });
     } finally {
       await c.clean();
@@ -202,6 +228,7 @@ export async function look(film, {times, inCloud, full} = {}) {
     try {
       await pool(times, 2, (t) =>
         l.r.renderStill({
+          ...PATIENCE,
           serveUrl: l.serveUrl,
           composition: l.composition,
           output: path.join(dir, t + '.jpg'),
@@ -219,7 +246,12 @@ export async function look(film, {times, inCloud, full} = {}) {
 
 export async function render(film, {inCloud, from, to} = {}) {
   const T = read(film.at('data/timing.json'));
+  if (T.missing) stop(`The narrator does not say: ${T.missing.map(([i, w]) => `"${w}" (line ${i})`).join(', ')}. Record it again with voice --redo, then time and mix.`);
+  // a cloud render costs money, so it never starts on a film whose sound is missing or was switched off by a new `time`
+  if (!T.audio && inCloud) stop(`This film has no sound yet. Run  npm run film -- mix ${film.name}  first, then render again.`);
   if (!T.audio) console.log('! This film has no sound yet: it will be silent. Run the mix step to add it.');
+  if (T.audio && !fs.existsSync(film.at('public/audio/mix.m4a')))
+    stop('This copy has no sound file for the film: public/audio/mix.m4a was not committed. Get it from whoever made the film, or run the mix step if you have the work/ folder.');
   const out = film.at('out', film.name + (from !== undefined ? `-${from}-${to}` : '') + '.mp4');
   const range = from !== undefined ? {frameRange: [Math.round(from * 60), Math.round(to * 60) - 1]} : {};
   fs.mkdirSync(path.dirname(out), {recursive: true});
@@ -238,6 +270,7 @@ export async function render(film, {inCloud, from, to} = {}) {
     let shown = 0;
     try {
       await l.r.renderMedia({
+        ...PATIENCE,
         serveUrl: l.serveUrl,
         composition: l.composition,
         outputLocation: out,

@@ -5,6 +5,7 @@ flat background colour, so both the true colour and the true transparency are wo
 """
 import json, os, sys
 import cv2, numpy as np
+from save import save
 
 RAW, OUT = 'work/sheets/', 'public/art/'
 disk = lambda n: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (n, n))
@@ -95,7 +96,7 @@ def items(s, art, report):
             x, y, w, h = st[i, :4]
             cv2.rectangle(v, (x, y), (x + w, y + h), (0, 0, 255), 6)
             cv2.putText(v, str(q + 1), (x + 10, y + 70), 0, 2.4, (0, 0, 255), 6)
-        cv2.imwrite('work/check/parts.jpg', cv2.resize(v, None, fx=.5, fy=.5))
+        save('work/check/parts.jpg', cv2.resize(v, None, fx=.5, fy=.5))
         raise SystemExit(f"Sheet \"{s['name']}\": found {len(ok)} separate items but {len(names)} are listed. Look at work/check/parts.jpg. "
                          'Two items touching, or one in two pieces: make the sheet again, or fix "items", "rows" or "smallest".')
     for nm, i in zip(names, ok):
@@ -105,13 +106,13 @@ def items(s, art, report):
         p[..., 3] *= lab[ys, xs] == i
         p = shrink(p, s.get('maxWidth', 1400))
         q = np.clip(p, 0, 255).astype(np.uint8)
-        cv2.imwrite(f'{OUT}{nm}.webp', q, [cv2.IMWRITE_WEBP_QUALITY, 93])
+        save(f'{OUT}{nm}.webp', q, [cv2.IMWRITE_WEBP_QUALITY, 93])
         art[nm] = [q.shape[1], q.shape[0], 'webp']
         report.append((nm, q.shape[1], q.shape[0], rim(p, key)))
         if s.get('shadows'):                                                            # a flat silhouette, for cast shadows
             q = q.copy()
             q[..., :3] = (40, 22, 14)
-            cv2.imwrite(f'{OUT}{nm}_sh.webp', q, [cv2.IMWRITE_WEBP_QUALITY, 90])
+            save(f'{OUT}{nm}_sh.webp', q, [cv2.IMWRITE_WEBP_QUALITY, 90])
             art[nm + '_sh'] = art[nm]
 
 
@@ -132,7 +133,7 @@ def places(s, art):
             c = c[(h - t) // 2:(h - t) // 2 + t]
         W2 = max(2112, min(2816, c.shape[1] // 16 * 16)); H2 = W2 * 9 // 16                 # keeps what the sheet has: the film is 4K
         c = cv2.resize(c, (W2, H2), interpolation=cv2.INTER_AREA if c.shape[1] >= W2 else cv2.INTER_LANCZOS4)
-        cv2.imwrite(f"{OUT}{it['name']}.jpg", c, [cv2.IMWRITE_JPEG_QUALITY, 90])
+        save(f"{OUT}{it['name']}.jpg", c, [cv2.IMWRITE_JPEG_QUALITY, 90])
         art[it['name']] = [W2, H2, 'jpg']
         # extra copies made from the same painting, for free: out of focus, and lit up by a warm light
         extra = {}
@@ -144,7 +145,7 @@ def places(s, art):
             g = f.mean(2, keepdims=True)
             extra['_lit'] = np.clip((g + (f - g) * 1.25) * 255, 0, 255).astype(np.uint8)
         for k, v in extra.items():
-            cv2.imwrite(f"{OUT}{it['name']}{k}.jpg", v, [cv2.IMWRITE_JPEG_QUALITY, 88])
+            save(f"{OUT}{it['name']}{k}.jpg", v, [cv2.IMWRITE_JPEG_QUALITY, 88])
             art[it['name'] + k] = [W2, H2, 'jpg']
 
 
@@ -169,7 +170,7 @@ def proof(names):
         cx = max(0, min(a.shape[1] - 100, int(np.argmax(a[min(20, a.shape[0] - 1), :, 3] > 128)) - 30))
         put(cv2.resize(a[0:50, cx:cx + 100], (300, 150), interpolation=cv2.INTER_NEAREST), y + 306, x)
         cv2.putText(S, n, (x + 8, y + 300), 0, .6, (255, 255, 255), 2)
-    cv2.imwrite('work/check/proof.jpg', S, [cv2.IMWRITE_JPEG_QUALITY, 93])
+    save('work/check/proof.jpg', S, [cv2.IMWRITE_JPEG_QUALITY, 93])
 
 
 if __name__ == '__main__':
