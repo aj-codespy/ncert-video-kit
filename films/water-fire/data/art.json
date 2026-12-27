@@ -1,1 +1,122 @@
-{}
+{
+ "sip": [
+  487,
+  1324,
+  "webp"
+ ],
+ "stare": [
+  469,
+  1263,
+  "webp"
+ ],
+ "place": [
+  712,
+  1274,
+  "webp"
+ ],
+ "present": [
+  702,
+  1324,
+  "webp"
+ ],
+ "write": [
+  510,
+  1242,
+  "webp"
+ ],
+ "startle": [
+  765,
+  1324,
+  "webp"
+ ],
+ "run": [
+  945,
+  1182,
+  "webp"
+ ],
+ "cheer": [
+  561,
+  1325,
+  "webp"
+ ],
+ "station": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "station_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "office": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "office_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "canteen": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "canteen_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "yard": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "yard_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "coatworld": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "coatworld_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "ballroom": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "ballroom_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "waterworld": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "waterworld_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "emberland": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "emberland_blur": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
