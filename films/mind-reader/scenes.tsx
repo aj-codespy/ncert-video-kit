@@ -1318,7 +1318,7 @@ const S11: React.FC<T> = ({t}) => {
             </g>
           )}
         </g>
-        {t > times && t < answer && (
+        {t > times && t < answer - 0.25 && (
           <g transform={`translate(960 880) scale(${popIn(t, times + ei2 * 0.9)})`}>
             <rect x={-300} y={-58} width={600} height={116} rx={58} fill="#fff8e8" stroke={NAVY} strokeWidth={6} />
             <text x={0} y={24} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={64} fill={NAVY}>
