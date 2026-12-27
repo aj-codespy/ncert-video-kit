@@ -1,5 +1,128 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "marigold yellow as the hero colour, rose pink, turquoise, clear sky blue, ivory, crisp white, soft gold, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "TOP ROW: six drawings, the first five of the same person, ISHA, the sixth of THE GRANDFATHER. BOTTOM ROW: two drawings of THE AUNT, then THE LITTLE GIRL, THE COOK, THE PHOTOGRAPHER, THE GUEST. ISHA: an Indian girl of seventeen, slim, glossy black hair in one long thick side braid over her left shoulder, a turquoise knee-length silk tunic with a plain ivory collar, slim ivory trousers, tan leather sandals, and on her RIGHT wrist one wide gold bracelet with a single round coral-red stone; the bracelet is clearly visible in all five drawings. THE GRANDFATHER: a slender upright Indian man of about seventy-five, neat silver-white hair, a trimmed white moustache, an ivory high-collared jacket with gold buttons, ivory trousers, tan leather loafers. THE AUNT: a tall elegant Indian woman of about forty-five, stylish black shoulder-length wavy hair, a rose-pink silk saree with a narrow gold border, a rose-pink blouse, small gold earrings, gold sandals. THE LITTLE GIRL: a seven-year-old Indian girl with two short black pigtails with yellow ribbons, a lemon-yellow top, matching lemon-yellow shorts, white socks, white sneakers, much smaller than the adults. THE COOK: a sturdy, cheerful Indian woman of about forty, a tall white chef's hat, a spotless white double-breasted chef's jacket with navy buttons, a navy apron, navy trousers, black shoes. THE PHOTOGRAPHER: a slim Indian man of about twenty-five, thick wavy black hair, a light-blue denim jacket over a white T-shirt, sand-coloured trousers, white sneakers. THE GUEST: a good-looking Indian man of about thirty, short black hair, a well-cut navy suit, the white shirt open at the collar, no tie, brown leather shoes. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no cameras, spoons, pots, bags or furniture drawn. Clear gaps between arms and body. No green anywhere. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "search",
+     "draw": "Isha, standing, turned three-quarters to the right, leaning forward from the waist, her right hand raised close in front of her face with the fingers curled as if holding a round magnifying glass, the other hand behind her back"
+    },
+    {
+     "name": "reason",
+     "draw": "Isha, standing, turned three-quarters to the right, bright and quick, her right hand raised with one finger pointing up as an idea arrives, the other hand on her hip"
+    },
+    {
+     "name": "gasp",
+     "draw": "Isha, standing, facing the viewer, her right forearm held up in front of her chest with the back of the hand and the gold bracelet towards the viewer, head bent down to look at it, shoulders lifted, the left hand spread open beside her cheek, caught out"
+    },
+    {
+     "name": "halt",
+     "draw": "Isha, standing, turned three-quarters to the right, a long quick step forward, her right arm stretched straight out in front of her with a flat open palm, stopping somebody, the left arm swung back"
+    },
+    {
+     "name": "carry",
+     "draw": "Isha, standing tall and proud, facing the viewer, both arms stretched forward and a little apart at waist height with the palms facing each other, as if carrying a wide pot between them"
+    },
+    {
+     "name": "grandpa",
+     "draw": "the grandfather, standing very upright, turned three-quarters to the left, both hands held out in front of him, cupped together as if holding an empty bowl, hopeful and dignified"
+    },
+    {
+     "name": "present",
+     "draw": "the aunt, standing, turned three-quarters to the left, chin high, one arm swept out wide to the left with an open palm as if presenting a masterpiece, the other hand on her hip, very proud"
+    },
+    {
+     "name": "farewell",
+     "draw": "the aunt, standing, facing the viewer, one hand flat on her heart, the other arm raised high in a slow, noble wave goodbye, head tilted"
+    },
+    {
+     "name": "handstand",
+     "draw": "the little girl completely upside down in a handstand, both hands flat below, arms straight, legs in the air and wide apart, pigtails hanging down, joyful"
+    },
+    {
+     "name": "serve",
+     "draw": "the cook, standing, facing the viewer, one arm held out low with an open palm inviting people to eat, the first finger of the other hand tapping her wrist where a watch would be, friendly but urgent"
+    },
+    {
+     "name": "snap",
+     "draw": "the photographer, standing with bent knees, turned three-quarters to the right, leaning forward, both hands raised in front of his face with fingers curled as if holding a camera, one heel lifted, completely absorbed"
+    },
+    {
+     "name": "queasy",
+     "draw": "the guest, standing, turned three-quarters to the left, leaning a little sideways, one hand flat on his stomach, the other hand held up in a weak, polite no-thank-you, knees slightly bent"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "an elegant glass garden pavilion set for a wedding breakfast seen straight on in bright morning light: white slender columns, tall glass walls showing a flowering garden, hanging garlands of marigold-yellow and rose-pink flowers without any symbols, pale stone floor, round tables with white cloths and rows of EMPTY white chairs in the middle distance, a long white marble buffet counter running across the whole bottom quarter, its top completely clear and empty",
+     "blur": 9
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a large sunny garden lawn seen straight on: a wide arch of rose-pink and yellow flowers standing at the left third over a low round EMPTY white pedestal, a modern white villa with big windows far behind, tall trees, strings of small lamps between them, blue sky with little clouds, smooth bright grass across the bottom quarter, the middle and the right side empty"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a beautiful modern home kitchen seen straight on in the morning: turquoise cupboards, white tiles, brushed gold taps, a deep white sink under a big sunny window at the left, a wide cream-coloured stove in the middle distance, shelves of glass jars and bowls of lemons at the right, a long clear pale marble counter across the bottom quarter, its top empty"
+    },
+    {
+     "name": "corridor",
+     "inset": 0.03,
+     "draw": "a bright upstairs corridor of a modern villa seen straight on along one long wall: exactly five closed white bedroom doors in a row with small gold handles and plain empty walls between them, a soft rose-pink carpet, tall white vases with yellow flowers, sunlight falling in stripes from windows on the viewer's side, pale floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "ricehall",
+     "inset": 0.03,
+     "draw": "the inside of a dish of saffron rice imagined as an enormous festive ballroom for tiny creatures: long smooth grains of white, gold and orange rice leaning together like giant pillars and arches, glossy golden light falling through the gaps, fried onions like curled bronze staircases at the sides, a cashew nut like a big cream-coloured boulder, huge fresh mint leaves like a canopy at the top, a smooth flat golden floor in the wide EMPTY middle and across the bottom quarter",
+     "lit": true
+    },
+    {
+     "name": "tower",
+     "inset": 0.03,
+     "draw": "a tall fantasy building seen exactly straight on with its whole front removed, filling the picture: exactly three wide floors one above the other, separated by thick white bands. TOP FLOOR: a glowing orange-and-yellow hot room with little steam vents. MIDDLE FLOOR, by far the tallest: an empty rose-and-cream ballroom with a low empty stage at the right and round warm lamps. BOTTOM FLOOR: a cool pale-blue room with sparkling ice walls and small snowdrifts. All three floors are completely EMPTY; pale blue sky at both sides"
+    },
+    {
+     "name": "fridge",
+     "inset": 0.03,
+     "draw": "the inside of a very large clean modern refrigerator imagined as a bright cool hall seen straight on: glowing white and ice-blue walls, wide clear glass shelves at the left and right like balconies, a row of plain glass jars, lemons and oranges far behind, soft cold mist near the floor, a wide clear glass shelf across the bottom quarter, its top completely empty"
+    },
+    {
+     "name": "gallery",
+     "inset": 0.03,
+     "draw": "an airy white picture gallery seen straight on: one long wall with exactly six large EMPTY white picture frames in two rows of three, each frame with a plain pale inside, slim gold picture lamps, a skylight with blue sky, a turquoise velvet bench at the far left, polished pale wooden floor across the bottom quarter"
+    }
+   ]
+  }
+ ]
 }

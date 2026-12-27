@@ -1,19 +1,59 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Why Did the Most Beautiful Biryani Make Everyone Ill?",
  "chapter": "12-lehe1-05",
- "topic": "",
+ "topic": "Basic Concepts: Food Safety",
  "language": "en",
- "voice": "american-male",
- "speed": 1.05,
+ "voice": "british-female",
+ "speed": 1.08,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 6.5,
+ "concepts": [
+  "Food hazards: physical, chemical and biological, and only the living kind can multiply",
+  "Temperature and time: the danger zone from 5 to 60 degrees, and the two-hour rule",
+  "Food intoxication: a toxin can stay after the bacteria are dead, and it cannot be seen, smelled or tasted",
+  "Hygiene in the kitchen: clean hands, raw and cooked apart, keep it hot or cool it fast"
+ ],
+ "mustSay": [
+  "physical hazards",
+  "chemical hazards",
+  "biological hazards",
+  "spores",
+  "danger zone",
+  "toxin",
+  "food infection",
+  "food intoxication"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.55,
+  "0": 0.8,
+  "1": 0.7,
+  "5": 0.8,
+  "8": 0.8,
+  "12": 0.8,
+  "14": 0.9,
+  "16": 0.7,
+  "17": 0.8,
+  "18": 1.1
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny, dry-witted food mystery at a garden wedding, no vocals, 112 BPM, G major. Light and elegant: pizzicato strings, clarinet, hand drums with brushes, upright bass, marimba, tiny spoon-on-steel tings. 0-28s a mock-serious detective tiptoe, playful, never dark; 28-58s warmer, a clue every few bars; 58-88s neat and curious, ticking woodblock, then a held question; 88-122s a tiny ballroom band wakes up instrument by instrument and grows from two players to a crowd, dancing, slightly out of control; 122-153s it stops, calm and clear, bass and marimba, then a cosy bubbling figure; 153-187s thoughtful, spacious clarinet, honest; 187-200s almost silent, one plucked string, a caught-out pause; 200-222s light, busy, practical; 222-240s the full wedding tune at last, happy and simple, one spoon ting and a clean final chord.",
+  "dips": [
+   {
+    "from": "14:So",
+    "to": "14:end",
+    "level": 0.45
+   },
+   {
+    "from": "17:One",
+    "to": "17:end",
+    "level": 0.5
+   },
+   {
+    "from": "18:There",
+    "to": "18:end",
+    "level": 0.35
+   }
+  ]
  }
 }
