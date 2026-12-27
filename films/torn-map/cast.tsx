@@ -444,7 +444,7 @@ export const Sofa: React.FC<{p: number}> = ({p}) => {
 };
 /** a cloud shaped like an elephant */
 export const Elephant: React.FC<{x: number; y: number; s?: number; o?: number}> = ({x, y, s = 1, o = 1}) => (
-  <g transform={`translate(${x} ${y}) scale(${s})`} opacity={o} fill="#ffffff" stroke="#c9dff0" strokeWidth={3}>
+  <g transform={`translate(${x} ${y}) scale(${s})`} opacity={o} fill="#f2f7fd" stroke="#7fa6cc" strokeWidth={5}>
     <circle cx={0} cy={0} r={70} />
     <circle cx={-60} cy={10} r={55} />
     <circle cx={60} cy={-10} r={50} />

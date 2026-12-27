@@ -1,6 +1,6 @@
 // "Who Tore the Map of the World?"  One scene per line of script.txt.
 import React from 'react';
-import {mixc, Confetti, Cross, Glow, L, LE, Layer, Motes, Place, Pop, Rays, Recap, Shimmer, Sparks, Streaks, Inset, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, proj, rnd, sn, wd, Wide, fontFamily, type Scene, type View} from '@kit';
+import {mixc, Spark, Confetti, Cross, Glow, L, LE, Layer, Motes, Place, Pop, Rays, Recap, Shimmer, Sparks, Streaks, Inset, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, proj, rnd, sn, wd, Wide, fontFamily, type Scene, type View} from '@kit';
 import {
   Balance,
   Bubbles,
@@ -88,7 +88,13 @@ const SideTable: React.FC<{t: number; x?: number; lit?: number; glow?: number}> 
     <ellipse cx={x} cy={918} rx={120} ry={16} fill="#5a2a14" opacity={0.25} stroke="none" />
     <path d={`M${x - 70} 916L${x - 60} 790H${x + 60}L${x + 70} 916`} fill="none" stroke="#6a3a1a" strokeWidth={14} />
     <ellipse cx={x} cy={790} rx={110} ry={18} fill="url(#teak)" />
-    {glow > 0 && <Glow x={x} y={700} r={220} c="#fff1a8" o={glow} />}
+    {glow > 0 && (
+      <g opacity={glow}>
+        {[0, 1, 2, 3, 4].map((i) => (
+          <Spark key={i} x={x + Math.cos(t * 2 + i * 1.3) * 110} y={700 + Math.sin(t * 2 + i * 1.3) * 40} r={16 + 6 * sn(t, 0.7, i * 0.2)} c="#fff6c0" />
+        ))}
+      </g>
+    )}
     <Cake t={t} x={x} y={784} s={0.55} lit={lit} />
   </g>
 );
@@ -415,7 +421,7 @@ const S2: React.FC<T> = ({t}) => {
               <path d={`M-200 -200H2200V${1300 - peel * 1700}L-200 ${1500 - peel * 1900}Z`} />
             </clipPath>
             <g clipPath="url(#sheet)">
-              <rect x={-200} y={-200} width={2400} height={1600} fill="#8ae6ff" opacity={0.34} />
+              <rect x={-200} y={-200} width={2400} height={1600} fill="#4cc3f0" opacity={0.62} />
               <Shimmer t={t} y0={0} y1={1080} n={70} c="#e8fbff" o={0.5} />
             </g>
             <path d={`M-200 ${1500 - peel * 1900}L2200 ${1300 - peel * 1700}`} stroke="#ffffff" strokeWidth={14} opacity={peel > 0 && peel < 1 ? 0.8 : 0} />
@@ -515,8 +521,8 @@ const S2: React.FC<T> = ({t}) => {
 const BELT = 'M-190 120Q-150 40 -122 -20Q-100 -80 -70 -160';
 const Belt: React.FC<{p: number; w?: number}> = ({p, w = 46}) => (
   <g>
-    <path d={BELT} stroke="#ff7fb0" strokeWidth={w} fill="none" strokeLinecap="round" opacity={0.9} pathLength={1} strokeDasharray={`${p} 1`} />
-    <path d={BELT} stroke="#ffd0e4" strokeWidth={w * 0.3} fill="none" strokeLinecap="round" pathLength={1} strokeDasharray={`${p} 1`} />
+    <path d={BELT} stroke="#8a2a4a" strokeWidth={w + 6} fill="none" strokeLinecap="butt" opacity={0.9} pathLength={1} strokeDasharray={`${p} 1`} />
+    <path d={BELT} stroke="#e8789a" strokeWidth={w} fill="none" strokeLinecap="butt" pathLength={1} strokeDasharray={`${p} 1`} />
     {[...Array(14)].map((_, i) => {
       const q = i / 14;
       return q < p ? <path key={i} d={`M${-190 + q * 120 + Math.sin(q * 9) * 10} ${120 - q * 280}l10 -8l8 12z`} fill="#fff" opacity={0.85} /> : null;
@@ -621,7 +627,10 @@ const Veins: React.FC<{t: number; x: number; y: number; on: number}> = ({t, x, y
   <g transform={`translate(${x} ${y})`} stroke={INK} strokeWidth={5} strokeLinejoin="round">
     <path d="M-260 120L-230 -60L-120 -150L40 -170L180 -110L260 30L240 130Z" fill="#b8865a" />
     <path d="M-230 -60L-120 -150L40 -170L180 -110L150 -60L0 -100L-120 -80Z" fill="#d6a878" stroke="none" />
+    <path d="M-250 60L-60 40L100 70L250 50M-240 -10L-80 -30L60 -10L230 -40" stroke="#9a6a40" strokeWidth={3} fill="none" opacity={0.7} />
     <path d="M-200 60L-150 -40M-60 100L-20 -60M80 110L120 -40" stroke="#8a5a34" strokeWidth={4} fill="none" />
+    <path d="M-260 120L-240 100Q-200 90 -160 104Q-100 84 -40 100Q40 86 120 104Q200 92 240 130Z" fill="#6fae4a" stroke={INK} strokeWidth={4} />
+    <path d="M180 -110L260 30L240 130L200 -40Z" fill="#8a5a34" opacity={0.35} stroke="none" />
     {[
       'M-240 40L-170 10L-120 30L-40 -20L30 0L110 -50L230 -10',
       'M-200 100L-120 70L-60 90L20 50L120 70L220 60',
@@ -1601,9 +1610,9 @@ const S12: React.FC<T> = ({t}) => {
             <SunStripe t={t} />
             {/* the young Atlantic between them */}
             <g transform={`translate(${RUG[0]} ${RUG[1]})`}>
-              <ellipse cx={((sa[1] - 30) * S) / 2} cy={60 * S} rx={(Math.abs(sa[1]) * 0.5 + 40) * S} ry={300 * S} fill="url(#sea)" stroke="#fffaf0" strokeWidth={8} opacity={0.95} />
+              <ellipse cx={(-150 + (sa[1] - PANG.southAmerica[1]) * 0.5) * S} cy={70 * S} rx={((PANG.southAmerica[1] - sa[1]) * 0.55 + 20) * S} ry={250 * S} fill="url(#sea)" stroke="#fffaf0" strokeWidth={8} opacity={0.95} />
               <Piece n="africa" x={0} y={0} s={S} uid="a12" />
-              <path d={RIDGE} transform={`translate(${(sa[1] - PANG.southAmerica[1]) * S * 0.5} 0) scale(${S})`} stroke="#ffb04a" strokeWidth={8} fill="none" strokeDasharray="14 10" opacity={pr(t, pulled, pulled + 0.6)} />
+              <path d={RIDGE} transform={`translate(${100 * (1 - apart) * S} 0) scale(${S})`} stroke="#ffb04a" strokeWidth={8} fill="none" strokeDasharray="14 10" opacity={pr(t, pulled, pulled + 0.6)} />
               <Piece n="southAmerica" x={sa[1] * S} y={sa[2] * S} r={sa[0]} s={S} uid="b12" />
             </g>
           </Rug>
