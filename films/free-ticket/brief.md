@@ -33,8 +33,8 @@ Each choice is a **door** with a face, two short legs and good manners. Her one 
 
 Same face, hair and clothes in every drawing.
 
-- **The girl**, 15: loose wavy hair, silver hairband, lilac jacket, white dress, silver boots
-- **Her friend**, 15: black bob, lemon-yellow dress
+- **The girl**, 18: loose wavy hair, silver hairband, lilac jacket, white dress, silver boots
+- **Her friend**, 18: black bob, lemon-yellow dress
 - **Her aunt**, about 40: white baker's jacket, coral-pink scarf
 - **Her grandfather**, about 70: sand linen blazer, gold glasses. He is drawn in her silver boots in both poses, so that he is identical; until scene 15 the picture never shows his feet
 
@@ -75,7 +75,7 @@ The official NCERT PDFs were read: Class 9, Chapter 8 in full; Class 12 *Introdu
 - Her ticket has no price and is not for sale. If it could be sold, the money would be one more thing she could choose. Do not open this on screen.
 - "Every answer prints a receipt" holds when the means are fully used. The chapter's curve (page 185) also has wasted means, and we leave that out.
 
-**For the owner to decide before the voice is bought.** A paid shift from six to nine in the evening for a girl of fifteen is against section 7(4) of the Child and Adolescent Labour (Prohibition and Regulation) Act, 1986: nobody from 14 to 17 may work between 7 p.m. and 8 a.m. (indiacode.nic.in). A teacher may notice. The smallest repair is line 1, "She is eighteen." The pictures need no change. The script is left as it was.
+**Decided: she is eighteen in the film.** The reason: A paid shift from six to nine in the evening for a girl of fifteen is against section 7(4) of the Child and Adolescent Labour (Prohibition and Regulation) Act, 1986: nobody from 14 to 17 may work between 7 p.m. and 8 a.m. (indiacode.nic.in). A teacher may notice. Line 1 now says "She is eighteen."
 
 **Not checked:** a Class 9 teacher has not read it yet.
 

@@ -1,0 +1,112 @@
+{
+ "girlticket": [
+  700,
+  1328,
+  "webp"
+ ],
+ "girlthink": [
+  572,
+  1241,
+  "webp"
+ ],
+ "girlcheer": [
+  676,
+  1319,
+  "webp"
+ ],
+ "girlrun": [
+  918,
+  1125,
+  "webp"
+ ],
+ "girlread": [
+  561,
+  1232,
+  "webp"
+ ],
+ "girlsit": [
+  701,
+  1069,
+  "webp"
+ ],
+ "friendblow": [
+  483,
+  1188,
+  "webp"
+ ],
+ "friendwave": [
+  738,
+  1326,
+  "webp"
+ ],
+ "auntbusy": [
+  715,
+  1228,
+  "webp"
+ ],
+ "auntweigh": [
+  841,
+  1271,
+  "webp"
+ ],
+ "grandask": [
+  655,
+  1256,
+  "webp"
+ ],
+ "granddance": [
+  634,
+  1322,
+  "webp"
+ ],
+ "bedroom": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bedroom_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "hall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "garden": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "garden_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bakery": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "arches": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "avenue": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "plot": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "overview": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
