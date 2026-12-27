@@ -1,5 +1,57 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "deep kidney-bean red as the one hero colour, with clear sky blue, sunny yellow, crisp white, soft peach and a little polished gold for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "refs": ["kit/style/people.jpg"],
+   "about": "Four people with fixed clothes, eleven figures: six in the top row, five in the bottom row. NAINA (the first four drawings of the top row): a slim Indian girl of seventeen, glossy black hair cut to the shoulders and tucked behind one ear, a sunny-yellow linen shirt with the sleeves rolled to the elbow, crisp white wide-leg trousers, flat tan leather sandals, a thin gold bracelet. THE BUTLER (the last two drawings of the top row and the first two drawings of the bottom row): a tall, slim, very upright Indian man of about fifty-five, neat silver hair combed back, a slim silver moustache, a deep kidney-bean-red tailcoat with small gold buttons, a cream waistcoat, a white shirt, a small cream bow tie, spotless white gloves, slim charcoal-grey trousers, polished black shoes. THE AUNT (the next two drawings of the bottom row): a commanding, elegant Indian woman of about sixty, black hair with one silver streak in a high neat bun, a sapphire-blue silk saree with a narrow silver border, a white blouse with elbow sleeves, pearl earrings, silver flat sandals. THE UNCLE (the last drawing of the bottom row): a good-looking, slim Indian man of about sixty, thick grey hair, a cream silk kurta, a lilac waistcoat, white churidar trousers, bright sky-blue socks and no shoes. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean elegant clothes. Each person is identical in face, size, hair and clothes in every drawing. Hands are always empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film. Nobody wears green.",
+   "items": [
+    {"name": "tidy", "draw": "Naina seen from the side facing right, bending forward from the waist, one arm stretched down and forward, thumb and finger pinched as if picking up one tiny thing, the other arm out behind her, nose wrinkled away from it"},
+    {"name": "shock", "draw": "Naina facing the viewer, both hands on top of her head, elbows wide, knees bent, frozen in disbelief"},
+    {"name": "doubt", "draw": "Naina turned three-quarters to the right, leaning forward and looking down as if over a railing, one hand on her hip, the other hand turned up and open as if asking what the point was"},
+    {"name": "note", "draw": "Naina running fast to the right, seen from the side, front arm stretched high with a closed fist as if waving a small piece of paper, hair flying"},
+    {"name": "proud", "draw": "the butler standing perfectly straight and symmetrical, facing the viewer, chin up, heels together, both hands folded behind his back, extremely pleased with himself"},
+    {"name": "present", "draw": "the butler turned three-quarters to the right, a small elegant bow from the waist, one arm sweeping out low to the right with an open palm as if showing somebody the way, the other arm folded behind his back"},
+    {"name": "list", "draw": "the butler turned three-quarters to the right, one hand held up in front of his chest with the fingers closed as if holding a long sheet of paper to read, the other hand raised with one finger pointing up"},
+    {"name": "lever", "draw": "the butler seen from the side facing right, leaning back with one leg braced forward, both arms stretched out in front at chest height with closed fists as if pulling a big lever with all his strength, coat tails swinging"},
+    {"name": "inspect", "draw": "the aunt standing, turned three-quarters to the left, leaning forward a little, one hand near her eye with thumb and finger curled as if adjusting a pair of glasses, the other hand on her hip, missing nothing"},
+    {"name": "tea", "draw": "the aunt sitting very upright as if on the edge of a sofa, facing the viewer, knees together and feet on the ground, one hand at chest height with thumb and finger pinched as if holding a teacup by its handle, the other hand resting open and palm up on her knee, no sofa drawn"},
+    {"name": "uncle", "draw": "the uncle fast asleep, sitting slumped as if deep in a sofa, facing the viewer, head tipped to one side on his shoulder, legs stretched out in front with the sky-blue socks showing, both hands folded on his stomach, no sofa drawn"}
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "All four scenes belong to the same elegant white modern villa beside a blue lake with soft hills, on one sunny afternoon.",
+   "items": [
+    {"name": "salon", "inset": 0.03, "blur": 9, "draw": "the large drawing room of the villa seen straight on: tall arched windows with the lake outside, white walls with fine mouldings, a glossy white grand piano at the far left, one long low deep-red velvet sofa seen exactly from the front a little right of the middle, empty white shelves and empty side tables, a very wide EMPTY pale marble floor across the bottom third, everything else cleared away"},
+    {"name": "facade", "inset": 0.03, "draw": "the garden front of the villa seen straight on: white walls, arched windows, white and red flowering climbers, one large round-topped open gateway in the middle of the ground floor, EMPTY, with bright light inside, broad pale steps going down from it to the start of a wide shallow white marble water channel that runs towards the viewer, neat lawns at both sides"},
+    {"name": "garden", "inset": 0.03, "draw": "the villa's water garden seen from above at an angle: one wide shallow white marble channel of clear blue water winding from the far upper left in three big lazy bends to the lower right corner, broad flat EMPTY lawns and pale stone paths on both banks, red and yellow flower beds, small clipped trees, the white villa small and far away at the top left, the lake behind"},
+    {"name": "roof", "inset": 0.03, "draw": "the wide roof terrace of the villa seen side-on: pale stone floor across the bottom third, a low white balustrade, a few white pots with small lemon trees far at both sides, a low empty white stone platform in the middle, the blue lake and hills beyond, a huge clear blue sky with small clouds"}
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Four glowing pastel fantasy places inside the body, clean and beautiful, shaped like smooth architecture, never like meat, never wet or slimy.",
+   "items": [
+    {"name": "gatehall", "inset": 0.03, "draw": "a huge bright round hall whose walls are made of thick, smooth, looping coral-red glass tubes tied into one big loose knot like a ball of wool, seen from inside, daylight shining through the glass, in the middle one very large smooth curved peach-coloured wall, EMPTY and plain, a flat pale floor across the bottom quarter"},
+    {"name": "bend", "inset": 0.03, "draw": "the inside of a wide winding tunnel of soft peach and cream, curving away to the right, its walls covered with thousands of short soft velvety bristles like a gentle brush, a calm shallow stream of clear sky-blue water along the floor in the middle, smooth EMPTY banks at both sides, warm light coming through the walls"},
+    {"name": "deep", "inset": 0.03, "draw": "a tall open underground garden cut open and seen exactly from the side: at the top a thin bright band of pale cream, then smooth layers going down that slowly change from palest peach to warm coral to glowing rose, clusters of white salt crystals, very few and tiny near the top, many and large at the bottom, the whole middle wide and EMPTY, soft light everywhere, nothing dark"},
+    {"name": "duct", "inset": 0.03, "draw": "the inside of a long, perfectly straight, round tunnel of pale sky-blue glass sloping gently down away from the viewer, its smooth side walls EMPTY, big white and rose salt crystals glittering just outside the glass and growing larger in the distance, a thin stream of clear water along the floor, bright light at the far end"}
+   ]
+  }
+ ]
 }

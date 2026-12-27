@@ -1,19 +1,53 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Why Does Your Kidney Throw Everything Out First?",
  "chapter": "11-kebo1-16",
- "topic": "",
+ "topic": "Urine formation, osmoregulation",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-male",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 6,
+ "concepts": [
+  "filtration",
+  "reabsorption",
+  "concentrating urine",
+  "ADH and osmoregulation"
+ ],
+ "mustSay": [
+  "nephrons",
+  "glomerulus",
+  "filtration",
+  "plasma",
+  "tubule",
+  "reabsorption",
+  "osmosis",
+  "urea",
+  "secretion",
+  "medulla",
+  "loop of Henle",
+  "collecting duct",
+  "ADH"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.7,
+  "7": 0.9,
+  "13": 0.9,
+  "19": 0.9
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a dry, elegant comedy about a very correct butler in a sunny lakeside villa, no vocals, 112 BPM, D major. Light chamber swing: pizzicato strings, bassoon, clarinet, harpsichord, upright bass, soft mallets, brushed snare, small water-drop plinks. 0-12s a grand splash, then a very polite tiptoe; 12-30s neat and slightly smug bassoon; 30-60s a rushing, tumbling water dance; 60-80s the floor drops, slow ticking worry; 80-125s brisk and tidy, a bucket-chain groove, one instrument joins at a time; 125-140s a sad little deflation; 140-185s sly and curious, winding down then up, celesta sparkle for salt; 185-210s doors opening one after another, a joyful rise; 210-235s warm tea-time strings, full and content; last 20s proud little march for two bassoons in step, ending on one clean chord and a single teacup ting.",
+  "dips": [
+   {
+    "from": "13:nothing",
+    "to": "13:end",
+    "level": 0.35
+   },
+   {
+    "from": "19:Nothing",
+    "to": "19:end",
+    "level": 0.4
+   }
+  ]
  }
 }
