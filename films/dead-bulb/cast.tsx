@@ -90,12 +90,12 @@ type Pose = {eyes: [number, number, number][]; r: number; skin: string; brow: st
 const RB = '#24160f',
   IB = '#2a1a12';
 const POSES: Record<Exclude<Who, 'horse_walk'>, Pose> = {
-  rohan_proud: {eyes: [[207, 166, 1], [267, 166, 1]], r: 12, skin: '#d18d62', brow: RB, mouth: [237, 236, 44]},
-  rohan_slump: {eyes: [[331, 168, 1], [395, 168, 1]], r: 12, skin: '#cf8e5f', brow: RB},
-  rohan_reach: {eyes: [[286, 190, 1]], r: 10, skin: '#e2a575', brow: RB, prof: true},
-  rohan_crouch: {eyes: [[224, 188, 1]], r: 10, skin: '#d29466', brow: RB, prof: true},
-  ishaan_think: {eyes: [[192, 192, 1], [263, 163, 0.85]], r: 11, skin: '#e4b48c', brow: IB, mouth: [214, 263, 22]},
-  ishaan_join: {eyes: [[447, 220, 1], [488, 224, 0.7]], r: 10, skin: '#dca67b', brow: IB, mouth: [458, 290, 20]},
+  rohan_proud: {eyes: [[207, 166, 1], [267, 166, 1]], r: 15, skin: '#d18d62', brow: RB, mouth: [237, 238, 54]},
+  rohan_slump: {eyes: [[331, 168, 1], [395, 168, 1]], r: 15, skin: '#cf8e5f', brow: RB},
+  rohan_reach: {eyes: [[286, 190, 1]], r: 12, skin: '#e2a575', brow: RB, prof: true},
+  rohan_crouch: {eyes: [[224, 188, 1]], r: 12, skin: '#d29466', brow: RB, prof: true},
+  ishaan_think: {eyes: [[192, 192, 1], [263, 163, 0.85]], r: 13, skin: '#e4b48c', brow: IB, mouth: [214, 263, 30]},
+  ishaan_join: {eyes: [[447, 220, 1], [488, 224, 0.7]], r: 12, skin: '#dca67b', brow: IB, mouth: [458, 290, 27]},
 };
 const RULER = 1517; // rohan_proud, in its own pixels
 const dimOf = (id: string): [number, number] => {
@@ -179,9 +179,16 @@ export const Actor: React.FC<{
         const [mx, my, mw] = P.mouth;
         if (mood === 'grin' || mood === 'happy') return <Smile x={mx} y={my} w={mw} open={mood === 'grin' ? 1 : 0.7} />;
         if (sh) return <ellipse cx={mx} cy={my + mw * 0.12} rx={mw * 0.16} ry={mw * 0.22} fill="#5a1420" stroke="#2a0c08" strokeWidth={2} />;
-        if (wo) return <path d={`M${mx - mw * 0.4} ${my + 3}q${mw * 0.13} ${-mw * 0.16} ${mw * 0.27} 0t${mw * 0.27} 0t${mw * 0.27} 0`} stroke="#6b2a22" strokeWidth={mw * 0.09} fill="none" strokeLinecap="round" />;
-        if (sl) return <path d={`M${mx - mw * 0.35} ${my}Q${mx + mw * 0.1} ${my + mw * 0.2} ${mx + mw * 0.42} ${my - mw * 0.12}`} stroke="#6b2a22" strokeWidth={mw * 0.09} fill="none" strokeLinecap="round" />;
-        return <path d={`M${mx - mw * 0.3} ${my}Q${mx} ${my + mw * 0.16} ${mx + mw * 0.3} ${my}`} stroke="#6b2a22" strokeWidth={mw * 0.09} fill="none" strokeLinecap="round" />;
+        // a lip-coloured edge under the line, so the mouth reads on a beard too
+        const line = (d: string) => (
+          <g fill="none" strokeLinecap="round" strokeLinejoin="round">
+            <path d={d} stroke="#f2b49c" strokeWidth={mw * 0.2} />
+            <path d={d} stroke="#5a1c18" strokeWidth={mw * 0.085} />
+          </g>
+        );
+        if (wo) return line(`M${mx - mw * 0.4} ${my + 3}q${mw * 0.13} ${-mw * 0.16} ${mw * 0.27} 0t${mw * 0.27} 0t${mw * 0.27} 0`);
+        if (sl) return line(`M${mx - mw * 0.35} ${my}Q${mx + mw * 0.1} ${my + mw * 0.2} ${mx + mw * 0.42} ${my - mw * 0.12}`);
+        return line(`M${mx - mw * 0.3} ${my}Q${mx} ${my + mw * 0.16} ${mx + mw * 0.3} ${my}`);
       })()}
       {sq && (id === 'rohan_proud' || id === 'rohan_slump') && (() => {
         const [px, py] = id === 'rohan_proud' ? [328, 446] : [459, 425];
@@ -448,10 +455,10 @@ export const Supply: React.FC<{t: number; x: number; y: number; s?: number; on: 
 /** a small switch on one branch of a parallel string */
 export const Branch: React.FC<{x: number; y: number; s?: number; on: number}> = ({x, y, s = 1, on}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round">
-    <rect x={-46} y={-30} width={92} height={60} rx={14} fill="url(#gIvory)" stroke={INK} strokeWidth={4} />
-    <rect x={-34} y={-18} width={30} height={36} rx={8} fill="#3a2a22" />
-    <rect x={-31} y={on > 0.5 ? -15 : 0} width={24} height={16} rx={5} fill={on > 0.5 ? '#2fbf5f' : '#e8404a'} stroke={INK} strokeWidth={2} />
-    <text x={21} y={11} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={28} fill={on > 0.5 ? '#1f9a4a' : '#d22e3a'}>
+    <rect x={-60} y={-30} width={120} height={60} rx={14} fill="url(#gIvory)" stroke={INK} strokeWidth={4} />
+    <rect x={-48} y={-18} width={30} height={36} rx={8} fill="#3a2a22" />
+    <rect x={-45} y={on > 0.5 ? -15 : 0} width={24} height={16} rx={5} fill={on > 0.5 ? '#2fbf5f' : '#e8404a'} stroke={INK} strokeWidth={2} />
+    <text x={18} y={10} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={27} fill={on > 0.5 ? '#1f9a4a' : '#d22e3a'}>
       {on > 0.5 ? 'ON' : 'OFF'}
     </text>
   </g>
