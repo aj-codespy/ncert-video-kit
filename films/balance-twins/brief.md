@@ -57,7 +57,7 @@ The chapter was read in full, from the text of `keac103.pdf` on ncert.nic.in (ma
 | Double entry | 3.3 and the summary |
 | Cash taken out by the owner is drawings: Drawings debit, Cash credit; capital falls | 3.3, Illustration 1 (x); journal illustrations in 3.4 ("withdrew cash for personal use") |
 | Cash sale: Cash debit, Sales credit | 3.3.1, increase in revenue is credited; journal illustrations in 3.4 |
-| A bank's "debited" message is written from the bank's own books (line 12; spoken idea only, no label on screen) | **Not in this chapter.** It follows from rule 2: your deposit is the bank's liability, and a liability that falls is debited. |
+| A bank's "debited" message is written from the bank's own books (left out: not spoken and not on screen) | **Not in this chapter.** It follows from rule 2: your deposit is the bank's liability, and a liability that falls is debited. |
 | The café, its people and all its prices | Invented for the story |
 
 **Simplified, and said on screen in the recap:** there are five kinds of accounts. The film works with assets, liabilities and capital, and only touches revenue (sales); expenses are for another day.
@@ -90,7 +90,7 @@ Times are estimates (3 min 45 s to 3 min 58 s in all) until the voice exists. Bo
 - **9** `scalehall`: on **savings** a piggy bank empties into the capital block. `cafe`: on **debt** the whole room bows and hands `sweep` a tiny bill. *Joke: she pays herself a tip.*
 - **10** `scalehall`, wide: on **assets** left: cash 50,000, machine 1,50,000, furniture 60,000, beans and cups 40,000. On **liabilities** right: 1,00,000 and 2,00,000. On **three** each side reads 3,00,000. The cash block carries a small tag, *says the notebook*. On **equation** ASSETS = LIABILITIES + CAPITAL. *Joke: the cat jumps on one pan and is lifted off at once.*
 - **11** `ledger`: the spine of a giant book rises as the T of an account. On **left** the blue shoe lands on the left page, DEBIT (Dr.); on **right** the marigold shoe on the right page, CREDIT (Cr.). *Joke: the Rupee checks which hand is left.*
-- **12** `ledger`: on **slap** a phone buzzes "debited" and a glove appears; on **medal** brass band. On **nobody** both leave, embarrassed. On **fall** the Rupee lifts the "bad" foot and topples. Small label: *Your bank's message is written from the bank's own books.* *Joke: it blames the floor.*
+- **12** `cafe`, `beach`: on **slap** a boxing glove appears; on **medal** brass band. On **nobody** both leave, embarrassed. On **fall** the Rupee lifts the "bad" foot and topples. Small label: *Your bank's message is written from the bank's own books.* *Joke: it blames the floor.*
 - **13** `ledger`: three T-accounts, plus and minus signs taking seats: Asset + left, − right; Liability − left, + right; Capital − left, + right. On **opposite** the last two swap sides in a square-dance turn. *Joke: one minus sits down in the plus chair and is moved.*
 - **14** `ledger`: on **debit** 1,50,000 stamped blue under Machine, on **credit** 1,50,000 stamped marigold under Cash; on **equal** a line joins them. `beach`: on **hopping** the second shoe drops from the sky, and the Rupee dances. *Joke: a tap-dance bow.*
 - **15** `beach`: `nanipoint` leads, the Rupee and the waiter march behind, left and right, prints for Tuesday and Wednesday filling in. `boxworld`: on **fifty** the notebook holds up 50,000; on **forty-five** the box holds up 45,000. *Joke: the notebook and the box glare at each other.*
