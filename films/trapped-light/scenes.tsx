@@ -1023,7 +1023,19 @@ const S9: React.FC<T> = ({t}) => {
               </g>
             );
           })}
-          {t > esc + 0.6 && <Rays x={960} y={top - 40} n={16} r={700} c="#ffffff" o={0.45 * pr(t, esc + 0.6, esc + 1)} a={t * 12} />}
+          {t > esc + 0.6 && (
+            // the blaze leaves through the top only: a fan of light above the table, none below
+            <g opacity={0.5 * pr(t, esc + 0.6, esc + 1)} style={{mixBlendMode: 'screen'}}>
+              {[...Array(9)].map((_, i) => {
+                const g = (-160 + i * 17.5 + sn(t, 3.2, i * 0.13) * 4) * DEG,
+                  w = 2.6 * DEG,
+                  L1 = 520 + 160 * rnd(i + 3) + 60 * sn(t, 1.4, i * 0.2);
+                return (
+                  <path key={i} d={`M960 ${top + 4}L${960 + Math.cos(g - w) * L1} ${top + Math.sin(g - w) * L1}L${960 + Math.cos(g + w) * L1} ${top + Math.sin(g + w) * L1}Z`} fill={['#fff6c8', '#ffffff', '#d9f6ff'][i % 3]} />
+                );
+              })}
+            </g>
+          )}
           {t > esc + 0.6 && <Sparks t={t} n={10} x={560} y={40} w={800} h={300} r={28} />}
         </Layer>
         <Card t={t} a={wd(9, 'mirror')} b={esc} x={1500} y={760} s={50}>

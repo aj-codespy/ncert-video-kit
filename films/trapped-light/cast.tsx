@@ -319,12 +319,12 @@ export const Torch: React.FC<{t: number; x: number; y: number; a: number; s?: nu
     <path d="M-110 -9H-50" stroke="#fff" strokeWidth={4} strokeLinecap="round" opacity={0.7} />
     {on > 0.05 && <Glow x={16} y={0} r={70} c="#fff3b0" o={on} />}
     {tag > 0 && (
-      <g transform={`translate(-84 14) rotate(${70 + sn(t, 0.9) * 22}) scale(${0.95 / s})`} opacity={cl(tag)}>
+      <g transform={`translate(-84 14) rotate(${70 + sn(t, 0.9) * 22}) scale(${0.72 / s})`} opacity={cl(tag)}>
         <path d="M0 0L0 22" stroke={INK} strokeWidth={3} />
-        <g transform="translate(0 22) rotate(-90)">
-          <rect x={-8} y={-23} width={104} height={46} rx={10} fill="#fffaf0" stroke={INK} strokeWidth={4} />
+        <g transform={`translate(0 22) rotate(-90) scale(1 ${Math.cos(a * DEG) < 0 ? -1 : 1})`}>
+          <rect x={-10} y={-24} width={126} height={48} rx={10} fill="#fffaf0" stroke={INK} strokeWidth={4} />
           <circle cx={3} cy={0} r={4.5} fill="none" stroke={INK} strokeWidth={2.5} />
-          <text x={54} y={12} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={33} fill="#e0463c">
+          <text x={58} y={12} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={33} fill="#e0463c" transform={Math.cos(a * DEG) < 0 ? 'rotate(180 58 0)' : undefined}>
             NEW
           </text>
         </g>
