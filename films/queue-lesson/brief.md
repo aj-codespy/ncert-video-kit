@@ -128,7 +128,7 @@ He walks to the front of the queue a second time: the same walk, the same smile.
 | `school` | 11, 23 |
 | `playground` | 12, 23 |
 
-**The queue, always in this order, facing right, from the back:** the old lady (`bite`), the old gentleman (`empty`), Aunt, Uncle, and in front of Uncle five guests drawn in code from behind (sun hats, a bun, a parasol). The cake table stands at the right end. Nine people, always nine.
+**The queue, always in this order, facing right, from the back:** Uncle (he is "the last person" of line 6), Aunt, the old gentleman (`empty`), the old lady (`bite`), and in front of her five guests drawn in code from behind (sun hats, a bun, a parasol). The cake table stands at the right end. Nine people, always nine.
 
 **In code:** the gold frame and the coral curtain with its cord, the frame's empty canvas with a man-shaped gap, the mango cake (whole in line 0, one slice fewer each time we see it, one slice left in line 20), cake table, plates, the last bite, the notebook, the clock, five guests from behind, small wet cobalt smudges that the painted man leaves on things, the brush strokes in four colours, the big eyebrow, high chair, flower and butter, school bell, a row of bags, the slide, a cinema screen, the wooden ruler.
 
