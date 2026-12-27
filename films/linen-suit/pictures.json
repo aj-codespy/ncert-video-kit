@@ -1,0 +1,59 @@
+{
+ "palette": "warm ivory, clear sky blue and marigold yellow as the main colours, raspberry pink, lilac and royal blue as accents, fresh leaf green in the landscape, a little gold, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "shadows": true,
+   "peel": 0.6,
+   "refs": ["kit/style/people.jpg"],
+   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced. All Indian, with fixed clothes. NEEL, the groom (the first seven drawings): a handsome slim man of twenty-eight, thick wavy black hair combed back, clean-shaven, a pale sand-beige two-button linen suit with a closed jacket and long trousers, a plain white shirt open at the collar, no tie, one marigold flower in the left lapel, tan leather shoes. His suit always has the same cut, the same length and the same pale sand-beige colour; only its surface changes: in some drawings, as listed below, it is smooth: freshly ironed and perfectly flat with a sharp crease down the front of each trouser leg, in the others it is crumpled: the very same suit is covered with many clear zigzag fold lines at the elbows, waist, seat and knees, the jacket hem curls a little, but it is clean and not torn. REVA, his sister (three drawings): a graceful woman of twenty-four, glossy black hair in a low bun with small white flowers, a shining raspberry-pink silk saree with a narrow gold border and a row of long gold silk tassels at the loose end, an ivory blouse with elbow-length sleeves, gold drop earrings, flat gold sandals. UNCLE BUNTY (three drawings): a cheerful sturdy man of about sixty, neat side-parted silver-black hair, a tidy grey moustache, a glossy royal-blue suit in the fashion of the nineteen-eighties with very wide lapels and slightly flared trousers, always perfectly smooth, a cream shirt with a wide open collar, polished white shoes. GRANDMOTHER (one drawing): a tall, slim, elegant woman of seventy-six, silver hair in a neat low bun, a pale lilac linen saree with a thin silver border, the whole saree covered with many soft crumpled fold lines, a white blouse with elbow-length sleeves, a pearl necklace, flat silver sandals. Everyone is polished, well-groomed, good-looking and at ease; warm natural skin, big round head, neat hair. Each person is identical in face, size, hair and clothes in every drawing. No one wears green. All hands are empty: no garland, thread, fan, cloth or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {"name": "neelproud", "draw": "Neel in the smooth, freshly ironed suit, facing the viewer, standing perfectly straight and symmetrical with his feet together, chest out, chin up, both arms straight down and held a little away from his sides, stiff as a board and very proud"},
+    {"name": "neelbow", "draw": "Neel in the smooth, freshly ironed suit, seen from the side facing right, legs almost straight, bending deeply forward from the hips with one arm reaching down in front of him towards the ground with an open palm, the other hand resting on his own chest, respectful"},
+    {"name": "neelstroll", "draw": "Neel in the crumpled suit, seen from the side facing right, strolling with a long easy step, arms swinging loosely, head up, completely relaxed"},
+    {"name": "neelcrumple", "draw": "Neel in the crumpled suit, facing the viewer, knees a little bent, both arms held out wide from his sides with the palms turned up, head tilted down as he looks at his own jacket in dismay"},
+    {"name": "neelplead", "draw": "Neel in the crumpled suit, seen from the side facing right, leaning forward on one bent knee without touching the ground, both hands pressed together in front of his chest, begging"},
+    {"name": "neelhappy", "draw": "Neel in the crumpled suit, facing the viewer, dancing on one foot, the other knee lifted, both arms raised high and wide with open hands, delighted"},
+    {"name": "neelsit", "draw": "Neel in the crumpled suit, turned three-quarters to the right, in a seated position with bent knees as if on a car seat, but no seat drawn, arms folded across his chest, elbows bent, pleased with himself"},
+    {"name": "revawalk", "draw": "Reva, seen from the side facing right, walking quickly with a long step, one hand lifting the pleats of her saree slightly above her ankles, the other arm swung forward, the loose end of the saree with its gold tassels flying behind her"},
+    {"name": "revaidea", "draw": "Reva, turned three-quarters to the right, on tiptoe, one arm stretched out to the right at shoulder height with one finger pointing, the other hand raised beside her head with the fingers spread, struck by a brilliant idea"},
+    {"name": "revathread", "draw": "Reva, facing the viewer, standing with one foot in front, both arms stretched wide apart at chest height with thumb and finger of each hand pinched as if pulling a long thread tight between them, concentrating"},
+    {"name": "buntyproud", "draw": "Uncle Bunty, facing the viewer, legs apart, both hands holding his own wide lapels, chest out, chin up, enormously pleased with his suit"},
+    {"name": "buntyhot", "draw": "Uncle Bunty, turned three-quarters to the right, walking with heavy short steps, shoulders drooping, leaning a little forward, one hand pulling his collar away from his neck, the other hand flat and raised beside his face as if fanning himself"},
+    {"name": "buntyshake", "draw": "Uncle Bunty, facing the viewer, on one foot, body twisted like a corkscrew, both arms flung out to the sides with loose hands, his cheeks and hair swinging, shaking himself dry like a dog"},
+    {"name": "granny", "draw": "Grandmother, turned three-quarters to the left, very upright, chin raised, one hand on her hip, the other arm stretched out low to the left at waist height with the palm facing down, as if resting it on the head of somebody bowing in front of her, stern but kind"}
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "lane", "inset": 0.03, "blur": 9, "draw": "a wide clean country lane beside a lake on a blazing bright summer afternoon seen side-on: on the far left a very tall neatly clipped green hedge with pink bougainvillea, in the middle a low white wall with the sparkling blue lake and soft blue hills far behind, on the far right one elegant white cottage-style tea house with a striped yellow awning, big blue sky, smooth pale road running flat across the whole bottom quarter, no vehicles, no people"},
+    {"name": "teahouse", "inset": 0.03, "draw": "the airy inside of a very elegant lakeside tea house seen straight on: cream walls, white wooden window frames with the blue lake outside, two hanging brass lamps, potted palms and shelves with plain white teapots at the far left and far right, a wide EMPTY cream wall in the middle, one long table covered by a perfectly smooth white tablecloth seen exactly from the side running across the whole bottom quarter, its top completely empty, no chairs"},
+    {"name": "gate", "inset": 0.03, "draw": "the grand front gate of a modern white lakeside villa on a sunny afternoon seen straight on: two tall white pillars wrapped in marigold and rose garlands at the left third and the right third, between them a wide open gap showing a straight pale path, a lawn and the white villa with tall windows far behind, flower pots, flowering trees at both sides, blue sky, wide flat pale stone paving across the bottom quarter, no gate doors drawn, no writing, no people"},
+    {"name": "lawn", "inset": 0.03, "blur": 9, "draw": "an elegant open-air wedding on a sunny green lawn beside a blue lake seen straight on: a slim white wooden canopy on four posts covered with marigolds, white roses and ivory cloth at the centre back, rows of white chairs far away at both sides, strings of small flags and flowers between tall trees, bright sky, soft hills, a wide EMPTY flat lawn across the bottom third, no fire, no people"}
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {"name": "flax", "inset": 0.03, "draw": "a wide field of slender flax plants with small sky-blue five-petalled flowers under a bright morning sky seen side-on: tall thin green stems in front at the far left and far right, blue flowers to the horizon, white clouds, one row of round golden bundles of cut stems far away, a wide open clear middle, a flat pale earth path across the bottom quarter"},
+    {"name": "silkroom", "inset": 0.03, "draw": "a bright clean airy silk farm room seen straight on: white walls, tall windows with sunshine, big fresh mulberry branches with broad green leaves at the far left and far right, round shallow woven bamboo trays with many small oval ivory cocoons on white shelves at the sides, a wide EMPTY white wall in the middle, a flat pale wooden table top across the bottom quarter, no worms, no people"},
+    {"name": "weave", "inset": 0.03, "draw": "a dream landscape made entirely of giant woven cloth: huge smooth ivory and pale-sand yarns as thick as roads going over and under each other at right angles in a perfectly regular simple over-one-under-one weave, seen from low above the ground so that they run to the horizon like fields, each yarn made of many fine parallel fibres, soft blue sky with little white clouds above, daylight from the left, a wide clear middle, one single broad smooth yarn lying flat across the bottom quarter like a road"},
+    {"name": "ballroom", "inset": 0.03, "draw": "a glowing pastel ballroom inside a giant plant fibre seen straight on: softly curved translucent walls of pale cream, honey and light green like the inside of a sunlit stem, long straight vertical ribs, warm white light shining through the walls, a high round opening with blue sky at the top, a wide completely EMPTY middle, a perfectly flat shining pale floor across the bottom quarter, no people, no furniture"}
+   ]
+  }
+ ]
+}

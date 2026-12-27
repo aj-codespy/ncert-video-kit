@@ -1,0 +1,44 @@
+{
+ "title": "Why Does the Linen Suit Crumple before the Wedding?",
+ "chapter": "11-kehe1-05",
+ "topic": "Fabrics Around Us",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "budget": 2,
+ "ending": 7,
+ "look": "bright",
+ "concepts": [
+  "fibre, yarn and weave",
+  "how fibres absorb water",
+  "why linen creases and polyester does not",
+  "finishes, and choosing cloth for the job"
+ ],
+ "mustSay": [
+  "fibres",
+  "yarns",
+  "woven",
+  "linen",
+  "silk",
+  "polyester",
+  "absorbs",
+  "wrinkle resistance",
+  "starch",
+  "finish"
+ ],
+ "pauses": {
+  "default": 0.6,
+  "0": 0.9,
+  "2": 0.9,
+  "9": 0.9,
+  "13": 0.8,
+  "15": 0.9,
+  "18": 1.1,
+  "19": 0.8,
+  "20": 0.8
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, elegant Indian wedding comedy, no vocals, 108 BPM, G major. Pizzicato strings, clarinet, light tabla and dholak, bansuri, marimba, a small finger-cymbal ting as a motif. 0-20s crisp and proud, then a comic deflating clarinet slide; 20-45s hot and lazy, a distant cheerful wedding band, slow steps; 45-75s curious and light, plucked harp, a sunny breeze; 75-100s quick splashy rain on marimba, then a droopy tune; 100-130s a graceful waltz, dancers in a row, one stumble; 130-145s tiptoe, hopeful, then hot again; 145-180s the waltz returns, straighter and brighter, building; 180-195s hurried, a snap, a breath held; 195-215s almost silent and very formal, then a warm laugh of strings; 215-245s joyful, relaxed wedding dance, ending on one clean chord and a ting.",
+  "dips": []
+ }
+}
