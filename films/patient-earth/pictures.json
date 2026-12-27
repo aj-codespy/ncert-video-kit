@@ -1,0 +1,125 @@
+{
+ "palette": "warm coral red as the hero colour, clear sky blue, sunny yellow, soft lilac, crisp white, fresh leaf green in the gardens, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Six figures in the top row and six in the bottom row. TOP ROW: six drawings of IRA. BOTTOM ROW: one more drawing of IRA, then two of THE DOCTOR, then three of KABIR. IRA: a slim Indian girl of sixteen, long glossy black hair in one thick side plait over her left shoulder tied with a white ribbon, a warm coral-red short-sleeved collared shirt, wide cream trousers, white sneakers, a thin silver watch. THE DOCTOR: her father, a tall elegant Indian man of about forty-eight, short neat black hair with a little grey at the temples, clean-shaven, a lilac shirt with rolled sleeves, a navy waistcoat, light-grey trousers, dark-brown leather shoes, a slim navy stethoscope round his neck. KABIR: a tall charming Indian boy of seventeen, thick wavy black hair swept back, a sky-blue linen jacket with full-length sleeves over a white T-shirt with no writing, navy trousers, white loafers. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. Nobody wears spectacles. All hands are empty: no paper, book, pen, cone, thermometer, bag or furniture drawn. Clear gaps between arms and body. No green anywhere on the people. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "read",
+     "draw": "IRA standing very straight and serious, turned three-quarters to the right, both hands raised in front of her chest a little apart with the fingers curled as if holding a long sheet of paper, head bent slightly towards it"
+    },
+    {
+     "name": "cry",
+     "draw": "IRA facing the viewer, up on her toes, both arms thrown high and wide with open hands, calling out to a whole hall"
+    },
+    {
+     "name": "search",
+     "draw": "IRA seen from the side facing right, bending forward from the waist and looking down, one hand on her knee, the other hand stretched forward and low with thumb and finger together as if following a line of writing"
+    },
+    {
+     "name": "show",
+     "draw": "IRA turned three-quarters to the right, calm and sure, one arm stretched out to the right at chest height with the palm open and facing up as if introducing somebody, the other hand flat on her heart"
+    },
+    {
+     "name": "halt",
+     "draw": "IRA facing the viewer, feet apart, both hands raised in front of her shoulders with open palms towards the viewer, honest and gentle, as if asking everybody to stop for a moment"
+    },
+    {
+     "name": "hang",
+     "draw": "IRA seen from the side facing right, stretching up on the tips of her toes, one arm high above her head with the fingers curled as if hanging something small on a hook, the other arm held out behind her for balance"
+    },
+    {
+     "name": "nap",
+     "draw": "IRA sitting on the ground turned three-quarters to the right, leaning back comfortably as if against a tree trunk that is not drawn, legs stretched out and crossed at the ankles, hands folded in her lap, head tilted to one side, fast asleep"
+    },
+    {
+     "name": "explain",
+     "draw": "THE DOCTOR turned three-quarters to the left, relaxed and kind, leaning forward a little, one hand held up with three fingers raised as if counting three points, the other hand in his trouser pocket"
+    },
+    {
+     "name": "cough",
+     "draw": "THE DOCTOR turned three-quarters to the left, very upright, one loose fist held politely in front of his mouth as if coughing to get attention, the other hand behind his back"
+    },
+    {
+     "name": "cone",
+     "draw": "KABIR facing the viewer, a born showman, one arm stretched straight up with the fingers curled round something small as if holding up a trophy, the other hand on his hip, one knee bent"
+    },
+    {
+     "name": "ask",
+     "draw": "KABIR turned three-quarters to the left, one arm raised with a flat open hand like a pupil with a question, the other arm folded across his waist, head tilted, curious"
+    },
+    {
+     "name": "drip",
+     "draw": "KABIR turned three-quarters to the left, one arm held far away from his body at shoulder height with the fingers curled as if holding something that drips, elbow lifted, looking at his own sleeve, leaning away, the other hand spread open in the air"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "stage",
+     "inset": 0.03,
+     "draw": "the stage of a beautiful modern Indian school hall seen exactly straight on from the audience on a sunny afternoon: soft coral curtains drawn back at both sides, a wide EMPTY pale cream back wall in the middle, tall windows with sunlight and treetops at the far left and right, slim hanging lamps, a smooth pale wooden stage floor across the bottom quarter, completely clear. No screen, no lectern and no writing"
+    },
+    {
+     "name": "seats",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the same elegant modern school hall seen from the stage looking out over the audience side: many long gently curved rows of EMPTY sky-blue seats rising towards the back, one straight aisle in the middle, white walls with light wooden panels, tall sunny windows along both sides, a double door at the far end, nobody there"
+    },
+    {
+     "name": "corner",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the corner of a sunny school garden seen straight on: one magnificent old neem tree with a thick trunk and a wide airy crown at the right third, its broad soft shade lying on the lawn to the left of the trunk, a simple white bench under it, a wide EMPTY sunny lawn in the middle and at the left, a low white garden wall and a small white gate at the far left, an elegant white school building with big windows far behind, flat short grass across the bottom quarter. No kiosk, no people"
+    },
+    {
+     "name": "veranda",
+     "inset": 0.03,
+     "draw": "a graceful long school veranda in the afternoon seen straight on: slim white columns, a polished pale stone floor with a simple pattern, a wide white rail along the back with a sunny flower garden in coral and yellow behind it, tall plants in white pots at both sides, two wide pale steps at the left, a wide EMPTY space in the middle, flat clear floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "ward",
+     "inset": 0.03,
+     "draw": "a dreamlike giant hospital room high up among sunny white clouds seen straight on: soft white and pale-blue walls, very tall open windows with blue sky and little clouds, long light lilac curtains, a tall closed white door in the back wall at the right, a simple row of small white chairs far back at the left, a wide EMPTY space in the middle where a huge bed could stand, a shining pale floor across the bottom quarter, completely clear. No bed, no machines and no signs"
+    },
+    {
+     "name": "outside",
+     "inset": 0.03,
+     "draw": "standing on top of a small round world on a bright day: a smooth, clearly curved green hilltop of short grass and tiny flowers fills the bottom quarter and falls away on both sides like the top of an enormous ball, tiny woods, lakes and white houses along the curve far away, above it a huge EMPTY clear blue sky that turns a little deeper towards the top, with a few soft clouds low down"
+    },
+    {
+     "name": "forest",
+     "inset": 0.03,
+     "draw": "a rich tropical forest seen from high above, straight down like from a balloon, in bright morning sun: thousands of round treetops in many fresh greens, a blue river winding along the left edge, and in the middle one large, flat, completely EMPTY pale sand-coloured clearing with soft edges that takes up about half of the picture. No roads, machines, smoke or fire"
+    },
+    {
+     "name": "library",
+     "inset": 0.03,
+     "draw": "a tall sunny library of records seen straight on: high white shelves at both sides filled with books and folders with completely blank coral, blue and lilac spines, a rolling ladder at the left, one big arched window at the top with sunbeams, a wide EMPTY pale wall in the middle, a long pale wooden table running across the whole bottom quarter with its top completely clear"
+    }
+   ]
+  }
+ ]
+}

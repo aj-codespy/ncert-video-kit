@@ -1,0 +1,57 @@
+{
+ "title": "How Do You Make a Whole Planet Feel Personal?",
+ "chapter": "11-kehb1-07",
+ "topic": "Argument, metaphor and evidence in an essay",
+ "language": "en",
+ "voice": "british-female",
+ "speed": 1.07,
+ "look": "bright",
+ "budget": 2,
+ "ending": 6,
+ "concepts": [
+  "A claim: one sentence that somebody could say no to, small enough to act on",
+  "An extended metaphor makes a huge, distant thing feel close, but it proves nothing",
+  "Evidence: a fact with a name and a recent year, including the fact that does not help you",
+  "Every metaphor has a limit: say where it stops, then ask for one thing people can do"
+ ],
+ "mustSay": [
+  "argument",
+  "claim",
+  "metaphor",
+  "extended metaphor",
+  "evidence"
+ ],
+ "pauses": {
+  "default": 0.5,
+  "0": 0.8,
+  "3": 0.7,
+  "8": 0.9,
+  "9": 0.7,
+  "11": 0.7,
+  "16": 0.7,
+  "17": 0.8,
+  "18": 1.0,
+  "20": 0.8,
+  "22": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, witty animated story about a school speech, no vocals, 106 BPM, C major. Clarinet, pizzicato strings, soft marimba, upright bass, brushed drums, light hand percussion, one small brass section used rarely. 0-24s a drowsy lullaby waltz with a slow snoring bass; 24-32s a sudden tiny triumphal fanfare; 32-53s calm and clear, clarinet over plucked strings; 53-59s a much too big march that stops at once; 59-77s light and curious; 77-98s a tender music-box patient theme that slowly grows long and wide; 98-119s cheeky, a mango dance, then dusty and old; 119-142s precise, steady pulse, serious but warm; 142-154s one held breath, then relief; 154-173s far too sweet strings, then a comic collapse; 173-180s nearly silent, one soft warm note; 180-203s quiet and hopeful, building step by step to a glad arrival; 203-225s bright and purposeful; 225-239s the lullaby again, sunny and content, one last wink and a clean final chord.",
+  "dips": [
+   {
+    "from": "9:patient",
+    "to": "9:eye",
+    "level": 0.3
+   },
+   {
+    "from": "15:Does",
+    "to": "15:it",
+    "level": 0.35
+   },
+   {
+    "from": "18:Here",
+    "to": "18:end",
+    "level": 0.3
+   }
+  ]
+ }
+}
