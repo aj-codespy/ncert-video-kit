@@ -54,3 +54,12 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Gandhi is shown with respect, always from behind or far away as a small white figure, never with a drawn face, never comic. No blood, no beating. The British side is shown by objects (desk, stamp, marble hand), not by mocking people. The map from Sabarmati to Dandi must be true: use mapXY from the kit. Kamala and Naina carry the feelings.
+
+## What the painted pictures really show
+
+- Naina and Kamala have blank faces: draw eyes, brows and mouth. `naina_table`, `kamala_run` and `kamala_stir` are in profile (nose at the right): one eye only.
+- `naina_table` sits on nothing and reaches right: put her on a chair of `home`. `kamala_tree` sits on her own piece of branch: join its cut ends to a tree of `village`, or keep them behind leaves you draw. `kamala_stir` has her pot: put it on the fire of `kitchen`, or on a fire you draw.
+- The three walkers are seen from behind and have no faces. `walker_back` is Gandhi: calm, never comic, and never drawn from the front. For the 78 repeat `marcher_a`, smaller and paler with distance, with different steps. The volunteers who set out from Sabarmati were men: use `marcher_b` only for the people who came to the villages and to the sea later.
+- IMPORTANT: `mansion` has a painted map on its back wall. That map was never checked. It must NOT be seen: cover it completely in every frame with something you draw over it (a tall dark curtain, a big framed empire seal without any map), or keep it out of the frame. The only map in the film is the one made with `mapXY` from the kit.
+- `home` has the open safe in the left wall: it is empty, so you draw the gold and the silver box. The rest of the room is evening: add warm light so that it stays bright.
+- `shore` already has small white heaps of salt at the right. `coast` already has several thin smoke lines: add yours between them, the same way.

@@ -54,3 +54,13 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 The sea is a character: a polite, punctual guest, drawn in code as layered turquoise water with foam, eyebrows and good manners. The Earth, the Moon and the bulges are huge exaggerations: write "not to scale". Both bulges stay on the Earth-Moon line; the Earth turns inside them. The shared centre of the dance is inside the Earth. The same cake returns at the end.
+
+## What the painted pictures really show
+
+- Naaz's face is blank in every pose: draw eyes, brows and mouth. In `sit`, `point` and `relax` she is almost in profile (nose at the right): one eye, or a second one half hidden. The little microphone of her headset is painted near her mouth: keep the mouth beside it.
+- `horror` and `sit` have no tablet: draw it flying in `horror` and lying in the sand in `sit`, white frame, dark screen. `command`, `count` and `point` already hold one, seen from the back.
+- `beach` and `moonbeach` are the same beach by day and by night, from the same spot: change from one to the other with the camera still. `moonbeach` has a big full Moon painted: never draw a second one there.
+- `lowtide` is the wide wet sand with the sea far away: the wedding of the end. `beach` is high water, or lay your own water over the sand.
+- `fundy` is a red bay with a tall wooden pier at the left and almost no water: your water climbs up the pier.
+- `ballroom` is a round shining floor under the stars: the dance of the Earth and the Moon. `space` has a galaxy band across the middle: darken it behind labels.
+- No chairs, carpet, cake, tuba or guests are painted: you draw them. Guests may be simple, from behind, or only hats, shoes and flowers on the water.

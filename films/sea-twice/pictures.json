@@ -4,6 +4,7 @@
   {
    "name": "people",
    "kind": "people",
+   "smallest": 0.008,
    "key": "green",
    "size": "4K",
    "rows": 2,

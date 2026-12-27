@@ -54,3 +54,12 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Red is a character with an ego, drawn in code as a glossy liquid with gradients, highlights and a face; give it moods all the way through. The knots are its rivals: tiny, stubborn, silent. The dupatta pattern must be the same dots before, during and after. Ajanta: show only a simple suggestion of a figure in dotted cloth and the words "believed to be bandhani".
+
+## What the painted pictures really show
+
+- Tara's face is blank in every pose: draw eyes, brows and mouth. In `pinch` and `dip` she looks down in profile (nose at the right): one eye only. Her flower is on one side of her head, so it is hidden in `pull` and `tired`: that is right, do not add one.
+- `pinch` has two hands ready with nothing between them: the cloth and the seed go exactly there. `tie` already has a thin thread in her hands. `dip` holds a small plain cloth: cover it with your dupatta. `pull` has two fists at the far left: the cloth is stretched from there to the left.
+- `terrace` has white cloths on the lines and a fort on a hill. `dyehouse` has copper pots at the left, and threads and jars in many colours.
+- `weave` is a white landscape of thick threads. `redsea` is the inside of the red dye. `knotcave` is the inside of a fold with one golden mustard seed already painted at the bottom, in the middle: do not draw a second one.
+- `ajanta` is a pillared hall with one big EMPTY plaster wall: you paint the simple dotted figure on it, and call it a simple sketch after the cave painting.
+- No tied cloth, no dots and no dupatta are painted anywhere: you draw them, with the same dots before, during and after.

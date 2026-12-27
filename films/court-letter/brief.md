@@ -54,3 +54,13 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 A true story: be respectful and exact. The prisoners are dignified cut-paper figures drawn in code, never beaten, never in chains. No real faces of judges or politicians, no party colours, no party symbols. The lawyer represents Kapila Hingorani: warm, calm, never comic. Bright morning light everywhere, even in the yard. The amount of waiting is shown with calendars.
+
+## What the painted pictures really show
+
+- The lawyer has round glasses and a blank face: draw small eyes behind the lenses, brows and a mouth. In `back` only the edge of her face shows: draw nothing there.
+- `read` and `write` sit on nothing. Put `read` on the chair of `study` or on one you draw. `write` is cut at the table: there is a thin dark line left and right of her sleeves; draw a desk top over that line, so that her arms and the papers lie on the desk.
+- `court` is the building with the dome, seen along its garden path: the camera can walk to the steps. `courtroom` has an empty bench at the back, empty seats, and a plain gold disc on the wall: leave the disc as it is.
+- `gate` is a closed wooden gate in a high wall: the leaves are painted shut, so draw your own two leaves over them, and light behind, when it opens. `openroad` has an open iron gate and a road into the country: that is freedom.
+- `pillars` is a light stone hall with several columns: your three pillars with the pen, the gear and the scales must be new and bigger, in front. `staircase` is one long flight with landings: the three steps from the lower court to the top. `riverside` has the white marble dome far away at the right, for scene 12.
+- `study` has a small framed map over the fireplace that was never checked: keep it out of the frame, or put a plant or a picture over it.
+- The paper people are yours: cut paper, dignified, with a little shadow behind them.

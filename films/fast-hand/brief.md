@@ -52,3 +52,11 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Two characters drawn in code carry the film: THE BRAIN (plump, pink, vain, reading glasses, always late) and THE GUARD of the spinal cord (small, mint cap, stopwatch, never speaks). The spark is electric blue. Draw the arc as a correct diagram once: receptor, sensory neuron, relay neuron in the spinal cord, motor neuron, muscle, with the message also going on to the brain. No blood, no injured skin: a red glow is enough.
+
+## What the painted pictures really show
+
+- Arjun's face is blank in every pose: draw eyes, brows and mouth. The flour, the pan, the paratha, the tongs, the plate and the bat are NOT painted: you draw all of them.
+- The hand that touches the pan is his outstretched one at the right in `reach`. In `jerk` that arm is up high at the right (blue band on the wrist). Keep the band: it tells the viewer which hand it is.
+- `shake` has three small motion lines painted beside the hand. `walk` holds a flat open hand up at the right: his plate stands on it. `tongs` stretches a closed fist to the right: the tongs start exactly there. `bat` has two fists low at the left: the bat handle goes through both. He bats towards the left.
+- `cricket` looks down the pitch with stumps in front and stumps far away: put him beside the front stumps.
+- `office` is the Brain's office above the clouds, with empty black screens for graphs, clocks and replays. `spine` is a round tower with a guard's desk in the middle: the Guard stands at that desk. `nerve` is a tunnel of glass tubes with a walkway: the runner's road. `skinland` is skin cut open with two big golden receptors that look like buds.

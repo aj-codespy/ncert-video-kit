@@ -56,3 +56,12 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 Two people must always look at each other or at the thing being sold. Keep one prop alive all through: her thermometer (drawn in code) reads each planet. Sizes and distances are not to scale: say so in small letters on the orbit shot. Do not say or show that Earth will become Venus. Space is bright cobalt with pale stars, never black.
+
+## What the painted pictures really show
+
+- Ira's face is blank: draw eyes, brows and mouth. She wears no helmet: draw a thin clear glass bubble round her head on every planet except Earth and in the office, and give Mr Khanna the same bubble over his head.
+- Mr Khanna has a moustache and nothing else: draw eyes, brows and a mouth under the moustache.
+- `ira_check` holds a thermometer at the far left: put your reading beside it, or make it big in a close-up. `agent_keys` holds two keys high at the left.
+- `mercury` has a huge painted Sun on the horizon and `mars` a small one: never draw a second Sun there. `mars` has an old, dry river bed that winds through the middle: the ghost water follows exactly that bed. `jupiter` is only clouds with a big storm: there is no ground, so nobody may stand on it.
+- `office` has round windows with stars and a long empty glass counter in front. `orbit` has the Sun at the left edge and free space to the right. `moonview` is the Moon with an empty black sky: you draw the Earth in it, blue and bright.
+- `earth` is green and full of water, with a small white town far away.

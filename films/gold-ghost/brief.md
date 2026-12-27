@@ -54,3 +54,12 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 The alpha particles and electrons are characters drawn in code: alphas round, coral, cocky, with a plus; electrons small, blue, quick, with a minus. Everything about sizes is "not to scale" in small letters except the stadium comparison. Rutherford quote: he said it later about the result; do not put it in quotation marks on screen. Keep the lab bright: only the microscope moment may be dim, for two seconds.
+
+## What the painted pictures really show
+
+- Marsden's face is blank: draw eyes, brows and mouth. In `marsden_peer` he bends down in profile (nose at the right): one eye only, exactly at the eyepiece of the microscope you draw.
+- Rutherford has his moustache painted, and in `ruth_shock` an open mouth under it. Draw eyes and brows only; for a smile lift the cheeks and the eyes, not a second mouth. In `ruth_think` his hand covers his chin. `ruth_throw` already holds a small white ball high at the left.
+- The brass gun, the gold leaf, the screen, the microscope, the cannon and the pudding are NOT painted: you draw them, large, in the same ink line and soft shading, on the empty front table of `lab` or `bench`.
+- `study` has a big empty green blackboard: the drawings of scenes 6, 7 and 8 belong on it, in chalk; move the camera close to it.
+- `stadium` looks down from the top seats to the pitch, `pitch` stands on the grass: cut or fly from one to the other for the peppercorn. `goldwall` is a wall of golden balls: atoms packed side by side.
+- `void` is a pale empty sky: the place for "almost nothing".

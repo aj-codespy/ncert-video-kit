@@ -52,3 +52,13 @@ A starting point; make it better. Scene number = line number in `script.txt`.
 ## Notes for the builder
 
 The boat is drawn in code: a slim wooden shikara with a boatman seen from behind and one lantern; the same boat always. Nothing in the paintings has a boat. The goat is a small running joke in code. The Ravi Varma moment is our own simple drawing after the painting, not a copy, with its title and year. Show each principle by changing the picture, with one word on screen at most.
+
+## What the painted pictures really show
+
+- Kabir's face is blank in every pose: draw eyes, brows and mouth. Nani is painted with brows, nose and smiling mouth, and only her eyes behind the glasses are missing: draw her eyes and nothing else.
+- `nani_frame` makes a frame with her fingers in front of her face: a small bright frame can start there and grow over the screen. `nani_sit` sits on nothing: put her on the cushions of `terrace`, on a step of `ghat` or on the bench of `gallery`.
+- `kabir_lie` lies on his front and holds the phone up at the right: he fits on the lowest step of `ghat` and leads to `low`.
+- `lake` is empty water and sky: the stage for the boat, the lines of thirds, the empty space, the balance. `low` is the same light from the height of the water. `ghat` has the white palace in the lake; `lake` has none: do not cut between the two as if it were one photo, but use one of them as "the photo" all through.
+- `arches` runs from the lower left to the right in one row of arches: the leading lines. `clutter` is full of flags, balloons, lamps and bicycles: the busy photo.
+- `studio` has an easel with an empty canvas and `gallery` three empty golden frames: your drawings go exactly inside them, in their slant.
+- The light is always the same warm evening: keep whites and turquoise bright so that the film does not become one orange wash.
