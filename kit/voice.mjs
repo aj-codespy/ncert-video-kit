@@ -13,10 +13,18 @@ const plain = (s) =>
     .replace(/[^\p{L}\p{N}\p{M} ]/gu, '')
     .replace(/ +/g, ' ')
     .trim();
+const LANGUAGES = {hi: 'Hindi', sa: 'Sanskrit'};
+/** what the narrator is told. Only English has been recorded with this kit so far */
+export const direction = (say, language = 'en') =>
+  `You are a voice-over artist recording an animated documentary for curious students. ` +
+  (language === 'en'
+    ? `Voice: ${say}. Keep exactly this accent from the first word to the last. `
+    : `The line is in ${LANGUAGES[language] || language}. Read it as a native speaker, clearly and warmly, and do not translate it. `) +
+  `Steady pace around 160 words per minute, deadpan on the jokes, short natural pauses only. Speak ONLY the exact words given by the user, once, nothing before or after.`;
 const two = (i) => String(i).padStart(2, '0');
 
 /** film.json "voice": a name from voices.json, or {"elevenlabs": "<voice id>"} for a voice on your own ElevenLabs account */
-async function take(voice, text) {
+async function take(voice, text, language) {
   if (voice?.elevenlabs) {
     const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice.elevenlabs}?output_format=pcm_24000`, {
       method: 'POST',
@@ -37,7 +45,7 @@ async function take(voice, text) {
         messages: [
           {
             role: 'system',
-            content: `You are a voice-over artist recording an animated documentary for curious students. Voice: ${v.say}. Keep exactly this accent from the first word to the last. Steady pace around 160 words per minute, deadpan on the jokes, short natural pauses only. Speak ONLY the exact words given by the user, once, nothing before or after.`,
+            content: direction(v.say, language),
           },
           {role: 'user', content: `Read this line: "${text}"`},
         ],
@@ -67,7 +75,7 @@ export async function voice(film, {redo} = {}) {
         if (!money.hold(0.03, 'line ' + i)) return bad.push(i);
         let cost = 0;
         try {
-          const r = await take(film.conf.voice, text);
+          const r = await take(film.conf.voice, text, film.conf.language);
           cost = r.cost;
           const right = plain(r.transcript) === plain(text);
           if (right || n === 3) {
@@ -101,7 +109,7 @@ export async function audition(film, text) {
     if (!money.hold(0.03, name)) return;
     let cost = 0;
     try {
-      const r = await take(name, text);
+      const r = await take(name, text, film.conf.language);
       cost = r.cost;
       spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', '-', '-b:a', '96k', path.join(dir, name + '.mp3')], {
         input: r.data,
