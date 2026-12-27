@@ -1,5 +1,138 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "clear powder blue and warm white as the main colours, cherry red as the hero accent, soft gold, a little plum, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced. One Indian family and their steward, with fixed clothes. NINA (the first five drawings): an Indian girl of seventeen, slim, glossy black hair in a neat high bun with a thin gold pin, a cherry-red sleeveless tailored waistcoat buttoned over an ivory silk knee-length kurta with long sleeves, slim ivory trousers, cherry-red flat shoes, small gold earrings. GRANDFATHER (the next two drawings): a tall handsome Indian man of eighty, thick wavy silver hair combed back, a cream silk knee-length sherwani jacket with small gold buttons and a navy silk pocket square, navy trousers, polished brown shoes, completely clean-shaven smooth face with no moustache and no beard, no glasses. THE STEWARD (three drawings): a tall slim Indian man of about forty, sleek side-parted black hair, clean-shaven, a perfectly fitted powder-blue tailcoat over a white waistcoat and white shirt, small navy bow tie, white gloves, navy trousers, shiny black shoes. THE AUNT (three drawings): a stately, elegant Indian woman of about fifty-five, very upright, black hair with one silver streak in a low sculpted bun, a plum-purple silk saree with a wide gold border, a gold blouse with elbow-length sleeves, a pearl necklace, gold high-heeled sandals. A COUPLE (one drawing of two people standing close together, counted as one figure): an elegant Indian aunt of about forty-five with a shoulder-length black bob in a peach silk saree, and an elegant Indian uncle of about fifty with short grey hair in a light grey suit. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair. Each person is identical in face, size, hair and clothes in every drawing. No one wears green. All hands are empty: no props, plates, trays or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "ninawork",
+     "draw": "Nina, turned three-quarters to the right, leaning forward from the hips, both arms stretched forward and down at waist height with curved fingers as if typing on a desk, fully concentrated"
+    },
+    {
+     "name": "ninapress",
+     "draw": "Nina, turned three-quarters to the right, one arm stretched out in front of her with one finger pointing down as if about to press a large button, the other hand on her hip, chin high, sure of herself"
+    },
+    {
+     "name": "ninashock",
+     "draw": "Nina, facing the viewer, leaning back on one foot, both hands spread open beside her cheeks without touching them, shoulders up, completely horrified"
+    },
+    {
+     "name": "ninaplead",
+     "draw": "Nina, seen from the side facing right, knees a little bent, palms pressed together in front of her chest, head tilted, asking very politely for a favour"
+    },
+    {
+     "name": "ninahide",
+     "draw": "Nina, facing the viewer, feet apart, both arms stretched straight out to the sides with open palms turned backwards, as if hiding something large behind her, pretending to be calm"
+    },
+    {
+     "name": "grandlaugh",
+     "draw": "Grandfather, turned three-quarters to the left, leaning back with laughter, one hand flat on his stomach, the other arm stretched out to the left at waist height with one finger pointing"
+    },
+    {
+     "name": "grandstand",
+     "draw": "Grandfather, facing the viewer, standing proudly for a photograph, back straight, one hand on the lapel of his jacket, the other arm relaxed a little away from his body"
+    },
+    {
+     "name": "stewserve",
+     "draw": "the steward, seen from the side facing right, very upright, both forearms stretched forward at waist height with the palms turned up, as if carrying a wide flat plate on his two hands"
+    },
+    {
+     "name": "stewsorry",
+     "draw": "the steward, facing the viewer, head tilted, one white-gloved hand raised in front of him with the palm outward in a gentle no, the other arm folded behind his back"
+    },
+    {
+     "name": "stewbow",
+     "draw": "the steward, turned three-quarters to the left, bowing elegantly from the waist, one arm stretched out low to the left with the palm turned up, as if presenting a tray, the other arm folded behind his back"
+    },
+    {
+     "name": "auntpose",
+     "draw": "the aunt, facing the viewer, standing perfectly upright like a statue, both hands folded neatly in front of her waist, chin slightly raised, very serious"
+    },
+    {
+     "name": "auntwalk",
+     "draw": "the aunt, seen from the side facing right, climbing with one foot raised as if on a step, one hand lightly lifting the pleats of her saree, back very straight, in a dignified hurry"
+    },
+    {
+     "name": "auntadmire",
+     "draw": "the aunt, turned three-quarters to the right, one arm stretched out in front of her at eye level with the fingers closed as if holding up a photograph, the other hand lifted beside her upper lip with thumb and finger together as if twirling the end of a moustache, not touching the face"
+    },
+    {
+     "name": "couple",
+     "draw": "the couple, facing the viewer, standing arm in arm, very close together, smiling for a photograph"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "study",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a stylish upstairs home studio on a sunny day seen straight on: a wide EMPTY warm-white wall in the middle, tall windows with white curtains and treetops at the far left, a low bookcase, framed blank canvases and one powder-blue armchair at the far right beside a tall open white doorway, and a very long pale wooden desk seen exactly from the side running across the whole bottom third with a completely empty flat top"
+    },
+    {
+     "name": "stairs",
+     "inset": 0.03,
+     "draw": "a grand sunny entrance hall of an elegant modern Indian home seen exactly from the side: a wide white marble staircase with clearly visible steps and a slim brass handrail rising from the lower left corner to a landing with an open white door at the upper right, a huge arched window with blue sky behind, tall plants, a round white table with flowers at the lower right"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a bright double-height family hall ready for an elegant birthday lunch seen straight on: a very large EMPTY plain pale wall in the centre, tall garden windows at both sides, garlands of white and cherry-red flowers above, a few small round tables with white cloths and glasses at the far left and far right, a wide flat pale stone floor across the bottom quarter"
+    },
+    {
+     "name": "lawn",
+     "inset": 0.03,
+     "draw": "a formal garden behind an elegant white villa seen straight on, like the background of a family photograph: a flat trimmed lawn across the bottom third, low flower beds in white and red, a white stone balustrade and round clipped trees low in the middle distance, and a very big clear blue sky with two small clouds filling the whole upper half"
+    }
+   ]
+  },
+  {
+   "name": "kitchens",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "lit": true,
+     "blur": 9,
+     "draw": "the immense kitchen of a palace seen straight on, bright as a ballroom: a high white vaulted ceiling, tall arched windows with sunbeams, powder-blue cupboards, shining copper pans in neat rows at both sides, crystal lamps, and a very long white marble counter seen exactly from the side across the whole bottom third with a completely empty flat top, wide empty middle"
+    },
+    {
+     "name": "plateroom",
+     "inset": 0.03,
+     "draw": "an endless bright plate library seen straight down its middle: powder-blue shelves as high as a cathedral on both sides, each filled with hundreds of clean white plates standing on their edges, rolling brass ladders, a round skylight, a wide flat pale floor leading into the distance, the middle completely empty"
+    },
+    {
+     "name": "countertop",
+     "inset": 0.03,
+     "draw": "a very low close view along a white marble counter top in a sunny palace kitchen: the smooth empty marble surface fills the bottom quarter, behind it far away and softly blurred there are arched windows, powder-blue cupboards and glints of copper, with a very tall wide empty bright space in the middle"
+    },
+    {
+     "name": "pass",
+     "inset": 0.03,
+     "draw": "the long serving window between a palace kitchen and its dining room seen straight on: a wide opening framed in polished brass and white marble, one straight empty brass rail running across the upper third, powder-blue tiled walls at both sides, a sunny dining room softly blurred behind, and a deep white marble shelf across the bottom quarter with a completely empty flat top"
+    }
+   ]
+  }
+ ]
 }

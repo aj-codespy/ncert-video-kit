@@ -1,0 +1,23 @@
+Nina gave her aunt a moustache. Only in a photo, but still a mistake.
+Today Grandfather is eighty. In ten minutes, this family photo goes up on the big screen. The aunt will be there. She is not famous for laughing.
+The moustache came first, as a joke. Then an hour of honest work: balloons, a blue sky, a gold frame. Can she take back only the moustache?
+She presses undo. Surely the computer searches through everything, and finds the silly part? The gold frame disappears.
+She presses again. There goes the blue sky. The moustache has never looked better. So how does undo choose?
+Think of a grand kitchen, and one very calm steward. Each time Nina did something, he wrote it on a plate, and put it on a pile. Moustache. Balloons. Sky. Frame.
+But when she presses undo, he does not search. He takes the plate on top, and reverses whatever it says. He has no idea what is funny.
+The pile is called a stack. Adding a plate is a push. Taking one off is a pop. Both happen only at the top.
+So it is always last in, first out. The frame went on last. The moustache went on first. You can see the problem.
+Nina asks him, politely, to pull out just the bottom plate. He is sorry. He once knew a man who pulled from the bottom. They are still sweeping.
+So there is one way down. Undo: there go the balloons. Undo: there goes the moustache. And there goes her whole hour.
+Relieved, she presses once more. But the pile is empty. Popping an empty stack is called underflow. The steward bows, and serves her nothing, beautifully.
+In Python, a simple list will do. Append pushes onto the end. Pop takes from the end. But pop an empty list, and you get an error. So a careful program looks first.
+Never mind. There is also redo. Nina presses it, and back comes the moustache.
+Of course. Every plate he took off went onto a second stack. The moustache came off last, so now it is on top. Last in, first out, again.
+Then Grandfather walks in, and laughs until he has to hold the desk. Keep it for me, he says. Nina looks at the clock. Then at the pile.
+So she undoes it, and starts again. Balloons. Sky. Frame. This time it takes five minutes. And last, on the very top, the moustache. One press away.
+Now Grandfather wants prints. Two each, for three aunts and four uncles. Three plus four, times two. Forget the brackets, and you get eleven. Three short, and years of phone calls.
+But a stack needs no brackets. Write each sign after its numbers. Three, four, plus, two, times. That is called postfix.
+Push three. Push four. Plus pops both, and pushes seven. Push two. Times pops both, and pushes fourteen. One plate is left: the answer.
+But now, heels on the stairs. The aunt! Nina presses undo, once. The moustache went on last, so it is gone. What is so funny, asks the aunt. Nothing, says Nina. For one second, that is true.
+Then the printer starts. Grandfather had already pressed print. Fourteen copies, fourteen moustaches. Can undo help? No. It knows only its own pile, and paper is not on it.
+The aunt studies one for a long time. It suits me, she says, and takes her two. So Nina gave her aunt a moustache. And her aunt kept it.

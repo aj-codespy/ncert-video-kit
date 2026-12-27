@@ -1,19 +1,43 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Why Does Undo Always Know What You Did Last?",
  "chapter": "12-lecs1-03",
- "topic": "",
+ "topic": "Operations on Stack",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-male",
  "speed": 1.05,
+ "budget": 2,
+ "ending": 7.5,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "concepts": [
+  "stack: last in, first out",
+  "push and pop, only at the top",
+  "underflow, and append and pop in Python",
+  "evaluating a postfix expression with a stack"
+ ],
+ "mustSay": [
+  "stack",
+  "push",
+  "pop",
+  "the top",
+  "last in",
+  "first out",
+  "underflow",
+  "append",
+  "postfix"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.7,
+  "0": 0.9,
+  "4": 1.0,
+  "8": 0.9,
+  "13": 0.9,
+  "16": 0.9,
+  "19": 0.9,
+  "20": 1.1,
+  "21": 0.9
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
+  "prompt": "Instrumental underscore for an elegant family comedy with a very calm kitchen steward and one unwanted moustache, no vocals, 112 BPM, F major. Light swing: pizzicato strings, harpsichord, bassoon, clarinet, upright bass, brushed snare, soft tabla, porcelain and glass tings. 0-17s sly and cheerful, a small guilty bassoon; 17-42s tiptoe with a clock ticking, two little falls; 42-75s a grand kitchen opens, graceful and exact, one porcelain ting for each plate; 75-95s dry minuet, very polite, one far-off crash; 95-114s stepping down, lower and lower, then one bar of almost nothing; 114-127s neat and mechanical, like typing; 127-144s hopeful, then the guilty bassoon again; 144-165s big warm laugh, then quick and determined, building up; 165-196s light arithmetic on plucked strings and glass, rising to a tidy chord; 196-210s heels, held breath, silence, relief; 210-222s a machine rhythm starts and will not stop; 222-241s warm, proud swing, the bassoon now elegant, one clean last note with a porcelain ting.",
   "dips": []
  }
 }
