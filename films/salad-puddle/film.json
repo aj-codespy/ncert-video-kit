@@ -1,13 +1,19 @@
 {
  "title": "Who Put Water in the Salad?",
  "chapter": "9-iesc1-02",
- "topic": "Osmosis, the Cell Membrane and the Cell Wall",
+ "topic": "Structure of a Cell",
  "language": "en",
  "voice": "british-male",
  "speed": 1.05,
  "budget": 2,
  "ending": 7.5,
  "look": "bright",
+ "concepts": [
+  "The cell membrane lets water through and stops salt",
+  "Osmosis: more water moves to the stronger side",
+  "Hypotonic, hypertonic and isotonic solutions",
+  "What the cell wall changes"
+ ],
  "mustSay": [
   "cell membrane",
   "selectively permeable",

@@ -1,0 +1,111 @@
+{
+ "palette": "warm coral as the one hero colour, with clear sky blue, aqua, white stone, cream, sunny yellow and soft lilac",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Two people, four drawings each. THE HOST (top row, four drawings): an elegant Indian woman of about thirty, glossy black hair in a neat low bun, a warm coral linen shirt with the sleeves rolled to the elbow, cream wide-leg trousers, tan leather loafers, a thin gold watch on her left wrist. THE DOORMAN (bottom row, four drawings): a tall slim Indian man of about thirty-five, clean-shaven, short neat black hair, a round flat golden-yellow cap, a golden-yellow double-breasted hotel jacket with two rows of plain white buttons, white trousers, white gloves, white leather shoes. Polished, well-groomed, good-looking and stylish; warm natural skin, big round heads, clean lines. Each of them is identical in face, size, hair and clothes in every drawing. Hands are always empty: no salt, bowl, jar, door, tray, bag or furniture is drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "sprinkle",
+     "draw": "the host, turned three-quarters to the right, one arm raised high in front of her with thumb and two fingers pinched together and pointing down as if dropping salt from a great height, the other hand on her hip, chin up, very pleased with herself"
+    },
+    {
+     "name": "call",
+     "draw": "the host, facing the viewer, one arm stretched high above her head waving everybody to come, the other arm open wide to the side, cheerful, one heel lifted"
+    },
+    {
+     "name": "gasp",
+     "draw": "the host, turned three-quarters to the left, bending forward from the waist to look at something at waist height in front of her, both hands open and raised beside her shoulders, astonished"
+    },
+    {
+     "name": "offer",
+     "draw": "the host, facing the viewer, both forearms held out in front of her at waist height, palms up and a little apart, as if proudly holding up something round and heavy"
+    },
+    {
+     "name": "welcome",
+     "draw": "the doorman, facing the viewer, bowing slightly from the waist, one gloved hand on his chest, the other arm swept wide and low to the left as if inviting guests in"
+    },
+    {
+     "name": "halt",
+     "draw": "the doorman, seen from the side facing left, very upright, one arm stretched straight out in front of him at shoulder height with the flat palm raised to say stop, the other hand behind his back"
+    },
+    {
+     "name": "hold",
+     "draw": "the doorman, seen from the side facing left, leaning back a little, one arm stretched out behind him to the right at chest height with curled fingers as if holding a door open, the other arm sweeping politely forward, chin lifted"
+    },
+    {
+     "name": "bored",
+     "draw": "the doorman, facing the viewer, leaning his weight on one leg, arms folded across his chest, head tipped to one side, shoulders low, politely bored"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a sunny designer kitchen seen straight on: pale oak and white cupboards, big windows on a flowering garden, a laid dining table with coral chairs far behind on the right, hanging glass lamps, a wide clear white marble worktop running across the bottom quarter, completely empty, and an uncluttered bright middle"
+    },
+    {
+     "name": "spa",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an open-air luxury spa seen straight on from a little above: exactly two separate rectangular pools of the same size lying side by side in smooth white stone, the left pool pale aqua, the right pool deeper turquoise, a broad empty white stone walkway between them leading back to a white arched entrance in the centre, palms, cream sunshades and blue hills far behind; both pools calm and empty, no signs"
+    },
+    {
+     "name": "courtyard",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a quiet inner courtyard of the same white stone spa seen straight on from a low angle: one single small round pool with a wide smooth white rim in the centre, perfectly still pale-blue water, white walls with soft arches, one cream daybed on the far left, one potted palm on the far right, a clear blue sky, neat, calm and a little too tidy, wide empty space above the pool"
+    },
+    {
+     "name": "pantry",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a sunny glass-roofed veranda pantry seen straight on: white shelves on the far left and far right filled with round glass jars of golden-orange mango pickle with cream cloth tops, plain without labels, a wide open window in the middle with a mango tree full of fruit outside, a long pale wooden table across the bottom quarter, its top completely empty"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "celltown",
+     "inset": 0.03,
+     "draw": "the flesh of a cucumber imagined as a friendly glowing town: hundreds of giant rounded box-shaped blocks of clear pale-green jelly packed neatly side by side like glass houses, each with a thin firm darker-green edge, rising on the left and right and fading into bright mist far behind, a wide shallow channel of clear sunlit water running towards the viewer through the empty middle and across the bottom quarter, pale aqua sky"
+    },
+    {
+     "name": "cellhall",
+     "inset": 0.03,
+     "draw": "the inside of one giant plant cell imagined as a bright airy hall: smooth softly glowing walls of translucent mint and pale yellow jelly with rounded corners, sunlight shining through them, one huge pale-aqua glassy bubble filling the far background, a few small round fresh-green cushions near the far corners, a smooth pale floor across the bottom quarter, wide empty middle, no doors and no windows"
+    },
+    {
+     "name": "saltsea",
+     "inset": 0.03,
+     "draw": "a sunlit underwater world of very clear bright turquoise water seen side-on: broad white sunbeams, a pale sandy floor across the bottom quarter, giant clean white cube-shaped salt crystals standing like small pavilions on the far left and far right, sparkling light, wide empty middle, no fish and no plants"
+    },
+    {
+     "name": "pickleworld",
+     "inset": 0.03,
+     "draw": "the inside of a giant glass jar of mango pickle imagined as a warm radiant golden landscape: clear luminous yellow-orange liquid with sunbeams, big soft chunks of golden mango with a thin green skin rising like cliffs on the left and right, round yellow mustard seeds lying like smooth boulders, the bright curved glass wall far behind, a smooth golden mango ledge across the bottom quarter, wide empty middle"
+    }
+   ]
+  }
+ ]
+}
