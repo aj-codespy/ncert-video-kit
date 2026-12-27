@@ -661,7 +661,7 @@ const S4: React.FC<T> = ({t}) => {
       <Pop t={t} a={enorm} b={blocks + 0.8} x={960} y={200} s={100} c={GOLD}>
         one enormous lorry
       </Pop>
-      <Card t={t} a={down} b={turns} x={1300} y={240} s={60} c="#ff6b5a" fg="#fff">
+      <Card t={t} a={down} b={turns + 0.9} x={1300} y={240} s={60} c="#ff6b5a" fg="#fff">
         bridge down!
       </Card>
       <Card t={t} a={starts} x={760} y={240} s={60} c="#ffffff">
@@ -1450,7 +1450,7 @@ const S10: React.FC<T> = ({t}) => {
         </City>
       )}
       {shot === 2 && (
-        <Card t={t} a={lost} x={1250} y={300} s={56} c="#ffffff" r={3}>
+        <Card t={t} a={lost} x={1250} y={170} s={56} c="#ffffff" r={3}>
           nobody comes back for it
         </Card>
       )}
