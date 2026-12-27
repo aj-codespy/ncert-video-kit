@@ -1,0 +1,29 @@
+{
+ "title": "How Did One Finger Beat a Strongman?",
+ "chapter": "11-keph1-06",
+ "topic": "Torque, Moments and Angular Momentum",
+ "language": "en",
+ "voice": "american-male",
+ "speed": 1.05,
+ "budget": 2,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "torque",
+  "axis",
+  "right angle",
+  "newton metres",
+  "principle of moments",
+  "angular momentum"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.8,
+  "2": 1.0,
+  "12": 0.9,
+  "16": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a three-round contest in a grand hotel, 114 BPM, C major. Circus strongman brass against one small piccolo, marimba, big bass drum, light strings. 0-30s round one: huge and then cut off; 30-75s clear ticking explanation; 75-110s round two: see-saw rhythm, up and down; 110-150s round three: a waltz that spins faster and faster and slows again; 150-180s generous and warm; 180-210s a grand march to the door, one wrong note."
+ }
+}
