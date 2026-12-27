@@ -1,1 +1,87 @@
-{}
+{
+ "taraaim": [
+  602,
+  1235,
+  "webp"
+ ],
+ "tarahuff": [
+  756,
+  1257,
+  "webp"
+ ],
+ "tararun": [
+  968,
+  1164,
+  "webp"
+ ],
+ "naniwait": [
+  816,
+  1306,
+  "webp"
+ ],
+ "nanisip": [
+  570,
+  1304,
+  "webp"
+ ],
+ "nanipose": [
+  592,
+  1306,
+  "webp"
+ ],
+ "nanifix": [
+  420,
+  1301,
+  "webp"
+ ],
+ "nanyoung": [
+  594,
+  1340,
+  "webp"
+ ],
+ "terrace": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "terrace_blur": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "evening": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "tabletop": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "gallery": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "eyehall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "prismhall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "skyroad": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "longroad": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}
