@@ -233,7 +233,7 @@ export const TentCard: React.FC<{t: number; x: number; y: number; s?: number; sy
     front = k < 0,
     W = 170,
     H = 150,
-    faced = front && feel !== 'none';
+    faced = front && feel !== 'none' && !sub; // a card with a number on it has no room for a face
   return (
     <g transform={`translate(${x} ${y}) scale(${s}) rotate(${wob})`} opacity={cl(o)}>
       <ellipse cx={8} cy={2} rx={W * 0.56} ry={12} fill="#4a2a10" opacity={0.25} />

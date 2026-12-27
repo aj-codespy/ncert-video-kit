@@ -67,7 +67,7 @@ const S0: React.FC<T> = ({t}) => {
         })}
       </Place>
       <Layer v={v} d={1}>
-        <Man t={t} id="dmitri_host" o={1 - pr(t, wd(0, 'One') - 0.2, flames - 0.4) + pr(t, els - 0.9, els - 0.4)} x={440} y={1075} gh={700} mood={t > els ? 'happy2' : t > flames ? 'shock' : 'happy'} lx={0.4} a={sn(t, 3) * 1} />
+        <Man t={t} id="dmitri_host" x={440} y={1075} gh={700} mood={t > els ? 'happy2' : t > flames ? 'shock' : 'happy'} lx={0.4} a={sn(t, 3) * 1} />
       </Layer>
       <Motes t={t} n={30} c="#fff4c8" r={3.4} o={0.6} />
       <Pop t={t} a={0.6} b={3.0} x={960} y={160} s={110} c={GOLD}>
@@ -505,6 +505,10 @@ const S5: React.FC<T> = ({t}) => {
       <Glints t={t} a={str} x={1350} y={560} r={260} n={10} />
       {/* the name cards, close up */}
       <BigCard x={mix(1390, 600, land)} y={mix(470, 395, land)} w={700} h={420} s={card * mix(1, 0.27, land)} rot={sn(t, 5) * 1.2 * (1 - land) - 6 * land}>
+        {/* a card for a guest nobody has met: a question mark, until the name is written */}
+        <text y={60} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={200} fill="#d9a93c" opacity={0.55 * (1 - pr(t, eka - 0.3, eka))} transform={`rotate(${sn(t, 1.6) * 4} 0 0)`}>
+          ?
+        </text>
         <g opacity={pr(t, wd(5, 'Sanskrit') - 0.1, wd(5, 'Sanskrit') + 0.3)}>
           <text y={-140} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={46} fill="#8a5a1a">
             Sanskrit · संस्कृत
@@ -1289,16 +1293,16 @@ const S13: React.FC<T> = ({t}) => {
         </g>
         <Glints t={t} a={falls + 0.2} x={ix} y={iy} r={140} />
       </Cloth>
-      <Pop t={t} a={y13 - 0.3} b={hen + 0.3} x={960} y={130} s={110} c={GOLD}>
+      <Pop t={t} a={y13 - 0.3} b={hen - 0.15} x={960} y={130} s={110} c={GOLD}>
         1913
       </Pop>
-      <Ribbon t={t} a={hen} b={num - 0.2} x={960} y={130} s={46}>
+      <Ribbon t={t} a={hen + 0.05} b={num - 0.2} x={960} y={130} s={46}>
         Henry Moseley
       </Ribbon>
       <Pop t={t} a={at} b={io - 0.4} x={960} y={1000} s={92} c="#fff" edge={ROSE}>
         atomic number
       </Pop>
-      <g opacity={pr(t, mod - 0.3, mod + 0.2)}>
+      <g opacity={pr(t, mod - 0.05, mod + 0.2)}>
         <rect x={420} y={968} width={1080} height={96} rx={48} fill="#fffaf0" stroke={GOLD} strokeWidth={6} opacity={0.92} />
       </g>
       <Pop t={t} a={mod} b={LE(13) + 0.6} x={960} y={1016} s={66} c={NAVY} edge="#fffaf0">
@@ -1377,12 +1381,12 @@ export const SCENES: Scene[] = [
   {C: S4, k: 'zoom'},
   {C: S5, from: ['#fff2c0', 960, 540]},
   {C: S6, from: ['#ffd23a', 1300, 470]},
-  {C: S7, k: 'dis'},
+  {C: S7, from: ['#fff6e0', 1240, 560]},
   {C: S8, from: ['#3c7fb8', 960, 540]},
   {C: S9, k: 'zoom'},
   {C: S10, from: ['#ffd23a', 1300, 400]},
   {C: S11, from: ['#d6c4ff', 1180, 460]},
-  {C: S12, k: 'dis'},
+  {C: S12, from: ['#fff2c0', 1300, 640]},
   {C: S13, from: ['#e0607e', 960, 540]},
   {C: S14, from: ['#ffd23a', 960, 540]},
 ];
