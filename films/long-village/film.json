@@ -1,19 +1,58 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Why Did This Village Grow in One Long Line?",
  "chapter": "12-legy2-02",
- "topic": "",
+ "topic": "Rural settlements - types and distribution",
  "language": "en",
- "voice": "american-male",
+ "voice": "indian-male",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "ending": 7.5,
+ "concepts": [
+  "Water, land, safety and social reasons decide where houses stand",
+  "Four types of rural settlement: clustered, semi-clustered, hamleted and dispersed",
+  "Why a settlement grows in a line",
+  "How a crossing turns the end of a village into a town"
+ ],
+ "mustSay": [
+  "clustered settlement",
+  "hamleted settlement",
+  "semi-clustered",
+  "caste",
+  "dispersed settlement",
+  "levee",
+  "linear settlement",
+  "services"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.6,
+  "0": 0.9,
+  "2": 0.8,
+  "7": 0.8,
+  "8": 1.1,
+  "11": 0.9,
+  "12": 0.9,
+  "19": 1.1,
+  "21": 0.8
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny, dry-witted animated road story about a young postman on an electric scooter, no vocals, 108 BPM, G major. Light tabla and hand percussion, plucked strings, bansuri flute, clarinet, pizzicato, soft marimba. 0-28s curious and jaunty, setting off with a parcel and a clock to beat; 28-60s bouncy and playful, a hopeful little fanfare that keeps being wrong; 60-69s settles; 69-84s quiet, plain and respectful, a few held string notes, no percussion and no jokes; 84-105s light and climbing, tiptoe pizzicato, then a thoughtful stop; 105-128s the pieces gather, then a wide warm opening as a river comes into view; 128-157s flowing and steady, one phrase repeated and growing longer each time; 157-188s brisk scooter ride, busy market colours; 188-198s a ticking clock, then everything holds its breath; 198-215s a tender turn; 215-245s warm, generous and funny, the hopeful fanfare returns and is right at last, ending on a soft bell.",
+  "dips": [
+   {
+    "from": "8:start",
+    "to": "8:end",
+    "level": 0.35
+   },
+   {
+    "from": "12:line",
+    "to": "12:end",
+    "level": 0.5
+   },
+   {
+    "from": "19:postmark",
+    "to": "19:end",
+    "level": 0.4
+   }
+  ]
  }
 }

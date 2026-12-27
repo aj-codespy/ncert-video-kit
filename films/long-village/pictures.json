@@ -1,5 +1,128 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "marigold yellow as the hero colour, clear sky blue, coral, fresh leaf green, soft lilac, crisp white, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "TOP ROW: six drawings of KABIR. BOTTOM ROW: two drawings of NANI, then THE WOMAN, THE HILL MAN, THE TEA SELLER, THE SCHOOLGIRL. KABIR: a slim young Indian man of twenty-three, thick wavy black hair swept to one side, clean-shaven, a marigold-yellow zip jacket with the sleeves pushed up to the elbows over a white T-shirt, navy trousers, white sneakers, a plain coral-red canvas messenger bag worn across his chest and resting on his right hip. NANI: a small, upright, lively Indian woman of eighty, silver-white hair in a neat low bun, a sky-blue cotton saree with a white border, a white blouse, small gold earrings, tan sandals; clearly shorter than Kabir. THE WOMAN: a tall Indian woman of about thirty-five, long black hair in one thick plait over her shoulder, a coral-pink kurta with white embroidery, white trousers, a white scarf, tan sandals. THE HILL MAN: a sturdy cheerful Indian man of about fifty-five, short grey hair, a trim grey moustache, a lilac knitted waistcoat over a white shirt, navy trousers, brown walking shoes. THE TEA SELLER: a round-faced smiling Indian man of about forty, short black hair, a white short-sleeved shirt, a sunny-yellow apron, dark-blue trousers, black shoes. THE SCHOOLGIRL: a confident Indian girl of fourteen, black hair in a high ponytail, a white shirt, a navy pinafore dress, white socks, navy shoes, a small orange backpack. Everybody is polished, well groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean modern clothes. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty: no letters, boxes, cups, pots, vehicles, stools or furniture drawn. No writing or badges on any clothes. Clear gaps between arms and body. No green anywhere. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "ride",
+     "draw": "Kabir, seen from the side facing right, sitting upright as if on a scooter, knees bent at a right angle, both feet flat and level in front of him, both arms stretched forward with the fists closed as if holding handlebars; no scooter and no seat drawn"
+    },
+    {
+     "name": "read",
+     "draw": "Kabir, standing, turned three-quarters to the right, head bent a little, both hands raised in front of his chest with thumbs and fingertips together as if holding up a small card to read it, puzzled"
+    },
+    {
+     "name": "run",
+     "draw": "Kabir, seen from the side running to the right at full speed, one long stride, both forearms held out flat in front of him with palms up as if carrying a wide flat box"
+    },
+    {
+     "name": "look",
+     "draw": "Kabir, standing on tiptoe, turned three-quarters to the right, one hand flat above his forehead to shade his eyes, leaning forward, the other arm stretched out behind him for balance"
+    },
+    {
+     "name": "shock",
+     "draw": "Kabir, facing the viewer, leaning back on his heels, shoulders up, both arms out to the sides with the fingers spread wide, caught by surprise"
+    },
+    {
+     "name": "sit",
+     "draw": "Kabir, turned three-quarters to the right, sitting as if on a low wall, one elbow on his knee and his chin on that hand, the other hand resting on his other knee, thinking hard; no wall drawn"
+    },
+    {
+     "name": "nani",
+     "draw": "Nani, facing the viewer, both arms opened wide in welcome, delighted, one foot a little forward"
+    },
+    {
+     "name": "nanigive",
+     "draw": "Nani, seen three-quarters facing left, one arm stretched forward with thumb and fingertips together as if handing over a small card, the other hand on her hip, amused"
+    },
+    {
+     "name": "wellwoman",
+     "draw": "the woman, standing, turned three-quarters to the left, looking back over her shoulder towards the viewer, one hand on her hip, the other arm hanging a little away from her body with the fingers curled as if holding a handle"
+    },
+    {
+     "name": "sockman",
+     "draw": "the hill man, standing, turned three-quarters to the left, one arm raised high in a friendly wave, the other arm held out in front of him with thumb and finger pinched together as if holding up a small piece of cloth"
+    },
+    {
+     "name": "teaman",
+     "draw": "the tea seller, standing, facing the viewer, one arm raised high and the other held low, both with curled fingers as if pouring tea from a great height, very proud of it"
+    },
+    {
+     "name": "schoolgirl",
+     "draw": "the schoolgirl, standing, facing the viewer, one arm stretched straight out to the right pointing with an open hand, the other hand on the strap of her backpack, friendly and sure of herself"
+    }
+   ]
+  },
+  {
+   "name": "villages",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "wellsquare",
+     "inset": 0.03,
+     "draw": "a beautiful, well-kept village on dry golden land under a clear blue sky, seen straight on: tall white and pale-peach houses with sky-blue doors and flat roofs standing wall to wall in a tight half circle around a wide EMPTY paved square of pale stone; pots of bright flowers on the roofs; on the right, far behind the houses, a high flat-topped rock with a tight crown of small white houses along its top; flat pale paving across the bottom quarter, completely clear, no well"
+    },
+    {
+     "name": "fields",
+     "inset": 0.03,
+     "draw": "wide flat fresh-green farmland on a sunny morning seen from a little above eye level: neat rectangular fields of green and yellow, a few round shady trees, a smooth pale lane running straight across the bottom quarter from the left edge to the right edge, a very big blue sky with small white clouds, wide EMPTY open fields in the middle, no houses, no signs",
+     "blur": 9
+    },
+    {
+     "name": "hills",
+     "inset": 0.03,
+     "draw": "fresh green hills in bright sunshine seen from the side: many narrow curved terraces of yellow and green fields, one long pale stone stairway zigzagging from the bottom left up to the top right, a broad flat grassy ledge with a low stone wall across the bottom quarter, far away below on the left a wide shining river winding across a flat plain, blue sky, no houses"
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "one single straight row of pretty two-storey village houses seen exactly side-on, standing side by side along a road on top of a low raised bank: white, peach, lemon and pale-pink walls, carved wooden balconies, tiled roofs, flowering trees between them; behind and below the houses a glimpse of flat green rice fields; a smooth pale straight road across the bottom quarter, running level from the left edge to the right edge, no vehicles, no signs, no numbers"
+    }
+   ]
+  },
+  {
+   "name": "river",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "air",
+     "inset": 0.03,
+     "draw": "a view from high in the air over a sunny plain, seen at a slant: one wide calm blue river flowing right across the picture from the left edge to the right edge in a single very gentle curve through the lower third; directly above the river a long, narrow, slightly raised strip of pale sandy ground follows the bank from edge to edge, completely EMPTY; beyond it a patchwork of bright green rice fields up to a hazy horizon with soft hills; no houses, no roads, no bridge"
+    },
+    {
+     "name": "crossing",
+     "inset": 0.03,
+     "draw": "a cheerful, clean small-town crossroads on a bright day seen straight on: two smooth pale roads meeting in the middle, modern two-storey shops in white, coral and lemon with big glass windows, striped awnings and completely BLANK signboards on both sides, trees and flower beds, a graceful white bridge over a blue river in the background, wide EMPTY road across the bottom quarter, no vehicles, no petrol pump"
+    },
+    {
+     "name": "ferry",
+     "inset": 0.03,
+     "draw": "a sunny riverside street seen straight on: exactly in the middle one small, old, charming one-storey sky-blue house with a white wooden door, a tiled roof and pots of flowers, squeezed between two tall modern buildings of white stone and glass with completely BLANK signboards; at the far right broad old stone steps lead down towards the viewer to the edge of a blue river in the bottom right corner; a wide clear pale pavement and road across the bottom quarter, no people, no vehicles"
+    },
+    {
+     "name": "postroom",
+     "inset": 0.03,
+     "draw": "a bright, elegant, modern small post office sorting room seen straight on: white walls, a tall window at the left with rain clouds clearing and sunshine coming in, a wall of light-wood pigeonholes in the middle distance holding a few plain blank envelopes, a brass lamp, green plants, a very large white table running across the whole bottom third, its top completely clear and empty, no writing anywhere",
+     "blur": 9
+    }
+   ]
+  }
+ ]
 }
