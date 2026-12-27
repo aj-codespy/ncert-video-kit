@@ -67,7 +67,7 @@ Read in the edition above, as text: sections 6.7, 6.8, 6.11 and 6.12, the summar
 
 - He: 120 kg × 0.5 m = **60**. She: 30 kg × 2 m = **60**. These are kg × m. As real moments: 120 × 9.8 × 0.5 = 588 N m and 30 × 9.8 × 2 = 588 N m. The 9.8 is the same on both sides, so it can be left out: that is what the small label says.
 - Before, at the two ends: 120 × 2 = 240 against 30 × 2 = 60.
-- With the pivot 0.6 m high and 2 m on each side, the plank tips by about 17° and her end is 1.2 m above the lawn.
+- With the pivot 0.9 m high and 2 m on each side, the plank tips by about 12° and her end is 1.3 m above the lawn.
 - On a tilted plank both distances shrink by the same factor (cos of the angle), so the balance does not change.
 
 **The chair.** Nothing here is spoken. It is for the drawing.
@@ -159,7 +159,7 @@ Words in *italics* are the spoken words that start a move; `names` are painted p
 - Joke with the sound off: the pigeon looks at the ice cream. She moves it to her other side.
 
 **10** (11 s): the third
-- `sky`: on *in* `perch` calls down through a cloud. On *sky* the camera pulls back, and back, to `garden`: her end is only 1.2 m up. The cloud was the steam of a gardener's tea-urn
+- `sky`: on *in* `perch` calls down through a cloud. On *sky* the camera pulls back, and back, to `garden`: her end is only 1.3 m up. The cloud was the steam of a gardener's tea-urn
 - `garden`, from the front of the plank: on *slides* `astride` shuffles in, bump by bump, his arrow the same length all the time, only nearer the middle; a tape reads 2, 1.5, 1, 0.5
 - On *level* the plank comes up, overshoots, settles. The bubble of a brass spirit level on the pivot runs to the middle and stops
 - Joke with the sound off: his jacket stays behind at the far end for a moment and has to catch up.
