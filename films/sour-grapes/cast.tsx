@@ -455,15 +455,28 @@ export const Spool: React.FC<{x: number; y: number; s?: number; c?: string}> = (
 );
 /** a square peg seen from the side, turned by `a` quarter turns */
 export const Peg: React.FC<{x: number; y: number; a: number; s?: number}> = ({x, y, a, s = 1}) => {
-  const k = Math.abs(Math.cos(a * Math.PI)) * 0.6 + 0.4;
+  // a square peg turning about its own axis: its two visible faces slide round
+  const g = (a * Math.PI) / 2,
+    c = Math.cos(g),
+    si = Math.sin(g),
+    w = 24,
+    f1 = Math.abs(c) * w,
+    f2 = Math.abs(si) * w;
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round">
-      <rect x={-14 * k - 6} y={-60} width={(14 * k + 6) * 2} height={60} fill="url(#gWood)" stroke={INK} strokeWidth={3} />
-      <path d={`M${-14 * k - 6 + 6} -56V-4`} stroke="#ffd9a0" strokeWidth={3} opacity={0.4 + 0.4 * k} />
-      <ellipse cy={-60} rx={14 * k + 6} ry={6} fill="#e0a868" stroke={INK} strokeWidth={3} />
+      <rect x={-(f1 + f2) / 2} y={-70} width={f1} height={70} fill="#e8475f" stroke={INK} strokeWidth={3} />
+      <rect x={-(f1 + f2) / 2 + f1} y={-70} width={f2} height={70} fill="#a8263c" stroke={INK} strokeWidth={3} />
+      <rect x={-(f1 + f2) / 2 + 3} y={-66} width={4} height={60} fill="#fff" opacity=".4" />
+      <path d={`M${-(f1 + f2) / 2} -70L${-(f1 + f2) / 2 + 8} -80H${(f1 + f2) / 2 + 8}L${(f1 + f2) / 2} -70Z`} fill="#ff8a9c" stroke={INK} strokeWidth={3} />
     </g>
   );
 };
+/** a warm wash of light over a darker painting, to keep the film bright */
+export const Lift: React.FC<{o?: number}> = ({o = 0.14}) => (
+  <g style={{mixBlendMode: 'screen'}}>
+    <rect x={-100} y={-100} width={2120} height={1280} fill="#fff1d6" opacity={o} />
+  </g>
+);
 /** a pointing arrow drawn as a thick curved stroke */
 export const Curve: React.FC<{d: string; p: number; c?: string; w?: number}> = ({d, p, c = MARI, w = 16}) =>
   p <= 0 ? null : (
@@ -505,7 +518,7 @@ export const MumFrame: React.FC<{x: number; y: number; s?: number; a?: number}> 
 export const GrapeTower: React.FC<{t: number; x: number; y: number; s?: number; pick?: number}> = ({t, x, y, s = 1, pick = 0}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round">
     <ellipse cy={6} rx={150} ry={16} fill="#3a2a30" opacity=".25" />
-    <rect x={-12} y={-560} width={24} height={560} fill="url(#gSilver)" stroke="#4a5560" strokeWidth={4} />
+    <rect x={-12} y={-640} width={24} height={640} fill="url(#gSilver)" stroke="#4a5560" strokeWidth={4} />
     {[0, 1, 2, 3].map((i) => {
       const yy = -90 - i * 140,
         w = 150 - i * 30;
