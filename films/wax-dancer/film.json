@@ -1,19 +1,53 @@
 {
- "title": "Your title: a question a student would really ask",
+ "title": "Why Must the Wax Vanish before the Statue Can Exist?",
  "chapter": "11-kefa1-07",
- "topic": "",
+ "topic": "The Lost-wax Process",
  "language": "en",
- "voice": "american-male",
+ "voice": "british-female",
  "speed": 1.05,
  "look": "bright",
- "budget": 1,
- "concepts": [],
- "mustSay": [],
+ "budget": 2,
+ "concepts": [
+  "A bronze figure is cast, not carved: metal is poured into an empty space",
+  "Wax makes that space inside a clay mould",
+  "Solid or hollow: a clay core saves metal",
+  "The wax must leave before the bronze can take its place"
+ ],
+ "mustSay": [
+  "bronze",
+  "beeswax",
+  "cast",
+  "mould",
+  "solid",
+  "hollow",
+  "core",
+  "lost-wax casting"
+ ],
  "pauses": {
-  "default": 0.7
+  "default": 0.5,
+  "0": 0.8,
+  "1": 0.8,
+  "4": 0.7,
+  "9": 0.7,
+  "11": 0.9,
+  "12": 0.7,
+  "14": 1.0,
+  "15": 0.8,
+  "19": 0.8
  },
  "music": {
-  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
-  "dips": []
+  "prompt": "Instrumental underscore for a warm, dry, witty animated art-history story, 104 BPM, G major, no vocals. Pizzicato strings, marimba, light bamboo flute, soft hand percussion, upright bass, a small ankle-bell shimmer now and then. 0-15s curious and proud, tiptoe pizzicato; 15-60s bright and scheming, light shaker; 60-125s playful clockwork, building and wrapping, warm mallets; 125-150s mock-serious, a polite standoff, sparse plucks; 150-175s tender and flowing, flute melting downwards, then a held near-silence; 175-190s very hushed, one low soft string note; 190-215s growing, bright taps and small cymbal; 215-245s radiant, sunny, resolved, with a cheeky last pluck.",
+  "dips": [
+   {
+    "from": "14:nothing",
+    "to": "14:end",
+    "level": 0.4
+   },
+   {
+    "from": "15:start",
+    "to": "15:end",
+    "level": 0.35
+   }
+  ]
  }
 }

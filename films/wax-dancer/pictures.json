@@ -1,5 +1,110 @@
 {
- "palette": "clear sky blue, sunny yellow, fresh leaf green, coral, crisp white, navy for small accents",
+ "palette": "warm honey gold as the hero colour, soft terracotta, clear sky blue, cream and crisp white, fresh coral, navy for small accents",
  "look": "bright",
- "sheets": []
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "rows": 2,
+   "size": "4K",
+   "shadows": true,
+   "peel": 0.6,
+   "about": "Two characters with fixed looks. THE WAX DANCER: an invented figurine of a grown-up classical dancer, sculpted entirely from smooth honey-gold beeswax. Skin, hair, clothes and ornaments are all the same warm honey-gold wax, told apart only by soft light and shadow, with no other colour on her. She is fully dressed: a high-necked blouse with sleeves to the elbow, a long dance costume down to the ankles with one neat fan of pleats hanging in front from the waist, a broad plain waistband and a sash over one shoulder. Hair in a tidy round bun with a ring of plain small round flowers, round earrings, plain bangles, smooth plain ankle bands. Exactly two arms and two legs. No crown, no halo, no weapon, no lotus, no religious symbol. MEHER: an Indian woman sculptor of about thirty, tall, black hair in a neat low ponytail, small gold ear studs, a crisp white cotton shirt with the sleeves down and buttoned at the wrist, a long terracotta-coloured leather apron to below the knee, slim navy trousers, closed tan leather boots. Nobody holds any object. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "dance",
+     "draw": "the wax dancer facing the viewer in her dance pose, feet close together and flat with the heels touching, knees slightly bent, the fan of pleats fully open in front, her right arm curved high above her head with the little finger lifted, her left arm stretched out to the side at shoulder height with the palm down, wide clear gaps between arms and head, proud"
+    },
+    {
+     "name": "gasp",
+     "draw": "the wax dancer turned three-quarters to the right, leaning back on one foot, both hands flat against her cheeks, elbows wide, shocked"
+    },
+    {
+     "name": "sit",
+     "draw": "the wax dancer seen from the side facing right, sitting very upright on an invisible seat, knees bent at a right angle, ankles together, both hands folded in her lap, prim and satisfied"
+    },
+    {
+     "name": "sneak",
+     "draw": "the wax dancer seen from the side facing right, tiptoeing away with one knee lifted high, shoulders up, elbows bent, both hands hanging in front of her chest"
+    },
+    {
+     "name": "work",
+     "draw": "Meher seen from the side facing right, leaning forward a little, both hands stretched out in front of her at waist height, fingers gently curved as if shaping something small on a table"
+    },
+    {
+     "name": "tell",
+     "draw": "Meher facing the viewer, turned slightly to the left, one hand open and held out to the side at chest height as if presenting something, the other arm relaxed, calm and amused"
+    },
+    {
+     "name": "hush",
+     "draw": "Meher facing the viewer, one finger held upright in front of her lips, the other hand raised flat with the palm out, shoulders lifted, keeping everybody quiet"
+    },
+    {
+     "name": "pour",
+     "draw": "Meher seen from the side facing right in the same shirt, apron, trousers and boots, now also wearing thick silver-grey heat-proof gloves up to the elbow, standing firmly with one foot forward, both arms stretched forward and slightly down, both fists closed as if round a long horizontal bar, head upright and well back"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "studio",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an elegant modern sculptor's studio on a sunny morning seen straight on: white walls, tall windows on the far left with trees outside, pale wooden shelves with plain round clay bowls and small abstract shapes on the far right, a wide EMPTY white wall in the middle, one long pale wooden worktable running across the whole bottom quarter, its top completely clear"
+    },
+    {
+     "name": "sill",
+     "inset": 0.03,
+     "draw": "a huge sunny window seen from inside at the height of its sill: a wide smooth pale stone sill across the bottom quarter, completely clear, light curtains drawn aside at the edges, beyond the glass a bright garden with coral bougainvillea and a big blue sky, strong golden sunlight pouring in"
+    },
+    {
+     "name": "yard",
+     "inset": 0.03,
+     "lit": true,
+     "draw": "a clean, beautiful open-air foundry courtyard on a bright day seen side-on: a neat rounded brick kiln with a dark arched mouth on the far right, white walls, a tall shady tree, terracotta planters, a tidy bed of pale sand set into the floor in the middle, smooth pale stone floor across the bottom quarter, wide empty middle, no fire, no tools"
+    },
+    {
+     "name": "lobby",
+     "inset": 0.03,
+     "draw": "the grand airy lobby of a brand-new dance school seen straight on at midday: glass walls from floor to ceiling on both sides with blue sky and palms outside, a curved white staircase far behind on the left, pale terrazzo floor with a soft reflection across the bottom quarter, a wide EMPTY cream wall in the middle, slim brass details, fresh plants"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "coach",
+     "inset": 0.03,
+     "draw": "the inside of an imaginary railway coach made entirely of smooth warm terracotta clay, seen side-on: softly rounded clay walls and ceiling, one single wide clay seat in the middle, EMPTY, one closed rounded clay door on the far right, a big round window behind the seat glowing with peach-coloured daylight, smooth clay floor across the bottom quarter, bright, cosy and clean"
+    },
+    {
+     "name": "claywall",
+     "inset": 0.03,
+     "draw": "a bright sunlit cut through very thick smooth clay, like a tall pale terracotta cliff cut perfectly flat and facing the viewer, soft layers of peach and cream clay visible at the left and right edges and along the top, the whole wide middle one plain smooth EMPTY flat clay surface, a flat pale ledge across the bottom quarter"
+    },
+    {
+     "name": "waxland",
+     "inset": 0.03,
+     "draw": "a dreamy bright landscape made of glossy honey-gold beeswax: smooth rounded golden hills like melted candles on the left and right, thick golden drips hanging from the top edge, a wide calm pool of clear pale-blue water in the middle, blue sky with small white clouds, a smooth golden wax shore across the bottom quarter"
+    },
+    {
+     "name": "potland",
+     "inset": 0.03,
+     "draw": "a cheerful fantasy landscape whose hills are huge heaps of old but polished copper and brass cooking pots, round pans and lids, shining in the sun on the left and right, a smooth empty golden road winding between them from the far background to the front, big blue sky with white clouds, flat smooth golden ground across the bottom quarter"
+    }
+   ]
+  }
+ ]
 }
