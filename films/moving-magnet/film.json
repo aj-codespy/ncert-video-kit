@@ -1,0 +1,42 @@
+{
+ "title": "Why Does a Magnet Do Nothing Until You Move It?",
+ "chapter": "12-leph1-06",
+ "topic": "Magnetic Flux, Faraday's Law, Lenz's Law and the AC Generator",
+ "concepts": [
+  "Magnetic flux",
+  "Faraday's law: only a change of flux gives an EMF",
+  "Lenz's law: the current opposes the change",
+  "The AC generator: a turning coil keeps the flux changing"
+ ],
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "budget": 1.0,
+ "ending": 7.5,
+ "look": "bright",
+ "mustSay": [
+  "magnetic field",
+  "magnetic flux",
+  "induced EMF",
+  "electromagnetic induction",
+  "Faraday's law",
+  "Lenz's law",
+  "induced current",
+  "opposes the change",
+  "alternating current",
+  "AC generator"
+ ],
+ "pauses": {
+  "default": 0.6,
+  "2": 1.1,
+  "3": 0.9,
+  "13": 0.8,
+  "15": 0.9,
+  "17": 0.4,
+  "18": 1.0
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, deadpan family comedy about a lazy boy who has to power a birthday party, no vocals, 112 BPM, C major. Light swing with upright bass, brushed snare, clarinet, muted trumpet, vibraphone, hand claps and small doorbell chimes. 0-10s party band winds down like a tired record, then one lonely bass; 10-45s lazy tiptoe with ticking woodblock and two short stops; 45-90s clear, curious, sparkling vibraphone with a doorbell motif; 90-130s cheeky tug of war between trumpet and bass; 130-165s waltzing round and round, bright and rising, like a revolving door; 165-200s fast, galloping, joyful climb; 200-210s big brass birthday fanfare, sudden stop, start again; 210-235s warm, satisfied swing ending on one clean chord and a single doorbell ding.",
+  "dips": []
+ }
+}

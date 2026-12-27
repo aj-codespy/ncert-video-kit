@@ -1,0 +1,21 @@
+The lights have just died at Grandma's birthday party. Only two things in this room can bring them back. A magnet, doing nothing. And a boy, also doing nothing. Which one moves first?
+Grandma walks in at six. He had one job. A giant seventy, made of bulbs, must light up as she opens the door. It is ten to six.
+Under the sofa is his physics project. A strong magnet, sitting inside a coil of wire, joined to one small bulb. He puts it on the table, and waits for science.
+Nothing. The magnet is strong. The coil is perfect. The bulb could not be less interested. What is missing?
+He stretches for a samosa, and knocks the magnet out. The bulb blinks. He pushes it back in. Blink. He leaves it there. Dark. This may involve moving.
+Around the magnet is a magnetic field. The amount of field passing through the coil is called magnetic flux. Think of it as guests in a room.
+Now, the bell on the door. A full room does not ring it. It rings when somebody comes in, or goes out. It only cares about change.
+So does the coil. Change the flux, and you get a voltage, called an induced EMF. The bulb closes the loop, so a current flows. This is electromagnetic induction.
+How loud is the bell? Ask Faraday's law. The faster the flux changes, the bigger the EMF. Slow push, faint glow. Fast push, bright flash. More turns of wire help too.
+So he shakes the magnet. In, out. But that lights one bulb. The sign has two hundred. It is five to six, and his arm has resigned.
+But something is fighting him. He pushes the magnet in, and the coil pushes back. He pulls it out, and the coil pulls it back. Just like his aunt at the door.
+You arrive, and she says, you are late, go home. You leave, and she says, nobody leaves before cake. That is Lenz's law. The induced current opposes the change in flux that made it.
+It has to. If the coil helped him, one push would make light for ever, for free. But nature does not do free. His arm is paying for this light.
+Then, a car horn. Grandma is early. He needs a flux that never stops changing. What lets people in and out all day, and never gets tired? A revolving door.
+So turn the coil. Facing the field, it catches plenty. Edge on, it catches none. Keep it spinning, and the flux keeps changing. Now, something that spins.
+His uncle has an exercise bike. It has been holding coats since the day it was bought.
+Off go the coats. On goes the coil, between two magnets. He pedals. Every half turn, the current changes direction. That is alternating current, from an AC generator.
+But when he plugs in the sign, the pedals turn heavy. Lenz's law again. More light, more work. The door handle moves. He pedals like a boy who has never seen a sofa.
+The door opens. Seventy! Grandma gasps. Everybody cheers. So the boy stops, to take a bow. Dark. Keep moving, shouts the party.
+The power comes back, and he falls on the sofa. Far away, falling water or steam is turning a generator, so he can sit down.
+The magnet? Back in its coil, doing nothing. It was never the magnet that lit the party. It was the change.

@@ -1,0 +1,117 @@
+{
+ "palette": "marigold yellow as the hero colour, polished copper, fresh turquoise, clean ivory, clear sky blue, with small accents of fuchsia pink and navy",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Three people with fixed clothes. THE BOY (seven drawings): an Indian boy of seventeen, tall and slim, stylish thick wavy black hair, a marigold-yellow knee-length silk kurta with a small ivory collar and sleeves neatly rolled to the elbow, slim ivory trousers, tan leather loafers, no watch. THE AUNT (two drawings): an elegant Indian woman of about forty-five, sleek black hair in a low bun, a fuchsia-pink silk saree with a slim gold border, an ivory blouse, gold drop earrings, flat gold sandals. THE GRANDMOTHER (one drawing): a graceful Indian woman of seventy, silver hair in a neat bun, an ivory silk saree with a wide marigold border, a marigold blouse, a pearl necklace, flat ivory sandals. Everyone is polished, well-groomed, good-looking and stylish; warm natural skin, big round head, neat hair, clean elegant clothes. The same person is identical in face, size, hair and clothes in every drawing. All hands are empty: no props, bags or furniture drawn. Clear gaps between arms and body. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "boylounge",
+     "draw": "the boy lounging as if on an invisible sofa, seen from the side facing right, leaning far back, legs stretched out long and crossed at the ankles, both hands behind his head, perfectly comfortable, no sofa drawn"
+    },
+    {
+     "name": "boyreach",
+     "draw": "the boy sitting as if on an invisible sofa, seen from the side facing right, stretching lazily forward with one arm reaching out as far as it will go, fingers spread, the rest of him refusing to get up, no sofa drawn"
+    },
+    {
+     "name": "boypush",
+     "draw": "the boy standing, seen exactly from the side facing right, feet apart, leaning forward, both arms stretched forward at chest height with closed fists as if pushing a short thick rod into something"
+    },
+    {
+     "name": "boytired",
+     "draw": "the boy standing, turned three-quarters to the right, bent forward, one hand on his knee, the other arm hanging down limp like a wet noodle, exhausted"
+    },
+    {
+     "name": "boyidea",
+     "draw": "the boy standing up very straight, turned three-quarters to the right, one arm raised with a pointing finger, the other hand open at his side, a sudden brilliant idea"
+    },
+    {
+     "name": "boypedal",
+     "draw": "ONLY the upper body of the boy, cut off cleanly at the hips with no legs at all, seen exactly from the side facing right, leaning forward as if racing on an exercise bike, both arms stretched forward and slightly down with closed fists as if gripping a handlebar, very determined, no bike drawn"
+    },
+    {
+     "name": "boybow",
+     "draw": "the boy standing, turned three-quarters to the right, taking a deep theatrical bow, one arm folded across his waist, the other swept out wide behind him, delighted with himself"
+    },
+    {
+     "name": "auntstop",
+     "draw": "the aunt standing, seen from the side facing left, one arm stretched straight out with a flat palm up like a traffic officer stopping someone, the other hand on her hip, chin high"
+    },
+    {
+     "name": "auntpull",
+     "draw": "the aunt standing, seen from the side facing left, leaning far back on her heels, both arms stretched forward with closed fists as if pulling someone back by the sleeve, determined"
+    },
+    {
+     "name": "grandma",
+     "draw": "the grandmother standing, facing the viewer, both arms thrown up high and wide, palms open, overjoyed"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "party",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an elegant modern Indian living room dressed for a birthday party, seen straight on in golden late-afternoon sunshine: tall glass doors to a garden behind, ivory walls, marigold flower garlands, turquoise and copper balloons, a buffet table with white cloth far at the left, a large EMPTY ivory wall in the centre, a wide pale marble floor across the bottom quarter, no sofa in front"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a grand sunny entrance hall seen straight on from the inside: a very wide double front door in turquoise with polished brass handles in the centre, both doors closed, garlands of marigolds around the frame, tall windows on both sides, potted palms, a wide pale stone floor across the bottom quarter"
+    },
+    {
+     "name": "den",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a stylish bright home study and exercise corner seen side-on: big windows with a garden view, light oak shelves with a few plants, a rolled yoga mat, an ivory wall, a wide EMPTY space in the middle of a pale wooden floor that fills the bottom quarter, no exercise machine drawn"
+    },
+    {
+     "name": "gate",
+     "inset": 0.03,
+     "draw": "the front of a beautiful modern Indian white house seen side-on in bright late-afternoon sun: an open copper-coloured garden gate at the left, clipped hedges, bougainvillea in flower, blue sky, a smooth wide pale driveway across the bottom quarter, no cars"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "coilworld",
+     "inset": 0.03,
+     "draw": "a dreamy bright world inside a giant coil of copper wire, looking straight along its axis: huge shining copper rings one behind another like a round tunnel, sky-blue and ivory light pouring in from the far open end, an EMPTY centre, a smooth pale floor across the bottom quarter"
+    },
+    {
+     "name": "ballroom",
+     "inset": 0.03,
+     "draw": "a cheerful fantasy ballroom seen straight on: perfectly round copper arches like the turns of a coil, a round open doorway at the far left with a small brass bell hanging above it without writing, ivory walls, turquoise curtains, sunlight from high windows, a very wide EMPTY polished floor across the bottom third"
+    },
+    {
+     "name": "revolve",
+     "inset": 0.03,
+     "draw": "the sunny lobby of a luxury hotel seen straight on: a tall round glass and brass drum for a revolving door in the centre, its inside completely EMPTY with no door panels drawn, bright garden light behind it, marble columns and palms at the sides, a wide pale marble floor across the bottom quarter"
+    },
+    {
+     "name": "dam",
+     "inset": 0.03,
+     "draw": "a magnificent white hydroelectric dam in a green sunny valley seen from the front: sheets of bright water falling, a rainbow in the spray, blue lake and mountains behind, a clean modern white power house with big round windows and no writing at the right, a wide flat pale terrace across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}
