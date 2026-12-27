@@ -233,7 +233,7 @@ test('script check: a slow opening, a flat middle, hard words and a long quotati
   assert.match(tips(['She said "one two three four five six seven eight nine ten" and left.'], {chapter: en}), /quotation of 10 words/);
 });
 
-test('Hindi: sentences end at the danda, and every word gets a time', scratch('zz-hindi', (dir) => {
+test('Hindi: sentences end at the danda, and every word gets a time', scratch('zz-hindi', async (dir) => {
   const id = allChapters().find((c) => c.book.subject === 'Hindi').id;
   run('new', id, 'zz-hindi');
   fs.writeFileSync(path.join(dir, 'script.txt'), 'यह पतंग उड़ती नहीं। क्यों?\nलेकिन हवा तो है।\n');
@@ -244,15 +244,18 @@ test('Hindi: sentences end at the danda, and every word gets a time', scratch('z
   assert.match(r.tip.join(), /No finished film/);
   assert.equal(run('time', 'zz-hindi', '--draft').status, 0);
   assert.deepEqual(read(path.join(dir, 'data/timing.json')).words.map((w) => w[1]), ['यह', 'पतंग', 'उड़ती', 'नहीं।', 'क्यों?', 'लेकिन', 'हवा', 'तो', 'है।']);
+  // scenes find Hindi words too
+  fs.writeFileSync(path.join(dir, 'scenes.tsx'), "import React from 'react';import {wd} from '@kit';const C = (l, w) => ({C: () => <rect x={wd(l, w)} />});export const SCENES = [C(0, 'उड़ती'), C(1, 'हवा')];");
+  assert.deepEqual((await checkScenes(open('zz-hindi'))).problems, []);
   assert.match(direction('British man', 'hi'), /Hindi/);
   assert.doesNotMatch(direction('British man', 'hi'), /British/);
 }));
 
 test('signs that the font does not have are named', scratch('zz-signs', async (dir) => {
   run('new', '7-gecu1-10', 'zz-signs');
-  fs.writeFileSync(path.join(dir, 'script.txt'), 'It costs ₹5 & “more” – हाँ.\n');
+  fs.writeFileSync(path.join(dir, 'script.txt'), 'It costs ₹5 & “more” – हाँ → √ā.\n');
   run('time', 'zz-signs', '--draft');
-  assert.deepEqual((await checkScenes(open('zz-signs'))).signs.filter((c) => !/\p{M}/u.test(c)).sort(), ['ह', '₹'].sort());
+  assert.deepEqual((await checkScenes(open('zz-signs'))).signs.sort(), ['→', '√'].sort());
 }));
 
 test('the brief is read in both ways of writing it', () => {
@@ -279,3 +282,26 @@ test('new films are bright, with an Indian cast, and a chapter that is taken is 
   assert.match(prompt(p, {kind: 'places', name: 'p', items: Array(4).fill({name: 'a', draw: 'a room'})}), /SUNLIT/);
   assert.ok(allFilms().some((f) => f.film === 'torch-chain' && f.chapter === '7-gecu1-03'));
 });
+
+// draws one real frame, so it needs a Chrome: the one the kit has already fetched, CHROME=/path, or the check on GitHub
+const chrome = process.env.CHROME || process.env.CI || fs.existsSync(path.join(ROOT, 'node_modules/.remotion'));
+test(
+  'Devanagari, conjuncts and the rupee sign come from the kit\'s own fonts in a real frame',
+  {skip: !chrome && 'no Chrome here: set CHROME=/path/to/chrome'},
+  scratch('zz-letters', (dir) => {
+    run('new', '7-gecu1-10', 'zz-letters');
+    fs.writeFileSync(path.join(dir, 'script.txt'), 'Letters.\n');
+    fs.copyFileSync(path.join(ROOT, 'kit/test/letters.tsx'), path.join(dir, 'scenes.tsx'));
+    assert.equal(run('time', 'zz-letters', '--draft').status, 0);
+    const l = run('look', 'zz-letters', '--at', '1', '--full');
+    assert.equal(l.status, 0, l.stdout + l.stderr);
+    const still = path.join(dir, 'work/stills/1.00.jpg');
+    if (process.env.KEEP) fs.copyFileSync(still, process.env.KEEP); // KEEP=/some/where.jpg npm test  saves the picture to look at
+    const px = spawnSync('ffmpeg', ['-v', 'error', '-i', still, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], {maxBuffer: 1e8}).stdout;
+    const names = ['fonts loaded', 'Devanagari from our font', 'four letters are four shapes', 'conjunct is joined', 'rupee from our font', 'Sanskrit in Latin letters', 'English unchanged'];
+    names.forEach((n, i) => {
+      const o = (820 * 1920 + 120 + i * 260) * 3;
+      assert.ok(px[o] < 80 && px[o + 1] > 170, `${n}: no (colour ${[...px.subarray(o, o + 3)]})`);
+    });
+  }),
+);
