@@ -745,7 +745,8 @@ const S6: React.FC<T> = ({t}) => {
             <g>
               <Host t={t} x={960} y={1000} s={0.74} warm={hot} mood={t < sugar ? 'calm' : hot ? 'laugh' : t > room ? 'worry' : 'happy2'} ly={t < room ? -0.5 : 0} hl={hot || t < room ? [-200, -300 + sn(t, 0.7) * 20] : [-150, -190]} hr={hot || t < room ? [200, -300 - sn(t, 0.7) * 20] : [150, -190]} />
               {fill(11, 600, 1320, L(6) + 0.1, hot ? 5 : 9)}
-              {hot && fill(18, 960 - wide / 2 + 60, 960 + wide / 2 - 60, room + 0.1, 21)}
+              {/* the warm room takes many more, well before the gas comes in */}
+              {hot && fill(18, 960 - wide / 2 + 60, 960 + wide / 2 - 60, sugar + 0.1, 21)}
               {/* no more room: these stay whole, at the bottom */}
               {!hot &&
                 t > sugar &&
