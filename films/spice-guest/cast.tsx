@@ -316,14 +316,14 @@ export const Scroll: React.FC<{x: number; y: number; w?: number; open?: number; 
         </g>
       ))}
       {seal > 0 && open > 0.6 && (
-        <g transform={`translate(${w * 0.32} ${h * 0.12}) scale(${seal * Math.min(1, w / 260)})`}>
+        <g transform={`translate(${w * 0.36} ${-h * 0.12}) scale(${seal * Math.min(1, w / 260)})`}>
           <path d="M-36 0Q-40 -30 -10 -38Q20 -44 34 -18Q46 10 20 32Q-8 44 -28 24Q-34 16 -36 0Z" fill="#c0262e" strokeWidth={4} />
           <circle r={22} fill="none" stroke="#7d1018" strokeWidth={3} />
           <path d="M-10 -6L0 -14L10 -6L6 8H-6Z" fill="#7d1018" stroke="none" />
         </g>
       )}
       {stamp && open > 0.6 && (
-        <text x={-w * 0.2} y={h * 0.3} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={w * 0.12} fill="#b8452e" stroke="none" transform={`rotate(-8 0 ${h * 0.3})`}>
+        <text x={-w * 0.04} y={h * 0.32} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={w * 0.125} fill="#b8452e" stroke="none" transform={`rotate(-8 0 ${h * 0.3})`}>
           {stamp}
         </text>
       )}
@@ -428,8 +428,12 @@ export const Bag: React.FC<{x: number; y: number; s?: number; a?: number; label?
     <path d="M-36 -98Q0 -84 36 -98" stroke="#a5452e" strokeWidth={8} fill="none" />
     <path d="M-50 -60Q-60 -30 -40 -12" stroke="#fff4d0" strokeWidth={6} fill="none" opacity={0.7} />
     {label && (
-      <text y={-34} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={34} fill="#7a3a10" stroke="none">
-        {label}
+      <text y={-50} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill="#7a3a10" stroke="none">
+        {label.split(' ').map((w, i) => (
+          <tspan key={i} x={0} dy={i ? 38 : 0}>
+            {w}
+          </tspan>
+        ))}
       </text>
     )}
   </g>

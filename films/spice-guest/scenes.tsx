@@ -493,8 +493,8 @@ const S4: React.FC<T> = ({t}) => {
             <g opacity={1 - pr(t, forty, forty + 0.3)}>
               <Scroll x={sx} y={sy} w={SW} open={pr(t, yr, yr + 0.5)} seal={popIn(t, yr + 0.5)} lines={4} stamp={t > free ? 'TAX-FREE' : undefined} />
               {t > free && (
-                <g transform={`translate(${sx - SW * 0.2} ${sy + SH * 0.3 - SW * 0.042}) rotate(-8) scale(${popIn(t, free, 0.3) * (1 + 0.6 * (1 - pr(t, free, free + 0.25)))})`}>
-                  <rect x={-SW * 0.37} y={-SW * 0.1} width={SW * 0.74} height={SW * 0.19} rx={6} fill="none" stroke="#b8452e" strokeWidth={5} opacity={0.9} />
+                <g transform={`translate(${sx - SW * 0.04} ${sy + SH * 0.32 - SW * 0.044}) rotate(-8) scale(${popIn(t, free, 0.3) * (1 + 0.6 * (1 - pr(t, free, free + 0.25)))})`}>
+                  <rect x={-SW * 0.4} y={-SW * 0.1} width={SW * 0.8} height={SW * 0.19} rx={6} fill="none" stroke="#b8452e" strokeWidth={5} opacity={0.9} />
                 </g>
               )}
             </g>
@@ -879,8 +879,11 @@ const S7: React.FC<T> = ({t}) => {
             </text>
           )}
           {t > ben - 0.1 && t < odi + 1 && <Quill x={960 + (t > odi ? 230 : t > bih ? 230 : -100) * zoom + sn(t, 0.3) * 10} y={520 + (t > odi ? 40 : -100) * zoom} s={0.9} />}
-          <Card t={t} a={col} b={cut} x={960} y={150} s={58} c="#2f7a2a" r={-2}>
-            land revenue
+          <Card t={t} a={di + 0.1} b={cut} x={960} y={100} s={58} c="#8a2a1a" r={-2}>
+            diwani
+          </Card>
+          <Card t={t} a={col} b={cut} x={960} y={205} s={44} c="#2f7a2a" r={1.5}>
+            = the right to collect land revenue
           </Card>
         </g>
       ) : (
@@ -889,7 +892,7 @@ const S7: React.FC<T> = ({t}) => {
             <Man t={t} id="host_sit" x={1090} y={818} h={430} mood={t > yr ? 'calm' : 'calm'} lx={-0.7} ly={0.3} seed={10} />
             <Man t={t} id="guest_book" x={BX} y={BY} h={BH} mood={t > nat - 0.3 ? 'sly' : 'happy'} lx={0.5} seed={11} />
             <Ledger t={t} x={bk[0]} y={bk[1]} s={0.34} open={1} left="" right="" glow={0.3} />
-            {t > lakh && <Bag x={gx} y={gy} s={0.5 + 0.25 * bag} a={(1 - bag) * -20} label="26 lakh" />}
+            {t > lakh && <Bag x={gx} y={gy} s={0.62 + 0.23 * bag} a={(1 - bag) * -20} label="26 lakh" />}
           </Place>
           <Sun t={t} x={960} y={-300} />
           <Name t={t} a={cut} x={S(v2, 1090, 0)[0]} y={Math.max(160, S(v2, 0, 470)[1])} s={42}>
