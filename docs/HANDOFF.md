@@ -79,6 +79,8 @@ The first one to open the pull request has the chapter. In the same pull request
 
 This is how we make them in numbers. Writing and building need no key, so any number of AI sessions in the cloud can do them side by side. Buying needs the key, so **one person** does it, for all films.
 
+Give each session its instructions with one line: [SCRIPT.md](SCRIPT.md) for part 1, [BUILD.md](BUILD.md) for part 3.
+
 | Part | Who | What | Ends with a push to `film/<name>` of |
 |---|---|---|---|
 | **1. Write** | One cloud session per film | `new`, read the chapter, `brief.md`, `script.txt`, `pictures.json`. `script` and `pictures --dry` must pass. `time <name> --draft` gives a first length | the brief, script, `film.json`, `pictures.json` |
