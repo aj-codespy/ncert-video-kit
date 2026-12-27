@@ -1,0 +1,45 @@
+{
+ "title": "How Do Two Hands Tell You a Lion Is Coming?",
+ "chapter": "9-iemr1-11",
+ "topic": "Dance as Visual Storytelling",
+ "language": "en",
+ "voice": "indian-male",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "concepts": [
+  "Vachika abhinaya: words, song and spoken rhythm carry a meaning, until nobody can hear them",
+  "Angika abhinaya: hands and steps say it with the body, but one gesture can mean many things",
+  "Aharya abhinaya: costume, make-up and props tell you at once who somebody is",
+  "Sattvika abhinaya: a true feeling, shown in the eyes and face, is felt by the audience too"
+ ],
+ "mustSay": [
+  "abhinaya",
+  "vachika",
+  "angika",
+  "aharya",
+  "sattvika",
+  "Simhamukha"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "0": 0.9,
+  "3": 0.9,
+  "6": 0.9,
+  "14": 1.1,
+  "16": 1.3,
+  "17": 1.0,
+  "18": 0.9
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a warm comedy at a sunny Indian garden birthday party, 112 BPM, D major. Light electronic party groove with claps, playful pizzicato strings, bansuri flute, mridangam and small ankle-bell shakes. 0-25s busy, bouncing party groove; 25-60s the groove grows bigger and sillier, with short surprised stops; 60-100s curious and nimble, mridangam and pizzicato answering each other; 100-140s cheeky brass and flute, a lion strutting in a rented suit; 140-155s the beat thins out to one soft held note and a slow heartbeat drum; 155-175s very quiet tiptoe pizzicato; 175-200s a warm lazy lullaby version of the party tune; 200-225s proud and bright with mridangam and flute, one clean final chord and one ankle bell.",
+  "dips": [
+   {
+    "from": "15:start",
+    "to": "17:end",
+    "level": 0.35
+   }
+  ]
+ },
+ "ending": 7.5
+}

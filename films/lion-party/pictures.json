@@ -1,0 +1,129 @@
+{
+ "palette": "marigold yellow, sapphire blue, warm coral, crisp white, soft lilac, clear sky blue, polished gold, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "rows": 2,
+   "size": "4K",
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Four people with fixed looks. THE DANCER: an Indian girl of fourteen, graceful and confident, a classical Bharatanatyam dancer in a complete, modest stage costume of sapphire-blue silk with broad gold borders: a fitted blouse with elbow-length sleeves, a silk sash across the chest, a gold belt, ankle-length silk trousers with a pleated fan of silk at the front, gold temple jewellery at the forehead, ears and neck, her black hair in one long plait with a band of white and orange flowers, two gold bangles on each wrist, rows of small brass bells round both ankles, bare feet, fingertips dyed red. THE UNCLE: a tall, broad, cheerful Indian man of about fifty in a plush lion suit of bright orange fur from neck to toe, a cream tummy, a white zip down the front, a long tail with a brown tuft, and big soft paws with four rounded plush fingers. When the head of the suit is on, it is a huge round plush lion head with a fluffy chocolate-brown mane and two round ears, and its whole front is a completely blank smooth cream oval. THE DJ: a stylish Indian boy of nineteen, neat short black hair, big white headphones, a coral bomber jacket over a white T-shirt, navy trousers, white sneakers. THE AUNT: an elegant Indian woman of about forty-five, black hair in a low bun, a lilac silk saree with a thin gold border, a cream blouse, pearl earrings, gold sandals. Polished, well-groomed, good-looking; warm natural skin. Each one is identical in face, height, hair and clothes in every drawing. The bare hands of the dancer, the DJ and the aunt have exactly five fingers each, clearly separated from the body and from the clothes, drawn simply. Leave clear space round every hand and foot; nobody touches anybody.",
+   "items": [
+    {
+     "name": "namaste",
+     "draw": "the dancer, facing the viewer, standing tall with her feet together, both palms pressed flat together in front of her chest, fingers pointing up, elbows a little away from her sides"
+    },
+    {
+     "name": "shout",
+     "draw": "the dancer, turned three-quarters to the right, leaning forward on one foot, both open hands beside the sides of her mouth like a funnel, shouting with her whole body"
+    },
+    {
+     "name": "lionhand",
+     "draw": "the dancer, facing the viewer, standing tall, her left hand resting on her waist, her right arm raised to shoulder height and well away from her body. In the raised hand the tips of the middle finger and the ring finger touch the tip of the thumb, and the first finger and the little finger are straight and point up"
+    },
+    {
+     "name": "lionhead",
+     "draw": "the dancer, seen from the side facing right, knees softly bent, both forearms level in front of her chest and pointing right. The front hand has the tips of the middle finger and the ring finger touching the tip of the thumb, like the muzzle of an animal, with the first finger and the little finger raised. The other hand is flat and lies on the back of the front hand, its fingers spread upwards like a mane"
+    },
+    {
+     "name": "leap",
+     "draw": "the dancer, seen from the side facing right, just before a jump: high on the toes of both bare feet, body leaning forward, both arms stretched forward and a little apart, each hand a closed fist with the thumb pointing straight up"
+    },
+    {
+     "name": "still",
+     "draw": "the dancer, facing the viewer, standing perfectly still and straight, feet together, left arm hanging down, right hand raised in front of her shoulder with the palm flat towards the viewer, four fingers straight up and touching each other, the thumb bent against the side of the palm"
+    },
+    {
+     "name": "lead",
+     "draw": "the dancer, seen from the side walking to the left on tiptoe with a long careful step, looking back over her shoulder to the right, one open hand stretched back low, palm up, inviting people to follow"
+    },
+    {
+     "name": "suit",
+     "draw": "the uncle with the head of the suit on, facing the viewer, making a grand entrance: standing on one leg, both arms thrown wide, tail swinging out to the side"
+    },
+    {
+     "name": "me",
+     "draw": "the uncle with the head of the suit on, turned three-quarters to the left, chest pushed out, both paws pointing proudly at his own chest"
+    },
+    {
+     "name": "tiptoe",
+     "draw": "the uncle with the head of the suit on, seen from the side facing left, sneaking on tiptoe, back bent, knees bent and pressed together, both paws held up close to his chin, the tail tucked between his legs"
+    },
+    {
+     "name": "rock",
+     "draw": "the DJ, facing the viewer, one hand holding the headphone on his ear, the other arm straight up in the air, that hand with the first finger and the little finger straight up and the other two fingers folded down under the thumb"
+    },
+    {
+     "name": "phone",
+     "draw": "the aunt, turned three-quarters to the left, holding a slim white phone level in front of her chest with both hands, elbows out, bending a little to film something low"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lawn",
+     "draw": "an elegant birthday party on the lawn of a modern white Indian villa on a sunny late morning, seen straight on: a wide low white marble stage across the middle, a tall arch of marigolds and white flowers behind it, two big white loudspeakers at the far left and far right, strings of yellow paper lanterns above, the villa and tall trees far behind, the centre of the stage wide and EMPTY, flat green lawn across the bottom quarter",
+     "inset": 0.03,
+     "blur": 9,
+     "lit": true
+    },
+    {
+     "name": "gate",
+     "draw": "the end of the same sunny garden seen straight on: a high white garden wall with pink bougainvillea, in the middle a tall ornamental iron gate standing WIDE OPEN, behind it a sandy path running away between dry golden grass and flat-topped trees under a blue sky, a neat path of pale stone across the bottom quarter, EMPTY",
+     "inset": 0.03
+    },
+    {
+     "name": "glasshall",
+     "draw": "the inside of a bright glass-walled garden hall seen side-on: a white steel frame with very tall panes, one very wide sliding glass door standing open in the middle with a sunny lawn far behind it, white tables with yellow flowers pushed to the sides, potted palms, pale polished stone floor across the bottom quarter, wide EMPTY middle",
+     "inset": 0.03
+    },
+    {
+     "name": "green_room",
+     "draw": "a cheerful dressing room in a modern villa seen straight on: a long white dressing table with a row of round lamps along the top edge of a wide mirror that shows only pale light, a rail of colourful silk costumes on the left, a shelf of plain hat boxes and folded silks on the right, big window with sunshine, pale wooden floor across the bottom quarter, EMPTY middle",
+     "inset": 0.03
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "fourroads",
+     "draw": "a dreamlike sunny landscape seen from slightly above: four smooth wide roads, coral, sapphire blue, marigold yellow and pearly white, starting side by side far away at a small round white marble stage on a hill and curving down towards the viewer through soft rounded pastel hills, blue sky with small clouds, the four roads clearly separate and EMPTY",
+     "inset": 0.03
+    },
+    {
+     "name": "soundwall",
+     "draw": "a landscape made of music seen straight on: huge rounded waves of glossy coral, pink and orange standing side by side like a high wall of ripples across the whole middle distance, bright pale sky above, a smooth coral road leading straight to the foot of the wall across the bottom quarter, EMPTY",
+     "inset": 0.03
+    },
+    {
+     "name": "pavilion",
+     "draw": "a wide airy hall of honey-coloured carved stone pillars in bright morning sun seen straight on, open to a blue sky between the pillars, long soft stripes of light on the floor, plain smooth EMPTY stone wall panel in the middle, smooth stone floor across the bottom quarter, no statues",
+     "inset": 0.03
+    },
+    {
+     "name": "lake",
+     "draw": "a perfectly calm, very wide lake in soft morning light seen from low above the water: pearly white and pale rose water like silk with one faint ring of ripples in the middle, pale gold sky, soft lilac hills far away, very quiet, EMPTY",
+     "inset": 0.03
+    }
+   ]
+  }
+ ]
+}
