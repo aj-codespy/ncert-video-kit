@@ -20,10 +20,10 @@ const skin = '#d4905f',
 const PEOPLE = {
   meher_swim: {face: [990, 170, 27], skin, brow, mouth: false, size: 1.05, tilt: -4},
   meher_float: {face: [372, 168, 33], skin, brow, size: 1.2, tilt: -30},
-  meher_aim: {face: [392, 148, 37], skin, brow, size: 1.3, tilt: -6},
+  meher_aim: {face: [376, 152, 33], skin, brow, size: 1.18, tilt: -6},
   meher_edge: {face: [455, 192, 47], skin, brow, size: 1.55},
   nani_sip: {face: [633, 184, 43], skin: '#dc9e70', brow: '#8d8d96', lips: '#b8455a', size: 1.25, tilt: -3},
-  nani_ring: {face: [362, 178, 60], skin: '#e3a578', brow: '#8d8d96', lips: '#b8455a', size: 1.6},
+  nani_ring: {face: [362, 184, 56], skin: '#e3a578', brow: '#8d8d96', lips: '#b8455a', size: 1.3},
   nani_call: {face: [484, 176, 49], skin: '#e0a274', brow: '#8d8d96', lips: '#b8455a', size: 1.4, tilt: 4},
 } satisfies Record<string, Person>;
 export type Who = keyof typeof PEOPLE;
@@ -297,7 +297,7 @@ export const Card: React.FC<{t: number; a: number; b?: number; x: number; y: num
 
 /* ---- the torch: rose gold, brand new. It points along +x before turning by `a` degrees ---- */
 export const Torch: React.FC<{t: number; x: number; y: number; a: number; s?: number; on?: number; tag?: number}> = ({t, x, y, a, s = 1, on = 1, tag = 0}) => (
-  <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`} strokeLinejoin="round">
+  <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s} ${Math.cos(a * DEG) < 0 ? -s : s})`} strokeLinejoin="round">
     <rect x={-128} y={-15} width={96} height={30} rx={10} fill="url(#pRose)" stroke={INK} strokeWidth={4} />
     {[0, 1, 2, 3, 4].map((i) => (
       <path key={i} d={`M${-118 + i * 14} -14V14`} stroke="#7a3f2e" strokeWidth={3} opacity={0.45} />

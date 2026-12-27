@@ -300,7 +300,11 @@ const S2: React.FC<T> = ({t}) => {
         <Normal x={A.hit[0]} y={SY} p={pr(t, beam, beam + 0.5)} up={300} down={260} />
         <AngleArc x={A.hit[0]} y={SY} r={150} a0={90} a1={90 - th} c="#7fe3ff" p={pr(t, beam + 0.2, beam + 0.6)} />
         <AngleArc x={A.hit[0]} y={SY} r={190} a0={-90} a1={-90 - out} c="#ffb23a" p={pr(t, bends, bends + 0.5)} />
-        {t > beam + 0.4 && <Txt x={A.hit[0] + 70} y={SY + 230} s={46} c="#ffffff">{`${Math.round(th)}°`}</Txt>}
+        {t > beam + 0.4 && (
+          <text x={A.hit[0] - 80} y={SY + 200} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={54} fill="#7fe3ff" stroke={INK} strokeWidth={10} paintOrder="stroke">
+            {`${Math.round(th)}°`}
+          </text>
+        )}
         {t > bends + 0.3 && (
           <text x={A.hit[0] - 150} y={SY - 230} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={58} fill="#ffb23a" stroke={INK} strokeWidth={10} paintOrder="stroke">
             {`${Math.round(out)}°`}
@@ -375,8 +379,8 @@ const S3: React.FC<T> = ({t}) => {
   }
   if (t < so) {
     // the slow lane, close: the number that says how much water slows light
-    const wx = 300 + 300 * (t - how),
-      ax = -200 + 1100 * (t - how);
+    const wx = 40 + 220 * (t - how),
+      ax = -300 + 1000 * (t - how);
     const v0 = fly(t, [[how, 0, 740, 1.45], [so, 0, 730, 1.5]]),
       v = {...v0, cx: v0.cx + wx + 300};
     return (
@@ -502,7 +506,7 @@ const S4: React.FC<T> = ({t}) => {
         <Normal x={A.hit[0]} y={SY} p={1} up={280} down={260} />
         <AngleArc x={A.hit[0]} y={SY} r={170} a0={90} a1={90 - th} c={glow > 0 ? '#ffb23a' : '#7fe3ff'} />
         <AngleArc x={A.hit[0]} y={SY} r={200} a0={-90} a1={-90 - out} c="#ffb23a" p={1 - pr(t, nine, nine + 0.4) * 0.3} />
-        <text x={A.hit[0] + 90} y={SY + 330} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={72} fill={glow > 0 ? '#ffd23a' : '#ffffff'} stroke={INK} strokeWidth={12} paintOrder="stroke">
+        <text x={A.hit[0] - 130} y={SY + 200} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={72} fill={glow > 0 ? '#ffd23a' : '#ffffff'} stroke={INK} strokeWidth={12} paintOrder="stroke">
           {`${Math.round(th)}°`}
         </text>
         <Lumi t={t} x={p0[0]} y={p0[1]} r={30} a={180} mood={t > wd(4, 'tired') - 0.2 ? 'worry' : 'calm'} sweat={t > flat} tail={t > flat ? 0.3 : 1} o={pr(t, nine + 0.2, nine + 0.5)} ly={-0.4} />
@@ -802,7 +806,7 @@ const S7: React.FC<T> = ({t}) => {
       <Card t={t} a={wd(7, 'denser')} b={clear} x={proj(inside(v), 380, 820)[0]} y={proj(inside(v), 380, 820)[1]} s={52} c="#bdf0ff">
         denser
       </Card>
-      <Card t={t} a={wd(7, 'rarer')} b={clear} x={proj(inside(v), 700, 330)[0]} y={proj(inside(v), 700, 330)[1]} s={52}>
+      <Card t={t} a={wd(7, 'rarer')} b={clear} x={proj(inside(v), 1450, 400)[0]} y={proj(inside(v), 1450, 400)[1]} s={52}>
         rarer
       </Card>
       <Pop t={t} a={mir} x={960} y={140} s={96} c="#ffd23a">
@@ -1115,7 +1119,7 @@ const S10: React.FC<T> = ({t}) => {
         <Shimmer t={t} y0={0} y1={260} n={50} c="#ffffff" o={0.4} />
       </Place>
       <Motes t={t} n={30} c="#ffffff" o={0.4} r={3} vy={-18} />
-      <Card t={t} a={wd(10, 'straight')} b={LE(10) + 1} x={proj(v, 600, 560)[0]} y={proj(v, 600, 560)[1]} s={50}>
+      <Card t={t} a={wd(10, 'straight')} b={LE(10) + 1} x={proj(v, 1150, 520)[0]} y={proj(v, 1150, 520)[1]} s={50}>
         straight lines
       </Card>
     </g>
@@ -1347,7 +1351,7 @@ const S12: React.FC<T> = ({t}) => {
             <path d={ghost.slice(30, 110).map((p, i) => `${i ? 'L' : 'M'}${p[0]} ${p[1]}`).join('')} stroke={INK} strokeWidth={3} strokeDasharray="20 16" fill="none" opacity={0.5} />
           </g>
         )}
-        <Ray t={t} pts={tr.pts} len={d} w={6} />
+        <Ray t={t} pts={tr.pts} len={d} w={9} />
         {tr.hits.map((h, k) => {
           const ago = d - plen(tr.pts.slice(0, k + 2));
           return ago > 0 && ago < 260 ? <Spark key={k} x={h.p[0]} y={h.p[1]} r={36 * Math.sin((ago / 260) * Math.PI)} c="#ffffff" /> : null;
