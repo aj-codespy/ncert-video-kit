@@ -1,0 +1,19 @@
+{
+ "title": "Your title: a question a student would really ask",
+ "chapter": "12-lebt1-01",
+ "topic": "",
+ "language": "en",
+ "voice": "american-male",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 1,
+ "concepts": [],
+ "mustSay": [],
+ "pauses": {
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, curious animated science explainer, 104 BPM, G major. Say here what each part of the film feels like, with times.",
+  "dips": []
+ }
+}
