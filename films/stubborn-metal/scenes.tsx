@@ -124,7 +124,7 @@ const S0: React.FC<T> = ({t}) => {
     );
   }
   // shot 2: the truck rolls in; shot 3: the light goes on
-  const tx = mix(-900, 860, pr(t, so, wd(0, 'fair') + 0.3, (q) => 1 - (1 - q) * (1 - q))),
+  const tx = mix(-380, 860, pr(t, so - 0.2, wd(0, 'fair') + 0.3, (q) => 1 - (1 - q) * (1 - q))),
     go = 1 - pr(t, wd(0, 'fair'), wd(0, 'fair') + 0.4),
     TS = 0.78,
     lx = tx - 170 * TS,
@@ -232,7 +232,7 @@ const S2: React.FC<T> = ({t}) => {
   const sw = wd(2, 'switches') + 0.2,
     pink = wd(2, 'pink') - 0.3,
     bell = wd(2, 'bell') - 0.25,
-    so = wd(2, 'So') - 0.05,
+    so = wd(2, 'So') + 0.3,
     wed = wd(2, 'borrows') - 0.15;
   if (t >= bell && t < so) {
     // shot 2: a close look at the bell. Nothing.
@@ -641,7 +641,7 @@ const S5: React.FC<T> = ({t}) => {
 const S6: React.FC<T> = ({t}) => {
   const red = wd(6, 'Red') + 0.1;
   if (t < red) {
-    const v = fly(t, [[L(6) - 0.4, 700, 560, 1.3], [wd(6, 'dim') - 0.2, 1200, 560, 1.3], [wd(6, 'Wrong') - 0.2, 960, 560, 1.12], [red, 960, 560, 1.16]]);
+    const v = fly(t, [[L(6) - 0.4, 760, 560, 1.15], [wd(6, 'dim') - 0.2, 1120, 560, 1.15], [wd(6, 'Wrong') - 0.2, 960, 560, 1.06], [red, 960, 560, 1.1]]);
     const c1 = popIn(t, wd(6, 'any') - 0.1),
       c2 = popIn(t, wd(6, 'dim') - 0.1);
     const wait = pr(t, wd(6, 'dim'), wd(6, 'longer') + 0.4, lin);
@@ -684,7 +684,7 @@ const S6: React.FC<T> = ({t}) => {
   }
   // the colours of light, red to violet: the waves squeeze tighter
   const sh = pr(t, red - 0.3, wd(6, 'Violet') + 0.2, eio);
-  const v = fly(t, [[red, 640, 580, 1.3], [wd(6, 'frequency') + 0.4, 760, 580, 1.3], [wd(6, 'Violet') + 0.1, 1200, 580, 1.3], [LE(6) + 0.8, 1260, 580, 1.34]]);
+  const v = fly(t, [[red, 820, 580, 1.15], [wd(6, 'frequency') + 0.4, 880, 580, 1.15], [wd(6, 'Violet') + 0.1, 1060, 580, 1.15], [LE(6) + 0.8, 1080, 580, 1.18]]);
   return (
     <g>
       <Paint />
@@ -693,7 +693,7 @@ const S6: React.FC<T> = ({t}) => {
       <In v={v}>
         <Spectrum t={t} x0={200} x1={1720} y={560} h={170} show={sh} id="sp6" />
         {t > wd(6, 'lowest') - 0.2 && (
-          <g transform={`translate(470 800) scale(${popIn(t, wd(6, 'lowest') - 0.2)})`}>
+          <g transform={`translate(560 800) scale(${popIn(t, wd(6, 'lowest') - 0.2)})`}>
             <rect x={-200} y={-50} width={400} height={100} rx={26} fill="#fffaf0" stroke={INK} strokeWidth={5} />
             <Txt x={0} y={16} s={44} c="#d4162e">
               lowest frequency
@@ -701,7 +701,7 @@ const S6: React.FC<T> = ({t}) => {
           </g>
         )}
         {t > wd(6, 'highest') - 0.2 && (
-          <g transform={`translate(1460 800) scale(${popIn(t, wd(6, 'highest') - 0.2)})`}>
+          <g transform={`translate(1380 800) scale(${popIn(t, wd(6, 'highest') - 0.2)})`}>
             <rect x={-130} y={-50} width={260} height={100} rx={26} fill="#fffaf0" stroke={INK} strokeWidth={5} />
             <Txt x={0} y={16} s={44} c={VIO}>
               highest
@@ -1013,7 +1013,7 @@ const S9: React.FC<T> = ({t}) => {
 /* 10  Violet throws cricket balls. Far fewer, but one hit is enough. Dim the torch, and fewer coconuts fall. But each still falls the moment it is hit. */
 const S10: React.FC<T> = ({t}) => {
   const dimA = wd(10, 'Dim') - 0.15;
-  const AX = 1730,
+  const AX = 1700,
     AY = 1090,
     GH = 860;
   const fist = at('anya_throw', AX, AY, GH, HAND.throw[0], HAND.throw[1], true);
@@ -1030,7 +1030,7 @@ const S10: React.FC<T> = ({t}) => {
   const v =
     t < dimA
       ? fly(t, [[L(10) - 0.4, 1100, 560, 1.12], [wd(10, 'hit'), 1000, 520, 1.16], [dimA, 960, 540, 1.1]])
-      : fly(t, [[dimA, 820, 470, 1.32], [wd(10, 'moment'), 640, 470, 1.36], [LE(10) + 1, 600, 480, 1.4]]);
+      : fly(t, [[dimA, 1100, 540, 1.12], [wd(10, 'moment'), 1020, 520, 1.16], [LE(10) + 1, 1000, 520, 1.18]]);
   const slow = t > dimA;
   return (
     <g>
@@ -1082,8 +1082,8 @@ const Grip: React.FC<{t: number; x0: number; x1: number; ev: number; label?: str
       ))}
       {label && (
         <g>
-          <rect x={x0 + 10} y={y - 84} width={label.length * 23 + 44} height={66} rx={18} fill="#fffaf0" stroke={INK} strokeWidth={4} />
-          <Txt x={x0 + 32} y={y - 37} s={40} c={INK} anchor="start">
+          <rect x={x0 + 10} y={y + 22} width={label.length * 23 + 44} height={66} rx={18} fill="#fffaf0" stroke={INK} strokeWidth={4} />
+          <Txt x={x0 + 32} y={y + 69} s={40} c={INK} anchor="start">
             {label}
           </Txt>
         </g>
@@ -1157,7 +1157,7 @@ const S11: React.FC<T> = ({t}) => {
     );
   }
   // the bars rise out of the silver: violet 3.1, red 1.8, and the grip of potassium at 2.3
-  const vh = pr(t, wd(11, 'three') - 0.3, wd(11, 'one') + 0.3, back) * 3.1 * EV,
+  const vh = pr(t, wd(11, 'Violet') - 0.1, wd(11, 'one') + 0.3, back) * 3.1 * EV,
     rh = pr(t, wd(11, 'red') - 0.1, wd(11, 'eight') + 0.2, back) * 1.8 * EV,
     gOn = pr(t, wd(11, 'Potassium') - 0.2, wd(11, 'Potassium') + 0.4),
     own = wd(11, 'every') - 0.1;
@@ -1167,16 +1167,16 @@ const S11: React.FC<T> = ({t}) => {
   return (
     <g>
       <Paint />
-      <Set id="inside" v={{cx: 960, cy: 560, z: 1.04}} />
+      <Set id="inside" v={{cx: 960, cy: 540, z: 1.04}} />
       <In v={v}>
         <EBar x={760} y={GROUND} h={vh} c="url(#pViolet)" face="joy" t={t} />
         <EBar x={1220} y={GROUND} h={rh} c="url(#pLamp)" face="calm" t={t} />
         <Tab x={760} y={GROUND + 62} c={VIO} o={cl(vh / 50)} text="violet 3.1 eV" />
         <Tab x={1220} y={GROUND + 62} c="#c4122e" o={cl(rh / 50)} text="red 1.8 eV" />
-        <Grip t={t} x0={300} x1={1700} ev={ev} o={gOn} label={gOn > 0.5 ? lab + ' eV' : undefined} />
+        <Grip t={t} x0={200} x1={1700} ev={ev} o={gOn} label={gOn > 0.5 ? lab + ' eV' : undefined} />
         {/* the loosest electrons, held by little hands on the rail */}
         {gOn > 0 &&
-          [420, 1000, 1480].map((x, i) => (
+          [1000, 1480].map((x, i) => (
             <g key={i} opacity={gOn}>
               <Elec t={t} x={x} y={GROUND - ev * EV - 30} r={22} seed={i} />
               {[-1, 1].map((d) => (
@@ -1207,11 +1207,11 @@ const S12: React.FC<T> = ({t}) => {
     const sp = wd(12, 'zero') - 0.1,
       brk = pr(t, sp, sp + 0.5, eo),
       fly1 = pr(t, wd(12, 'carry') - 0.2, wd(12, 'carry') + 1.2, ei);
-    const v = fly(t, [[L(12) - 0.4, 1120, 640, 1.2], [wd(12, 'Violet'), 860, 600, 1.22], [sp + 0.5, 900, 520, 1.24], [mx, 960, 480, 1.12]]);
+    const v = fly(t, [[L(12) - 0.4, 960, 540, 1.02], [wd(12, 'red'), 1120, 620, 1.16], [wd(12, 'Violet'), 860, 600, 1.2], [sp + 0.5, 900, 520, 1.22], [mx, 960, 480, 1.12]]);
     return (
       <g>
         <Paint />
-        <Set id="inside" v={{cx: 960, cy: 520, z: 1.06}} />
+        <Set id="inside" v={{cx: 960, cy: 540, z: 1.04}} />
         <In v={v}>
           <EBar x={760} y={GROUND} h={2.3 * EV} c="url(#pViolet)" face="joy" t={t} />
           {/* the part of violet's energy above the grip breaks off and carries the electron away */}
@@ -1236,7 +1236,7 @@ const S12: React.FC<T> = ({t}) => {
             );
           })()}
           <EBar x={1220} y={GROUND} h={1.8 * EV + rlift} c="url(#pLamp)" face={rj > 0.3 ? 'sad' : 'calm'} t={t} />
-          <Grip t={t} x0={300} x1={1700} ev={2.3} label="potassium 2.3 eV" />
+          <Grip t={t} x0={200} x1={1700} ev={2.3} label="potassium 2.3 eV" />
           {rj > 0.4 && rj < 1 && <Poof t={t} a={wd(12, 'pay') - 0.2} x={1220} y={GROUND - 1.8 * EV - 40} r={70} c="#ffd0d8" />}
         </In>
         <Pop t={t} a={wd(12, 'never') - 0.1} b={wd(12, 'Violet')} x={1300} y={170} s={84} c="#ffffff" edge="#8a1030" r={3}>
@@ -1314,7 +1314,7 @@ const S13: React.FC<T> = ({t}) => {
     const yr = Math.round(mix(1906, 1916, pr(t, wd(13, 'ten') - 0.2, wd(13, 'testing') + 0.6, lin)));
     const dots = pr(t, wd(13, 'testing') - 0.4, wd(13, 'it', 2) + 0.2, lin),
       line = pr(t, wd(13, 'never') - 0.1, wd(13, 'did') + 0.5, eio);
-    const v = fly(t, [[L(13) - 0.4, 620, 520, 1.3], [wd(13, 'testing'), 860, 560, 1.18], [wd(13, 'never'), 1080, 590, 1.36], [nob, 1100, 590, 1.4]]);
+    const v = fly(t, [[L(13) - 0.4, 820, 540, 1.24], [wd(13, 'testing'), 900, 560, 1.18], [wd(13, 'never'), 1080, 590, 1.36], [nob, 1100, 590, 1.4]]);
     // the graph: K max against frequency, a straight line
     const G0: P = [840, 800],
       GW = 560,
@@ -1481,15 +1481,15 @@ const S14: React.FC<T> = ({t}) => {
             {lit > 0 && <Beam a={[palm[0] + 40, palm[1] - 10]} b={win} w0={5} w1={60} c="#b47aff" o={1} id="b14" t={t} />}
             {t > end - 0.4 && <Who t={t} id={t > slump ? 'malhotra_slump' : 'malhotra_point'} x={t > slump ? MX + 60 : MX} y={MY} gh={GH} mood={t > slump ? 'worry' : t > fire + 0.8 ? 'shock' : 'happy2'} lx={t > slump ? 0.8 : 0.6} o={pr(t, end - 0.4, end)} />}
             {t > end - 0.4 && t < slump && <Torch t={t} x={palm[0] + 4} y={palm[1] - 22} s={0.8} a={-4} on={lit} ring={false} />}
-            {t > slump && <Torch t={t} x={MX + 230} y={RY - 12} s={0.8} a={0} on={0} />}
+            {t > slump && <Torch t={t} x={RX - 300} y={RY - 16} s={0.8} a={0} on={0} />}
           </g>
         }
       >
-        <Who t={t} id="rao_smile" x={1250} y={1130} gh={920} mood={t > slump ? 'happy2' : t > wd(14, 'smiles') ? 'sly' : 'calm'} lx={-0.4} />
+        <Who t={t} id="rao_smile" x={1180} y={1130} gh={920} mood={t > slump ? 'happy2' : t > wd(14, 'smiles') ? 'sly' : 'calm'} lx={-0.4} />
       </Set>
       {cOn > 0 && (
         <g opacity={cOn} transform={`translate(${mix(80, 0, cOn)} 0)`}>
-          <rect x={1520} y={CB - 5.65 * K - 150} width={340} height={5.65 * K + 250} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={6} />
+          <rect x={1540} y={CB - 5.65 * K - 150} width={320} height={5.65 * K + 250} rx={30} fill="#fffaf0" stroke={INK} strokeWidth={6} />
           <EBar x={1620} y={CB} w={100} h={3.1 * K} c="url(#pViolet)" face={ev > 3.2 ? 'sad' : 'joy'} t={t} />
           <Txt x={1620} y={CB + 62} s={40} c={VIO}>
             3.1
