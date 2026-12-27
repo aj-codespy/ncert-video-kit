@@ -219,7 +219,10 @@ export async function look(film, {times, inCloud, full} = {}) {
 
 export async function render(film, {inCloud, from, to} = {}) {
   const T = read(film.at('data/timing.json'));
+  if (T.missing) stop(`The narrator does not say: ${T.missing.map(([i, w]) => `"${w}" (line ${i})`).join(', ')}. Record it again with voice --redo, then time and mix.`);
   if (!T.audio) console.log('! This film has no sound yet: it will be silent. Run the mix step to add it.');
+  if (T.audio && !fs.existsSync(film.at('public/audio/mix.m4a')))
+    stop('This copy has no sound file for the film: public/audio/mix.m4a was not committed. Get it from whoever made the film, or run the mix step if you have the work/ folder.');
   const out = film.at('out', film.name + (from !== undefined ? `-${from}-${to}` : '') + '.mp4');
   const range = from !== undefined ? {frameRange: [Math.round(from * 60), Math.round(to * 60) - 1]} : {};
   fs.mkdirSync(path.dirname(out), {recursive: true});
