@@ -488,7 +488,7 @@ const S6: React.FC<T> = ({t}) => {
     btw = wd(6, 'between'),
     hill = wd(6, 'hill'),
     best = wd(6, 'best');
-  const v = fly(t, [[L(6) - 0.4, 960, 540, 1.04], [fn, 960, 560, 1.0], [nothing, 640, 700, 1.25], [fif - 0.2, 640, 700, 1.25], [fif + 0.5, 1280, 700, 1.25], [btw - 0.2, 1100, 640, 1.1], [btw + 0.5, 960, 560, 1.0], [hill, 900, 520, 1.04], [best, 760, 420, 1.35], [LE(6) + 0.6, 760, 400, 1.4]]);
+  const v = fly(t, [[L(6) - 0.4, 960, 540, 1.04], [fn, 960, 560, 1.0], [nothing, 600, 760, 1.6], [fif - 0.2, 600, 760, 1.6], [fif + 0.5, 1340, 760, 1.6], [btw - 0.2, 1200, 680, 1.3], [btw + 0.5, 960, 560, 1.0], [hill, 900, 520, 1.04], [best, 760, 420, 1.35], [LE(6) + 0.6, 760, 400, 1.4]]);
   const run = pr(t, btw + 0.2, wd(6, 'falls') + 0.3, (q) => q);
   const dx = t < fif ? 0 : t < btw + 0.2 ? 15 : 15 * run;
   const [dX, dY] = gp(G6, dx);
@@ -526,13 +526,13 @@ const S6: React.FC<T> = ({t}) => {
         {t > nothing - 0.2 && (
           <g>
             <circle cx={dX} cy={tracing ? dY : G6.oy} r={18 * popIn(t, nothing - 0.2)} fill={MAG} stroke="#fff" strokeWidth={6} />
-            {t < fif - 0.05 && <Box x={dX + 10} y={G6.oy - 120} s={4.6} c={0} f={0} v={{yaw: -0.3, pitch: 0.55}} t={t} o={popIn(t, nothing - 0.2)} />}
-            {t > fif - 0.05 && t < btw + 0.2 && <Box x={dX - 20} y={G6.oy - 120} s={4.6} c={15} f={0} shadow={0} snip={[0, 1, 2, 3].map((i) => pr(t, left + i * 0.08, left + 0.6 + i * 0.08, eo)) as Corners} v={{yaw: -0.3, pitch: 0.55}} t={t} />}
+            {t < fif - 0.05 && <Box x={dX + 10} y={G6.oy - 150} s={7.5} c={0} f={0} v={{yaw: -0.3, pitch: 0.55}} t={t} o={popIn(t, nothing - 0.2)} />}
+            {t > fif - 0.05 && t < btw + 0.2 && <Box x={dX - 40} y={G6.oy - 150} s={7.5} c={15} f={0} shadow={0} snip={[0, 1, 2, 3].map((i) => pr(t, left + i * 0.08, left + 0.6 + i * 0.08, eo)) as Corners} v={{yaw: -0.3, pitch: 0.55}} t={t} />}
             {tracing && hx > 0.2 && hx < 14.9 && <Box x={dX} y={dY - 60 - hx * 4} s={4.6} c={hx} f={1} v={{yaw: -0.45, pitch: 0.45}} t={t} />}
           </g>
         )}
-        <Word t={t} a={zero} b={fif - 0.1} x={G6.ox + 70} y={G6.oy - 240} s={90 * (1 + bump(zero))} c={MAG}>0</Word>
-        <Word t={t} a={again} b={btw} x={gp(G6, 15, 0)[0] - 30} y={G6.oy - 240} s={90 * (1 + bump(again))} c={MAG}>0</Word>
+        <Word t={t} a={zero} b={fif - 0.1} x={G6.ox + 190} y={G6.oy - 170} s={90 * (1 + bump(zero))} c={MAG}>0</Word>
+        <Word t={t} a={again} b={btw} x={gp(G6, 15, 0)[0] - 40} y={G6.oy - 170} s={90 * (1 + bump(again))} c={MAG}>0</Word>
         {t > best - 0.3 && (
           <g>
             <Box x={gp(G6, 5)[0]} y={gp(G6, 5)[1] - 40} s={5.4 * popIn(t, best - 0.3)} c={5} f={1} v={{yaw: -0.45, pitch: 0.45}} t={t} glow={0.8} n={30} lr={1.5} />
@@ -609,10 +609,10 @@ const S7: React.FC<T> = ({t}) => {
       <Sun o={0.25} x={1400} y={200} />
       {!close && (
         <g>
-          <Word t={t} a={inc} b={down - 0.2} x={520} y={250} s={84} c="#2c4fb8" r={-6}>increasing</Word>
-          <Word t={t} a={inc + 0.3} b={down - 0.2} x={520} y={350} s={60} c="#2c4fb8" italic>{"V′ > 0"}</Word>
-          <Word t={t} a={dec} b={very - 0.3} x={1350} y={250} s={84} c={MAG} r={6}>decreasing</Word>
-          <Word t={t} a={dec + 0.3} b={very - 0.3} x={1350} y={350} s={60} c={MAG} italic>{"V′ < 0"}</Word>
+          <Word t={t} a={inc} b={down - 0.2} x={1300} y={200} s={84} c="#2c4fb8" r={-6}>increasing</Word>
+          <Word t={t} a={inc + 0.3} b={down - 0.2} x={1300} y={300} s={60} c="#2c4fb8" italic>{"V′ > 0"}</Word>
+          <Word t={t} a={dec} b={very - 0.3} x={560} y={200} s={84} c={MAG} r={6}>decreasing</Word>
+          <Word t={t} a={dec + 0.3} b={very - 0.3} x={560} y={300} s={60} c={MAG} italic>{"V′ < 0"}</Word>
           <Word t={t} a={L(7) + 0.3} b={up - 0.2} x={1200} y={300} s={120} c={MAG}>?</Word>
         </g>
       )}
@@ -896,11 +896,11 @@ const S11: React.FC<T> = ({t}) => {
         <Box x={ZB.x} y={ZB.y} s={KS} c={5} f={pr(t, five - 0.3, five + 0.4, back)} v={KV} t={t} glow={t > two ? 0.5 : 0} />
         <Box x={VB.x} y={VB.y} s={KS} c={7.5} f={pr(t, unc, unc + 0.6, back)} v={KV} t={t} o={popIn(t, unc - 0.4)} />
         {t > unc && <Ribbon x={VB.x - 40} y={VB.y - 50} s={0.55} droop={pr(t, half, half + 1.0, eo)} t={t} />}
-        <Word t={t} a={tw} x={a1x - 30} y={a1y + 50} s={52} c={NAVY}>20</Word>
+        <Word t={t} a={tw} x={a1x - 70} y={a1y + 10} s={52} c={NAVY}>20</Word>
         <Word t={t} a={tw2} x={a2x + 40} y={a2y + 40} s={52} c={NAVY}>20</Word>
         <Word t={t} a={hi - 0.4} x={a3x + 50} y={a3y - 70} s={52} c={MAG}>5</Word>
         <Count t={t} a={two} x={ZB.x} y={ZB.y - 230} n={2000} p={pr(t, two, two + 0.6, lin)} s={66} />
-        <Count t={t} a={six - 0.2} x={VB.x} y={VB.y - 230} n={1690} p={pr(t, six - 0.2, six + 0.4, lin)} s={66} />
+        <Count t={t} a={wd(11, 'holds') - 0.1} x={VB.x} y={VB.y - 230} n={1690} p={pr(t, wd(11, 'holds'), six + 0.3, lin)} s={66} />
         <Word t={t} a={wd(11, 'about')} b={half} x={VB.x} y={VB.y - 330} s={46} c={NAVY}>about</Word>
       </Place>
       <Motes t={t} n={24} c="#fff0c8" o={0.45} r={3} />
@@ -1120,7 +1120,7 @@ const S14: React.FC<T> = ({t}) => {
   const shape = [...Array(56)].map((_, i) => {
     const x = (i / 55) * 15,
       [gx, gy] = [x * 46, -(V(x) / 1000) * 150];
-    return [560 + gx, 330 + gy * 0.7] as [number, number];
+    return [650 + gx, 230 + gy * 0.55] as [number, number];
   });
   return (
     <g>
