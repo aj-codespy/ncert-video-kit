@@ -1,0 +1,110 @@
+{
+ "palette": "bright cobalt space blue, tangerine, lemon yellow, coral, mint and pearl white; glossy, sunny, retro-futuristic",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two people who look the same in every drawing. MR KHANNA: a plump, charming Indian estate agent of about fifty with slicked-back silver hair and a big moustache, a shiny tangerine suit, a lemon-yellow tie, white pocket square, white shoes. IRA: a sharp, unimpressed Indian girl of fourteen with a neat black bob, a pearl-white and coral space suit without helmet, coral boots, a small backpack. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "agent_present",
+     "draw": "Mr Khanna facing the viewer, one arm swept out to the right as if presenting a view, the other hand on his chest"
+    },
+    {
+     "name": "agent_smile",
+     "draw": "Mr Khanna side-on facing right, leaning forward eagerly, rubbing his hands together"
+    },
+    {
+     "name": "agent_sweat",
+     "draw": "Mr Khanna facing the viewer, pulling at his collar with one finger, other hand fanning himself"
+    },
+    {
+     "name": "agent_keys",
+     "draw": "Mr Khanna facing the viewer, holding up one hand as if dangling keys, shoulders shrugged"
+    },
+    {
+     "name": "ira_stand",
+     "draw": "Ira standing facing the viewer, arms folded, one eyebrow-raising tilt of the head"
+    },
+    {
+     "name": "ira_check",
+     "draw": "Ira side-on facing left, holding a thermometer stick out in front of her at arm's length"
+    },
+    {
+     "name": "ira_write",
+     "draw": "Ira facing the viewer, writing in a small notebook held in one hand"
+    },
+    {
+     "name": "ira_float",
+     "draw": "Ira floating weightlessly, arms and legs spread, seen from the front"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "mercury",
+     "inset": 0.03,
+     "draw": "the surface of an airless rocky planet in blinding sunlight: pale silver and peach craters, an enormous white-gold Sun low over the horizon, deep blue star-filled sky, EMPTY flat ground across the bottom third"
+    },
+    {
+     "name": "venus",
+     "inset": 0.03,
+     "draw": "the surface of Venus as a beautiful but alarming place: glowing golden-orange sky of thick swirling clouds, cracked amber rocks shimmering with heat, volcano far away, EMPTY flat ground across the bottom third"
+    },
+    {
+     "name": "mars",
+     "inset": 0.03,
+     "draw": "a sweeping red-orange Martian valley with dried-up winding river beds, butterscotch pink sky, small pale Sun, distant mesas, EMPTY flat ground across the bottom third"
+    },
+    {
+     "name": "jupiter",
+     "inset": 0.03,
+     "draw": "high above endless sculpted cloud bands of Jupiter in cream, coral and caramel, a giant swirling storm, bright sky, no ground at all, EMPTY middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "office",
+     "inset": 0.03,
+     "draw": "a dazzling retro-futuristic estate agency seen straight on: white curved walls, a row of round windows showing bright space, coral armchairs, a long EMPTY glass counter across the bottom third, no writing"
+    },
+    {
+     "name": "earth",
+     "inset": 0.03,
+     "draw": "a paradise on Earth seen from a hill: turquoise sea, waterfalls, forest, flowers, distant white town, big blue sky with soft clouds, EMPTY grassy ledge across the bottom quarter"
+    },
+    {
+     "name": "orbit",
+     "inset": 0.03,
+     "draw": "bright cobalt-blue space with pale stars and soft coloured nebula clouds, a large glowing golden Sun at the far left edge, large EMPTY middle and right"
+    },
+    {
+     "name": "moonview",
+     "inset": 0.03,
+     "draw": "the bright grey-white surface of the Moon with gentle craters across the bottom third, brilliant blue star-filled sky, EMPTY middle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "palette": "pistachio, saffron, rose, ice blue, copper and white; sparkling, sunny, delicious",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two people who look the same in every drawing. ANAYA: a glamorous young Indian head chef of thirty with a sleek black bun, a spotless white double-breasted chef's jacket with saffron buttons, a rose-pink apron, dark trousers, white shoes. RAHMAT: a small, serene old Indian kulfi maker of seventy with a short white beard, a pistachio-cream embroidered cap, an ivory kurta, a saffron-orange shawl over one shoulder, brown sandals. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "anaya_order",
+     "draw": "Anaya facing the viewer, one arm pointing sharply to the side, other hand on her hip, commanding"
+    },
+    {
+     "name": "anaya_despair",
+     "draw": "Anaya facing the viewer, both hands pressed to her forehead, shoulders up"
+    },
+    {
+     "name": "anaya_taste",
+     "draw": "Anaya side-on facing right, holding a spoon to her mouth, other hand under it"
+    },
+    {
+     "name": "anaya_wow",
+     "draw": "Anaya side-on facing left, leaning in with both hands clasped in amazement"
+    },
+    {
+     "name": "rahmat_stand",
+     "draw": "Rahmat standing facing the viewer, hands folded behind his back, peaceful"
+    },
+    {
+     "name": "rahmat_throw",
+     "draw": "Rahmat side-on facing right, throwing a handful of something with a wide generous sweep of his arm"
+    },
+    {
+     "name": "rahmat_turn",
+     "draw": "Rahmat side-on facing right, both hands in front at waist height as if turning a round metal mould"
+    },
+    {
+     "name": "rahmat_offer",
+     "draw": "Rahmat facing the viewer, offering something small held up in one hand, kind"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a glorious bright hotel kitchen seen straight on: copper pans, white tiles, steel, big windows, a long EMPTY marble counter across the bottom third, no people"
+    },
+    {
+     "name": "party",
+     "inset": 0.03,
+     "draw": "a grand sunny garden party terrace with long tables, flowers, silk umbrellas seen straight on, EMPTY lawn across the bottom third, no people"
+    },
+    {
+     "name": "yard",
+     "inset": 0.03,
+     "draw": "a sunny kitchen courtyard with a neem tree, clay pots and sacks, pale walls, EMPTY stone floor across the bottom third"
+    },
+    {
+     "name": "bucket",
+     "inset": 0.03,
+     "draw": "a close view from above into a big round wooden bucket full of glittering crushed blue-white ice, sunlight, the middle of the ice EMPTY"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "iceface",
+     "inset": 0.03,
+     "draw": "an imaginary landscape magnified a billion times: a gigantic crystal wall of pale blue glass-like honeycomb at the left half, bright liquid turquoise space at the right half, sunlight through it"
+    },
+    {
+     "name": "icecave",
+     "inset": 0.03,
+     "draw": "a dazzling cave of blue, turquoise and white ice crystals with golden light coming in, EMPTY middle, smooth icy floor across the bottom third"
+    },
+    {
+     "name": "snowroad",
+     "inset": 0.03,
+     "draw": "a sunny Himalayan mountain road curving between high snow walls, blue sky, wet clear EMPTY road"
+    },
+    {
+     "name": "sweetshelf",
+     "inset": 0.03,
+     "draw": "a dreamy shelf-like landscape of pistachios, saffron strands, almonds and rose petals in warm sunlight, creamy background, EMPTY middle"
+    }
+   ]
+  }
+ ]
+}

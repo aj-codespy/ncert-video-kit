@@ -1,0 +1,110 @@
+{
+ "palette": "molten gold, apricot, rose, lake turquoise, ivory and deep plum accents; glowing Udaipur evening",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two people who look the same in every drawing. KABIR: a tall, stylish Indian boy of fifteen with wavy black hair, an ivory linen shirt with rolled sleeves, apricot trousers, white sneakers. NANI: his elegant grandmother, about seventy, short silver bob, big round plum-coloured glasses, a rose-pink handloom saree with gold border, a long string of cobalt-blue beads, flat sandals. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "kabir_shoot",
+     "draw": "Kabir side-on facing right, holding both hands up in front of his face as if taking a photo with a phone"
+    },
+    {
+     "name": "kabir_slump",
+     "draw": "Kabir facing the viewer, shoulders dropped, looking down at one hand held in front of him, disappointed"
+    },
+    {
+     "name": "kabir_lie",
+     "draw": "Kabir lying flat on his stomach side-on facing right, propped on his elbows, both hands up as if taking a photo"
+    },
+    {
+     "name": "kabir_smile",
+     "draw": "Kabir standing facing the viewer, relaxed, one hand in his pocket, head tilted, pleased"
+    },
+    {
+     "name": "nani_look",
+     "draw": "Nani side-on facing left, bending slightly forward to look closely at something small held in front of her, one hand on her glasses"
+    },
+    {
+     "name": "nani_frame",
+     "draw": "Nani facing the viewer, both hands held up making a rectangle frame with fingers and thumbs"
+    },
+    {
+     "name": "nani_point",
+     "draw": "Nani side-on facing right, one arm stretched forward pointing, other hand on her hip"
+    },
+    {
+     "name": "nani_sit",
+     "draw": "Nani sitting gracefully side-on facing right on an invisible step, hands on her knees, looking far away"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "ghat",
+     "inset": 0.03,
+     "draw": "the lakeside steps of Udaipur at golden sunset seen from the shore: sparkling gold and turquoise lake, a white palace on an island far away, hills, domed pavilions at the far left, EMPTY stone steps across the bottom quarter, no boats, no people"
+    },
+    {
+     "name": "lake",
+     "inset": 0.03,
+     "draw": "only a wide calm golden lake and a glowing apricot sky with a soft line of far hills, nothing else, completely EMPTY, very beautiful"
+    },
+    {
+     "name": "arches",
+     "inset": 0.03,
+     "draw": "a long white marble palace colonnade seen at an angle, five or more scalloped arches repeating into the distance on the left and centre, the golden lake visible through them, EMPTY floor"
+    },
+    {
+     "name": "low",
+     "inset": 0.03,
+     "draw": "the same golden lake seen from extremely low, almost at water level: huge soft ripples in front, a white palace tiny on the horizon, glowing sky, EMPTY middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "studio",
+     "inset": 0.03,
+     "draw": "a sunlit painter's studio in an old haveli seen straight on: white walls, big window, brushes, pigments, a large EMPTY cream canvas on an easel in the middle"
+    },
+    {
+     "name": "gallery",
+     "inset": 0.03,
+     "draw": "an elegant bright art gallery room with pale walls and three large EMPTY golden frames, polished floor across the bottom quarter, skylight"
+    },
+    {
+     "name": "clutter",
+     "inset": 0.03,
+     "draw": "a busy lakeside promenade at sunset crammed with things: bunting, balloons, lamp posts, parked bicycles, parasols, flower stalls, a goat, pigeons, domes, all equally bright, no people, no writing"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a rooftop terrace in Udaipur at rose-gold dusk with lanterns and cushions, the lake far below, EMPTY floor across the bottom third"
+    }
+   ]
+  }
+ ]
+}

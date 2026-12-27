@@ -1,0 +1,110 @@
+{
+ "palette": "blazing scarlet, saffron, marigold yellow, peacock blue, hot pink and clean white; sunlit Rajasthan",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same girl in every drawing. TARA: a lively Indian girl of thirteen, long dark plait with a marigold tucked in it, a white cotton kurta with rolled-up sleeves and a peacock-blue waist apron, mustard-yellow trousers, silver anklets, bare feet. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "stand",
+     "draw": "standing facing the viewer, hands on hips, chin up, brave"
+    },
+    {
+     "name": "pinch",
+     "draw": "side-on facing right, bending forward a little, both hands in front pinching something tiny between finger and thumb"
+    },
+    {
+     "name": "tie",
+     "draw": "sitting cross-legged facing the viewer, hands together in front of her chest winding thread"
+    },
+    {
+     "name": "dip",
+     "draw": "side-on facing right, leaning forward with both arms stretched down as if lowering cloth into a big pot"
+    },
+    {
+     "name": "pull",
+     "draw": "side-on facing left, leaning back and pulling something hard with both hands"
+    },
+    {
+     "name": "tired",
+     "draw": "sitting on the floor facing the viewer, legs out, head tilted, arms limp at her sides"
+    },
+    {
+     "name": "twirl",
+     "draw": "spinning joyfully, arms wide, plait flying"
+    },
+    {
+     "name": "wait",
+     "draw": "standing side-on facing right with arms folded, one foot tapping"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "courtyard",
+     "inset": 0.03,
+     "draw": "the sunlit courtyard of a grand Rajasthani haveli seen straight on: carved arches, pink walls, potted plants, an EMPTY pale stone floor across the bottom third"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a bright rooftop terrace in Rajasthan with many long washing lines of plain white cloth waving, blue sky, a fort on a hill far away, EMPTY floor across the bottom quarter"
+    },
+    {
+     "name": "dyehouse",
+     "inset": 0.03,
+     "draw": "an airy, sunlit dye workshop seen side-on: big shining copper pots, shelves of coloured powders and dried flowers, arches open to the sky, EMPTY floor across the bottom quarter"
+    },
+    {
+     "name": "wedding",
+     "inset": 0.03,
+     "draw": "a magnificent daytime wedding courtyard with marigold curtains, coloured umbrellas, mirrors and flower carpets seen straight on, EMPTY middle, no people"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "weave",
+     "inset": 0.03,
+     "draw": "the surface of white cotton cloth magnified a thousand times into a landscape: huge soft white ropes woven over and under each other to the horizon, warm sunlight, blue shadows"
+    },
+    {
+     "name": "redsea",
+     "inset": 0.03,
+     "draw": "an imaginary underwater world inside a pot of scarlet dye seen side-on: glowing red and orange liquid, swirling silky clouds, golden light from above, large EMPTY middle"
+    },
+    {
+     "name": "knotcave",
+     "inset": 0.03,
+     "draw": "an imaginary place inside a tightly squeezed fold of white cloth: soft white walls pressed close together like a canyon, a small golden mustard seed boulder glowing at the end, pale pink light at the entrance"
+    },
+    {
+     "name": "ajanta",
+     "inset": 0.03,
+     "draw": "a warm golden painted cave hall with carved pillars, sunlight falling in from the left on to a large smooth EMPTY ochre wall"
+    }
+   ]
+  }
+ ]
+}

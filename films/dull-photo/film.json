@@ -1,0 +1,36 @@
+{
+ "title": "Why Is Your Photo So Dull?",
+ "chapter": "9-iemr1-16",
+ "topic": "Visual composition",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "vYENaCJHl4vFKNDYPr8y",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Emphasis and the rule of thirds",
+  "Negative space and balance",
+  "Proportion and rhythm",
+  "Iteration"
+ ],
+ "mustSay": [
+  "emphasis",
+  "balance",
+  "proportion",
+  "rhythm",
+  "composition",
+  "negative space"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Elegant, golden-hour instrumental for an animated film: nylon guitar, sarod, soft tabla, warm accordion and light strings at 92 BPM in A major. Lazy and witty at first, blossoming step by step, ending still and beautiful. No vocals.",
+  "dips": []
+ }
+}

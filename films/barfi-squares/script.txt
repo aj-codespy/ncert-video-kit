@@ -1,0 +1,15 @@
+Two sweet shops. One wedding. And a fight about barfi that has now lasted eleven days. How does anybody fight about barfi?
+Aunty's shop makes square trays, three pieces along each side. Uncle's shop makes square trays, four along each side. For the wedding, they want one tray. One square. With exactly as much barfi as the two together.
+Easy, says Uncle. Three and four make seven. Seven along each side. But count. Aunty has nine pieces. Uncle has sixteen. That is twenty-five. A seven by seven tray holds forty-nine. Uncle has just invented twenty-four pieces of barfi.
+So adding the sides does not work. How do you add two squares, and still get a square?
+Pihu is thirteen, and she has read about a man who solved this nearly three thousand years ago. His name was Baudhayana. He designed altars, with ropes and pegs, and the areas had to be exactly right.
+He started with something small. How do you double a square? Twice the side is far too much. Instead, he drew the diagonal, from corner to corner. And he built a new square on that line.
+Look. The old square is two triangles. The new one is four of the very same triangles. Exactly double. The answer had been hiding inside the square all along.
+Now for two different squares. Pihu draws a corner. A perfect right angle. Three along one side. Four along the other. Then she joins the ends.
+That slanting side, facing the right angle, is called the hypotenuse. And Baudhayana says, build a square on it. Its area will be the other two squares, added together.
+She measures the slant. Five. Five by five is twenty-five. Nine and sixteen is twenty-five. For the first time in eleven days, nobody is shouting.
+Luck, says Uncle. Show me. So she puts the two trays side by side, and makes just two cuts. This triangle swings up here. That one swings over there. And the same barfi closes into one perfect square. Nothing added. Nothing left over.
+It works for every right angled triangle. a squared plus b squared equals c squared. The world calls it the Pythagoras theorem. But it was in Baudhayana's book more than two hundred years before Pythagoras was born.
+And it needs that right angle. Close the corner a little, and the slant is too short. Open it, and the slant is too long. So builders use it backwards. A rope of three, four and five makes a perfect corner.
+So there was one tray at the wedding. Five by five. Both families put in every piece they had, and not a crumb was missing.
+The fight about barfi was finally over. It was replaced, in under a minute, by a fight about who gets the corner piece.

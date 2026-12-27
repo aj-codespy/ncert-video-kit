@@ -1,0 +1,110 @@
+{
+ "palette": "pistachio cream, saffron, rose pink, royal purple, gold leaf and ivory; sunny, festive, rich",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three people who look the same in every drawing. PIHU: a clever Indian girl of thirteen with two short braids, a rose-pink silk kurta with gold border, ivory churidar, gold juttis, a pencil behind her ear. UNCLE: a round, proud Indian man of fifty-five with a huge curled moustache, a saffron turban, a royal purple sherwani with gold buttons, ivory churidar. AUNTY: a tall, grand Indian woman of fifty with a silver-streaked bun and flowers, a sky-blue silk saree with gold border, pearl necklace. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "pihu_think",
+     "draw": "Pihu facing the viewer, one finger on her chin, other arm folded"
+    },
+    {
+     "name": "pihu_draw",
+     "draw": "Pihu kneeling side-on facing right, leaning forward drawing on the floor with one hand"
+    },
+    {
+     "name": "pihu_cut",
+     "draw": "Pihu facing the viewer, both hands held out in front at waist height, one as if holding a long knife flat, the other steadying"
+    },
+    {
+     "name": "pihu_point",
+     "draw": "Pihu facing the viewer, one arm stretched up and out to the right, pointing proudly"
+    },
+    {
+     "name": "uncle_boast",
+     "draw": "Uncle facing the viewer, chest out, one hand twirling his moustache, other hand on his hip"
+    },
+    {
+     "name": "uncle_shock",
+     "draw": "Uncle facing the viewer, both hands on his cheeks, knees bent in shock"
+    },
+    {
+     "name": "aunty_cross",
+     "draw": "Aunty facing the viewer, arms folded, chin lifted, very offended"
+    },
+    {
+     "name": "aunty_delight",
+     "draw": "Aunty facing the viewer, hands clasped together under her chin, delighted"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "shop",
+     "inset": 0.03,
+     "draw": "a gorgeous bright Indian sweet shop seen straight on: tiled walls, glass shelves of colourful sweets, brass scales, a long EMPTY white marble counter across the bottom third, no writing"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "an airy sunlit sweet-maker's kitchen seen straight on: copper pans, sacks of pistachios, big window, a wide EMPTY wooden worktable across the bottom third"
+    },
+    {
+     "name": "tent",
+     "inset": 0.03,
+     "draw": "a magnificent daytime wedding tent open to a garden, pink and saffron drapes, chandeliers, flower garlands, EMPTY carpeted floor across the bottom third, no people"
+    },
+    {
+     "name": "altarfield",
+     "inset": 0.03,
+     "draw": "an open sunny riverside field in ancient India: neat piles of flat clay bricks, wooden pegs and coils of rope, trees, a river, EMPTY smooth earth across the bottom half"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "marble",
+     "inset": 0.03,
+     "draw": "a flat top-down view of a huge smooth pale ivory marble table filling the whole picture, very subtle veins, a few rose petals and pistachios only at the edges, EMPTY centre"
+    },
+    {
+     "name": "floor",
+     "inset": 0.03,
+     "draw": "a top-down view of a large smooth terracotta courtyard floor with a beautiful rangoli border only at the very edges, EMPTY centre, warm sun"
+    },
+    {
+     "name": "sky",
+     "inset": 0.03,
+     "draw": "a bright festive sky full of soft pink and gold clouds with paper lanterns and marigold garlands along the top edge, EMPTY middle"
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "a sunny narrow bazaar street with two rival sweet shops facing each other, awnings, balconies, flower strings, EMPTY road across the bottom quarter, no writing"
+    }
+   ]
+  }
+ ]
+}

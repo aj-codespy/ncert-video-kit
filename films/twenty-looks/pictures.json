@@ -1,0 +1,110 @@
+{
+ "palette": "royal plum, honey gold, peach, robin-egg blue, ivory and tomato; bright storybook palace",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three people who look the same in every drawing. QUEEN: a small, round, very impatient Indian queen of sixty with a tall silver bun, a small gold crown, a royal plum silk saree with gold border, a big ruby ring. LAL: a thin, careful, slow old librarian with a long white beard, a robin-egg-blue long coat, round glasses on a chain. BINA: a quick young librarian of twenty with a short black bob, a tomato-red waistcoat over a white shirt, honey-yellow trousers, white roller skates. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "queen_sit",
+     "draw": "the queen sitting upright facing the viewer on an invisible throne, holding a teacup and saucer"
+    },
+    {
+     "name": "queen_demand",
+     "draw": "the queen facing the viewer, one arm pointing straight ahead, very commanding"
+    },
+    {
+     "name": "queen_read",
+     "draw": "the queen facing the viewer, holding a small open book in both hands, looking into it, offended"
+    },
+    {
+     "name": "lal_look",
+     "draw": "Lal side-on facing right, bending close to look at something at chest height, one finger raised"
+    },
+    {
+     "name": "lal_walk",
+     "draw": "Lal side-on facing right, taking one tiny careful step, hands behind his back"
+    },
+    {
+     "name": "bina_skate",
+     "draw": "Bina side-on facing right, skating fast, leaning forward, one leg back, arms swinging"
+    },
+    {
+     "name": "bina_stop",
+     "draw": "Bina facing the viewer, stopping sharply sideways on her skates, one hand pointing at something beside her"
+    },
+    {
+     "name": "bina_give",
+     "draw": "Bina side-on facing right, kneeling on one knee, holding up a book with both hands"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "throne",
+     "inset": 0.03,
+     "draw": "a cheerful sunny throne room seen straight on: tall arched windows, plum curtains, golden steps, EMPTY polished floor across the bottom third, no throne, no people"
+    },
+    {
+     "name": "shelf",
+     "inset": 0.03,
+     "draw": "a close straight-on view of three long wooden library shelves completely filled with neat colourful book spines without any writing, bright warm light"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a bright endless royal library hall in deep perspective, tall shelves of colourful books on both sides, sunbeams from round windows, a long EMPTY shining floor in the middle"
+    },
+    {
+     "name": "balcony",
+     "inset": 0.03,
+     "draw": "a high sunny library gallery with a curved railing looking down over endless rows of bookshelves like a city, EMPTY balcony floor across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bookroad",
+     "inset": 0.03,
+     "draw": "an imaginary landscape: one single endless straight row of colourful upright books like a wall stretching from the left edge to a far bright horizon on the right, across an ivory plain, big sky, EMPTY road beside it"
+    },
+    {
+     "name": "mess",
+     "inset": 0.03,
+     "draw": "a huge bright library room in total chaos: mountains of colourful books heaped everywhere, ladders, sunbeams, EMPTY patch of floor in the middle"
+    },
+    {
+     "name": "reading",
+     "inset": 0.03,
+     "draw": "a cosy sunny window seat with cushions and one big open blank dictionary across the bottom third, garden outside"
+    },
+    {
+     "name": "mapview",
+     "inset": 0.03,
+     "draw": "a flat top-down view of a pale ivory floor with a thin gold border at the very edges, completely EMPTY, soft light"
+    }
+   ]
+  }
+ ]
+}

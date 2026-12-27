@@ -1,0 +1,35 @@
+{
+ "title": "Who Do You Complain To About the Government?",
+ "chapter": "8-hees2-04",
+ "topic": "The judiciary, fundamental rights and public interest litigation",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "KpkcVNSAebGT2vy7uBUA",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Legislature, executive and judiciary",
+  "An independent judiciary and levels of courts",
+  "The Constitution and fundamental rights",
+  "Public interest litigation"
+ ],
+ "mustSay": [
+  "judiciary",
+  "Constitution",
+  "fundamental rights",
+  "Supreme Court",
+  "public interest litigation"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Quiet, determined cinematic instrumental for an animated true story: solo piano, warm cello, sarod, soft ticking percussion and rising strings at 88 BPM in D minor turning to D major. Begins intimate, builds patiently, opens into light at the release, ends calm and hopeful. No vocals.",
+  "dips": []
+ }
+}

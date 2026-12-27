@@ -1,0 +1,35 @@
+{
+ "title": "What Bounced Back From the Gold?",
+ "chapter": "9-iesc1-08",
+ "topic": "The gold foil experiment and the nucleus",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "tTZ0TVc9Q1bbWngiduLK",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Thomson's model",
+  "The gold foil experiment",
+  "The nucleus and empty space",
+  "The problem Bohr had to solve"
+ ],
+ "mustSay": [
+  "alpha particles",
+  "nucleus",
+  "electrons",
+  "empty",
+  "positive"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Stylish scientific mystery instrumental for an animated film: ticking marimba, soft piano arpeggios, plucked double bass, shimmering strings and a warm horn at 96 BPM in E minor turning to E major. Suspense at the start, a sharp surprise, wide open wonder at the end. No vocals.",
+  "dips": []
+ }
+}

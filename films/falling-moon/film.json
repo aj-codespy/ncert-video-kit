@@ -1,0 +1,35 @@
+{
+ "title": "Why Doesn't the Moon Fall Down?",
+ "chapter": "11-keph1-07",
+ "topic": "Orbits, gravitation and escape speed",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "bajNon13EdhNMndG3z05",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Falling is the same at any sideways speed",
+  "An orbit is a fall that keeps missing",
+  "The inverse square law",
+  "Weightlessness and escape speed"
+ ],
+ "mustSay": [
+  "gravity",
+  "orbit",
+  "gravitation",
+  "escape speed",
+  "mass"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Exhilarating space-sport instrumental for an animated film: driving synth bass, dhol, claps, electric guitar plucks, soaring strings and choir-like pads at 116 BPM in A major. Swagger of a fast bowler, weightless wonder in the middle, countdown tension, one big explosive finish. No vocals.",
+  "dips": []
+ }
+}

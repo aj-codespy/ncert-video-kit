@@ -1,0 +1,15 @@
+The queen does not like waiting. Her library is the biggest in the world, with one million books. She wants number seven hundred and thirty-one thousand, four hundred and six. And she wants it before her tea is cold.
+There are two librarians. The first one is Lal. Lal is careful. He begins at book one. Is this it? No. Book two. Is this it? No. Book three.
+This is called linear search. You look at everything, one by one, from the start. It always works. If you are lucky, you want the first book. If you are not, you want the last. Lal has never been lucky.
+At one book a second, with no sleep and no lunch, the whole library would take him eleven and a half days. Tea does not stay warm that long. So is there a better way?
+The second librarian is Bina. And Bina does something that looks quite rude. She skates straight past Lal, right to the middle of the library. And she looks at one single book.
+Book five hundred thousand. Too small. And now, think. The books are in order. So every single book before this one is too small as well. That is half a million books, and nobody has to look at them, ever again.
+She skates to the middle of what is left. Seven hundred and fifty thousand. Too big. So everything after that is gone, too. Two looks. Three quarters of the library, finished.
+This is binary search. Look in the middle. Throw away the half that cannot be right. And do it again.
+A million. Five hundred thousand. Two hundred and fifty. One hundred and twenty-five. So how many times can you cut a million in half, before there is only one book left?
+Twenty. Not twenty thousand. Twenty.
+And this is the part that makes computer scientists a little emotional. Double the library. Two million books. Lal needs up to eleven more days. Bina needs one more look.
+There is a catch. It only works if the books are sorted. Mix up the shelves, and the middle book tells you nothing about the others. Then even Bina has to walk behind Lal.
+So somebody has to sort them first, and sorting is work. For one search, it may not be worth it. For a million searches, it certainly is. You do it yourself. Nobody looks for zebra by starting the dictionary at A.
+Only twenty looks. Bina drops to one knee, and holds up the book. The tea is still steaming.
+The queen opens it. It is called, How To Be Patient. And far, far away, a small voice says, book two hundred and nineteen. Is this it? No.
