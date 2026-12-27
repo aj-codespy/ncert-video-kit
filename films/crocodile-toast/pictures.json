@@ -1,0 +1,129 @@
+{
+ "palette": "marigold yellow as the hero colour, rani pink, turquoise, ivory, clear sky blue, soft mint, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "rows": 2,
+   "size": "4K",
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Six people with fixed clothes. THE BOY: an Indian boy of thirteen, short neat wavy black hair, a knee-length marigold-yellow silk kurta, an ivory waistcoat with fine gold embroidery, slim ivory trousers, tan leather mojari shoes. THE GRANDMOTHER: a slim elegant Indian woman of about seventy, silver hair in a neat low bun, a rani-pink silk saree with a narrow gold border, an ivory blouse, a short pearl necklace, gold flat sandals, no glasses. THE BRIDE: an Indian woman of about twenty-seven, long black hair in a braid with small white flowers, a coral-red and gold lehenga with a matching blouse that covers her waist, a sheer gold dupatta over one shoulder, gold earrings, gold flat sandals. THE GROOM: a tall Indian man of about twenty-eight, short black hair, clean-shaven, a plain ivory sherwani, a coral-red silk stole over one shoulder, ivory trousers, tan mojari shoes. THE LITTLE GIRL: an Indian girl of six, two short black pigtails, a lilac lehenga and blouse, white sandals. THE LITTLE BOY: an Indian boy of six, short black hair, a sky-blue kurta, white trousers, white sandals. The two little ones are about two thirds as tall as the boy; the boy is a head shorter than the bride. Polished, well-groomed, good-looking; warm natural skin, neat hair, elegant modern wedding clothes. Each person is identical in face, size, hair and clothes in every drawing. All hands are empty. Nobody touches anybody else: every figure stands alone. Nothing green on anybody. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "speak",
+     "draw": "the boy, facing the viewer, one hand raised in front of his chest with fingers curled as if holding a microphone, the other arm swept out wide to the side, performing happily"
+    },
+    {
+     "name": "freeze",
+     "draw": "the boy, facing the viewer, standing stiffly on tiptoe, shoulders up to his ears, both hands stopped in mid-air with open fingers, caught by surprise"
+    },
+    {
+     "name": "count",
+     "draw": "the boy, turned three-quarters to the right, one hand held up in front of him with three fingers raised, the other hand pointing at those fingers, head slightly tilted, working something out"
+    },
+    {
+     "name": "grab",
+     "draw": "the boy, turned three-quarters to the right, a big lunge forward on one bent knee, both arms stretched far out in front of him with open hands, about to catch something"
+    },
+    {
+     "name": "walk",
+     "draw": "the boy, turned three-quarters to the right, walking with a proud bouncing step, the arm nearer the viewer bent as if offering his elbow to somebody"
+    },
+    {
+     "name": "nani",
+     "draw": "the grandmother, facing the viewer, very upright, one hand raised high showing exactly four fingers with the thumb folded in, the other hand resting on her hip"
+    },
+    {
+     "name": "naniwalk",
+     "draw": "the grandmother, turned three-quarters to the right, walking briskly and elegantly, one hand lifted as if resting on somebody's arm"
+    },
+    {
+     "name": "bride",
+     "draw": "the bride, facing the viewer, one hand laid over her heart, the other touching her cheek just below the eye, touched and happy"
+    },
+    {
+     "name": "bridewalk",
+     "draw": "the bride, turned three-quarters to the right, striding out quickly in front, one arm raised high as if leading a parade, skirt swinging"
+    },
+    {
+     "name": "groomwalk",
+     "draw": "the groom, turned three-quarters to the right, strolling slowly and at ease, one arm a little bent at his side, relaxed shoulders"
+    },
+    {
+     "name": "girlkid",
+     "draw": "the little girl, turned three-quarters to the right, marching with one knee up, one hand held out to the side as if holding a friend's hand"
+    },
+    {
+     "name": "boykid",
+     "draw": "the little boy, turned three-quarters to the right, marching with one knee up, one hand held out to the side as if holding a friend's hand"
+    }
+   ]
+  },
+  {
+   "name": "wedding",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "pool",
+     "inset": 0.03,
+     "draw": "an elegant garden wedding beside a long turquoise swimming pool on a sunny morning, seen straight on: a white modern villa and tall trees far behind, garlands of marigolds and pink bougainvillea, a smooth pale stone terrace with nothing on it in the middle, clear blue pool water running across the bottom quarter, no people, nothing floating",
+     "blur": 9
+    },
+    {
+     "name": "stage",
+     "inset": 0.03,
+     "draw": "a wide low white wedding stage on a sunny lawn seen straight on, framed by a tall arch of marigolds, white roses and pink silk drapes at both sides, blue sky and trees behind, a wide EMPTY pale middle, smooth ivory stage floor across the bottom quarter, no furniture, no people",
+     "blur": 9
+    },
+    {
+     "name": "lunch",
+     "inset": 0.03,
+     "draw": "a bright white garden pavilion with open sides seen side-on: long tables with white cloths, flowers, glasses and covered silver dishes along the back, hanging flower baskets, sunlight on the floor, a smooth pale floor EMPTY across the bottom third, no people, no cake"
+    },
+    {
+     "name": "path",
+     "inset": 0.03,
+     "draw": "a wide straight garden path of pale stone scattered with flower petals, seen side-on, running flat across the bottom quarter from edge to edge, behind it a row of flower arches, clipped hedges, orange and pink trees, blue sky with small clouds, empty, no people"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bench",
+     "inset": 0.03,
+     "draw": "a sunny toy maker's workshop seen straight on: a long smooth honey-coloured wooden workbench across the bottom quarter with its top completely clear, behind it a wide EMPTY cream wall, large windows on the left, shelves with paint pots, wooden wheels and blocks at the far right and far left",
+     "blur": 9
+    },
+    {
+     "name": "hills",
+     "inset": 0.03,
+     "draw": "a cheerful toy landscape: smooth rounded pastel hills in mint, lemon and pink like painted wood, a flat wide smooth pale wooden road across the bottom quarter from edge to edge, small round toy trees far away, huge light blue sky with white clouds, wide empty middle"
+    },
+    {
+     "name": "library",
+     "inset": 0.03,
+     "draw": "an elegant, very bright reading room on a sunny morning seen straight on: tall white bookshelves filled with plain coloured book spines at both sides, a high arched window with garden light in the middle, a wide pale wooden reading table across the bottom quarter, its top clear, no people"
+    },
+    {
+     "name": "ring",
+     "inset": 0.03,
+     "draw": "a large round courtyard seen from directly above, like a map: one wide circular path of smooth pale stone around a round lawn with a small round flower bed in its centre, colourful flower borders outside the path, bright sunshine, the circular path completely empty, no people"
+    }
+   ]
+  }
+ ]
+}

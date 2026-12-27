@@ -1,0 +1,54 @@
+{
+ "title": "The Poem That Must End on Its First Word",
+ "chapter": "7-ghml1-06",
+ "topic": "गिरिधर कविराय की कुंडलिया",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "ending": 6.5,
+ "concepts": [
+  "Verse is counted, not only rhymed: the matra is one beat of time",
+  "The doha: two lines of 13 and 11 matras; the rola: four lines of 11 and 13",
+  "The hook: the last piece of the doha comes back as the first piece of the rola",
+  "The circle: the poem ends on the word it began with, and repetition has a purpose"
+ ],
+ "mustSay": [
+  "kundaliya",
+  "doha",
+  "rola",
+  "matra",
+  "syllables",
+  "thirteen",
+  "eleven",
+  "rhyme"
+ ],
+ "pauses": {
+  "default": 0.5,
+  "0": 0.9,
+  "2": 1.0,
+  "4": 0.7,
+  "11": 0.8,
+  "12": 1.0,
+  "17": 1.0,
+  "18": 0.8,
+  "19": 1.0,
+  "21": 0.8
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny garden wedding comedy about a boy who must improvise a poem, no vocals, 112 BPM, D major. Clarinet, pizzicato strings, bansuri flute, light tabla and dholak, glockenspiel, and a wooden toy clack as a signature. 0-20s elegant garden waltz that trips over its own feet; 20-45s cheeky tiptoe, a clock ticking, silly rhyming answers; 45-75s neat and curious, light wooden clacks that can be counted; 75-105s proud, tender, then a comic stop; 105-125s the tune breaks in two halves that do not fit; 125-155s quiet discovery, then a click and the tune rolls again, warmer; 155-180s growing, playful, then held breath and searching; 180-215s a joyful wedding procession with dholak, everybody joining; 215-240s warm and light, one last cheeky clarinet joke, ending on one clean chord and a single wooden clack.",
+  "dips": [
+   {
+    "from": "12:start",
+    "to": "12:end",
+    "level": 0.45
+   },
+   {
+    "from": "17:changed",
+    "to": "18:start",
+    "level": 0.4
+   }
+  ]
+ }
+}
