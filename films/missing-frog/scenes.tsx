@@ -1480,8 +1480,8 @@ const Home: React.FC<{t: number; v: View; k: number; CR: number[]; a: number; ne
     eg = pr(t, a + 0.1, a + 0.75, eo),
     th = (i: number) => pr(t, a + 0.5 + i * 0.1, a + 0.75 + i * 0.1, eo),
     SX = 700,
-    SY = 588;
-  const C = [bend([190, 560], [440, 520], 50), bend([548, 585], [LX - 74, LY - 74], 105), bend([LX - 20, LY - 145], [SX + 90, SY - 80], 60), bend([SX, SY - 180], [628, 262], 30)];
+    SY = 520;
+  const C = [bend([190, 560], [440, 520], 50), bend([548, 585], [LX - 74, LY - 74], 90), bend([LX - 20, LY - 145], [SX + 34, SY - 78], 75), bend([SX, SY - 164], [628, 262], 24)];
   return (
     <Pond t={t} v={v}>
       <path d="M470 312Q590 292 740 304" stroke="#6b4a34" strokeWidth={17} strokeLinecap="round" fill="none" />
@@ -1500,7 +1500,7 @@ const Home: React.FC<{t: number; v: View; k: number; CR: number[]; a: number; ne
       <Grass t={t} x={150} y={650} s={0.62} />
       <Rabbit t={t} x={320} y={690} s={0.75} feel="joy" />
       <Moth t={t} x={1190 + sn(t, 3.1) * 26} y={400 + sn(t, 1.9) * 18} s={0.85} seed={3} feel="joy" />
-      {sn1 < 1 ? <Slither t={t} x={mix(-300, SX, sn1)} y={SY + 4} s={0.6} go={-sn1 * 2000} feel="joy" hat={1} bag /> : <Snake t={t} x={SX} y={SY} s={0.62} feel="joy" hat={1} lx={0.8} />}
+      {sn1 < 1 ? <Slither t={t} x={mix(-300, SX, sn1)} y={SY + 4} s={0.55} go={-sn1 * 2000} feel="joy" hat={1} bag /> : <Snake t={t} x={SX} y={SY} s={0.56} feel="joy" hat={1} lx={0.8} />}
       <Hopper t={t} x={480} y={606} s={0.82} feel={k > 0.4 ? 'wow' : 'joy'} />
       {eg < 1 ? <Glide t={t} x={mix(2000, 625, eg)} y={mix(-60, 230, eg)} s={mix(0.9, 0.6, eg)} flip flap={0.8} feel="joy" /> : <Eagle t={t} x={605} y={304} s={0.55} feel="joy" lx={0.6} ly={0.5} />}
       <Rings t={t} x={LX} y={LY + 6} r={230} />
