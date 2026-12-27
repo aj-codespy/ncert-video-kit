@@ -1548,6 +1548,8 @@ const S9: React.FC<T> = ({t}) => {
           <path d="M-100 838Q960 806 2020 838V1200H-100Z" fill="#c4d6e4" stroke={INKY} strokeWidth={6} />
           <path d="M-100 872Q960 842 2020 872V904Q960 872 -100 904Z" fill="#fff" opacity={0.75} />
           <path d="M-100 1010Q960 984 2020 1010V1200H-100Z" fill="#a7bed0" />
+          {/* the floor stays under water until the water is nearly gone */}
+          <path d="M-100 838Q960 806 2020 838V1200H-100Z" fill="#6fc3dd" opacity={0.55 * (1 - cl((lv - 560) / 250))} />
           <clipPath id="air9">
             <path d={wave(lv)} />
           </clipPath>
@@ -1565,7 +1567,7 @@ const S9: React.FC<T> = ({t}) => {
           {[...Array(64)].map((_, i) => {
             const [cx, cy] = POT[i % 8],
               x0 = 40 + rnd(i * 3) * 1840,
-              y0 = lv + 60 + rnd(i * 7) * (960 - lv - 60),
+              y0 = Math.min(lv + 50, 780) + rnd(i * 7) * Math.max(20, 780 - lv - 50), // dissolved salt is in the water, never in the steel
               g = pr(t, but + 0.1 + rnd(i * 9) * 0.8, end - 0.5 + rnd(i * 9) * 0.5, eio);
             return <Speck key={i} t={t} x={mix(x0, cx, g) + sn(t, 3, rnd(i)) * 12 * (1 - g)} y={mix(y0, cy, g) + sn(t, 2.4, rnd(i * 2)) * 10 * (1 - g)} r={17 * (1 - 0.5 * g)} seed={i} look={sn(t, 1.2, rnd(i))} feel={t < but ? 'calm' : 'shh'} o={1 - pr(g, 0.85, 1)} />;
           })}
