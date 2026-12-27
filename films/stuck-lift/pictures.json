@@ -1,0 +1,138 @@
+{
+ "palette": "warm cream and clear sky blue as the main colours, coral, sunny yellow and lilac as accents, polished brass in small amounts, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "shadows": true,
+   "peel": 0.6,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Exactly seven figures in the top row and exactly seven in the bottom row, evenly spaced. Five people with fixed clothes. BELA (the first four drawings of the top row): a tall, graceful, athletic Indian woman of about thirty, glossy black hair in a sleek high bun, a coral-red zipped sports jacket with one white stripe down each sleeve, slim white trousers, white trainers, tiny gold earrings. FARHAN (the last three drawings of the top row): a tall, slim, handsome Indian man of about thirty-five, wavy black hair to the collar combed back, a neat short beard, a lilac long-sleeved linen shirt with a round collar, loose cream trousers, cream slip-on shoes. ROHIT (the first three drawings of the bottom row): a lean, cheerful, handsome Indian man of about twenty-five, short neat black hair, clean-shaven, a sunny-yellow short-sleeved running top, navy running shorts, white socks, orange running shoes. NAINA (the fourth, fifth and sixth drawings of the bottom row): an Indian girl of sixteen, shoulder-length black hair in a half ponytail with a white ribbon, a sky-blue polo shirt with a white collar, navy track trousers with a white side stripe, white sneakers. THE DESK LADY (the last drawing of the bottom row): an elegant Indian woman of about fifty, silver-streaked black hair in a low bun, a raspberry-pink silk saree with a narrow gold border, an ivory blouse, small pearl earrings, gold flat sandals. Everyone is healthy, polished, well-groomed, good-looking and stylish, with ordinary natural body shapes; warm natural skin, big round head, neat hair. Each person is identical in face, size, hair and clothes in every drawing. No one wears green. All hands are empty: no props, weights, flowers, phones, walls, boxes or furniture drawn. Clear gaps between arms and body and between the figures. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "bproud",
+     "draw": "Bela, facing the viewer, feet apart, both hands on her hips, chin up, completely sure of herself"
+    },
+    {
+     "name": "bpush",
+     "draw": "Bela, seen from the side facing left, leaning forward with straight arms and flat hands as if pushing a tall heavy box away to the left, one leg far back, enjoying it"
+    },
+    {
+     "name": "breach",
+     "draw": "Bela, seen from the side facing right, leaning her back a little to the left as if holding a box back with it, one straight arm raised steeply forward and up, two thirds of the way to vertical, the hand clearly higher than her head, fingers stretched, the other arm hanging, surprised that the arm goes no further"
+    },
+    {
+     "name": "bstretch",
+     "draw": "Bela, seen from the side facing right, bending forward from the waist with straight legs, both hands resting on her knees, unable to get any lower"
+    },
+    {
+     "name": "fproud",
+     "draw": "Farhan, facing the viewer, balancing on one leg in a perfect yoga tree pose, the other foot resting on the inside of the standing leg, both arms straight up overhead with a wide clear gap between the raised hands, perfectly calm"
+    },
+    {
+     "name": "freach",
+     "draw": "Farhan, seen from the side facing right, standing on his toes, one long arm stretched vertically straight up overhead beside his ear with the hand bent elegantly forward at the wrist and one finger out, the other arm floating behind him like a dancer"
+    },
+    {
+     "name": "fbend",
+     "draw": "Farhan, seen from the side facing right, his whole body bowed forward in a big smooth curve as if a box were gently pushing him from behind, hips forward, knees soft, both arms sliding down in front of him, still elegant"
+    },
+    {
+     "name": "rrun",
+     "draw": "Rohit, seen from the side running fast to the right, long high step, arms swinging, light as a feather"
+    },
+    {
+     "name": "rhold",
+     "draw": "Rohit, seen from the side facing right, standing flat on both feet, one arm stretched vertically straight up with one finger out, the other hand gripping the elbow of the raised arm to hold it up, whole body straining"
+    },
+    {
+     "name": "rflop",
+     "draw": "Rohit, sitting on the ground facing three-quarters to the right, both legs stretched out in front of him, one arm hanging down completely tired beside him, the other hand rubbing that shoulder"
+    },
+    {
+     "name": "nexcuse",
+     "draw": "Naina, facing the viewer, one hand raised politely beside her shoulder with one finger up, the other forearm held across in front of her chest with curled fingers as if hugging a bunch of flowers"
+    },
+    {
+     "name": "npress",
+     "draw": "Naina, seen from the side facing right, standing tall on her toes with her long straight body leaning a little back to the left as if holding a tall box back with it, one foot a step in front of the other, one arm stretched vertically straight up overhead with one finger out, the other arm relaxed at her side, calm and steady"
+    },
+    {
+     "name": "ngive",
+     "draw": "Naina, turned three-quarters to the right, walking with a light step, both hands held out in front of her at chest height as if giving someone a bunch of flowers, cheerful"
+    },
+    {
+     "name": "voice",
+     "draw": "the desk lady, facing the viewer, one hand raised in a friendly wave, the other hand beside her ear with curled fingers as if holding a telephone receiver"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lift",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the inside of a very large, bright, old-fashioned grand hotel lift seen straight on as if its front wall were taken away: a very wide EMPTY back wall of pale cream panels with thin brass lines, a round milky ceiling lamp, a slim brass handrail, pale honey-coloured wood at the left and right edges, a flat cream and sky-blue tiled floor across the bottom quarter, no doors, no buttons, no control panel, no mirror"
+    },
+    {
+     "name": "corner",
+     "inset": 0.03,
+     "draw": "a narrow tall bright corner of the same grand hotel lift seen exactly from the side and from low down: at the far right edge one smooth straight vertical wall of pale honey-coloured wood with a thin brass edge, completely EMPTY without any buttons or panel, behind it plain pale cream panels, soft daylight from a round milky lamp high above, a flat cream and sky-blue tiled floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "lobby",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the elegant sunny lobby of a grand hotel seen straight on: in the middle one wide EMPTY arched opening with closed plain brass lift doors, cream walls, tall windows with flowering trees at the far left, a white marble reception desk with a completely empty top at the far right, coral-coloured flowers in tall vases, a pale polished stone floor across the bottom quarter"
+    },
+    {
+     "name": "stairs",
+     "inset": 0.03,
+     "draw": "a bright, wide, grand hotel staircase seen exactly from the side: pale stone steps rising evenly from the bottom left to the top right across the whole picture, a slim brass handrail behind them, tall sunny windows and cream walls behind, a large empty area above the steps"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "roof",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "an elegant sunny roof terrace of a grand hotel seen straight on, prepared for a small party: pale stone floor across the bottom quarter with nothing on it, a low glass railing, white and coral-coloured flowers in pots and round lemon-yellow paper lanterns at the far left and far right only, a bright city with trees and a sparkling blue sea far below, a huge blue sky with small clouds, wide empty middle"
+    },
+    {
+     "name": "muscle",
+     "inset": 0.03,
+     "draw": "the inside of a muscle imagined as a bright giant hall seen straight on: dozens of thick smooth coral-pink and peach ropes running perfectly parallel from the left edge to the right edge in the upper half and at the far back, soft daylight between them, clean and cheerful like a toy, a smooth pale pink floor across the bottom quarter, wide empty middle"
+    },
+    {
+     "name": "joint",
+     "inset": 0.03,
+     "draw": "a shoulder joint imagined as a dreamlike bright landscape seen straight on: one enormous smooth ivory ball resting in a shallow ivory bowl on the left third, wide smooth peach and lilac bands like giant ribbons stretching from the ball towards the edges, soft lilac hills, pale blue sky, a flat pale peach ledge across the bottom quarter, the right two thirds empty, clean and friendly like a toy"
+    },
+    {
+     "name": "river",
+     "inset": 0.03,
+     "draw": "a blood vessel imagined as a bright wide glowing tunnel seen from the inside along its length: smooth rounded coral-pink walls with soft peach light, a calm shining rose-red river flowing towards the viewer across the whole bottom third, round bright opening far away in the middle, friendly and clean like a toy, wide empty middle"
+    }
+   ]
+  }
+ ]
+}

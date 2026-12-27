@@ -1,0 +1,54 @@
+{
+ "title": "Are You Fit If You Can Only Do One Thing?",
+ "chapter": "11-kehp1-08",
+ "topic": "The five components of health related physical fitness",
+ "language": "en",
+ "voice": "british-male",
+ "speed": 1.05,
+ "look": "bright",
+ "budget": 2,
+ "ending": 5,
+ "concepts": [
+  "Muscular strength: muscles use force against a resistance",
+  "Flexibility: how far you can move around a joint",
+  "Endurance: going on when you are tired, and only in the task you train; cardiovascular endurance is the heart, lungs and blood vessels bringing oxygen",
+  "Fitness is five parts together: enough of each beats the most of one"
+ ],
+ "mustSay": [
+  "force",
+  "resistance",
+  "muscular strength",
+  "joint",
+  "ligaments",
+  "flexibility",
+  "endurance",
+  "oxygen",
+  "cardiovascular endurance",
+  "body composition",
+  "five parts"
+ ],
+ "pauses": {
+  "default": 0.4,
+  "0": 0.6,
+  "6": 0.6,
+  "10": 0.6,
+  "14": 0.9,
+  "17": 0.7,
+  "21": 1.2
+ },
+ "music": {
+  "prompt": "Instrumental underscore for an elegant comedy about three champions stuck in an old hotel lift, in an animated explainer, no vocals, 108 BPM, B flat major. Light swing: pizzicato strings, clarinet, bassoon, vibraphone, upright bass, brushed snare, soft tabla. 0-17s proud little parade of three champions, then the band stops short; 17-42s polite lift music, bossa nova, slightly out of its depth; 42-72s sure-footed march for the strong one, which reaches up a scale and stops one note before the top; 72-100s silky, stretching clarinet, then it droops; 100-134s eager running rhythm that gets shorter and shorter of breath on one trembling high note; 134-143s almost nothing, three small separate notes; 143-172s warm and simple, the three little tunes played together for the first time, growing steadily; 172-194s relief, doors open, then a light quick climb with strings; 194-208s clear and tidy, five steps, one for each part; 208-216s a grand fanfare that finds out it is about an arm, one bassoon left; 216-237s sunny swing, everybody a beginner, a neat happy ending on one soft bell",
+  "dips": [
+   {
+    "from": "14:start",
+    "to": "14:end",
+    "level": 0.4
+   },
+   {
+    "from": "21:Only",
+    "to": "21:end",
+    "level": 0.35
+   }
+  ]
+ }
+}
