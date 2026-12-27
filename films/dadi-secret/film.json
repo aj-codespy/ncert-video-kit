@@ -6,6 +6,12 @@
  "voice": "indian-male",
  "speed": 1.05,
  "budget": 2,
+ "concepts": [
+  "A computer stores only numbers, in binary",
+  "Encoding: an agreed list that gives every character a number (ASCII, ISCII)",
+  "The right numbers read with the wrong list look like nonsense",
+  "Unicode: one list for everybody, and why an empty box is a different problem"
+ ],
  "ending": 7.5,
  "look": "bright",
  "mustSay": [
@@ -25,6 +31,6 @@
   "16": 0.9
  },
  "music": {
-  "prompt": "Instrumental underscore, no vocals, for a kitchen spy story inside a laptop, 112 BPM, E minor to E major. Spy guitar, soft synth bleeps in ones and zeros, santoor, upright bass, spoon and steel-bowl percussion. 0-30s a mystery with a ticking clock; 30-85s light and logical, switches click in rhythm; 85-120s the plot thickens in three cities; 120-145s everything untangles, santoor melody whole for the first time; 145-165s one unanswered note; 165-210s family dinner, warm, a wink."
+  "prompt": "Instrumental underscore, no vocals, for a kitchen spy story inside a laptop, 112 BPM, E minor to E major. Spy guitar, soft synth bleeps in ones and zeros, santoor, upright bass, spoon and steel-bowl percussion. 0-40s a mystery with a ticking clock; 40-108s light and logical, switches click in rhythm; 108-136s the plot thickens in three cities; 136-177s everything untangles, santoor melody whole for the first time; 177-197s one unanswered note; 197-234s family dinner, warm, a wink."
  }
 }

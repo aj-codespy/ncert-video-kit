@@ -1,0 +1,119 @@
+{
+ "palette": "sunny mustard yellow as the one hero colour, with fresh mint, clean white, polished gold, clear sky blue and small orange accents",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "magenta",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "Six figures in the top row and five in the bottom row. Five people with fixed clothes. THE GRANDSON (five drawings): a tall slim Indian man of twenty, thick glossy dark curly hair, a crisp mint-green linen shirt with the sleeves neatly rolled to the elbow, a clean cream cook's apron tied over it, slim beige trousers, white sneakers. DADI (three drawings): his grandmother, a small, upright, very elegant Indian woman of about seventy-two, short neat silver hair, a mustard-yellow silk saree with a narrow white-and-gold border, a white blouse, small pearl earrings, gold flat sandals. THE AUNT (one drawing): an Indian woman of about forty-five, sleek dark hair in a low bun, a sapphire-blue silk saree, a silver blouse, silver sandals. THE UNCLE (one drawing): an Indian man of about fifty-five, neat grey hair and a short trimmed beard, a cream knee-length bandhgala jacket, navy trousers, brown leather shoes. THE FRIEND (one drawing): a young Indian woman of twenty, shoulder-length wavy black hair, an elegant bright orange sleeveless knee-length dress, tan sandals. Polished, well-groomed, good-looking; warm natural skin, big round head, neat hair, clean elegant modern clothes. Each person is identical in face, size, hair and clothes in every drawing. Nobody wears spectacles. Hands are always empty: no props, phones, plates or furniture drawn. Clear gaps between arms and body. No pink, purple or magenta anywhere on the people. Every pose is lively, like a key pose from an animated feature film.",
+   "items": [
+    {
+     "name": "puzzled",
+     "draw": "the grandson facing the viewer, leaning back a little, one hand scratching his curly hair, the other hand open with the palm up, completely baffled"
+    },
+    {
+     "name": "follow",
+     "draw": "the grandson seen from the side walking briskly to the right, leaning forward like a detective on a trail, one arm stretched out in front with the first finger pointing low, the other arm swinging behind"
+    },
+    {
+     "name": "press",
+     "draw": "the grandson turned three-quarters to the right, bending forward from the waist, shoulders up to his ears, one arm stretched forward and down with a single finger about to press a key, the other hand behind his back with two fingers crossed"
+    },
+    {
+     "name": "ring",
+     "draw": "the grandson turned three-quarters to the right, one fist held at his ear as if holding a phone, the other hand in front of him drawing a small square in the air with one finger"
+    },
+    {
+     "name": "serve",
+     "draw": "the grandson turned three-quarters to the left, bending forward politely like a proud waiter, one arm stretched out with the open palm flat and up at waist height as if offering a plate, the other arm folded behind his back"
+    },
+    {
+     "name": "type",
+     "draw": "Dadi turned three-quarters to the right, one hand held flat in front of her chest with the palm up as if a phone lies on it, the first finger of the other hand raised high above it, about to come down like a hammer"
+    },
+    {
+     "name": "explain",
+     "draw": "Dadi turned three-quarters to the left, one fist held at her ear as if holding a phone, the other hand open with the palm up, as if stating the most obvious thing in the world"
+    },
+    {
+     "name": "innocent",
+     "draw": "Dadi facing the viewer, very straight, arms folded, chin lifted high, head tipped back a little, perfectly dignified, as if admiring the ceiling"
+    },
+    {
+     "name": "aunt",
+     "draw": "the aunt facing the viewer, one hand raised close to her mouth with thumb and finger together as if holding a small sweet, the other hand pressed on her heart"
+    },
+    {
+     "name": "uncle",
+     "draw": "the uncle turned three-quarters to the left, leaning forward, one hand raised near his mouth with thumb and finger together as if holding a small sweet, the other hand lifted with one finger up as if asking everybody for silence"
+    },
+    {
+     "name": "friend",
+     "draw": "the friend turned three-quarters to the right, leaning far forward with her weight on one foot, one hand cupped behind her ear to hear a secret, the other arm stretched back"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "a bright designer kitchen in a modern home seen straight on: white cupboards, a mustard-yellow tiled wall, open shelves with glass jars and brass bowls, a large window with a sunny garden, herbs in white pots, hanging glass lamps, an EMPTY stretch of plain wall in the middle, a long white marble kitchen island across the bottom quarter with its top completely clear"
+    },
+    {
+     "name": "sitting",
+     "inset": 0.03,
+     "draw": "an elegant sunny sitting room of a stylish grandmother seen straight on: a mustard-yellow velvet armchair far at the left, tall windows with white curtains and flowering trees outside, a cane bookshelf, framed plain pastel shapes, a brass floor lamp, a wide EMPTY cream wall in the middle, pale wooden floor and a soft white rug across the bottom quarter"
+    },
+    {
+     "name": "dining",
+     "inset": 0.03,
+     "draw": "a grand airy dining room in golden early-evening sunlight seen straight on: tall open garden doors with a glowing peach and sky-blue sky, a sculptural glass lamp hanging above, white walls, big plants, mustard and mint chairs far behind, a wide EMPTY space in the middle, a long dining table with a white cloth and low flowers running across the whole bottom quarter, its middle part clear, a high white ceiling with a beautiful plaster pattern"
+    },
+    {
+     "name": "lab",
+     "inset": 0.03,
+     "draw": "a cheerful, stylish 1960s computer hall in bright daylight seen straight on: rows of tall rounded pastel cabinets in mint, cream and sky blue with large plain reels, rows of small lamps and blank dials, big windows with trees, a polished white floor, a wide EMPTY space in the middle, a long low white reception counter across the bottom quarter with its top clear"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "switchhall",
+     "inset": 0.03,
+     "draw": "the inside of a computer imagined as a gigantic bright palace hall seen straight on: endless white walls made of thousands of small square EMPTY niches with thin gold frames in perfectly straight rows, reaching far into the distance, white bridges, soft sky-blue light, gold lines set in a wide EMPTY shining white floor across the bottom quarter"
+    },
+    {
+     "name": "wire",
+     "inset": 0.03,
+     "draw": "the inside of a wire imagined as a long wide transparent glass tunnel seen straight down its length, gently curving, running high above sunny clouds and tiny green fields, slim gold rings around it at regular steps, soft mint and pale-yellow glow, a smooth EMPTY pale gold track down the middle"
+    },
+    {
+     "name": "library",
+     "inset": 0.03,
+     "draw": "a magnificent bright round library seen straight on: curved white galleries with thousands of cream, mint and mustard books with completely blank spines, a glass dome full of blue sky, gold ladders, small trees, a wide EMPTY space in the middle, a long low white marble reading desk across the bottom quarter with its top completely clear"
+    },
+    {
+     "name": "cities",
+     "inset": 0.03,
+     "draw": "one continuous sunny panorama of an imaginary world seen from a high terrace: at the left a hill by a blue sea with white houses, blue shutters and a few old white columns; in the middle an old city with rounded cream and red-sandstone domes, arches and green neem trees; at the right a snowy city with colourful striped onion-shaped domes in bright winter sun; blue sky with small clouds over all of it, a wide EMPTY flat white stone terrace across the bottom quarter. No real monument"
+    }
+   ]
+  }
+ ]
+}
