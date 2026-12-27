@@ -333,7 +333,7 @@ const S2: React.FC<T> = ({t}) => {
           your heart
         </Pop>
       )}
-      {g > 0 && <circle cx={960} cy={540} r={1200} fill="#fff1e6" opacity={g} />}
+      {g > 0 && <circle cx={960} cy={540} r={1200} fill="#fff1e6" opacity={g * 0.85} />}
     </g>
   );
 };
@@ -1167,8 +1167,8 @@ const S10: React.FC<T> = ({t}) => {
       <Plaque x={1230} y={170} s={40} p={hide(t, hotel, doctors - 0.3)}>
         ONE WAY ONLY
       </Plaque>
-      {t > badly - 0.3 && (
-        <g opacity={pr(t, badly - 0.3, badly)}>
+      {t > whoosh - 0.7 && (
+        <g opacity={pr(t, whoosh - 0.7, whoosh - 0.4)}>
           <rect x={160} y={90} width={760} height={180} rx={30} fill="#fff8ec" opacity={0.92} stroke={INK} strokeWidth={4} />
           <Trace x={200} y={180} w={680} p={pr(t, whoosh - 0.4, whoosh + 0.8, lin)} kind="whoosh" amp={1.1} c={SAPH} />
         </g>
@@ -1647,7 +1647,7 @@ export const SCENES: Scene[] = [
   {C: S0},
   {C: S1, from: ['#fff3c4', 1610, 250]},
   {C: S2, k: 'dis'},
-  {C: S3, from: ['#fff1e6', 960, 540]},
+  {C: S3, k: 'dis'},
   {C: S4, k: 'dis'},
   {C: S5, k: 'dis'},
   {C: S6, k: 'dis'},
