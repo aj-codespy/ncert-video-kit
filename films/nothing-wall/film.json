@@ -2,6 +2,12 @@
  "title": "How Do You Build a Wall Out of Nothing?",
  "chapter": "7-gekr1-02",
  "topic": "Mime",
+ "concepts": [
+  "Use the object, do not become it",
+  "Fix its place, and show its size and weight",
+  "Exaggeration: big enough for the last row",
+  "Imagination: the audience builds the other half"
+ ],
  "language": "en",
  "voice": "british-male",
  "speed": 1.05,
@@ -26,6 +32,7 @@
   "17": 1.0
  },
  "music": {
-  "prompt": "Instrumental underscore, no vocals, for a mime on an empty stage and a narrator who cannot keep quiet, 100 BPM, A minor to A major. Solo piano like a silent-film pianist, brushed snare, plucked cello. 0-30s nervous backstage; 30-70s the piano follows his hands exactly; 70-90s it stumbles and politely starts again; 90-150s bigger and braver; then four seconds of complete silence under the last scene; 165-210s soft return, one grand chord for the late truck, one small note after it."
+  "prompt": "Instrumental underscore, no vocals, for a mime on an empty stage and a narrator who cannot keep quiet, 100 BPM, A minor to A major. Solo piano like a silent-film pianist, brushed snare, plucked cello. 0-45s nervous and tiptoeing backstage; 45-70s a proud entrance that trips over its own feet, then neat little snips; 70-95s the piano follows his hands exactly, one note for each touch; 95-120s it stumbles, stops short and politely starts again; 120-150s bigger, heavier and braver; 150-188s warm, wide wonder; 188-203s thins out to one soft held note; 203-210s a gentle return; 210-222s one grand late chord, then one small dry note; 222-240s a happy bow that ends on one clean chord.",
+  "dips": [{"from": "15:quiet", "to": "16:start", "level": 0}]
  }
 }

@@ -1,0 +1,133 @@
+{
+ "palette": "soft cream and pale oak as the quiet ground, tomato red as the hero colour, marigold yellow, clear sky blue, and teal for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "magenta",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "about": "TOP ROW: seven drawings of THE BOY. BOTTOM ROW: four more drawings of THE BOY, then the teacher, the child, and the two visitors together. THE BOY (eleven drawings): a slim Indian boy of thirteen, neat side-parted short black hair, a perfectly plain black shirt with full sleeves down to the wrists and a small round neck, plain black slim trousers, plain black soft shoes, bare hands, no belt, no pattern, no stripes, no hat, no gloves, no jewellery. His hands are large, clear and carefully drawn, with four fingers and a thumb. He is a mime: his hands touch things that are not there, so NOTHING is ever drawn in his hands or in front of them: no glass, no wall, no rope, no scissors, no suitcase, no stick. THE TEACHER (one drawing): an elegant Indian woman of about forty, glossy black hair in a low bun, a teal silk knee-length kurta, slim cream trousers, small gold earrings, cream flat shoes. THE CHILD (one drawing): an Indian girl of five, much smaller than the others, black hair in two short bunches with yellow ribbons, a marigold-yellow dress, a white cardigan, white shoes. THE VISITORS (two people holding each other, drawn as ONE figure): a Japanese woman of about fifty with a sleek black bob, a navy-blue silk evening dress and pearl earrings, and a tall Brazilian man of about fifty with warm brown skin, short curly greying hair, a sky-blue suit, a white shirt and brown shoes. Polished, well-groomed, good-looking; big round heads, clean elegant modern clothes. The same person is identical in face, size, hair and clothes in every drawing. Every pose is clear and lively, like a key pose from an animated feature film, and every arm stands clear of the body.",
+   "items": [
+    {
+     "name": "stand",
+     "draw": "the boy, facing the viewer, standing very straight and noble like a prince, chin up, feet together, one hand on his hip, the other arm relaxed a little away from his side"
+    },
+    {
+     "name": "rabbit",
+     "draw": "the boy, facing the viewer, one hand raised high beside his head with two fingers stretched up in a V and the other fingers folded, the other arm relaxed, very pleased with himself"
+    },
+    {
+     "name": "snip",
+     "draw": "the boy, seen from the side facing right, one closed fist raised in front of his forehead as if gripping a hanging rope, the other hand in front of his chest, curled, thumb on top and fingers below, as if holding the two handles of a pair of scissors, head bent towards that hand, no rope and no scissors drawn"
+    },
+    {
+     "name": "far",
+     "draw": "the boy, seen exactly from the side facing right, both arms stretched out long and straight to the right, body leaning back away from his hands, one foot behind; both palms perfectly flat and vertical, wrists bent at a right angle, fingers straight up, pressed on an invisible upright window pane seen edge-on; one palm at the height of his forehead and the other at the height of his chest, both palms on exactly the same vertical line"
+    },
+    {
+     "name": "near",
+     "draw": "the boy, seen exactly from the side facing right, standing close to the same invisible upright pane, both elbows deeply bent, his chest and nose almost touching it; both palms perfectly flat and vertical, wrists bent at a right angle, fingers straight up; one palm at the height of his forehead and the other at the height of his chest, both palms on exactly the same vertical line, the front of his foot just behind that line"
+    },
+    {
+     "name": "one",
+     "draw": "the boy, seen exactly from the side facing right, standing quietly, one arm stretched forward and up with the elbow a little bent, that palm at the height of his forehead, perfectly flat and vertical, wrist bent at a right angle, fingers straight up, resting on an invisible upright pane; the other arm hanging relaxed; his head lifted to look at that hand"
+    },
+    {
+     "name": "itch",
+     "draw": "the boy, seen from the side, walking to the right with a long careless step, one hand scratching the tip of his nose with one finger, the other arm swinging back, his mind somewhere else"
+    },
+    {
+     "name": "walk",
+     "draw": "the boy, seen from the side, marching to the right with a long stiff step, back very straight, chest out, arms swinging"
+    },
+    {
+     "name": "pull",
+     "draw": "the boy, seen exactly from the side facing right, knees deeply bent, hips low, leaning far back to the left, both arms stretched straight and low to the right, both closed fists side by side at knee height as if pulling the handle of a very heavy suitcase standing on the floor, no suitcase drawn"
+    },
+    {
+     "name": "big",
+     "draw": "the boy, facing the viewer, feet wide apart, both arms flung wide open and up, all fingers spread, head thrown back, enormous amazement with his whole body"
+    },
+    {
+     "name": "queen",
+     "draw": "the boy, seen from the side facing right, acting a very old queen: back bent forward, knees a little bent, one closed fist low in front of him as if leaning on a walking stick, the other hand held high with a limp elegant wrist, no stick and no costume drawn, only his own plain black clothes"
+    },
+    {
+     "name": "teacher",
+     "draw": "the teacher, turned three-quarters to the left, standing still, one arm folded across her waist, the other hand at her chin, head tilted, thinking hard about what she sees"
+    },
+    {
+     "name": "child",
+     "draw": "the child, turned three-quarters to the left, standing on tiptoe, leaning forward, both small hands side by side at chest height as if holding the top of a seat in front of her, chin lifted to see better, no seat drawn"
+    },
+    {
+     "name": "pair",
+     "draw": "the two visitors standing side by side, facing the viewer, helpless with laughter, leaning on each other, each with one arm around the other's shoulders, his free hand on his stomach, her free hand on his chest"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "about": "Three of these places belong to the same elegant modern theatre: cream walls, pale oak, brass lamps, tomato-red velvet curtains and cream velvet seats. All bright, no spotlights in darkness.",
+   "items": [
+    {
+     "name": "stage",
+     "inset": 0.03,
+     "blur": 9,
+     "draw": "the wide stage of the modern theatre seen exactly straight on from the audience, brightly lit: tall tomato-red velvet curtains gathered at the far left and the far right, a completely plain EMPTY cream back wall softly lit across the whole middle, a smooth pale oak stage floor across the bottom quarter with a straight level edge, small brass footlights along the very bottom, no furniture, no scenery"
+    },
+    {
+     "name": "wings",
+     "inset": 0.03,
+     "draw": "the backstage dressing area seen straight on, in soft daylight from a high window: three tall upright mirrors side by side in the middle, each framed with round glowing bulbs and showing only plain pale light, a slim oak dressing table on the left with flowers, a rail with colourful silk costumes at the far left, at the far right the edge of a tall tomato-red curtain with bright stage light coming through a gap, a clear pale oak floor across the bottom quarter"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "the auditorium seen straight on from the stage: many curved rows of EMPTY cream velvet seats facing the viewer and rising gently to the back, the front two rows large and clear across the bottom third, two aisles, a wide pair of closed oak double doors with brass handles in the centre of the far wall, brass wall lamps, a high cream ceiling with daylight from round windows"
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "a clean modern city avenue on a sunny morning seen side-on: flowering trees, elegant glass and white-stone buildings, a pavement cafe with striped awnings far behind, a wide smooth pale road running straight across the bottom third, a low flower bed along the very bottom, no vehicles"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "palace",
+     "inset": 0.03,
+     "draw": "an old-fashioned painted theatre backdrop of a storybook palace, seen flat and straight on and filling the whole frame edge to edge: a peach and gold front with rows of little windows, five round-topped towers, one arched blue door in the middle, a neat garden, a few flat painted clouds; charming, but a little stiff and simple, like painted canvas"
+    },
+    {
+     "name": "dream",
+     "inset": 0.03,
+     "draw": "the most wonderful palace anybody could imagine, seen exactly straight on from inside its huge courtyard in clear morning light: shining pearl-white stone, very tall slender towers with golden tops reaching into a bright blue sky, hanging gardens, waterfalls, long red banners, one enormous pale white daytime moon high in the middle, a wide EMPTY smooth pale stone floor across the bottom quarter with a straight level edge"
+    },
+    {
+     "name": "backrow",
+     "inset": 0.03,
+     "draw": "the same modern theatre seen from the very last row at the top: many curved rows of EMPTY cream velvet seats seen from behind, going down and away, two seat backs large along the bottom edge, and very far away in the centre a small brightly lit stage with a plain cream back wall, a pale oak floor and tomato-red curtains at its sides; cream walls, brass lamps, daylight from round windows"
+    },
+    {
+     "name": "breakfast",
+     "inset": 0.03,
+     "draw": "an elegant, sunny family breakfast room seen straight on: a big window onto a green garden, a pale oak sideboard, a sky-blue lamp, plants, a wide EMPTY cream wall in the middle, a long table with a white cloth, toast, fruit, a teapot and cups across the bottom quarter, its middle part clear, no chairs in front"
+    }
+   ]
+  }
+ ]
+}
