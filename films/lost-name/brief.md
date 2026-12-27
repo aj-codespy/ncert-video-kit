@@ -54,6 +54,7 @@ The whole chapter was read on the NCERT site (`textbook/pdf/kepy106.pdf`, Reprin
 | Strategies for improving memory are called mnemonics | "Enhancing Memory", p. 105 |
 | *Megha* means cloud | Not in the chapter. Wiktionary, *मेघ*; Apte's Sanskrit dictionary at wisdomlib.org |
 | *Sagar* means sea | Not in the chapter. Wiktionary, *सागर*; Wikipedia, *Sagar (name)* |
+| *Mala* means garland (scene 17, on screen only) | Not in the chapter. Wiktionary, *माला*: garland, wreath; also necklace, rosary |
 
 **Not checked, and why it matters**
 
@@ -70,24 +71,25 @@ The whole chapter was read on the NCERT site (`textbook/pdf/kepy106.pdf`, Reprin
 
 | Place | Scenes |
 |---|---|
-| `party` (and its blur) | 0, 2, 4, 12, 14 |
-| `terrace` | 1, 2, 17, 19 |
+| `party` | 0, 2, 14 |
+| `party_blur` | 0, 3, 4, 12, 14, 18, 19 |
+| `terrace` | 1, 2, 8, 9, 17, 19 |
 | `stage` | 2, 12, 18, 19 |
 | `hills` | 1, 15, 16 |
-| `lobby` | 3, 5, 8 |
-| `desk` | 4, 6, 7, 8, 16 |
-| `corridor` | 7, 8, 9, 10, 11, 12, 13, 14 |
+| `lobby` | 3, 4, 5, 8, 19 |
+| `desk` | 4, 6, 7, 8, 10, 16, 19 |
+| `corridor` | 4, 7, 8, 10, 11, 12, 13, 14 |
 | `suite` | 13, 14, 15, 16 |
 
 | Pose | Scenes |
 |---|---|
-| `polite` | 0, 1, 2, 4, 12 |
-| `seek` | 3, 5, 6, 7, 9, 13 |
+| `polite` | 0 to 5, 7, 8, 9, 11, 13, 14, 15 |
+| `seek` | 1, 3, 7, 8, 13 |
 | `call` | 11 |
-| `soaked` | 14, 15, 19 |
-| `onstage` | 18 |
-| `hug` | 0, 18 |
-| `sing` | 1, 15 |
+| `soaked` | 14, 15, 16, 18, 19 |
+| `onstage` | 12, 17, 18 |
+| `hug` | 0, 1, 4, 15, 16, 18, 19 |
+| `sing` | 1, 2, 15 |
 | `whisper` | 18, 19 |
 | `gran` | 2, 12, 19 |
 | `waiter` | 2, 14 (tipped over in code), 19 |
@@ -96,7 +98,7 @@ In code: the **hotel guests**, which are memories: small round people-shaped lug
 
 ## Movement, scene by scene
 
-Bold is the spoken word that starts it.
+This was the plan. Bold is the spoken word that starts it. Where the finished film differs, `scenes.tsx` is right.
 
 - **0** `party`: on **Look** `hug` sweeps in from the right, on **hugs** her saree wraps past the camera. On **back** `polite` over her shoulder, patting twice. On **name** push in on his forehead: an empty name badge, HELLO MY NAME IS and nothing after it. *Joke: he looks to the flower vase for help.*
 - **1** `hills`, a snapshot with a white edge: on **singing** `sing`, and every bird leaves the pine trees. On **where** `terrace`: `polite`, question mark in his eyes. On **another** he is already holding a tiny suitcase and a train ticket. *Joke: one bird comes back for its hat.*
