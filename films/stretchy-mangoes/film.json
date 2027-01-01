@@ -1,0 +1,29 @@
+{
+ "title": "Do Spread-Out Mangoes Make a Bigger Number?",
+ "chapter": "1-aejm1-03",
+ "topic": "Counting objects from 1 to 9",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Counting objects from 1 to 9",
+  "Matching a numeral to a group"
+ ],
+ "mustSay": [
+  "five",
+  "nine",
+  "counts"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "5": 2,
+  "8": 1.1
+ },
+ "music": {
+  "shared": "bounce"
+ },
+ "video": "1-aejm1-03-v1"
+}
