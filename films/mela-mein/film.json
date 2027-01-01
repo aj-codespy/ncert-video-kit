@@ -1,0 +1,30 @@
+{
+ "title": "What Would You See First at a मेला?",
+ "chapter": "1-ahsr1-13",
+ "topic": "Words for things at a fair (मेला)",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Words for things at a fair (मेला)",
+  "The e sign (ए की मात्रा)"
+ ],
+ "mustSay": [
+  "मेला",
+  "झूला",
+  "खिलौने",
+  "मिठाई",
+  "ए की मात्रा"
+ ],
+ "pauses": {
+  "default": 0.6,
+  "4": 2.2
+ },
+ "music": {
+  "shared": "mela"
+ },
+ "video": "1-ahsr1-13-v1"
+}
