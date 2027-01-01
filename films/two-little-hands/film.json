@@ -1,0 +1,32 @@
+{
+ "title": "What Can Two Little Hands Do?",
+ "chapter": "1-aemr1-01",
+ "topic": "Action words for what hands do; one hand, two hands",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "concepts": [
+  "Action words for what hands do",
+  "One hand, two hands: adding s for more than one"
+ ],
+ "mustSay": [
+  "one hand",
+  "two hands",
+  "catch",
+  "clap",
+  "wave",
+  "mix",
+  "paint"
+ ],
+ "pauses": {
+  "default": 0.6,
+  "4": 2.4
+ },
+ "music": {
+  "shared": "sneak"
+ },
+ "video": "1-aemr1-01-v1",
+ "ending": 4
+}
