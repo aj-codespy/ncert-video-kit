@@ -1,0 +1,25 @@
+{
+ "title": "Why Is 52 Not the Same as 25?",
+ "chapter": "1-aejm1-08",
+ "topic": "Tens and ones in numbers from 21 to 99",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "concepts": [
+  "Tens and ones in numbers from 21 to 99"
+ ],
+ "mustSay": [
+  "tens"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "5": 2.2
+ },
+ "music": {
+  "shared": "bounce"
+ },
+ "video": "1-aejm1-08-v1",
+ "ending": 4
+}
