@@ -1,4 +1,12 @@
 {
+ "baccha-kaccha": {
+  "title": "Why Does the च in बच्चा Sound So Strong?",
+  "chapter": "1-ahsr1-19",
+  "topic": "A letter joined to itself, as in बच्चा",
+  "video": "1-ahsr1-19-v1",
+  "stage": "script",
+  "branch": "film/baccha-kaccha"
+ },
  "balance-twins": {
   "title": "Who Emptied the Cash Box?",
   "chapter": "11-keac1-03",
@@ -178,6 +186,14 @@
   "stage": "built",
   "branch": "film/dead-bulb"
  },
+ "din-reena": {
+  "title": "Why Does दिन Sound Shorter Than रीना?",
+  "chapter": "1-ahsr1-03",
+  "topic": "Short i and long ee signs (ि and ी)",
+  "video": "1-ahsr1-03-v1",
+  "stage": "script",
+  "branch": "film/din-reena"
+ },
  "dinner-bell": {
   "title": "Why Does a Bell Make Your Mouth Water?",
   "chapter": "11-kepy1-05",
@@ -198,6 +214,22 @@
   "topic": "Rotation of the Earth; day and night",
   "stage": "made",
   "length": "2:53"
+ },
+ "ek-bhutta": {
+  "title": "One भुट्टा, but How Many भुट्टे?",
+  "chapter": "1-ahsr1-11",
+  "topic": "One and many: आ changes to ए",
+  "video": "1-ahsr1-11-v1",
+  "stage": "script",
+  "branch": "film/ek-bhutta"
+ },
+ "ek-bindi": {
+  "title": "What Does One Dot Do to the Letter ड?",
+  "chapter": "1-ahsr1-07",
+  "topic": "The letters ड and ड़: what the dot below does to the sound",
+  "video": "1-ahsr1-07-v1",
+  "stage": "script",
+  "branch": "film/ek-bindi"
  },
  "empty-chairs": {
   "title": "How Do You Describe a Guest Who Has Not Arrived?",
@@ -371,6 +403,14 @@
   "branch": "film/harappa-bath",
   "length": "1:57"
  },
+ "hawa-kahan": {
+  "title": "How Do You Know Air Is There if You Can't See It?",
+  "chapter": "1-ahsr1-17",
+  "topic": "Air is felt, not seen (हवा)",
+  "video": "1-ahsr1-17-v1",
+  "stage": "script",
+  "branch": "film/hawa-kahan"
+ },
  "he-was-sad": {
   "title": "How Do You Film the Words 'He Was Sad'?",
   "chapter": "11-kham1-04",
@@ -492,6 +532,14 @@
   "topic": "Introducing Translation",
   "stage": "script",
   "branch": "film/joke-border"
+ },
+ "kitni-pyaari": {
+  "title": "How Do You Say Wow About the World in Hindi?",
+  "chapter": "1-ahsr1-18",
+  "topic": "Showing wonder with कितना and कितनी",
+  "video": "1-ahsr1-18-v1",
+  "stage": "script",
+  "branch": "film/kitni-pyaari"
  },
  "kulfi-salt": {
   "title": "Why Throw Salt on the Ice?",
@@ -976,6 +1024,14 @@
   "stage": "made",
   "branch": "film/rule-book",
   "length": "2:00"
+ },
+ "saanp-ka-chaand": {
+  "title": "Why Does साँप Wear a Moon and a Dot?",
+  "chapter": "1-ahsr1-08",
+  "topic": "The nose sound sign (चंद्रबिंदु)",
+  "video": "1-ahsr1-08-v1",
+  "stage": "script",
+  "branch": "film/saanp-ka-chaand"
  },
  "salad-puddle": {
   "title": "Who Put Water in the Salad?",
