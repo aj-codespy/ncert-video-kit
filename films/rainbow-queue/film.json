@@ -1,0 +1,29 @@
+{
+ "title": "Who Put the Colours in Order?",
+ "chapter": "1-aemr1-09",
+ "topic": "Colour names in a rainbow",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Colour names in a rainbow",
+  "Using 's to show whose it is"
+ ],
+ "mustSay": [
+  "rainbow",
+  "Red's place",
+  "Whose place",
+  "Indigo's place"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "7": 2.2
+ },
+ "music": {
+  "shared": "rainy"
+ },
+ "video": "1-aemr1-09-v1"
+}
