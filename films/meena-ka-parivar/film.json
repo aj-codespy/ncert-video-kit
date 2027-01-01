@@ -1,0 +1,27 @@
+{
+ "title": "Who Is Who in a Hindi Family?",
+ "chapter": "1-ahsr1-01",
+ "topic": "Family words in Hindi (परिवार)",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "concepts": [
+  "Family words in Hindi (परिवार)",
+  "The long ee sign (ई की मात्रा)"
+ ],
+ "mustSay": [
+  "परिवार",
+  "ई की मात्रा"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "8": 2.2
+ },
+ "music": {
+  "shared": "parade"
+ },
+ "video": "1-ahsr1-01-v1",
+ "ending": 4
+}
