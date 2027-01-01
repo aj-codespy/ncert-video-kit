@@ -1,0 +1,32 @@
+{
+ "title": "Why Does दिन Sound Shorter Than रीना?",
+ "chapter": "1-ahsr1-03",
+ "topic": "Short i and long ee signs (ि and ी)",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "concepts": [
+  "Short i and long ee signs (ि and ी)",
+  "Words for parts of the day"
+ ],
+ "mustSay": [
+  "छोटी इ की मात्रा",
+  "बड़ी ई की मात्रा",
+  "सुबह",
+  "दोपहर",
+  "शाम",
+  "रात"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "6": 2.0,
+  "9": 1.0
+ },
+ "music": {
+  "shared": "bounce"
+ },
+ "video": "1-ahsr1-03-v1",
+ "ending": 4
+}
