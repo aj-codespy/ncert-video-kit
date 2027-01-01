@@ -1,0 +1,19 @@
+{
+ "title": "Can You Name Every Colour on Your Face?",
+ "chapter": "1-ahsr1-15",
+ "topic": "Colour names in Hindi (रंग)",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Colour names in Hindi (रंग)",
+  "Talking about the festival of Holi"
+ ],
+ "mustSay": ["रंग", "होली", "लाल", "पीला", "हरा", "नीला", "गुलाबी"],
+ "pauses": {"default": 0.7, "8": 2.2},
+ "music": {"shared": "mela"},
+ "video": "1-ahsr1-15-v1"
+}
