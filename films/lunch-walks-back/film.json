@@ -1,0 +1,29 @@
+{
+ "title": "Where Did Your Lunch Come From?",
+ "chapter": "1-aemr1-07",
+ "topic": "Words for the food we eat",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "concepts": [
+  "Words for the food we eat",
+  "Saying what you like and do not like"
+ ],
+ "mustSay": [
+  "food",
+  "i like"
+ ],
+ "pauses": {
+  "0": 1.1,
+  "8": 2.2,
+  "9": 1,
+  "default": 0.7
+ },
+ "music": {
+  "shared": "parade"
+ },
+ "video": "1-aemr1-07-v1",
+ "ending": 4
+}
