@@ -1,0 +1,19 @@
+{
+ "title": "What Does One Dot Do to the Letter ड?",
+ "chapter": "1-ahsr1-07",
+ "topic": "The letters ड and ड़: what the dot below does to the sound",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "The letters ड and ड़",
+  "Showing joy with वाह!"
+ ],
+ "mustSay": ["बिंदी", "डिब्बे", "घोड़ा", "वाह"],
+ "pauses": {"default": 0.7, "6": 2.2},
+ "music": {"shared": "parade"},
+ "video": "1-ahsr1-07-v1"
+}
