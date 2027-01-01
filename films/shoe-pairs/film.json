@@ -1,0 +1,25 @@
+{
+ "title": "Can You Count Shoes Two at a Time?",
+ "chapter": "1-aejm1-11",
+ "topic": "Adding the same number again and again",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "concepts": [
+  "Adding the same number again and again"
+ ],
+ "mustSay": [
+  "pair"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "7": 2.2
+ },
+ "music": {
+  "shared": "parade"
+ },
+ "video": "1-aejm1-11-v1",
+ "ending": 4
+}
