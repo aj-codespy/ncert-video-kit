@@ -1565,6 +1565,14 @@
   "stage": "script",
   "branch": "film/two-lines"
  },
+ "two-little-hands": {
+  "title": "What Can Two Little Hands Do?",
+  "chapter": "1-aemr1-01",
+  "topic": "Action words for what hands do; one hand, two hands",
+  "video": "1-aemr1-01-v1",
+  "stage": "script",
+  "branch": "film/two-little-hands"
+ },
  "two-loans": {
   "title": "Why Did One Loan Help and the Other Hurt?",
   "chapter": "10-jess2-03",
