@@ -1,0 +1,27 @@
+{
+ "title": "Can a Road Be Made of Potatoes?",
+ "chapter": "1-ahsr1-09",
+ "topic": "The long oo sign (ऊ की मात्रा)",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "concepts": [
+  "The long oo sign (ऊ की मात्रा)",
+  "Joining two naming words with की"
+ ],
+ "mustSay": [
+  "ऊ की मात्रा",
+  "आलू की सड़क"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "4": 2.2
+ },
+ "music": {
+  "shared": "parade"
+ },
+ "video": "1-ahsr1-09-v1",
+ "ending": 4
+}
