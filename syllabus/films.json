@@ -23,6 +23,14 @@
   "branch": "film/balance-twins",
   "length": "3:44"
  },
+ "ball-party": {
+  "title": "Why Does a Ball Roll but a Box Just Sit There?",
+  "chapter": "1-aejm1-02",
+  "topic": "Round things roll and flat things slide",
+  "video": "1-aejm1-02-v1",
+  "stage": "script",
+  "branch": "film/ball-party"
+ },
  "barfi-squares": {
   "title": "How Do You Add Two Squares of Barfi?",
   "chapter": "8-hegp2-02",
@@ -388,6 +396,14 @@
   "topic": "The strange expansion of water",
   "stage": "built",
   "branch": "film/frozen-lake"
+ },
+ "garland-thief": {
+  "title": "Which Flower Comes Next in the Garland?",
+  "chapter": "1-aejm1-09",
+  "topic": "Repeating patterns",
+  "video": "1-aejm1-09-v1",
+  "stage": "script",
+  "branch": "film/garland-thief"
  },
  "gold-ghost": {
   "title": "What Bounced Back From the Gold?",
@@ -1430,6 +1446,14 @@
   "stage": "made",
   "branch": "film/best-box",
   "length": "2:53"
+ },
+ "twins-52-25": {
+  "title": "Why Is 52 Not the Same as 25?",
+  "chapter": "1-aejm1-08",
+  "topic": "Tens and ones in numbers from 21 to 99",
+  "video": "1-aejm1-08-v1",
+  "stage": "script",
+  "branch": "film/twins-52-25"
  },
  "two-guests": {
   "title": "Can You Trust a Traveller Who Is Always Surprised?",
