@@ -428,6 +428,14 @@
   "stage": "built",
   "branch": "film/best-box"
  },
+ "good-night-robot": {
+  "title": "Why Don't We Say Good Night When We Meet?",
+  "chapter": "1-aemr1-02",
+  "topic": "Greetings for different times of the day",
+  "video": "1-aemr1-02-v1",
+  "stage": "script",
+  "branch": "film/good-night-robot"
+ },
  "growing-mountain": {
   "title": "How Did a Seashell Climb Mount Everest?",
   "chapter": "6-fees1-03",
@@ -692,6 +700,14 @@
   "topic": "The heart, its valves and double circulation",
   "stage": "built",
   "branch": "film/lub-dub"
+ },
+ "lunch-walks-back": {
+  "title": "Where Did Your Lunch Come From?",
+  "chapter": "1-aemr1-07",
+  "topic": "Words for the food we eat",
+  "video": "1-aemr1-07-v1",
+  "stage": "script",
+  "branch": "film/lunch-walks-back"
  },
  "lying-hand": {
   "title": "Your Hand Is Lying to You",
