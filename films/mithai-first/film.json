@@ -1,0 +1,19 @@
+{
+ "title": "Why Do We Write ि First but Say It Later?",
+ "chapter": "1-ahsr1-05",
+ "topic": "The short i sign stands before its letter (इ की मात्रा)",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "The short i sign stands before its letter (इ की मात्रा)",
+  "Names of sweets in Hindi"
+ ],
+ "mustSay": ["इ की मात्रा", "मिठाई", "लड्डू", "जलेबी"],
+ "pauses": {"default": 0.7, "7": 2.2},
+ "music": {"shared": "bounce"},
+ "video": "1-ahsr1-05-v1"
+}
