@@ -3953,6 +3953,133 @@
      ]
     }
    ]
+  },
+  {
+   "id": "12-lehc1",
+   "ncertCode": "lehc1",
+   "subject": "Heritage Crafts",
+   "title": "Craft Tradition of India",
+   "page": "https://ncert.nic.in/textbook.php?lehc1=0-9",
+   "edition": "",
+   "checked": "2027-01-01",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook.php?lehc1=0-9",
+    "note": "read from a copy of the book, not from NCERT's own file; compare before filming"
+   },
+   "chapters": [
+    {
+     "id": "12-lehc1-01",
+     "n": 1,
+     "title": "Crafts in the Past",
+     "topics": [
+      "Relationship between Client and Craftsperson",
+      "Crafts for Problem-solving",
+      "Crafts Specialisation",
+      "Shrenis or Trade Guilds",
+      "The Social Dimensions of Craft Production",
+      "The Jajmani System",
+      "Treasure Troves of Indian Crafts"
+     ]
+    },
+    {
+     "id": "12-lehc1-02",
+     "n": 2,
+     "title": "Colonial Rule and Crafts",
+     "topics": [
+      "India as a Textile Production Hub",
+      "Factories and Trade",
+      "From Craft Producer to Supplier of Raw Materials",
+      "The Impact of Colonialism on the Textile Trade",
+      "Credit Dries Up",
+      "Rise, Fall, Rise…"
+     ]
+    },
+    {
+     "id": "12-lehc1-03",
+     "n": 3,
+     "title": "Mahatma Gandhi and Self-sufficiency",
+     "topics": [
+      "The Meaning of Swaraj",
+      "Spinning the Idea of Self-sufficiency",
+      "The Self-sufficient Village"
+     ]
+    },
+    {
+     "id": "12-lehc1-04",
+     "n": 4,
+     "title": "Handloom and Handicrafts Revival",
+     "topics": [
+      "Promotion of Handicrafts",
+      "Promotion of Design",
+      "Technical Development",
+      "Marketing"
+     ]
+    },
+    {
+     "id": "12-lehc1-05",
+     "n": 5,
+     "title": "The Crafts Community Today",
+     "topics": [
+      "Attitudes That Colour Our Perception of the Craftsperson",
+      "Craft and the Machine",
+      "The Divide between Art and Craft",
+      "Bound by Caste",
+      "Economic Sustainability",
+      "Major Constraints for the Crafts Community"
+     ]
+    },
+    {
+     "id": "12-lehc1-06",
+     "n": 6,
+     "title": "Production and Marketing",
+     "topics": [
+      "Production",
+      "Marketing",
+      "Rural Economy",
+      "Market or Haat",
+      "Festivals and Melas",
+      "Pilgrimage Centres",
+      "Rural to Urban",
+      "Private Marketing",
+      "Export Promotion",
+      "New Commerce"
+     ]
+    },
+    {
+     "id": "12-lehc1-07",
+     "n": 7,
+     "title": "Crafts Bazaars",
+     "topics": []
+    },
+    {
+     "id": "12-lehc1-08",
+     "n": 8,
+     "title": "Craft in the Age of Tourism",
+     "topics": [
+      "Tourists' Preferences",
+      "Popular Sales Outlets for Crafts",
+      "New Avenues for Crafts Development",
+      "How Crafts Declined with Tourism",
+      "Crafts and Survival",
+      "New Trends in Craft Development"
+     ]
+    },
+    {
+     "id": "12-lehc1-09",
+     "n": 9,
+     "title": "Design and Development",
+     "topics": [
+      "Changing Profile of the Craftsperson",
+      "Why Design Inputs Are Needed",
+      "Design Inputs: From Inside or Outside?",
+      "Crafts and Income Generation Schemes",
+      "Purpose of Crafts Development",
+      "Effective Design and Development Inputs",
+      "Quality Control and Market Forces",
+      "An Integrated Approach to Craft Development"
+     ]
+    }
+   ]
   }
  ]
 }

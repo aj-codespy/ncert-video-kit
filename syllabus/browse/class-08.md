@@ -82,6 +82,11 @@
   - Decoding Divisibility Tricks
 - `8-hegp2-07` **Area**
   - Rectangle and Squares
+  - Triangles
+  - Parallelogram
+  - Rhombus
+  - Trapezium
+  - Other Polygons
 
 </details>
 

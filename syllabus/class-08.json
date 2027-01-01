@@ -177,7 +177,12 @@
      "n": 7,
      "title": "Area",
      "topics": [
-      "Rectangle and Squares"
+      "Rectangle and Squares",
+      "Triangles",
+      "Parallelogram",
+      "Rhombus",
+      "Trapezium",
+      "Other Polygons"
      ]
     }
    ]

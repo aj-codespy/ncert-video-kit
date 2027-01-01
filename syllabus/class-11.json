@@ -382,7 +382,7 @@
       "Heat transfer-conduction, convection and radiation",
       "Thermal conductivity",
       "Qualitative ideas of Blackbody radiation",
-      "Wein's displacement Law",
+      "Wien's Displacement Law",
       "Stefan's law"
      ]
     },
@@ -1120,7 +1120,10 @@
      "title": "Landforms and their Evolution",
      "topics": [
       "Running water: Erosional and Depositional Landforms",
-      "Wind: Erosional and Depositional Landforms"
+      "Wind: Erosional and Depositional Landforms",
+      "Groundwater",
+      "Glaciers",
+      "Waves and Currents"
      ]
     },
     {
@@ -3029,7 +3032,7 @@
      "n": 9,
      "title": "Introduction to Bioinformatics",
      "topics": [
-      "The Utility of Basic Mathematical and",
+      "The Utility of Basic Mathematical and Statistical Concepts",
       "Introduction",
       "Biological Databases",
       "Genome Informatics",
@@ -3230,7 +3233,7 @@
       "Wholesale Trade",
       "Retail Trade",
       "Types of Retailing Trade",
-      "Role of Commerce and Industry Associations is in Promotion of Internal Trade"
+      "Role of Commerce and Industry Associations in Promotion of Internal Trade"
      ],
      "topicsFrom": {
       "url": "https://ncert.nic.in/textbook/pdf/kebs110.pdf"
@@ -4183,6 +4186,162 @@
       "D.P. Mukherjee on Tradition and Change",
       "A.R. Desai on the State",
       "M.N. Srinivas on the Village"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-kehc1",
+   "ncertCode": "kehc1",
+   "subject": "Heritage Crafts",
+   "title": "Living Craft Traditions of India",
+   "page": "https://ncert.nic.in/textbook.php?kehc1=0-10",
+   "edition": "",
+   "checked": "2027-01-01",
+   "topicsFrom": {
+    "url": "https://ncert.nic.in/textbook.php?kehc1=0-10",
+    "note": "read from a copy of the book, not from NCERT's own file; compare before filming"
+   },
+   "chapters": [
+    {
+     "id": "11-kehc1-01",
+     "n": 1,
+     "title": "Crafts Heritage",
+     "topics": [
+      "The Definition of Crafts",
+      "Crafts and Culture",
+      "Cultural and Social Needs for Crafts",
+      "Crafts through the Ages",
+      "Tribal Crafts",
+      "Formation of Social Groups",
+      "Empowerment of Women Artisans"
+     ]
+    },
+    {
+     "id": "11-kehc1-02",
+     "n": 2,
+     "title": "Clay",
+     "topics": [
+      "What is Clay?",
+      "Pottery",
+      "Wheel-turned Pottery",
+      "Hand Modelling",
+      "What Is Terracotta?",
+      "Making of Giant Figures",
+      "Clay through the Ages",
+      "Giant Clay Figures of India"
+     ]
+    },
+    {
+     "id": "11-kehc1-03",
+     "n": 3,
+     "title": "Stone",
+     "topics": [
+      "Types of Stone",
+      "Carving",
+      "Types of Stone Works",
+      "Stone Sculpture through the Ages",
+      "Stoneware",
+      "Patrons of Crafts",
+      "Growing Up as an Artist",
+      "Contemporary Demands"
+     ]
+    },
+    {
+     "id": "11-kehc1-04",
+     "n": 4,
+     "title": "Metal",
+     "topics": [
+      "The Role of the Blacksmith",
+      "Inside the Metal Worker's Studio",
+      "Patrons of Metal Craft",
+      "Crafting Metals",
+      "Materials and Processes",
+      "The Lost Wax Process",
+      "Metal Craft Across India"
+     ]
+    },
+    {
+     "id": "11-kehc1-05",
+     "n": 5,
+     "title": "Jewellery",
+     "topics": [
+      "Meaning and Significance of Jewellery",
+      "Jewellery for Every Part of the Body",
+      "Jewellery through the Ages",
+      "Regional Varieties of Jewellery",
+      "Meenakari or Enamel Work",
+      "Bangles and the Bangle-maker"
+     ]
+    },
+    {
+     "id": "11-kehc1-06",
+     "n": 6,
+     "title": "Natural Fibres",
+     "topics": [
+      "How This Craft Started",
+      "What Is a Natural Fibre?",
+      "Beauty of Natural Fibres",
+      "Qualities of Natural Fibres",
+      "Worldwide Use of Natural Fibres"
+     ]
+    },
+    {
+     "id": "11-kehc1-07",
+     "n": 7,
+     "title": "Paper Crafts",
+     "topics": [
+      "How Paper Is Made",
+      "Paper Toys",
+      "History of Papier-mâché",
+      "Papier-mâché of Kashmir",
+      "Painted Designs",
+      "Papier-mâché in India",
+      "The Future",
+      "Institutional Assistance"
+     ]
+    },
+    {
+     "id": "11-kehc1-08",
+     "n": 8,
+     "title": "Textiles",
+     "topics": [
+      "Weaving a Tradition",
+      "Yarn, Threads and Fibres",
+      "Secret of Silk",
+      "Textile Techniques",
+      "Block Printing",
+      "Distinctive Designs and Techniques",
+      "Indian Embroidery",
+      "Home and the Market"
+     ]
+    },
+    {
+     "id": "11-kehc1-09",
+     "n": 9,
+     "title": "Painting",
+     "topics": [
+      "What Is a Painting?",
+      "Cloth Painting",
+      "Wall Painting",
+      "Is It New, Old or Timeless?",
+      "Wall Painting through the Ages",
+      "Styles of Painting"
+     ]
+    },
+    {
+     "id": "11-kehc1-10",
+     "n": 10,
+     "title": "Theatre Crafts",
+     "topics": [
+      "Story-telling",
+      "Theatre: a Composite Art Form",
+      "How the Chhau Mask Is Made",
+      "Musical Instruments",
+      "Drums of India",
+      "Wind Instruments",
+      "Percussion Instruments",
+      "String Instruments"
      ]
     }
    ]

@@ -43,6 +43,7 @@
   - Numbers Tell us Things
   - Picking Parity
   - Some Explorations in Grids
+  - The Virahanka-Fibonacci Numbers
   - Digits in Disguise
 - `7-gegp1-07` **A Tale of Three Intersecting Lines**
   - Equilateral Triangles

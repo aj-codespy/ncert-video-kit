@@ -69,11 +69,11 @@ The second person can be the same for 4 and 9. An AI assistant may do any of the
 A chapter is claimed by a **pull request**, not by a message.
 
 1. `git fetch`, then `npm run film -- taken class 9`. It lists the films in this copy and on every branch it knows. Look at the open pull requests too: work in other people's forks shows up only there.
-2. `npm run film -- new <chapter-id> <film>`. It warns you when the chapter already has a film. Two films on one chapter are fine if they teach two different ideas: write the difference in the brief and fill in `"topic"` in `film.json`.
+2. `npm run film -- next class 9` shows what is still to make. `npm run film -- new <video-id> <film>` starts it from the plan, `new <chapter-id> <film>` from your own idea. It warns you when the chapter already has a film. Two films on one chapter are fine if they teach two different ideas: write the difference in the brief and fill in `"topic"` in `film.json`.
 3. Make the branch `film/<film>`, commit the new folder, push it, and open a **draft** pull request called `film: <film> (<chapter-id>, <topic>)`. Now it is yours.
 4. Nothing new for two weeks? Anyone may ask, and then take it over.
 
-The first one to open the pull request has the chapter. In the same pull request set your idea to "in progress" in `syllabus/next-films.md` and `next-films.json`. That list can be behind; `taken` and the open pull requests are what counts.
+The first one to open the pull request has the chapter. Nobody has to keep a list: `npm run film -- track --refresh` reads how far every film is from its files on the branches it knows. Whoever merges a pull request runs it on the newest `main` and commits what changes ([TRACKING.md](TRACKING.md)).
 
 ## 5. Many films at once
 
@@ -103,10 +103,10 @@ What to know about it:
 
 ## 6. Branches and pull requests
 
-- One film, one branch, one pull request. It touches only `films/<film>/`, its own entry in `syllabus/next-films.*` and, at the end, what `done` writes. Changes to the kit go into their own pull request.
+- One film, one branch, one pull request. It touches only `films/<film>/`, and, at the end, what `done` writes. Changes to the kit go into their own pull request.
 - **Commit:** the brief, script, `film.json`, `pictures.json`, `cast.tsx`, `scenes.tsx`, `sounds.json`, `data/`, `public/art/`, and when the film is finished `public/audio/mix.m4a` (4 to 8 MB). Without the sound file nobody else can render the film.
 - **Never commit:** `.env`, `work/`, `out/`, the finished video, NCERT pages or text, names, addresses, or anything private. The repository is public.
-- `done <film>` changes `syllabus/videos.json` and the pages in `syllabus/browse/`. Run it last, after approval, on the newest `main`. If two pull requests clash there, take the version from `main` and run `done` again.
+- `done <film>` changes `syllabus/videos.json`, `films.json`, the two lists and the pages in `syllabus/browse/`. Run it last, after approval, on the newest `main`. If two pull requests clash there, take the version from `main` and run `done` again.
 - Finished films also exist on branches that are not merged yet: `git branch -r | grep film/`. On `main` some of those folders have only a script and a placeholder scene. Look at the branch before you think a film is unfinished.
 - In the pull request write: the card (`card <film>`), the cost, what you watched and heard, what you did not, and who approved the script and the facts.
 

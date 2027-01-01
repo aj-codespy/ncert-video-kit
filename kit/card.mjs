@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import {allChapters, read, stop} from './lib.mjs';
 import {brief, part} from './brief.mjs';
+import {planned, tags} from './track.mjs';
 
 export const slug = (s) =>
   s
@@ -44,9 +45,12 @@ export function card(film) {
     language: film.conf.language || 'en',
     length: T && !T.draft ? clock(T.length) : '',
     chapterId: c.id,
+    videoId: planned(film.name, c.id)?.id || '',
     film: film.name,
   };
-  d.tags = [...new Set(['ncert', `class-${c.class}`, ...[c.book.subject, c.title, d.topic, ...(film.conf.mustSay || []), ...(film.conf.tags || [])].filter(Boolean).map(slug), `language-${d.language}`])];
+  const v = planned(film.name, c.id);
+  // a library takes about 20 tags: the film's own exam words come before the long list of search words
+  d.tags = tags(c, [d.topic, ...(film.conf.tags || []), ...(film.conf.mustSay || []), ...(v ? v.concepts.flatMap((x) => x.keywords) : [])].filter(Boolean), [`language-${d.language}`]);
   const missing = [
     !d.topic && 'topic: add "topic" to film.json, spelled as in `show ' + c.id + '`',
     !d.concept && 'concept: fill in "The one idea" in brief.md',
@@ -68,8 +72,9 @@ export const asText = (d) =>
     ...(d.concepts.length ? [['Steps', d.concepts.join(' > ')]] : []),
     ['Mistake fixed', d.mistake],
     ['Length', d.length],
+    ['Plan', d.videoId],
     ['Tags', d.tags.join(', ')],
     ['Bucket', d.bucket],
   ]
-    .map(([k, v]) => `${(k + ':').padEnd(15)}${v || '(missing)'}`)
+    .map(([k, v]) => `${(k + ':').padEnd(15)}${v || (k === 'Plan' ? '(run: npm run film -- track --refresh)' : '(missing)')}`)
     .join('\n');

@@ -14,7 +14,12 @@ npm run film -- <step> ...
     find class 7 light            search the syllabus (Classes 1-12)
     show 7-gecu1-11               one chapter and its topics
     new 7-gecu1-11 my-film        start a film for that chapter (free)
+    new 7-gecu1-11-v2 my-film     the same for a planned video: title, concepts and mistake are filled in
     taken [class 7]               chapters that already have a film, here or on another branch
+    track [class 9 science]       how many videos are made, going on and still to make  (one subject: every video and concept)
+    next  [class 9 science]       what to make next, the most wanted first
+    track --refresh [--library f] look at every branch again and bring films.json and both lists up to date
+    track --page tracker.html     the whole map as one page to search, for the browser
 
   Make it (each step says what it spent)
     script   my-film              check the script
@@ -52,7 +57,7 @@ for (let i = 0; i < argv.length; i++) {
     continue;
   }
   const k = argv[i].slice(2);
-  flags[k] = ['redo', 'at', 'part', 'text', 'ok', 'heard'].includes(k) && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[++i] : true;
+  flags[k] = ['redo', 'at', 'part', 'text', 'ok', 'heard', 'library', 'page'].includes(k) && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[++i] : true;
 }
 const [step, name, ...rest] = args;
 const has = (f, p) => fs.existsSync(f.at(p));
@@ -91,7 +96,10 @@ function status(film) {
   console.log(next ? `Next: npm run film -- ${next[0]} ${film.name}` : 'Everything is made. Watch it, then: npm run film -- done ' + film.name);
 }
 
-function start(id, slug) {
+async function start(id, slug) {
+  // a planned video's id works too, and brings its title, concepts and mistake along
+  const v = /-v\d+$/.test(id || '') ? (await import('./track.mjs')).all().find((x) => x.id === id) || stop(`No planned video "${id}". See: npm run film -- next`) : null;
+  if (v) id = v.ch.id;
   const c = allChapters().find((x) => x.id === id) || stop(`No chapter "${id}". Search with: npm run film -- find <words>`);
   if (!/^[a-z0-9][a-z0-9-]{1,40}$/.test(slug || '')) stop('Give the film a short name in small letters and dashes, e.g. why-iron-rusts');
   const dir = path.join(ROOT, 'films', slug);
@@ -99,7 +107,11 @@ function start(id, slug) {
   const others = filmsOn(id);
   fs.cpSync(path.join(ROOT, 'films/_starter'), dir, {recursive: true});
   const conf = read(path.join(dir, 'film.json'));
-  write(path.join(dir, 'film.json'), {...conf, chapter: id});
+  write(path.join(dir, 'film.json'), {
+    ...conf,
+    chapter: id,
+    ...(v && {title: v.title, video: v.id, topic: v.ch.topics[(v.concepts.flatMap((x) => x.topics)[0] || 0) - 1] || v.concepts[0].name, concepts: v.concepts.map((x) => x.name), mustSay: v.concepts.map((x) => x.keywords[0]).filter(Boolean)}),
+  });
   const fill = {
     CLASS: c.class,
     SUBJECT: c.book.subject,
@@ -116,12 +128,17 @@ function start(id, slug) {
   const b = path.join(dir, 'brief.md');
   fs.writeFileSync(
     b,
-    fs.readFileSync(b, 'utf8').replace(/\{\{(\w+)\}\}/g, (_, k) => fill[k]),
+    fs
+      .readFileSync(b, 'utf8')
+      .replace(/\{\{(\w+)\}\}/g, (_, k) => fill[k])
+      .replace(/(## 1\. The one idea\n)/, (x) => (v ? `${x}\nFrom the plan (${v.id}). Keep what the film really teaches:\n\n${v.concepts.map((c) => `- **${c.name}**${c.learn ? `: ${c.learn}` : ''}`).join('\n')}\n` : x))
+      .replace(/(What most students believe before watching:)/, (x) => x + (v?.concepts.some((c) => c.mistake) ? ' ' + v.concepts.filter((c) => c.mistake).map((c) => c.mistake).join('. ') + '.' : '')),
   );
   console.log(
     `✓ films/${slug}\n\nNext: read the chapter (${c.book.page}), fill in films/${slug}/brief.md, then write films/${slug}/script.txt.\nHow to do both well: docs/CONCEPT.md`,
   );
   if (c.class < 7) console.log('\n! The project is making films for Classes 7 to 12 at the moment (docs/HANDOFF.md). Check that this one is wanted.');
+  if (v?.films.length) console.log(`\n! This video already has a film: ${v.films.map((f) => f.film).join(', ')}.`);
   if (others.length)
     console.log(`\n! This chapter already has ${others.map((x) => `"${x.title}" (${x.film}${x.where ? `, on ${x.where}` : ''}${x.topic ? `, topic: ${x.topic}` : ''})`).join('; ')}.\n  Go on only if your film teaches a different idea from it.`);
 }
@@ -184,6 +201,18 @@ const steps = {
   fetch: async () => (await import('./render.mjs')).fetchLater(open(name), rest[0] || stop('Which render?')),
   patch: async () => (await import('./render.mjs')).patch(open(name), rest.length ? rest : stop('Which seconds? e.g. 24-32 40-54')),
   taken: () => taken([name, ...rest].filter(Boolean)),
+  track: async () => {
+    const t = await import('./track.mjs');
+    if (flags.refresh || flags.library) {
+      const n = Object.values(t.refresh(typeof flags.library === 'string' ? flags.library : undefined)).map((f) => f.stage);
+      t.save();
+      console.log(`✓ ${n.length} films: ${Object.entries(t.STAGES).filter(([k]) => n.includes(k)).map(([k, v]) => `${n.filter((x) => x === k).length} ${v.toLowerCase()}`).join(', ')}. Run git fetch first to see the newest branches.`);
+    } else if (flags.page) {
+      const f = typeof flags.page === 'string' ? flags.page : 'tracker.html';
+      console.log(`✓ ${t.page(path.resolve(f))} chapters in ${f}`);
+    } else t.track([name, ...rest].filter(Boolean));
+  },
+  next: async () => (await import('./track.mjs')).next([name, ...rest].filter(Boolean)),
   card: async () => {
     const {card, asText} = await import('./card.mjs');
     const {card: d, missing} = card(open(name));
@@ -211,6 +240,7 @@ const steps = {
     const f = open(name);
     if (!f.conf.chapter) stop('film.json has no "chapter".');
     (await import('./syllabus.mjs')).setVideo(f.conf.chapter, {title: f.conf.title, status: 'made', film: f.name});
+    (await import('./track.mjs')).finished(f);
   },
 };
 

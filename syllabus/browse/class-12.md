@@ -1798,3 +1798,69 @@
   - Women’s Movements in Independent India
 
 </details>
+
+<details><summary><b>Heritage Crafts</b>: Craft Tradition of India (9 chapters)</summary>
+
+[Official book](https://ncert.nic.in/textbook.php?lehc1=0-9)
+
+- `12-lehc1-01` **Crafts in the Past**
+  - Relationship between Client and Craftsperson
+  - Crafts for Problem-solving
+  - Crafts Specialisation
+  - Shrenis or Trade Guilds
+  - The Social Dimensions of Craft Production
+  - The Jajmani System
+  - Treasure Troves of Indian Crafts
+- `12-lehc1-02` **Colonial Rule and Crafts**
+  - India as a Textile Production Hub
+  - Factories and Trade
+  - From Craft Producer to Supplier of Raw Materials
+  - The Impact of Colonialism on the Textile Trade
+  - Credit Dries Up
+  - Rise, Fall, Rise…
+- `12-lehc1-03` **Mahatma Gandhi and Self-sufficiency**
+  - The Meaning of Swaraj
+  - Spinning the Idea of Self-sufficiency
+  - The Self-sufficient Village
+- `12-lehc1-04` **Handloom and Handicrafts Revival**
+  - Promotion of Handicrafts
+  - Promotion of Design
+  - Technical Development
+  - Marketing
+- `12-lehc1-05` **The Crafts Community Today**
+  - Attitudes That Colour Our Perception of the Craftsperson
+  - Craft and the Machine
+  - The Divide between Art and Craft
+  - Bound by Caste
+  - Economic Sustainability
+  - Major Constraints for the Crafts Community
+- `12-lehc1-06` **Production and Marketing**
+  - Production
+  - Marketing
+  - Rural Economy
+  - Market or Haat
+  - Festivals and Melas
+  - Pilgrimage Centres
+  - Rural to Urban
+  - Private Marketing
+  - Export Promotion
+  - New Commerce
+- `12-lehc1-07` **Crafts Bazaars**
+- `12-lehc1-08` **Craft in the Age of Tourism**
+  - Tourists' Preferences
+  - Popular Sales Outlets for Crafts
+  - New Avenues for Crafts Development
+  - How Crafts Declined with Tourism
+  - Crafts and Survival
+  - New Trends in Craft Development
+- `12-lehc1-09` **Design and Development**
+  - Changing Profile of the Craftsperson
+  - Why Design Inputs Are Needed
+  - Design Inputs: From Inside or Outside?
+  - Crafts and Income Generation Schemes
+  - Purpose of Crafts Development
+  - Effective Design and Development Inputs
+  - Quality Control and Market Forces
+  - An Integrated Approach to Craft Development
+
+</details>

@@ -10,7 +10,8 @@ Turn an NCERT chapter into a two-to-four-minute animated lesson that a student w
 
 Inside:
 
-- **The syllabus tree.** 167 NCERT books, 1,665 chapters and 3,518 topics, each with an id you can start a film from. [Browse it](syllabus/README.md).
+- **The syllabus tree.** 169 NCERT books, 1,684 chapters and 3,648 topics, each with an id you can start a film from. [Browse it](syllabus/README.md).
+- **The map.** Every chapter split into the videos that would teach it, and every video into concepts with the common mistake, search words and tags. It shows what is made, in progress and still to make: `npm run film -- track`. As lists for a spreadsheet: [concepts.csv](syllabus/concepts.csv) and [videos.csv](syllabus/videos.csv). [How tracking works](docs/TRACKING.md).
 - **The pipeline.** Script check, picture sheets, clean cut-outs, narration, word timing, music, sound effects, 4K rendering, and a library card for each finished film.
 - **Six narrators.** American, British and Indian, each as a man and a woman. [Hear them](docs/VOICES.md). You can also use your own voice.
 - **The rules for a good one.** How to find the idea, turn it into a story, write the script and judge the result: [docs/CONCEPT.md](docs/CONCEPT.md).
@@ -58,7 +59,8 @@ To make your own films, copy `.env.example` to `.env` and add an [OpenRouter](ht
 | Step | Command | Cost |
 |---|---|--:|
 | Find a chapter | `npm run film -- find class 9 motion`, and `taken` for the ones already filmed | free |
-| Start the film | `npm run film -- new 7-gecu1-07 cold-metal` | free |
+| See what is still to make | `npm run film -- next class 9 science` | free |
+| Start the film | `npm run film -- new 7-gecu1-07 cold-metal`, or a video id from `next` to begin with its title and concepts filled in | free |
 | Write `brief.md`, then `script.txt` | `npm run film -- script cold-metal` checks it | free |
 | Choose a voice | `npm run film -- voices cold-metal` | $0.10 |
 | Make the 1 to 3 picture sheets | `npm run film -- pictures cold-metal` | $0.14 each |

@@ -8,7 +8,7 @@ For a session that prepares one film. The film's branch `film/<film>` already ho
 
 ## Read, in this order
 
-`AGENTS.md`, [CONCEPT.md](CONCEPT.md), [PICTURES.md](PICTURES.md), [SCENES.md](SCENES.md), the entry for this chapter in `syllabus/next-films.json`, `films/torch-chain/script.txt` (the standard) and `films/spoon-flip/pictures.json` (a model picture list). Then the chapter itself, at the link in the film's `brief.md`.
+`AGENTS.md`, [CONCEPT.md](CONCEPT.md), [PICTURES.md](PICTURES.md), [SCENES.md](SCENES.md), the entry for this chapter in `syllabus/map/` and, if there is one, in `syllabus/next-films.json`, `films/torch-chain/script.txt` (the standard) and `films/spoon-flip/pictures.json` (a model picture list). Then the chapter itself, at the link in the film's `brief.md`.
 
 ## Write
 

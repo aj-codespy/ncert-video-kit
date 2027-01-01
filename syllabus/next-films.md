@@ -1,11 +1,8 @@
 # The next films, Classes 7 to 12
 
-One film for each class and subject: 81 in all. The data is in `next-films.json`; this page says the same thing.
+Ready stories for 81 films, one for each class and subject. The data is in `next-films.json`; this page says the same thing.
 
-- **idea**: free to take. Nobody has checked it against the chapter text yet, so read the chapter first and change the story if it does not fit.
-- **in progress**: somebody is making it, on the branch `film/<name>`. Pick another one.
-
-When you take an idea, mark it "in progress" in both files.
+The full plan, with every video of every chapter, is in `map/`: see `npm run film -- next class 9`. What is taken, going on or finished is counted there too (`npm run film -- track`), so the words **idea** and **in progress** below are only how things stood when the stories were written. Nobody has checked an idea against the chapter text yet: read the chapter first, and change the story if it does not fit.
 
 ## Class 7
 

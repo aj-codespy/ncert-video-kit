@@ -11,6 +11,7 @@ import {checkScenes} from './check-scenes.mjs';
 import {plan, prompt} from './pictures.mjs';
 import {sections, facts} from './brief.mjs';
 import {card, bucket} from './card.mjs';
+import * as track from './track.mjs';
 import {framesPerPart, slot} from './render.mjs';
 import {direction} from './voice.mjs';
 import os from 'node:os';
@@ -378,6 +379,54 @@ test('the list of next films: real chapters of Classes 7 to 12, one or more link
     assert.ok(c, `${f.title}: no chapter ${f.chapter}`);
     assert.ok(c.class === f.class && f.class >= 7 && f.concepts.length && f.mistake, `${f.title} is incomplete`);
   }
+});
+
+test('the map: every chapter has its videos, every film its place, and the two lists are up to date', () => {
+  const chapters = new Map(allChapters().map((c) => [c.id, c])),
+    F = track.films(),
+    ids = new Set(),
+    placed = [],
+    titles = new Set();
+  for (let c = 1; c <= 12; c++) for (const [id, x] of Object.entries(track.plan(c).chapters)) {
+    assert.equal(chapters.get(id)?.class, c, `${id} is not a chapter of Class ${c}`);
+    assert.ok(x.videos.length, `${id} has no video`);
+    ids.add(id);
+  }
+  assert.deepEqual([...chapters.keys()].filter((id) => !ids.has(id)), [], 'chapters without a plan');
+  const all = track.all();
+  for (const v of all) {
+    for (const x of [v, ...v.concepts]) {
+      assert.ok(!ids.has(x.id) && x.id.startsWith(v.ch.id + '-'), `${x.id} is used twice or sits in the wrong chapter`);
+      ids.add(x.id);
+    }
+    assert.ok(v.title && [1, 2, 3].includes(v.priority) && v.concepts.length, `${v.id} is incomplete`);
+    assert.ok(!titles.has(v.title.toLowerCase()), `two videos are called "${v.title}"`);
+    titles.add(v.title.toLowerCase());
+    for (const x of v.concepts) assert.ok(x.name && (x.learn || v.films.length) && x.topics.every((n) => v.ch.topics[n - 1]), `${x.id} is incomplete`);
+    for (const f of v.films) assert.equal(f.chapter, v.ch.id, `${f.film} is on ${v.id} but belongs to ${f.chapter}`);
+    placed.push(...v.films.map((f) => f.film));
+    assert.ok(v.tags.length <= 20 && v.tags.includes(`class-${v.ch.class}`) && new Set(v.tags).size === v.tags.length, `${v.id}: tags`);
+  }
+  assert.deepEqual(placed.sort(), Object.keys(F).sort(), 'every film sits on exactly one video');
+  const n = track.count(all);
+  assert.equal(n.made + n['in progress'] + n['to make'], n.videos);
+  assert.deepEqual(track.save(true), [], 'run: npm run film -- track --refresh');
+});
+
+test('the map: how far a film is comes from its files, and the starter\'s own files do not count', () => {
+  const blank = new Set(['s0', 't0']),
+    st = (f) => track.stageOf(f, blank);
+  assert.equal(st({'film.json': 'a', 'script.txt': 't0', 'scenes.tsx': 's0'}), 'started');
+  assert.equal(st({'script.txt': 't1', 'scenes.tsx': 's0'}), 'script');
+  assert.equal(st({'script.txt': 't1', 'scenes.tsx': 's0', 'public/art/a.webp': 'x'}), 'pictures');
+  assert.equal(st({'script.txt': 't1', 'scenes.tsx': 's1', 'public/art/a.webp': 'x'}), 'built');
+});
+
+test('the map: a card points to its planned video and keeps the tags people filter by', () => {
+  const ch = allChapters().find((c) => c.class === 7 && c.topics.length),
+    t = track.tags(ch, Array.from({length: 40}, (_, i) => `word ${i}`), ['language-en']);
+  assert.equal(t.length, 20);
+  for (const x of ['ncert', 'class-7', `chapter-${ch.n}`, 'middle', 'language-en']) assert.ok(t.includes(x), x);
 });
 
 // made-up heard words: no model, no recording of a voice, no money

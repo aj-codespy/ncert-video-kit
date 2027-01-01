@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NCERT video tracker</title>
+<meta name="claude:search" content="A tracker of short films for every NCERT chapter, Classes 1 to 12. One small square for each planned video shows what is made, in progress and still to make. Filter by class, subject, status or words, then open a video for its concepts, common mistakes, tags and link. Also called a syllabus map, coverage board or production list.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10131f);--ink:light-dark(#141a33,#eef0fa);--soft:light-dark(#566080,#a3abc9);--line:light-dark(#d9deec,#2b3150);--none:light-dark(#d3d9e9,#333b60);--going:#ffb800;--made:light-dark(#1b3fc4,#7d9bff);--red:light-dark(#c8202f,#ff7d86);--band:light-dark(#eef2ff,#181d33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+header,main,nav>div,footer{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header{padding-block:28px 20px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 6px;font-weight:700}
+h2{font-size:20px;line-height:1.25;margin:0}
+p{margin:0;max-width:68ch}.soft{color:var(--soft)}
+.sum{display:flex;flex-wrap:wrap;gap:6px 30px;margin:18px 0 20px;padding:0;list-style:none}
+.sum b{font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.sum li{display:flex;align-items:baseline;gap:8px}
+i.k{display:inline-block;width:13px;height:13px;border-radius:3px;background:var(--none);flex:none}
+i.made{background:var(--made)}i.in{background:var(--going)}
+#map{display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 16px;align-items:start}
+#map button{all:unset;cursor:pointer;font-weight:500;line-height:1.2;padding:2px 0;white-space:nowrap}
+#map button small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+#map button:hover{color:var(--made)}
+canvas{width:100%;display:block;cursor:pointer}
+#tip{position:fixed;z-index:9;pointer-events:none;max-width:300px;background:var(--ink);color:var(--bg);padding:7px 11px;border-radius:6px;font-size:14px;line-height:1.3;display:none}
+nav{position:sticky;top:0;z-index:5;background:var(--band);border-block:1px solid var(--line);margin-top:22px}
+nav>div{display:flex;flex-wrap:wrap;gap:8px;padding-block:10px}
+select,input,.b{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;height:44px;padding:0 12px}
+select{max-width:100%;flex:0 1 auto}input{flex:1 1 200px}
+.b{cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.b:hover{border-color:var(--made)}
+:focus-visible{outline:3px solid var(--going);outline-offset:2px}
+main{padding-block:18px 50px}
+.ch{border-top:2px solid var(--ink);padding-top:12px;margin-top:30px}
+.ch>p{font-size:14px}
+details{border-top:1px solid var(--line)}
+.ch details:first-of-type{margin-top:10px}
+summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:15px minmax(0,1fr) auto;gap:2px 12px;padding:11px 0;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary b{font-weight:700;font-size:17px;line-height:1.3}summary:hover b{color:var(--made)}
+summary em{font-style:normal;font-size:14px;color:var(--soft);text-align:end}
+summary span{grid-column:2/-1;font-size:15px;color:var(--soft);line-height:1.4}
+.in2{padding:2px 0 18px 27px;display:grid;gap:14px}
+dl{margin:0;display:grid;gap:12px}dt{font-weight:700}dd{margin:0;max-width:72ch}dd.m{color:var(--red)}
+.tags{font-size:14px;color:var(--soft);overflow-wrap:anywhere}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+code{font:14px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+footer{padding-block:0 40px;font-size:14px;color:var(--soft)}
+#more{margin:28px auto 0;display:flex;font-weight:700}
+@media(max-width:640px){nav{position:static}select{flex:1 1 44%}summary{grid-template-columns:15px minmax(0,1fr)}summary em{grid-column:2;text-align:start}.in2{padding-left:0}#map{gap:9px 10px}}
+</style>
+</head>
+<body>
+<header>
+<h1>NCERT video tracker</h1>
+<p class="soft">Each square is one planned video. Pick a class or a square to open it below.</p>
+<ul class="sum" id="sum"></ul>
+<div id="map"></div>
+</header>
+<nav aria-label="Filters"><div>
+<select id="cls" aria-label="Class"></select>
+<select id="sub" aria-label="Subject"></select>
+<select id="st" aria-label="Status"><option value="">Any status</option><option value="made">Made</option><option value="in progress">In progress</option><option value="to make">To make</option><option value="unread">Chapter not read yet</option></select>
+<select id="ord" aria-label="Order"><option value="">Book order</option><option value="p">Make first</option></select>
+<input id="q" type="search" placeholder="Search chapter, concept or exam word" aria-label="Search">
+</div></nav>
+<main><p id="now" class="soft" aria-live="polite"></p><div id="list"></div><button id="more" class="b" type="button">Show more</button></main>
+<footer id="foot"></footer>
+<div id="tip"></div>
+<script>
+/* DATA */
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),N=n=>n.toLocaleString('en-IN');
+const C=window.CHAPTERS,slug=window.slug,V=C.flatMap(c=>c.v.map(v=>(v.h=c,v.x=[c.t,c.s,c.b,c.id,v.id,v.t,...(v.f||[]).map(f=>f.f+' '+f.t),...v.c.flatMap(k=>[k.n,k.l,...k.w,...k.o])].join(' ').toLowerCase(),v)));
+const cnt=a=>a.reduce((o,v)=>(o[v.g]++,o.c+=v.c.length,o.n++,o),{made:0,'in progress':0,'to make':0,c:0,n:0});
+const key=g=>'k '+(g=='made'?'made':g=='to make'?'':'in');
+const ok=a=>a.map(slug).filter(x=>x&&x.length<=60),tags=(c,w)=>{const a=ok(['ncert','class-'+c.c,c.s,'chapter-'+c.n,c.t]),z=ok([c.k,c.b]),m=[...new Set(ok(w))].filter(x=>!a.includes(x)&&!z.includes(x));return [...new Set([...a,...m.slice(0,20-new Set([...a,...z]).size),...z])]};
+const T=cnt(V);
+$('sum').innerHTML=[['made','made'],['in progress','in progress'],['to make','to make']].map(([g,l])=>`<li><i class="${key(g)}"></i><b>${N(T[g])}</b> ${l}</li>`).join('')+`<li class="soft">${N(T.n)} videos for ${N(T.c)} concepts in ${N(C.length)} chapters</li>`;
+const classes=[...new Set(C.map(c=>c.c))];
+$('map').innerHTML=classes.map(c=>{const n=cnt(V.filter(v=>v.h.c==c));return `<button type="button" data-c="${c}">Class ${c}<small>${n.made} of ${n.n}</small></button><canvas data-c="${c}" role="img" aria-label="Class ${c}: ${n.made} made, ${n['in progress']} in progress, ${n['to make']} to make"></canvas>`}).join('');
+// the map: one square a video, a gap between subjects
+const spots={};
+const draw=()=>{const css=getComputedStyle(document.documentElement),probe=document.createElement('i');document.body.append(probe);
+ const col=v=>(probe.style.color=`var(${v})`,getComputedStyle(probe).color),K={made:col('--made'),'in progress':col('--going'),'to make':col('--none')};probe.remove();
+ for(const el of document.querySelectorAll('canvas')){const w=el.clientWidth,s=w<500?7:10,per=Math.floor(w/s),d=devicePixelRatio||1,a=V.filter(v=>v.h.c==el.dataset.c),at=[];let i=0,last='';
+  for(const v of a){if(last&&last!=v.h.s)i+=i%per?1:0;last=v.h.s;at.push([v,(i%per)*s,Math.floor(i/per)*s]);i++}
+  const h=Math.ceil(i/per)*s;el.width=w*d;el.height=h*d;el.style.height=h+'px';const g=el.getContext('2d');g.scale(d,d);
+  for(const [v,x,y] of at){g.fillStyle=K[v.g];g.fillRect(x,y,s-2,s-2)}
+  spots[el.dataset.c]={at,s}}};
+const ro=new ResizeObserver(draw);ro.observe($('map'));
+const mo=new MutationObserver(draw);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',draw);
+const hit=e=>{const c=spots[e.target.dataset.c],r=e.target.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;return c.at.find(([,a,b])=>x>=a&&x<a+c.s&&y>=b&&y<b+c.s)?.[0]};
+$('map').addEventListener('mousemove',e=>{const v=e.target.tagName=='CANVAS'&&hit(e),t=$('tip');t.style.display=v?'block':'none';if(!v)return;t.textContent=`${v.t} (${v.h.s}, ${v.h.t}. ${v.s||'To make'})`;t.style.left=Math.min(e.clientX+14,innerWidth-310)+'px';t.style.top=e.clientY+18+'px'});
+$('map').addEventListener('mouseleave',()=>$('tip').style.display='none');
+$('map').addEventListener('click',e=>{const b=e.target.closest('button');if(b){set({cls:b.dataset.c,sub:'',q:'',st:''});go()}else if(e.target.tagName=='CANVAS'){const v=hit(e);if(v){set({cls:v.h.c,sub:v.h.s,st:'',ord:'',q:v.h.id});const d=$(v.id);if(d){d.open=true;go()}}}});
+const go=()=>document.querySelector('nav').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('cls').innerHTML='<option value="">All classes</option><option value="7-12">Classes 7 to 12</option><option value="1-6">Classes 1 to 6</option>'+classes.map(c=>`<option value="${c}">Class ${c}</option>`).join('');
+const inC=(c,x)=>!x||(x.includes('-')?c>=+x.split('-')[0]&&c<=+x.split('-')[1]:c==x);
+const subs=()=>{const was=$('sub').value,a=[...new Set(C.filter(c=>inC(c.c,$('cls').value)).map(c=>c.s))].sort();$('sub').innerHTML='<option value="">All subjects</option>'+a.map(s=>`<option>${E(s)}</option>`).join('');$('sub').value=a.includes(was)?was:''};
+let show=25,groups=[];
+const video=v=>`<details id="${v.id}"><summary><i class="${key(v.g)}"></i><b>${E(v.t)}</b><em>${v.g=='to make'?['','Make first','Make next','Can wait'][v.p]:E(v.s)}</em><span>${v.c.map(k=>E(k.n)).join(' · ')}</span></summary></details>`;
+const inside=v=>`<div class="in2"><dl>${v.c.map(k=>`<div><dt>${E(k.n)}</dt>${k.l?`<dd>The student can ${E(k.l[0].toLowerCase()+k.l.slice(1))}.</dd>`:''}${k.m?`<dd class="m">Common mistake: ${E(k.m)}.</dd>`:''}${k.o.length?`<dd class="soft">In the book: ${k.o.map(E).join(', ')}</dd>`:''}</div>`).join('')}</dl>${(v.f||[]).map(f=>`<div class="row" style="align-items:center">${f.u?`<a class="b" href="${E(f.u)}" target="_blank" rel="noopener">Watch: ${E(f.t)}</a>`:`<span>${E(f.t)}</span>`}<span class="soft">${E([f.s,f.l,f.by&&'by '+f.by,f.f].filter(Boolean).join(', '))}</span></div>`).join('')}${v.g=='to make'?`<p>Start it: <code>npm run film -- new ${v.id} my-film</code></p>`:''}${v.h.r=='title'?'<p class="soft">This plan was made from the chapter title only. Read the chapter before you write.</p>':''}<p class="tags">${tags(v.h,[...v.c.map(k=>k.n),...v.c.flatMap(k=>k.w)]).join(', ')}</p><div class="row"><button class="b" type="button" data-copy="${v.id}">Copy tags</button><a class="b" href="${E(v.h.p)}" target="_blank" rel="noopener">Open the book</a></div></div>`;
+const byId=new Map(V.map(v=>[v.id,v]));
+const paint=()=>{const h=groups.slice(0,show).map(([c,a])=>{const n=cnt(c.v);return `<section class="ch"><h2>${E(c.t)}</h2><p class="soft">Class ${c.c} ${E(c.s)}, ${E(c.b)}, chapter ${c.n} (${c.id}). ${n.made} of ${n.n} made.</p>${a.map(video).join('')}</section>`}).join('');$('list').innerHTML=h;$('more').style.display=groups.length>show?'flex':'none'};
+const list=()=>{const c=$('cls').value,s=$('sub').value,t=$('st').value,w=$('q').value.toLowerCase().split(/\s+/).filter(Boolean);
+ let a=V.filter(v=>inC(v.h.c,c)&&(!s||v.h.s==s)&&(!t||v.g==t||t=='unread'&&(v.h.r=='title'||v.h.r=='known'))&&w.every(x=>v.x.includes(x)));
+ if($('ord').value)a=[...a].sort((x,y)=>(x.g!='to make')-(y.g!='to make')||x.p-y.p);
+ groups=[];for(const v of a){const l=groups[groups.length-1];l&&l[0]==v.h?l[1].push(v):groups.push([v.h,[v]])}
+ const n=cnt(a);$('now').textContent=a.length?`${N(n.n)} videos, ${N(n.c)} concepts: ${N(n.made)} made, ${N(n['in progress'])} in progress, ${N(n['to make'])} to make.`:'Nothing matches. Clear a filter or use another word.';
+ show=25;paint();
+ try{localStorage.ncertTracker=JSON.stringify(Object.fromEntries(['cls','sub','st','ord','q'].map(i=>[i,$(i).value])))}catch{}};
+const set=o=>{if('cls' in o){$('cls').value=o.cls;subs()}for(const k in o)if(k!='cls')$(k).value=o[k];list()};
+for(const i of ['cls','sub','st','ord'])$(i).addEventListener('change',()=>{if(i=='cls')subs();list()});
+let wait;$('q').addEventListener('input',()=>{clearTimeout(wait);wait=setTimeout(list,150)});
+$('more').addEventListener('click',()=>{const open=[...document.querySelectorAll('details[open]')].map(d=>d.id);show+=25;paint();open.forEach(i=>$(i)&&($(i).open=true))});
+$('list').addEventListener('toggle',e=>{const d=e.target;if(d.open&&d.children.length<2)d.insertAdjacentHTML('beforeend',inside(byId.get(d.id)))},true);
+$('list').addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const v=byId.get(b.dataset.copy);try{await navigator.clipboard.writeText(tags(v.h,[...v.c.map(k=>k.n),...v.c.flatMap(k=>k.w)]).join(', '));b.textContent='Copied'}catch{b.textContent='Select the tags above to copy'}});
+const films=V.flatMap(v=>(v.f||[]).filter(f=>f.s=='Made')).length,blind=C.filter(c=>c.r=='title').length,mem=C.filter(c=>c.r=='known').length;
+$('foot').textContent=`Counted on ${window.DAY}. ${N(films)} finished films cover the ${N(T.made)} videos marked as made: two films can teach the same thing.${blind+mem?` ${N(blind)} chapters were planned from their title only and ${N(mem)} from general knowledge, because the book could not be opened; choose "Chapter not read yet" to see them.`:''} Books and chapters follow the official list at ncert.nic.in. The plan of videos is a suggestion: read the chapter before you write a script.`;
+let was={};try{was=JSON.parse(localStorage.ncertTracker||'{}')}catch{}
+const m=location.hash.match(/^#class-(\d+)$/);set(m?{cls:m[1]}:{cls:was.cls??'7-12',sub:was.sub||'',st:was.st||'',ord:was.ord||'',q:was.q||''});
+addEventListener('hashchange',()=>{const m=location.hash.match(/^#class-(\d+)$/);if(m){set({cls:m[1],sub:'',q:'',st:''});go()}});
+}
+</script>
+</body>
+</html>

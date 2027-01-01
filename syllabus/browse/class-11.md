@@ -215,7 +215,7 @@
   - Heat transfer-conduction, convection and radiation
   - Thermal conductivity
   - Qualitative ideas of Blackbody radiation
-  - Wein's displacement Law
+  - Wien's Displacement Law
   - Stefan's law
 - `11-keph2-04` **Thermodynamics**
   - Thermal equilibrium and definition of temperature
@@ -619,6 +619,9 @@
 - `11-kegy2-06` **Landforms and their Evolution**
   - Running water: Erosional and Depositional Landforms
   - Wind: Erosional and Depositional Landforms
+  - Groundwater
+  - Glaciers
+  - Waves and Currents
 - `11-kegy2-07` **Composition and Structure of Atmosphere**
   - Atmosphere- composition and structure; elements of weather and climate
 - `11-kegy2-08` **Solar Radiation, Heat Balance and Temperature**
@@ -1323,7 +1326,7 @@
   - Monogenic Disorders and Pedigree Mapping
   - Polygenic Disorders
 - `11-kebt1-09` **Introduction to Bioinformatics**
-  - The Utility of Basic Mathematical and
+  - The Utility of Basic Mathematical and Statistical Concepts
   - Introduction
   - Biological Databases
   - Genome Informatics
@@ -1415,7 +1418,7 @@
   - Wholesale Trade
   - Retail Trade
   - Types of Retailing Trade
-  - Role of Commerce and Industry Associations is in Promotion of Internal Trade
+  - Role of Commerce and Industry Associations in Promotion of Internal Trade
 - `11-kebs1-11` **International Business**
   - Meaning of International Business
   - Reason for International Business
@@ -1842,5 +1845,93 @@
   - D.P. Mukherjee on Tradition and Change
   - A.R. Desai on the State
   - M.N. Srinivas on the Village
+
+</details>
+
+<details><summary><b>Heritage Crafts</b>: Living Craft Traditions of India (10 chapters)</summary>
+
+[Official book](https://ncert.nic.in/textbook.php?kehc1=0-10)
+
+- `11-kehc1-01` **Crafts Heritage**
+  - The Definition of Crafts
+  - Crafts and Culture
+  - Cultural and Social Needs for Crafts
+  - Crafts through the Ages
+  - Tribal Crafts
+  - Formation of Social Groups
+  - Empowerment of Women Artisans
+- `11-kehc1-02` **Clay**
+  - What is Clay?
+  - Pottery
+  - Wheel-turned Pottery
+  - Hand Modelling
+  - What Is Terracotta?
+  - Making of Giant Figures
+  - Clay through the Ages
+  - Giant Clay Figures of India
+- `11-kehc1-03` **Stone**
+  - Types of Stone
+  - Carving
+  - Types of Stone Works
+  - Stone Sculpture through the Ages
+  - Stoneware
+  - Patrons of Crafts
+  - Growing Up as an Artist
+  - Contemporary Demands
+- `11-kehc1-04` **Metal**
+  - The Role of the Blacksmith
+  - Inside the Metal Worker's Studio
+  - Patrons of Metal Craft
+  - Crafting Metals
+  - Materials and Processes
+  - The Lost Wax Process
+  - Metal Craft Across India
+- `11-kehc1-05` **Jewellery**
+  - Meaning and Significance of Jewellery
+  - Jewellery for Every Part of the Body
+  - Jewellery through the Ages
+  - Regional Varieties of Jewellery
+  - Meenakari or Enamel Work
+  - Bangles and the Bangle-maker
+- `11-kehc1-06` **Natural Fibres**
+  - How This Craft Started
+  - What Is a Natural Fibre?
+  - Beauty of Natural Fibres
+  - Qualities of Natural Fibres
+  - Worldwide Use of Natural Fibres
+- `11-kehc1-07` **Paper Crafts**
+  - How Paper Is Made
+  - Paper Toys
+  - History of Papier-mâché
+  - Papier-mâché of Kashmir
+  - Painted Designs
+  - Papier-mâché in India
+  - The Future
+  - Institutional Assistance
+- `11-kehc1-08` **Textiles**
+  - Weaving a Tradition
+  - Yarn, Threads and Fibres
+  - Secret of Silk
+  - Textile Techniques
+  - Block Printing
+  - Distinctive Designs and Techniques
+  - Indian Embroidery
+  - Home and the Market
+- `11-kehc1-09` **Painting**
+  - What Is a Painting?
+  - Cloth Painting
+  - Wall Painting
+  - Is It New, Old or Timeless?
+  - Wall Painting through the Ages
+  - Styles of Painting
+- `11-kehc1-10` **Theatre Crafts**
+  - Story-telling
+  - Theatre: a Composite Art Form
+  - How the Chhau Mask Is Made
+  - Musical Instruments
+  - Drums of India
+  - Wind Instruments
+  - Percussion Instruments
+  - String Instruments
 
 </details>

@@ -1,0 +1,254 @@
+{"class": 3, "chapters": {
+ "3-cemm1-01": {"basis": "title", "videos": [
+  {"id":"3-cemm1-01-v1","title":"Whose Name Has the Most Letters?","priority":3,"concepts":[{"id":"3-cemm1-01-c01","name":"Counting and comparing the letters in names","learn":"count the letters in names and say which name is longer, shorter or just as long","topics":[],"keywords":["count","letters","more","fewer"]}]}
+ ]},
+ "3-cemm1-02": {"basis": "known", "videos": [
+  {"id":"3-cemm1-02-v1","title":"Why Won't the Ball Stay in the Tower?","priority":1,"concepts":[{"id":"3-cemm1-02-c01","name":"Solid shapes: cube, cuboid, cylinder, cone and sphere","learn":"name the solid shape of everyday things such as a dice, a box, a tin, a party cap and a ball","mistake":"A ball is a circle and a dice is a square","topics":[],"keywords":["cube","cuboid","cylinder","cone","sphere"]},{"id":"3-cemm1-02-c02","name":"Faces, edges and corners of a solid","learn":"point to and count the faces, edges and corners of a cube and a cuboid","mistake":"An edge and a corner are the same thing","topics":[],"keywords":["face","edge","corner","solid shape"]},{"id":"3-cemm1-02-c03","name":"Flat and curved faces: what stacks and what rolls","learn":"use flat and curved faces to explain why a box stacks and a ball rolls","topics":[],"keywords":["flat face","curved face","roll","stack"]}]}
+ ]},
+ "3-cemm1-03": {"basis": "known", "videos": [
+  {"id":"3-cemm1-03-v1","title":"What Comes After Ninety-Nine, and Then What?","priority":1,"concepts":[{"id":"3-cemm1-03-c01","name":"One hundred is ten tens","learn":"show 100 as ten bundles of ten and build numbers up to 200 with a hundred, tens and ones","topics":[],"keywords":["hundred","tens","ones","bundle"]},{"id":"3-cemm1-03-c02","name":"Reading and writing numbers from 100 to 200","learn":"read and write numbers such as 105, 150 and 199 in figures and in words","mistake":"One hundred and five is written 1005","topics":[],"keywords":["number names","figures","105","place value"]},{"id":"3-cemm1-03-c03","name":"Placing and comparing numbers up to 200","learn":"place a number between its neighbours on a number line and tell which of two numbers is bigger","topics":[],"keywords":["number line","compare","before","after"]}]}
+ ]},
+ "3-cemm1-04": {"basis": "known", "videos": [
+  {"id":"3-cemm1-04-v1","title":"Can You Add 38 and 25 Without Counting on Your Fingers?","priority":2,"concepts":[{"id":"3-cemm1-04-c01","name":"Adding two-digit numbers by tens and ones","learn":"add two numbers such as 38 and 25 by joining the tens, joining the ones and making a new ten","mistake":"38 + 25 is 513, because 3 + 2 is 5 and 8 + 5 is 13","topics":[],"keywords":["addition","tens","ones","two-digit"]},{"id":"3-cemm1-04-c02","name":"Taking away two-digit numbers","learn":"subtract by opening up a ten when there are not enough ones, or by counting up","mistake":"Always take the smaller digit from the bigger one, even if it is on top","topics":[],"keywords":["subtraction","take away","open a ten","difference"]},{"id":"3-cemm1-04-c03","name":"Choosing to add or subtract in a story problem","learn":"tell from what happens in a short story whether to add or to subtract","mistake":"The word more always means add","topics":[],"keywords":["word problem","altogether","left","how many more"]}]}
+ ]},
+ "3-cemm1-05": {"basis": "known", "videos": [
+  {"id":"3-cemm1-05-v1","title":"Is a Square Still a Square When It Stands on Its Corner?","priority":2,"concepts":[{"id":"3-cemm1-05-c01","name":"Sides and corners of flat shapes","learn":"count the sides and corners of triangles, squares and rectangles and see that a circle has none","topics":[],"keywords":["sides","corners","triangle","circle"]},{"id":"3-cemm1-05-c02","name":"Telling a square from a rectangle","learn":"check the sides and corners to say whether a four-sided shape is a square or a rectangle","mistake":"A tilted square is no longer a square","topics":[],"keywords":["square","rectangle","equal sides","four corners"]},{"id":"3-cemm1-05-c03","name":"Making new shapes by joining shapes","learn":"join triangles and squares to make bigger shapes, pictures and rangoli designs","topics":[],"keywords":["join shapes","design","rangoli","pattern"]}]}
+ ]},
+ "3-cemm1-06": {"basis": "known", "videos": [
+  {"id":"3-cemm1-06-v1","title":"Why Is the 3 in 345 Worth So Much More Than the 5?","priority":1,"concepts":[{"id":"3-cemm1-06-c01","name":"Hundreds, tens and ones in numbers up to 500","learn":"break a number such as 345 into 3 hundreds, 4 tens and 5 ones, and build it back","mistake":"The digit 3 in 345 is worth just 3","topics":[],"keywords":["hundreds","tens","ones","place value"]},{"id":"3-cemm1-06-c02","name":"Zero holds a place","learn":"explain how 305 and 350 are different even though they use the same digits","mistake":"A zero is nothing, so it can be left out of a number","topics":[],"keywords":["zero","305","350","digit"]}]}
+ ]},
+ "3-cemm1-07": {"basis": "known", "videos": [
+  {"id":"3-cemm1-07-v1","title":"How Many Rakhis Without Counting One by One?","priority":1,"concepts":[{"id":"3-cemm1-07-c01","name":"Multiplication as equal groups","learn":"write equal groups such as 4 groups of 3 as repeated addition and as 4 × 3","mistake":"4 × 3 means 4 + 3","topics":[],"keywords":["multiplication","equal groups","repeated addition","times"]},{"id":"3-cemm1-07-c02","name":"Building times tables by adding one more group","learn":"find the next answer in a table by adding one more equal group to the last one","topics":[],"keywords":["times table","skip counting","groups of","pattern"]}]},
+  {"id":"3-cemm1-07-v2","title":"How Do You Share Sweets So That Nobody Cries?","priority":2,"concepts":[{"id":"3-cemm1-07-c03","name":"Division as equal sharing and as making groups","learn":"share things equally, or put them in groups of the same size, and say how many each or how many groups","mistake":"Dividing means giving some to everyone, even if the shares are not equal","topics":[],"keywords":["division","equal sharing","grouping","each"]}]}
+ ]},
+ "3-cemm1-08": {"basis": "known", "videos": [
+  {"id":"3-cemm1-08-v1","title":"Is It Really Half?","priority":1,"films":["is-it-really-half"],"concepts":[{"id":"3-cemm1-08-c01","name":"Half and quarter as equal parts","learn":"make and check halves and quarters by folding, and tell them from parts that are not equal","mistake":"Any two pieces are halves, even when they are not equal","topics":[],"keywords":["half","quarter","equal parts","fold"]},{"id":"3-cemm1-08-c02","name":"Two quarters make a half","learn":"show by folding that two quarters together cover the same space as one half","topics":[],"keywords":["two quarters","half","whole","equal"]}]}
+ ]},
+ "3-cemm1-09": {"basis": "known", "videos": [
+  {"id":"3-cemm1-09-v1","title":"What Is the Biggest Number You Can Make With Three Digits?","priority":2,"concepts":[{"id":"3-cemm1-09-c01","name":"Numbers from 500 to 999","learn":"read, write and build numbers up to 999 with hundreds, tens and ones","topics":[],"keywords":["999","hundreds","number names","three-digit"]},{"id":"3-cemm1-09-c02","name":"Comparing and ordering three-digit numbers","learn":"compare the hundreds first, then the tens, then the ones, to put numbers in order","mistake":"389 is bigger than 412 because 8 and 9 are big digits","topics":[],"keywords":["compare","greater than","smaller than","order"]}]}
+ ]},
+ "3-cemm1-10": {"basis": "known", "videos": [
+  {"id":"3-cemm1-10-v1","title":"Why Do My Hand Spans and Yours Give Different Answers?","priority":1,"concepts":[{"id":"3-cemm1-10-c01","name":"Why everyone needs the same unit of length","learn":"explain why hand spans and steps give different answers and a centimetre or a metre does not","mistake":"If the numbers are different, one person must have counted wrongly","topics":[],"keywords":["length","hand span","standard unit","measure"]},{"id":"3-cemm1-10-c02","name":"Measuring with centimetres and metres","learn":"measure short things in centimetres and long things in metres, starting from the zero mark","mistake":"Measuring starts from the 1 on the ruler","topics":[],"keywords":["centimetre","metre","ruler","zero mark"]}]}
+ ]},
+ "3-cemm1-11": {"basis": "known", "videos": [
+  {"id":"3-cemm1-11-v1","title":"Does the Tall Thin Glass Really Hold More?","priority":1,"concepts":[{"id":"3-cemm1-11-c01","name":"How much a container holds, and the litre","learn":"compare what two containers hold by pouring, and say if one holds more or less than a litre","mistake":"The taller container always holds more","topics":[],"keywords":["capacity","litre","holds more","pour"]}]},
+  {"id":"3-cemm1-11-v2","title":"Can a Small Thing Be Heavier Than a Big One?","priority":2,"concepts":[{"id":"3-cemm1-11-c02","name":"Heavier and lighter on a balance","learn":"read a balance to say which thing is heavier, and explain that the heavier side goes down","mistake":"Bigger things are always heavier","topics":[],"keywords":["weight","heavier","lighter","balance"]},{"id":"3-cemm1-11-c03","name":"The kilogram","learn":"compare things with a one kilogram weight and say if they are more or less than it","topics":[],"keywords":["kilogram","weigh","more than","less than"]}]}
+ ]},
+ "3-cemm1-12": {"basis": "known", "videos": [
+  {"id":"3-cemm1-12-v1","title":"What Happens When the Ones Box Is Too Full?","priority":1,"concepts":[{"id":"3-cemm1-12-c01","name":"Adding three-digit numbers with regrouping","learn":"add hundreds, tens and ones, and trade ten ones for a ten or ten tens for a hundred","mistake":"Write the whole 13 under the ones instead of trading for a ten","topics":[],"keywords":["addition","regrouping","carry","three-digit"]},{"id":"3-cemm1-12-c02","name":"Subtracting three-digit numbers with regrouping","learn":"open a ten or a hundred when there are not enough ones or tens to take away","mistake":"After opening a ten, the number of tens stays the same","topics":[],"keywords":["subtraction","regrouping","borrow","three-digit"]}]}
+ ]},
+ "3-cemm1-13": {"basis": "known", "videos": [
+  {"id":"3-cemm1-13-v1","title":"Is It Ready Yet?","priority":2,"films":["is-it-ready-yet"],"concepts":[{"id":"3-cemm1-13-c01","name":"Choosing minutes, hours, days, weeks, months or years","learn":"choose a fitting unit of time for how long something takes, from a few minutes to many years","mistake":"Moving the hands of the clock makes time go faster","topics":[],"keywords":["minutes","hours","days","months","how long"]},{"id":"3-cemm1-13-c02","name":"Seven days make one week","learn":"say that one week has seven days and use it to talk about how long things take","topics":[],"keywords":["week","seven days","time","days"]}]},
+  {"id":"3-cemm1-13-v2","title":"Which Hand of the Clock Is the Boss of the Hour?","priority":1,"concepts":[{"id":"3-cemm1-13-c03","name":"Reading the hour on a clock","learn":"use the short hand for the hour and the long hand for the minutes to read times such as 4 o'clock","mistake":"The long hand shows the hour because it is bigger","topics":[],"keywords":["clock","hour hand","minute hand","o'clock"]},{"id":"3-cemm1-13-c04","name":"Reading a calendar","learn":"find a date, its day of the week and the number of days in a month on a calendar","mistake":"Every month has 30 days","topics":[],"keywords":["calendar","date","month","day"]}]}
+ ]},
+ "3-cemm1-14": {"basis": "title", "videos": [
+  {"id":"3-cemm1-14-v1","title":"How Many Number Questions Are Hiding at a Fair?","priority":3,"concepts":[{"id":"3-cemm1-14-c01","name":"Finding number questions at a fair","learn":"make up and answer simple how many and how much questions about stalls and things at a fair","topics":[],"keywords":["fair","how many","how much","count"]}]}
+ ]},
+ "3-ceev1-01": {"basis": "title", "videos": [
+  {"id":"3-ceev1-01-v1","title":"Who Is Your Father's Sister's Son to You?","priority":2,"concepts":[{"id":"3-ceev1-01-c01","name":"Family members and how they are related","learn":"name the people in a family and say how each one is related to you","topics":[],"keywords":["family","relatives","cousin","grandparents"]},{"id":"3-ceev1-01-c02","name":"Friends and family help one another","learn":"give examples of how family members and friends care for and help each other","topics":[],"keywords":["friends","help","care","sharing"]}]}
+ ]},
+ "3-ceev1-02": {"basis": "title", "videos": [
+  {"id":"3-ceev1-02-v1","title":"What Is a Mela, and Why Does Everyone Want to Go?","priority":3,"concepts":[{"id":"3-ceev1-02-c01","name":"What a mela is","learn":"describe a mela as a fair where many people meet to buy, eat, play and watch shows","topics":[],"keywords":["mela","fair","stalls","rides"]}]}
+ ]},
+ "3-ceev1-03": {"basis": "title", "videos": [
+  {"id":"3-ceev1-03-v1","title":"Why Do Festivals Taste, Sound and Look So Different?","priority":3,"concepts":[{"id":"3-ceev1-03-c01","name":"Different ways people celebrate festivals","learn":"compare how two festivals are celebrated through food, clothes, songs and decorations","topics":[],"keywords":["festival","celebrate","food","decoration"]}]}
+ ]},
+ "3-ceev1-04": {"basis": "title", "videos": [
+  {"id":"3-ceev1-04-v1","title":"Which Part of This Plant Is Hiding Underground?","priority":2,"concepts":[{"id":"3-ceev1-04-c01","name":"Parts of a plant","learn":"name the root, stem, leaf and flower of a plant and point to each one","topics":[],"keywords":["root","stem","leaf","flower"]}]}
+ ]},
+ "3-ceev1-05": {"basis": "title", "videos": [
+  {"id":"3-ceev1-05-v1","title":"Who Sewed This Leaf?","priority":2,"films":["who-sewed-this-leaf"],"concepts":[{"id":"3-ceev1-05-c01","name":"How animals use plants for food, shelter and rest","learn":"give examples of animals that use different parts of plants to eat, to live in and to rest on","mistake":"Plants are only there to look nice, and a chewed or folded leaf is rubbish","topics":[],"keywords":["food","shelter","nest","animals","plants"]}]}
+ ]},
+ "3-ceev1-06": {"basis": "title", "videos": [
+  {"id":"3-ceev1-06-v1","title":"Who Else Lives in Your Street?","priority":3,"concepts":[{"id":"3-ceev1-06-c01","name":"Living in harmony with those around us","learn":"explain what living in harmony means and give examples of being kind to those who live around us","topics":[],"keywords":["harmony","kindness","share","live together"]}]}
+ ]},
+ "3-ceev1-07": {"basis": "title", "videos": [
+  {"id":"3-ceev1-07-v1","title":"Why Is a Glass of Water a Gift?","priority":1,"concepts":[{"id":"3-ceev1-07-c01","name":"Why water is precious","learn":"explain why people, animals and plants all need water to live","topics":[],"keywords":["water","precious","living things","drinking"]},{"id":"3-ceev1-07-c02","name":"Using water with care","learn":"choose ways to waste less water at home and at school","topics":[],"keywords":["save water","waste","leaking tap"]}]}
+ ]},
+ "3-ceev1-08": {"basis": "title", "videos": [
+  {"id":"3-ceev1-08-v1","title":"Why Is Your Lunch Not the Same as Mine?","priority":2,"concepts":[{"id":"3-ceev1-08-c01","name":"People eat many kinds of food","learn":"name different foods people eat and compare your own meal with a friend's","topics":[],"keywords":["food","meals","compare","variety"]}]}
+ ]},
+ "3-ceev1-09": {"basis": "title", "videos": [
+  {"id":"3-ceev1-09-v1","title":"What Does Your Body Ask You for Every Day?","priority":2,"concepts":[{"id":"3-ceev1-09-c01","name":"Daily habits that keep the body healthy","learn":"list daily habits such as washing hands, good food, play and sleep and say how each helps","topics":[],"keywords":["healthy habits","wash hands","sleep","exercise"]},{"id":"3-ceev1-09-c02","name":"Feeling happy is part of being healthy","learn":"name feelings and choose something that helps, such as talking to a person you trust","topics":[],"keywords":["feelings","happy","talk","health"]}]}
+ ]},
+ "3-ceev1-10": {"basis": "title", "videos": [
+  {"id":"3-ceev1-10-v1","title":"Would You Drink Tea From a Paper Kettle?","priority":2,"concepts":[{"id":"3-ceev1-10-c01","name":"Things around us are made of different materials","learn":"name what everyday things are made of, such as wood, metal, glass, cloth or plastic","topics":[],"keywords":["material","wood","metal","glass","plastic"]}]}
+ ]},
+ "3-ceev1-11": {"basis": "title", "videos": [
+  {"id":"3-ceev1-11-v1","title":"What Goes Wrong If You Do the Last Step First?","priority":3,"concepts":[{"id":"3-ceev1-11-c01","name":"Making a thing in the right order of steps","learn":"plan the materials and the steps before making a simple thing, and follow them in order","topics":[],"keywords":["steps","order","materials","make"]}]}
+ ]},
+ "3-ceev1-12": {"basis": "title", "videos": [
+  {"id":"3-ceev1-12-v1","title":"What Do You Feed a Dustbin?","priority":1,"films":["what-do-you-feed-a-dustbin"],"concepts":[{"id":"3-ceev1-12-c01","name":"Green bin and blue bin","learn":"sort everyday waste into the green bin and the blue bin","mistake":"All waste is the same and one bin is enough","topics":[],"keywords":["green bin","blue bin","wet waste","dry waste"]},{"id":"3-ceev1-12-c02","name":"Why waste must not be mixed","learn":"explain why wet and dry waste are kept apart","topics":[],"keywords":["separate waste","compost","recycle","mixed waste"]}]}
+ ]},
+ "3-cesa1-01": {"basis": "title", "videos": [
+  {"id":"3-cesa1-01-v1","title":"What Would You Call the Colour of the Sky Today?","priority":3,"concepts":[{"id":"3-cesa1-01-c01","name":"Colour words as describing words","learn":"name colours and use them to describe things, as in a red kite or a green leaf","topics":[],"keywords":["colours","describing words","red","blue"]}]}
+ ]},
+ "3-cesa1-02": {"basis": "title", "videos": [
+  {"id":"3-cesa1-02-v1","title":"Why Do Badal and Moti Get Big First Letters?","priority":2,"concepts":[{"id":"3-cesa1-02-c01","name":"Capital letters for names","learn":"write the names of people and pets with a capital first letter, as in Badal and Moti","topics":[],"keywords":["capital letter","name","naming word"]}]}
+ ]},
+ "3-cesa1-03": {"basis": "title", "videos": [
+  {"id":"3-cesa1-03-v1","title":"Good, Better, Best: Who Is Your Best Friend?","priority":2,"concepts":[{"id":"3-cesa1-03-c01","name":"Good, better and best","learn":"use good, better and best to compare one, two and more than two things","topics":[],"keywords":["good","better","best","compare"]},{"id":"3-cesa1-03-c02","name":"Talking about a friend","learn":"say in two or three sentences who your friend is and what you like about them","topics":[],"keywords":["friend","describe","sentences"]}]}
+ ]},
+ "3-cesa1-04": {"basis": "title", "videos": [
+  {"id":"3-cesa1-04-v1","title":"How Many Things Can You Name in a Garden?","priority":3,"concepts":[{"id":"3-cesa1-04-c01","name":"Words for things in a garden","learn":"name things you may see in a garden and use each name in a sentence","topics":[],"keywords":["garden","naming words","flower","tree"]}]}
+ ]},
+ "3-cesa1-05": {"basis": "title", "videos": [
+  {"id":"3-cesa1-05-v1","title":"What Would Your Toys Say If They Could Talk?","priority":3,"concepts":[{"id":"3-cesa1-05-c01","name":"Giving a voice to a thing that cannot speak","learn":"imagine and say what a toy might tell us if it could talk","topics":[],"keywords":["toys","talking","imagine","speak"]}]}
+ ]},
+ "3-cesa1-06": {"basis": "title", "videos": [
+  {"id":"3-cesa1-06-v1","title":"Paper Boat or Wooden Boat: What Does the First Word Tell?","priority":3,"concepts":[{"id":"3-cesa1-06-c01","name":"A word that tells what a thing is made of","learn":"use words such as paper, wooden and clay before a name to tell what the thing is made of","topics":[],"keywords":["paper boat","describing words","made of"]}]}
+ ]},
+ "3-cesa1-07": {"basis": "title", "videos": [
+  {"id":"3-cesa1-07-v1","title":"Big, Huge or Tiny: Which Laddoo Do You Want?","priority":2,"concepts":[{"id":"3-cesa1-07-c01","name":"Describing words for size","learn":"use words such as big, small, huge and tiny to describe things and find their opposites","topics":[],"keywords":["big","small","size","describing words","opposites"]}]}
+ ]},
+ "3-cesa1-08": {"basis": "title", "videos": [
+  {"id":"3-cesa1-08-v1","title":"When Do You Say Thank You, and What For?","priority":3,"concepts":[{"id":"3-cesa1-08-c01","name":"Saying thank you and what it is for","learn":"say or write thank you in a full sentence that tells what you are thankful for","topics":[],"keywords":["thank you","thankful","polite words"]}]}
+ ]},
+ "3-cesa1-09": {"basis": "title", "videos": [
+  {"id":"3-cesa1-09-v1","title":"What Is That Tiny Mark Doing in Madhu's Wish?","priority":1,"concepts":[{"id":"3-cesa1-09-c01","name":"'s to show who something belongs to","learn":"add 's to a name to show that something belongs to that person, as in Madhu's wish","topics":[],"keywords":["apostrophe","belongs to","whose"]},{"id":"3-cesa1-09-c02","name":"Telling a wish with I wish","learn":"make a sentence that begins with I wish to tell something you hope for","topics":[],"keywords":["wish","hope","sentence"]}]}
+ ]},
+ "3-cesa1-10": {"basis": "title", "videos": [
+  {"id":"3-cesa1-10-v1","title":"What Is the Opposite of Night?","priority":3,"concepts":[{"id":"3-cesa1-10-c01","name":"Night and day words","learn":"name things we see or do at night and match words with opposites, such as night and day","topics":[],"keywords":["night","day","opposites","dark"]}]}
+ ]},
+ "3-cesa1-11": {"basis": "title", "videos": [
+  {"id":"3-cesa1-11-v1","title":"One Star, Two What? Ask Chanda Mama","priority":2,"concepts":[{"id":"3-cesa1-11-c01","name":"One and many: star and stars","learn":"add -s to a naming word to show more than one, as in star and stars","topics":[],"keywords":["one and many","plural","stars"]},{"id":"3-cesa1-11-c02","name":"Calling the Moon Chanda Mama","learn":"explain that Chanda Mama is a loving name for the Moon, as if it were an uncle","topics":[],"keywords":["chanda mama","moon","uncle"]}]}
+ ]},
+ "3-cesa1-12": {"basis": "title", "videos": [
+  {"id":"3-cesa1-12-v1","title":"What Does the Name Chandrayaan Mean?","priority":2,"concepts":[{"id":"3-cesa1-12-c01","name":"Chandrayaan, India's journey to the Moon","learn":"say that Chandrayaan is the name of India's Moon missions and that it means Moon vehicle","topics":[],"keywords":["chandrayaan","moon","india","spacecraft"]}]}
+ ]},
+ "3-chve1-01": {"basis": "known", "videos": [
+  {"id":"3-chve1-01-v1","title":"What Can a Flower Teach You?","priority":2,"concepts":[{"id":"3-chve1-01-c01","name":"Learning good habits from nature","learn":"tell what the poem सीखो asks us to learn from flowers, bees and trees","topics":[],"keywords":["सीखो","कविता","प्रकृति","फूल"]},{"id":"3-chve1-01-c02","name":"Rhyming words (तुकांत शब्द)","learn":"find words in a poem that end in the same sound, and add one more","topics":[],"keywords":["तुकांत शब्द","rhyme","कविता"]}]}
+ ]},
+ "3-chve1-02": {"basis": "title", "videos": [
+  {"id":"3-chve1-02-v1","title":"One चींटी, Many What?","priority":2,"concepts":[{"id":"3-chve1-02-c01","name":"One and many (एकवचन और बहुवचन): चींटी, चींटियाँ","learn":"change a word such as चींटी to चींटियाँ to speak of more than one","topics":[],"keywords":["एकवचन","बहुवचन","चींटी","चींटियाँ"]}]}
+ ]},
+ "3-chve1-03": {"basis": "title", "videos": [
+  {"id":"3-chve1-03-v1","title":"कितने Legs Does It Have? Asking How Many","priority":2,"concepts":[{"id":"3-chve1-03-c01","name":"Asking how many with कितने","learn":"ask a how many question with कितने and end it with a question mark","topics":[],"keywords":["कितने","प्रश्न","प्रश्नवाचक चिह्न","how many"]}]}
+ ]},
+ "3-chve1-04": {"basis": "known", "videos": [
+  {"id":"3-chve1-04-v1","title":"Who Builds a Palace Out of Straw?","priority":2,"concepts":[{"id":"3-chve1-04-c01","name":"The weaver bird (बया) and its hanging nest","learn":"describe how the baya bird brings bits of straw and makes a nest that hangs from a branch","topics":[],"keywords":["बया","घोंसला","तिनका","चिड़िया"]},{"id":"3-chve1-04-c02","name":"Speaking to a bird with love in a poem","learn":"explain how calling the bird रानी shows the affection of the child who speaks in the poem","topics":[],"keywords":["कविता","रानी","स्नेह","चिड़िया"]}]}
+ ]},
+ "3-chve1-05": {"basis": "title", "videos": [
+  {"id":"3-chve1-05-v1","title":"का, के or की: Which One Joins the Mango and the Tree?","priority":1,"concepts":[{"id":"3-chve1-05-c01","name":"Joining two words with का, के and की","learn":"choose का, के or की to match the word that comes after it, as in आम का पेड़","topics":[],"keywords":["का","के","की","आम का पेड़"]}]}
+ ]},
+ "3-chve1-06": {"basis": "title", "videos": [
+  {"id":"3-chve1-06-v1","title":"Who Was Birbal, and Why Do We Still Tell His Tales?","priority":3,"concepts":[{"id":"3-chve1-06-c01","name":"Birbal (बीरबल), known for his quick wit","learn":"say that Birbal was at Emperor Akbar's court and that many tales are told about his cleverness","topics":[],"keywords":["बीरबल","अकबर","कहानी","चतुराई"]}]}
+ ]},
+ "3-chve1-07": {"basis": "title", "videos": [
+  {"id":"3-chve1-07-v1","title":"What Must a Letter Have to Reach a Friend's Heart?","priority":1,"concepts":[{"id":"3-chve1-07-c01","name":"Parts of a letter to a friend (मित्र को पत्र)","learn":"place the date, greeting, message, closing and name in a letter to a friend","topics":[],"keywords":["पत्र","मित्र","greeting","letter writing"]},{"id":"3-chve1-07-c02","name":"Friendly words for a friendly letter","learn":"choose a warm greeting such as प्रिय मित्र and write about your own news simply","topics":[],"keywords":["प्रिय मित्र","informal letter","news"]}]}
+ ]},
+ "3-chve1-08": {"basis": "title", "videos": [
+  {"id":"3-chve1-08-v1","title":"चतुर: One Word That Tells You About the Jackal","priority":2,"concepts":[{"id":"3-chve1-08-c01","name":"Describing words (विशेषण) such as चतुर","learn":"find the word that tells what someone is like, as चतुर does for गीदड़, and use others like it","topics":[],"keywords":["विशेषण","चतुर","गीदड़","describing word"]}]}
+ ]},
+ "3-chve1-09": {"basis": "title", "videos": [
+  {"id":"3-chve1-09-v1","title":"Which Festival Comes to Your Door With Flowers?","priority":3,"concepts":[{"id":"3-chve1-09-c01","name":"Phooldei (फूलदेई), a flower festival of Uttarakhand","learn":"tell that फूलदेई is a spring festival of Uttarakhand in which children put flowers at doorsteps","topics":[],"keywords":["फूलदेई","उत्तराखंड","वसंत","फूल"]}]}
+ ]},
+ "3-chve1-10": {"basis": "title", "videos": [
+  {"id":"3-chve1-10-v1","title":"Who Wins When Everybody Pulls the Same Rope?","priority":3,"concepts":[{"id":"3-chve1-10-c01","name":"Tug of war (रस्साकशी) needs a team","learn":"describe how two teams play रस्साकशी and why a team must pull together","topics":[],"keywords":["रस्साकशी","रस्सा","team","pull"]}]}
+ ]},
+ "3-chve1-11": {"basis": "title", "videos": [
+  {"id":"3-chve1-11-v1","title":"How Does जादू Turn Into जादुई?","priority":3,"concepts":[{"id":"3-chve1-11-c01","name":"Making a describing word: जादू to जादुई","learn":"explain how जादुई is made from जादू and use it to describe a thing","topics":[],"keywords":["जादू","जादुई","विशेषण","पिटारा"]}]}
+ ]},
+ "3-chve1-12": {"basis": "title", "videos": [
+  {"id":"3-chve1-12-v1","title":"Why Say अपना Twice?","priority":2,"concepts":[{"id":"3-chve1-12-c01","name":"Saying a word twice, as in अपना-अपना","learn":"explain that अपना-अपना means each one's own, and use it in a sentence","topics":[],"keywords":["अपना-अपना","repeated word","each one's own"]}]}
+ ]},
+ "3-chve1-13": {"basis": "title", "videos": [
+  {"id":"3-chve1-13-v1","title":"Can Someone Be the Mother of Trees?","priority":2,"concepts":[{"id":"3-chve1-13-c01","name":"Thimmakka (तिमक्का), who raised trees","learn":"tell that Thimmakka of Karnataka planted and cared for many banyan trees beside a road","topics":[],"keywords":["तिमक्का","पेड़","कर्नाटक","बरगद"]}]}
+ ]},
+ "3-chve1-14": {"basis": "title", "videos": [
+  {"id":"3-chve1-14-v1","title":"How Does होशियार Become होशियारी?","priority":3,"concepts":[{"id":"3-chve1-14-c01","name":"From होशियार to होशियारी","learn":"make the name of a quality by adding ई, as in होशियार and होशियारी","topics":[],"keywords":["होशियार","होशियारी","भाववाचक संज्ञा","quality"]}]}
+ ]},
+ "3-chve1-15": {"basis": "title", "videos": [
+  {"id":"3-chve1-15-v1","title":"How Many Names Does Our Country Have?","priority":3,"concepts":[{"id":"3-chve1-15-c01","name":"Names of our country: भारत, India, हिंदुस्तान","learn":"give more than one name of our country and use भारत in a sentence","topics":[],"keywords":["भारत","हिंदुस्तान","देश","india"]}]}
+ ]},
+ "3-chve1-16": {"basis": "title", "videos": [
+  {"id":"3-chve1-16-v1","title":"चंद्र Plus यान: What Do Two Words Make?","priority":2,"concepts":[{"id":"3-chve1-16-c01","name":"Two words in one: चंद्र and यान","learn":"split चंद्रयान into चंद्र, the Moon, and यान, a vehicle, and say what the whole word means","topics":[],"keywords":["चंद्रयान","चंद्र","यान","joined words"]}]}
+ ]},
+ "3-chve1-17": {"basis": "title", "videos": [
+  {"id":"3-chve1-17-v1","title":"Who Lives in a माँद and Who Lives in a घोंसला?","priority":3,"concepts":[{"id":"3-chve1-17-c01","name":"Words for animal homes: माँद, घोंसला, बिल","learn":"match animals with words for their homes, such as माँद for a den and घोंसला for a nest","topics":[],"keywords":["माँद","घोंसला","बिल","animal homes"]}]}
+ ]},
+ "3-chve1-18": {"basis": "title", "videos": [
+  {"id":"3-chve1-18-v1","title":"How Can Many Be One?","priority":1,"concepts":[{"id":"3-chve1-18-c01","name":"Unity in diversity (अनेकता में एकता)","learn":"explain how people who differ in language, food and dress can still be one people","topics":[],"keywords":["अनेकता में एकता","एकता","diversity"]},{"id":"3-chve1-18-c02","name":"Opposite words: एक and अनेक","learn":"pair words with opposite meanings, such as एक and अनेक","topics":[],"keywords":["विलोम शब्द","एक","अनेक","opposites"]}]}
+ ]},
+ "3-cebu1-01": {"basis": "title", "videos": [
+  {"id":"3-cebu1-01-v1","title":"What Shapes Are Hiding in Your Water Bottle?","priority":2,"concepts":[{"id":"3-cebu1-01-c01","name":"Drawing an object from its simple shapes","learn":"look for simple shapes in an everyday object and use them to draw it","topics":[],"keywords":["object","shape","draw","outline"]}]}
+ ]},
+ "3-cebu1-02": {"basis": "title", "videos": [
+  {"id":"3-cebu1-02-v1","title":"Have You Ever Really Looked at a Leaf?","priority":3,"concepts":[{"id":"3-cebu1-02-c01","name":"Drawing plants by looking closely","learn":"look closely at a plant and draw the shape and lines of its leaves and flowers","topics":[],"keywords":["plant","leaf","lines","draw"]}]}
+ ]},
+ "3-cebu1-03": {"basis": "title", "videos": [
+  {"id":"3-cebu1-03-v1","title":"Can You Turn Two Circles Into a Cat?","priority":2,"concepts":[{"id":"3-cebu1-03-c01","name":"Drawing animals from simple shapes","learn":"build the picture of an animal from simple shapes and then add its special parts","topics":[],"keywords":["animal","shape","draw","circle"]}]}
+ ]},
+ "3-cebu1-04": {"basis": "title", "videos": [
+  {"id":"3-cebu1-04-v1","title":"How Do You Draw Someone So We Know Who It Is?","priority":2,"concepts":[{"id":"3-cebu1-04-c01","name":"Showing people in a picture","learn":"draw a person and use face, hair, clothes or actions to show who they are","topics":[],"keywords":["people","face","clothes","draw"]}]}
+ ]},
+ "3-cebu1-05": {"basis": "title", "videos": [
+  {"id":"3-cebu1-05-v1","title":"How Can a Picture Look Like a Party?","priority":3,"concepts":[{"id":"3-cebu1-05-c01","name":"Showing a celebration in a picture","learn":"choose colours, people and decorations that make a picture feel like a celebration","topics":[],"keywords":["festival","celebration","colours","decoration"]}]}
+ ]},
+ "3-cebu1-06": {"basis": "title", "videos": [
+  {"id":"3-cebu1-06-v1","title":"Why Does Everyone Stand Still for Jana Gana Mana?","priority":1,"concepts":[{"id":"3-cebu1-06-c01","name":"Our National Anthem, Jana Gana Mana","learn":"name our National Anthem and say that Rabindranath Tagore wrote it","topics":[],"keywords":["national anthem","jana gana mana","tagore"]},{"id":"3-cebu1-06-c02","name":"Showing respect during the anthem","learn":"show how to stand straight and still while the National Anthem is sung or played","topics":[],"keywords":["respect","stand","attention","anthem"]}]}
+ ]},
+ "3-cebu1-07": {"basis": "title", "videos": [
+  {"id":"3-cebu1-07-v1","title":"Can You Clap What Ta Ka Ta Ki Ta Says?","priority":1,"concepts":[{"id":"3-cebu1-07-c01","name":"Keeping a rhythm with ta ka ta ki ta","learn":"say ta ka ta ki ta and clap its five sounds evenly, over and over","topics":[],"keywords":["rhythm","beat","clap","ta ka ta ki ta"]}]}
+ ]},
+ "3-cebu1-08": {"basis": "title", "videos": [
+  {"id":"3-cebu1-08-v1","title":"What Could You See and Hear on a Journey?","priority":3,"concepts":[{"id":"3-cebu1-08-c01","name":"A journey as an idea for art","learn":"use the sights and sounds of a journey as an idea for something you make or perform","topics":[],"keywords":["travel","journey","sounds","sights"]}]}
+ ]},
+ "3-cebu1-09": {"basis": "title", "videos": [
+  {"id":"3-cebu1-09-v1","title":"Hit It, Blow It or Pluck It: How Does It Sing?","priority":1,"concepts":[{"id":"3-cebu1-09-c01","name":"How musical instruments make sound","learn":"sort instruments by whether we strike, blow or pluck them, such as tabla, flute and sitar","topics":[],"keywords":["instruments","tabla","flute","sitar","pluck"]}]}
+ ]},
+ "3-cebu1-10": {"basis": "title", "videos": [
+  {"id":"3-cebu1-10-v1","title":"Why Does a Happy Day Need a Song?","priority":3,"concepts":[{"id":"3-cebu1-10-c01","name":"Music for celebrations","learn":"name times when people sing or play music to celebrate, and share one such song","topics":[],"keywords":["celebration","song","music","occasion"]}]}
+ ]},
+ "3-cebu1-11": {"basis": "title", "videos": [
+  {"id":"3-cebu1-11-v1","title":"When Does a Step Become a Dance?","priority":2,"concepts":[{"id":"3-cebu1-11-c01","name":"Moving the body to a beat","learn":"move hands, feet and body in time with a beat","topics":[],"keywords":["dance","beat","movement","steps"]}]}
+ ]},
+ "3-cebu1-12": {"basis": "title", "videos": [
+  {"id":"3-cebu1-12-v1","title":"Can Your Feet Say That You Are Happy?","priority":3,"concepts":[{"id":"3-cebu1-12-c01","name":"Showing joy through dance","learn":"show a happy feeling with the face and the body, without using words","topics":[],"keywords":["joy","dance","expression","feeling"]}]}
+ ]},
+ "3-cebu1-13": {"basis": "title", "videos": [
+  {"id":"3-cebu1-13-v1","title":"Can a Playground Game Turn Into a Dance?","priority":3,"concepts":[{"id":"3-cebu1-13-c01","name":"Turning play actions into dance","learn":"take actions from play, such as skipping or throwing, and do them in rhythm as a dance","topics":[],"keywords":["play","dance","actions","rhythm"]}]}
+ ]},
+ "3-cebu1-14": {"basis": "title", "videos": [
+  {"id":"3-cebu1-14-v1","title":"How Would You Dance Like the Rain?","priority":3,"concepts":[{"id":"3-cebu1-14-c01","name":"Dance movements that come from nature","learn":"make movements that look like things in nature, such as rain, wind or a tree","topics":[],"keywords":["nature","dance","rain","movement"]}]}
+ ]},
+ "3-cebu1-15": {"basis": "title", "videos": [
+  {"id":"3-cebu1-15-v1","title":"What Do You Find When You Look Twice?","priority":3,"concepts":[{"id":"3-cebu1-15-c01","name":"Exploring before you make art","learn":"look, listen and try things out to find an idea for art","topics":[],"keywords":["explore","idea","look","try"]}]}
+ ]},
+ "3-cebu1-16": {"basis": "title", "videos": [
+  {"id":"3-cebu1-16-v1","title":"What If This Stick Were Not a Stick?","priority":3,"concepts":[{"id":"3-cebu1-16-c01","name":"Using imagination","learn":"pretend that an ordinary thing is something else and show others what it has become","topics":[],"keywords":["imagine","pretend","idea"]}]}
+ ]},
+ "3-cebu1-17": {"basis": "title", "videos": [
+  {"id":"3-cebu1-17-v1","title":"How Does an Idea Become a Real Thing?","priority":3,"concepts":[{"id":"3-cebu1-17-c01","name":"Creating something of your own","learn":"turn your own idea into something you make or perform, and tell others about it","topics":[],"keywords":["create","idea","make","share"]}]}
+ ]},
+ "3-cebu1-18": {"basis": "title", "videos": [
+  {"id":"3-cebu1-18-v1","title":"What Did You Walk Past Without Seeing?","priority":3,"concepts":[{"id":"3-cebu1-18-c01","name":"Noticing what is around you","learn":"notice small details in the place around you and describe them to others","topics":[],"keywords":["look","notice","details","surroundings"]}]}
+ ]},
+ "3-cebu1-19": {"basis": "title", "videos": [
+  {"id":"3-cebu1-19-v1","title":"Why Do Artists Try Things Again and Again?","priority":3,"concepts":[{"id":"3-cebu1-19-c01","name":"Learning art by doing it","learn":"try an art activity, say what worked and choose one thing to do differently next time","topics":[],"keywords":["activity","practice","try","art"]}]}
+ ]},
+ "3-cebu1-20": {"basis": "title", "videos": [
+  {"id":"3-cebu1-20-v1","title":"Can One Show Have Painting, Music and Dance?","priority":2,"concepts":[{"id":"3-cebu1-20-c01","name":"Bringing different arts together","learn":"explain how pictures, music, dance and acting can work together in one show","topics":[],"keywords":["art forms","music","dance","drama","show"]}]}
+ ]},
+ "3-ceky1-01": {"basis": "title", "videos": [
+  {"id":"3-ceky1-01-v1","title":"Why Does the Ball Keep Jumping Out of Your Hands?","priority":1,"concepts":[{"id":"3-ceky1-01-c01","name":"Catching a ball softly","learn":"watch the ball, reach out and pull the hands in as the ball arrives","topics":[],"keywords":["catch","hands","watch the ball"]},{"id":"3-ceky1-01-c02","name":"Throwing a ball to a target","learn":"look at the target, step forward and throw so that the ball goes where you want","topics":[],"keywords":["throw","aim","target","step"]}]}
+ ]},
+ "3-ceky1-02": {"basis": "title", "videos": [
+  {"id":"3-ceky1-02-v1","title":"How Do You Stop a Ball Without Using Your Hands?","priority":2,"concepts":[{"id":"3-ceky1-02-c01","name":"Kicking a ball to a partner","learn":"kick a ball along the ground so that it reaches a partner","topics":[],"keywords":["kick","pass","foot","partner"]},{"id":"3-ceky1-02-c02","name":"Receiving a ball with the foot","learn":"stop a rolling ball with the foot and keep it close","topics":[],"keywords":["receive","stop","foot","control"]}]}
+ ]},
+ "3-ceky1-03": {"basis": "title", "videos": [
+  {"id":"3-ceky1-03-v1","title":"Why Did the Bat Miss the Ball?","priority":2,"concepts":[{"id":"3-ceky1-03-c01","name":"Striking a ball","learn":"keep the eyes on the ball and swing at the right moment to hit it","topics":[],"keywords":["strike","hit","swing","bat"]}]}
+ ]},
+ "3-ceky1-04": {"basis": "title", "videos": [
+  {"id":"3-ceky1-04-v1","title":"What Can You Do With Very Small Steps?","priority":3,"concepts":[{"id":"3-ceky1-04-c01","name":"Moving with small, controlled steps","learn":"take small steps with control and keep your balance while moving","topics":[],"keywords":["steps","balance","control","move"]}]}
+ ]},
+ "3-ceky1-05": {"basis": "title", "videos": [
+  {"id":"3-ceky1-05-v1","title":"Which Games Did Your Grandparents Play?","priority":2,"concepts":[{"id":"3-ceky1-05-c01","name":"Local and traditional games of India","learn":"name traditional games such as kho-kho and kabaddi and explain the rules of one you know","topics":[],"keywords":["traditional games","kho-kho","kabaddi","rules"]}]}
+ ]},
+ "3-ceky1-06": {"basis": "title", "videos": [
+  {"id":"3-ceky1-06-v1","title":"Is Yoga Only About Bending?","priority":2,"concepts":[{"id":"3-ceky1-06-c01","name":"Yoga as a daily habit","learn":"explain that yoga cares for both body and mind and works best when done regularly","topics":[],"keywords":["yoga","daily habit","body","mind"]}]}
+ ]},
+ "3-ceky1-07": {"basis": "title", "videos": [
+  {"id":"3-ceky1-07-v1","title":"Can You Sit Still and Hear Yourself Breathe?","priority":3,"concepts":[{"id":"3-ceky1-07-c01","name":"Yoga postures and calm breathing","learn":"tell apart an asana, which is a posture, and pranayama, which is a breathing practice","topics":[],"keywords":["asana","pranayama","posture","breathing"]}]}
+ ]}
+}}

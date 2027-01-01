@@ -2,9 +2,9 @@
 
 Work in this order. One film at a time. **Never make several films unless the person asked for several.** [docs/HANDOFF.md](docs/HANDOFF.md) has the costs, who approves what, and when a film is done.
 
-**Scope now: new films for Classes 7 to 12 only, every subject, 2 to 4 minutes.** Pick the next film from `syllabus/next-films.md`. If somebody asks for a lower class, say so and ask.
+**Scope now: new films for Classes 7 to 12 only, every subject, 2 to 4 minutes.** `npm run film -- next class 9 science` lists what to make next. `syllabus/next-films.md` has a ready story for 81 of them. If somebody asks for a lower class, say so and ask.
 
-1. **Pick the chapter.** `git fetch`, `npm run film -- taken class 9` (also look at the open pull requests), `find <words>`, `show <id>`. Then `new <id> <film-name>`. If it warns that the chapter has a film, yours must teach a different idea. Fill in `topic` in `film.json`.
+1. **Pick the chapter.** `git fetch`, `npm run film -- taken class 9` (also look at the open pull requests), `find <words>`, `show <id>`. Then `new <video-id> <film-name>`: an id such as `9-iemh1-02-v3` from `next` or `track` fills in the title, concepts and mistake from the plan. A chapter id works too, for an idea of your own. If it warns that the chapter has a film, yours must teach a different idea. Fill in `topic` in `film.json`.
 2. **Read the chapter itself** at the link in `brief.md`. The syllabus tree gives names, not facts. Copy no text or picture from it.
 3. **Fill in `brief.md`**, following [docs/CONCEPT.md](docs/CONCEPT.md): somebody who wants something, a problem that gets worse, a turn that only the concept makes possible. Find three possible ideas, keep the best one. One row in the facts table for every claim, from a source you opened.
 4. **Write `script.txt`**, one line per scene. About 280 words for 2 minutes and 600 for 4, the limit. Over two and a half minutes, list 2 to 4 linked `concepts` in `film.json`. Run `script <film>`. Fix every ✗ and think about every `?`. It counts; it cannot tell whether the story is good.
@@ -39,5 +39,6 @@ Work in this order. One film at a time. **Never make several films unless the pe
 - `films/<name>/` one film: `brief.md`, `script.txt`, `film.json`, `pictures.json`, `scenes.tsx`, `sounds.json`
 - `films/<name>/work/` and `out/` are not committed
 - `syllabus/` the tree; edit the `class-XX.json` files, then run `npm run film -- browse`
+- `syllabus/map/` the plan: every chapter's videos and concepts. `syllabus/films.json`, `concepts.csv` and `videos.csv` are written by `track --refresh`, never by hand ([docs/TRACKING.md](docs/TRACKING.md))
 - `npm test` checks all of it, for free. `FILMS=my-film npm test` is quicker while you work
-- One film, one branch `film/<name>`, one pull request that touches only `films/<name>/` and its entry in `syllabus/next-films.*`. Commit `public/audio/mix.m4a` with the finished film. No names, private links or tool credits
+- One film, one branch `film/<name>`, one pull request that touches only `films/<name>/`. Commit `public/audio/mix.m4a` with the finished film. No names, private links or tool credits

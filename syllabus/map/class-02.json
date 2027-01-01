@@ -1,0 +1,153 @@
+{"class": 2, "chapters": {
+ "2-bejm1-01": {"basis": "known", "videos": [
+  {"id":"2-bejm1-01-v1","title":"What Is the Fastest Way to Count a Pile of Shells?","priority":2,"concepts":[{"id":"2-bejm1-01-c01","name":"Counting in groups","learn":"count a big collection by making equal groups, then counting the groups and the ones left over","mistake":"Counting in groups gives a different answer from counting one by one","topics":[],"keywords":["counting in groups","groups of ten","left over"]}]}
+ ]},
+ "2-bejm1-02": {"basis": "title", "videos": [
+  {"id":"2-bejm1-02-v1","title":"Why Can You Stack Boxes but Not Balls?","priority":2,"concepts":[{"id":"2-bejm1-02-c01","name":"Flat and curved faces of solid shapes","learn":"tell apart solids such as a box, a ball and a can by their flat and curved faces","mistake":"A can is round, so it can never be stacked","topics":[],"keywords":["solid shapes","flat face","curved face","cylinder"]}]}
+ ]},
+ "2-bejm1-03": {"basis": "known", "videos": [
+  {"id":"2-bejm1-03-v1","title":"Which Is Bigger, 39 or 41?","priority":1,"concepts":[{"id":"2-bejm1-03-c01","name":"Comparing two-digit numbers","learn":"compare two numbers up to 100 by looking at the tens first and then the ones","mistake":"39 is bigger than 41 because 9 is a big digit","topics":[],"keywords":["compare numbers","tens","ones","greater"]}]}
+ ]},
+ "2-bejm1-04": {"basis": "known", "videos": [
+  {"id":"2-bejm1-04-v1","title":"Can a Box Have a Square Shadow?","priority":2,"concepts":[{"id":"2-bejm1-04-c01","name":"Flat shapes: square, rectangle, triangle, circle","learn":"name a flat shape by looking at its sides and corners","mistake":"A square turned to stand on its corner is no longer a square","topics":[],"keywords":["square","rectangle","triangle","circle","corners"]}]}
+ ]},
+ "2-bejm1-05": {"basis": "known", "videos": [
+  {"id":"2-bejm1-05-v1","title":"Is a Sleeping Line Still Straight When It Stands Up?","priority":3,"concepts":[{"id":"2-bejm1-05-c01","name":"Standing, sleeping and slanting lines","learn":"tell apart vertical, horizontal and slanting lines in letters and in things around you","mistake":"A slanting line is not a straight line","topics":[],"keywords":["vertical","horizontal","slanting","straight line"]}]}
+ ]},
+ "2-bejm1-06": {"basis": "known", "videos": [
+  {"id":"2-bejm1-06-v1","title":"Where Does the Extra Ten Go When You Add?","priority":1,"concepts":[{"id":"2-bejm1-06-c01","name":"Adding two-digit numbers by making a new ten","learn":"add two numbers by joining the ones, making a ten when there are enough, and then adding the tens","mistake":"When the ones make 13, you write 13 in the ones place","topics":[],"keywords":["addition","tens and ones","regroup","carry"]},{"id":"2-bejm1-06-c02","name":"Subtracting two-digit numbers by opening a ten","learn":"take away when there are not enough ones by opening one ten into ten ones","mistake":"You can always take the smaller digit from the bigger one, in any order","topics":[],"keywords":["subtraction","borrow","tens and ones"]}]}
+ ]},
+ "2-bejm1-07": {"basis": "known", "videos": [
+  {"id":"2-bejm1-07-v1","title":"Why Did Two People Measure the Same Gift and Disagree?","priority":1,"concepts":[{"id":"2-bejm1-07-c01","name":"Measuring length with the same unit","learn":"measure a length by repeating one unit with no gaps, and explain why two hand spans may give two answers","mistake":"Everyone's hand span gives the same number","topics":[],"keywords":["measure","length","hand span","unit"]}]}
+ ]},
+ "2-bejm1-08": {"basis": "title", "videos": [
+  {"id":"2-bejm1-08-v1","title":"How Many Socks Do Three Yaks Need?","priority":1,"films":["how-many-socks-do-three-yaks-need"],"concepts":[{"id":"2-bejm1-08-c01","name":"Equal groups and repeated addition","learn":"find how many there are in 3 groups of 4 by adding 4 once for each group","mistake":"Counting only the groups, or adding the two numbers in the story (3 + 4 = 7)","topics":[],"keywords":["equal groups","repeated addition","multiplication","3 groups of 4"]}]},
+  {"id":"2-bejm1-08-v2","title":"Is It Fair if Everyone Gets Some?","priority":2,"concepts":[{"id":"2-bejm1-08-c02","name":"Equal sharing","learn":"share a number of things so that everyone gets the same, and say how many each one gets","mistake":"Sharing is fair as long as everyone gets something","topics":[],"keywords":["share equally","division","each gets"]}]}
+ ]},
+ "2-bejm1-09": {"basis": "known", "videos": [
+  {"id":"2-bejm1-09-v1","title":"Does the Year Start Again After December?","priority":2,"concepts":[{"id":"2-bejm1-09-c01","name":"Months and seasons repeat every year","learn":"name the months in order and match some of them with the season where you live","mistake":"Every place has the same season in the same month","topics":[],"keywords":["months","seasons","year","calendar"]}]}
+ ]},
+ "2-bejm1-10": {"basis": "known", "videos": [
+  {"id":"2-bejm1-10-v1","title":"How Many Ways Can You Pay 20 Rupees?","priority":2,"concepts":[{"id":"2-bejm1-10-c01","name":"Making the same amount in different ways","learn":"make one amount with different sets of notes and coins","mistake":"Only one set of notes and coins can make an amount","topics":[],"keywords":["money","rupees","notes","coins","amount"]}]}
+ ]},
+ "2-bejm1-11": {"basis": "title", "videos": [
+  {"id":"2-bejm1-11-v1","title":"How Can a Row of Ticks Settle an Argument?","priority":2,"concepts":[{"id":"2-bejm1-11-c01","name":"Recording counts in a simple table","learn":"collect answers, mark each one once in a table and read which has the most and the least","mistake":"You can tell which has the most just by looking, without counting","topics":[],"keywords":["data","table","tally","most","least"]}]}
+ ]},
+ "2-bemr1-01": {"basis": "title", "videos": [
+  {"id":"2-bemr1-01-v1","title":"Whose Bicycle Is It, Mine or Yours?","priority":2,"concepts":[{"id":"2-bemr1-01-c01","name":"My, your, his and her","learn":"choose my, your, his or her to show who owns a thing","mistake":"His and her change with the thing owned, not with the owner","topics":[],"keywords":["my","your","his","her"]},{"id":"2-bemr1-01-c02","name":"Words for the parts of a bicycle","learn":"name parts such as wheel, pedal, bell, seat and handle","topics":[],"keywords":["bicycle","wheel","pedal","bell"]}]}
+ ]},
+ "2-bemr1-02": {"basis": "title", "videos": [
+  {"id":"2-bemr1-02-v1","title":"What Is Hiding in Plain Sight in This Picture?","priority":3,"concepts":[{"id":"2-bemr1-02-c01","name":"Asking who, what and where about a picture","learn":"ask and answer who, what and where questions by looking closely at a picture","topics":[],"keywords":["who","what","where","picture"]}]}
+ ]},
+ "2-bemr1-03": {"basis": "title", "videos": [
+  {"id":"2-bemr1-03-v1","title":"What Rhymes With Fun?","priority":3,"concepts":[{"id":"2-bemr1-03-c01","name":"Rhyming words that end like fun","learn":"find words such as sun, run and bun that end with the same sound","mistake":"Words rhyme when they start with the same letter","topics":[],"keywords":["rhyming words","fun","sun","run"]},{"id":"2-bemr1-03-c02","name":"Saying what something is like with It is","learn":"make short sentences such as It is fun and It is big","topics":[],"keywords":["it is","sentence","describe"]}]}
+ ]},
+ "2-bemr1-04": {"basis": "title", "videos": [
+  {"id":"2-bemr1-04-v1","title":"Can You Know a Mango With Your Eyes Shut?","priority":1,"concepts":[{"id":"2-bemr1-04-c01","name":"Knowing things by touch, smell, sound and taste","learn":"explain how we can know a thing without looking at it, by using the other senses","mistake":"We can know things only by seeing them","topics":[],"keywords":["senses","touch","smell","hearing","taste"]},{"id":"2-bemr1-04-c02","name":"Words for how things feel and sound","learn":"describe a thing with words such as soft, rough, loud and sweet","topics":[],"keywords":["soft","rough","loud","describing words"]}]}
+ ]},
+ "2-bemr1-05": {"basis": "title", "videos": [
+  {"id":"2-bemr1-05-v1","title":"What Is the Opposite of Come?","priority":3,"concepts":[{"id":"2-bemr1-05-c01","name":"Opposite action words: come and go","learn":"match action words with their opposites, such as come and go or open and shut","topics":[],"keywords":["opposites","come","go"]},{"id":"2-bemr1-05-c02","name":"Kind words for saying goodbye","learn":"say goodbye with phrases such as come back soon and see you","topics":[],"keywords":["goodbye","come back soon","polite words"]}]}
+ ]},
+ "2-bemr1-06": {"basis": "title", "videos": [
+  {"id":"2-bemr1-06-v1","title":"Where Exactly Is Between?","priority":1,"concepts":[{"id":"2-bemr1-06-c01","name":"Place words: between, next to, behind, in front of","learn":"say where a place is by using between, next to, behind and in front of","mistake":"Between means the same as next to","topics":[],"keywords":["between","next to","behind","in front of"]},{"id":"2-bemr1-06-c02","name":"Telling what you see on the way","learn":"describe the way from home to school in order, using first, then and last","topics":[],"keywords":["way to school","first","then","last"]}]}
+ ]},
+ "2-bemr1-07": {"basis": "title", "videos": [
+  {"id":"2-bemr1-07-v1","title":"When Does This Turn Into That?","priority":2,"concepts":[{"id":"2-bemr1-07-c01","name":"This for near and that for far","learn":"choose this for something near and that for something far","mistake":"This and that mean the same thing","topics":[],"keywords":["this","that","near","far"]},{"id":"2-bemr1-07-c02","name":"Names of places in a town","learn":"name places such as a market, a park and a hospital and say what people do there","topics":[],"keywords":["town","market","park","places"]}]}
+ ]},
+ "2-bemr1-08": {"basis": "title", "videos": [
+  {"id":"2-bemr1-08-v1","title":"Is That Cloud a Rabbit or an Elephant?","priority":2,"concepts":[{"id":"2-bemr1-08-c01","name":"Saying what a thing looks like","learn":"describe a shape in the sky with It looks like","topics":[],"keywords":["looks like","clouds","shape","describe"]}]}
+ ]},
+ "2-bemr1-09": {"basis": "title", "videos": [
+  {"id":"2-bemr1-09-v1","title":"Why Does Your Name Start With a Big Letter?","priority":1,"concepts":[{"id":"2-bemr1-09-c01","name":"Capital letter at the start of a name","learn":"write names of people with a capital letter at the start","mistake":"Only the first word of a sentence needs a capital letter","topics":[],"keywords":["capital letter","name","naming word"]},{"id":"2-bemr1-09-c02","name":"Telling others your name","learn":"ask and answer What is your name in a full sentence","topics":[],"keywords":["my name is","introduce","question"]}]}
+ ]},
+ "2-bemr1-10": {"basis": "title", "videos": [
+  {"id":"2-bemr1-10-v1","title":"How Would You Describe a Crow to Someone New?","priority":3,"concepts":[{"id":"2-bemr1-10-c01","name":"Describing a bird by colour, size and sound","learn":"tell about a bird by its colour, its size and the sound it makes","topics":[],"keywords":["crow","describing words","colour","sound"]}]}
+ ]},
+ "2-bemr1-11": {"basis": "title", "videos": [
+  {"id":"2-bemr1-11-v1","title":"Smart, Silly or Kind: Which Word Fits the Monkey?","priority":2,"concepts":[{"id":"2-bemr1-11-c01","name":"Describing words that tell what someone is like","learn":"choose a word such as smart, kind or brave for a character and give a reason","mistake":"Describing words tell only about looks","topics":[],"keywords":["smart","describing words","character","reason"]}]}
+ ]},
+ "2-bemr1-12": {"basis": "title", "videos": [
+  {"id":"2-bemr1-12-v1","title":"Can Tiny Drops Fill a Whole Bucket?","priority":2,"concepts":[{"id":"2-bemr1-12-c01","name":"Small things add up to something big","learn":"explain with an example how many small amounts together become a large amount","mistake":"One drop is too small to matter","topics":[],"keywords":["little drops","small things","add up"]},{"id":"2-bemr1-12-c02","name":"Opposites: little and big","learn":"match size words such as little and big with their opposites","topics":[],"keywords":["little","big","opposites"]}]}
+ ]},
+ "2-bemr1-13": {"basis": "title", "videos": [
+  {"id":"2-bemr1-13-v1","title":"How Can We Be Different and Still Be One Team?","priority":2,"concepts":[{"id":"2-bemr1-13-c01","name":"Many ways of living, one country","learn":"explain that people in India speak, dress and eat in different ways and all belong to one country","mistake":"People of one country all speak the same language","topics":[],"keywords":["indians","unity","different languages","country"]},{"id":"2-bemr1-13-c02","name":"Using we are, I am and you are","learn":"choose am or are to go with I, you and we","topics":[],"keywords":["we are","i am","you are"]}]}
+ ]},
+ "2-bhsr1-01": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-01-v1","title":"Why Does Hindi Have Two Words for Grandmother?","priority":1,"concepts":[{"id":"2-bhsr1-01-c01","name":"Two words for grandmother: दादी and नानी","learn":"tell apart दादी, father's mother, and नानी, mother's mother","mistake":"दादी and नानी mean the same person","topics":[],"keywords":["दादी","नानी","रिश्ते"]}]}
+ ]},
+ "2-bhsr1-02": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-02-v1","title":"What Is Inside a घर?","priority":3,"concepts":[{"id":"2-bhsr1-02-c01","name":"Words for the parts of a house","learn":"name parts of a house in Hindi, such as कमरा, रसोई, दरवाज़ा and छत","topics":[],"keywords":["घर","कमरा","रसोई","छत"]},{"id":"2-bhsr1-02-c02","name":"Reading words with no vowel sign","learn":"read short words such as घर, छत and नल that have no मात्रा","topics":[],"keywords":["बिना मात्रा","घर","नल"]}]}
+ ]},
+ "2-bhsr1-03": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-03-v1","title":"Whose पायल Is It and What Is It Made Of?","priority":2,"concepts":[{"id":"2-bhsr1-03-c01","name":"Using की to show whose and made of what","learn":"explain the two uses of की in माला की पायल and चाँदी की पायल","mistake":"The word की always shows who owns a thing","topics":[],"keywords":["की","चाँदी","पायल"]},{"id":"2-bhsr1-03-c02","name":"Names of ornaments in Hindi","learn":"name ornaments such as पायल, चूड़ी and अँगूठी and say where each is worn","topics":[],"keywords":["पायल","चूड़ी","अँगूठी","गहने"]}]}
+ ]},
+ "2-bhsr1-04": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-04-v1","title":"How Do You Tell माँ What She Means to You?","priority":2,"concepts":[{"id":"2-bhsr1-04-c01","name":"Saying a few sentences about your mother","learn":"speak or write two or three sentences in Hindi about माँ and what you feel for her","topics":[],"keywords":["माँ","sentences","feelings"]}]}
+ ]},
+ "2-bhsr1-05": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-05-v1","title":"Is It मैं or में?","priority":1,"concepts":[{"id":"2-bhsr1-05-c01","name":"मैं means I and में means in","learn":"choose मैं to speak about yourself and में to say that a thing is inside another","mistake":"मैं and में are two spellings of one word","topics":[],"keywords":["मैं","में","ए और ऐ की मात्रा"]}]}
+ ]},
+ "2-bhsr1-06": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-06-v1","title":"Who Is Bigger, चींटा or चींटी?","priority":2,"concepts":[{"id":"2-bhsr1-06-c01","name":"Word pairs that end in आ and ई","learn":"read pairs such as चींटा and चींटी or लड़का and लड़की and say what changes at the end","topics":[],"keywords":["चींटा","चींटी","लड़का","लड़की"]}]}
+ ]},
+ "2-bhsr1-07": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-07-v1","title":"What Does a Tiny जी Add to a Name?","priority":2,"concepts":[{"id":"2-bhsr1-07-c01","name":"Showing respect with जी","learn":"add जी after a name or a relation word to speak with respect","topics":[],"keywords":["जी","respect","polite words"]}]}
+ ]},
+ "2-bhsr1-08": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-08-v1","title":"Why Is the स in दोस्त Cut in Half?","priority":2,"concepts":[{"id":"2-bhsr1-08-c01","name":"Half letters in joined words (आधा अक्षर)","learn":"read words with a half स, such as दोस्त, बस्ता and रास्ता","mistake":"A half letter is silent","topics":[],"keywords":["आधा अक्षर","दोस्त","बस्ता","joined letters"]},{"id":"2-bhsr1-08-c02","name":"What makes a good friend","learn":"say in Hindi one or two things a good friend does","topics":[],"keywords":["दोस्त","दोस्ती","friendship"]}]}
+ ]},
+ "2-bhsr1-09": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-09-v1","title":"What if the World Had Only One Colour?","priority":3,"concepts":[{"id":"2-bhsr1-09-c01","name":"Matching colour words with things around us","learn":"join a colour word with a thing, as in नीला आसमान and हरी घास","topics":[],"keywords":["रंग","नीला","हरी","रंग-बिरंगी"]},{"id":"2-bhsr1-09-c02","name":"Paired words such as रंग-बिरंगी","learn":"read paired words written with a small line and say what they mean","topics":[],"keywords":["रंग-बिरंगी","paired words","hyphen"]}]}
+ ]},
+ "2-bhsr1-10": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-10-v1","title":"कौन, क्या or कहाँ: Which One Asks About a Person?","priority":1,"concepts":[{"id":"2-bhsr1-10-c01","name":"Question words: कौन, क्या, कहाँ","learn":"choose कौन for a person, क्या for a thing and कहाँ for a place","mistake":"Any question word fits any question","topics":[],"keywords":["कौन","क्या","कहाँ","प्रश्न"]},{"id":"2-bhsr1-10-c02","name":"The question mark (प्रश्नवाचक चिह्न)","learn":"put ? at the end of a sentence that asks something","topics":[],"keywords":["question mark","प्रश्नवाचक चिह्न","sentence"]}]}
+ ]},
+ "2-bhsr1-11": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-11-v1","title":"Which Vegetable Gave Its Name to a Colour?","priority":2,"concepts":[{"id":"2-bhsr1-11-c01","name":"The colour word बैंगनी comes from बैंगन","learn":"explain how बैंगनी and नारंगी are colour words linked to things we eat","topics":[],"keywords":["बैंगनी","बैंगन","नारंगी","रंग"]},{"id":"2-bhsr1-11-c02","name":"The ai sign (ऐ की मात्रा)","learn":"read and write the sign ै in words such as बैंगनी and पैसा","topics":[],"keywords":["ऐ की मात्रा","बैंगनी","पैसा"]}]}
+ ]},
+ "2-bhsr1-12": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-12-v1","title":"How Do You Tell Someone Your सपना?","priority":3,"concepts":[{"id":"2-bhsr1-12-c01","name":"Telling about a dream (सपना)","learn":"tell a real or made-up dream in two or three sentences in the right order","topics":[],"keywords":["सपना","telling","order"]}]}
+ ]},
+ "2-bhsr1-13": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-13-v1","title":"Who Lives In and Around a तालाब?","priority":2,"concepts":[{"id":"2-bhsr1-13-c01","name":"Words for life in and around a pond","learn":"name animals and plants of a pond in Hindi, such as मछली, मेंढक and कमल","topics":[],"keywords":["तालाब","मछली","मेंढक","कमल"]},{"id":"2-bhsr1-13-c02","name":"Telling apart तालाब and नदी","learn":"explain that the water of a river flows along and the water of a pond stays in one place","topics":[],"keywords":["तालाब","नदी","pond","river"]}]}
+ ]},
+ "2-bhsr1-14": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-14-v1","title":"How Does a Whole Tree Begin in a Tiny बीज?","priority":1,"concepts":[{"id":"2-bhsr1-14-c01","name":"A seed grows into a plant","learn":"put the stages seed, sprout, small plant and big plant in order","mistake":"A small seed can grow only into a small plant","topics":[],"keywords":["बीज","अंकुर","पौधा","seed"]}]}
+ ]},
+ "2-bhsr1-15": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-15-v1","title":"What Does a किसान Do Before Food Reaches Us?","priority":2,"concepts":[{"id":"2-bhsr1-15-c01","name":"The work of a farmer (किसान)","learn":"put a farmer's main jobs in order: ploughing, sowing, watering and harvesting","topics":[],"keywords":["किसान","खेत","फ़सल","sowing"]}]}
+ ]},
+ "2-bhsr1-16": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-16-v1","title":"Which Part of the मूली Hides Under the Ground?","priority":2,"concepts":[{"id":"2-bhsr1-16-c01","name":"The radish is a root we eat","learn":"explain that the white part of a radish grows in the soil and find other roots we eat","mistake":"All vegetables grow above the ground","topics":[],"keywords":["मूली","गाजर","root","जड़"]},{"id":"2-bhsr1-16-c02","name":"Names of vegetables in Hindi","learn":"name common vegetables in Hindi, such as मूली, गाजर and आलू","topics":[],"keywords":["सब्ज़ी","मूली","आलू"]}]}
+ ]},
+ "2-bhsr1-17": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-17-v1","title":"What Does a Frog Say in Hindi When It Rains?","priority":2,"concepts":[{"id":"2-bhsr1-17-c01","name":"Sound words: टर्र-टर्र and टप-टप","learn":"match sound words with what makes them, such as a frog or falling drops","topics":[],"keywords":["टर्र-टर्र","टप-टप","sound words"]},{"id":"2-bhsr1-17-c02","name":"Words for the rainy season (बरसात)","learn":"use words such as बादल, बूँद, छाता and कीचड़ to talk about a rainy day","topics":[],"keywords":["बरसात","बूँद","छाता","कीचड़"]}]}
+ ]},
+ "2-bhsr1-18": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-18-v1","title":"Can a Mouse Be a Good Friend to a Lion?","priority":2,"concepts":[{"id":"2-bhsr1-18-c01","name":"Friendship does not depend on size","learn":"explain that a big one and a small one can be friends","mistake":"Someone small can never be of use to someone big","topics":[],"keywords":["दोस्ती","शेर","चूहा","friendship"]},{"id":"2-bhsr1-18-c02","name":"चूहा becomes चूहे before की","learn":"change चूहा to चूहे and घोड़ा to घोड़े before words such as की and ने","topics":[],"keywords":["चूहा","चूहे","की"]}]}
+ ]},
+ "2-bhsr1-19": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-19-v1","title":"Did You Know You Speak English When You Shout आउट?","priority":3,"concepts":[{"id":"2-bhsr1-19-c01","name":"English words used in Hindi","learn":"find words such as आउट, बस and टिकट that Hindi has taken from English","mistake":"A word written in Hindi letters must have begun in Hindi","topics":[],"keywords":["आउट","टिकट","borrowed words"]}]}
+ ]},
+ "2-bhsr1-20": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-20-v1","title":"Where Would You Hide: पीछे, नीचे or अंदर?","priority":2,"concepts":[{"id":"2-bhsr1-20-c01","name":"Place words in Hindi: पीछे, नीचे, अंदर, ऊपर","learn":"say where someone is hiding by using पीछे, नीचे, अंदर or ऊपर","topics":[],"keywords":["पीछे","नीचे","अंदर","ऊपर"]},{"id":"2-bhsr1-20-c02","name":"Telling the rules of a game","learn":"tell the rules of hide and seek in order in two or three sentences","topics":[],"keywords":["छुपन-छुपाई","rules","game"]}]}
+ ]},
+ "2-bhsr1-21": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-21-v1","title":"Could an Elephant Ride a साइकिल?","priority":3,"concepts":[{"id":"2-bhsr1-21-c01","name":"Comparing heavy and light (भारी and हल्का)","learn":"use भारी and हल्का to compare an elephant, a cycle and other things","topics":[],"keywords":["भारी","हल्का","हाथी","साइकिल"]}]}
+ ]},
+ "2-bhsr1-22": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-22-v1","title":"Can the Morning Sun Tell You Which Way Is North?","priority":1,"concepts":[{"id":"2-bhsr1-22-c01","name":"The four directions: पूर्व, पश्चिम, उत्तर, दक्षिण","learn":"name the four directions in Hindi and in English","topics":[],"keywords":["पूर्व","पश्चिम","उत्तर","दक्षिण"]},{"id":"2-bhsr1-22-c02","name":"Finding directions from the rising sun","learn":"face the rising sun and find west behind, north on the left and south on the right","mistake":"North is always straight in front of you","topics":[],"keywords":["दिशाएँ","sunrise","east","north"]}]}
+ ]},
+ "2-bhsr1-23": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-23-v1","title":"Why Is the Moon Called मामा and Not चाचा?","priority":3,"concepts":[{"id":"2-bhsr1-23-c01","name":"Calling the moon a relative in poems and songs","learn":"explain that चंदा मामा is a loving name and the moon is not really an uncle","topics":[],"keywords":["चंदा मामा","मामा","moon"]},{"id":"2-bhsr1-23-c02","name":"मामा and चाचा","learn":"tell apart मामा, mother's brother, and चाचा, father's brother","mistake":"मामा and चाचा are the same relation","topics":[],"keywords":["मामा","चाचा","रिश्ते"]}]}
+ ]},
+ "2-bhsr1-24": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-24-v1","title":"Did the Moon Really Fall Into the Pond?","priority":1,"concepts":[{"id":"2-bhsr1-24-c01","name":"A reflection in still water (परछाईं)","learn":"explain that the moon seen in a pond is a reflection and the real moon is still in the sky","mistake":"The moon seen in the water is a second moon","topics":[],"keywords":["reflection","moon","ताल","परछाईं"]}]}
+ ]},
+ "2-bhsr1-25": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-25-v1","title":"Big, Bigger, Biggest: How Does Hindi Say It?","priority":1,"concepts":[{"id":"2-bhsr1-25-c01","name":"Comparing with से बड़ा and सबसे बड़ा","learn":"compare two things with से बड़ा and pick one out of many with सबसे बड़ा","topics":[],"keywords":["बड़ा","से बड़ा","सबसे बड़ा","compare"]}]}
+ ]},
+ "2-bhsr1-26": {"basis": "title", "videos": [
+  {"id":"2-bhsr1-26-v1","title":"How Many Hindi Names Does a Cloud Have?","priority":2,"concepts":[{"id":"2-bhsr1-26-c01","name":"Words with the same meaning: बादल, मेघ, घन","learn":"give another Hindi word for बादल and use it in a sentence","topics":[],"keywords":["बादल","मेघ","घन","समान अर्थ"]},{"id":"2-bhsr1-26-c02","name":"Clouds bring rain","learn":"explain that rain falls from clouds and that not every cloud brings rain","mistake":"Every cloud brings rain","topics":[],"keywords":["बादल","वर्षा","rain","cloud"]}]}
+ ]}
+}}

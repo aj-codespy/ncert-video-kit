@@ -1,0 +1,227 @@
+{"class": 4, "chapters": {
+ "4-demm1-01": {"basis": "title", "videos": [
+  {"id":"4-demm1-01-v1","title":"How Many Corners Does a Box Really Have?","priority":1,"concepts":[{"id":"4-demm1-01-c01","name":"Faces, edges and corners of solid shapes","learn":"count the faces, edges and corners of a box without missing the hidden ones","mistake":"Only the faces and corners you can see in a drawing should be counted","topics":[],"keywords":["face","edge","corner","cube","cuboid"]},{"id":"4-demm1-01-c02","name":"Flat shapes and solid shapes","learn":"tell apart a flat shape such as a square from a solid shape such as a cube","mistake":"A cube and a square are the same thing","topics":[],"keywords":["flat shape","solid shape","square","cube"]}]}
+ ]},
+ "4-demm1-02": {"basis": "title", "videos": [
+  {"id":"4-demm1-02-v1","title":"Why Can She See Me When I Cannot See Her?","priority":2,"concepts":[{"id":"4-demm1-02-c01","name":"What you see depends on where you stand","learn":"explain why the same scene looks different to people standing in different places","mistake":"Everyone sees a thing exactly as I see it","topics":[],"keywords":["position","viewpoint","front","side"]},{"id":"4-demm1-02-c02","name":"Words that tell position","learn":"describe where a hidden thing is using behind, under, left of and right of","topics":[],"keywords":["behind","left","right","position"]}]}
+ ]},
+ "4-demm1-03": {"basis": "title", "videos": [
+  {"id":"4-demm1-03-v1","title":"Can You Guess the Next One Before It Comes?","priority":2,"concepts":[{"id":"4-demm1-03-c01","name":"Finding the rule of a pattern and carrying it on","learn":"find what repeats or grows in a pattern and use that rule to say what comes next","mistake":"A pattern must always repeat the same things and can never grow","topics":[],"keywords":["pattern","rule","repeat","next"]}]}
+ ]},
+ "4-demm1-04": {"basis": "title", "videos": [
+  {"id":"4-demm1-04-v1","title":"What Comes After Nine Hundred and Ninety-Nine?","priority":1,"concepts":[{"id":"4-demm1-04-c01","name":"One thousand as ten hundreds","learn":"build 1000 from ten hundreds and explain why a new place is needed","topics":[],"keywords":["thousand","hundreds","999","1000"]},{"id":"4-demm1-04-c02","name":"Place value in four-digit numbers","learn":"say what each digit of a four-digit number stands for","mistake":"A digit has the same value wherever it is written","topics":[],"keywords":["place value","digit","thousands","expanded form"]}]}
+ ]},
+ "4-demm1-05": {"basis": "title", "videos": [
+  {"id":"4-demm1-05-v1","title":"Is It Really Half if Your Piece Is Bigger Than Mine?","priority":1,"concepts":[{"id":"4-demm1-05-c01","name":"Fair sharing into equal parts","learn":"check whether a thing has been shared fairly by comparing the size of the parts","mistake":"Any cut that makes two pieces makes two halves","topics":[],"keywords":["equal parts","share","half","quarter"]},{"id":"4-demm1-05-c02","name":"Naming an equal part as a fraction","learn":"name one of two equal parts as a half and one of four equal parts as a quarter","topics":[],"keywords":["fraction","half","quarter","equal parts"]}]}
+ ]},
+ "4-demm1-06": {"basis": "title", "videos": [
+  {"id":"4-demm1-06-v1","title":"Why Did Two People Measure One Rope and Disagree?","priority":1,"concepts":[{"id":"4-demm1-06-c01","name":"Why we need standard units of length","learn":"explain why hand spans give different answers while a metre scale gives the same one","mistake":"A hand span is the same length for everyone","topics":[],"keywords":["standard unit","hand span","metre","length"]},{"id":"4-demm1-06-c02","name":"Measuring from the zero mark","learn":"place an object at zero on a ruler and read its length in centimetres","mistake":"The length is the number at the far end, wherever the object starts","topics":[],"keywords":["ruler","zero mark","centimetre","length"]}]}
+ ]},
+ "4-demm1-07": {"basis": "title", "videos": [
+  {"id":"4-demm1-07-v1","title":"Where Does the Little Carried One Come From?","priority":2,"concepts":[{"id":"4-demm1-07-c01","name":"Adding larger numbers with regrouping","learn":"add numbers by trading ten of one place for one of the next place","mistake":"Write the full total of each column side by side, even when it is more than nine","topics":[],"keywords":["addition","regrouping","carry","place value"]}]}
+ ]},
+ "4-demm1-08": {"basis": "title", "videos": [
+  {"id":"4-demm1-08-v1","title":"Can a Big Bag Weigh Less Than a Small Stone?","priority":1,"concepts":[{"id":"4-demm1-08-c01","name":"Weight is not the same as size","learn":"explain with a balance why a large thing can be lighter than a small one","mistake":"Bigger things are always heavier","topics":[],"keywords":["weight","balance","heavier","lighter"]},{"id":"4-demm1-08-c02","name":"How much a container holds","learn":"compare two containers by pouring from one to the other instead of looking at height","mistake":"The taller container always holds more","topics":[],"keywords":["capacity","container","pour","litre"]}]}
+ ]},
+ "4-demm1-09": {"basis": "title", "videos": [
+  {"id":"4-demm1-09-v1","title":"Why Count One by One When the Groups Are Equal?","priority":1,"concepts":[{"id":"4-demm1-09-c01","name":"Multiplication as equal groups","learn":"write a multiplication for groups of the same size and explain what each number means","mistake":"Groups of different sizes can be written as one multiplication","topics":[],"keywords":["multiplication","equal groups","times","repeated addition"]},{"id":"4-demm1-09-c02","name":"Division as making equal groups","learn":"find how many equal groups can be made from a number of things","topics":[],"keywords":["division","equal groups","share","how many groups"]}]}
+ ]},
+ "4-demm1-10": {"basis": "title", "videos": [
+  {"id":"4-demm1-10-v1","title":"How Many More Tigers Than Leopards?","priority":2,"concepts":[{"id":"4-demm1-10-c01","name":"Comparing two numbers by finding the difference","learn":"find how many more or fewer there are by subtracting the smaller number from the bigger","mistake":"The word 'more' in a question always means add","topics":[],"keywords":["how many more","difference","subtraction","compare"]}]}
+ ]},
+ "4-demm1-11": {"basis": "title", "videos": [
+  {"id":"4-demm1-11-v1","title":"Where Is the Other Half of the Tiger?","priority":1,"films":["where-is-the-other-half-of-the-tiger"],"concepts":[{"id":"4-demm1-11-c01","name":"Line of symmetry","learn":"find a line of symmetry and explain that the two halves must land exactly on each other when folded","mistake":"Any line that makes two equal halves is a line of symmetry","topics":[],"keywords":["symmetry","line of symmetry","fold","equal halves"]},{"id":"4-demm1-11-c02","name":"The other half is a mirror image","learn":"explain that the missing half is flipped over the line, not copied across it","mistake":"The other half is the same picture moved across","topics":[],"keywords":["mirror image","mirror halves","flip"]}]},
+  {"id":"4-demm1-11-v2","title":"Can One Square Have Four Mirror Lines?","priority":2,"concepts":[{"id":"4-demm1-11-c03","name":"Shapes with more than one line of symmetry","learn":"fold a paper square and a paper rectangle to count the lines of symmetry of each","mistake":"The corner-to-corner line of a rectangle is a line of symmetry","topics":[],"keywords":["lines of symmetry","square","rectangle","folding"]}]}
+ ]},
+ "4-demm1-12": {"basis": "title", "videos": [
+  {"id":"4-demm1-12-v1","title":"Why Does the Long Hand Point at 3 and Mean 15?","priority":1,"concepts":[{"id":"4-demm1-12-c01","name":"Reading hours and minutes on a clock","learn":"read the time using the short hand for hours and counting minutes in fives for the long hand","mistake":"When the long hand is at 3, it is 3 minutes past","topics":[],"keywords":["clock","minute hand","hour hand","minutes"]},{"id":"4-demm1-12-c02","name":"Reading dates on a calendar","learn":"find the day of a date on a calendar and count the days or weeks to another date","topics":[],"keywords":["calendar","date","week","month"]}]}
+ ]},
+ "4-demm1-13": {"basis": "title", "videos": [
+  {"id":"4-demm1-13-v1","title":"How Many Seats Are There if Every Bus Is the Same?","priority":2,"concepts":[{"id":"4-demm1-13-c01","name":"Multiplying to count many equal sets","learn":"find a total quickly by multiplying the number of vehicles by the seats in each","topics":[],"keywords":["multiplication","equal sets","total","seats"]}]}
+ ]},
+ "4-demm1-14": {"basis": "title", "videos": [
+  {"id":"4-demm1-14-v1","title":"What Is the Class's Favourite Fruit, and Who Counted?","priority":2,"concepts":[{"id":"4-demm1-14-c01","name":"Collecting data and sorting it in a table","learn":"ask a question, record the answers and put them in a table that others can read","topics":[],"keywords":["data","table","survey","record"]},{"id":"4-demm1-14-c02","name":"Reading data to answer questions","learn":"use a table or a picture of data to find which has the most, the least or how many more","topics":[],"keywords":["data","most","least","compare"]}]}
+ ]},
+ "4-deev1-01": {"basis": "title", "videos": [
+  {"id":"4-deev1-01-v1","title":"What if Nobody Helped Anybody for One Day?","priority":2,"concepts":[{"id":"4-deev1-01-c01","name":"How people who live together depend on each other","learn":"give examples of how family members and neighbours help each other every day","topics":[],"keywords":["community","family","neighbours","helping"]}]}
+ ]},
+ "4-deev1-02": {"basis": "title", "videos": [
+  {"id":"4-deev1-02-v1","title":"Can You Find Your School With Only a Drawing?","priority":1,"concepts":[{"id":"4-deev1-02-c01","name":"Landmarks in a neighbourhood","learn":"name places that help people find their way, such as a park, a shop or a post office","topics":[],"keywords":["neighbourhood","landmark","places"]},{"id":"4-deev1-02-c02","name":"Simple map of a neighbourhood","learn":"draw the way from home to school as seen from above, with signs for the landmarks","mistake":"A map shows a place as it looks from the ground","topics":[],"keywords":["map","symbol","route","landmark"]}]}
+ ]},
+ "4-deev1-03": {"basis": "title", "videos": [
+  {"id":"4-deev1-03-v1","title":"What Do You Miss When You Walk Too Fast?","priority":2,"concepts":[{"id":"4-deev1-03-c01","name":"Observing plants and animals on a walk","learn":"use eyes, ears and nose to notice living things and record them in a drawing or a note","topics":[],"keywords":["observe","nature walk","plants","animals"]}]}
+ ]},
+ "4-deev1-04": {"basis": "title", "videos": [
+  {"id":"4-deev1-04-v1","title":"What Has a Tree Given You Before Breakfast?","priority":2,"concepts":[{"id":"4-deev1-04-c01","name":"How people depend on plants and animals","learn":"trace everyday things such as food, wood and shade back to plants and animals","topics":[],"keywords":["plants","animals","depend","nature"]}]}
+ ]},
+ "4-deev1-05": {"basis": "title", "videos": [
+  {"id":"4-deev1-05-v1","title":"What Happens if You Eat Only Your Favourite Food?","priority":1,"concepts":[{"id":"4-deev1-05-c01","name":"Why the body needs different kinds of food","learn":"explain why one kind of food, eaten alone every day, cannot keep the body healthy","mistake":"Any food that fills the stomach gives the body all it needs","topics":[],"keywords":["balanced diet","healthy food","energy","growth"]}]}
+ ]},
+ "4-deev1-06": {"basis": "title", "videos": [
+  {"id":"4-deev1-06-v1","title":"Can Good Sleep Make You Less Grumpy?","priority":2,"concepts":[{"id":"4-deev1-06-c01","name":"Everyday habits that keep us healthy","learn":"list habits such as washing hands, sleeping enough and playing, and say how each one helps","topics":[],"keywords":["healthy habits","sleep","hygiene","exercise"]},{"id":"4-deev1-06-c02","name":"Health of the body and mood go together","learn":"give an example of how being tired or ill changes the way we feel","topics":[],"keywords":["mood","feelings","rest","health"]}]}
+ ]},
+ "4-deev1-07": {"basis": "title", "videos": [
+  {"id":"4-deev1-07-v1","title":"Why Does the Snail's Boat Keep Sinking?","priority":1,"films":["why-does-the-snails-boat-keep-sinking"],"concepts":[{"id":"4-deev1-07-c01","name":"Floating and sinking depend on shape too","learn":"explain why a heavy hollow thing can float and a small light thing can sink, using the water pushed away","mistake":"Heavy things always sink and light things always float","topics":[],"keywords":["float","sink","shape","hollow","boat"]}]},
+  {"id":"4-deev1-07-v2","title":"Which Tiny Part Stopped the Whole Bicycle?","priority":3,"concepts":[{"id":"4-deev1-07-c02","name":"Each part of a thing has its own job","learn":"point to the parts of a simple thing such as a bicycle and say what each part does","topics":[],"keywords":["parts","bicycle","machine","work"]}]}
+ ]},
+ "4-deev1-08": {"basis": "title", "videos": [
+  {"id":"4-deev1-08-v1","title":"Why Does Nobody Make a Teapot Out of Chocolate?","priority":2,"concepts":[{"id":"4-deev1-08-c01","name":"Choosing the right material for a thing","learn":"explain why a thing is made of clay, wood, metal, cloth or glass by looking at what it must do","topics":[],"keywords":["material","clay","metal","wood"]},{"id":"4-deev1-08-c02","name":"Steps in making a thing","learn":"put in order the steps that turn a raw material, such as clay, into a finished pot","topics":[],"keywords":["raw material","steps","pot","made"]}]}
+ ]},
+ "4-deev1-09": {"basis": "title", "videos": [
+  {"id":"4-deev1-09-v1","title":"Why Would a Desert House Look Silly in the Snow?","priority":1,"concepts":[{"id":"4-deev1-09-c01","name":"How land and weather shape the way people live","learn":"explain how homes, clothes and food suit the place where people live","mistake":"People live differently only because they like different things","topics":[],"keywords":["land","weather","homes","clothes","food"]}]}
+ ]},
+ "4-deev1-10": {"basis": "title", "videos": [
+  {"id":"4-deev1-10-v1","title":"Who Stole the Snowman's Shade?","priority":1,"films":["who-stole-the-snowmans-shade"],"concepts":[{"id":"4-deev1-10-c01","name":"Why shadows change during the day","learn":"say where a shadow falls and how long it is in the morning, at noon and in the evening","mistake":"A shadow stays in one place, or the object moves it","topics":[],"keywords":["shadow","sun","noon","morning","evening"]}]},
+  {"id":"4-deev1-10-v2","title":"Where Do the Stars Go in the Daytime?","priority":2,"concepts":[{"id":"4-deev1-10-c02","name":"Stars are there in the day too","learn":"explain that the bright daytime sky hides the stars, which are still there","mistake":"Stars come out only at night","topics":[],"keywords":["stars","daytime","sunlight","sky"]}]}
+ ]},
+ "4-desa1-01": {"basis": "title", "videos": [
+  {"id":"4-desa1-01-v1","title":"What Can Many Hands Do That One Hand Cannot?","priority":2,"concepts":[{"id":"4-desa1-01-c01","name":"Theme: working together","learn":"tell about a time when a group did something that one person could not do alone","topics":[],"keywords":["teamwork","together","theme","cooperation"]},{"id":"4-desa1-01-c02","name":"Using 'can' to say what we are able to do","learn":"make sentences with can and cannot to say what a person or a group is able to do","topics":[],"keywords":["can","cannot","ability","sentence"]}]}
+ ]},
+ "4-desa1-02": {"basis": "title", "videos": [
+  {"id":"4-desa1-02-v1","title":"Which Word Sounds Just Like a Little Bell?","priority":2,"concepts":[{"id":"4-desa1-02-c01","name":"Words that sound like the noise they name","learn":"match sound words such as tinkle, buzz and splash with what makes the sound","topics":[],"keywords":["sound words","tinkle","buzz","splash"]}]}
+ ]},
+ "4-desa1-03": {"basis": "title", "videos": [
+  {"id":"4-desa1-03-v1","title":"Why Do Safety Signs Use So Few Words?","priority":2,"concepts":[{"id":"4-desa1-03-c01","name":"Short sentences that tell us what to do","learn":"write a clear safety rule that begins with a doing word, such as 'Look both ways'","topics":[],"keywords":["instruction","command","rule","doing word"]},{"id":"4-desa1-03-c02","name":"Smart choices that keep us safe","learn":"choose the safe action in an everyday situation and give a reason for it","topics":[],"keywords":["safety","rules","careful","choice"]}]}
+ ]},
+ "4-desa1-04": {"basis": "title", "videos": [
+  {"id":"4-desa1-04-v1","title":"Can You Do Your Sums and Juggle Too?","priority":3,"concepts":[{"id":"4-desa1-04-c01","name":"Theme: giving full attention to one task","learn":"explain why finishing one task before starting the next often gives better work","mistake":"Doing many things at once always saves time","topics":[],"keywords":["attention","focus","one task","theme"]}]}
+ ]},
+ "4-desa1-05": {"basis": "title", "videos": [
+  {"id":"4-desa1-05-v1","title":"How Does One Small Word Change the Stag You See?","priority":3,"concepts":[{"id":"4-desa1-05-c01","name":"Describing words before a naming word","learn":"change the picture of an animal by changing the describing word, as in an old, a young or a proud stag","topics":[],"keywords":["describing word","adjective","noun","stag"]}]}
+ ]},
+ "4-desa1-06": {"basis": "title", "videos": [
+  {"id":"4-desa1-06-v1","title":"How Do You Read a Book in the Dark?","priority":1,"concepts":[{"id":"4-desa1-06-c01","name":"Braille: reading by touch","learn":"explain that raised dots stand for letters, so a person can read with the fingertips","mistake":"Braille is a different language","topics":[],"keywords":["braille","raised dots","touch","reading"]},{"id":"4-desa1-06-c02","name":"Six dots that make many letters","learn":"explain how raising different dots in a group of six gives different letters","topics":[],"keywords":["six dots","letters","braille cell","pattern"]}]}
+ ]},
+ "4-desa1-07": {"basis": "title", "videos": [
+  {"id":"4-desa1-07-v1","title":"Why Say 'Fit' Three Times in One Line?","priority":3,"concepts":[{"id":"4-desa1-07-c01","name":"Repeating a word to make a slogan strong","learn":"write a short slogan that repeats one key word so that people remember it","topics":[],"keywords":["slogan","repetition","key word"]},{"id":"4-desa1-07-c02","name":"A fit body helps the mind","learn":"explain how daily play or exercise can help a person feel fresh and think well","topics":[],"keywords":["fitness","exercise","mind","health"]}]}
+ ]},
+ "4-desa1-08": {"basis": "title", "videos": [
+  {"id":"4-desa1-08-v1","title":"Who Will Rebuild the Tower Before the Ball Hits?","priority":2,"concepts":[{"id":"4-desa1-08-c01","name":"Explaining how to play lagori in order","learn":"tell the steps of the stone-tower game in order using first, next, then and last","topics":[],"keywords":["lagori","steps","first","next","instructions"]},{"id":"4-desa1-08-c02","name":"Theme: playing as a team","learn":"explain why a game like lagori needs players who help each other","topics":[],"keywords":["team","champions","game","cooperation"]}]}
+ ]},
+ "4-desa1-09": {"basis": "title", "videos": [
+  {"id":"4-desa1-09-v1","title":"What Do You Do When You Meet a Strange New Word?","priority":3,"concepts":[{"id":"4-desa1-09-c01","name":"Finding the meaning of a new word from clues","learn":"use the picture and the sentences around a new word to make a sensible guess at its meaning","mistake":"You must stop reading until someone tells you the meaning","topics":[],"keywords":["new word","clues","meaning","guess"]}]}
+ ]},
+ "4-desa1-10": {"basis": "title", "videos": [
+  {"id":"4-desa1-10-v1","title":"When Is a Swing a Thing and When Is It an Action?","priority":2,"concepts":[{"id":"4-desa1-10-c01","name":"One word as a naming word and a doing word","learn":"tell apart 'sit on the swing' and 'swing your arms' by looking at the work the word does","mistake":"A word is always either a naming word or a doing word, never both","topics":[],"keywords":["noun","verb","swing","naming word","doing word"]}]}
+ ]},
+ "4-desa1-11": {"basis": "title", "videos": [
+  {"id":"4-desa1-11-v1","title":"Can You Pack a Whole Mountain Into One Sentence?","priority":3,"concepts":[{"id":"4-desa1-11-c01","name":"Describing a place so that others can see it","learn":"describe a place using words for what one can see, hear and feel there","topics":[],"keywords":["describing words","place","senses","mountains"]},{"id":"4-desa1-11-c02","name":"Telling a journey in order","learn":"tell a real or made-up journey from start to end using time words","topics":[],"keywords":["journey","order","first","then","finally"]}]}
+ ]},
+ "4-desa1-12": {"basis": "title", "videos": [
+  {"id":"4-desa1-12-v1","title":"Why Does a Town Get a Capital Letter?","priority":3,"concepts":[{"id":"4-desa1-12-c01","name":"Capital letters for names of places","learn":"use a capital letter for the name of a town or a river but not for words like town and river","topics":[],"keywords":["capital letter","proper noun","place name","maheshwar"]},{"id":"4-desa1-12-c02","name":"Writing a few lines about a town","learn":"write where a town is, what can be seen there and why someone should visit","topics":[],"keywords":["paragraph","town","describe","visit"]}]}
+ ]},
+ "4-dhve1-01": {"basis": "known", "videos": [
+  {"id":"4-dhve1-01-v1","title":"Why Did the Little Bird Think the World Was an Egg?","priority":2,"concepts":[{"id":"4-dhve1-01-c01","name":"Theme: our idea of the world grows as we grow","learn":"explain how the bird's idea of the world widens from the egg to the nest, the branches and the open sky","topics":[],"keywords":["चिड़िया","संसार","theme","nest","sky"]},{"id":"4-dhve1-01-c02","name":"A poem spoken by the bird herself","learn":"find the words, such as मैं and मेरे, that show the bird is telling her own story","topics":[],"keywords":["मैं","speaker","poem","कविता"]},{"id":"4-dhve1-01-c03","name":"Comparing with जैसा (like)","learn":"use जैसा, जैसी or जैसे to say what one thing is like","topics":[],"keywords":["जैसा","comparison","तुलना"]}]}
+ ]},
+ "4-dhve1-02": {"basis": "title", "videos": [
+  {"id":"4-dhve1-02-v1","title":"Who Owns the Garden: का, की or के?","priority":2,"concepts":[{"id":"4-dhve1-02-c01","name":"Joining two nouns with का, की and के","learn":"choose का, की or के by looking at the noun that comes after it","mistake":"का, की or के is chosen by whether the owner is a boy or a girl","topics":[],"keywords":["का","की","के","संबंध"]}]}
+ ]},
+ "4-dhve1-03": {"basis": "title", "videos": [
+  {"id":"4-dhve1-03-v1","title":"Why Is Such a Bitter Tree So Well Loved?","priority":2,"concepts":[{"id":"4-dhve1-03-c01","name":"The neem tree (नीम) and its uses","learn":"describe a neem tree and name ways people use its shade, leaves and twigs","topics":[],"keywords":["नीम","neem","uses of trees","bitter"]},{"id":"4-dhve1-03-c02","name":"Writing a few lines about a tree","learn":"write three or four Hindi sentences on how a tree looks and how it helps us","topics":[],"keywords":["वर्णन","पेड़","description","sentences"]}]}
+ ]},
+ "4-dhve1-04": {"basis": "title", "videos": [
+  {"id":"4-dhve1-04-v1","title":"Which Hindi Words Are Hiding on Your Plate?","priority":3,"concepts":[{"id":"4-dhve1-04-c01","name":"Hindi words for food (आहार)","learn":"name and sort grains, pulses, fruit and vegetables in Hindi","topics":[],"keywords":["आहार","भोजन","फल","सब्ज़ी"]},{"id":"4-dhve1-04-c02","name":"Words such as हमारा that show whose it is","learn":"use मेरा, तुम्हारा and हमारा correctly in a sentence","topics":[],"keywords":["हमारा","मेरा","सर्वनाम","pronoun"]}]}
+ ]},
+ "4-dhve1-05": {"basis": "title", "videos": [
+  {"id":"4-dhve1-05-v1","title":"How Many Names Does the Sky Have in Hindi?","priority":3,"concepts":[{"id":"4-dhve1-05-c01","name":"Words with the same meaning (पर्यायवाची शब्द)","learn":"give other Hindi words for आसमान, such as आकाश, गगन and नभ","topics":[],"keywords":["पर्यायवाची","आसमान","आकाश","synonym"]}]}
+ ]},
+ "4-dhve1-06": {"basis": "title", "videos": [
+  {"id":"4-dhve1-06-v1","title":"What Must a Letter Carry Before It Leaves Jaipur?","priority":1,"concepts":[{"id":"4-dhve1-06-c01","name":"Parts of a letter to family or friends (पत्र)","learn":"place the address, date, greeting, message and closing of a friendly letter correctly","topics":[],"keywords":["पत्र","letter","date","greeting","closing"]},{"id":"4-dhve1-06-c02","name":"Telling about a place in a letter","learn":"write a few lines in Hindi telling a friend what can be seen in a city","topics":[],"keywords":["वर्णन","जयपुर","place","पत्र लेखन"]}]}
+ ]},
+ "4-dhve1-07": {"basis": "title", "videos": [
+  {"id":"4-dhve1-07-v1","title":"Real or Fake: Which Diamond Would You Pick?","priority":3,"concepts":[{"id":"4-dhve1-07-c01","name":"Opposite words (विलोम शब्द)","learn":"give the opposite of a word, as in असली and नकली","topics":[],"keywords":["विलोम","असली","नकली","opposite"]},{"id":"4-dhve1-07-c02","name":"One and many: हीरा and हीरे","learn":"change a word ending in the आ sound, such as हीरा, to its plural form","mistake":"Every masculine word changes when there are many of it","topics":[],"keywords":["एकवचन","बहुवचन","plural","हीरे"]}]}
+ ]},
+ "4-dhve1-08": {"basis": "title", "videos": [
+  {"id":"4-dhve1-08-v1","title":"Who Paints the Ground With Flowers at Onam?","priority":2,"concepts":[{"id":"4-dhve1-08-c01","name":"Onam (ओणम), the harvest festival of Kerala","learn":"tell where Onam is celebrated and describe the flower designs made for it","topics":[],"keywords":["ओणम","केरल","festival","flowers"]},{"id":"4-dhve1-08-c02","name":"Colour words in Hindi (रंगों के नाम)","learn":"use colour words to describe flowers and clothes in Hindi sentences","topics":[],"keywords":["रंग","विशेषण","colour","adjective"]}]}
+ ]},
+ "4-dhve1-09": {"basis": "title", "videos": [
+  {"id":"4-dhve1-09-v1","title":"What Would a Laddu Say if It Could Talk?","priority":2,"concepts":[{"id":"4-dhve1-09-c01","name":"Giving human ways to things (मानवीकरण)","learn":"explain how a title about sweets holding a meeting treats things like people","topics":[],"keywords":["मानवीकरण","personification","मिठाई","सम्मेलन"]},{"id":"4-dhve1-09-c02","name":"Writing a short talk between two things (संवाद)","learn":"write two or three lines of Hindi talk between two sweets","topics":[],"keywords":["संवाद","dialogue","बातचीत"]}]}
+ ]},
+ "4-dhve1-10": {"basis": "title", "videos": [
+  {"id":"4-dhve1-10-v1","title":"How Did Camera Become a Hindi Word?","priority":3,"concepts":[{"id":"4-dhve1-10-c01","name":"Words that Hindi took from other languages","learn":"name everyday Hindi words, such as कैमरा and स्कूल, that came from another language","mistake":"A word from another language is always wrong in Hindi","topics":[],"keywords":["कैमरा","borrowed words","आगत शब्द","स्कूल"]}]}
+ ]},
+ "4-dhve1-11": {"basis": "title", "videos": [
+  {"id":"4-dhve1-11-v1","title":"Can Two Matching Sounds Make a Poem?","priority":2,"concepts":[{"id":"4-dhve1-11-c01","name":"Rhyming words (तुकांत शब्द)","learn":"find Hindi words that end with the same sound and use a pair in two lines","mistake":"Lines that do not rhyme cannot be a poem","topics":[],"keywords":["तुक","तुकांत","कविता","rhyme"]}]}
+ ]},
+ "4-dhve1-12": {"basis": "title", "videos": [
+  {"id":"4-dhve1-12-v1","title":"When Is the King Truly Trapped in Chess?","priority":3,"concepts":[{"id":"4-dhve1-12-c01","name":"शह and मात: check and checkmate","learn":"tell apart शह, when the king is attacked, and मात, when he has no way to escape","mistake":"A king in check has already lost the game","topics":[],"keywords":["शह","मात","शतरंज","checkmate"]},{"id":"4-dhve1-12-c02","name":"मात देना as a saying for defeating someone","learn":"use मात देना in a sentence that is not about chess","topics":[],"keywords":["मुहावरा","मात देना","idiom"]}]}
+ ]},
+ "4-dhve1-13": {"basis": "title", "videos": [
+  {"id":"4-dhve1-13-v1","title":"Is Aditya a Person, a Word or the Sun?","priority":3,"concepts":[{"id":"4-dhve1-13-c01","name":"Hindi names for the Sun","learn":"give other Hindi words for the Sun, such as सूरज, सूर्य, रवि and आदित्य","topics":[],"keywords":["आदित्य","सूर्य","रवि","पर्यायवाची"]}]}
+ ]},
+ "4-debu1-01": {"basis": "title", "videos": [
+  {"id":"4-debu1-01-v1","title":"Why Does the Apple in Front Hide the Jug?","priority":2,"concepts":[{"id":"4-debu1-01-c01","name":"Drawing a group of objects (still life)","learn":"arrange a few objects and draw them by looking at their shapes and sizes","topics":[],"keywords":["still life","objects","arrangement","drawing"]},{"id":"4-debu1-01-c02","name":"Overlapping to show what is in front","learn":"draw one object partly covering another to show which one is nearer","mistake":"Every object in a drawing must be shown whole","topics":[],"keywords":["overlap","front","behind","depth"]}]}
+ ]},
+ "4-debu1-02": {"basis": "title", "videos": [
+  {"id":"4-debu1-02-v1","title":"Can You Draw How Rough a Tree Feels?","priority":2,"concepts":[{"id":"4-debu1-02-c01","name":"Texture: how a surface feels or looks","learn":"describe bark, leaves and stones as rough, smooth, bumpy or soft","topics":[],"keywords":["texture","rough","smooth","surface"]},{"id":"4-debu1-02-c02","name":"Making texture rubbings","learn":"place paper over a leaf or bark and rub with a crayon to bring out its pattern","topics":[],"keywords":["rubbing","crayon","leaf","pattern"]}]}
+ ]},
+ "4-debu1-03": {"basis": "title", "videos": [
+  {"id":"4-debu1-03-v1","title":"What Shapes Are Swimming Under the Water?","priority":3,"concepts":[{"id":"4-debu1-03-c01","name":"Drawing water animals from simple shapes","learn":"build a fish or another water animal from ovals, triangles and curved lines","topics":[],"keywords":["fish","shapes","water animals","drawing"]}]}
+ ]},
+ "4-debu1-04": {"basis": "title", "videos": [
+  {"id":"4-debu1-04-v1","title":"How Can a Still Drawing Look Like It Is Running?","priority":2,"concepts":[{"id":"4-debu1-04-c01","name":"Showing movement in a figure drawing","learn":"bend the arms, legs and body of a simple figure to show running, jumping or lifting","mistake":"A person is always drawn standing straight with arms at the sides","topics":[],"keywords":["figure drawing","movement","action","pose"]}]}
+ ]},
+ "4-debu1-05": {"basis": "title", "videos": [
+  {"id":"4-debu1-05-v1","title":"What Happens if You Try It a Different Way?","priority":3,"concepts":[{"id":"4-debu1-05-c01","name":"Exploring ideas before choosing one","learn":"try the same small art task in two or three ways and say which worked best and why","mistake":"The first try has to be the final one","topics":[],"keywords":["explore","try","ideas","choose"]}]}
+ ]},
+ "4-debu1-06": {"basis": "title", "videos": [
+  {"id":"4-debu1-06-v1","title":"What Else Could This Old Stick Be?","priority":3,"concepts":[{"id":"4-debu1-06-c01","name":"Using imagination to change what a thing is","learn":"pretend that an ordinary object is something else and show it so that others can guess","topics":[],"keywords":["imagination","pretend","object","guess"]}]}
+ ]},
+ "4-debu1-07": {"basis": "title", "videos": [
+  {"id":"4-debu1-07-v1","title":"How Does a Small Idea Become a Real Thing?","priority":3,"concepts":[{"id":"4-debu1-07-c01","name":"Steps from an idea to a finished work","learn":"plan, make, look again and improve a small piece of work","topics":[],"keywords":["create","plan","make","improve"]}]}
+ ]},
+ "4-debu1-08": {"basis": "title", "videos": [
+  {"id":"4-debu1-08-v1","title":"What Is in Your Room That You Never Noticed?","priority":3,"concepts":[{"id":"4-debu1-08-c01","name":"Looking closely as an artist does","learn":"look at a familiar place and point out shapes, colours and small details missed before","topics":[],"keywords":["observe","details","surroundings","look"]}]}
+ ]},
+ "4-debu1-09": {"basis": "title", "videos": [
+  {"id":"4-debu1-09-v1","title":"Can You Clap One Thing and Sing Another?","priority":2,"concepts":[{"id":"4-debu1-09-c01","name":"Keeping a steady beat while singing","learn":"sing a simple song while clapping or tapping an even beat","mistake":"You clap on every word of the song","topics":[],"keywords":["beat","clap","sing","steady"]}]}
+ ]},
+ "4-debu1-10": {"basis": "title", "videos": [
+  {"id":"4-debu1-10-v1","title":"When Does Noise Turn Into Music?","priority":2,"concepts":[{"id":"4-debu1-10-c01","name":"Making a rhythm from everyday sounds","learn":"arrange claps, taps and silences into a short pattern and repeat it","mistake":"Music can be made only with real instruments","topics":[],"keywords":["rhythm","pattern","sound","silence"]}]}
+ ]},
+ "4-debu1-11": {"basis": "title", "videos": [
+  {"id":"4-debu1-11-v1","title":"How Can a Song Tell a Story?","priority":3,"concepts":[{"id":"4-debu1-11-c01","name":"Listening for the story in a song","learn":"listen to a song and say who it is about, what it tells and how it feels","topics":[],"keywords":["song","story","lyrics","mood"]}]}
+ ]},
+ "4-debu1-12": {"basis": "title", "videos": [
+  {"id":"4-debu1-12-v1","title":"Can a Feeling Become Something You Make?","priority":3,"concepts":[{"id":"4-debu1-12-c01","name":"Turning a feeling into a piece of art","learn":"choose a feeling and show it through sound, movement, colour or words","topics":[],"keywords":["feeling","express","create","art"]}]}
+ ]},
+ "4-debu1-13": {"basis": "title", "videos": [
+  {"id":"4-debu1-13-v1","title":"What Shakes When an Instrument Sings?","priority":1,"concepts":[{"id":"4-debu1-13-c01","name":"Instruments make sound by vibrating","learn":"point to the string, skin, air or metal that vibrates when an instrument is played","topics":[],"keywords":["vibration","string","drum","flute","instrument"]},{"id":"4-debu1-13-c02","name":"Ways of playing: pluck, strike, blow and shake","learn":"sort instruments by whether they are plucked, struck, blown or shaken","topics":[],"keywords":["pluck","strike","blow","shake"]}]}
+ ]},
+ "4-debu1-14": {"basis": "title", "videos": [
+  {"id":"4-debu1-14-v1","title":"Can Your Shoulders Dance Without Your Feet?","priority":2,"concepts":[{"id":"4-debu1-14-c01","name":"Moving different parts of the body in dance","learn":"move the head, shoulders, hands, waist and feet one at a time and then together","mistake":"Dance is only about moving the feet","topics":[],"keywords":["dance","body parts","movement","shoulders"]}]}
+ ]},
+ "4-debu1-15": {"basis": "title", "videos": [
+  {"id":"4-debu1-15-v1","title":"How Do You Tell a Story Without Saying a Word?","priority":1,"concepts":[{"id":"4-debu1-15-c01","name":"Telling a story through gestures and movement","learn":"show a character or an action with the hands and body so that others understand it","topics":[],"keywords":["gesture","story","dance","mudra"]}]}
+ ]},
+ "4-debu1-16": {"basis": "title", "videos": [
+  {"id":"4-debu1-16-v1","title":"What Comes First When You Make Up a Dance?","priority":3,"concepts":[{"id":"4-debu1-16-c01","name":"Joining movements into a short dance","learn":"choose a few movements, put them in order and repeat them to a beat","topics":[],"keywords":["choreography","sequence","steps","beat"]}]}
+ ]},
+ "4-debu1-17": {"basis": "title", "videos": [
+  {"id":"4-debu1-17-v1","title":"Can Your Eyebrows Show That You Are Angry?","priority":2,"concepts":[{"id":"4-debu1-17-c01","name":"Showing emotion with the face and body","learn":"show joy, anger, fear or surprise using the eyes, face and way of standing","mistake":"Only the face shows a feeling in dance","topics":[],"keywords":["emotion","expression","face","dance"]}]}
+ ]},
+ "4-debu1-18": {"basis": "title", "videos": [
+  {"id":"4-debu1-18-v1","title":"Which Dance Belongs to the Place You Live In?","priority":2,"concepts":[{"id":"4-debu1-18-c01","name":"Dances of different places","learn":"name a dance from one's own area and tell when people dance it and what they wear","topics":[],"keywords":["folk dance","region","costume","festival"]}]}
+ ]},
+ "4-deky1-01": {"basis": "title", "videos": [
+  {"id":"4-deky1-01-v1","title":"Why Does the Ball Jump Out of Stiff Hands?","priority":1,"concepts":[{"id":"4-deky1-01-c01","name":"Catching with soft hands","learn":"watch the ball into the hands and pull them back a little to catch it softly","mistake":"Hold the hands stiff to stop the ball","topics":[],"keywords":["catching","soft hands","watch the ball"]},{"id":"4-deky1-01-c02","name":"Throwing at a target","learn":"step forward with the opposite foot and let the throwing arm follow through to the target","topics":[],"keywords":["throwing","aim","step","follow through"]}]}
+ ]},
+ "4-deky1-02": {"basis": "title", "videos": [
+  {"id":"4-deky1-02-v1","title":"Why Not Kick the Ball With Your Toes?","priority":2,"concepts":[{"id":"4-deky1-02-c01","name":"Passing with the inside of the foot","learn":"kick a ball along the ground to a partner with the inside of the foot","mistake":"The toe is the best part of the foot for an accurate pass","topics":[],"keywords":["kicking","pass","inside foot","football"]},{"id":"4-deky1-02-c02","name":"Receiving a ball and keeping it close","learn":"let the foot move back a little as the ball arrives so that it stays near","topics":[],"keywords":["receiving","stop the ball","control"]}]}
+ ]},
+ "4-deky1-03": {"basis": "title", "videos": [
+  {"id":"4-deky1-03-v1","title":"Why Does a Shuttlecock Always Fly Nose First?","priority":1,"concepts":[{"id":"4-deky1-03-c01","name":"How a shuttlecock flies","learn":"explain that its heavy cork leads while the light skirt drags in the air and slows it","mistake":"A shuttlecock flies just like a ball","topics":[],"keywords":["shuttlecock","cork","feathers","air"]},{"id":"4-deky1-03-c02","name":"Hitting a shuttlecock with a racket","learn":"watch the shuttlecock and meet it with the flat face of the racket","topics":[],"keywords":["racket","strike","badminton","hit"]}]}
+ ]},
+ "4-deky1-04": {"basis": "title", "videos": [
+  {"id":"4-deky1-04-v1","title":"Can Small Steps Beat One Giant Leap?","priority":3,"concepts":[{"id":"4-deky1-04-c01","name":"Small steps for balance and control","learn":"use short, quick steps to stop, turn or change direction without falling","topics":[],"keywords":["footwork","balance","steps","control"]}]}
+ ]},
+ "4-deky1-05": {"basis": "title", "videos": [
+  {"id":"4-deky1-05-v1","title":"Which Game Did Your Grandparents Play Without a Shop?","priority":2,"concepts":[{"id":"4-deky1-05-c01","name":"Local and traditional games","learn":"learn a local game from an older person and explain its rules to a friend","topics":[],"keywords":["traditional games","local games","rules","play"]}]}
+ ]},
+ "4-deky1-06": {"basis": "title", "videos": [
+  {"id":"4-deky1-06-v1","title":"What Else Moves When You Do Yoga?","priority":2,"concepts":[{"id":"4-deky1-06-c01","name":"Yoga joins movement, breath and attention","learn":"do a simple posture slowly, without strain, while noticing the breath","mistake":"Yoga is a contest to see who bends the most","topics":[],"keywords":["yoga","posture","breath","asana"]}]}
+ ]},
+ "4-deky1-07": {"basis": "title", "videos": [
+  {"id":"4-deky1-07-v1","title":"Why Do a Little Yoga Every Day and Not a Lot Once?","priority":3,"concepts":[{"id":"4-deky1-07-c01","name":"Sadhana: regular practice","learn":"explain that साधना means steady practice and plan a short yoga time for each day","topics":[],"keywords":["sadhana","साधना","practice","daily"]}]}
+ ]}
+}}
