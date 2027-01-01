@@ -7,6 +7,14 @@
   "stage": "script",
   "branch": "film/aloo-ki-sadak"
  },
+ "an-egg-please": {
+  "title": "Why Is It a Farm but an Egg?",
+  "chapter": "1-aemr1-05",
+  "topic": "Using a and an",
+  "video": "1-aemr1-05-v1",
+  "stage": "script",
+  "branch": "film/an-egg-please"
+ },
  "baccha-kaccha": {
   "title": "Why Does the च in बच्चा Sound So Strong?",
   "chapter": "1-ahsr1-19",
@@ -987,6 +995,14 @@
   "branch": "film/picky-kidney",
   "length": "4:11"
  },
+ "picture-detective": {
+  "title": "How Much Can One Picture Tell You?",
+  "chapter": "1-aemr1-03",
+  "topic": "Naming and talking about what is in a picture",
+  "video": "1-aemr1-03-v1",
+  "stage": "script",
+  "branch": "film/picture-detective"
+ },
  "pinch-salt": {
   "title": "How Did a Pinch of Salt Shake an Empire?",
   "chapter": "10-jess3-02",
@@ -1174,6 +1190,14 @@
   "stage": "built",
   "branch": "film/best-box"
  },
+ "sentence-train": {
+  "title": "Can You Turn a Picture Into a Sentence?",
+  "chapter": "1-aemr1-06",
+  "topic": "Saying a full sentence about a picture",
+  "video": "1-aemr1-06-v1",
+  "stage": "script",
+  "branch": "film/sentence-train"
+ },
  "serious-uncle": {
   "title": "Why Is a Very Serious Man So Funny?",
   "chapter": "10-jhsp1-08",
@@ -1329,6 +1353,14 @@
   "stage": "made",
   "branch": "film/summer-far",
   "length": "1:59"
+ },
+ "sweater-in-may": {
+  "title": "Which Season Needs a Sweater?",
+  "chapter": "1-aemr1-08",
+  "topic": "Names of the four seasons",
+  "video": "1-aemr1-08-v1",
+  "stage": "script",
+  "branch": "film/sweater-in-may"
  },
  "swing-clock": {
   "title": "Why Can't You Cheat a Swing?",
