@@ -1,0 +1,19 @@
+{
+ "title": "How Does One Small Sign Turn दादा Into दादी?",
+ "chapter": "1-ahsr1-02",
+ "topic": "Telling apart the signs ा and ी",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Telling apart the signs ा and ी",
+  "Words for father's parents"
+ ],
+ "mustSay": ["दादा", "दादी", "आ की मात्रा", "ई की मात्रा"],
+ "pauses": {"default": 0.7, "3": 2.2},
+ "music": {"shared": "bounce"},
+ "video": "1-ahsr1-02-v1"
+}
