@@ -1,0 +1,30 @@
+{
+ "title": "Which Name Means Rain and Which Means Cloud?",
+ "chapter": "1-ahsr1-14",
+ "topic": "Rain and cloud words: बरखा and मेघ",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Rain and cloud words: बरखा and मेघ",
+  "Joining two names with और"
+ ],
+ "mustSay": [
+  "बरखा",
+  "मेघ",
+  "और",
+  "बारिश",
+  "बादल"
+ ],
+ "pauses": {
+  "default": 0.6,
+  "7": 2.2
+ },
+ "music": {
+  "shared": "rainy"
+ },
+ "video": "1-ahsr1-14-v1"
+}
