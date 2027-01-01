@@ -139,6 +139,14 @@
   "stage": "built",
   "branch": "film/cut-photo"
  },
+ "dada-dadi": {
+  "title": "How Does One Small Sign Turn दादा Into दादी?",
+  "chapter": "1-ahsr1-02",
+  "topic": "Telling apart the signs ा and ी",
+  "video": "1-ahsr1-02-v1",
+  "stage": "script",
+  "branch": "film/dada-dadi"
+ },
  "dadi-secret": {
   "title": "Why Did Dadi's Secret Arrive as Nonsense?",
   "chapter": "11-kecs1-02",
@@ -589,6 +597,14 @@
   "branch": "main",
   "length": "1:59"
  },
+ "main-bhi": {
+  "title": "What Changes When You Add भी?",
+  "chapter": "1-ahsr1-04",
+  "topic": "The word भी, meaning also",
+  "video": "1-ahsr1-04-v1",
+  "stage": "script",
+  "branch": "film/main-bhi"
+ },
  "mango-price": {
   "title": "What Did the Cheap Mango Do Wrong?",
   "chapter": "7-gees1-12",
@@ -604,6 +620,14 @@
   "stage": "made",
   "branch": "film/maybe-machine",
   "length": "3:51"
+ },
+ "mela-mein": {
+  "title": "What Would You See First at a मेला?",
+  "chapter": "1-ahsr1-13",
+  "topic": "Words for things at a fair (मेला)",
+  "video": "1-ahsr1-13-v1",
+  "stage": "script",
+  "branch": "film/mela-mein"
  },
  "message-bottle": {
   "title": "Can a Letter Reach the Next Ocean?",
@@ -634,6 +658,14 @@
   "stage": "made",
   "branch": "film/missing-frog",
   "length": "2:01"
+ },
+ "mithai-first": {
+  "title": "Why Do We Write ि First but Say It Later?",
+  "chapter": "1-ahsr1-05",
+  "topic": "The short i sign stands before its letter (इ की मात्रा)",
+  "video": "1-ahsr1-05-v1",
+  "stage": "script",
+  "branch": "film/mithai-first"
  },
  "money-sleep": {
   "title": "Where Does Your Money Sleep?",
@@ -885,6 +917,22 @@
   "topic": "Socialization",
   "stage": "built",
   "branch": "film/queue-lesson"
+ },
+ "rainbow-queue": {
+  "title": "Who Put the Colours in Order?",
+  "chapter": "1-aemr1-09",
+  "topic": "Colour names in a rainbow",
+  "video": "1-aemr1-09-v1",
+  "stage": "script",
+  "branch": "film/rainbow-queue"
+ },
+ "rang-wala-chehra": {
+  "title": "Can You Name Every Colour on Your Face?",
+  "chapter": "1-ahsr1-15",
+  "topic": "Colour names in Hindi (रंग)",
+  "video": "1-ahsr1-15-v1",
+  "stage": "script",
+  "branch": "film/rang-wala-chehra"
  },
  "red-umbrella": {
   "title": "Why Does Everyone Look at the Red Umbrella First?",
@@ -1144,6 +1192,14 @@
   "topic": "Customisation of Plots",
   "stage": "script",
   "branch": "film/tall-chart"
+ },
+ "teen-saathi": {
+  "title": "Can You Count Your Friends in Hindi?",
+  "chapter": "1-ahsr1-06",
+  "topic": "Small numbers in Hindi: एक, दो, तीन",
+  "video": "1-ahsr1-06-v1",
+  "stage": "script",
+  "branch": "film/teen-saathi"
  },
  "the-goat-ate-the-bill-how-much-butter-is-there": {
   "title": "The Goat Ate the Bill! How Much Butter Is There?",
