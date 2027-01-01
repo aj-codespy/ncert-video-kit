@@ -1,0 +1,19 @@
+{
+ "title": "What Birthday Gift Keeps Growing Every Year?",
+ "chapter": "1-ahsr1-16",
+ "topic": "Planting a tree to mark a special day",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Planting a tree to mark a special day",
+  "Words that ask someone to do a thing"
+ ],
+ "mustSay": ["जन्मदिन", "पेड़", "लगाओ", "पानी दो", "आओ", "देखो", "खाओ"],
+ "pauses": {"default": 0.7, "4": 2.2},
+ "music": {"shared": "cosy"},
+ "video": "1-ahsr1-16-v1"
+}
