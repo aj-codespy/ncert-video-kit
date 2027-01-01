@@ -231,6 +231,14 @@
   "stage": "made",
   "length": "2:53"
  },
+ "eight-and-five": {
+  "title": "Can You Add 8 and 5 Without Starting From One?",
+  "chapter": "1-aejm1-06",
+  "topic": "Adding up to 20 by counting on",
+  "video": "1-aejm1-06-v1",
+  "stage": "script",
+  "branch": "film/eight-and-five"
+ },
  "ek-bhutta": {
   "title": "One भुट्टा, but How Many भुट्टे?",
   "chapter": "1-ahsr1-11",
@@ -1385,6 +1393,14 @@
   "stage": "made",
   "branch": "film/best-box",
   "length": "3:09"
+ },
+ "toy-vote": {
+  "title": "Which Toy Do We Have the Most Of?",
+  "chapter": "1-aejm1-13",
+  "topic": "Sorting and counting to answer a question",
+  "video": "1-aejm1-13-v1",
+  "stage": "script",
+  "branch": "film/toy-vote"
  },
  "trapped-light": {
   "title": "How Do You Trap Light Inside a Hair of Glass?",
