@@ -1,0 +1,34 @@
+{
+ "title": "What Happens if You Brush Your Teeth After Going to Bed?",
+ "chapter": "1-aejm1-10",
+ "topic": "Putting the day's events in order",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "concepts": [
+  "Putting the day's events in order",
+  "Parts of the day: morning, afternoon, evening, night"
+ ],
+ "mustSay": [
+  "before",
+  "after",
+  "first",
+  "last",
+  "morning",
+  "afternoon",
+  "evening",
+  "night"
+ ],
+ "pauses": {
+  "default": 0.6,
+  "6": 2.2,
+  "9": 0.9
+ },
+ "music": {
+  "shared": "parade"
+ },
+ "video": "1-aejm1-10-v1",
+ "ending": 4
+}
