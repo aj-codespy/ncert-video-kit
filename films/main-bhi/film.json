@@ -1,0 +1,18 @@
+{
+ "title": "What Changes When You Add भी?",
+ "chapter": "1-ahsr1-04",
+ "topic": "The word भी, meaning also",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "The word भी, meaning also"
+ ],
+ "mustSay": ["मैं भी", "हाथी भी बैठेगा"],
+ "pauses": {"default": 0.7, "6": 2.2},
+ "music": {"shared": "parade"},
+ "video": "1-ahsr1-04-v1"
+}
