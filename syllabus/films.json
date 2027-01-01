@@ -15,6 +15,14 @@
   "stage": "script",
   "branch": "film/baccha-kaccha"
  },
+ "backwards-day": {
+  "title": "What Happens if You Brush Your Teeth After Going to Bed?",
+  "chapter": "1-aejm1-10",
+  "topic": "Putting the day's events in order",
+  "video": "1-aejm1-10-v1",
+  "stage": "script",
+  "branch": "film/backwards-day"
+ },
  "balance-twins": {
   "title": "Who Emptied the Cash Box?",
   "chapter": "11-keac1-03",
@@ -1180,6 +1188,14 @@
   "stage": "made",
   "branch": "film/seven-relatives",
   "length": "4:06"
+ },
+ "shoe-pairs": {
+  "title": "Can You Count Shoes Two at a Time?",
+  "chapter": "1-aejm1-11",
+  "topic": "Adding the same number again and again",
+  "video": "1-aejm1-11-v1",
+  "stage": "script",
+  "branch": "film/shoe-pairs"
  },
  "shy-compass": {
   "title": "What Made the Compass Look Away?",
