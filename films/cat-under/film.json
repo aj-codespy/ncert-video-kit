@@ -1,0 +1,19 @@
+{
+ "title": "Is the Cat Under the Bed or On Top of It?",
+ "chapter": "1-aejm1-01",
+ "topic": "Position words: in, on, under, near, far",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Position words: in, on, under, near, far",
+  "Comparing sizes: bigger and smaller"
+ ],
+ "mustSay": ["inside", "on", "under", "near", "far", "bigger", "smaller"],
+ "pauses": {"default": 0.7, "8": 2.2},
+ "music": {"shared": "sneak"},
+ "video": "1-aejm1-01-v1"
+}
