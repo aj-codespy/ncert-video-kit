@@ -1,0 +1,19 @@
+{
+ "title": "How Do You Say Wow About the World in Hindi?",
+ "chapter": "1-ahsr1-18",
+ "topic": "Showing wonder with कितना and कितनी",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Showing wonder with कितना and कितनी",
+  "Words for things in the world around us"
+ ],
+ "mustSay": ["कितना", "कितनी", "दुनिया", "सूरज", "पेड़", "नदी", "फूल"],
+ "pauses": {"default": 0.7, "7": 2.2},
+ "music": {"shared": "cosy"},
+ "video": "1-ahsr1-18-v1"
+}
