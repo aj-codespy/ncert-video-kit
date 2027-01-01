@@ -42,7 +42,7 @@
   - Algebraic properties of complex numbers
   - Argand plane
 - `11-kemh1-05` **Linear Inequalities**
-- `11-kemh1-06` **Permutations and Combinations**
+- `11-kemh1-06` 🎬 **Permutations and Combinations** · *How Many Ways Can Seven Relatives Sit without a Fight?*
   - Fundamental Principle of Counting
   - Permutations
   - Combinations
@@ -149,7 +149,7 @@
   - Conservative forces: non-conservative forces
   - Motion in a vertical circle
   - Elastic and inelastic collisions in one and two dimensions
-- `11-keph1-06` **System of Particles and Rotational Motion**
+- `11-keph1-06` 🎬 **System of Particles and Rotational Motion** · *How Did One Finger Beat a Strongman?*
   - Centre of mass of a two-particle system
   - Momentum conservation and Centre of mass motion
   - Centre of mass of a rigid body
@@ -164,7 +164,7 @@
   - Moment of inertia
   - Radius of gyration
   - Values of moments of inertia for simple geometrical objects (no derivation)
-- `11-keph1-07` **Gravitation**
+- `11-keph1-07` 🎬 **Gravitation** · *Why Doesn't the Moon Fall Down?*
   - Kepler's laws of planetary motion
   - Universal law of gravitation
   - Acceleration due to gravity and its variation with altitude and depth
@@ -304,7 +304,7 @@
   - Enthalpies for Different Types of Reactions
   - Spontaneity
   - Gibbs Energy Change and Equilibrium
-- `11-kech1-06` **Equilibrium**
+- `11-kech1-06` 🎬 **Equilibrium** · *Nothing Is Happening. So Why Is He So Tired?*
   - Equilibrium in Physical Processes
   - Equilibrium in Chemical Processes: Dynamic Equilibrium
   - Law of Chemical Equilibrium and Equilibrium Constant
@@ -456,7 +456,7 @@
   - Cardiac cycle, cardiac output, ECG
   - Double circulation
   - Regulation of cardiac activity
-- `11-kebo1-16` **Excretory Products and their Elimination**
+- `11-kebo1-16` 🎬 **Excretory Products and their Elimination** · *Why Does Your Kidney Throw Everything Out First?*
   - Modes of excretion - ammonotelism, ureotelism, uricotelism
   - Human excretory system: structure and function
   - Urine formation, osmoregulation
@@ -1197,7 +1197,7 @@
   - Systems of Accounting
   - Basis of Accounting
   - Accounting Standards
-- `11-keac1-03` **Recording of Transactions - I**
+- `11-keac1-03` 🎬 **Recording of Transactions - I** · *Who Emptied the Cash Box?*
   - Business Transactions and Source Document
   - Accounting Equation
   - Using Debit and Credit
@@ -1450,7 +1450,7 @@
   - Data and Information
   - Software
   - Operating System
-- `11-kecs1-02` **Encoding Schemes and Number System**
+- `11-kecs1-02` 🎬 **Encoding Schemes and Number System** · *Why Did Dadi's Secret Arrive as Nonsense?*
   - Number System
   - Conversion between Number Systems
 - `11-kecs1-03` **Emerging Trends**
@@ -1749,7 +1749,7 @@
   - Skill Learning
   - Factors Facilitating Learning
   - Learning Disabilities
-- `11-kepy1-06` **Human Memory**
+- `11-kepy1-06` 🎬 **Human Memory** · *Where Did Her Name Go?*
   - Nature of memory
   - Information Processing Approach : The Stage Model
   - Memory Systems : Sensory, Short-term and Long-term Memories

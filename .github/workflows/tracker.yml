@@ -1,0 +1,71 @@
+# Keeps the tracker up to date for everybody: counts the films on every branch and in the video library,
+# saves the lists on main and publishes the page. docs/TRACKING.md explains it.
+name: tracker
+on:
+  push:
+    paths: ['films/**', 'syllabus/**', 'kit/track.mjs', 'kit/library.mjs', 'kit/style/tracker.html', '.github/workflows/tracker.yml']
+  schedule:
+    - cron: '4,19,34,49 * * * *' # films filed in the library, and branches older than this file
+  workflow_dispatch:
+permissions: {}
+jobs:
+  # a push to a film's branch only rings the bell: the work is always done by main's own code
+  bell:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {actions: write}
+    steps:
+      - run: gh workflow run tracker.yml --ref main --repo "$GITHUB_REPOSITORY"
+        env: {GH_TOKEN: '${{ github.token }}'}
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency: {group: tracker}
+    permissions: {contents: write, pages: write, id-token: write}
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:limit=40k # every branch, without its pictures and sound
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/films/*
+            /films/_starter
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Count
+        id: count
+        env:
+          LIBRARY_API: ${{ secrets.LIBRARY_API }}
+          LIBRARY_USER: ${{ secrets.LIBRARY_USER }}
+          LIBRARY_PASSWORD: ${{ secrets.LIBRARY_PASSWORD }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3 4; do
+            node kit/film.mjs track --refresh --library online
+            git add syllabus
+            if git diff --cached --quiet; then break; fi
+            git commit -qm "tracker: films counted again"
+            if git push -q origin HEAD:main; then echo "changed=yes" >> "$GITHUB_OUTPUT"; break; fi
+            if [ "$try" = 4 ]; then exit 1; fi
+            git fetch -q origin main && git reset -q --hard origin/main # somebody pushed meanwhile: count again on top
+          done
+      - name: Make the page
+        if: steps.count.outputs.changed || github.event_name != 'schedule'
+        run: |
+          mkdir _site
+          node kit/film.mjs track --page _site/index.html
+          cp syllabus/videos.csv syllabus/concepts.csv _site/
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.count.outputs.changed || github.event_name != 'schedule'
+      - id: publish
+        uses: actions/deploy-pages@v4
+        if: steps.count.outputs.changed || github.event_name != 'schedule'

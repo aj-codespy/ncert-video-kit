@@ -10,7 +10,7 @@
   - Square Numbers
   - Cubic Numbers
   - A Pinch of History
-- `8-hegp1-02` **Power Play**
+- `8-hegp1-02` 🎬 **Power Play** · *How Many Folds to Reach the Moon?*
   - Experiencing the Power Play
   - Exponential Notation and Operations
   - The Other Side of Powers
@@ -36,7 +36,7 @@
   - Special Cases of the Distributive Property
   - Mind the Mistake, Mend the Mistake
   - This Way or That Way, All Ways Lead to the Bay
-- `8-hegp1-07` **Proportional Reasoning-1**
+- `8-hegp1-07` 🎬 **Proportional Reasoning-1** · *How One Plus Sign Ruined the Party*
   - Observing Similarity in Change
   - Ratios
   - Ratios in their Simplest Form
@@ -50,11 +50,11 @@
 
 [Official book](https://ncert.nic.in/textbook.php?hegp2=0-7) · First Edition December 2025 Pausha 1947
 
-- `8-hegp2-01` **Fractions in Disguise**
+- `8-hegp2-01` 🎬 **Fractions in Disguise** · *Why Isn't Fifty Percent Off, Twice, Free?*
   - Fractions as Percentages
   - Percentage of Some Quantity
   - Using Percentages
-- `8-hegp2-02` **The Baudhayana-Pythagoras Theorem**
+- `8-hegp2-02` 🎬 **The Baudhayana-Pythagoras Theorem** · *How Do You Add Two Squares of Barfi?*
   - Doubling a Square
   - Halving a Square
   - Hypotenuse of an Isosceles Right Triangle
@@ -95,64 +95,64 @@
 [Official book](https://ncert.nic.in/textbook.php?hecu1=0-13) · Reprint 2026-27
 
 - `8-hecu1-01` **Exploring the Investigative World of Science**
-- `8-hecu1-02` **The Invisible Living World: Beyond Our Naked Eye**
+- `8-hecu1-02` 🎬 **The Invisible Living World: Beyond Our Naked Eye** · *The Night Shift in Your Kitchen*
   - What Is a Cell?
   - What Are the Levels of Organisation in the Body of a Living Organism?
   - What Are Microorganisms?
   - How Are We Connected to Microbes?
   - Why Is Cell Considered to Be a Basic Unit of Life?
-- `8-hecu1-03` **Health: The Ultimate Treasure**
+- `8-hecu1-03` 🎬 **Health: The Ultimate Treasure** · *Your Body Has a Fire Drill*
   - Health: Is It More Than Not Falling Sick?
   - How Can We Stay Healthy?
   - How Do We Know That We Are Unwell?
   - Diseases: What Are the Causes and Types?
   - How to Prevent and Control Diseases?
-- `8-hecu1-04` **Electricity: Magnetic and Heating Effects**
+- `8-hecu1-04` 🎬 **Electricity: Magnetic and Heating Effects** · *How Does a Giant Magnet Let Go?*
   - Does an Electric Current Have a Magnetic Effect?
   - Does a Current Carrying Wire Get Hot?
   - How Does a Battery Generate Electricity?
-- `8-hecu1-05` **Exploring Forces**
+- `8-hecu1-05` 🎬 **Exploring Forces** · *The Day Friction Quit*
   - What Is a Force?
   - What Can a Force Do to the Objects on Which It Is Applied?
   - Are Forces an Interaction Between Two or More Objects?
   - What Are the Different Types of Forces?
   - Weight and Its Measurement
   - Floating and Sinking
-- `8-hecu1-06` **Pressure, Winds, Storms, and Cyclones**
+- `8-hecu1-06` 🎬 **Pressure, Winds, Storms, and Cyclones** · *You Have Never Sucked Up a Drink*
   - Pressure
   - Pressure Exerted by Air
   - Formation of Wind
   - High-Speed Winds Result in Lowering of Air Pressure
   - Storms, Thunderstorms, and Lightning
   - Cyclone
-- `8-hecu1-07` **Particulate Nature of Matter**
+- `8-hecu1-07` 🎬 **Particulate Nature of Matter** · *How Does Dinner Find Your Nose?*
   - What Is Matter Composed of?
   - What Decides Different States of Matter?
   - How Does the Interparticle Spacing Differ in the Three States of Matter?
   - How Particles Move in Different States of Matter?
-- `8-hecu1-08` **Nature of Matter: Elements, Compounds, and Mixtures**
+- `8-hecu1-08` 🎬 **Nature of Matter: Elements, Compounds, and Mixtures** · *Why Does Water Put Out Fire, When Its Parts Feed It?*
   - What Are Mixtures?
   - What Are Pure Substances?
   - What Are the Types of Pure Substances?
   - How Do We Use Elements, Compounds, and Mixtures?
   - What Are Minerals?
-- `8-hecu1-09` **The Amazing World of Solutes, Solvents, and Solutions**
+- `8-hecu1-09` 🎬 **The Amazing World of Solutes, Solvents, and Solutions** · *Why Does a Warm Fizzy Drink Go Flat?*
   - What Are Solute, Solvent, and Solution?
   - How Much Solute Can a Fixed Amount of Solvent Dissolve?
   - Solubility of Gases
   - Why Do Objects Float or Sink in Water?
   - What Is Density?
-- `8-hecu1-10` **Light: Mirrors and Lenses**
+- `8-hecu1-10` 🎬 **Light: Mirrors and Lenses** · *Why Does a Spoon Turn You Upside Down?*
   - What Are Spherical Mirrors?
   - What Are the Characteristics of Images Formed by Spherical Mirrors?
   - What Are the Laws of Reflection?
   - What Is a Lens?
-- `8-hecu1-11` **Keeping Time with the Skies**
+- `8-hecu1-11` 🎬 **Keeping Time with the Skies** · *Who Keeps Eating the Moon?*
   - How Does the Moon’s Appearance Change and Why?
   - How Did Calendars Come into Existence?
   - Are Festivals Related to Astronomical Phenomena?
   - Why Do We Launch Artificial Satellites in Space?
-- `8-hecu1-12` **How Nature Works in Harmony**
+- `8-hecu1-12` 🎬 **How Nature Works in Harmony** · *How Does a Fish Grow a Flower?*
   - How Do We Experience and Interpret Our Surroundings?
   - Who All Live Together in Nature?
   - Does Every Organism in a Community Matter?
@@ -180,9 +180,9 @@
 - `8-hees1-02` **Reshaping India’s Political Map**
 - `8-hees1-03` **The Rise of the Marathas**
 - `8-hees1-04` **The Colonial Era in India**
-- `8-hees1-05` **Universal Franchise and India’s Electoral System**
+- `8-hees1-05` 🎬 **Universal Franchise and India’s Electoral System** · *Why Build a Polling Station for One Person?*
 - `8-hees1-06` **The Parliamentary System: Legislature and Executive**
-- `8-hees1-07` **Factors of Production**
+- `8-hees1-07` 🎬 **Factors of Production** · *How Many People Make One Cupcake?*
 
 </details>
 
@@ -256,7 +256,7 @@
 - `8-hsde1-10` **सन्निमित्ते वरं त्यागः (क-भागः)**
 - `8-hsde1-11` **सन्निमित्ते वरं त्यागः (ख-भागः)**
 - `8-hsde1-12` **सम्यग्वर्णप्रयोगेण ब्रह्मलोके महीयते**
-- `8-hsde1-13` **वर्णोच्चारण-शिक्षा १**
+- `8-hsde1-13` 🎬 **वर्णोच्चारण-शिक्षा १** · *Why Can't a Puppet Say Papa?*
 
 </details>
 

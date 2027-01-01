@@ -18,7 +18,7 @@ npm run film -- <step> ...
     taken [class 7]               chapters that already have a film, here or on another branch
     track [class 9 science]       how many videos are made, going on and still to make  (one subject: every video and concept)
     next  [class 9 science]       what to make next, the most wanted first
-    track --refresh [--library f] look at every branch again and bring films.json and both lists up to date
+    track --refresh [--library f] (GitHub does this by itself) look at every branch again and bring films.json and both lists up to date
     track --page tracker.html     the whole map as one page to search, for the browser
 
   Make it (each step says what it spent)
@@ -43,7 +43,8 @@ npm run film -- <step> ...
 
     status   my-film              what is done and what comes next
     card     my-film [--json]     the library card: class, subject, chapter, concept, mistake, tags, bucket (free)
-    done     my-film              mark the chapter as made in the syllabus
+    share    my-film              save the film so far to GitHub: the team's tracker shows that you are on it
+    done     my-film              it is finished: saves it to GitHub, and the team's tracker marks it as made  (--local: no push)
     tidy     [my-film]            free disk space; never touches sheets, voice or music
     only     my-film              keep only this film, the starter and torch-chain in the folder  (only --all brings the others back)
 `;
@@ -135,7 +136,7 @@ async function start(id, slug) {
       .replace(/(What most students believe before watching:)/, (x) => x + (v?.concepts.some((c) => c.mistake) ? ' ' + v.concepts.filter((c) => c.mistake).map((c) => c.mistake).join('. ') + '.' : '')),
   );
   console.log(
-    `✓ films/${slug}\n\nNext: read the chapter (${c.book.page}), fill in films/${slug}/brief.md, then write films/${slug}/script.txt.\nHow to do both well: docs/CONCEPT.md`,
+    `✓ films/${slug}\n\nNext: read the chapter (${c.book.page}), fill in films/${slug}/brief.md, then write films/${slug}/script.txt.\nTell the team it is yours: npm run film -- share ${slug}\nHow to do both well: docs/CONCEPT.md`,
   );
   if (c.class < 7) console.log('\n! The project is making films for Classes 7 to 12 at the moment (docs/HANDOFF.md). Check that this one is wanted.');
   if (v?.films.length) console.log(`\n! This video already has a film: ${v.films.map((f) => f.film).join(', ')}.`);
@@ -204,8 +205,23 @@ const steps = {
   track: async () => {
     const t = await import('./track.mjs');
     if (flags.refresh || flags.library) {
-      const n = Object.values(t.refresh(typeof flags.library === 'string' ? flags.library : undefined)).map((f) => f.stage);
+      let from = typeof flags.library === 'string' ? flags.library : undefined;
+      if (from === 'online') {
+        const l = await import('./library.mjs');
+        from = undefined;
+        if (!l.connected()) console.log('? The video library is not connected: films that are only there are not counted.');
+        else
+          try {
+            from = l.rows(await l.shelf());
+            console.log(`✓ ${from.length} films found in the video library`);
+          } catch (e) {
+            // the branches still count when the library is away
+            console.log(`${process.env.CI ? '::warning::' : '? '}${e.message}`);
+          }
+      }
+      const n = Object.values(t.refresh(from)).map((f) => f.stage);
       t.save();
+      (await import('./syllabus.mjs')).browse();
       console.log(`✓ ${n.length} films: ${Object.entries(t.STAGES).filter(([k]) => n.includes(k)).map(([k, v]) => `${n.filter((x) => x === k).length} ${v.toLowerCase()}`).join(', ')}. Run git fetch first to see the newest branches.`);
     } else if (flags.page) {
       const f = typeof flags.page === 'string' ? flags.page : 'tracker.html';
@@ -236,11 +252,20 @@ const steps = {
     only(f);
     console.log(`✓ films/ now holds only ${f.join(', ')}, _starter and torch-chain. The others are safe in git: npm run film -- only --all brings them back.`);
   },
+  share: async () => {
+    const no = (await import('./track.mjs')).share(open(name).name, `film: ${name}, work so far`);
+    console.log(no ? `✗ Not on GitHub:\n${no}` : '✓ On GitHub. The tracker shows within minutes how far this film is.');
+    if (no) process.exitCode = 1;
+  },
   done: async () => {
     const f = open(name);
     if (!f.conf.chapter) stop('film.json has no "chapter".');
-    (await import('./syllabus.mjs')).setVideo(f.conf.chapter, {title: f.conf.title, status: 'made', film: f.name});
-    (await import('./track.mjs')).finished(f);
+    const t = await import('./track.mjs');
+    t.finished(f);
+    if (flags.local) return console.log(`✓ films/${f.name}/film.json says it is finished. Commit and push it: the tracker reads it from GitHub.`);
+    const no = t.share(f.name, `film: ${f.name} is finished`);
+    console.log(no ? `✗ Finished, but it is not on GitHub yet, so the team does not see it:\n${no}\nPush the branch yourself, or ask for write access.` : '✓ Finished and on GitHub. The tracker marks it as made within minutes.');
+    if (no) process.exitCode = 1;
   },
 };
 

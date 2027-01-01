@@ -13,7 +13,7 @@
 - `2-bejm1-05` **Playing with Lines**
 - `2-bejm1-06` **Decoration for Festival**
 - `2-bejm1-07` **Rani’s Gift**
-- `2-bejm1-08` **Grouping and Sharing**
+- `2-bejm1-08` 🎬 **Grouping and Sharing** · *How Many Socks Do Three Yaks Need?*
 - `2-bejm1-09` **Which Season is it?**
 - `2-bejm1-10` **Fun at the Fair**
 - `2-bejm1-11` **Data Handling**

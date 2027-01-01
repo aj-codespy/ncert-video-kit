@@ -9,8 +9,8 @@
 - `1-aejm1-01` **Finding the Furry Cat! (Pre-number Concepts)**
 - `1-aejm1-02` **What is Long? What is Round? (Shapes)**
 - `1-aejm1-03` **Mango Treat (Numbers 1 to 9)**
-- `1-aejm1-04` **Making 10 (Numbers 10 to 20)**
-- `1-aejm1-05` **How Many? (Addition and Subtraction of Single Digit Numbers)**
+- `1-aejm1-04` 🎬 **Making 10 (Numbers 10 to 20)** · *How Do You Count Ducks That Won't Stand Still?*
+- `1-aejm1-05` 🎬 **How Many? (Addition and Subtraction of Single Digit Numbers)** · *How Many Can Fit in the Lift?*
 - `1-aejm1-06` **Vegetable Farm (Addition and Subtraction up to 20)**
 - `1-aejm1-07` **Lina’s Family (Measurement)**
 - `1-aejm1-08` **Fun with Numbers (Numbers 21 to 99)**

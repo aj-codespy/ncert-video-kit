@@ -50,7 +50,7 @@ export function card(film) {
   };
   const v = planned(film.name, c.id);
   // a library takes about 20 tags: the film's own exam words come before the long list of search words
-  d.tags = tags(c, [d.topic, ...(film.conf.tags || []), ...(film.conf.mustSay || []), ...(v ? v.concepts.flatMap((x) => x.keywords) : [])].filter(Boolean), [`language-${d.language}`]);
+  d.tags = tags(c, [d.topic, ...(film.conf.tags || []), ...(film.conf.mustSay || []), ...(v ? v.concepts.flatMap((x) => x.keywords) : [])].filter(Boolean), [`language-${d.language}`, ...(v ? [v.id] : [])]);
   const missing = [
     !d.topic && 'topic: add "topic" to film.json, spelled as in `show ' + c.id + '`',
     !d.concept && 'concept: fill in "The one idea" in brief.md',

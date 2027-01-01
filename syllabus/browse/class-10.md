@@ -32,7 +32,7 @@
   - Trigonometric Ratios
   - Trigonometric Ratios of Some Specific Angles
   - Trigonometric Identities
-- `10-jemh1-09` **Some Applications of Trigonometry**
+- `10-jemh1-09` 🎬 **Some Applications of Trigonometry** · *How Tall Is a Tower You Cannot Climb?*
   - Heights and Distances
 - `10-jemh1-10` **Circles**
   - Tangent to a Circle
@@ -91,7 +91,7 @@
   - Reflection of Light
   - Spherical Mirrors
   - Refraction of Light
-- `10-jesc1-10` **The Human Eye and the Colourful World**
+- `10-jesc1-10` 🎬 **The Human Eye and the Colourful World** · *The Sun That Was Not There*
   - The Human Eye
   - Defects of Vision and Their Correction
   - Refraction of Light through a Prism
@@ -150,7 +150,7 @@
   - The Salt March and the Civil Disobedience Movement
   - The Limits of Civil Disobedience
   - The Sense of Collective Belonging
-- `10-jess3-03` **The Making of a Global World**
+- `10-jess3-03` 🎬 **The Making of a Global World** · *Is Your Samosa Really Indian?*
   - The Pre-modern World
   - Silk Routes Link the World
   - Food Travels: Spaghetti and Potato
@@ -232,7 +232,7 @@
   - Conservation of Forest and Wildlife in India
   - Types and Distribution of Forest and Wildlife Resources
   - Community and Conservation
-- `10-jess1-03` **Water Resources**
+- `10-jess1-03` 🎬 **Water Resources** · *Who Does a River Belong To?*
 - `10-jess1-04` **Agriculture**
 - `10-jess1-05` **Minerals and Energy Resources**
   - Ferrous Minerals
@@ -277,7 +277,7 @@
   - Majoritarianism in Sri Lanka
   - Accommodation in Belgium
   - Forms of power-sharing
-- `10-jess4-02` **Federalism**
+- `10-jess4-02` 🎬 **Federalism** · *Who Is in Charge of This Lamp?*
   - What is federalism?
   - What makes India a federal country?
   - How is federalism practised?
@@ -338,7 +338,7 @@
   - Factors That Have Enabled Globalisation
   - Impact of Globalisation in India
   - The Struggle for a Fair Globalisation
-- `10-jess2-05` **Consumer Rights**
+- `10-jess2-05` 🎬 **Consumer Rights** · *What Can You Do When the New Phone Is a Brick?*
 
 </details>
 
@@ -390,7 +390,7 @@
 
 - `10-jewe2-01` **A Letter to God**
 - `10-jewe2-02` **Nelson Mandela: Long Walk to Freedom**
-- `10-jewe2-03` **Two Stories about Flying**
+- `10-jewe2-03` 🎬 **Two Stories about Flying** · *Who Is Hiding in This Sentence?*
 - `10-jewe2-04` **From the Diary of Anne Frank**
 - `10-jewe2-05` **Glimpses of India**
 - `10-jewe2-06` **Mijbil the Otter**

@@ -15,7 +15,7 @@
   - Comparing Fractions: Same Numerator
   - Fractions Greater Than 1
   - Comparing Fractions With Reference to 1 (a whole)
-- `5-eemm1-03` **Angles as Turns**
+- `5-eemm1-03` 🎬 **Angles as Turns** · *What Does This Grumpy Door Want?*
   - Angle Measuring Tool
 - `5-eemm1-04` **We the Travellers: II**
   - Making Sums Equal
@@ -33,7 +33,7 @@
   - Relationships between Different Units
   - Adding and Subtracting Lengths
   - Multiplying and Dividing Lengths
-- `5-eemm1-06` **The Dairy Farm**
+- `5-eemm1-06` 🎬 **The Dairy Farm** · *The Goat Ate the Bill! How Much Butter Is There?*
   - Order of Numbers in Multiplication
   - Patterns in Multiplication by 10s and 100s
   - Many Ways to Multiply
@@ -78,7 +78,7 @@
 
 [Official book](https://ncert.nic.in/textbook.php?eeev1=0-10) · Reprint 2026-27
 
-- `5-eeev1-01` **Water: The Essence of Life**
+- `5-eeev1-01` 🎬 **Water: The Essence of Life** · *It Rained All Night. Why Is the Well Dry?*
   - Water has Different Forms
   - Water Cycle
   - Groundwater
@@ -87,7 +87,7 @@
   - Life in Water
   - Types of Plants in Water
 - `5-eeev1-02` **Journey of a River**
-- `5-eeev1-03` **The Mystery of Food**
+- `5-eeev1-03` 🎬 **The Mystery of Food** · *Why Is My Sandwich Wearing a Fur Coat?*
   - Food Spoilage
   - My Food, My Pride
   - Chew Right!
@@ -105,7 +105,7 @@
   - What We do Matters!
 - `5-eeev1-05` **Our Vibrant Country**
 - `5-eeev1-06` **Some Unique Places**
-- `5-eeev1-07` **Energy: How Things Work**
+- `5-eeev1-07` 🎬 **Energy: How Things Work** · *Who Is Turning the Giant Wheel?*
 - `5-eeev1-08` **Clothes: How Things are Made**
 - `5-eeev1-09` **Rhythms of Nature**
 - `5-eeev1-10` **Earth: Our Shared Home**

@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
-import {ROOT, read, allChapters, stop} from './lib.mjs';
+import {ROOT, read, write, allChapters, stop} from './lib.mjs';
 import {slug, bucket} from './card.mjs';
 
 const at = (...p) => path.join(ROOT, 'syllabus', ...p),
@@ -54,7 +54,7 @@ export function stageOf(files, blank) {
 }
 
 /** looks at every branch this copy knows and writes syllabus/films.json. A film that was marked as made stays made.
- *  library: a JSON list of finished films [{film, title, chapterId, topic, length}], kept wherever your videos are kept */
+ *  library: finished films [{film, title, chapterId, topic, length, video}], or the name of a JSON file with them */
 export function refresh(library) {
   const git = (...a) => spawnSync('git', a, {cwd: ROOT, encoding: 'utf8', maxBuffer: 2e8}).stdout || '';
   const old = fs.existsSync(at('films.json')) ? films() : {},
@@ -69,44 +69,71 @@ export function refresh(library) {
       if (m[2] === '_starter') blank.add(m[1]);
       else ((seen[m[2]] ||= {})[ref] ||= {})[m[3]] = m[1];
     }
-  const text = {};
+  const text = {},
+    chapters = new Set(allChapters().map((c) => c.id));
+  // one broken file on somebody's branch must not stop the count for everybody
+  const conf = (id) => {
+    try {
+      return (text[id] ||= JSON.parse(git('cat-file', 'blob', id))) || {};
+    } catch {
+      return (text[id] = {});
+    }
+  };
   for (const [film, on] of Object.entries(seen)) {
     const rows = Object.entries(on)
       .filter(([, f]) => f['film.json'])
       .map(([ref, f]) => ({ref, f, stage: stageOf(f, blank), own: ref.endsWith('/film/' + film)}))
       .sort((a, b) => RANK.indexOf(b.stage) - RANK.indexOf(a.stage) || b.own - a.own);
     if (!rows.length) continue;
-    const top = rows[0],
-      conf = JSON.parse((text[top.f['film.json']] ||= git('cat-file', 'blob', top.f['film.json'])) || '{}');
-    if (!conf.chapter || /-demo$/.test(film)) continue;
-    out[film] = {title: conf.title, chapter: conf.chapter, topic: conf.topic || '', ...(conf.video ? {video: conf.video} : {}), stage: top.stage, branch: top.ref === 'HEAD' ? 'main' : top.ref.replace(/^refs\/(remotes\/[^/]+|heads)\//, '')};
+    // `done` writes it into the film's own folder, so that it counts from any branch. The name is in it: a copied folder is not done
+    const done = rows.find((r) => conf(r.f['film.json']).done?.film === film),
+      top = done || rows[0],
+      c = conf(top.f['film.json']);
+    if (!chapters.has(c.chapter) || /-demo$/.test(film)) continue;
+    out[film] = {...about(c, film), stage: done ? 'made' : top.stage, ...(done && c.done.length ? {length: String(c.done.length)} : {}), branch: top.ref === 'HEAD' ? 'main' : top.ref.replace(/^refs\/(remotes\/[^/]+|heads)\//, '')};
   }
   // only HEAD's own branch name is unknown above; a film in a folder that is not committed yet still counts
   for (const d of fs.readdirSync(path.join(ROOT, 'films')).filter((x) => !/^(_|zz-)|-demo$/.test(x) && !out[x])) {
     const f = path.join(ROOT, 'films', d, 'film.json');
     if (!fs.existsSync(f)) continue;
-    const conf = read(f);
-    if (conf.chapter) out[d] = {title: conf.title, chapter: conf.chapter, topic: conf.topic || '', ...(conf.video ? {video: conf.video} : {}), stage: 'started', branch: 'not committed'};
+    const c = read(f);
+    if (chapters.has(c.chapter)) out[d] = {...about(c, d), stage: 'started', branch: 'not committed'};
   }
   for (const [film, o] of Object.entries(old)) if (o.stage === 'made') out[film] = {...out[film], ...o};
-  for (const x of library ? read(library) : [])
-    out[x.film] = {...(out[x.film] || {}), title: x.title, chapter: x.chapterId, topic: out[x.film]?.topic || x.topic || '', stage: 'made', ...(x.length ? {length: x.length} : {})};
+  for (const x of typeof library === 'string' ? read(library) : library || [])
+    out[x.film] = {...(x.video ? {video: x.video} : {}), ...(out[x.film] || {}), title: x.title, chapter: x.chapterId, topic: out[x.film]?.topic || x.topic || '', stage: 'made', ...(x.length ? {length: x.length} : {})};
   const sorted = Object.fromEntries(Object.entries(out).sort(([a], [b]) => a.localeCompare(b)));
   fs.writeFileSync(at('films.json'), JSON.stringify(sorted, null, 1) + '\n');
   attach(sorted);
   return sorted;
 }
 
-/** `done my-film`: made, and it stays made */
+const about = (c, film) => ({title: String(c.title || film), chapter: c.chapter, topic: String(c.topic || ''), ...(c.video ? {video: String(c.video)} : {})});
+
+/** `done my-film`: says so in the film's own folder. The tracker on GitHub reads it there and does the rest */
 export function finished(film) {
-  const F = films(),
-    T = fs.existsSync(film.at('data/timing.json')) ? read(film.at('data/timing.json')) : null,
+  const T = fs.existsSync(film.at('data/timing.json')) ? read(film.at('data/timing.json')) : null,
     l = T && !T.draft ? `${Math.floor(T.length / 60)}:${String(Math.round(T.length % 60)).padStart(2, '0')}` : '';
-  F[film.name] = {...F[film.name], title: film.conf.title, chapter: film.conf.chapter, topic: film.conf.topic || '', ...(film.conf.video ? {video: film.conf.video} : {}), stage: 'made', ...(l ? {length: l} : {})};
-  const sorted = Object.fromEntries(Object.entries(F).sort(([a], [b]) => a.localeCompare(b)));
-  fs.writeFileSync(at('films.json'), JSON.stringify(sorted, null, 1) + '\n');
-  attach(sorted);
-  save();
+  write(film.at('film.json'), {...read(film.at('film.json')), done: {film: film.name, on: new Date().toISOString().slice(0, 10), ...(l ? {length: l} : {})}});
+}
+/** sends a film's folder to GitHub, so that everybody sees how far it is. From main it goes to a branch of its own. Gives back what went wrong, or '' */
+export function share(film, message) {
+  const git = (...a) => spawnSync('git', a, {cwd: ROOT, encoding: 'utf8', maxBuffer: 1e8}),
+    dir = `films/${film}`;
+  let here = git('rev-parse', '--abbrev-ref', 'HEAD').stdout?.trim();
+  if (!here || git('remote', 'get-url', 'origin').status) return 'This copy has no GitHub address.';
+  if (here === 'main' || here === 'HEAD') {
+    const b = git('checkout', '-q', '-b', (here = `film/${film}`));
+    if (b.status) return b.stderr.trim();
+  }
+  const a = git('add', '--', dir);
+  if (a.status) return a.stderr.trim();
+  if (git('diff', '--cached', '--quiet', '--', dir).status) {
+    const c = git('commit', '-q', '-m', message, '--', dir);
+    if (c.status) return c.stderr.trim() || c.stdout.trim();
+  }
+  const p = git('-c', 'http.postBuffer=157286400', 'push', '-u', 'origin', `HEAD:refs/heads/${here}`);
+  return p.status ? p.stderr.trim().split('\n').slice(-3).join('\n') : '';
 }
 /** the planned video a film makes: {v, ch} or nothing */
 export function planned(film, chapter) {
@@ -120,6 +147,13 @@ function attach(F) {
   const maps = Array.from({length: 12}, (_, i) => plan(i + 1));
   maps.forEach((m) => Object.values(m.chapters).forEach((c) => c.videos.forEach((v) => (v.films || []).forEach((f) => known.add(f)))));
   const touched = new Set();
+  // a film whose branch was deleted before it was finished: its video is free again
+  maps.forEach((m, i) => Object.values(m.chapters).forEach((c) => c.videos.forEach((v) => {
+    if (!v.films?.some((f) => !F[f])) return;
+    v.films = v.films.filter((f) => F[f]);
+    if (!v.films.length) delete v.films;
+    touched.add(i + 1);
+  })));
   for (const [film, x] of Object.entries(F).filter(([f]) => !known.has(f))) {
     const c = +x.chapter.split('-')[0],
       ch = maps[c - 1]?.chapters[x.chapter];
@@ -255,7 +289,7 @@ export function page(file, links = {}) {
       c: v.concepts.map((x) => ({i: x.id, n: x.name, l: x.learn, m: x.mistake, o: (x.topics || []).map((i) => c.topics[i - 1]), w: x.keywords})),
     });
   }
-  const day = new Date().toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata'});
+  const day = new Date().toLocaleString('en-GB', {day: 'numeric', month: 'long', year: 'numeric', hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata'}) + ' (India)';
   const data = `window.DAY = ${JSON.stringify(day)};\nwindow.slug = ${slug};\nwindow.CHAPTERS = [\n${[...chapters.values()].map((c) => JSON.stringify(c)).join(',\n').replace(/</g, '\\u003c')}\n];`;
   fs.mkdirSync(path.dirname(file), {recursive: true});
   fs.writeFileSync(file, fs.readFileSync(path.join(ROOT, 'kit/style/tracker.html'), 'utf8').replace('/* DATA */', () => data));

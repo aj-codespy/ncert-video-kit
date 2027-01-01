@@ -49,7 +49,7 @@ dl{margin:0;display:grid;gap:12px}dt{font-weight:700}dd{margin:0;max-width:72ch}
 .tags{font-size:14px;color:var(--soft);overflow-wrap:anywhere}
 .row{display:flex;flex-wrap:wrap;gap:8px}
 code{font:14px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
-footer{padding-block:0 40px;font-size:14px;color:var(--soft)}
+footer a{color:var(--made)}footer{padding-block:0 40px;font-size:14px;color:var(--soft)}
 #more{margin:28px auto 0;display:flex;font-weight:700}
 @media(max-width:640px){nav{position:static}select{flex:1 1 44%}summary{grid-template-columns:15px minmax(0,1fr)}summary em{grid-column:2;text-align:start}.in2{padding-left:0}#map{gap:9px 10px}}
 </style>
@@ -70,7 +70,7 @@ footer{padding-block:0 40px;font-size:14px;color:var(--soft)}
 <input id="q" type="search" placeholder="Search chapter, concept or exam word" aria-label="Search">
 </div></nav>
 <main><p id="now" class="soft" aria-live="polite"></p><div id="list"></div><button id="more" class="b" type="button">Show more</button></main>
-<footer id="foot"></footer>
+<footer><p id="foot"></p><p id="get" hidden><a href="videos.csv">All videos for a spreadsheet</a> · <a href="concepts.csv">All concepts</a></p></footer>
 <div id="tip"></div>
 <script>
 /* DATA */
@@ -126,9 +126,11 @@ $('more').addEventListener('click',()=>{const open=[...document.querySelectorAll
 $('list').addEventListener('toggle',e=>{const d=e.target;if(d.open&&d.children.length<2)d.insertAdjacentHTML('beforeend',inside(byId.get(d.id)))},true);
 $('list').addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const v=byId.get(b.dataset.copy);try{await navigator.clipboard.writeText(tags(v.h,[...v.c.map(k=>k.n),...v.c.flatMap(k=>k.w)]).join(', '));b.textContent='Copied'}catch{b.textContent='Select the tags above to copy'}});
 const films=V.flatMap(v=>(v.f||[]).filter(f=>f.s=='Made')).length,blind=C.filter(c=>c.r=='title').length,mem=C.filter(c=>c.r=='known').length;
-$('foot').textContent=`Counted on ${window.DAY}. ${N(films)} finished films cover the ${N(T.made)} videos marked as made: two films can teach the same thing.${blind+mem?` ${N(blind)} chapters were planned from their title only and ${N(mem)} from general knowledge, because the book could not be opened; choose "Chapter not read yet" to see them.`:''} Books and chapters follow the official list at ncert.nic.in. High is the short list to make first; Classes 1 to 6 have their own order. The plan of videos is a suggestion: read the chapter before you write a script.`;
+$('foot').textContent=`Last counted on ${window.DAY}. ${N(films)} finished films cover the ${N(T.made)} videos marked as made: two films can teach the same thing.${blind+mem?` ${N(blind)} chapters were planned from their title only and ${N(mem)} from general knowledge, because the book could not be opened; choose "Chapter not read yet" to see them.`:''} Books and chapters follow the official list at ncert.nic.in. High is the short list to make first; Classes 1 to 6 have their own order. The plan of videos is a suggestion: read the chapter before you write a script.`;
 let was={};try{was=JSON.parse(localStorage.ncertTracker2||'{}')}catch{}
 const m=location.hash.match(/^#class-(\d+)$/);set(m?{cls:m[1]}:{cls:was.cls??'7-12',sub:was.sub||'',st:was.st??'to make',pr:was.pr??'1',ord:was.ord??'p',q:was.q||''});
+// online the page looks now and then whether there is a newer one
+if(location.protocol=='https:'){$('get').hidden=!/github\.io$/.test(location.hostname);let tag,last=Date.now();const ask=async()=>{if(document.hidden||Date.now()-last<120000)return;last=Date.now();try{const r=await fetch(location.pathname,{method:'HEAD',cache:'no-cache'}),t=r.headers.get('etag');if(!r.ok||!t)return;if(tag&&t!=tag&&!document.querySelector('details[open]'))location.reload();else tag??=t}catch{}};last=0;ask();setInterval(ask,60000);addEventListener('visibilitychange',ask)}
 addEventListener('hashchange',()=>{const m=location.hash.match(/^#class-(\d+)$/);if(m){set({cls:m[1],sub:'',q:'',st:'',pr:''});go()}});
 }
 </script>

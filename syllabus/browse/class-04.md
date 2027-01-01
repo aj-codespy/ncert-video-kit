@@ -16,7 +16,7 @@
 - `4-demm1-08` **Weigh it, Pour it**
 - `4-demm1-09` **Equal Groups**
 - `4-demm1-10` **Elephants,Tigers, and Leopards**
-- `4-demm1-11` **Fun with Symmetry**
+- `4-demm1-11` 🎬 **Fun with Symmetry** · *Where Is the Other Half of the Tiger?*
 - `4-demm1-12` **Ticking Clocks and Turning Calendar**
 - `4-demm1-13` **The Transport Museum**
 - `4-demm1-14` **Data Handling**
@@ -33,10 +33,10 @@
 - `4-deev1-04` **Growing up with Nature**
 - `4-deev1-05` **Food for Health**
 - `4-deev1-06` **Happy and Healthy Living**
-- `4-deev1-07` **How Things Work**
+- `4-deev1-07` 🎬 **How Things Work** · *Why Does the Snail's Boat Keep Sinking?*
 - `4-deev1-08` **How Things are Made**
 - `4-deev1-09` **Different Lands, Different Lives**
-- `4-deev1-10` **Our Sky**
+- `4-deev1-10` 🎬 **Our Sky** · *Who Stole the Snowman's Shade?*
 
 </details>
 

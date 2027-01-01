@@ -13,12 +13,12 @@
 - `3-cemm1-05` **Fun with Shapes**
 - `3-cemm1-06` **House of Hundreds – I**
 - `3-cemm1-07` **Raksha Bandhan**
-- `3-cemm1-08` **Fair Share**
+- `3-cemm1-08` 🎬 **Fair Share** · *Is It Really Half?*
 - `3-cemm1-09` **House of Hundreds – II**
 - `3-cemm1-10` **Fun at Class Party!**
 - `3-cemm1-11` **Filling and Lifting**
 - `3-cemm1-12` **Give and Take**
-- `3-cemm1-13` **Time Goes On**
+- `3-cemm1-13` 🎬 **Time Goes On** · *Is It Ready Yet?*
 - `3-cemm1-14` **The Surajkund Fair**
 
 </details>
@@ -31,14 +31,14 @@
 - `3-ceev1-02` **Going to the Mela**
 - `3-ceev1-03` **Celebrating Festivals**
 - `3-ceev1-04` **Getting to Know Plants**
-- `3-ceev1-05` **Plants and Animals Live Together**
+- `3-ceev1-05` 🎬 **Plants and Animals Live Together** · *Who Sewed This Leaf?*
 - `3-ceev1-06` **Living in Harmony**
 - `3-ceev1-07` **Water: A Precious Gift**
 - `3-ceev1-08` **Food We Eat**
 - `3-ceev1-09` **Staying Healthy and Happy**
 - `3-ceev1-10` **This World of Things**
 - `3-ceev1-11` **Making Things**
-- `3-ceev1-12` **Taking Charge of Waste**
+- `3-ceev1-12` 🎬 **Taking Charge of Waste** · *What Do You Feed a Dustbin?*
 
 </details>
 

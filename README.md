@@ -4,6 +4,8 @@ Turn an NCERT chapter into a two-to-four-minute animated lesson that a student w
 
 **New films are being made for Classes 7 to 12, in every subject.** The syllabus tree covers Classes 1 to 12.
 
+**[The live tracker](https://aj-codespy.github.io/ncert-video-kit/)** shows every planned video: made, in progress, still to make, and what to make first. It updates itself.
+
 **Going to make some? Start with [docs/HANDOFF.md](docs/HANDOFF.md):** set-up, costs, who approves what, how to claim a chapter, and when a film is done.
 
 ![Frames from the example film](docs/example.jpg)

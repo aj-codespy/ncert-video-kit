@@ -5,7 +5,12 @@ import {spawnSync} from 'node:child_process';
 import {ROOT, read, allChapters, stop} from './lib.mjs';
 
 const VIDEOS = path.join(ROOT, 'syllabus/videos.json');
-export const videos = () => read(VIDEOS);
+/** chapters with a finished film: those in videos.json, and every made film the tracker knows */
+export const videos = () => {
+  const v = {};
+  for (const [film, f] of Object.entries(read(path.join(ROOT, 'syllabus/films.json')))) if (f.stage === 'made') v[f.chapter] ||= {title: f.title, status: 'made', film};
+  return {...read(VIDEOS), ...v};
+};
 const mark = (v) => ({made: '🎬 ', making: '🛠 '})[v?.status] || '';
 
 /** every film in films/, and those that only exist on another branch this copy knows about: [{film, title, chapter, topic, where}] */
@@ -122,14 +127,4 @@ export function browse(check) {
   fs.mkdirSync(path.join(ROOT, 'syllabus/browse'), {recursive: true});
   for (const [p, s] of old) fs.writeFileSync(path.join(ROOT, p), s);
   console.log(`✓ ${old.length} page(s) updated`);
-}
-
-export function setVideo(id, entry) {
-  const v = videos();
-  v[id] = entry;
-  fs.writeFileSync(
-    VIDEOS,
-    JSON.stringify(Object.fromEntries(Object.entries(v).sort(([a], [b]) => a.localeCompare(b, 'en', {numeric: true}))), null, 1) + '\n',
-  );
-  browse();
 }

@@ -50,7 +50,7 @@
   - Area of a Triangle
   - Squaring a Rectangle
   - Area of a Circle
-- `9-iemh1-07` **The Mathematics of Maybe: Introduction to Probability**
+- `9-iemh1-07` 🎬 **The Mathematics of Maybe: Introduction to Probability** · *Five Heads in a Row. Is Tails Due?*
   - What is Probability?
   - Measuring Probability Objectively
   - Elements of Probability: Sample Spaces and Events
@@ -104,7 +104,7 @@
 [Official book](https://ncert.nic.in/textbook.php?iesc1=0-13) · First Edition April 2026 Chaitra 1948
 
 - `9-iesc1-01` **Exploration: Entering the World of Secondary Science**
-- `9-iesc1-02` **Cell: The Building Block of Life**
+- `9-iesc1-02` 🎬 **Cell: The Building Block of Life** · *Who Put Water in the Salad?*
   - How to Study Cells?
   - Structure of a Cell
   - The Cell Interior: A Coordinated Working System
@@ -135,7 +135,7 @@
   - Newton’s Second Law of Motion
   - Newton’s Third Law of Motion
   - Forces Acting on a System of Objects
-- `9-iesc1-07` **Work, Energy, and Simple Machines**
+- `9-iesc1-07` 🎬 **Work, Energy, and Simple Machines** · *How Can One Girl Lift an Elephant?*
   - Work Done by a Constant Force
   - The Work-Energy Theorem
   - Forms of Energy
@@ -160,7 +160,7 @@
   - Properties of the Ionic and the Covalent Compounds
   - Molecular Mass of Covalent Compounds
   - Formula Unit Mass of Ionic Compounds
-- `9-iesc1-10` **Sound Waves: Characteristics and Applications**
+- `9-iesc1-10` 🎬 **Sound Waves: Characteristics and Applications** · *Nani Heard That*
   - Production of Sound
   - Propagation of Sound
   - Sound Waves
@@ -239,7 +239,7 @@
   - Election Commission of India and its role
   - Constituency, electoral rolls, enumerators
   - Party system in India
-- `9-iest1-08` **Building Blocks in Economics: The Problem of Choice**
+- `9-iest1-08` 🎬 **Building Blocks in Economics: The Problem of Choice** · *What Does a Free Ticket Cost?*
   - Scarcity of resources, opportunity cost and the need for making choice
   - What do economists do?
   - What to produce, how to produce, and for whom to produce?
@@ -291,7 +291,7 @@
 
 [Official book](https://ncert.nic.in/textbook.php?iebe1=0-8) · First Edition January 2026 Pausha 1947
 
-- `9-iebe1-01` **How I Taught My Grandmother to Read**
+- `9-iebe1-01` 🎬 **How I Taught My Grandmother to Read** · *Who Is Telling You This, and What Did They Miss?*
 - `9-iebe1-02` **Bharat Our Land**
 - `9-iebe1-03` **The Pot Maker**
 - `9-iebe1-04` **Gifts of Grace: Honouring Our Vocations**

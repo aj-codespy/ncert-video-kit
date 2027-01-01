@@ -71,7 +71,7 @@
   - Shortest Distance between Two Lines
 - `12-lemh2-06` **Linear Programming**
   - Linear Programming Problem and its Mathematical Formulation
-- `12-lemh2-07` **Probability**
+- `12-lemh2-07` 🎬 **Probability** · *Is Great-Grandfather a Fake?*
   - Conditional Probability
   - Multiplication Theorem on Probability
   - Independent Events
@@ -139,7 +139,7 @@
   - Magnetism and Gauss’s Law
   - Magnetisation and Magnetic Intensity
   - Magnetic Properties of Materials
-- `12-leph1-06` **Electromagnetic Induction**
+- `12-leph1-06` 🎬 **Electromagnetic Induction** · *Why Does a Magnet Do Nothing Until You Move It?*
   - The Experiments of Faraday and Henry
   - Magnetic Flux
   - Faraday’s Law of Induction
@@ -229,7 +229,7 @@
   - Batteries
   - Fuel Cells
   - Corrosion
-- `12-lech1-03` **Chemical Kinetics**
+- `12-lech1-03` 🎬 **Chemical Kinetics** · *Why Hasn't Your Homework Caught Fire?*
   - Rate of a Chemical reaction
   - Factors influencing rate of reaction
   - Integrated rate equations
@@ -329,7 +329,7 @@
   - Need for reproductive health and prevention of Sexually Transmitted Diseases (STDs)
   - Birth control - need and methods, contraception and medical termination of pregnancy (MTP)
   - Amniocentesis
-- `12-lebo1-04` **Principles of Inheritance and Variation**
+- `12-lebo1-04` 🎬 **Principles of Inheritance and Variation** · *Which Violet Flower Is Lying?*
   - Heredity and variation: Mendelian inheritance
   - Deviations from Mendelism: incomplete dominance
   - Co-dominance
@@ -354,7 +354,7 @@
   - Gene expression and regulation - lac operon
   - Genome, Human and rice genome projects
   - DNA fingerprinting
-- `12-lebo1-06` **Evolution**
+- `12-lebo1-06` 🎬 **Evolution** · *Who Painted the Moths Black?*
   - Origin of life
   - Darwin's contribution, modern synthetic theory of evolution
   - Gene flow and genetic drift
@@ -856,7 +856,7 @@
   - Some Macroeconomic Identities
   - Nominal and Real GDP
   - GDP and Welfare
-- `12-leec1-03` **Money and Banking**
+- `12-leec1-03` 🎬 **Money and Banking** · *How Does One Deposit Turn into Five without a Printing Press?*
   - Functions of Money
   - Demand for Money and Supply of Money
   - Money Creation by Banking System
@@ -1321,7 +1321,7 @@
   - Levels of Management
   - Management functions-planning, organizing, staffing, directing and controlling
   - Coordination- concept and importance
-- `12-lebs1-02` **Principles of Management**
+- `12-lebs1-02` 🎬 **Principles of Management** · *Three Bosses and One Horse*
   - Principles of Management - concept and significance
   - Fayol’s principles of management
   - Taylor’s Scientific management - principles and techniques
@@ -1430,7 +1430,7 @@
   - Selection Sort
   - Insertion Sort
   - Time Complexity of Algorithms
-- `12-lecs1-06` **Searching**
+- `12-lecs1-06` 🎬 **Searching** · *How Do You Find One Book in a Million?*
   - Linear Search
   - Binary Search
   - Search by Hashing

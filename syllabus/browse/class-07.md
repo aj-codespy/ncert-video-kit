@@ -39,13 +39,13 @@
   - Drawing Parallel Lines
   - Alternate Angles
   - Parallel Illusions
-- `7-gegp1-06` **Number Play**
+- `7-gegp1-06` 🎬 **Number Play** · *How Does a Daisy Know a Poem?*
   - Numbers Tell us Things
   - Picking Parity
   - Some Explorations in Grids
   - The Virahanka-Fibonacci Numbers
   - Digits in Disguise
-- `7-gegp1-07` **A Tale of Three Intersecting Lines**
+- `7-gegp1-07` 🎬 **A Tale of Three Intersecting Lines** · *Can Any Three Sticks Make a Triangle?*
   - Equilateral Triangles
   - Constructing a Triangle When its Sides are Given
   - Construction of Triangles When Some Sides and Angles are Given
@@ -102,18 +102,18 @@
   - Nature: Our Science Laboratory
   - What Happens When Acidic Substances Mix with Basic Substances?
   - Neutralisation in Daily Life
-- `7-gecu1-03` **Electricity: Circuits and their Components**
+- `7-gecu1-03` 🎬 **Electricity: Circuits and their Components** · *Why Does a Torch Light Up at Once?*
   - A Torchlight
   - A Simple Electrical Circuit
   - Circuit Diagrams
   - Electrical Conductors and Insulators
-- `7-gecu1-04` **The World of Metals and Non-metals**
+- `7-gecu1-04` 🎬 **The World of Metals and Non-metals** · *What If All the Iron on Earth Vanished?*
   - Properties of Materials
   - Effect of Air and Water on Metals: Iron
   - Effect of Air and Water on Other Metals
   - Substances that Behave Differently from Metals in Air and Water
   - Are Non-metals Essential in Everyday Life?
-- `7-gecu1-05` 🎬 **Changes Around Us: Physical and Chemical** · *What If All the Iron Vanished?*
+- `7-gecu1-05` 🎬 **Changes Around Us: Physical and Chemical** · *Can You Un-Bake a Cake?*
   - A Substance May Change in Appearance but Remain the Same!
   - A Substance May Change in Appearance and Not Remain the Same!
   - Some Other Processes Involving Chemical Changes
@@ -127,20 +127,20 @@
   - Emotional and Behavioural Changes in Adolescents
   - Making Adolescence a Joyful Experience
   - The ‘Why’ Question for Adolescence
-- `7-gecu1-07` 🎬 **Heat Transfer in Nature** · *Why Does Metal Feel Colder than Wood?*
+- `7-gecu1-07` 🎬 **Heat Transfer in Nature** · *Why Does Metal Feel Colder Than Wood?*
   - Conduction of Heat
   - Convection
   - Radiation
   - Water Cycle
-- `7-gecu1-08` **Measurement of Time and Motion**
+- `7-gecu1-08` 🎬 **Measurement of Time and Motion** · *Twice as Fast, and Still Last*
   - Measurement of Time
   - Slow or Fast
   - Speed
   - Uniform and Non-uniform Linear Motion
-- `7-gecu1-09` 🎬 **Life Processes in Animals** · *Why Doesn’t Your Stomach Eat Itself?*
+- `7-gecu1-09` 🎬 **Life Processes in Animals** · *Why Doesn't Your Stomach Eat Itself?*
   - Nutrition in Animals
   - Respiration in Animals
-- `7-gecu1-10` 🎬 **Life Processes in Plants** · *How a Tree Drinks Without a Pump*
+- `7-gecu1-10` 🎬 **Life Processes in Plants** · *How Does a Tree Drink Without a Pump?*
   - How Do Plants Grow?
   - How Do Plants Get Food for their Growth?
   - Transport in Plants
@@ -165,18 +165,18 @@
 
 [Official book](https://ncert.nic.in/textbook.php?gees1=0-12) · Reprint 2026-27
 
-- `7-gees1-01` **Geographical Diversity of India**
+- `7-gees1-01` 🎬 **Geographical Diversity of India** · *Who Left a Sea Creature on Top of Everest?*
 - `7-gees1-02` **Understanding the Weather**
-- `7-gees1-03` **Climates of India**
+- `7-gees1-03` 🎬 **Climates of India** · *Who Invited the Monsoon?*
 - `7-gees1-04` **New Beginnings: Cities and States**
-- `7-gees1-05` **The Rise of Empires**
+- `7-gees1-05` 🎬 **The Rise of Empires** · *The King Who Won and Said Sorry*
 - `7-gees1-06` **The Age of Reorganisation**
 - `7-gees1-07` **The Gupta Era: An Age of Tireless Creativity**
 - `7-gees1-08` **How the Land Becomes Sacred**
-- `7-gees1-09` **From the Rulers to the Ruled: Types of Governments**
-- `7-gees1-10` **The Constitution of India: An Introduction**
-- `7-gees1-11` **From Barter to Money**
-- `7-gees1-12` **Understanding Markets**
+- `7-gees1-09` 🎬 **From the Rulers to the Ruled: Types of Governments** · *Who Should Choose Dinner for Ninety Cousins?*
+- `7-gees1-10` 🎬 **The Constitution of India: An Introduction** · *What If a Game Had No Rules?*
+- `7-gees1-11` 🎬 **From Barter to Money** · *What If Nobody Took Money?*
+- `7-gees1-12` 🎬 **Understanding Markets** · *What Did the Cheap Mango Do Wrong?*
 
 </details>
 
@@ -191,7 +191,7 @@
 - `7-gees2-05` **India, a Home to Many**
 - `7-gees2-06` **The State, the Government, and You**
 - `7-gees2-07` **Infrastructure: Engine of India’s Development**
-- `7-gees2-08` **Banks and the Magic of Finance**
+- `7-gees2-08` 🎬 **Banks and the Magic of Finance** · *Where Does Your Money Sleep?*
 
 </details>
 
@@ -258,7 +258,7 @@
 [Official book](https://ncert.nic.in/textbook.php?gekr1=0-20) · Reprint 2026-27
 
 - `7-gekr1-01` **Understanding Emotions**
-- `7-gekr1-02` **Say More without Speech: Mime**
+- `7-gekr1-02` 🎬 **Say More without Speech: Mime** · *How Do You Build a Wall Out of Nothing?*
 - `7-gekr1-03` **Let’s Design: Stage Technicals 2**
 - `7-gekr1-04` **Story of India’s Storytelling Tradition**
 - `7-gekr1-05` **Making Music**

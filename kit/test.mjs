@@ -514,3 +514,79 @@ test(
     assert.doesNotMatch(t.stdout, /✗/);
   }),
 );
+
+test('the map: a library film finds its chapter and the planned video it makes', async () => {
+  const {rows, shelf} = await import('./library.mjs');
+  const v = track.all().find((x) => x.stage === 'none' && x.ch.videos === undefined && x.concepts.length > 1 && x.concepts[0].keywords.length > 2);
+  const c = v.ch,
+    doc = (o) => ({type: 'video', title: 'A Title Nobody Has', durationSec: 125, tags: ['ncert', ...v.concepts[0].keywords], synopsis: `NCERT Class ${c.class} ${c.book.subject} · ${c.book.title} · Chapter ${c.n}: ${c.title}. Topic: ${v.concepts[0].name}. Concept: ${v.concepts.map((x) => x.name + ' ' + x.learn).join(' ')}. Common mistake it fixes: none. Story: one.`, ...o});
+  const [r] = rows([doc({})]);
+  assert.deepEqual([r.chapterId, r.video, r.length, r.film], [c.id, v.id, '2:05', 'a-title-nobody-has']);
+  assert.equal(rows([doc({synopsis: '', tags: ['ncert', v.id]})])[0].video, v.id, 'the id as a tag is enough');
+  assert.deepEqual(rows([doc({tags: []}), doc({type: 'style'}), doc({synopsis: 'NCERT Class 99 Magic · X · Chapter 1: Y. ', tags: ['ncert']})]), []);
+  // reads only, and signs out also when the list fails
+  const keep = {...process.env},
+    asked = [];
+  Object.assign(process.env, {LIBRARY_API: 'https://library.test/', LIBRARY_USER: 'tracker', LIBRARY_PASSWORD: 'x'});
+  const answer = (url, o) => {
+    asked.push(`${o.method || 'GET'} ${url}`);
+    const body = url.endsWith('/sign-in') ? {accessToken: 'a', refreshToken: 'r'} : url.endsWith('/index') ? {searchUrl: 'https://files.test/i'} : url.endsWith('/i') ? {docs: [1]} : {};
+    return Promise.resolve({ok: true, status: 200, json: async () => body});
+  };
+  assert.deepEqual(await shelf(answer), [1]);
+  assert.deepEqual(asked, ['POST https://library.test/auth/sign-in', 'GET https://library.test/index', 'GET https://files.test/i', 'POST https://library.test/auth/sign-out']);
+  process.env = keep;
+});
+
+test('the map: done on any branch counts for everybody, a copied folder and a broken file do not', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tracker-')),
+    far = fs.mkdtempSync(path.join(os.tmpdir(), 'tracker-far-')),
+    git = (...a) => {
+      const r = spawnSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@t', ...a], {cwd: dir, encoding: 'utf8'});
+      assert.equal(r.status, 0, r.stderr);
+      return r.stdout;
+    },
+    film = (...a) => spawnSync(process.execPath, ['kit/film.mjs', ...a], {cwd: dir, encoding: 'utf8', env: {...process.env, GIT_AUTHOR_NAME: 't', GIT_AUTHOR_EMAIL: 't@t', GIT_COMMITTER_NAME: 't', GIT_COMMITTER_EMAIL: 't@t', LIBRARY_API: ''}}),
+    state = () => read(path.join(dir, 'syllabus/films.json'));
+  try {
+    for (const p of ['kit', 'syllabus', 'films/_starter', 'package.json']) fs.cpSync(path.join(ROOT, p), path.join(dir, p), {recursive: true});
+    spawnSync('git', ['init', '-q', '--bare', far]);
+    git('init', '-q', '-b', 'main');
+    git('remote', 'add', 'origin', far);
+    git('add', '-A');
+    git('commit', '-qm', 'start');
+    git('push', '-q', 'origin', 'main');
+    const v = track.all().find((x) => x.stage === 'none' && x.ch.class === 9);
+    assert.match(film('new', v.id, 'my-try').stdout, /share my-try/);
+    const s = film('share', 'my-try');
+    assert.equal(s.status, 0, s.stdout + s.stderr);
+    assert.match(git('ls-remote', 'origin'), /refs\/heads\/film\/my-try/);
+    // somebody copies the folder after it is done, somebody else breaks a file
+    assert.equal(film('done', 'my-try').status, 0);
+    git('checkout', '-q', '-b', 'copy');
+    fs.cpSync(path.join(dir, 'films/my-try'), path.join(dir, 'films/my-copy'), {recursive: true});
+    fs.cpSync(path.join(dir, 'films/my-try'), path.join(dir, 'films/my-wreck'), {recursive: true});
+    fs.writeFileSync(path.join(dir, 'films/my-wreck/film.json'), '{oh');
+    git('add', '-A');
+    git('commit', '-qm', 'copy');
+    git('push', '-q', 'origin', 'copy');
+    git('checkout', '-q', 'main');
+    git('fetch', '-q');
+    const r = film('track', '--refresh', '--library', 'online');
+    assert.equal(r.status, 0, r.stdout + r.stderr);
+    assert.match(r.stdout, /not connected/);
+    assert.equal(state()['my-try'].stage, 'made');
+    assert.equal(state()['my-copy'].stage, 'started');
+    assert.equal(state()['my-wreck'], undefined);
+    assert.deepEqual(read(path.join(dir, 'syllabus/map/class-09.json')).chapters[v.ch.id].videos.find((x) => x.id === v.id).films.sort(), ['my-copy', 'my-try']);
+    // the copy's branch goes away: nothing breaks, and made stays made
+    git('push', '-q', 'origin', '--delete', 'copy', 'film/my-try');
+    git('branch', '-D', 'copy', 'film/my-try');
+    assert.equal(film('track', '--refresh').status, 0);
+    assert.equal(state()['my-copy'], undefined);
+    assert.equal(state()['my-try'].stage, 'made');
+    assert.equal(film('track', 'class', '9').status, 0);
+  } finally {
+    for (const d of [dir, far]) fs.rmSync(d, {recursive: true, force: true});
+  }
+});

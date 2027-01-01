@@ -6,14 +6,14 @@
 
 [Official book](https://ncert.nic.in/textbook.php?fegp1=0-10) · Reprint 2026-27
 
-- `6-fegp1-01` **Patterns in Mathematics**
+- `6-fegp1-01` 🎬 **Patterns in Mathematics** · *Why Did the Carpet Drop the Otters?*
   - What is Mathematics?
   - Patterns in Numbers
   - Visualising Number Sequences
   - Relations among Number Sequences
   - Patterns in Shapes
   - Relation to Number Sequences
-- `6-fegp1-02` **Lines and Angles**
+- `6-fegp1-02` 🎬 **Lines and Angles** · *Who Built the Slide That Leans Backwards?*
   - Point
   - Line Segment
   - Line
@@ -25,7 +25,7 @@
   - Measuring Angles
   - Drawing Angles
   - Types of Angles and their Measures
-- `6-fegp1-03` **Number Play**
+- `6-fegp1-03` 🎬 **Number Play** · *The Pelican Who Knew Only One Number*
   - Numbers can Tell us Things
   - Supercells
   - Patterns of Numbers on the Number Line
@@ -38,24 +38,24 @@
   - An Unsolved Mystery: the Collatz Conjecture!
   - Simple Estimation
   - Games and Winning Strategies
-- `6-fegp1-04` **Data Handling and Presentation**
+- `6-fegp1-04` 🎬 **Data Handling and Presentation** · *Forty People, Four Ice Creams. What Went Wrong?*
   - Collecting and Organising Data
   - Pictographs
   - Bar Graphs
   - Drawing a Bar Graph
   - Artistic and Aesthetic Considerations
-- `6-fegp1-05` **Prime Time**
+- `6-fegp1-05` 🎬 **Prime Time** · *When Will the Goat Meet the Tiger?*
   - Common Multiples and Common Factors
   - Prime Numbers
   - Co-prime numbers for safekeeping treasures
   - Prime Factorisation
   - Divisibility Tests
   - Fun with numbers
-- `6-fegp1-06` **Perimeter and Area**
+- `6-fegp1-06` 🎬 **Perimeter and Area** · *Same Rope, So Where Did the Room Go?*
   - Perimeter
   - Area
   - Area of a Triangle
-- `6-fegp1-07` **Fractions**
+- `6-fegp1-07` 🎬 **Fractions** · *Why Did the Biggest Number Get the Smallest Piece?*
   - Fractional Units and Equal Shares
   - Fractional Units as Parts of a Whole
   - Measuring Using Fractional Units
@@ -65,17 +65,17 @@
   - Comparing Fractions
   - Addition and Subtraction of Fractions
   - A Pinch of History
-- `6-fegp1-08` **Playing with Constructions**
+- `6-fegp1-08` 🎬 **Playing with Constructions** · *Why Are All Twelve Holes Empty?*
   - Artwork
   - Squares and Rectangles
   - Constructing Squares and Rectangles
   - An Exploration in Rectangles
   - Exploring Diagonals of Rectangles and Squares
   - Points Equidistant from Two Given Points
-- `6-fegp1-09` **Symmetry**
+- `6-fegp1-09` 🎬 **Symmetry** · *Why Won't the Lid Fit Its Own Hole?*
   - Line of Symmetry
   - Rotational Symmetry
-- `6-fegp1-10` **The Other Side of Zero**
+- `6-fegp1-10` 🎬 **The Other Side of Zero** · *How Did a Sleeping Cat Win the Quiz?*
   - Bela’s Building of Fun
   - The Token Model
   - Integers in Other Places
@@ -89,24 +89,24 @@
 [Official book](https://ncert.nic.in/textbook.php?fecu1=0-12) · Reprint 2026-27
 
 - `6-fecu1-01` **The Wonderful World of Science**
-- `6-fecu1-02` **Diversity in the Living World**
+- `6-fecu1-02` 🎬 **Diversity in the Living World** · *What If Two Camels Swapped Deserts?*
   - Diversity in Plants and Animals Around Us
   - How to Group Plants and Animals?
   - Plants and Animals in Different Surroundings
-- `6-fecu1-03` **Mindful Eating: A Path to a Healthy Body**
+- `6-fecu1-03` 🎬 **Mindful Eating: A Path to a Healthy Body** · *What Is All This Food For?*
   - What Do We Eat?
   - What are the Components of Food?
   - How to Test Different Components of Food?
   - Balanced Diet
   - Millets: Nutrition-rich Cereals
   - Food Miles: From Farm to Our Plate
-- `6-fecu1-04` **Exploring Magnets**
+- `6-fecu1-04` 🎬 **Exploring Magnets** · *Why Can't You Snap Off a North Pole?*
   - Magnetic and Non-magnetic Materials
   - Poles of Magnet
   - Finding Directions
   - Attraction and Repulsion between Magnets
   - Fun with Magnets
-- `6-fecu1-05` **Measurement of Length and Motion**
+- `6-fecu1-05` 🎬 **Measurement of Length and Motion** · *Eight Feet Long. But Whose Feet?*
   - How do we Measure?
   - Standard Units
   - Correct Way of Measuring Length
@@ -114,16 +114,16 @@
   - Describing Position
   - Moving Things
   - Types of Motion
-- `6-fecu1-06` **Materials Around Us**
+- `6-fecu1-06` 🎬 **Materials Around Us** · *Who Took the Treehouse Roof?*
   - Observing Objects Around Us
   - How to Group Materials?
   - What are the different Properties of Materials?
   - What is Matter?
-- `6-fecu1-07` **Temperature and its Measurement**
+- `6-fecu1-07` 🎬 **Temperature and its Measurement** · *Your Hand Is Lying to You*
   - Hot or Cold?
   - Temperature
   - Measuring Temperature
-- `6-fecu1-08` **A Journey through States of Water**
+- `6-fecu1-08` 🎬 **A Journey through States of Water** · *Who Took the Puddle?*
   - Investigating Water’s Disappearing Act
   - Another Mystery
   - What are the different States of Water?
@@ -131,14 +131,14 @@
   - How can Water be Evaporated Faster or Slower?
   - Cooling Effect
   - How do Clouds give us Rain?
-- `6-fecu1-09` **Methods of Separation in Everyday Life**
-- `6-fecu1-10` **Living Creatures: Exploring their Characteristics**
+- `6-fecu1-09` 🎬 **Methods of Separation in Everyday Life** · *Can You Get Salt Back Out of Sand?*
+- `6-fecu1-10` 🎬 **Living Creatures: Exploring their Characteristics** · *Can a Plant Move When You're Not Looking?*
   - What Sets the Living Apart from the Non-living?
   - Essential Conditions for Germination of a Seed
   - Growth and Movement in Plants
   - Life Cycle of a Plant
   - Life Cycle of Animals
-- `6-fecu1-11` **Nature’s Treasures**
+- `6-fecu1-11` 🎬 **Nature’s Treasures** · *Why Did This Ship Eat Its Own Piano?*
   - Air
   - Water
   - Energy from the Sun
@@ -147,7 +147,7 @@
   - Fossil Fuels
   - Natural Resources: renewable and non-renewable
   - Resources we use
-- `6-fecu1-12` **Beyond Earth**
+- `6-fecu1-12` 🎬 **Beyond Earth** · *Where Do the Stars Go at Lunchtime?*
   - Stars and Constellations
   - Night Sky Watching
   - Our Solar System
@@ -160,23 +160,23 @@
 
 [Official book](https://ncert.nic.in/textbook.php?fees1=0-14) · First Edition June 2024 Jyeshtha 1946; Reprinted February 2026 Phalguna 1947
 
-- `6-fees1-01` **Locating Places on the Earth**
+- `6-fees1-01` 🎬 **Locating Places on the Earth** · *Where Does Tomorrow Begin?*
   - A Map and Its Components
   - Mapping the Earth
   - Latitudes
   - Longitudes
   - Understanding Time Zones
-- `6-fees1-02` **Oceans and Continents**
+- `6-fees1-02` 🎬 **Oceans and Continents** · *Can a Letter Reach the Next Ocean?*
   - The Distribution of Water and Land on the Earth
   - Oceans
   - Continents
   - Islands
   - Oceans and Life
-- `6-fees1-03` **Landforms and Life**
+- `6-fees1-03` 🎬 **Landforms and Life** · *How Did a Seashell Climb Mount Everest?*
   - Mountains
   - Plateaus
   - Plains
-- `6-fees1-04` **Timeline and Sources of History**
+- `6-fees1-04` 🎬 **Timeline and Sources of History** · *Who Lost This Toy 4,000 Years Ago?*
   - How Do We Learn About the Past?
   - How Is Time Measured in History?
   - What Are the Sources of History?
@@ -185,7 +185,7 @@
 - `6-fees1-05` **India, That Is Bharat**
   - How Indians Named India
   - How Foreigners Named India
-- `6-fees1-06` **The Beginnings of Indian Civilisation**
+- `6-fees1-06` 🎬 **The Beginnings of Indian Civilisation** · *Who Had a Bathroom 4,500 Years Ago?*
   - What Is a Civilisation?
   - From Village to City
   - Town-Planning
@@ -212,7 +212,7 @@
   - Family
   - Roles and Responsibilities
   - Community
-- `6-fees1-10` **Grassroots Democracy: Part 1: Governance**
+- `6-fees1-10` 🎬 **Grassroots Democracy: Part 1: Governance** · *Can a Goose Be the Thief, the Police and the Judge?*
   - Three Organs of Government
   - Three Levels of Government
   - Democracy
@@ -224,11 +224,11 @@
   - Panchayat Samiti and Zila Parishad
 - `6-fees1-12` **Grassroots Democracy: Part 3: Local Government in Urban Areas**
   - Urban Local Bodies
-- `6-fees1-13` **The Value of Work**
+- `6-fees1-13` 🎬 **The Value of Work** · *Is Work That Earns Zero Worth Zero?*
   - Types of Economic Activities
   - The Importance of Non-Economic Activities
   - The strength of community participation
-- `6-fees1-14` **Economic Activities Around Us**
+- `6-fees1-14` 🎬 **Economic Activities Around Us** · *Who Stopped the Ketchup?*
   - Secondary activities
   - Tertiary activities
   - Interdependence Among Sectors
