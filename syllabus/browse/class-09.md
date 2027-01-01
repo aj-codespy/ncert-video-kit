@@ -460,6 +460,6 @@
 - `9-iekv1-09` **Personal and Lifestyle Services**
 - `9-iekv1-10` **Healthcare**
 - `9-iekv1-11` **Tourism**
-- `9-iekv1-12` **Additional Vocations: Work in Human Services**
+- `9-iekv1-12` 🎬 **Additional Vocations: Work in Human Services** · *Can a Simple Chart Solve a School Problem?*
 
 </details>
