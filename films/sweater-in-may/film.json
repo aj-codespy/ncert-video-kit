@@ -1,0 +1,19 @@
+{
+ "title": "Which Season Needs a Sweater?",
+ "chapter": "1-aemr1-08",
+ "topic": "Names of the four seasons",
+ "language": "en",
+ "voice": "indian-male",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Names of the four seasons",
+  "Weather words: hot, cold, warm, cool"
+ ],
+ "mustSay": ["summer", "hot", "autumn", "cool", "winter", "cold", "spring", "warm", "season"],
+ "pauses": {"default": 0.7, "8": 2.2},
+ "music": {"shared": "cosy"},
+ "video": "1-aemr1-08-v1"
+}
