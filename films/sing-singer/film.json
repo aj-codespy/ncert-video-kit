@@ -1,0 +1,19 @@
+{
+ "title": "What Do We Call Someone Who Sells?",
+ "chapter": "1-aemr1-04",
+ "topic": "Words for people made from what they do",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Words for people made from what they do",
+  "One monkey, many monkeys"
+ ],
+ "mustSay": ["singer", "baker", "driver", "seller", "one monkey", "many monkeys"],
+ "pauses": {"default": 0.7, "7": 2.2},
+ "music": {"shared": "parade"},
+ "video": "1-aemr1-04-v1"
+}
