@@ -1,0 +1,19 @@
+{
+ "title": "Can You Count Your Friends in Hindi?",
+ "chapter": "1-ahsr1-06",
+ "topic": "Small numbers in Hindi: एक, दो, तीन",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Small numbers in Hindi: एक, दो, तीन",
+  "The word साथी, a companion"
+ ],
+ "mustSay": ["एक", "दो", "तीन", "साथी", "दोस्त", "बीच"],
+ "pauses": {"default": 0.7, "8": 2.2},
+ "music": {"shared": "bounce"},
+ "video": "1-ahsr1-06-v1"
+}
