@@ -1,0 +1,16 @@
+{
+ "title": "Which Flower Comes Next in the Garland?",
+ "chapter": "1-aejm1-09",
+ "topic": "Repeating patterns",
+ "language": "en",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": ["Repeating patterns"],
+ "mustSay": ["pattern", "again and again"],
+ "pauses": {"default": 0.7, "9": 2.8},
+ "music": {"shared": "bounce"},
+ "video": "1-aejm1-09-v1"
+}
