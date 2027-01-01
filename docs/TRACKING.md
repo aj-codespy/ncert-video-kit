@@ -33,7 +33,7 @@ npm run film -- track --page tracker.html
 | `syllabus/concepts.csv` | one row for each concept, for a spreadsheet | the same |
 | `syllabus/videos.csv` | one row for each video | the same |
 
-A video: `id` (`9-iemh1-02-v3`: chapter, then the video), `title`, `priority` (1 make first, 2 make next, 3 can wait), `films`, `concepts`. A concept: `id` (`9-iemh1-02-c06`), `name`, `learn` (what the student can do after it), `mistake` (left out when there is no common one), `topics` (the numbers of NCERT's topics it covers), `keywords`. **Ids never change and are never used again**: films and lists point to them. Delete a video and its number stays empty.
+A video: `id` (`9-iemh1-02-v3`: chapter, then the video), `title`, `priority` (1 High, 2 Medium, 3 Low), `rank` (only on a High video with no film when it was picked: its place in the order to make, one order for Classes 7 to 12 and one for Classes 1 to 6), `films`, `concepts`. A concept: `id` (`9-iemh1-02-c06`), `name`, `learn` (what the student can do after it), `mistake` (left out when there is no common one), `topics` (the numbers of NCERT's topics it covers), `keywords`. **Ids never change and are never used again**: films and lists point to them. Delete a video and its number stays empty.
 
 `basis` says where a chapter's plan comes from: `topics` NCERT's section list, `read` the chapter was opened, `known` general knowledge of it, `title` the title only. The plan was written with AI and no teacher has gone through it. It tells you what to look for, not what is true: read the chapter before you write a script, and correct the plan where it is wrong.
 

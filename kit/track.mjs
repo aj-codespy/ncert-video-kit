@@ -181,7 +181,7 @@ export function track(words) {
     let last;
     for (const v of vs) {
       if (v.ch.id !== last) console.log(`\n${(last = v.ch.id)}  ${v.ch.title}`);
-      console.log(`  ${{made: '●', 'in progress': '◐', 'to make': '○'}[group(v.stage)]} ${v.title}  [${v.id}${v.stage === 'none' ? `, priority ${v.priority}` : `, ${STAGES[v.stage].toLowerCase()}: ${v.films.map((f) => f.film).join(', ')}`}]`);
+      console.log(`  ${{made: '●', 'in progress': '◐', 'to make': '○'}[group(v.stage)]} ${v.title}  [${v.id}${v.stage === 'none' ? `, ${PRIORITY[v.priority]}${v.rank ? ` no. ${v.rank}` : ''}` : `, ${STAGES[v.stage].toLowerCase()}: ${v.films.map((f) => f.film).join(', ')}`}]`);
       for (const c of v.concepts) console.log(`      ${c.name}`);
     }
   }
@@ -197,18 +197,20 @@ export function track(words) {
   if (of('title') + of('known')) console.log(`\nPlanned without opening the book: ${of('title')} chapter(s) from the title only, ${of('known')} from general knowledge. Read those before you write.`);
 }
 
-/** what to make next: the most wanted first, and from as many subjects as possible. Classes 7 to 12 unless you name a class */
+/** what to make next: High in its own order, then Medium and Low from as many subjects as possible. Classes 7 to 12 unless you name a class */
 export function next(words, many = 15) {
   const named = /\d/.test(words.join(' ')),
     left = pick(words).filter((v) => v.stage === 'none' && (named || v.ch.class >= 7));
   const seen = {};
-  const rows = left.map((v) => ({v, turn: (seen[`${v.ch.class} ${v.ch.book.subject} ${v.priority}`] = (seen[`${v.ch.class} ${v.ch.book.subject} ${v.priority}`] || 0) + 1)})).sort((a, b) => a.v.priority - b.v.priority || a.turn - b.turn);
-  for (const {v} of rows.slice(0, many)) console.log(`\n${v.title}\n  Class ${v.ch.class} ${v.ch.book.subject}, ${v.ch.title}  [${v.id}, priority ${v.priority}]\n  ${v.concepts.map((c) => c.name).join(' · ')}\n  npm run film -- new ${v.id} my-film`);
-  console.log(`\n${left.length} video(s) still to make here.`);
+  const rows = left.map((v) => ({v, turn: (seen[`${v.ch.class} ${v.ch.book.subject} ${v.priority}`] = (seen[`${v.ch.class} ${v.ch.book.subject} ${v.priority}`] || 0) + 1)})).sort((a, b) => a.v.priority - b.v.priority || (a.v.rank || 1e4) - (b.v.rank || 1e4) || a.turn - b.turn);
+  for (const {v} of rows.slice(0, many)) console.log(`\n${v.title}\n  Class ${v.ch.class} ${v.ch.book.subject}, ${v.ch.title}  [${v.id}, ${PRIORITY[v.priority]}${v.rank ? ` no. ${v.rank}` : ''}]\n  ${v.concepts.map((c) => c.name).join(' · ')}\n  npm run film -- new ${v.id} my-film`);
+  console.log(`\n${left.length} video(s) still to make here: ${[1, 2, 3].map((p) => `${left.filter((v) => v.priority === p).length} ${PRIORITY[p]}`).join(', ')}.`);
 }
 
 const cell = (x) => (/[",\n]/.test((x = String(x ?? ''))) ? `"${x.replace(/"/g, '""')}"` : x);
 const table = (head, rows) => '\ufeff' + [head, ...rows].map((r) => r.map(cell).join(',')).join('\n') + '\n';
+/** 1, 2, 3 in the plan */
+export const PRIORITY = ['', 'High', 'Medium', 'Low'];
 const BASIS = {topics: "NCERT's section list", read: 'the chapter was opened', known: 'general knowledge of the chapter', title: 'the title only: read the chapter first'};
 
 /** the two lists. links: {film: {link, by}} from your own library, for a private copy */
@@ -221,12 +223,12 @@ export function lists(links = {}) {
   const headEnd = ['Status', 'Stage', 'Film', 'Length', ...(L ? ['Link', 'Made by'] : [])];
   return {
     concepts: table(
-      ['Concept ID', 'Class', 'Subject', 'Book', 'Chapter no.', 'Chapter', 'Chapter ID', 'Concept', 'What the student can do', 'Common mistake', 'Video ID', 'Video', 'Priority', ...headEnd, 'NCERT topics', 'Search words', 'Tags', 'Based on', 'Book page'],
-      vs.flatMap((v) => v.concepts.map((c) => [c.id, ...same(v), c.name, c.learn, c.mistake, v.id, v.title, v.priority, ...end(v), (c.topics || []).map((i) => v.ch.topics[i - 1]).join(' | '), c.keywords.join(', '), tags(v.ch, [c.name, ...c.keywords]).join(', '), BASIS[v.basis], v.ch.book.page])),
+      ['Concept ID', 'Class', 'Subject', 'Book', 'Chapter no.', 'Chapter', 'Chapter ID', 'Concept', 'What the student can do', 'Common mistake', 'Video ID', 'Video', 'Priority', 'Make order', ...headEnd, 'NCERT topics', 'Search words', 'Tags', 'Based on', 'Book page'],
+      vs.flatMap((v) => v.concepts.map((c) => [c.id, ...same(v), c.name, c.learn, c.mistake, v.id, v.title, PRIORITY[v.priority], v.rank, ...end(v), (c.topics || []).map((i) => v.ch.topics[i - 1]).join(' | '), c.keywords.join(', '), tags(v.ch, [c.name, ...c.keywords]).join(', '), BASIS[v.basis], v.ch.book.page])),
     ),
     videos: table(
-      ['Video ID', 'Class', 'Subject', 'Book', 'Chapter no.', 'Chapter', 'Chapter ID', 'Video', 'Concepts', 'Number of concepts', 'Priority', ...headEnd, 'Library bucket', 'Tags', 'Based on', 'Book page'],
-      vs.map((v) => [v.id, ...same(v), v.title, v.concepts.map((c) => c.name).join(' | '), v.concepts.length, v.priority, ...end(v), bucket(v.ch.class, v.ch.book.subject), v.tags.join(', '), BASIS[v.basis], v.ch.book.page]),
+      ['Video ID', 'Class', 'Subject', 'Book', 'Chapter no.', 'Chapter', 'Chapter ID', 'Video', 'Concepts', 'Number of concepts', 'Priority', 'Make order', ...headEnd, 'Library bucket', 'Tags', 'Based on', 'Book page'],
+      vs.map((v) => [v.id, ...same(v), v.title, v.concepts.map((c) => c.name).join(' | '), v.concepts.length, PRIORITY[v.priority], v.rank, ...end(v), bucket(v.ch.class, v.ch.book.subject), v.tags.join(', '), BASIS[v.basis], v.ch.book.page]),
     ),
   };
 }
@@ -247,6 +249,7 @@ export function page(file, links = {}) {
       id: v.id,
       t: v.title,
       p: v.priority,
+      ...(v.rank ? {r: v.rank} : {}),
       g: group(v.stage),
       ...(v.stage === 'none' ? {} : {s: STAGES[v.stage], f: v.films.map((f) => ({f: f.film, t: f.title, s: STAGES[f.stage], l: f.length, u: links[f.film]?.link, by: links[f.film]?.by}))}),
       c: v.concepts.map((x) => ({i: x.id, n: x.name, l: x.learn, m: x.mistake, o: (x.topics || []).map((i) => c.topics[i - 1]), w: x.keywords})),

@@ -386,7 +386,8 @@ test('the map: every chapter has its videos, every film its place, and the two l
     F = track.films(),
     ids = new Set(),
     placed = [],
-    titles = new Set();
+    titles = new Set(),
+    ranks = new Set();
   for (let c = 1; c <= 12; c++) for (const [id, x] of Object.entries(track.plan(c).chapters)) {
     assert.equal(chapters.get(id)?.class, c, `${id} is not a chapter of Class ${c}`);
     assert.ok(x.videos.length, `${id} has no video`);
@@ -400,6 +401,8 @@ test('the map: every chapter has its videos, every film its place, and the two l
       ids.add(x.id);
     }
     assert.ok(v.title && [1, 2, 3].includes(v.priority) && v.concepts.length, `${v.id} is incomplete`);
+    assert.ok(!v.rank || (v.priority === 1 && !ranks.has(`${v.ch.class > 6} ${v.rank}`)), `${v.id}: only a High video has a rank, and no two share one`);
+    ranks.add(`${v.ch.class > 6} ${v.rank}`);
     assert.ok(!titles.has(v.title.toLowerCase()), `two videos are called "${v.title}"`);
     titles.add(v.title.toLowerCase());
     for (const x of v.concepts) assert.ok(x.name && (x.learn || v.films.length) && x.topics.every((n) => v.ch.topics[n - 1]), `${x.id} is incomplete`);
