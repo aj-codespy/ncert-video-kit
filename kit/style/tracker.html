@@ -98,7 +98,7 @@ const draw=()=>{const css=getComputedStyle(document.documentElement),probe=docum
 const ro=new ResizeObserver(draw);ro.observe($('map'));
 const mo=new MutationObserver(draw);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',draw);
-const hit=e=>{const c=spots[e.target.dataset.c],r=e.target.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;return c.at.find(([,a,b])=>x>=a&&x<a+c.s&&y>=b&&y<b+c.s)?.[0]};
+const hit=e=>{const c=spots[e.target.dataset.c],r=e.target.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;return c?.at.find(([,a,b])=>x>=a&&x<a+c.s&&y>=b&&y<b+c.s)?.[0]};
 $('hi').addEventListener('click',()=>{set({cls:'',sub:'',q:'',st:'to make',pr:'1',ord:'p'});go()});
 $('map').addEventListener('mousemove',e=>{const v=e.target.tagName=='CANVAS'&&hit(e),t=$('tip');t.style.display=v?'block':'none';if(!v)return;t.textContent=`${v.t} (${v.h.s}, ${v.h.t}. ${v.s||'To make, '+P[v.p]})`;t.style.left=Math.min(e.clientX+14,innerWidth-310)+'px';t.style.top=e.clientY+18+'px'});
 $('map').addEventListener('mouseleave',()=>$('tip').style.display='none');
