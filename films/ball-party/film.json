@@ -1,0 +1,19 @@
+{
+ "title": "Why Does a Ball Roll but a Box Just Sit There?",
+ "chapter": "1-aejm1-02",
+ "topic": "Round things roll and flat things slide",
+ "language": "en",
+ "voice": "indian-male",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "ending": 4,
+ "concepts": [
+  "Round things roll and flat things slide",
+  "Sorting things by shape: long or round"
+ ],
+ "mustSay": ["round", "roll", "flat", "slide", "long"],
+ "pauses": {"default": 0.7, "9": 2.2},
+ "music": {"shared": "bounce"},
+ "video": "1-aejm1-02-v1"
+}
