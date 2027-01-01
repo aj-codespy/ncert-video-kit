@@ -850,6 +850,14 @@
   "branch": "film/nothing-wall",
   "length": "3:54"
  },
+ "one-coin-king": {
+  "title": "Can One Coin Be Worth More Than Five Coins?",
+  "chapter": "1-aejm1-12",
+  "topic": "The value of coins and notes",
+  "video": "1-aejm1-12-v1",
+  "stage": "script",
+  "branch": "film/one-coin-king"
+ },
  "one-cupcake": {
   "title": "How Many People Make One Cupcake?",
   "chapter": "8-hees1-07",
@@ -946,6 +954,14 @@
   "topic": "Sound effects and dialogue in radio drama",
   "stage": "script",
   "branch": "film/peas-storm"
+ },
+ "ped-ka-janmdin": {
+  "title": "What Birthday Gift Keeps Growing Every Year?",
+  "chapter": "1-ahsr1-16",
+  "topic": "Planting a tree to mark a special day",
+  "video": "1-ahsr1-16-v1",
+  "stage": "script",
+  "branch": "film/ped-ka-janmdin"
  },
  "phooli-roti": {
   "title": "Is the Roti Flat or Fluffy?",
