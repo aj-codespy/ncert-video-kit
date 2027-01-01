@@ -130,7 +130,9 @@ $('foot').textContent=`Last counted on ${window.DAY}. ${N(films)} finished films
 let was={};try{was=JSON.parse(localStorage.ncertTracker2||'{}')}catch{}
 const m=location.hash.match(/^#class-(\d+)$/);set(m?{cls:m[1]}:{cls:was.cls??'7-12',sub:was.sub||'',st:was.st??'to make',pr:was.pr??'1',ord:was.ord??'p',q:was.q||''});
 // online the page looks now and then whether there is a newer one
-if(location.protocol=='https:'){$('get').hidden=!/github\.io$/.test(location.hostname);let tag,last=Date.now();const ask=async()=>{if(document.hidden||Date.now()-last<120000)return;last=Date.now();try{const r=await fetch(location.pathname,{method:'HEAD',cache:'no-cache'}),t=r.headers.get('etag');if(!r.ok||!t)return;if(tag&&t!=tag&&!document.querySelector('details[open]'))location.reload();else tag??=t}catch{}};last=0;ask();setInterval(ask,60000);addEventListener('visibilitychange',ask)}
+if(location.protocol=='https:'){$('get').hidden=!/github\.io$/.test(location.hostname);let last=0;const ask=async()=>{if(document.hidden||Date.now()-last<120000)return;last=Date.now();try{const r=await fetch(location.pathname,{method:'HEAD',cache:'no-store'}),now=r.headers.get('last-modified');
+ // once for each new version, and never while somebody reads a video or types
+ if(r.ok&&now&&new Date(now)-new Date(document.lastModified)>1500&&sessionStorage.ncertSeen!=now&&!document.querySelector('details[open]')&&document.activeElement?.tagName!='INPUT'){sessionStorage.ncertSeen=now;location.reload()}}catch{}};ask();setInterval(ask,60000);addEventListener('visibilitychange',ask)}
 addEventListener('hashchange',()=>{const m=location.hash.match(/^#class-(\d+)$/);if(m){set({cls:m[1],sub:'',q:'',st:'',pr:''});go()}});
 }
 </script>
