@@ -731,7 +731,7 @@ export const IndiaMap: React.FC<{t: number; x: number; y: number; s?: number; ma
     <rect x={-470} y={-520} width={940} height={1040} rx={20} fill="url(#pParch)" stroke={INK} strokeWidth={6} />
     <g transform={`scale(${MAP_K}) translate(-400 -400)`}>
       <path d={INDIA} fill="#f3d79a" stroke={INK} strokeWidth={3.5} strokeLinejoin="round" />
-      <path d={LANKA} fill="#f3d79a" stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+      <path d={LANKA} fill="#e6e2d8" stroke={INK} strokeWidth={3} strokeLinejoin="round" />
     </g>
     {marks.map((m, i) => {
       const [mx, my] = mapPt(m.lon, m.lat),

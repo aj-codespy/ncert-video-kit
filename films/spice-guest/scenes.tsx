@@ -562,8 +562,8 @@ const S5: React.FC<T> = ({t}) => {
     [three - 0.2, 900, 760, 1.12],
     [three + 0.5, 420, 840, 1.55],
     [fifty, 520, 820, 1.4],
-    [fifty + 0.7, 1200, 800, 1.2],
-    [secret, 1000, 820, 1.25],
+    [fifty + 0.7, 900, 800, 1.1],
+    [secret, 880, 820, 1.14],
     [mir + 0.3, 800, 820, 1.4],
     [watched + 0.4, 820, 820, 1.45],
     [became - 0.1, 700, 800, 1.45],
@@ -957,7 +957,7 @@ const S8: React.FC<T> = ({t}) => {
             const [x, y] = arc([ledger[0], ledger[1] - 120], [bales[0] + 80, bales[1] - 120], q, 140);
             return <GoldCoin key={i} x={x} y={y} r={18} f={0.3 + 0.6 * Math.abs(Math.cos(q * 8 + i))} />;
           })}
-        {t < before + 0.35 && <Man t={t} id="guest_ask" x={820} y={1046} h={560} mood="sly" lx={0.5} ly={-0.2} seed={12} />}
+        {t < before + 0.35 && <Man t={t} id="guest_ask" x={820} y={1046} h={560} mood="sly" lx={0.5} ly={-0.2} seed={12} o={1 - pr(t, before - 0.3, before + 0.05)} />}
         <Man t={t} id="host_stop" x={1600} y={1050} h={560} mood={t > wav ? 'calm' : 'calm'} lx={-0.8} ly={-0.2} seed={13} o={pr(t, buy - 0.4, buy)} a={t > wav ? sn(t - wav, 0.9) * 2.5 : 0} />
       </Place>
       {/* Before: the left half shows the old way */}
