@@ -8,9 +8,24 @@
  "look": "bright",
  "budget": 0.6,
  "ending": 4,
- "concepts": ["Repeating patterns"],
- "mustSay": ["pattern", "again and again"],
- "pauses": {"default": 0.7, "9": 2.8},
- "music": {"shared": "bounce"},
- "video": "1-aejm1-09-v1"
+ "concepts": [
+  "Repeating patterns"
+ ],
+ "mustSay": [
+  "pattern",
+  "again and again"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "9": 2.8
+ },
+ "music": {
+  "shared": "bounce"
+ },
+ "video": "1-aejm1-09-v1",
+ "done": {
+  "film": "garland-thief",
+  "on": "2027-01-02",
+  "length": "1:26"
+ }
 }
