@@ -17,7 +17,7 @@
 - `1-aejm1-09` 🎬 **Utsav (Patterns)** · *Which Flower Comes Next in the Garland?*
 - `1-aejm1-10` **How do I Spend my Day? (Time)**
 - `1-aejm1-11` **How Many Times? (Multiplication)**
-- `1-aejm1-12` **How Much Can We Spend? (Money)**
+- `1-aejm1-12` 🎬 **How Much Can We Spend? (Money)** · *Can One Coin Be Worth More Than Five Coins?*
 - `1-aejm1-13` **So Many Toys (Data Handling)**
 
 </details>
