@@ -472,7 +472,7 @@
   "chapter": "1-ahsr1-17",
   "topic": "Air is felt, not seen (हवा)",
   "video": "1-ahsr1-17-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/hawa-kahan"
  },
  "he-was-sad": {
@@ -1099,7 +1099,7 @@
   "chapter": "1-ahsr1-15",
   "topic": "Colour names in Hindi (रंग)",
   "video": "1-ahsr1-15-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/rang-wala-chehra"
  },
  "red-umbrella": {
@@ -1353,7 +1353,7 @@
   "chapter": "1-aejm1-03",
   "topic": "Counting objects from 1 to 9",
   "video": "1-aejm1-03-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/stretchy-mangoes"
  },
  "stubborn-metal": {
@@ -1556,7 +1556,7 @@
   "chapter": "1-aejm1-08",
   "topic": "Tens and ones in numbers from 21 to 99",
   "video": "1-aejm1-08-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/twins-52-25"
  },
  "two-guests": {
