@@ -318,6 +318,7 @@ const S2: React.FC<T> = ({t}) => {
   const boxShot = t < under - 0.2;
   const ears = boseAt('bose_listen', BX2, BY2, GH2, 505, 165);
   const chest = taraAt('tara_chest', TX2, TY2, GH2, 248, 330, true);
+  const ear = t > heart - 0.3 ? chest : [chest[0] + 70, chest[1] + 55] as [number, number]; // on her chest in both poses
   const v = boxShot
     ? fly(t, [[L(2) - 0.4, 1640, 470, 1.45], [st, 1660, 480, 1.55], [under - 0.2, 1620, 500, 1.6]])
     : fly(t, [[under - 0.2, 1000, 620, 1.05], [low, 1020, 600, 1.1], [heart - 0.4, 1100, 560, 1.18], [hotel - 0.5, chest[0], chest[1], 1.6], [hotel + 0.4, chest[0], chest[1], 3]]);
@@ -353,12 +354,12 @@ const S2: React.FC<T> = ({t}) => {
         <Layer v={v}>
           <Shade x={BX2} y={BY2 - 70} w={200} />
           <Shade x={TX2} y={TY2 - 70} w={180} />
-          <Steth e={ears} c={chest} s={1.5} sag={180} />
+          <Steth e={ears} c={ear} s={1.5} sag={180} />
           {/* the tube runs under his cupped hand to the ear */}
           <Bose t={t} id="bose_listen" x={BX2} y={BY2} gh={GH2} lean={0.8} />
           <Tara t={t} id={t > heart - 0.3 ? 'tara_chest' : 'tara_count'} x={TX2} y={TY2} gh={GH2} flip mood={t > heart - 0.3 ? 'happy2' : t > two ? 'shock' : 'calm'} lx={t > heart ? 0 : -0.6} ly={0.4} seed={0.6} />
-          <ChestPiece x={chest[0]} y={chest[1]} s={1.5} />
-          <Glow x={chest[0]} y={chest[1]} r={140 + 40 * thump(t, under)} c="#ffd0d6" o={0.6 * pr(t, under, under + 0.5)} />
+          <ChestPiece x={ear[0]} y={ear[1]} s={1.5} />
+          <Glow x={ear[0]} y={ear[1]} r={140 + 40 * thump(t, under)} c="#ffd0d6" o={0.6 * pr(t, under, under + 0.5)} />
         </Layer>
       )}
       {!boxShot && (
@@ -374,7 +375,7 @@ const S2: React.FC<T> = ({t}) => {
         </g>
       )}
       {!boxShot && (
-        <Pop t={t} a={heart} b={hotel - 0.3} x={1420} y={250} s={100} c="#ffd0d6" r={-4}>
+        <Pop t={t} a={heart} b={hotel - 0.3} x={1590} y={250} s={90} c="#ffd0d6" r={-4}>
           your heart
         </Pop>
       )}
@@ -412,7 +413,6 @@ const HouseSet: React.FC<{
             <rect x={-100} y={585} width={2120} height={600} />
           </clipPath>
           <g clipPath="url(#lowerRooms)">
-            <rect x={-100} y={585} width={2120} height={600} fill="#d9707a" />
             <g transform={k}>
               <Pic id="house" x={-96} y={-54} w={2112} />
             </g>
@@ -1147,11 +1147,11 @@ const S10: React.FC<T> = ({t}) => {
     whoosh = wd(10, 'whoosh'),
     bang = wd(10, 'bang');
   const v = fly(t, [
-    [L(10) - 0.4, 640, 700, 1.3],
-    [drum + 0.8, 760, 720, 1.25],
-    [hotel, 980, 700, 1.2],
-    [wrong + 0.5, 1050, 720, 1.24],
-    [doctors, 1180, 650, 1.25],
+    [L(10) - 0.4, 690, 640, 1.3], // the tilted camera needs room: the painting ends at y = 1134
+    [drum + 0.8, 760, 635, 1.25],
+    [hotel, 980, 620, 1.2],
+    [wrong + 0.5, 1050, 635, 1.24],
+    [doctors, 1180, 640, 1.25],
     [badly, 1170, 660, 1.34],
     [LE(10) + 1, 1160, 660, 1.38],
   ]);
@@ -1378,9 +1378,8 @@ const S11: React.FC<T> = ({t}) => {
 };
 
 /* ---------- the lobby desk ---------- */
-const Key: React.FC<{t: number; x: number; y: number; p: number; label: string; c?: string; seed?: number}> = ({t, x, y, p, label, c = RUBY, seed = 0}) => {
+const Key: React.FC<{t: number; x: number; y: number; p: number; label: string; c?: string; seed?: number; w?: number}> = ({t, x, y, p, label, c = RUBY, seed = 0, w = label.length * 26 + 50}) => {
   if (p <= 0) return null;
-  const w = label.length * 26 + 50;
   return (
     <g transform={`translate(${x} ${mix(y + 380, y, p)}) rotate(${sn(t, 1.7, seed) * 5 * p})`} opacity={cl(p * 3)}>
       <circle r={12} fill="url(#gGold)" stroke={INK} strokeWidth={4} />
@@ -1396,7 +1395,7 @@ const Key: React.FC<{t: number; x: number; y: number; p: number; label: string; 
     </g>
   );
 };
-const DESK_CLIP = 'M1296 668H1940V1100H1296Z';
+const DESK_CLIP = 'M1296 668H2016V1100H1296Z';
 const DeskFront: React.FC = () => (
   <g>
     <clipPath id="desk">
@@ -1447,7 +1446,7 @@ const S12: React.FC<T> = ({t}) => {
         <path d="M1280 300H1900" stroke="url(#gGold)" strokeWidth={12} strokeLinecap="round" />
         <Key t={t} x={1400} y={300} p={pr(t, s72 - 0.2, s72 + 0.5, back)} label="72 / min" seed={1} />
         <Key t={t} x={1630} y={300} p={pr(t, eight - 0.3, eight + 0.4, back)} label="0.8 s" c={SAPH} seed={2} />
-        <Key t={t} x={1820} y={300} p={pr(t, seventy - 0.2, seventy + 0.5, back)} label="70 mL" c="#2a7a5a" seed={3} />
+        <Key t={t} x={1836} y={300} p={pr(t, seventy - 0.2, seventy + 0.5, back)} label="70 mL" c="#2a7a5a" seed={3} w={206} />
         {/* one beat of 0.8 s: a heart that thumps under the key */}
         <g opacity={hide(t, cycle - 0.2, vent)}>
           <Heart x={1630} y={580} s={0.2} beat={thump(t, cycle)} />
