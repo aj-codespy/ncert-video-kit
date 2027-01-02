@@ -98,7 +98,7 @@
   - Dispersion of White Light by a Glass Prism
   - Atmospheric Refraction
   - Scattering of Light
-- `10-jesc1-11` **Electricity**
+- `10-jesc1-11` 🎬 **Electricity** · *Why Did One Dead Bulb Darken the Whole Wedding?*
   - Electric Current and Circuit
   - Electric Potential and Potential Difference
   - Circuit Diagram
