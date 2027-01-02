@@ -1578,7 +1578,7 @@ const S11: React.FC<T> = ({t}) => {
         </g>
       )}
       {t > sends && cpP < 1 && <Tile t={t} x={cx} y={cy} s={110} c={EAR % C6} r={Math.floor(EAR / C6)} glow={1} a={cpP * 360} eyes={0.6} />}
-      <Card t={t} a={one - 0.2} b={notW} x={1400} y={170} s={52} c={GOLD}>
+      <Card t={t} a={one - 0.2} b={notW} x={1400} y={64} s={52} c={GOLD}>
         just that one
       </Card>
       <Pop t={t} a={proto} x={1010} y={100} s={110} c={GOLD}>
