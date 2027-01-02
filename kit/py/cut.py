@@ -176,7 +176,8 @@ def proof(names):
 if __name__ == '__main__':
     for d in (OUT, 'work/check', 'data'):
         os.makedirs(d, exist_ok=True)
-    art, report = {}, []
+    old = json.load(open('data/art.json', encoding='utf8')) if os.path.exists('data/art.json') else {}
+    art, report = {k: v for k, v in old.items() if len(v) > 3}, []                     # pictures from a pack stay
     for s in json.load(open('pictures.json', encoding='utf8'))['sheets']:
         places(s, art) if s['kind'] == 'places' else items(s, art, report)
     json.dump(art, open('data/art.json', 'w'), indent=1)

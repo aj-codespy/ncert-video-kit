@@ -590,3 +590,46 @@ test('the map: done on any branch counts for everybody, a copied folder and a br
     for (const d of [dir, far]) fs.rmSync(d, {recursive: true, force: true});
   }
 });
+
+test(
+  'pack: shared pictures come into a film, a wrong name is explained',
+  scratch('zz-pack', async (dir) => {
+    assert.equal(run('new', '1-aejm1-07', 'zz-pack').status, 0);
+    assert.equal(run('pack', 'zz-pack', 'tara', 'cat_sit', 'garden').status, 0);
+    const art = read(path.join(dir, 'data/art.json'));
+    for (const id of ['tara_stand', 'tara_walk', 'cat_sit', 'garden']) assert.ok(art[id] && fs.existsSync(path.join(dir, 'public/art', `${id}.${art[id][2]}`)), `${id} is missing`);
+    assert.ok(!art.cat_walk, 'more came than was asked for');
+    const bad = run('pack', 'zz-pack', 'tarra');
+    assert.equal(bad.status, 1);
+    assert.match(bad.stdout + bad.stderr, /tarra.*\n?.*tara/s);
+  }),
+);
+
+test(
+  'class1: everybody in every pose, every animal, thing, place and Hindi word can be drawn',
+  scratch('zz-class', async (dir) => {
+    assert.equal(run('new', '1-aejm1-07', 'zz-class').status, 0);
+    const all = Object.keys(read(path.join(ROOT, 'packs/class1/art.json'))).filter((id) => !id.endsWith('_sh'));
+    assert.equal(run('pack', 'zz-class', ...all).status, 0);
+    fs.writeFileSync(path.join(dir, 'script.txt'), 'Look.\n');
+    write(path.join(dir, 'data/timing.json'), {length: 12, draft: true, audio: false, lines: [{a: 0, b: 11, text: 'Look.'}], words: [[0, 'Look.', 0]]});
+    fs.writeFileSync(
+      path.join(dir, 'scenes.tsx'),
+      `import React from 'react';
+import type {Scene} from '@kit';
+import {ANIMALS, Animal, CAST, DRAWN, PLACES, Stage, THINGS, Thing, Who, Word} from '@class1';
+const places = Object.keys(PLACES), pick = (a: string[], t: number, k = 2) => a[Math.floor(t * k) % a.length];
+const C: React.FC<{t: number}> = ({t}) => (
+  <Stage t={t} place={pick(places, t)}>
+    {Object.entries(CAST).map(([n, p]) => <Who key={n} t={t} name={n as any} pose={pick(Object.keys(p.poses), t)} hop={3} talk={[5, 6]} walk={[[8, 300], [10, 1500]]} />)}
+    <Animal t={t} id={pick(Object.keys(ANIMALS), t, 3)} walk={[[6, 300], [9, 900]]} />
+    <Thing t={t} id={pick([...Object.keys(DRAWN), ...Object.keys(THINGS)], t, 4)} face="happy" />
+    <Word t={t} text={pick(['कि', 'दादी', 'साँप', 'ड़', 'बच्चा', 'भुट्टे'], t)} arrive={[[3, 'ि'], [4, 'ी']]} jump={[[2, 'ँ']]} tile="blocks" gap />
+  </Stage>
+);
+export const SCENES: Scene[] = [{C}];
+`,
+    );
+    assert.deepEqual((await checkScenes(open('zz-class'))).problems, []);
+  }),
+);
