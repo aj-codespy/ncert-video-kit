@@ -63,7 +63,7 @@ export function estimate(film, sheets) {
   const n = words.reduce((a, b) => a + b, 0),
     seconds = t + (film.conf.ending ?? 5.5),
     n3 = sheets ?? 3;
-  const cost = {pictures: n3 * 0.14, voice: n * 0.0006, music: 0.1, 'cloud render': seconds * 0.0018};
+  const cost = {pictures: n3 * 0.14, voice: n * 0.0006, music: film.conf.music?.shared ? 0 : 0.1, 'cloud render': seconds * 0.0018};
   return {seconds, starts, words: n, sheets: n3, cost, total: Object.values(cost).reduce((a, b) => a + b, 0)};
 }
 /** words a minute while the narrator is speaking, at "speed": 1 (kit/py/timing.py uses the same number) */

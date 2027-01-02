@@ -1,0 +1,75 @@
+{
+ "palette": "sunny yellow, clear sky blue, fresh leaf green, coral, soft lilac, crisp white, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "home1",
+   "kind": "places",
+   "grid": "2x2",
+   "items": [
+    {
+     "name": "living",
+     "draw": "a bright modern Indian living room seen straight on, big window, pale sofa far left, plants, wide EMPTY floor and wall in the centre"
+    },
+    {
+     "name": "bedroom",
+     "draw": "a cheerful child's bedroom in the morning seen straight on, a neat bed on the left, shelf and window on the right, wide EMPTY rug in the centre"
+    },
+    {
+     "name": "night",
+     "draw": "the same kind of child's bedroom at night, warm bedside lamp, moon and stars in the window, cosy and not too dark, wide EMPTY rug in the centre"
+    },
+    {
+     "name": "kitchen",
+     "draw": "an elegant modern kitchen seen straight on, long clean EMPTY counter in front, tiles, hanging lamps, window"
+    }
+   ]
+  },
+  {
+   "name": "home2",
+   "kind": "places",
+   "grid": "2x2",
+   "items": [
+    {
+     "name": "garden",
+     "draw": "a lush home garden at noon, flower beds at the sides, a big tree on the right, wide EMPTY lawn in the centre"
+    },
+    {
+     "name": "veranda",
+     "draw": "a beautiful Indian veranda with patterned floor tiles, white columns, hanging plants and a wooden swing at the far left, wide EMPTY centre"
+    },
+    {
+     "name": "terrace",
+     "draw": "a roof terrace with fairy lights and plants under a huge blue sky, city far behind, wide EMPTY floor"
+    },
+    {
+     "name": "dining",
+     "draw": "a sunny dining room seen straight on, a long EMPTY wooden table in front, bright wall behind"
+    }
+   ]
+  },
+  {
+   "name": "school",
+   "kind": "places",
+   "grid": "2x2",
+   "items": [
+    {
+     "name": "classroom",
+     "draw": "a modern bright classroom seen straight on, a large EMPTY pale green board in the centre without any writing, low shelves with toys"
+    },
+    {
+     "name": "playground",
+     "draw": "a school playground with a slide at the far left and swings at the far right, soft ground, wide EMPTY centre, trees"
+    },
+    {
+     "name": "library",
+     "draw": "a cosy children's library, colourful shelves at both sides, round window, EMPTY carpet in the centre"
+    },
+    {
+     "name": "lobby",
+     "draw": "an elegant apartment lobby with one big lift in the centre, its doors closed, marble floor, plants"
+    }
+   ]
+  }
+ ]
+}
