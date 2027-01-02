@@ -54,8 +54,8 @@ const Written: React.FC<{t: number; w: Spot; lit?: [number, number][]; open?: nu
 const PaintedSign: React.FC<{x: number; y: number; base: string}> = ({x, y}) => <Sign t={0} sign="ि" size={S} x={x + signMid()} y={y} c={CORAL} />;
 
 // ---- the small sign itself
-type MatraProps = Moves & {mood?: Track<WhoMood>; look?: any; talk?: any; hush?: [number, number]; shoes?: boolean; on?: [number, number][]};
-const Matra: React.FC<MatraProps> = ({mood = 'happy', look, talk, hush, shoes = true, on = [], ...m}) => {
+type MatraProps = Moves & {mood?: Track<WhoMood>; look?: any; talk?: any; hush?: [number, number]; shoes?: boolean; turned?: boolean; on?: [number, number][]};
+const Matra: React.FC<MatraProps> = ({mood = 'happy', look, talk, hush, shoes = true, turned, on = [], ...m}) => {
   const {t} = m,
     h = hush ? pr(t, hush[0], hush[0] + 0.25, back) * (1 - pr(t, hush[1] - 0.2, hush[1])) : 0,
     glow = on.reduce((g, [a, b]) => g + cl((t - a) / 0.12) * cl((b - t) / 0.2), 0),
@@ -77,7 +77,7 @@ const Matra: React.FC<MatraProps> = ({mood = 'happy', look, talk, hush, shoes = 
         {shoes && [-1, 1].map((d) => <path key={d} d={`M${d * 15 - 17} 4q0 -20 18 -20q18 2 20 20Z`} fill="#ffc23d" {...K} strokeWidth={4} />)}
         {h > 0 && [-1, 1].map((d) => <circle key={d} cx={d * 30} cy={-80} r={17 * h} fill="#ff9d9d" stroke={INK} strokeWidth={3} />)}
         <Toon t={t} x={0} y={-112} w={98} mood={mood} look={look} talk={talk} seed={0.7} />
-        {(shoes || h > 0 ? [-1, 1] : [-1]).map(hand)}
+        {(shoes || h > 0 ? [-1, 1] : [turned ? 1 : -1]).map(hand)}
       </Act>
     </g>
   );
@@ -265,7 +265,7 @@ const S3: React.FC<P> = ({t}) => {
   const til = wd(3, 'तिल'), land = wd(3, 'कूदी') + 0.1, meenu = wd(3, 'मीनू'), ital = wd(3, 'इतल'), A = place(BOARD), B = place(BOX), off = land - 0.75;
   return (
     <Shop t={t} boxAt={til} here={[[0, true], [off, false]]} there={[[0, false], [land, true]]} lit2={[[ital + 0.2, 0], [ital + 0.4, 1]]} knocks={[til, land]} shots={[[L(3) - 1, 860, 300, 1.4], [til, 700, 420, 1.5], [land, 600, 470, 1.75], [meenu, 560, 610, 1.4], [ital, 590, 600, 1.5], [LE(3) + 0.3, 640, 590, 1.5]]} seller={{mood: [[0, 'calm'], [land, 'wow'], [ital, 'think']], look: 'left'}}>
-      <Matra t={t} walk={[[off, ...A], [land, ...B]]} hop={[land - 0.56, ital - 0.05]} high={t > ital - 0.3 ? 30 : 150} on={[[ital, ital + 0.35]]} mood={[[0, 'sly'], [off, 'laugh'], [land, 'proud'], [ital, 'laugh']]} talk={[ital, ital + 0.6]} shoes={t > off && t < land} />
+      <Matra t={t} turned={t > off} walk={[[off, ...A], [land, ...B]]} flip={false} hop={[land - 0.56, ital - 0.05]} high={t > ital - 0.3 ? 30 : 150} on={[[ital, ital + 0.35]]} mood={[[0, 'sly'], [off, 'laugh'], [land, 'proud'], [ital, 'laugh']]} talk={[ital, ital + 0.6]} shoes={t > off && t < land} />
       <Who t={t} name="meenu" walk={[[meenu - 0.7, 120], [meenu, 330]]} pose={[[0, 'stand'], [ital - 0.2, 'point']]} mood={[[0, 'happy'], [ital, 'wow']]} look={[620, 560]} talk={[meenu, LE(3)]} />
       <Say t={t} at={[ital, LE(3) + 0.5]} x={640} y={300} to={[520, 430]} text="इतल!" size={76} />
       <Animal t={t} id="mouse" x={835} y={TOP} s={0.8} peek={[land + 0.3, 99]} shade={0} />
@@ -372,7 +372,7 @@ const S7: React.FC<P> = ({t}) => {
     <Shop t={t} here lit={[[one, 0], [q, 0], [q + 0.9, 1], [q + 1.35, 2]]} shots={[[L(7) - 1, 850, 220, 2], [shut, 830, 215, 2], [one, 880, 220, 1.95], [two, 850, 220, 1.95], [now1 + 0.5, 960, 400, 1.36], [L(8), 960, 390, 1.42]]} kind={1 - pr(t, now1 - 0.1, now1 + 0.3)} letter={<Kind t={t} k={1 - pr(t, now1 - 0.1, now1 + 0.3)} mood="happy" talk={[one, one + 0.4]} />} seller={{mood: 'think', look: 'up'}}>
       <Matra t={t} x={x} y={y} hush={[shut, two]} mood={[[0, 'think'], [shut, 'wow'], [two, 'laugh'], [now1, 'happy']]} talk={[two, two + 0.5]} on={[[two, two + 0.45], [q + 0.45, q + 0.95]]} hop={[two, q + 0.45]} high={28} shoes={false} />
       <Who t={t} name="dada" x={860} mood="think" look={[960, 200]} />
-      <Who t={t} name="meenu" x={1130} mood={[[0, 'think'], [q + 1, 'happy']]} look={[960, 200]} />
+      <Who t={t} name="meenu" x={330} mood={[[0, 'think'], [q + 1, 'happy']]} look={[960, 200]} />
     </Shop>
   );
 };
@@ -384,11 +384,12 @@ const S8: React.FC<P> = ({t}) => {
   return (
     <Shop t={t} party={sweet} here={[[0, true], [off, false]]} there={[[0, false], [land, true]]} lit={[[sweet, 0], [sweet + 0.35, 1], [sweet + 0.5, 2]]} lit2={[[til, 0], [til + 0.35, 1]]} shots={[[L(8) - 1, 960, 390, 1.42], [sweet, 960, 360, 1.4], [box, 820, 400, 1.4], [land, 620, 480, 1.75], [meenu - 0.2, 560, 560, 1.5], [one, 420, 740, 1.6], [LE(8) + 0.3, 420, 740, 1.7]]} seller={{mood: [[0, 'happy'], [sweet, 'laugh']], hop: sweet, high: 40, look: 'left'}}>
       <Petals t={t} a={sweet} x={960} y={330} n={40} kind="paper" />
-      <Matra t={t} walk={[[off, ...A], [land, ...B]]} hop={[sweet + 0.1, land - 0.56, til + 0.2]} high={t > off - 0.1 && t < land + 0.1 ? 150 : 28} on={[[sweet + 0.18, sweet + 0.5], [til + 0.18, til + 0.5]]} mood={[[0, 'happy'], [sweet, 'laugh'], [land, 'proud'], [meenu, 'happy']]} shoes={t > off && t < land} />
-      <Say t={t} at={[sweet, box - 0.05]} x={960} y={440} to={[900, 290]} text="मिठाई!" size={84} />
+      <Matra t={t} turned={t > off} walk={[[off, ...A], [land, ...B]]} flip={false} hop={[sweet + 0.1, land - 0.56, til + 0.2]} high={t > off - 0.1 && t < land + 0.1 ? 150 : 28} on={[[sweet + 0.18, sweet + 0.5], [til + 0.18, til + 0.5]]} mood={[[0, 'happy'], [sweet, 'laugh'], [land, 'proud'], [meenu, 'happy']]} shoes={t > off && t < land} />
+      <Say t={t} at={[sweet, box - 0.05]} x={1075} y={425} to={[930, 290]} text="मिठाई!" size={84} />
       <Say t={t} at={[til, meenu]} x={700} y={300} to={[580, 430]} text="तिल!" size={76} />
       <Who t={t} name="meenu" x={330} mood={[[0, 'happy'], [meenu, 'wow'], [one, 'laugh']]} look={[[0, 'right'], [meenu, 'up'], [one, 'right']]} hold={[[0, ''], [one, 'laddoo']]} holdW={96} hop={one + 0.4} high={50} />
       {t > one - 0.45 && t < one && <Thing t={t} id="laddoo" x={mix(470, 428, fall)} y={mix(400, 760, fall) - Math.sin(fall * Math.PI) * 40} w={96} shade={0} still />}
+      <Who t={t} name="dada" x={860} mood={[[0, 'think'], [sweet, 'laugh'], [meenu, 'happy']]} look={[[0, 'up'], [box, 'left']]} />
       <Animal t={t} id="dog_sit" x={690} flip hop={one + 0.5} />
     </Shop>
   );
