@@ -30,7 +30,13 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Sly, sunlit courtroom-caper instrumental for an animated film: pizzicato strings, marimba, bansuri, light tabla and muted trumpet at 108 BPM in D major. Brisk and cheeky at the chase, dry and tiptoeing through the argument, a ticking, tightening build as the numbers close in from both sides, then a warm, gently triumphant finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore, no vocals, for a light comic chase after one banknote through an elegant town, 116 BPM, D major. Small jazz combo: walking double bass, brushed drums, clarinet, vibraphone, muted trumpet, finger snaps, pizzicato strings. 0-10s a quick sly riddle; 10-37s sunny and confident, then a small worried stumble; 37-73s polite, tidy, tiptoe bank music with a clicking pen; 73-106s the chase begins, bouncy driving groove, one very bad trumpet phrase that is answered politely; 106-132s wondering, spacious, one bell for each number; 132-144s the groove stops short, dry and honest; 144-180s flowing down in steps, harp-like vibraphone, each phrase softer than the one before; 180-192s quick thinking, ticking hi-hat; 192-213s almost silent, comic suspense, one held note; 213-224s bright and proud, full band; 224-242s slow, warm and sleepy, ending on one clean soft chord.",
+  "dips": [],
+  "from": "five-deposits"
+ },
+ "done": {
+  "film": "cheetah-now",
+  "on": "2027-01-02",
+  "length": "3:18"
  }
 }
