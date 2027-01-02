@@ -279,7 +279,7 @@
   - Bohr’s Model for Hydrogen Atom
   - Towards Quantum Mechanical Model of the Atom
   - Quantum Mechanical Model of Atom
-- `11-kech1-03` **Classification of Elements and Periodicity in Properties**
+- `11-kech1-03` 🎬 **Classification of Elements and Periodicity in Properties** · *How Do You Describe a Guest Who Has Not Arrived?*
   - Why we Need to Classify Elements
   - Genesis of Periodic Classification
   - Modern Periodic Law and the Present Form of Periodic Table
