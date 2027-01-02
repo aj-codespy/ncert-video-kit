@@ -461,7 +461,7 @@ const S10: React.FC<{t: number}> = ({t}) => {
   if (t < cut) {
     const down = 55 * pr(t, bent - 0.05, bent + 0.75), pat = t > good ? 4 * sn(t, 0.5) : 0, land = off + 0.55, fly = cl((t - off) / 0.55);
     return (
-      <Room t={t} shots={[[L(10) - 1, 830, 640, 1.5], [bent, 840, 640, 1.5], [off, 890, 690, 1.7], [land + 0.5, 890, 700, 1.75], [good + 0.3, 890, 680, 1.6], [cut, 920, 740, 1.6]]}>
+      <Room t={t} shots={[[L(10) - 1, 830, 640, 1.5], [bent, 840, 640, 1.5], [off, 890, 690, 1.7], [land + 0.5, 890, 700, 1.75], [good + 0.3, 890, 680, 1.6], [cut, 920, 680, 1.55]]}>
         <Animal t={t} id="elephant" s={BIG} x={1560} y={G - 30} flip />
         <Who t={t} name="tara" x={470} y={G - 10} pose={[[0, 'stand'], [land, 'shock'], [good, 'stand']]} mood={[[0, 'happy'], [off, 'wow'], [good, 'laugh']]} look={[[0, 'right'], [off, [C, 820]], [good + 0.5, 'me']]} />
         <Thing t={t} id="stool" x={X + 105} y={G + 6} w={130} />
@@ -473,7 +473,7 @@ const S10: React.FC<{t: number}> = ({t}) => {
       </Room>
     );
   }
-  const far = t < sit, turn = LE(10) + 1.3, dad = LE(10) + 0.6;
+  const far = t < sit, turn = LE(10) + (t > LE(10) + 2.8 ? 3.6 : 1.3), dad = LE(10) + 0.6;
   return (
     <Stage t={t} place="hills" h={H} shots={[[cut, 1030, 740, 1.5], [sit, 1000, 730, 1.8], [sit, 1290, 850, 2.1], [LE(10) + 0.3, 1290, 850, 2.2], [dad + 1, 1190, 800, 1.55], [LE(10) + 6, 1180, 800, 1.5]]}>
       {far ? (
