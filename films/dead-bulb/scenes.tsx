@@ -1362,11 +1362,11 @@ const S12: React.FC<T> = ({t}) => {
   return (
     <g>
       <Paint />
-      <Garden t={t} v={v} s={{a: pw, b: pw, deadB: true, c: 1, d: 1, openJ: t < puts ? open : 1}}>
-        <Supply t={t} x={330} y={1010} s={0.6} on={lever} plug={1} />
-        {t > other - 0.1 && <path d={dOf(PB)} transform="translate(0 40)" stroke={NAVY} strokeWidth={6} strokeDasharray="14 12" fill="none" opacity={pr(t, other - 0.1, other + 0.3)} />}
+      <Garden t={t} v={v} s={{a: pw, b: 0, deadB: true, c: 1, d: 1, openJ: t < puts ? open : 1}}>
         {/* after the change: B gets its own lead from the supply */}
         {t > puts + 1.2 && <path d={`M${330 + 126 * 0.6 * 0.5} ${1010 - 60 * 0.6}Q260 820 ${J[0] + 12} ${J[1] + 30}`} stroke="#2d5a2a" strokeWidth={6} fill="none" opacity={pr(t, puts + 1.2, puts + 1.6)} />}
+        <Supply t={t} x={330} y={1010} s={0.6} on={lever} plug={1} />
+        {t > other - 0.1 && <path d={dOf(PB)} transform="translate(0 40)" stroke={NAVY} strokeWidth={6} strokeDasharray="14 12" fill="none" opacity={pr(t, other - 0.1, other + 0.3)} />}
         {t < puts + 0.4 && (
           <g opacity={1 - pr(t, puts, puts + 0.4)}>
             <Shadow x={330 - hdx - 120} y={1060} w={240} />
