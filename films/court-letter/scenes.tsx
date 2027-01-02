@@ -1,6 +1,6 @@
 // "Who Do You Complain To About the Government?"  One scene per line of script.txt.
 import React from 'react';
-import {Confetti, Cross, GOLD, INDIA, mapXY, Pic, L, LE, Layer, Motes, Place, Point, Poof, Pop, Rays, Recap, Roll, Shimmer, Sparks, Txt, back, cl, ei, eio, eo, fly, fontFamily, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
+import {Confetti, Cross, GOLD, INDIA, mapXY, Pic, L, LE, Layer, Motes, Place, Point, Poof, Pop, Rays, Recap, Roll, Shimmer, Sparks, Txt, back, cl, ei, eio, eo, fly, fontFamily, held, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
 import {Glow, Bird, Book, CalPage, Calendar, Cup, Door, Files, Folk, GATE, GateLeaves, Gear, Halftone, Her, INK, NAVY, Paint, Paper, Pillar, Quill, ReadChair, Scales, Scroll, WriteDesk, at, fmt, monthOf, popIn} from './cast';
 
 type T = {t: number};
@@ -78,14 +78,22 @@ const S0: React.FC<T> = ({t}) => {
     [wd(0, 'One'), 900, 700, 1.3],
     [wd(0, '1979') + 0.2, 1240, 870, 1.55],
     [lift, 1250, 870, 1.6],
-    [land, 560, 760, 1.3],
-    [rd, 540, 740, 1.4],
+    [land, 560, 700, 1.3],
+    [rd, 540, 680, 1.4],
     [dive, cx - 20, cy, 3.2],
     [dive + 1.15, cx, cy, 34],
   ]);
+  // the big table belongs to the painting, which moves less than the lawyer: things on it follow the painting
+  const h = held(v, 0.6),
+    onTable = (x: number, y: number): [number, number] => {
+      const [sx, sy] = proj(h, x, y);
+      return [v.cx + (sx - 960) / v.z, v.cy + (sy - 540) / v.z];
+    };
+  const [tx, ty] = onTable(1310, 985),
+    [ux, uy] = onTable(1530, 975);
   const fq = pr(t, lift, land, eio),
-    nx = mix(1250, cx + 40, fq),
-    ny = mix(1010, cy - 20, fq) - Math.sin(fq * Math.PI) * 260,
+    nx = mix(tx, cx + 40, fq),
+    ny = mix(ty, cy - 20, fq) - Math.sin(fq * Math.PI) * 260,
     nf = pr(t, lift, lift + 0.35);
   return (
     <g>
@@ -100,7 +108,7 @@ const S0: React.FC<T> = ({t}) => {
               <Halftone x={px} y={py} w={pw} h={ph} n={40} />
             </g>
           </g>
-          <Cup t={t} x={1460} y={1000} s={0.9} />
+          <Cup t={t} x={ux} y={uy} s={(0.9 * h.z) / v.z} />
           {fq < 0.98 && <Paper t={t} x={nx} y={ny} w={mix(330, 150, fq)} fold={1 - nf} sy={mix(0.45, 1, nf)} a={mix(-8, 14, fq) + Math.sin(fq * Math.PI) * 20} o={1 - pr(t, land - 0.15, land)} />}
         </Layer>
       </Study>
@@ -411,13 +419,13 @@ const S3: React.FC<T> = ({t}) => {
           </g>
         )}
       </Layer>
-      <Pop t={t} a={leg} b={car - 0.1} x={proj(v, PX[0], 200)[0]} y={proj(v, PX[0], 230)[1]} s={90} c={GOLD}>
+      <Pop t={t} a={leg} b={car - 0.1} x={proj(v, PX[0], 200)[0]} y={Math.max(130, proj(v, PX[0], 230)[1])} s={90} c={GOLD}>
         legislature
       </Pop>
-      <Pop t={t} a={ex} b={lis - 0.1} x={proj(v, PX[1], 200)[0]} y={proj(v, PX[1], 230)[1]} s={90} c={GOLD}>
+      <Pop t={t} a={ex} b={lis - 0.1} x={proj(v, PX[1], 200)[0]} y={Math.max(130, proj(v, PX[1], 230)[1])} s={90} c={GOLD}>
         executive
       </Pop>
-      <Pop t={t} a={jud} b={crt + 0.2} x={proj(v, PX[2], 200)[0]} y={proj(v, PX[2], 230)[1]} s={90} c={GOLD}>
+      <Pop t={t} a={jud} b={crt + 0.2} x={proj(v, PX[2], 200)[0]} y={Math.max(130, proj(v, PX[2], 230)[1])} s={90} c={GOLD}>
         judiciary
       </Pop>
       <Pop t={t} a={crt + 0.2} x={960} y={150} s={110} c="#ffffff">
@@ -741,7 +749,7 @@ const S7: React.FC<T> = ({t}) => {
   const hero = 3; // the one whose right is taken
   const ride = pr(t, go, tp + 0.2, eio),
     [hx0, hy0] = [CROWD7[hero][0], 1010],
-    [hx1, hy1] = [STEP[2][0], STEP[2][1]],
+    [hx1, hy1] = [STEP[2][0] - 165, STEP[2][1] + 200], // just below the sign, so that its words stay readable
     hx = mix(hx0, hx1, ride),
     hy = mix(hy0, hy1, ride) - Math.sin(ride * Math.PI) * 80;
   let v = fly(t, [
@@ -806,7 +814,7 @@ const S7: React.FC<T> = ({t}) => {
       <Pop t={t} a={fu} b={tk - 0.1} x={960} y={170} s={110} c={GOLD}>
         fundamental rights
       </Pop>
-      <Pop t={t} a={go + 0.2} x={700} y={620} s={96} c={GOLD}>
+      <Pop t={t} a={go + 0.2} x={545} y={110} s={96} c={GOLD}>
         straight to the top
       </Pop>
     </g>
@@ -857,7 +865,7 @@ const S8: React.FC<T> = ({t}) => {
   const v0 = fly(t, [[L(8) - 0.4, 820, 820, 1.7], [cl8, 860, 700, 1.45], [law, 900, 640, 1.35]]);
   const v1 = fly(t, [[law, 1460, 720, 1.2], [kap - 0.3, 1440, 700, 1.35], [nob, 1430, 690, 1.42]]);
   const v2 = fly(t, [[nob, 700, 720, 1.15], [she, 1000, 730, 1.2]]);
-  const v3 = fly(t, [[she, 960, 780, 1.3], [rd - 0.4, 960, 520, 1.12], [LE(8) + 0.6, 960, 480, 1.08]]);
+  const v3 = fly(t, [[she, 960, 700, 1.3], [rd - 0.4, 960, 520, 1.12], [LE(8) + 0.6, 960, 480, 1.08]]);
   const steps = pr(t, L(8) + 0.1, cl8 - 0.2, eo) * (1 - pr(t, wd(8, 'anything'), wd(8, 'anything') + 0.6));
   const wx = mix(380, 1220, pr(t, nob, she + 0.3, lin));
   return (
@@ -1260,7 +1268,11 @@ const S12: React.FC<T> = ({t}) => {
               })}
             </g>
             {/* bad air, and the marble turned yellow */}
-            <ellipse cx={1790} cy={300} rx={150} ry={95} fill="#e0b040" opacity={0.5 * smog} style={{mixBlendMode: 'multiply'}} />
+            <radialGradient id="g12y">
+              <stop offset="0.35" stopColor="#e0b040" />
+              <stop offset="1" stopColor="#e0b040" stopOpacity={0} />
+            </radialGradient>
+            <ellipse cx={1790} cy={330} rx={230} ry={170} fill="url(#g12y)" opacity={0.6 * smog} style={{mixBlendMode: 'multiply'}} />
             {[...Array(14)].map((_, i) => (
               <ellipse key={i} cx={1500 + rnd(i) * 500 + sn(t, 5, i * 0.1) * 30 + (1 - smog) * (500 + rnd(i * 7) * 300)} cy={200 + rnd(i * 3) * 200} rx={60 + rnd(i * 5) * 60} ry={26 + rnd(i * 2) * 20} fill="#c8b48c" opacity={0.28 * smog} />
             ))}
@@ -1271,7 +1283,7 @@ const S12: React.FC<T> = ({t}) => {
             ))}
           </Place>
           <Motes t={t} n={24} c="#fff6d0" o={0.5} />
-          <Point t={t} a={tj + 0.4} b={wo - 0.1} x={proj(v0, 1790, 240)[0]} y={proj(v0, 1790, 240)[1]} dx={-280} dy={-60} s={40}>
+          <Point t={t} a={tj + 0.4} b={wo - 0.1} x={proj(held(v0, 0.7), 1790, 240)[0]} y={proj(held(v0, 0.7), 1790, 240)[1]} dx={-280} dy={-60} s={40}>
             Taj Mahal
           </Point>
         </g>
