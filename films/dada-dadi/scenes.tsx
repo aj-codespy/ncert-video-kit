@@ -155,7 +155,7 @@ const S0: React.FC<{t: number}> = ({t}) => {
         <Thing t={t} id="stool" x={1340} w={210} still />
         <g transform={`rotate(${bow} 1340 ${G - high('stool', 210)})`}>
           <Sign t={t} sign="ा" size={230} c="#ffb52e" x={1340} y={G - high('stool', 210) + 6} drop={0.4} shake={wd(0, 'गड़बड़')} face={[[0, 'calm'], [wd(0, 'छोटी-सी'), 'wow'], [hat, 'proud']]} />
-          {t > hat - 0.45 && <g transform={`translate(1340 ${mix(200, G - high('stool', 210) - 226, fall)}) rotate(${(1 - fall) * 30})`}><Topi s={1.15} /></g>}
+          {t > hat - 0.45 && <g transform={`translate(1340 ${mix(200, G - high('stool', 210) - 139, fall)}) rotate(${(1 - fall) * 30})`}><Topi s={1.15} /></g>}
         </g>
         <Crow t={t} x={1800} y={722} flip hop={hat + 0.1} />
       </Room>
@@ -200,7 +200,7 @@ const S2: React.FC<{t: number}> = ({t}) => {
       <Slip t={t} x={A} y={LY} hat={t > hat - 0.4 ? cl((t - hat + 0.4) / 0.1) : 0} dx={(1 - fly) * -0.5} dy={(1 - fly) * 0.8 - Math.sin(fly * Math.PI) * 0.7} a={t > sign ? sn(t, 0.5) * 5 * cl(1 - (t - sign) / 0.7) : 0} />
       <Slip t={t} x={B} y={LY} />
       <Table t={t} x={TX} n={6} />
-      <Who t={t} name="kabir" walk={[[name, 1000], [hat - 1.3, 1000], [hat - 0.6, 1190], [hat + 0.2, 1190], [hat + 0.5, 1070]]} flip={[[0, true], [name + 0.3, false], [hat + 0.55, false]]} pose={[[0, 'think'], [name + 0.2, 'stand'], [hat - 0.6, 'reach'], [hat + 0.3, 'point']]} mood={[[0, 'think'], [cap - 0.6, 'wow'], [name, 'sly'], [hat + 0.3, 'proud']]} look={[[0, [345, 500]], [hat - 0.6, 'up']]} hold={t > name + 0.2 && t < hat + 0.3 ? <Brush /> : ''} hat={inkNose} />
+      <Who t={t} name="kabir" walk={[[name, 1000], [hat - 1.3, 1000], [hat - 0.6, 1190], [hat + 0.2, 1190], [hat + 0.5, 1070]]} flip={[[0, true], [name + 0.3, false], [hat + 0.4, true], [hat + 0.52, false]]} pose={[[0, 'think'], [name + 0.2, 'stand'], [hat - 0.6, 'reach'], [hat + 0.3, 'point']]} mood={[[0, 'think'], [cap - 0.6, 'wow'], [name, 'sly'], [hat + 0.3, 'proud']]} look={[[0, [345, 500]], [hat - 0.6, 'up']]} hold={t > name + 0.2 && t < hat + 0.3 ? <Brush /> : ''} hat={inkNose} />
       <Say t={t} at={[name - 0.1, hat - 1.15]} x={975} y={392} to={[1010, 560]} think w={180}>
         <g transform="translate(0 66)">
           <rect x={-9} y={-96} width={18} height={104} rx={5} fill="#4a2717" />
@@ -305,7 +305,7 @@ const S6: React.FC<{t: number}> = ({t}) => {
 
 const S7: React.FC<{t: number}> = ({t}) => {
   const stick = wd(7, 'छड़ी'), kite = wd(7, 'पतंग'), down = wd(7, 'उतारी'), goat = wd(7, 'बकरी'), dance = wd(7, 'नाचना'), F = 930;
-  const q = cl((t - down) / 0.9), turned = t > goat - 0.25, a = turned ? 14 + sn(t, 0.5) * 16 : mix(-30, 24, pr(t, stick - 0.1, kite)) - 14 * Math.sin(cl((t - down + 0.15) / 0.5) * Math.PI);
+  const q = cl((t - down) / 0.9), turned = t > goat - 0.25, a = turned ? 14 + sn(t, 0.5) * 16 : mix(12, 24, pr(t, stick - 0.1, kite)) - 14 * Math.sin(cl((t - down + 0.15) / 0.5) * Math.PI);
   return (
     <Stage t={t} place="garden" h={H} floor={F} shots={[[L(7) - 1, 1130, 560, 1.3], [kite, 1180, 480, 1.5], [down + 0.3, 1120, 560, 1.4], [goat, 900, 600, 1.35], [L(8), 880, 580, 1.42]]} front={<Near t={t} kind="flowers" side="left" />}>
       <Animal t={t} id="goat" walk={[[down + 0.1, 330], [goat + 0.2, 720]]} dance={[dance - 0.1, L(8) + 0.5]} hop={[dance + 0.9, dance + 1.5]} high={50} />
