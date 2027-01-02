@@ -458,7 +458,7 @@ const S10: React.FC<P> = ({t}) => {
       <Shop t={t} box={false} dusk={0.45} shots={[[L(10) - 1, 900, 640, 1.2], [ask, 640, 800, 1.5], [one - 0.2, 760, 680, 1.35], [jal, 740, 640, 1.4], [hopUp, 720, 540, 1.6], [home, 720, 530, 1.7]]} seller={{x: 1060, mood: [[0, 'sleepy'], [me, 'wow'], [one, 'sly'], [jal, 'laugh']], look: [[0, 'down'], [me, 'left']], hop: jal, high: 30}}>
         <Act t={t} x={760} y={TOP + 6} w={430} h={70} shade={0.5}><Plate w={430} /></Act>
         <g transform={`translate(760 ${TOP - 8})`}>
-          {t > one && <Act t={t} x={0} y={0} w={360} h={310} hop={[jal + 0.1, big]} high={34} shade={0}><Wheel t={t} x={0} y={0} w={360} a={sn(t, 1.6) * 5} /></Act>}
+          {t > jal - 0.12 && <Act t={t} x={0} y={0} w={360} h={310} hop={[jal + 0.1, big]} high={34} shade={0}><Wheel t={t} x={0} y={0} w={360} a={sn(t, 1.6) * 5} /></Act>}
         </g>
         {/* the cloth that hid it */}
         {t < jal + 0.6 && t > me - 0.2 && (
