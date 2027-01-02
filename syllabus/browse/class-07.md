@@ -16,7 +16,7 @@
 - `7-gegp1-02` **Arithmetic Expressions**
   - Simple Expressions
   - Reading and Evaluating Complex Expressions
-- `7-gegp1-03` **A Peek Beyond the Point**
+- `7-gegp1-03` 🎬 **A Peek Beyond the Point** · *How Can One Small Dot Cost a Fortune?*
   - The Need for Smaller Units
   - A Tenth Part
   - A Hundredth Part
@@ -355,7 +355,7 @@
 
 - `7-gekb1-01` **Plant Nursery**
 - `7-gekb1-02` **School Habitat Garden**
-- `7-gekb1-03` **Tie and Dye**
+- `7-gekb1-03` 🎬 **Tie and Dye** · *How Do You Say No to the Colour Red?*
 - `7-gekb1-04` **AI Assistant**
 - `7-gekb1-05` **Storytime with Puppets**
 - `7-gekb1-06` **Family Health Handbook**

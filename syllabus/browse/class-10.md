@@ -107,7 +107,7 @@
   - Resistance of a System of Resistors
   - Heating Effect of Electric Current
   - Electric Power
-- `10-jesc1-12` **Magnetic Effects of Electric Current**
+- `10-jesc1-12` 🎬 **Magnetic Effects of Electric Current** · *What Made the Compass Look Away?*
   - Magnetic Field and Field Lines
   - Domestic Electric Circuits
 - `10-jesc1-13` **Our Environment**

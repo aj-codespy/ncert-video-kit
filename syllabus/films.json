@@ -1239,15 +1239,17 @@
   "title": "Why Does the Sea Come Back Twice a Day?",
   "chapter": "11-kegy2-13",
   "topic": "Tides",
-  "stage": "built",
-  "branch": "film/best-box"
+  "stage": "made",
+  "length": "3:20",
+  "branch": "film/sea-twice"
  },
  "secret-knots": {
   "title": "How Do You Say No to the Colour Red?",
   "chapter": "7-gekb1-03",
   "topic": "Bandhani and resist dyeing",
-  "stage": "built",
-  "branch": "film/best-box"
+  "stage": "made",
+  "length": "3:01",
+  "branch": "film/secret-knots"
  },
  "sentence-train": {
   "title": "Can You Turn a Picture Into a Sentence?",
@@ -1284,7 +1286,8 @@
   "title": "What Made the Compass Look Away?",
   "chapter": "10-jesc1-12",
   "topic": "The magnetic field of an electric current",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:21",
   "branch": "film/shy-compass"
  },
  "sing-singer": {
@@ -1328,7 +1331,8 @@
   "title": "How Can One Small Dot Cost a Fortune?",
   "chapter": "7-gegp1-03",
   "topic": "Decimals and place value",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:28",
   "branch": "film/small-point"
  },
  "sorry-king": {
