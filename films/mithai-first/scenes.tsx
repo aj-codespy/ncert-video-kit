@@ -110,15 +110,58 @@ const Plate: React.FC<{children?: React.ReactNode; w?: number}> = ({children, w 
     {children}
   </g>
 );
-/** tamarind: brown, crooked pods */
-const Imli: React.FC = () => (
-  <g {...K}>
-    {[[-38, -22, -14], [30, -26, 12], [-2, -48, -4]].map(([x, y, a]) => (
-      <g key={x} transform={`translate(${x} ${y}) rotate(${a})`}>
-        <path d="M-58 4Q-60 -16 -40 -16Q-30 -24 -16 -16Q-4 -24 8 -15Q22 -22 32 -12Q52 -14 56 4Q50 18 32 12Q20 20 8 12Q-6 20 -18 12Q-34 20 -42 12Q-54 14 -58 4Z" fill="#9a5b2e" />
-        <path d="M-44 -6Q-4 -14 40 -2" fill="none" stroke="#d09a62" strokeWidth={5} />
+/** the outline of a curved, slightly knobbly pod; w = half its thickness */
+const podLine = (w: number) => {
+  const side = (d: number) =>
+    [...Array(49)].map((_, i) => {
+      const u = i / 48,
+        q = (u - 0.5) * 1.15,
+        r = 140 + d * w * Math.min(1, Math.sin(Math.PI * mix(0.04, 0.96, u)) * 2.2) * (0.9 + 0.13 * Math.cos(u * Math.PI * 12 + Math.PI));
+      return `${(Math.sin(q) * r).toFixed(1)} ${(140 - Math.cos(q) * r).toFixed(1)}`;
+    });
+  return `M${side(1).join('L')}L${side(-1).reverse().join('L')}Z`;
+};
+const onPod = (u: number, off = 0): [number, number] => [Math.sin((u - 0.5) * 1.15) * (140 + off), 140 - Math.cos((u - 0.5) * 1.15) * (140 + off)];
+/** one tamarind pod: slim, curved, with bumps. open = the shell is cracked and the shiny seeds show */
+const Pod: React.FC<{x: number; y: number; a: number; open?: boolean}> = ({x, y, a, open}) => (
+  <g transform={`translate(${x} ${y}) rotate(${a})`}>
+    <path d={`M${onPod(1).join(' ')}q14 6 18 20`} fill="none" stroke={INK} strokeWidth={7} strokeLinecap="round" />
+    <path d={podLine(14)} fill="#c98a4e" {...K} strokeWidth={4.5} />
+    {open ? (
+      <g>
+        <path d={podLine(9)} fill="#7a3a1e" stroke="#e8bd84" strokeWidth={3} />
+        {[0.2, 0.35, 0.5, 0.65, 0.8].map((u) => {
+          const [cx, cy] = onPod(u);
+          return <g key={u}><ellipse cx={cx} cy={cy} rx={8} ry={5.5} fill="#25100a" /><ellipse cx={cx - 3} cy={cy - 2.5} rx={2.8} ry={1.8} fill="#fff" /></g>;
+        })}
       </g>
-    ))}
+    ) : (
+      <g fill="none" strokeLinecap="round">
+        {[1, 2, 3, 4, 5].map((i) => { const A = onPod(i / 6, 8), B = onPod(i / 6, -7); return <path key={i} d={`M${A.join(' ')}L${B.join(' ')}`} stroke="#94572a" strokeWidth={3} opacity={0.8} />; })}
+        {[0, 1, 2, 3, 4, 5].map((i) => { const A = onPod((i + 0.3) / 6, 6), B = onPod((i + 0.65) / 6, 6); return <path key={i} d={`M${A.join(' ')}L${B.join(' ')}`} stroke="#e6b47a" strokeWidth={4} />; })}
+      </g>
+    )}
+  </g>
+);
+const Feather: React.FC<{x: number; y: number; a: number}> = ({x, y, a}) => (
+  <g transform={`translate(${x} ${y}) rotate(${a})`}>
+    <path d="M0 0V-88" stroke="#3f8f3a" strokeWidth={5} strokeLinecap="round" />
+    {[...Array(7)].flatMap((_, i) => [-1, 1].map((d) => <ellipse key={`${i}${d}`} transform={`translate(${d * 13} ${-16 - i * 11}) rotate(${d * -18})`} rx={13} ry={5} fill="#6cc258" stroke="#3f8f3a" strokeWidth={2} />))}
+  </g>
+);
+/** a big plate of tamarind, seen a little from above, with its name on a card */
+const ImliPlate: React.FC = () => (
+  <g>
+    <ellipse cy={-46} rx={165} ry={56} fill="#dfe7ee" {...K} />
+    <ellipse cy={-50} rx={140} ry={42} fill="#f8fbfd" />
+    <Feather x={-112} y={-50} a={-42} />
+    <Feather x={118} y={-56} a={40} />
+    <Pod x={-92} y={-66} a={-38} />
+    <Pod x={-38} y={-66} a={-38} />
+    <Pod x={16} y={-66} a={-38} />
+    <Pod x={76} y={-66} a={-38} open />
+    <rect x={-62} y={2} width={124} height={56} rx={10} fill="#fff6df" {...K} />
+    <text y={42} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={38} fill={INK}>इमली</text>
   </g>
 );
 const Barfi: React.FC = () => (
@@ -207,11 +250,11 @@ const S2: React.FC<P> = ({t}) => {
   return (
     <Shop t={t} box={false} here shots={[[L(2) - 1, 900, 600, 1.3], [ask, 900, 560, 1.4], [hears - 0.2, 1160, 430, 1.5], [imli + 0.2, 1120, 470, 1.5], [bite, 900, 560, 1.7], [mus, 850, 530, 2], [LE(2) + 0.5, 850, 530, 2]]} seller={{mood: [[0, 'happy'], [hears, 'think'], [imli, 'laugh']], look: [[0, 'left'], [imli, 'left']], talk: [imli, imli + 0.6], hop: imli, high: 30}}>
       <Matra t={t} x={x} y={y} mood={[[0, 'proud'], [sour, 'worry']]} shoes={false} />
-      <Act t={t} x={1080} y={TOP + 4} w={190} h={70} drop={imli + 0.35} shade={0.5}><Plate><Imli /></Plate></Act>
+      <Act t={t} x={1132} y={TOP + 12} w={330} h={170} drop={imli + 0.35} shade={0.4}><ImliPlate /></Act>
       <Who t={t} name="dada" walk={[[L(2) - 0.5, 500], [L(2) + 0.5, 860]]} mood={[[0, 'happy'], [imli + 0.4, 'wow'], [bite + 0.1, 'think'], [mus - 0.1, 'shock'], [sour, 'worry']]} look={[[0, 'right'], [bite, 'me']]} talk={[ask - 0.3, ask + 0.7]} shake={[sour, sour + 0.7]} />
       {t > mus && <g transform={`translate(${860 + (t > sour && t < sour + 1.5 ? Math.sin(t * 62) * 3 : 0)} 558)`}>{[-1, 1].map((d) => <Curl key={d} k={k} d={d} />)}</g>}
       <Say t={t} at={[ask, hears - 0.1]} x={1060} y={400} to={[900, 560]} text="इमठाई?" size={62} />
-      <Say t={t} at={[imli, bite + 0.1]} x={1130} y={250} to={[1300, 400]} think text="इमली!" size={62} />
+      <Say t={t} at={[imli, bite]} x={1090} y={325} to={[1290, 400]} think text="इमली!" size={62} />
       <Who t={t} name="meenu" x={480} mood={[[0, 'calm'], [bite, 'think'], [mus, 'laugh']]} look="right" />
     </Shop>
   );
