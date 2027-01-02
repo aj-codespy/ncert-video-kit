@@ -153,7 +153,7 @@ const crowd = (i: number): P => [[250, 360, 470, 580, 690, 905, 800][i], G - (i 
 const S1: React.FC<{t: number}> = ({t}) => {
   const me = wd(1, 'Me'), no = wd(1, 'No'), I = wd(1, 'I'), nobody = wd(1, 'Nobody'), [X, Y] = step(0);
   return (
-    <Hills t={t} top={[wd(1, 'stand'), me]} shots={[[L(1) - 1, 900, 560, 1.06], [L(1) + 0.5, 860, 560, 1.08], [me - 0.1, 560, 330, 1.6], [no + 0.9, 500, 260, 1.8], [I - 0.25, 500, 260, 1.8], [I - 0.25, 850, 800, 1.7], [nobody, 830, 790, 1.8], [LE(1), 700, 640, 1.25]]} knocks={[me + 0.3, no + 0.3]}>
+    <Hills t={t} top={[wd(1, 'stand'), me]} shots={[[L(1) - 1, 900, 600, 1.04], [L(1) + 0.5, 880, 600, 1.05], [me - 0.1, 560, 330, 1.6], [no + 0.9, 500, 260, 1.8], [I - 0.25, 500, 260, 1.8], [I - 0.25, 850, 800, 1.7], [nobody, 830, 790, 1.8], [LE(1), 700, 640, 1.25]]} knocks={[me + 0.3, no + 0.3]}>
       <Meenu t={t} x={1420} mood="think" look={[[0, step(0)]]} />
       {[1, 2, 3, 4].map((i) => <Drop key={i} t={t} i={i} x={crowd(i)[0]} y={crowd(i)[1]} hop={[L(1) + 0.3 + i * 0.3, me + i * 0.2, no + i * 0.25, nobody + 0.15 * i]} high={50} up="both" mood={[[0, 'happy'], [me, 'cross'], [I, 'wow']]} look={[[0, 'left'], [I, 'up']]} />)}
       {(() => { const [x, y] = leap(t, me - 0.25, crowd(0), [X, Y]), q = pr(t, no + 0.15, no + 0.35); return <Drop t={t} i={0} x={x - 42 * q} y={y} a={-16 * q + sn(t, 0.5) * 4 * q} shade={0} mood={[[0, 'sly'], [me, 'proud'], [no + 0.2, 'shock'], [no + 0.9, 'cross']]} look="right" talk={[me, me + 0.5]} up="both" />; })()}
@@ -214,7 +214,7 @@ const S3: React.FC<{t: number}> = ({t}) => {
   const all = wd(3, 'shouted'), calm = wd(3, 'Still'), bow = wd(3, 'politely'), seat = [3, 0, 5, 1, 4, 9, 2];
   return (
     <Hills t={t} mood={[[0, 'shock'], [calm, 'think']]} knocks={[all + 0.1]} brown={<Splat t={t} a={10} brown={12} end={calm + 1.5} />}
-      shots={[[L(3) - 1, 620, 330, 1.75], [all - 0.2, 620, 340, 1.75], [all + 0.8, 820, 480, 1.1], [calm - 0.25, 820, 480, 1.1], [calm - 0.25, 600, 830, 1.7], [bow + 0.6, 560, 830, 1.9]]}>
+      shots={[[L(3) - 1, 620, 330, 1.75], [all - 0.2, 620, 340, 1.75], [all + 0.8, 860, 560, 1.02], [calm - 0.25, 860, 560, 1.02], [calm - 0.25, 600, 830, 1.7], [bow + 0.6, 560, 830, 1.9]]}>
       <Meenu t={t} x={1420} mood="worry" look={[[0, step(1)]]} />
       {NAMES.map((_, i) => {
         if (i === INDIGO) return null;
@@ -327,8 +327,8 @@ const S8: React.FC<{t: number}> = ({t}) => {
   return (
     <Hills t={t} shots={[[L(8) - 1, 980, 740, 1.4], [CARD[5] + 0.4, 950, 740, 1.75], [all, 950, 720, 1.6], [all + 0.1, 830, 560, 1.06], [I - 0.2, 830, 560, 1.06], [I - 0.2, 1060, 720, 2], [LE(8), 1050, 715, 2.1]]}>
       <Meenu t={t} x={1590} cat={false} mood={[[0, 'laugh'], [all, 'happy']]} look={[[0, step(5)]]} hop={CARD[5] + 0.5} />
-      <Queue t={t} bow={sorry - 0.1} talk={[I, I + 1]} mood={(i) => (i === INDIGO ? [[0, 'happy'], [all, 'calm'], [I + 1.1, 'proud'], [I + 1.7, 'calm']] : [[0, 'wow'], [all, 'sad'], [I, 'worry'], [I + 1.1, 'happy']])} look={(i) => (i === INDIGO ? 'me' : i < INDIGO ? 'down' : 'left')} />
       <Petals t={t} a={CARD[5] + 0.3} x={X} y={Y - 80} n={26} kind="paper" />
+      <Queue t={t} bow={sorry - 0.1} talk={[I, I + 1]} mood={(i) => (i === INDIGO ? [[0, 'happy'], [all, 'calm'], [I + 1.1, 'proud'], [I + 1.7, 'calm']] : [[0, 'wow'], [all, 'sad'], [I, 'worry'], [I + 1.1, 'happy']])} look={(i) => (i === INDIGO ? 'me' : i < INDIGO ? 'down' : 'left')} />
       <Mouse t={t} at={-9} />
     </Hills>
   );
@@ -421,7 +421,7 @@ const S9: React.FC<{t: number}> = ({t}) => {
     return (
       <Stage t={t} place="farm_field" h={700} floor={1000} air="sun" shots={[[out, 1000, 560, 1.15], [there, 1000, 520, 1.3]]}>
         <clipPath id="far"><rect x={-100} y={-400} width={2200} height={872} /></clipPath>
-        <g clipPath="url(#far)"><Sun t={t} x={1390} y={mix(690, 450, pr(t, out, sun + 0.1))} w={230} mood={[[0, 'happy'], [sun, 'laugh']]} /></g>
+        <g clipPath="url(#far)"><Sun t={t} x={1390} y={mix(690, 400, pr(t, out, sun + 0.1))} w={230} mood={[[0, 'happy'], [sun, 'laugh']]} /></g>
         <rect x={-100} y={-100} width={2200} height={1300} fill="#ffe9a0" opacity={0.3 * pr(t, out + 0.3, sun + 0.3)} />
         <Who t={t} name="meenu" x={1060} flip mood={[[0, 'think'], [sun, 'wow']]} look="up" hold={<Brolly t={t} />} />
         <Animal t={t} id="cat_sit" x={800} hop={sun} high={30} />
@@ -460,7 +460,7 @@ const S10: React.FC<{t: number}> = ({t}) => {
         mood: (i) => (i === VIOLET ? (after ? [[0, 'laugh'], [end, 'sly'], [end + 2, 'laugh']] : 'sad') : i === 0 ? 'proud' : after ? [[0, 'happy'], [red, 'sly']] : 'happy'),
         look: (i) => (i === VIOLET ? (after ? [[0, 'down'], [red, 'up'], [end, 'me']] : [[0, 'me'], [then, 'down']]) : i && after ? [[0, 'down'], [red, 'up'], [end + 0.3, 'me']] : 'me'),
       }}
-      shots={after ? [[back, 860, 300, 1.95], [red + 0.3, 860, 300, 2], [end + 0.8, 860, 350, 1.9], [end + 2.6, 960, 540, 1.04], [90, 960, 540, 1.04]] : [[L(10) - 1, 860, 500, 1.1], [sad + 0.5, 860, 470, 1.9], [then, 860, 490, 2], [close, 890, 860, 1.9]]}>
+      shots={after ? [[back, 860, 300, 1.95], [red + 0.3, 860, 300, 2], [end + 0.8, 860, 350, 1.9], [end + 2.6, 960, 540, 1.04], [90, 960, 540, 1.04]] : [[L(10) - 1, 860, 500, 1.1], [sad + 0.5, 860, 470, 1.9], [then, 860, 490, 2], [close - 0.3, 890, 860, 1.9]]}>
       {!after && [0, 1].map((i) => { const q = (t - sad - 0.9 - i * 0.9) / 0.8; return q > 0 && q < 1 && <path key={i} transform={`translate(${BX - 36} ${mid(6) + 12 + q * q * 260}) scale(0.5)`} d="M0 -24C3 -12 11 -6 11 3A11 11 0 0 1 -11 3C-11 -6 -3 -12 0 -24Z" fill="#8fdcff" stroke={INK} strokeWidth={4} />; })}
     </After>
   );
