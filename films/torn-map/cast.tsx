@@ -572,8 +572,9 @@ export const Scissors: React.FC<{x: number; y: number; s?: number; open?: number
       <g key={k} transform={`rotate(${k * open * 16})`}>
         <path d={`M-10 ${k * -4}L230 ${k * -6}Q240 ${k * 2} 226 ${k * 8}L10 ${k * 26}Z`} fill="#e8eef6" />
         <path d={`M20 ${k * 4}L220 ${k * -2}`} stroke="#ffffff" strokeWidth={4} />
-        <ellipse cx={-80} cy={k * 34} rx={46} ry={30} fill="none" stroke={CORAL} strokeWidth={18} />
-        <ellipse cx={-80} cy={k * 34} rx={46} ry={30} fill="none" stroke={INK} strokeWidth={4} />
+        <path d={`M16 ${k * 14}L-58 ${k * -14}L-54 ${k * -36}L10 ${k * -8}Z`} fill={CORAL} />
+        <ellipse cx={-92} cy={k * -40} rx={46} ry={30} fill="none" stroke={INK} strokeWidth={26} />
+        <ellipse cx={-92} cy={k * -40} rx={46} ry={30} fill="none" stroke={CORAL} strokeWidth={17} />
       </g>
     ))}
     <circle r={10} fill="url(#brass)" />

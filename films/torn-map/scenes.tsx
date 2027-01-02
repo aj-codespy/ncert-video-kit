@@ -136,7 +136,7 @@ const S0: React.FC<T> = ({t}) => {
     two = wd(0, 'two');
   const v0 = fly(t, [
     [0, 700, 600, 1.3],
-    [0.9, 740, 600, 1.12],
+    [0.9, 880, 600, 1.12],
     [fin - 0.2, 560, 600, 1.42],
     [fin + 0.6, 600, 600, 1.4],
     [bday, 1060, 600, 1.22],
@@ -144,8 +144,8 @@ const S0: React.FC<T> = ({t}) => {
     [tear, 1260, 650, 1.36],
     [tear + 0.8, 1220, 680, 1.12],
     [put - 0.05, 1180, 700, 1.1],
-    [put + 0.05, 820, 610, 1.42],
-    [LE(0) + 0.5, 840, 600, 1.5],
+    [put + 0.05, 690, 610, 1.42],
+    [LE(0) + 0.5, 710, 600, 1.5],
   ]);
   const v = knock(v0, t, tear, 22, 0.6);
   const hop = t > fin - 0.1 && t < fin + 0.9 ? Math.sin(((t - fin + 0.1) / 1) * Math.PI) * 60 : t < 0.9 ? Math.sin((t / 0.9) * Math.PI) * 80 : 0;
@@ -349,7 +349,7 @@ const S1: React.FC<T> = ({t}) => {
     [clouds, 1300, 560, 1.36],
     [LE(1) + 0.5, 1280, 540, 1.3],
   ]);
-  const ex = mix(820, 1290, pr(t, clouds - 0.9, LE(1) + 0.8, lin));
+  const ex = mix(860, 1078, pr(t, clouds - 0.9, clouds + 0.4)) + pr(t, clouds, LE(1) + 0.8, lin) * 8;
   return (
     <g>
       <Paint />
@@ -386,7 +386,7 @@ const S1: React.FC<T> = ({t}) => {
               <rect x={978} y={180} width={218} height={540} />
             </clipPath>
             <g clipPath="url(#win)">
-              <Elephant x={ex} y={400} s={1.05} o={1} />
+              <Elephant x={ex} y={400} s={0.7} o={1} />
             </g>
             <SideTable t={t} />
             {[...NAMES].map((n) => (
@@ -1353,7 +1353,7 @@ const S9: React.FC<T> = ({t}) => {
           {t > sc - 0.35 && (
             <g transform={`translate(${mix(1700, 1180, pr(t, sc - 0.35, sc + 0.2, eo))} ${380 + sn(t, 1.2) * 10})`}>
               <Scissors x={0} y={0} s={1.7} open={snip} a={-160 + sn(t, 2) * 4} />
-              <text x={130} y={-120} fontFamily={fontFamily} fontWeight={800} fontSize={150} fill={CORAL} stroke="#ffffff" strokeWidth={14} paintOrder="stroke" transform={`rotate(${sn(t, 1.4) * 8} 170 -170)`}>
+              <text x={130} y={-165} fontFamily={fontFamily} fontWeight={800} fontSize={150} fill={CORAL} stroke="#ffffff" strokeWidth={14} paintOrder="stroke" transform={`rotate(${sn(t, 1.4) * 8} 170 -170)`}>
                 ?
               </text>
             </g>
@@ -1767,9 +1767,9 @@ const S13: React.FC<T> = ({t}) => {
         </Place>
         <Sun />
         {/* below the floor */}
-        <rect x={-100} y={1080} width={2120} height={60} fill="url(#teak)" stroke={INK} strokeWidth={5} />
+        <rect x={-100} y={1080} width={2120} height={80} fill="url(#teak)" stroke={INK} strokeWidth={5} />
         {['#c99a6a', '#b07a4e', '#d0a878', '#9a6a44'].map((c, i) => (
-          <path key={i} d={`M-100 ${1140 + i * 120}${[...Array(8)].map((_, k) => `q130 ${(k % 2 ? 1 : -1) * 14} 260 0`).join('')}V${1260 + i * 120}H-100Z`} fill={c} stroke={INK} strokeWidth={3} />
+          <path key={i} d={`M-100 ${1140 + i * 120}${[...Array(8)].map((_, k) => `q130 ${(k % 2 ? 1 : -1) * 14} 260 0`).join('')}V${1290 + i * 120}H-100Z`} fill={c} stroke={INK} strokeWidth={3} />
         ))}
         <rect x={-100} y={1600} width={2120} height={900} fill="url(#magma)" />
         <Loops x={960} y={1950} w={1900} h={620} turn={(t - L(13)) * 0.2} n={3} />
