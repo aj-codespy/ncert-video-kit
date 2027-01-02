@@ -878,7 +878,7 @@ const S9: React.FC<T> = ({t}) => {
   const kap = 0.0005 * pr(t, bends - 0.2, bends + 1.6);
   const trail: Pt[] = [...Array(31)].map((_, i) => {
     const s2 = 180 + i * 30;
-    return [960 - s2, 560 + kap * s2 * s2];
+    return [960 - s2, 560 - kap * s2 * s2];
   });
   const zz = mix(1, 0.78, pr(t, bends - 0.2, bends + 1));
   const rot = -90 * pr(t, turn, turn + 1, eio);
@@ -1230,7 +1230,7 @@ const S12: React.FC<T> = ({t}) => {
                 <rect x={-14} y={100} width={28} height={30} fill="url(#pBrass)" stroke={INK} strokeWidth={4} />
               </g>
               {[0, 1, 2].map((k) => (
-                <Flow key={k} t={t} d={`M-180 ${-100 + k * 40}C0 ${-100 + k * 40} 100 ${-100 + k * 40 - sideP * 40} 320 ${-130 + k * 40 - sideP * 90}`} speed={400} c={SKYC} w={5} />
+                <Flow key={k} t={t} d={`M-180 ${-100 + k * 40}C0 ${-100 + k * 40} 100 ${-100 + k * 40 + sideP * 20} 320 ${-100 + k * 40 + sideP * 55}`} speed={400} c={SKYC} w={5} />
               ))}
               <g transform={`translate(${80} ${-60 - sideP * 70})`}>
                 <rect x={-50} y={-110} width={100} height={220} rx={50} fill="url(#pBrass)" stroke={INK} strokeWidth={6} />
