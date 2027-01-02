@@ -1,6 +1,6 @@
 // "Why Does an Exam Feel Like a Tiger?"  One scene per line of script.txt.
 import React from 'react';
-import {Confetti, GOLD, fontFamily, Glow, L, LE, Layer, Motes, Place, Point, Poof, Pop, Recap, Roll, Sparks, Streaks, Tag, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, rnd, sn, sweat, wd, type Scene, type View} from '@kit';
+import {Confetti, GOLD, fontFamily, Glow, held, L, LE, Layer, Motes, Place, Point, Poof, Pop, Recap, Roll, Sparks, Streaks, Tag, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, rnd, sn, sweat, wd, type Scene, type View} from '@kit';
 import {
   Badge, BellFace, BigEye, Book, Brain, Bubble, Calendar, Cell, ClockHands, CORAL, Desk, Drop, FlipCard, Gland, Glass, Glucose, Glycogen, GLY, Heart, INK, Jar, Kid, Kidney, NAVY, Nerve, Note, Paint, Pen, Pencil,
   Pulse, QMark, RoadSign, Sheet, SignStick, SIT, Tape, Tiffin, Tiger, Trophy, at, popIn, tigerAt, type Pose,
@@ -254,7 +254,7 @@ const S1: React.FC<T> = ({t}) => {
     cutC = so - 0.1;
   /* A: close on her face: heart and palms */
   if (t < cutB) {
-    const v = knock(fly(t, [[L(1) - 0.4, 960, 560, 1.15], [pound, 960, 560, 1.22], [LE(1), 960, 560, 1.25]]), t, pound, 10);
+    const v = knock(fly(t, [[L(1) - 0.4, 960, 535, 1.15], [pound, 960, 515, 1.22], [LE(1), 960, 510, 1.25]]), t, pound, 10);
     const gh = 1500,
       X = 960,
       fy = 1560,
@@ -266,6 +266,7 @@ const S1: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="hall" v={{cx: 760, cy: 470, z: 1.3}} d={1}>
+          <ClockHands x={1462} y={432} r={40} h={9} m={0} t={t} />
           <Shafts t={t} />
         </Place>
         <rect width={1920} height={1080} fill="#fff6e0" opacity={0.22} />
@@ -442,6 +443,9 @@ const S2: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Roll id="hall" x={x * 0.4} v={v} d={0.5} />
+        <g transform={`translate(960 540) scale(${held(v, 0.5).z}) translate(-960 ${-held(v, 0.5).cy})`}>
+          <ClockHands x={1558 - x * 0.4} y={432} r={40} h={9} m={0} t={t} />
+        </g>
         <Motes t={t} n={30} c="#fff0c0" o={0.55} r={3.2} />
         <Layer v={v}>
           {desks.map((i) => {
@@ -585,7 +589,7 @@ const S3: React.FC<T> = ({t}) => {
         {j1 > 0 && <Jar t={t} x={mix(960, 620, j1)} y={960} s={0.95 * j1} label="adrenaline" />}
         {j2 > 0 && <Jar t={t} x={mix(960, 1300, j2)} y={960} s={0.95 * j2} label="noradrenaline" />}
       </Layer>
-      <Point t={t} a={med} b={book - 0.2} x={1060} y={470} dx={400} dy={-220} s={50}>
+      <Point t={t} a={med} b={book - 0.2} x={1060} y={405} dx={400} dy={-155} s={50}>
         adrenal medulla
       </Point>
       {bk > 0 && (
@@ -1428,7 +1432,7 @@ const S11: React.FC<T> = ({t}) => {
     gh = 820;
   /* A: low and side-on: the pencil, raised like a sword; the tiger as her ally */
   if (t < cutB) {
-    const v = fly(t, [[L(11) - 0.4, 900, 760, 1.4], [fight, 940, 640, 1.22], [cutB, 960, 600, 1.16]]);
+    const v = fly(t, [[L(11) - 0.4, 830, 760, 1.4], [fight, 885, 640, 1.22], [cutB, 900, 600, 1.16]]);
     const pose: Pose = t > chooses + 0.2 ? 'tanvi_fight' : 'tanvi_panic';
     return (
       <g>
@@ -1454,6 +1458,7 @@ const S11: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="hall" v={{cx: 960, cy: 620, z: 1.45}} d={1}>
+          <ClockHands x={1462} y={432} r={40} h={9} m={0} t={t} />
           <Shafts t={t} />
         </Place>
         <rect width={1920} height={1080} fill="#fff6e0" opacity={0.3} />
@@ -1683,6 +1688,7 @@ const S13: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="lawn" v={v} d={1}>
+        <ClockHands x={765} y={195} r={27} h={12} m={2} t={t} />
         {t < boy && <Tiger t={t} x={mix(1300, 1760, pr(t, cutB, boy, lin))} y={760 - Math.abs(Math.sin((t - cutB) * 3)) * 40} gh={200} pose="leap" flip happy shadow={0} />}
         {[...Array(10)].map((_, i) => {
           const q = ((t - cutB) * 0.12 + rnd(i)) % 1;
@@ -1756,6 +1762,7 @@ const S14: React.FC<T> = ({t}) => {
       <g>
         <Paint />
         <Place id="hall" v={{cx: 960, cy: 640, z: 1.42}} d={1}>
+          <ClockHands x={1462} y={432} r={40} h={9} m={1} t={t} />
           <Shafts t={t} />
         </Place>
         <rect width={1920} height={1080} fill="#fff6e0" opacity={0.28} />
