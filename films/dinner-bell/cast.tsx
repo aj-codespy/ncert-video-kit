@@ -37,13 +37,40 @@ export const Meher: React.FC<{t: number; id: MId; x: number; y: number; h: numbe
 export const mAt = (id: MId, x: number, y: number, h: number, px: number, py: number, flip = false): P => at(id, x, y, h, px, py, flip);
 export const HAND = {ring: [936, 236] as P, point: [1162, 200] as P, phone: [120, 488] as P, lipRing: [470, 318] as P, lipPhone: [470, 332] as P, cheek: [600, 300] as P};
 
-/* ---- Toffee: painted, so his face is his own. Same scale as Meher: h is Meher's height ---- */
+/* ---- Toffee: painted, with his eyes drawn here. Same scale as Meher: h is Meher's height ---- */
 const DOG = {
   toffee_sit: {mouth: [78, 238] as P, nose: [46, 140] as P, cheek: [190, 230] as P},
   toffee_tilt: {mouth: [276, 336] as P, nose: [268, 245] as P, cheek: [330, 300] as P},
   toffee_turn: {mouth: [915, 278] as P, nose: [960, 190] as P, cheek: [820, 250] as P},
 };
 export type DId = keyof typeof DOG;
+/* the picture leaves the eyes out: [x, y, lean of the head, how far the lid is down]. Side-on he shows one */
+const DOGEYES: Record<DId, [number, number, number, number][]> = {
+  toffee_sit: [[170, 118, 12, 0.34]],
+  toffee_tilt: [[180, 160, -13, 0.12], [312, 128, -13, 0.12]],
+  toffee_turn: [[834, 154, -10, 0.34]],
+};
+const DogEye: React.FC<{id: DId; x: number; y: number; r: number; lid: number}> = ({id, x, y, r, lid}) => {
+  const ly = -21 + 42 * lid, // the edge of the upper lid
+    w = 19 * Math.sqrt(Math.max(0, 1 - (ly / 21) ** 2)) + 4,
+    look = id === 'toffee_tilt' ? 0 : id === 'toffee_sit' ? -1 : 1;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${r})`} strokeLinecap="round">
+      <clipPath id={`dogeye${id}${x}`}>
+        <rect x={-30} y={ly} width={60} height={60} />
+      </clipPath>
+      {lid < 0.95 && (
+        <g clipPath={`url(#dogeye${id}${x})`}>
+          <ellipse rx={19} ry={21} fill="#2a140c" />
+          <ellipse cx={look * 3} cy={4} rx={13} ry={14} fill="#7a4220" />
+          <ellipse cx={look * 4} cy={3} rx={9} ry={10} fill="#1a0c08" />
+          <circle cx={look * 4 - 5} cy={Math.max(-7, ly + 8)} r={5} fill="#fff" />
+        </g>
+      )}
+      <path d={`M${-w} ${ly + 3}Q0 ${ly - 7 + 14 * lid} ${w} ${ly + 3}`} stroke="#4a2412" strokeWidth={6} fill="none" />
+    </g>
+  );
+};
 const dimOf = (id: string): [number, number] => [wOf(id), hOf(id, wOf(id))];
 function wOf(id: string) {
   return {toffee_sit: 928, toffee_tilt: 691, toffee_turn: 1004}[id as DId] ?? 1000;
@@ -67,6 +94,9 @@ export const Toffee: React.FC<{t: number; id: DId; x: number; y: number; h: numb
       <ellipse cx={x} cy={y + 2} rx={W * k * 0.46} ry={h * 0.024} fill="#7a3a10" opacity={0.3} />
       <g transform={`translate(${x} ${y}) rotate(${a}) scale(${(flip ? -k : k) * (1 + sq * 0.06)} ${k * (1 + br - sq * 0.06)}) translate(${-W / 2} ${-H})`}>
         <Pic id={id} x={0} y={0} w={W} />
+        {DOGEYES[id].map(([ex, ey, r, lid]) => (
+          <DogEye key={ex} id={id} x={ex} y={ey} r={r} lid={mix(lid, 1, blink(t, 0.3))} />
+        ))}
       </g>
       {glow > 0 && (
         <g opacity={glow}>

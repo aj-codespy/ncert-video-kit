@@ -234,7 +234,7 @@ const S2: React.FC<T> = ({t}) => {
         <g transform={`translate(${markC} ${bar.y - 14})`} opacity={0.35 + 0.65 * pr(t, bef, bef + 0.4) * (0.6 + 0.4 * sn(t, 0.8))}>
           <Bowl t={t} x={0} y={4} s={0.5} steam={0} />
         </g>
-        <path d={`M${markB + 40} ${bar.y + 36}H${markC - 50}`} stroke={NAVY} strokeWidth={4} strokeDasharray="8 12" opacity={pr(t, bef, bef + 0.5)} />
+        <path d={`M${markB + 40} ${bar.y + 19}H${markC - 50}`} stroke={NAVY} strokeWidth={4} strokeDasharray="8 12" opacity={pr(t, bef, bef + 0.5)} />
         <Txt x={(markB + markC) / 2} y={bar.y + 60} s={40} c={NAVY} o={pr(t, bef, bef + 0.5)}>
           still waiting for the bowl
         </Txt>
@@ -983,7 +983,7 @@ const S11: React.FC<T> = ({t}) => {
     wat = wd(11, 'watering'),
     turns = wd(11, 'turns'),
     looks = wd(11, 'looks');
-  const v = fly(t, [[L(11) - 0.4, 1150, 470, 1.5], [wri + 0.8, 1120, 480, 1.44], [sup - 0.1, 1000, 600, 1.12], [ping - 0.2, 980, 560, 1.16], [piz, 1060, 520, 1.36], [wat + 0.3, 980, 440, 1.5], [turns - 0.2, 760, 600, 1.12], [looks + 0.3, 640, 600, 1.2], [LE(11) + 0.6, 630, 600, 1.24]]);
+  const v = fly(t, [[L(11) - 0.4, 1150, 470, 1.5], [wri + 0.8, 1120, 480, 1.44], [sup - 0.1, 1000, 600, 1.12], [ping - 0.2, 960, 560, 1.16], [piz, 900, 540, 1.26], [wat + 0.3, 890, 510, 1.28], [turns - 0.2, 760, 600, 1.12], [looks + 0.3, 640, 600, 1.2], [LE(11) + 0.6, 630, 600, 1.24]]);
   const phoneOn = t > ping - 0.4;
   const rows = 5 + pr(t, sup - 0.2, sup + 0.2);
   const turned = t > turns + 0.25;
@@ -1011,7 +1011,7 @@ const S11: React.FC<T> = ({t}) => {
       <Word t={t} a={sup - 0.1} b={ping - 0.3} x={1450} y={160} s={60} c="#2f9a4a">
         so superior
       </Word>
-      <Word t={t} a={piz} b={wat - 0.2} x={1420} y={300} s={60} c="#e8553f">
+      <Word t={t} a={piz} b={wat - 0.2} x={1560} y={300} s={60} c="#e8553f">
         pizza: 2 min
       </Word>
     </g>
