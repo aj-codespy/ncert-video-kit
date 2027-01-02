@@ -30,7 +30,13 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Warm, mischievous Diwali family comedy instrumental for an animated film: santoor, sitar, tabla, pizzicato strings and celesta at 104 BPM in D major. Sparkling and festive at the start, sneaky and curious while the sums are done, rising slowly like a hill to a bright, triumphant peak, then a soft, glowing, cheeky finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny, elegant Indian wedding comedy, no vocals, 108 BPM, G major. Pizzicato strings, clarinet, light tabla and dholak, bansuri, marimba, a small finger-cymbal ting as a motif. 0-20s crisp and proud, then a comic deflating clarinet slide; 20-45s hot and lazy, a distant cheerful wedding band, slow steps; 45-75s curious and light, plucked harp, a sunny breeze; 75-100s quick splashy rain on marimba, then a droopy tune; 100-130s a graceful waltz, dancers in a row, one stumble; 130-145s tiptoe, hopeful, then hot again; 145-180s the waltz returns, straighter and brighter, building; 180-195s hurried, a snap, a breath held; 195-215s almost silent and very formal, then a warm laugh of strings; 215-245s joyful, relaxed wedding dance, ending on one clean chord and a ting.",
+  "dips": [],
+  "from": "linen-suit"
+ },
+ "done": {
+  "film": "best-box",
+  "on": "2027-01-02",
+  "length": "3:27"
  }
 }

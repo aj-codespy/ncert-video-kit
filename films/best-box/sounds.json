@@ -1,6 +1,7 @@
 [
   {"on": "0:start", "plus": 0.15, "play": "whoosh", "with": [0.6, 300, 4000], "gain": 0.3, "pan": -0.2},
-  {"on": "0:start", "plus": 0.7, "play": "crack", "gain": 0.35, "pan": -0.4},
+  {"on": "0:start", "plus": -0.4, "play": "crack", "gain": 0.35, "pan": 0},
+  {"on": "0:start", "plus": 2.0, "play": "pop", "with": [300, 0.12], "gain": 0.35},
   {"on": "0:start", "plus": 1.5, "play": "crack", "gain": 0.3, "pan": 0.4},
   {"on": "0:friendships", "play": "crack", "gain": 0.4, "pan": -0.5},
   {"on": "0:engagement", "plus": 0.15, "play": "tick", "gain": 0.9, "pan": 0.4},
