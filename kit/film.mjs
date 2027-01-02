@@ -26,6 +26,7 @@ npm run film -- <step> ...
     voices   my-film              hear your first line in every voice
     pictures my-film [--dry]      make the 1-3 picture sheets  (--dry shows the prompts, free)
     cut      my-film              cut the sheets into clean pictures
+    pack     my-film tara garden  take ready-made Class 1 pictures instead: free  (--list shows them all, docs/CLASS1-KIT.md)
     grid     my-film              pictures with a pixel grid, for placing faces and props
     voice    my-film [--redo 4]   record the narration
     time     my-film [--draft]    find when every word is spoken, stop if a sentence is missing  (--draft guesses, free, no voice needed)
@@ -37,6 +38,8 @@ npm run film -- <step> ...
     preview  my-film              open it in the browser
     look     my-film [--at 3,9.5] contact sheets of real frames  [--cloud] [--full]
     render   my-film [--part 0-10] the finished mp4  [--cloud]
+    render   my-film --only 24-32 after a repair: only the ten-second pieces with these seconds again
+    deliver  my-film              the finished mp4 goes to the branch out/my-film, for whoever collects it
     patch    my-film 24-32        re-render only those seconds (cloud)
     fetch    my-film <render>     download a cloud render again if the connection dropped
     listen   my-film              is every word clear over the music?
@@ -58,7 +61,7 @@ for (let i = 0; i < argv.length; i++) {
     continue;
   }
   const k = argv[i].slice(2);
-  flags[k] = ['redo', 'at', 'part', 'text', 'ok', 'heard', 'library', 'page'].includes(k) && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[++i] : true;
+  flags[k] = ['redo', 'at', 'part', 'only', 'text', 'ok', 'heard', 'library', 'page'].includes(k) && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[++i] : true;
 }
 const [step, name, ...rest] = args;
 const has = (f, p) => fs.existsSync(f.at(p));
@@ -166,8 +169,14 @@ const steps = {
   pictures: async () => (await import('./pictures.mjs')).pictures(open(name), {dry: flags.dry, redo: flags.redo}),
   cut: async () => {
     const f = open(name);
-    (await import('./pictures.mjs')).plan(f);
+    if (!(await import('./pictures.mjs')).plan(f).sheets.length) return console.log('This film has no sheets of its own, so there is nothing to cut.');
     py(f, 'cut.py');
+  },
+  pack: async () => {
+    const p = await import('./pack.mjs');
+    if (flags.list) return console.log(p.list());
+    const got = p.pack(open(name), rest);
+    console.log(`✓ ${got.length} picture(s) are in films/${open(name).name}: ${got.join(', ')}`);
   },
   grid: () => py(open(name), 'grid.py'),
   voice: async () => (await import('./voice.mjs')).voice(open(name), {redo: flags.redo}),
@@ -180,8 +189,8 @@ const steps = {
     problems.forEach((p) => console.log('✗ ' + p));
     if (problems.length) process.exitCode = 1;
     else console.log(`✓ ${frames} moments checked, no crashes and no broken numbers. Now look at real frames: npm run film -- look ${name}`);
-    if (pictures.length) console.log('Pictures on screen: ' + pictures.map((p) => `${p.id} ${p.seconds}s/${p.scenes}`).join(', ') + '  (seconds/scenes)');
-    const weak = pictures.filter((p) => p.seconds < 3);
+    if (pictures.length) console.log('Pictures on screen: ' + pictures.filter((p) => p.seconds || !p.pack).map((p) => `${p.id} ${p.seconds}s/${p.scenes}`).join(', ') + '  (seconds/scenes)');
+    const weak = pictures.filter((p) => p.seconds < 3 && !p.pack);
     if (weak.length) console.log('? Hardly used: ' + weak.map((p) => p.id).join(', ') + '. They are paid for: give each one a real moment.');
     if (signs.length) console.log('? The kit\'s font does not have these signs: ' + signs.join(' ') + '  Each computer draws them in some other font, or as empty boxes. See "Lettering" in docs/SCENES.md.');
   },
@@ -196,9 +205,11 @@ const steps = {
       full: flags.full,
     }),
   render: async () => {
+    if (flags.only === true) stop('Which seconds? e.g. --only 24-32,40-44');
     const [from, to] = typeof flags.part === 'string' ? flags.part.split('-').map(Number) : [];
-    await (await import('./render.mjs')).render(open(name), {inCloud: flags.cloud, from, to});
+    await (await import('./render.mjs')).render(open(name), {inCloud: flags.cloud, from, to, only: typeof flags.only === 'string' ? flags.only.split(',') : undefined});
   },
+  deliver: async () => (await import('./render.mjs')).deliver(open(name)),
   fetch: async () => (await import('./render.mjs')).fetchLater(open(name), rest[0] || stop('Which render?')),
   patch: async () => (await import('./render.mjs')).patch(open(name), rest.length ? rest : stop('Which seconds? e.g. 24-32 40-54')),
   taken: () => taken([name, ...rest].filter(Boolean)),

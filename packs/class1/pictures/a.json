@@ -1,0 +1,147 @@
+{
+ "palette": "sunny yellow, clear sky blue, fresh leaf green, coral, soft lilac, crisp white, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "tara",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same Indian girl of six in all eight drawings: two short ponytails with yellow bands, sunny yellow dungarees over a white T-shirt with blue sleeves, blue canvas shoes. Polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced with clear gaps. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "tara_stand",
+     "draw": "the girl standing straight, facing the viewer, arms a little away from the sides"
+    },
+    {
+     "name": "tara_walk",
+     "draw": "the girl walking to the right in full stride, seen from the side"
+    },
+    {
+     "name": "tara_point",
+     "draw": "the girl facing three-quarters right, one arm stretched out pointing to the right"
+    },
+    {
+     "name": "tara_think",
+     "draw": "the girl facing the viewer, one hand on the chin, head tipped, puzzled"
+    },
+    {
+     "name": "tara_cheer",
+     "draw": "the girl jumping for joy, both arms high, feet off the ground"
+    },
+    {
+     "name": "tara_sit",
+     "draw": "the girl sitting cross-legged, facing the viewer, hands on the knees"
+    },
+    {
+     "name": "tara_reach",
+     "draw": "the girl seen from the side facing right, on tiptoe, both arms stretched up and forward as if to take something"
+    },
+    {
+     "name": "tara_shock",
+     "draw": "the girl leaning back in great surprise, both hands open beside her head"
+    }
+   ]
+  },
+  {
+   "name": "kabir",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same Indian boy of six in all eight drawings: short wavy black hair, coral red T-shirt with one white stripe across the chest, navy knee-length shorts, white sneakers. Polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced with clear gaps. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "kabir_stand",
+     "draw": "the boy standing straight, facing the viewer, arms a little away from the sides"
+    },
+    {
+     "name": "kabir_walk",
+     "draw": "the boy walking to the right in full stride, seen from the side"
+    },
+    {
+     "name": "kabir_point",
+     "draw": "the boy facing three-quarters right, one arm stretched out pointing to the right"
+    },
+    {
+     "name": "kabir_think",
+     "draw": "the boy facing the viewer, one hand on the chin, head tipped, puzzled"
+    },
+    {
+     "name": "kabir_cheer",
+     "draw": "the boy jumping for joy, both arms high, feet off the ground"
+    },
+    {
+     "name": "kabir_sit",
+     "draw": "the boy sitting cross-legged, facing the viewer, hands on the knees"
+    },
+    {
+     "name": "kabir_reach",
+     "draw": "the boy seen from the side facing right, on tiptoe, both arms stretched up and forward as if to take something"
+    },
+    {
+     "name": "kabir_run",
+     "draw": "the boy running fast to the right, seen from the side, arms pumping"
+    }
+   ]
+  },
+  {
+   "name": "elders",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Top row: the same Indian grandmother of about sixty-five four times: silver hair in a neat bun, elegant lilac cotton saree with a gold border, pearl earrings. Bottom row: the same Indian grandfather of about seventy four times: neat white hair and white moustache, cream kurta, navy sleeveless jacket, white trousers, brown loafers. Polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced with clear gaps. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "dadi_stand",
+     "draw": "the grandmother standing facing the viewer, hands folded softly in front"
+    },
+    {
+     "name": "dadi_point",
+     "draw": "the grandmother facing three-quarters right, one arm pointing to the right"
+    },
+    {
+     "name": "dadi_laugh",
+     "draw": "the grandmother laughing, one hand on her chest, the other open"
+    },
+    {
+     "name": "dadi_sit",
+     "draw": "the grandmother sitting as if on an unseen armchair, facing three-quarters right"
+    },
+    {
+     "name": "dada_stand",
+     "draw": "the grandfather standing facing the viewer, hands behind his back"
+    },
+    {
+     "name": "dada_walk",
+     "draw": "the grandfather walking to the right, seen from the side"
+    },
+    {
+     "name": "dada_shrug",
+     "draw": "the grandfather shrugging with both palms up"
+    },
+    {
+     "name": "dada_sit",
+     "draw": "the grandfather sitting as if on an unseen armchair, facing three-quarters right"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "palette": "sunny yellow, clear sky blue, fresh leaf green, coral, soft lilac, crisp white, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "town",
+   "kind": "places",
+   "grid": "2x2",
+   "items": [
+    {
+     "name": "market",
+     "draw": "a charming clean market street with colourful awnings on both sides, EMPTY paved street in the centre"
+    },
+    {
+     "name": "sweetshop",
+     "draw": "the inside of a premium Indian sweet shop seen straight on, a long EMPTY glass counter in front, warm shelves behind with no text"
+    },
+    {
+     "name": "toyshop",
+     "draw": "the inside of a beautiful toy shop seen straight on, shelves of toys at the sides, EMPTY wooden floor in the centre"
+    },
+    {
+     "name": "fair",
+     "draw": "a joyful village fair in daylight, a giant wheel behind on the right, striped tents at the sides, bunting, EMPTY ground in front"
+    }
+   ]
+  },
+  {
+   "name": "outside",
+   "kind": "places",
+   "grid": "2x2",
+   "items": [
+    {
+     "name": "farm_field",
+     "draw": "a tidy green farm with a red barn far left, a fence, maize far right, EMPTY grass in the centre"
+    },
+    {
+     "name": "pond",
+     "draw": "a calm pond with lotus leaves in front, grassy banks, trees, blue sky"
+    },
+    {
+     "name": "forest",
+     "draw": "a sunny forest clearing with tall trees at the sides, soft path, EMPTY centre"
+    },
+    {
+     "name": "hills",
+     "draw": "green rolling hills with a winding road and a big open sky with a few clouds"
+    }
+   ]
+  },
+  {
+   "name": "weather",
+   "kind": "places",
+   "grid": "2x2",
+   "items": [
+    {
+     "name": "rain",
+     "draw": "a pretty street with trees under dark-blue and silver rain clouds, puddles, fresh green, bright and not gloomy, EMPTY centre"
+    },
+    {
+     "name": "snow",
+     "draw": "a snowy mountain village in bright sunshine, pine trees, EMPTY snow in front"
+    },
+    {
+     "name": "sunset",
+     "draw": "a wide meadow at golden sunset, a few trees at the sides, EMPTY centre"
+    },
+    {
+     "name": "skyworld",
+     "draw": "a dreamy world above the clouds, soft white cloud floor, pastel sky, EMPTY centre"
+    }
+   ]
+  }
+ ]
+}
