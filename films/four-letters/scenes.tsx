@@ -162,13 +162,33 @@ const KitchenWorld: React.FC<{t: number; rumble: number; frozen: boolean; mood: 
       <Island v={v} />
       {/* waiters rushing along the counter: the busiest kitchen on Earth */}
       {[0, 1, 2, 3].map((i) => {
-        const x = frozen ? 160 + i * 250 : ((t * (300 + i * 60) + i * 520) % 1400) - 200;
-        return <Waiter key={i} t={frozen ? 0.6 : t} x={x} y={790 - x * 0.05} s={0.7} badge={anti(codon(i))} k={AA[i].k} walk={frozen ? 0 : 1} mood={frozen ? 'look' : 'happy'} seed={i} />;
+        const x = frozen ? 230 + i * 300 : ((t * 300 + i * 425) % 1700) - 250;
+        return <Waiter key={i} t={frozen ? 0.6 : t} x={x} y={792 - x * 0.05} s={0.8} badge={anti(codon(i))} k={AA[i].k} walk={frozen ? 0 : 1} mood={frozen ? 'look' : 'happy'} seed={i} />;
       })}
       {!frozen &&
         [0, 1, 2].map((i) => (
           <rect key={i} x={((t * 900 + i * 400) % 1600) - 300} y={640 + i * 30} width={160} height={6} rx={3} fill="#fff" opacity={0.5} />
         ))}
+      {/* copper pans on a rail in front of us: they sway with the bustle, and swing hard when the tiger snores */}
+      <rect x={-120} y={-8} width={520} height={18} rx={9} fill="url(#pGold)" stroke={INK} strokeWidth={4} />
+      <rect x={1640} y={-8} width={420} height={18} rx={9} fill="url(#pGold)" stroke={INK} strokeWidth={4} />
+      {[70, 250, 1760, 1900].map((x, i) => (
+        <Pan key={i} x={x} y={2} s={0.62 + (i % 2) * 0.08} a={frozen ? sn(t, 1.4, i) * 22 * Math.max(rumble, 0.12) : sn(t, 1.6, i) * 4 + rumble * 30 * Math.sin(t * 7 + i)} />
+      ))}
+      {/* one waiter zips right past the camera with a full tray */}
+      {(() => {
+        const q = pr(t, 0.15, 1.35, lin);
+        if (q <= 0 || q >= 1 || frozen) return null;
+        const x = mix(-500, 2400, q);
+        return (
+          <g>
+            {[0, 1, 2, 3].map((j) => (
+              <rect key={j} x={x - 520 - j * 70} y={700 + j * 60} width={360} height={14} rx={7} fill="#fff" opacity={0.6} />
+            ))}
+            <Waiter t={t} x={x} y={1180} s={2.6} badge="UAC" k={0} walk={1} mood="happy" seed={9} />
+          </g>
+        );
+      })()}
       {/* the snore rattles the kitchen: dust falls from the pan racks */}
       {rumble > 0.05 &&
         [...Array(16)].map((_, i) => (
@@ -232,7 +252,7 @@ const S0: React.FC<T> = ({t}) => {
         </g>
       </g>
       {/* words for where we are, on the word */}
-      <Card t={t} a={W(0, 'kitchen')} b={cell - 0.8} x={1420} y={150} s={54} c="#b3203a">
+      <Card t={t} a={W(0, 'kitchen')} b={cell - 0.8} x={1300} y={150} s={54} c="#b3203a">
         the busiest kitchen
       </Card>
       <Card t={t} a={cell + 0.3} b={tg - 0.1} x={960} y={130} s={60} c="#b3203a">
@@ -242,7 +262,7 @@ const S0: React.FC<T> = ({t}) => {
         one tiger
       </Card>
       {u > 0.5 && u < 1.5 && <NotScale o={1 - Math.abs(u - 1) * 2} />}
-      {frozen && <Pop t={t} a={back0 + 0.6} b={LE(0) + 0.5} x={1420} y={210} s={90} c="#fff" edge="#b3203a" r={-5}>shhh!</Pop>}
+      {frozen && <Pop t={t} a={back0 + 0.6} b={LE(0) + 0.5} x={1360} y={230} s={90} c="#fff" edge="#b3203a" r={-5}>shhh!</Pop>}
     </g>
   );
 };
@@ -272,7 +292,7 @@ const S1: React.FC<T> = ({t}) => {
           <rect x={900} y={156} width={1200} height={16} rx={8} fill="url(#pGold)" stroke={INK} strokeWidth={4} />
           <Ticket x={tx} y={172} s={1} a={sw} />
           {t > W(1, 'whisker') && <Spark x={tx + 96} y={172 + 176} r={26 * (0.6 + 0.4 * sn(t, 0.6))} c="#fff6c0" />}
-          <Person t={t} id="kabir_stand" x={1150} y={1140} gh={640} mood={t > W(1, 'recipe') ? 'worry' : 'happy2'} lx={0.5} ly={-0.8} />
+          <Person t={t} id="kabir_stand" x={1150} y={1140 - (t > ord ? Math.abs(Math.sin((t - ord) * 7)) * 40 * Math.exp(-(t - ord) * 2.5) : 0)} gh={640} mood={t > W(1, 'recipe') ? 'worry' : t > ord - 0.2 ? 'happy' : 'happy2'} lx={0.5} ly={-0.8} sq={t > ord ? 0.05 * Math.sin((t - ord) * 14) * Math.exp(-(t - ord) * 3) : 0} />
           <Person t={t} id="rukmini_point" x={mix(2200, 1720, rp)} y={1110} gh={720} />
         </Set>
         <Card t={t} a={W(1, 'protein')} b={cut} x={620} y={330} s={54} c="#b3203a">
@@ -343,7 +363,7 @@ const S2: React.FC<T> = ({t}) => {
               RULE 1
             </text>
           </g>
-          <Person t={t} id="kabir_stand" x={1700} y={1110} gh={720} mood={t > nev + 0.4 ? 'shock' : 'calm'} lx={-0.7} ly={0.1} />
+          <Person t={t} id="kabir_stand" x={1700 + 40 * pr(t, nev + 0.4, nev + 0.7, eo)} y={1110 - (t > nev + 0.4 ? Math.abs(Math.sin((t - nev - 0.4) * 8)) * 50 * Math.exp(-(t - nev - 0.4) * 3) : 0)} gh={720} mood={t > nev + 0.4 ? 'shock' : 'calm'} lx={-0.7} ly={0.1} sq={t > nev + 0.4 ? 0.06 * Math.sin((t - nev - 0.4) * 16) * Math.exp(-(t - nev - 0.4) * 3) : 0} />
         </Set>
         <Point t={t} a={nuc - 0.15} x={proj(v, 565, 385)[0]} y={proj(v, 565, 385)[1]} dy={-110} s={48} c="#fff7e2">
           NUCLEUS
@@ -355,11 +375,11 @@ const S2: React.FC<T> = ({t}) => {
     );
   }
   /* Kabir copies, and the slip slides out under his pencil */
-  const v = fly(t, [[cop, 980, 560, 1.15], [tr, 900, 600, 1.25], [mes, 820, 680, 1.55], [ev + 0.4, 760, 700, 1.9], [LE(2) + 0.6, 780, 700, 1.95]]);
+  const v = fly(t, [[cop, 980, 560, 1.15], [tr, 820, 600, 1.22], [mes, 700, 650, 1.32], [ev + 0.4, 640, 660, 1.42], [LE(2) + 0.6, 650, 660, 1.45]]);
   const gh = 760,
     [px, py] = at('kabir_write', 1180, 1080, gh, 25, 640);
   const n = Math.min(24, Math.max(0, Math.floor((t - cop - 0.3) * 7))),
-    s = 50,
+    s = 40,
     sx = px - n * s - s * 0.2,
     wob = sn(t, 0.14) * 4 * (n < 24 ? 1 : 0);
   return (
@@ -407,7 +427,7 @@ const S3: React.FC<T> = ({t}) => {
     am = W(3, 'amino'),
     str = W(3, 'string'),
     how = W(3, 'how');
-  const v = keep(fly(t, [[L(3) - 0.5, 700, 420, 1.45], [tw, 720, 420, 1.45], [am, 1250, 430, 1.45], [str - 0.2, 960, 560, 1.05], [how - 0.2, 960, 560, 1.02], [LE(3) + 0.6, 960, 600, 1.12]]));
+  const v = keep(fly(t, [[L(3) - 0.5, 700, 420, 1.45], [tw, 720, 420, 1.45], [am, 1250, 430, 1.45], [str - 0.2, 960, 560, 1.05], [how - 0.2, 960, 545, 1.02], [LE(3) + 0.6, 960, 545, 1.04]]));
   const lit = (i: number) => pr(t, tw + i * 0.11, tw + i * 0.11 + 0.25, eo);
   return (
     <g>
@@ -417,8 +437,8 @@ const S3: React.FC<T> = ({t}) => {
           <g key={i} opacity={lit(i)}>
             <Glow x={x} y={y} r={130} c="#fff3b0" o={0.8} />
             <g transform={`translate(${x + 56} ${y - 86}) scale(${popIn(t, tw + i * 0.11)})`}>
-              <circle r={22} fill={GOLDC} stroke={INK} strokeWidth={3} />
-              <text y={8} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={22} fill="#3a2400">
+              <circle r={30} fill={GOLDC} stroke={INK} strokeWidth={4} />
+              <text y={11} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={30} fill="#3a2400">
                 {i + 1}
               </text>
             </g>
@@ -426,22 +446,34 @@ const S3: React.FC<T> = ({t}) => {
         ))}
         {/* each jar gives one bead, and the beads string up into a protein */}
         {t > str - 0.6 &&
-          JARS.map(([x, y], i) => {
-            const p = pr(t, str - 0.6 + i * 0.05, str + 0.5 + i * 0.05, eio),
-              tx = 140 + i * 86,
-              ty = 870 + Math.sin(i * 0.7 + t * 1.6) * 26 - (t > how ? 120 : 0) * pr(t, how - 0.3, how + 0.3);
-            const hx = mix(x, tx, p),
-              hy = mix(y, ty, p) - Math.sin(p * Math.PI) * 160;
+          (() => {
+            const gone = pr(t, how - 0.4, how + 0.1); // the string makes way for the balance
+            const cx = (i: number) => 150 + i * 62,
+              cy = (i: number) => 880 + Math.sin(i * 0.7 + t * 1.6) * 22;
             return (
-              <g key={i}>
-                {p >= 1 && i > 0 && <path d={`M${140 + (i - 1) * 86} ${870 + Math.sin((i - 1) * 0.7 + t * 1.6) * 26 - (t > how ? 120 : 0) * pr(t, how - 0.3, how + 0.3)}L${tx} ${ty}`} stroke={GOLDC} strokeWidth={8} />}
-                <Bead x={hx} y={hy} r={30} k={i} />
+              <g opacity={1 - gone}>
+                {JARS.map(([x, y], i) => {
+                  const p = pr(t, str - 0.6 + i * 0.05, str + 0.5 + i * 0.05, eio);
+                  const hx = mix(x, cx(i), p),
+                    hy = mix(y, cy(i), p) - Math.sin(p * Math.PI) * 160;
+                  return (
+                    <g key={i}>
+                      {p >= 1 && i > 0 && (
+                        <g>
+                          <path d={`M${cx(i - 1)} ${cy(i - 1)}L${cx(i)} ${cy(i)}`} stroke={INK} strokeWidth={12} strokeLinecap="round" />
+                          <path d={`M${cx(i - 1)} ${cy(i - 1)}L${cx(i)} ${cy(i)}`} stroke={GOLDC} strokeWidth={7} strokeLinecap="round" />
+                        </g>
+                      )}
+                      <Bead x={hx} y={hy} r={27} k={i} />
+                    </g>
+                  );
+                })}
               </g>
             );
-          })}
-        <Person t={t} id="kabir_stand" x={mix(-200, 1560, pr(t, L(3) - 0.4, am, eio))} y={1110} gh={680} mood={t > how ? 'worry' : 'happy2'} lx={t > how ? -0.5 : -0.4} ly={-0.6} />
+          })()}
+        <Person t={t} id="kabir_stand" x={mix(-200, 1560, pr(t, L(3) - 0.4, am, eio))} y={1110 - (t < am ? Math.abs(Math.sin(t * 7)) * 18 : 0)} gh={680} mood={t > how ? 'worry' : 'happy2'} lx={t > how ? -0.5 : -0.4} ly={-0.6} />
       </Set>
-      <Card t={t} a={am} b={how - 0.3} x={960} y={950} s={58} c="#b3203a">
+      <Card t={t} a={am} b={how - 0.3} x={960} y={150} s={58} c="#b3203a">
         amino acids
       </Card>
       {t > how - 0.2 && (
@@ -465,8 +497,8 @@ const S3: React.FC<T> = ({t}) => {
               </g>
             }
           />
-          <Pop t={t} a={W(3, 'four')} x={410} y={240} s={80} c="#fff" edge="#2c63d6">4</Pop>
-          <Pop t={t} a={W(3, 'twenty', 2)} x={1030} y={240} s={80} c="#fff" edge="#b3203a">20</Pop>
+          <Pop t={t} a={W(3, 'four')} x={235} y={540} s={90} c="#fff" edge="#2c63d6">4</Pop>
+          <Pop t={t} a={W(3, 'twenty', 2)} x={1230} y={680} s={90} c="#fff" edge="#b3203a">20</Pop>
         </g>
       )}
     </g>
@@ -488,18 +520,17 @@ const S4: React.FC<T> = ({t}) => {
     cod = W(4, 'codon');
   const stage = t < two - 0.15 ? 1 : t < three - 0.15 ? 2 : t < each - 0.2 ? 3 : 4;
   const v = keep(
-    fly(t, [[one - 0.5, 900, 430, 1.25], [snack, 960, 500, 1.2], [two, 900, 420, 1.3], [three, 860, 400, 1.4], [gam, 960, 430, 1.25], [each, 800, 420, 1.45], [LE(4) + 0.6, 790, 410, 1.6]]),
+    fly(t, [[one - 0.5, 920, 450, 1.22], [W(4, 'menu'), 940, 470, 1.2], [snack + 0.1, 990, 620, 1.42], [two - 0.1, 930, 450, 1.24], [three, 930, 430, 1.28], [gam + 0.2, 1080, 420, 1.55], [each - 0.4, 1060, 430, 1.5], [each + 0.4, 920, 420, 1.3], [LE(4) + 0.6, 900, 410, 1.36]]),
   );
   const named = stage === 1 ? 4 : stage === 2 ? Math.min(16, Math.floor((t - two) * 14)) : 20;
   const B = {x: 560, y: 120, w: 760, h: 420};
   const flipP = (a: number) => pr(t, a - 0.15, a + 0.15);
-  const sc = 1 - (stage === 2 ? 1 - Math.abs(1 - 2 * flipP(two)) : 0) * 0 - 0;
   return (
     <g>
       <Paint />
       <Set id="kitchen" v={v}>
-        <Person t={t} id="kabir_stand" x={330} y={1110} gh={760} mood={t > snack && t < two ? 'sour' : t > still && t < three ? 'worry' : t > three ? 'happy2' : 'calm'} lx={0.6} ly={-0.3} shadow={0} />
-        <Person t={t} id="rukmini_stand" x={1520} y={1110} gh={760} mood={t > snack && t < two ? 'sly' : 'calm'} lx={-0.6} shadow={0} />
+        <Person t={t} id="kabir_stand" x={330} y={1110} gh={760} mood={t > W(4, 'menu') && t < two + 0.3 ? 'sour' : t > still && t < three ? 'worry' : t > three ? 'happy2' : 'calm'} lx={0.6} ly={-0.3} shadow={0} />
+        <Person t={t} id="rukmini_stand" x={1520} y={1110} gh={760} mood={t > W(4, 'menu') && t < two + 0.3 ? 'sly' : 'calm'} lx={-0.6} shadow={0} />
         <Island v={{cx: 960, cy: 540, z: 1}} />
         {/* the menu board on its easel */}
         <g transform={`translate(0 ${sn(t, 4) * 2})`}>
@@ -534,7 +565,7 @@ const S4: React.FC<T> = ({t}) => {
             })}
           {stage === 3 && (
             /* a cube of 4 x 4 x 4 = 64 little blocks, built one by one */
-            <g transform={`translate(${B.x + 300} ${B.y + 260})`}>
+            <g transform={`translate(${B.x + 300} ${B.y + 215}) scale(.85)`}>
               {[...Array(64)].map((_, i) => {
                 const a = i % 4,
                   b = Math.floor(i / 4) % 4,
@@ -551,7 +582,7 @@ const S4: React.FC<T> = ({t}) => {
                   </g>
                 );
               })}
-              <text x={330} y={20} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={44} fill={NAVY}>
+              <text x={341} y={-60} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={56} fill={NAVY}>
                 4 x 4 x 4
               </text>
             </g>
@@ -574,23 +605,45 @@ const S4: React.FC<T> = ({t}) => {
           );
         })}
       </Set>
-      {/* the counts */}
-      {stage < 4 && (
-        <Pop t={t} a={stage === 1 ? W(4, 'four') : stage === 2 ? W(4, 'sixteen') : W(4, 'sixtyfour')} b={stage === 1 ? two - 0.15 : stage === 2 ? three - 0.15 : each - 0.2} x={1640} y={250} s={150} c="#fff" edge={stage === 3 ? '#25a05a' : '#e0344e'}>
-          {stage === 1 ? '4' : stage === 2 ? '16' : '64'}
-        </Pop>
-      )}
-      {stage === 2 && <Pop t={t} a={still} b={three - 0.15} x={1750} y={440} s={58} c="#fff" edge="#e0344e">short</Pop>}
-      {t > snack - 0.2 && t < two - 0.1 && (
-        <g transform={`translate(${mix(2300, 1500, pr(t, snack - 0.2, snack + 0.3, eo))} 860)`}>
-          <Samosa x={0} y={0} s={1.1} />
-        </g>
-      )}
+      {/* the counts: a big round sticker slapped on the corner of the board */}
+      {stage < 4 &&
+        (() => {
+          const a = stage === 1 ? W(4, 'four') : stage === 2 ? W(4, 'sixteen') : W(4, 'sixtyfour');
+          if (t < a) return null;
+          const [qx, qy] = proj(v, B.x + B.w - 10, B.y + 20),
+            p = popIn(t, a, 0.4),
+            ok = stage === 3;
+          return (
+            <g transform={`translate(${qx} ${qy}) rotate(${-10 + sn(t, 2.4) * 2}) scale(${p * v.z})`}>
+              <circle r={92} fill={ok ? '#25a05a' : '#e0344e'} stroke={INK} strokeWidth={6} />
+              <circle r={78} fill="none" stroke="#fff" strokeWidth={4} opacity={0.7} />
+              <text y={stage === 1 ? 34 : 30} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={stage === 1 ? 100 : 86} fill="#fff">
+                {stage === 1 ? '4' : stage === 2 ? '16' : '64'}
+              </text>
+              {stage === 2 && t > still && (
+                <g transform={`translate(0 120) scale(${popIn(t, still)})`}>
+                  <rect x={-90} y={-30} width={180} height={60} rx={16} fill="#fffaf0" stroke="#e0344e" strokeWidth={5} />
+                  <text y={14} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill="#e0344e">
+                    short
+                  </text>
+                </g>
+              )}
+            </g>
+          );
+        })()}
+      {/* "that is a snack": one samosa slides onto a big plate on the counter */}
+      {t > W(4, 'menu') - 0.2 && t < two + 1.2 &&
+        (() => {
+          const a = W(4, 'menu') - 0.2,
+            sx = mix(2300, 980, pr(t, a, a + 0.5, eo)) - pr(t, two + 0.6, two + 1.2, ei) * 1400;
+          const [qx, qy] = proj(v, sx, 790);
+          return <Samosa x={qx} y={qy} s={0.95 * v.z} />;
+        })()}
       {/* the physicist who argued it: a small card */}
       {t > gam - 0.2 && t < each - 0.2 && (
-        <g transform={`translate(1560 850) rotate(${4 + sn(t, 3) * 1.5}) scale(${Math.abs(Math.cos((1 - pr(t, gam - 0.2, gam + 0.4, eo)) * Math.PI * 0.5))} 1)`}>
-          <rect x={-200} y={-140} width={400} height={280} rx={18} fill="#fffaf0" stroke={INK} strokeWidth={5} />
-          <rect x={-184} y={-124} width={368} height={248} rx={12} fill="none" stroke={GOLDC} strokeWidth={4} />
+        <g transform={`translate(${proj(v, B.x + 590, B.y + 320)[0]} ${proj(v, B.x + 590, B.y + 320)[1]}) rotate(${4 + sn(t, 3) * 1.5}) scale(${0.62 * v.z * Math.abs(Math.cos((1 - pr(t, gam - 0.2, gam + 0.4, eo)) * Math.PI * 0.5))} ${0.62 * v.z})`}>
+          <rect x={-225} y={-140} width={450} height={280} rx={18} fill="#fffaf0" stroke={INK} strokeWidth={5} />
+          <rect x={-209} y={-124} width={418} height={248} rx={12} fill="none" stroke={GOLDC} strokeWidth={4} />
           {/* an atom, for a physicist */}
           <g transform="translate(0 -40)" fill="none" stroke="#2c63d6" strokeWidth={5}>
             {[0, 60, 120].map((a) => (
@@ -598,16 +651,15 @@ const S4: React.FC<T> = ({t}) => {
             ))}
             <circle r={10} fill="#e0344e" stroke="none" />
           </g>
-          <text y={60} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={44} fill={NAVY}>
+          <text y={56} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={46} fill={NAVY}>
             George Gamow
           </text>
-          <text y={110} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill="#b3203a">
+          <text y={112} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={46} fill="#b3203a">
             physicist
           </text>
         </g>
       )}
       {stage === 4 && <Pop t={t} a={cod} x={960} y={930} s={110} c="#fff" edge="#e8960c">CODON</Pop>}
-      {sc < 0 && null}
     </g>
   );
 };
@@ -626,7 +678,7 @@ const S5: React.FC<T> = ({t}) => {
     stp = W(5, 'stop'),
     two = W(5, 'Your') - 0.3;
   const v = keep(
-    fly(t, [[L(5) - 0.5, 900, 420, 1.2], [sev, 680, 600, 1.5], [chi, 820, 600, 1.55], [two, 900, 640, 1.4], [deg, 1100, 660, 1.2], [thr - 0.3, 960, 560, 1.05], [LE(5) + 0.6, 960, 520, 1.15]]),
+    fly(t, [[L(5) - 0.5, 960, 520, 1.04], [L(5) + 2.6, 900, 540, 1.1], [sev, 680, 600, 1.5], [chi, 820, 600, 1.55], [two, 900, 640, 1.4], [deg, 1100, 660, 1.2], [thr - 0.3, 960, 560, 1.05], [LE(5) + 0.6, 960, 520, 1.15]]),
   );
   const ALA: P = [637, 660],
     CHI: P = [868, 660];
@@ -635,20 +687,20 @@ const S5: React.FC<T> = ({t}) => {
       <Paint />
       <Set id="pantry" v={v}>
         {/* a flood of sixty-four codon tiles, flying to their jars */}
-        {[...Array(40)].map((_, i) => {
-          const a = L(5) - 0.2 + i * 0.05,
+        {[...Array(64)].map((_, i) => {
+          const a = L(5) - 0.3 + i * 0.045,
             p = pr(t, a, a + 0.8, eio),
             j = JARS[Math.floor(rnd(i * 3.1) * 18)];
           if (p <= 0 || p >= 1) return null;
           const c = 'AUGC'[Math.floor(rnd(i) * 4)] + 'AUGC'[Math.floor(rnd(i * 2) * 4)] + 'AUGC'[Math.floor(rnd(i * 5) * 4)];
-          return <Tile key={i} x={mix(-100, j[0], p)} y={mix(900 - i * 10, j[1], p) - Math.sin(p * Math.PI) * 200} s={32} w3={c} a={(1 - p) * 40} o={1 - pr(p, 0.85, 1)} />;
+          return <Tile key={i} x={mix(-120, j[0], p)} y={mix(980 - (i % 9) * 60, j[1], p) - Math.sin(p * Math.PI) * 220} s={40} w3={c} a={(1 - p) * 40} o={1 - pr(p, 0.85, 1)} />;
         })}
         {/* several names for one ingredient */}
-        <Glow x={ALA[0]} y={ALA[1]} r={120} c="#fff2a0" o={pr(t, sev - 0.2, sev + 0.2) * (1 - pr(t, two, two + 0.4))} />
+        <Glow x={ALA[0]} y={ALA[1]} r={120} c="#fff2a0" o={pr(t, sev - 0.2, sev + 0.2) * (1 - pr(t, thr - 0.5, thr - 0.1))} />
         {['GCU', 'GCC', 'GCA', 'GCG'].map((c, i) => {
           const p = pr(t, sev - 0.3 + i * 0.15, sev + 0.3 + i * 0.15, eo),
-            a = ((-160 + i * 47) * Math.PI) / 180;
-          return p > 0 ? <Tile key={c} x={mix(-200, ALA[0] + Math.cos(a) * 190, p)} y={mix(700, ALA[1] + Math.sin(a) * 150 - 30, p)} s={40} w3={c} o={1 - pr(t, two, two + 0.4)} /> : null;
+            a = ((-200 + i * 40) * Math.PI) / 180;
+          return p > 0 ? <Tile key={c} x={mix(-200, ALA[0] + Math.cos(a) * 190, p)} y={mix(700, ALA[1] + Math.sin(a) * 150 - 30, p)} s={40} w3={c} o={1 - pr(t, thr - 0.5, thr - 0.1)} /> : null;
         })}
         {[
           ['chilli', chi, -1],
@@ -656,7 +708,7 @@ const S5: React.FC<T> = ({t}) => {
         ].map(([w, a, d]: any) => {
           const p = popIn(t, a);
           return p > 0 ? (
-            <g key={w} transform={`translate(${CHI[0] + d * 75} ${CHI[1] - 115}) rotate(${d * 12 + sn(t, 1.3, d) * 5}) scale(${p})`} opacity={1 - pr(t, two, two + 0.4)}>
+            <g key={w} transform={`translate(${CHI[0] + d * 100} ${CHI[1] - 120 + d * 10}) rotate(${d * 8 + sn(t, 1.3, d) * 4}) scale(${p})`} opacity={1 - pr(t, thr - 0.5, thr - 0.1)}>
               <path d={`M${-d * 50} -30L0 20`} stroke={INK} strokeWidth={3} />
               <rect x={-80} y={14} width={160} height={62} rx={14} fill="#fffaf0" stroke="#25a05a" strokeWidth={4} />
               <text y={58} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill="#1d7a45">
@@ -666,8 +718,8 @@ const S5: React.FC<T> = ({t}) => {
           ) : null;
         })}
         {/* the two of them, on the word that sounds rude */}
-        <Person t={t} id="kabir_stand" x={mix(2300, 1180, pr(t, two - 0.5, two + 0.4, eo))} y={1130} gh={640} mood={t > rude - 0.1 && t < tru ? 'shock' : t > tru ? 'happy' : 'calm'} lx={0.5} ly={-0.2} />
-        <Person t={t} id="rukmini_stand" x={mix(2400, 1560, pr(t, two - 0.3, two + 0.5, eo))} y={1120} gh={640} mood={t > deg ? 'sly' : 'calm'} lx={-0.6} shut={t > tru && t < tru + 0.4 ? 1 : 0} />
+        <Person t={t} id="kabir_stand" x={mix(2300, 1250, pr(t, two - 0.5, two + 0.4, eo))} y={1130 - (t < two + 0.4 ? Math.abs(Math.sin(t * 7)) * 18 : 0)} gh={640} mood={t > stp - 0.1 ? 'shock' : t > rude - 0.1 && t < tru ? 'shock' : t > tru ? 'happy' : 'calm'} lx={t > thr ? -0.7 : 0.5} ly={-0.2} />
+        <Person t={t} id="rukmini_stand" x={mix(2400, 1620, pr(t, two - 0.3, two + 0.5, eo))} y={1120 - (t < two + 0.5 ? Math.abs(Math.sin(t * 6.4 + 1)) * 14 : 0)} gh={640} mood={t > deg ? 'sly' : 'calm'} lx={-0.6} shut={t > tru && t < tru + 0.4 ? 1 : 0} />
         {/* three codons that name nothing */}
         {['UAA', 'UAG', 'UGA'].map((c, i) => {
           const p = pr(t, thr - 0.1 + i * 0.12, thr + 0.7 + i * 0.12, eo),
@@ -682,10 +734,10 @@ const S5: React.FC<T> = ({t}) => {
           ) : null;
         })}
       </Set>
-      <Pop t={t} a={deg} b={thr - 0.2} x={760} y={260} s={96} c="#fff" edge="#8a3fc0" r={-3}>
+      <Pop t={t} a={deg} b={thr - 0.2} x={1220} y={200} s={96} c="#fff" edge="#8a3fc0" r={-3}>
         degenerate
       </Pop>
-      <Card t={t} a={tru - 0.6} b={W(5, 'nothing') - 0.1} x={760} y={400} s={46} c="#8a3fc0">
+      <Card t={t} a={tru - 0.6} b={W(5, 'nothing') - 0.1} x={1220} y={330} s={46} c="#8a3fc0">
         many codons, one amino acid
       </Card>
       <Card t={t} a={W(5, 'nothing')} b={stp - 0.1} x={960} y={150} s={52} c="#d62839">
@@ -724,18 +776,25 @@ const S6: React.FC<T> = ({t}) => {
           <path d={`M-200 ${sy + 120}Q300 ${sy + 160} 700 ${sy + 130}T1500 ${sy + 150}T2200 ${sy + 120}`} stroke="#d8ccbc" strokeWidth={3} fill="none" />
           <CounterProps t={t} x={1500} y={sy + 330} />
           <Slip x={sx} y={sy} s={s} text={RNA} look={(i) => (i >= START && i < START + 3 && t > word ? {glow: pr(t, word, word + 0.3), dy: -Math.abs(sn(t, 0.6)) * 4} : undefined)} />
-          {/* a comma tries to drop in, and bounces off */}
+          {/* a comma tries to drop in between two letters, and is bounced off */}
           {(() => {
-            const d = t - (com - 0.4);
-            if (d < 0 || d > 1.6) return null;
-            const y = d < 0.6 ? mix(200, sy - 40, (d / 0.6) ** 2) : sy - 40 - Math.sin(((d - 0.6) / 1) * Math.PI) * 140;
+            const d = t - (com - 0.5);
+            if (d < 0 || d > 1.5) return null;
+            const cx0 = sx + 10 * s;
+            const hit = 0.45;
+            const x = cx0 + (d > hit ? (d - hit) * 380 : 0),
+              y = d < hit ? mix(sy - 560, sy - 150, (d / hit) ** 2) : sy - 150 - Math.sin(((d - hit) / 1.05) * Math.PI) * 220 + (d - hit) * 80,
+              o = 1 - pr(d, 1.2, 1.5);
             return (
-              <text x={sx + 9.5 * s + (d > 0.6 ? (d - 0.6) * 300 : 0)} y={y} fontFamily={fontFamily} fontWeight={800} fontSize={240} fill="#e0344e" stroke={INK} strokeWidth={6} paintOrder="stroke" transform={`rotate(${d * 200} ${sx + 9.5 * s} ${y})`}>
-                ,
-              </text>
+              <g transform={`translate(${x} ${y}) rotate(${d > hit ? (d - hit) * 70 : 0})`} opacity={o}>
+                <rect x={-62} y={-72} width={124} height={144} rx={22} fill="#fffaf0" stroke="#e0344e" strokeWidth={8} />
+                <text y={44} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={190} fill={NAVY}>
+                  ,
+                </text>
+                {d > hit && <Cross t={t} a={com - 0.5 + hit} x={56} y={-62} s={40} />}
+              </g>
             );
           })()}
-          {t > com - 0.4 && <Cross t={t} a={com + 0.25} b={beg - 0.1} x={sx + 9.5 * s + 160} y={sy - 170} s={44} />}
           {t > beg - 0.2 && <Lens x={lensX} y={sy} r={s * 1.9} />}
           <Flag t={t} x={aug + 20} y={sy - s * 0.66} p={popIn(t, st)} />
           {t > fi && (
@@ -804,6 +863,21 @@ const S7: React.FC<T> = ({t}) => {
             <Person t={t} id="kabir_read" x={1460} y={1090} gh={760} mood={t > snz ? 'worry' : 'happy'} lx={-0.6} ly={0.6} flip />
           )}
           <Slip x={x0} y={y0} s={s2} text={RNA.slice(0, 25)} look={(i) => (i === lost ? {dx: fly1 * -260, dy: -fly1 * 380 + fly1 * fly1 * 200, rot: fly1 * 540, o: 1 - pr(fly1, 0.8, 1)} : i >= START && i < START + 3 ? {glow: 0.5} : undefined)} />
+          {/* the string he had made so far: the sneeze knocks it off the counter */}
+          {fly1 < 1 && (
+            <g opacity={1 - pr(fly1, 0.6, 1)}>
+              <Chain
+                pts={[...Array(7)].map((_, i) => {
+                  const x = x0 + (START + 3 * i + 1.5) * s2,
+                    y = y0 - 150 - Math.sin(i * 1.1 + t) * 16;
+                  return [x - fly1 * (200 + i * 40), y + fly1 * fly1 * 500 - Math.sin(fly1 * Math.PI) * 160] as P;
+                })}
+                r={30}
+                ks={AA.map((a) => a.k)}
+              />
+            </g>
+          )}
+          {!sneezing && <Bracket x={x0 + (START + 18) * s2} y={y0} s={s2} />}
           {t > snz && t < snz + 1.2 && (
             <g>
               {[...Array(18)].map((_, i) => {
@@ -825,7 +899,7 @@ const S7: React.FC<T> = ({t}) => {
     const s = 72,
       xs = 80,
       ys = 420;
-    const v = fly(t, [[ev - 0.2, 960, 560, 1.0], [fs, 960, 560, 1.05], [l3 - 0.3, 960, 560, 1.08]]);
+    const v = fly(t, [[ev - 0.2, 820, 600, 1.12], [W(7, 'reading') - 0.4, 980, 590, 1.05], [fs, 980, 560, 1.0], [l3 - 0.3, 970, 560, 1.02]]);
     const wrong = (i: number) => pr(t, ev + 0.2 + i * 0.18, ev + 0.4 + i * 0.18);
     return (
       <g>
@@ -834,7 +908,7 @@ const S7: React.FC<T> = ({t}) => {
         <Layer v={v}>
           <rect x={-100} y={ys + 80} width={2200} height={700} fill="url(#pMarble)" stroke={INK} strokeWidth={4} />
           <path d={`M-100 ${ys + 420}Q500 ${ys + 460} 1000 ${ys + 430}T2100 ${ys + 440}`} stroke="#d8ccbc" strokeWidth={3} fill="none" />
-          <CounterProps t={t} x={1640} y={ys + 640} />
+          <Person t={t} id="kabir_read" x={1690} y={1150} gh={640} mood={t > fs ? 'shock' : 'worry'} lx={-0.8} ly={-0.6} flip shadow={0.2} />
           <Slip x={xs} y={ys} s={s} text={sh.slice(0, 25)} look={(i) => (i >= START + 3 ? {c: mixc2(wrong(Math.floor((i - START) / 3) - 1)), dy: Math.sin(t * 9 + i) * 3 * wrong(Math.floor((i - START) / 3) - 1)} : undefined)} />
           {[0, 1, 2, 3, 4, 5].map((i) => (
             <Bracket key={i} x={xs + (START + 3 * i) * s} y={ys} s={s} c={i === 0 ? GOLDC : wrong(i - 1) > 0.5 ? '#e0344e' : GOLDC} />
@@ -846,7 +920,7 @@ const S7: React.FC<T> = ({t}) => {
             return (
               <g key={i}>
                 <path d={`M${x} ${ys + 60}V${ys + 170}`} stroke={i === 0 || p < 0.5 ? '#c9a878' : '#e0344e'} strokeWidth={6} strokeDasharray="8 8" />
-                <Bead x={x} y={ys + 250} r={62} k={i === 0 ? 0 : [8, 2, 9, 4, 10][i - 1]} o={0.4 + 0.6 * (i === 0 ? 1 : p)} />
+                <Bead x={x} y={ys + 250} r={62} k={i === 0 ? 0 : [9, 5, 2, 11, 10][i - 1]} o={0.4 + 0.6 * (i === 0 ? 1 : p)} />
                 <Txt x={x} y={ys + 370} s={46} c={i === 0 ? '#1d7a45' : p > 0.5 ? '#e0344e' : '#b89a70'}>
                   {['Met', 'Thr', 'Pro', 'Ser', 'Cys', 'Arg'][i]}
                 </Txt>
@@ -902,7 +976,7 @@ const S7: React.FC<T> = ({t}) => {
         ))}
         {t > l1 - 0.1 && [0, 1, 2, 3].map((i) => <Bracket key={i} x={x1 + i * 3 * s} y={y2} s={s} c={drop1 >= 1 && i > 0 ? '#e0344e' : GOLDC} o={popIn(t, l1 - 0.1)} />)}
         {drop3 >= 1 && <path d={`M1130 ${y1 - 10}l20 24l44 -54`} stroke="#25a05a" strokeWidth={16} fill="none" strokeLinecap="round" strokeLinejoin="round" />}
-        <Person t={t} id="kabir_stand" x={1480} y={1110} gh={700} mood={t > non ? 'worry' : t > l3 + 0.9 ? 'happy' : 'calm'} lx={-0.8} ly={-0.2} />
+        <Person t={t} id="kabir_read" x={1500} y={1110} gh={720} mood={t > non ? 'worry' : t > l3 + 0.9 ? 'happy' : 'calm'} lx={-0.7} ly={-0.1} flip />
       </Set>
       {drop1 >= 1 && <Cross t={t} a={l1 + 0.85} x={proj(keep(v), 1160, y2)[0]} y={proj(keep(v), 1160, y2)[1]} s={36} />}
     </g>
@@ -920,43 +994,47 @@ const S8: React.FC<T> = ({t}) => {
     hae = W(8, 'haemoglobin'),
     sic = W(8, 'sickle');
   if (t < wr - 0.3) {
-    const v = keep(fly(t, [[L(8) - 0.4, 1240, 560, 1.4], [hand, 1180, 600, 1.3], [wr - 0.3, 1160, 620, 1.34]]));
-    const [lx, ly] = at('kabir_stand', 900, 1100, 700, 60, 430),
-      [rx, ry] = at('kabir_stand', 900, 1100, 700, 830, 430);
-    const p = pr(t, hand - 0.2, hand + 1.0, eio);
-    const sx = mix(1500, rx - 30, p),
-      sy = mix(780, ry - 26, p) - Math.sin(p * Math.PI) * 40;
+    /* she does not shout: she holds out a fresh slip, and it passes from her fingers to his palm */
+    const v = keep(fly(t, [[L(8) - 0.4, 1150, 560, 1.36], [hand, 1110, 590, 1.32], [wr - 0.3, 1100, 600, 1.36]]));
+    const RX = 1330,
+      give = t > hand - 0.35;
+    const [fx, fy] = at('rukmini_point', RX, 1090, 720, 92, 372),
+      [kx, ky] = at('kabir_stand', 900, 1100, 700, 790, 452);
+    const p = pr(t, hand + 0.3, hand + 1.1, eio);
+    const sx = mix(fx, kx, p),
+      sy = mix(fy + 16, ky - 8, p) - Math.sin(p * Math.PI) * 30;
     return (
       <g>
         <Paint />
         <Set id="kitchen" v={v}>
-          <Person t={t} id="kabir_stand" x={900} y={1100} gh={700} mood={t > hand + 1 ? 'calm' : 'worry'} lx={0.6} ly={0.1} />
-          <Person t={t} id="rukmini_stand" x={1560} y={1090} gh={720} mood="calm" lx={-0.6} />
-          <g transform={`translate(${sx} ${sy}) rotate(${-14 + p * 4})`}>
-            <Slip x={-100} y={0} s={25} text={RNA.slice(0, 8)} tail={0.3} />
-          </g>
+          <Person t={t} id="kabir_stand" x={900} y={1100} gh={700} mood={t > hand + 1.1 ? 'happy' : 'worry'} lx={0.6} ly={0.1} />
+          {give ? <Person t={t} id="rukmini_point" x={RX} y={1090} gh={720} /> : <Person t={t} id="rukmini_stand" x={RX + 120} y={1090} gh={720} mood="calm" lx={-0.6} />}
+          {give && (
+            <g transform={`translate(${sx} ${sy}) rotate(${mix(-8, -4, p)}) scale(${popIn(t, hand - 0.35, 0.3)})`}>
+              <Slip x={-88} y={0} s={22} text={RNA.slice(0, 8)} tail={0.3} />
+            </g>
+          )}
         </Set>
       </g>
     );
   }
   if (t < hae - 0.3) {
     /* one changed letter: GAG becomes GUG, glutamate becomes valine */
-    const v = fly(t, [[wr - 0.3, 960, 540, 1.05], [peo, 960, 520, 1.12], [hae - 0.3, 960, 520, 1.16]]);
+    const v = fly(t, [[wr - 0.3, 960, 560, 1.05], [peo, 960, 580, 1.1], [W(8, 'changed'), 960, 640, 1.22], [hae - 0.3, 960, 640, 1.26]]);
     const s = 100,
       x0 = 960 - 4.5 * s,
       ch = pr(t, W(8, 'changed') - 0.1, W(8, 'changed') + 0.5);
     return (
       <g>
         <Paint />
-        <Place id="kitchen" v={v} d={0.3} />
+        <Place id="kitchen" v={v} d={0.5} />
+        <rect x={0} y={0} width={1920} height={1080} fill="#fff6e4" opacity={0.35} />
         <Layer v={v}>
-          <rect x={-100} y={740} width={2200} height={600} fill="url(#pMarble)" stroke={INK} strokeWidth={4} />
-          <CounterProps t={t} x={1680} y={1010} />
-          <Slip x={x0} y={680} s={s} text="GCUGAGUUU" look={(i) => (i === 4 ? {flip: ch, glow: 0.7} : i >= 3 && i < 6 ? {glow: 0.4} : undefined)} />
-          <Bracket x={x0 + 3 * s} y={680} s={s} />
-          <path d="M960 600V470" stroke="#c9a878" strokeWidth={6} strokeDasharray="8 8" />
-          <Bead x={960} y={370} r={90} k={ch > 0.5 ? 7 : 3} />
-          <text x={1080} y={392} fontFamily={fontFamily} fontWeight={800} fontSize={64} fill={ch > 0.5 ? '#b3203a' : NAVY} stroke="#fffaf0" strokeWidth={12} paintOrder="stroke">
+          <Slip x={x0} y={790} s={s} text="GCUGAGUUU" look={(i) => (i === 4 ? {flip: ch, glow: 0.7} : i >= 3 && i < 6 ? {glow: 0.4} : undefined)} />
+          <Bracket x={x0 + 3 * s} y={790} s={s} />
+          <path d="M960 710V580" stroke="#c9a878" strokeWidth={6} strokeDasharray="8 8" />
+          <Bead x={960} y={480} r={90} k={ch > 0.5 ? 3 : 7} />
+          <text x={1080} y={502} fontFamily={fontFamily} fontWeight={800} fontSize={64} fill={ch > 0.5 ? '#b3203a' : NAVY} stroke="#fffaf0" strokeWidth={12} paintOrder="stroke">
             {ch > 0.5 ? 'valine' : 'glutamate'}
           </text>
         </Layer>
@@ -1045,7 +1123,10 @@ const S9: React.FC<T> = ({t}) => {
   /* the stove that reads codons, and the waiters */
   const v = fly(t, [[rib - 0.4, 960, 520, 1.02], [wai, 980, 560, 1.06], [car - 0.2, 1240, 760, 1.5], [fit, 1240, 760, 1.6], [LE(9) + 0.6, 1250, 760, 1.62]]);
   const wx = (i: number) => mix(2300 + i * 200, 820 + i * 260, pr(t, wai - 0.2 + i * 0.25, wai + 0.9 + i * 0.25, eo));
-  const hero = 2;
+  const hero = 2,
+    up = pr(t, car - 0.3, car + 0.2, back),
+    hy = 1010 - 40 * up,
+    hs = 0.9 + 0.12 * up;
   return (
     <g>
       <Paint />
@@ -1059,16 +1140,51 @@ const S9: React.FC<T> = ({t}) => {
         })}
       </Layer>
       <Layer v={v}>
-        <Person t={t} id="kabir_stand" x={330} y={1060} gh={600} mood="happy2" lx={0.6} ly={-0.3} o={1 - pr(t, car - 0.4, car)} />
+        {/* the slip feeds through the stove's mouth, and the gauges wake up */}
+        {t > rib + 0.9 && (
+          <g opacity={pr(t, rib + 0.9, rib + 1.3)}>
+            <Slip x={880} y={655} s={46} text={RNA} n={Math.min(14, Math.floor((t - rib - 0.9) * 5))} tail={0.3} />
+          </g>
+        )}
+        {t > rib + 0.9 &&
+          [0, 1, 2].map((i) => {
+            const q = ((t - rib) * 0.7 + i / 3) % 1;
+            return <circle key={i} cx={1150 + i * 90 + sn(t, 2, i) * 16} cy={560 - q * 260} r={26 + q * 40} fill="#fff" opacity={0.35 * Math.sin(q * Math.PI)} />;
+          })}
+        <Person t={t} id="kabir_stand" x={330} y={1060 - (t > rib + 0.9 && t < rib + 1.6 ? Math.abs(Math.sin((t - rib - 0.9) * 9)) * 30 : 0)} gh={600} mood={t > rib + 0.9 ? 'happy' : 'happy2'} lx={0.6} ly={-0.3} o={1 - pr(t, car - 0.4, car)} />
+        {/* the slip he carried all the way here goes into the stove's mouth */}
+        {(() => {
+          const f = pr(t, rib - 0.1, rib + 0.9, eio);
+          if (f >= 1) return t < rib + 1.3 ? <Spark x={900} y={690} r={70 * Math.sin(pr(t, rib + 0.9, rib + 1.3) * Math.PI)} c="#fff6a0" /> : null;
+          const [lx, ly] = at('kabir_stand', 330, 1060, 600, 70, 420),
+            [rx, ry] = at('kabir_stand', 330, 1060, 600, 830, 420);
+          const mx = (lx + rx) / 2,
+            my = ly;
+          const tx = mix(0, 900 - mx, f),
+            ty = mix(0, 690 - my, f) - Math.sin(f * Math.PI) * 160,
+            sc = 1 - f * 0.75;
+          return (
+            <g transform={`translate(${mx + tx} ${my + ty}) scale(${sc}) rotate(${f * -20}) translate(${-mx} ${-my})`}>
+              <path d={`M${lx} ${ly}Q${mx} ${ly + 110} ${rx} ${ry}`} stroke={INK} strokeWidth={46} fill="none" strokeLinecap="round" />
+              <path d={`M${lx} ${ly}Q${mx} ${ly + 110} ${rx} ${ry}`} stroke="#fdf4dc" strokeWidth={38} fill="none" strokeLinecap="round" />
+              {[...RNA.slice(0, 10)].map((c, i) => {
+                const q = (i + 0.5) / 10,
+                  x = (1 - q) * (1 - q) * lx + 2 * q * (1 - q) * mx + q * q * rx,
+                  y = (1 - q) * (1 - q) * ly + 2 * q * (1 - q) * (ly + 110) + q * q * ry;
+                return <Letter key={i} x={x} y={y} s={28} ch={c} card={false} />;
+              })}
+            </g>
+          );
+        })()}
         {[0, 1, 2, 3].map((i) => (
-          <Waiter key={i} t={t} x={wx(i)} y={1010} s={0.9} badge={anti(codon(i))} k={AA[i].k} walk={pr(t, wai + 0.9 + i * 0.25, wai + 0.6 + i * 0.25) < 1 ? 1 : 0} mood={i === hero && t > fit ? 'happy' : 'calm'} seed={i * 1.3} glow={i === hero ? pr(t, car, car + 0.3) * 0.7 : 0} />
+          <Waiter key={i} t={t} x={wx(i)} y={i === hero ? hy : 1010} s={i === hero ? hs : 0.9} badge={anti(codon(i))} k={AA[i].k} walk={pr(t, wai + 0.9 + i * 0.25, wai + 0.6 + i * 0.25) < 1 ? 1 : 0} mood={i === hero && t > fit ? 'happy' : 'calm'} seed={i * 1.3} glow={i === hero ? pr(t, car, car + 0.3) * 0.7 : 0} />
         ))}
         {/* the codon that this waiter's three letters fit */}
         {t > wea && (
           <g opacity={pr(t, wea, wea + 0.3)}>
-            <Tile x={wx(hero)} y={mix(1200, 1060, pr(t, wea, wea + 0.5, eo))} s={38} w3={codon(hero)} />
+            <Tile x={wx(hero)} y={mix(1200, hy + 52, pr(t, wea, wea + 0.5, eo))} s={38} w3={codon(hero)} />
             {[0, 1, 2].map((j) => (
-              <path key={j} d={`M${wx(hero) + (j - 1) * 34} ${1034}V${1012}`} stroke="#fff" strokeWidth={6} strokeLinecap="round" opacity={pr(t, fit - 0.2, fit + 0.2)} />
+              <path key={j} d={`M${wx(hero) + (j - 1) * 34} ${hy + 26}V${hy + 4}`} stroke="#fff" strokeWidth={6} strokeLinecap="round" opacity={pr(t, fit - 0.2, fit + 0.2)} />
             ))}
           </g>
         )}
@@ -1080,7 +1196,7 @@ const S9: React.FC<T> = ({t}) => {
       <Card t={t} a={W(9, 'transfer')} b={car - 0.2} x={1300} y={150} s={56} c="#2c63d6">
         transfer RNA
       </Card>
-      {t > car && <Point t={t} a={car + 0.1} b={wea} x={proj(v, wx(hero) + 70, 1010 - 0.9 * 264)[0]} y={proj(v, wx(hero) + 70, 1010 - 0.9 * 264)[1]} dx={-260} dy={-60} s={46}>amino acid</Point>}
+      {t > car && <Point t={t} a={car + 0.1} b={wea} x={proj(v, wx(hero) + 70 * hs, hy - hs * 264)[0]} y={proj(v, wx(hero) + 70 * hs, hy - hs * 264)[1]} dx={-260} dy={-60} s={46}>amino acid</Point>}
       <Card t={t} a={fit - 0.1} x={960} y={150} s={56} c={NAVY}>
         fits its codon
       </Card>
@@ -1097,50 +1213,65 @@ const SLIP_Y = 688,
   SITE = 960; // the middle of the reading place
 const docks = () => [W(10, 'Matching') + 0.1, W(10, 'ties'), W(10, 'Click', 2), W(10, 'Click', 3), W(10, 'Click', 4)];
 const shifts = () => [W(10, 'The') - 0.1, W(10, 'moves') + 0.1, W(10, 'Click', 2) + 0.2, W(10, 'Click', 3) + 0.2, W(10, 'Click', 4) + 0.2];
-const Reader: React.FC<{t: number; v: View; extra?: number; stopAt?: number; keyIn?: number; letGo?: number}> = ({t, v, extra = 0, stopAt, keyIn = 0, letGo = 0}) => {
+/** when waiter i docks on its codon */
+const dockAt = (i: number) => {
   const D = docks(),
-    S = shifts(),
+    S = shifts();
+  return i < D.length ? D[i] : S[S.length - 1] + 0.5 + (i - D.length) * 0.4;
+};
+const Reader: React.FC<{t: number; v: View; extra?: number; stopAt?: number; keyIn?: number; letGo?: number}> = ({t, v, extra = 0, stopAt, keyIn = 0, letGo = 0}) => {
+  const S = shifts(),
     s = S10s;
   const kc = S.reduce((n, a) => n + pr(t, a, a + 0.3, eio), 0) + extra; // how many codons the slip has moved on
   const codonX = (i: number) => SITE - 1.5 * s + (i + 0.5) * 3 * s - kc * 3 * s + 0.0;
   const slipX = codonX(0) - 1.5 * s - START * s;
-  const nW = 5 + Math.floor(extra);
+  const nWait = Math.min(7, 5 + Math.floor(extra));
+  // the newest waiter that has docked holds the whole chain on its tray
+  let last = -1;
+  for (let i = 0; i < nWait; i++) if (t > dockAt(i)) last = i;
+  const trayOf = (i: number): P => [codonX(i) + 0.86 * 70, SLIP_Y - s * 0.68 - 0.86 * (214 + 50)];
   return (
     <g>
       <Slip x={slipX} y={SLIP_Y} s={s} text={RNA} look={(i) => (stopAt !== undefined && i >= START + stopAt * 3 && i < START + stopAt * 3 + 3 ? {glow: 0.8, c: '#d62839'} : undefined)} />
       {/* the reading place: a gold frame round one codon */}
       <Bracket x={SITE - 1.5 * s} y={SLIP_Y} s={s} c="#ffd23a" />
-      {[...Array(Math.min(7, nW))].map((_, i) => {
-        const d = i < D.length ? D[i] : S[S.length - 1] + 0.5 + (i - D.length) * 0.4;
+      {[...Array(nWait)].map((_, i) => {
+        const d = dockAt(i);
         const arrive = pr(t, d - 0.6, d, eo);
         if (arrive <= 0) return null;
-        const leave = pr(t, (S[i + 1] ?? d + 1) + 0.3, (S[i + 1] ?? d + 1) + 1.0, ei) * (i < 6 ? 1 : 0);
+        const nd = i + 1 < nWait ? dockAt(i + 1) : 1e9,
+          go = i + 1 < S.length ? S[i + 1] : nd + 0.4;
+        const leave = i < nWait - 1 ? pr(t, go + 0.3, go + 1.0, ei) : 0;
         const x = codonX(i) + (1 - arrive) * 500 - leave * 260,
           y = SLIP_Y - s * 0.68 - (1 - arrive) * 320 - leave * 300;
         const docked = t > d;
         return (
           <g key={i} opacity={1 - leave}>
-            <Waiter t={t} x={x} y={y} s={0.86} badge={anti(codon(i))} k={AA[i].k} bead={i < 6 && t > (S[i + 1] ?? 1e9) - 0.1 ? 0 : 1} mood={docked ? 'happy' : 'look'} seed={i} />
+            <Waiter t={t} x={x} y={y} s={0.86} badge={anti(codon(i))} k={AA[i].k} bead={i <= last ? 0 : 1} mood={docked ? 'happy' : 'look'} seed={i} />
             {docked && t < d + 0.35 && <Spark x={x} y={SLIP_Y - s * 0.7} r={60 * Math.sin(pr(t, d, d + 0.35) * Math.PI)} c="#fff6a0" />}
           </g>
         );
       })}
-      {/* the growing chain, held on the tray of the newest waiter */}
-      {(() => {
-        const made = D.filter((d) => t > d).length;
-        if (made < 1) return null;
-        const last = made - 1;
-        const lx = codonX(last) + 0.86 * 70,
-          ly = SLIP_Y - s * 0.68 - 0.86 * (214 + 50) - letGo * 300;
-        const n = Math.min(7, made + (t > S[S.length - 1] + 0.5 ? 1 : 0) + Math.floor(extra));
-        const pts: P[] = [...Array(n)].map((_, j) => {
-          const back = n - 1 - j; // 0 = newest
-          const a = -2.4 + back * 0.32 + sn(t, 3, j * 0.1) * 0.05;
-          return [lx + Math.cos(a) * back * 60 * (1 - letGo * 0.3), ly + Math.sin(a) * back * 40 - back * back * 3 - letGo * back * 10] as P;
-        });
-        const B = docks().slice(1);
-        return <Chain pts={pts} r={26} ks={[...Array(n)].map((_, j) => AA[j % 7].k)} link={(j) => (j < B.length ? pr(t, B[j], B[j] + 0.3) : 1)} t={t} />;
-      })()}
+      {/* the growing chain, handed on from tray to tray */}
+      {last >= 0 &&
+        (() => {
+          const hop = last > 0 ? pr(t, dockAt(last), dockAt(last) + 0.35, eio) : 1;
+          const A = trayOf(Math.max(0, last - 1)),
+            Bp = trayOf(last);
+          const off = (back: number, j: number): P => {
+            const a = -2.4 + back * 0.32 + sn(t, 3, j * 0.1) * 0.05;
+            return [Math.cos(a) * back * 60 * (1 - letGo * 0.3), Math.sin(a) * back * 40 - back * back * 3 - letGo * back * 10];
+          };
+          const n = last + 1;
+          // the newest bead stays on its own tray; the older ones swing over from the last tray
+          const pts: P[] = [...Array(n)].map((_, j) => {
+            if (j === last) return [Bp[0], Bp[1] - letGo * 300] as P;
+            const o0 = off(last - 1 - j, j),
+              o1 = off(last - j, j);
+            return [mix(A[0] + o0[0], Bp[0] + o1[0], hop), mix(A[1] + o0[1], Bp[1] + o1[1], hop) - letGo * 300] as P;
+          });
+          return <Chain pts={pts} r={23} ks={[...Array(n)].map((_, j) => AA[j % 7].k)} link={(j) => pr(t, dockAt(j + 1), dockAt(j + 1) + 0.3)} t={t} />;
+        })()}
       {keyIn > 0 && <Key t={t} x={mix(1500, SITE, keyIn)} y={SLIP_Y - s * 0.7} s={0.9} a={(1 - keyIn) * 20} />}
     </g>
   );
@@ -1190,7 +1321,7 @@ const S11: React.FC<T> = ({t}) => {
     ova = W(11, 'standing'),
     cutC = W(11, 'Chef') - 0.3;
   if (t < cutC) {
-    const v = fly(t, [[L(11) - 0.4, 960, 620, 1.62], [rel, 1040, 600, 1.55], [let_, 960, 480, 1.25], [fold, 960, 420, 1.2], [cutC, 960, 400, 1.3]]);
+    const v = fly(t, [[L(11) - 0.4, 940, 560, 1.42], [rel, 990, 570, 1.4], [let_, 960, 480, 1.25], [fold, 960, 420, 1.2], [cutC, 960, 400, 1.3]]);
     const fp = pr(t, fold - 0.3, fold + 1.2, eio);
     // the stop codon UAA is codon 7 of the recipe; the slip is moved so that it sits in the reading place
     const extra0 = 2;
@@ -1204,34 +1335,40 @@ const S11: React.FC<T> = ({t}) => {
         <Layer v={v}>
           {fp <= 0 ? (
             <g>
-              <Stop x={SITE} y={SLIP_Y - 190 - 60 * (1 - pr(t, stp, stp + 0.3, back))} r={70 * popIn(t, stp)} o={1 - pr(t, rel + 0.3, rel + 0.6)} />
+              <Stop x={SITE} y={SLIP_Y - 190 - 60 * (1 - pr(t, stp, stp + 0.3, back))} r={70 * popIn(t, stp)} o={1 - pr(t, rel - 0.5, rel - 0.15)} />
               <Reader t={1e4} v={v} extra={extra0} stopAt={7} keyIn={pr(t, rel - 0.4, rel + 0.5, eo)} letGo={pr(t, let_, let_ + 0.6, eo)} />
               {/* two waiters check their badges, shrug, and leave */}
               {[0, 1].map((i) => {
                 const a = pr(t, stp - 0.2 + i * 0.3, stp + 0.5 + i * 0.3, eo),
                   b = pr(t, rel - 0.6 + i * 0.2, rel + 0.3 + i * 0.2, ei);
-                return <Waiter key={i} t={t} x={mix(1700 + i * 200, 1180 + i * 170, a) + b * 900} y={SLIP_Y - 12} s={0.8} badge={['CGA', 'GUG'][i]} k={[8, 12][i]} mood={t > wai ? 'shrug' : 'look'} seed={i + 3} />;
+                return <Waiter key={i} t={t} x={mix(1700 + i * 200, 1180 + i * 170, a) + b * 900} y={SLIP_Y - 12} s={0.8} badge={['CCA', 'GUG'][i]} k={[8, 12][i]} mood={t > wai ? 'shrug' : 'look'} seed={i + 3} />;
               })}
             </g>
           ) : (
             /* the string is let go and folds up into one shape: the protein */
             <g>
               <Slip x={SITE - 1.5 * S10s - (START + 21) * S10s} y={SLIP_Y + fp * 200} s={S10s} text={RNA} />
-              <Key t={t} x={SITE + fp * 700} y={SLIP_Y - S10s * 0.7} s={0.9} />
-              <Chain
-                pts={[...Array(9)].map((_, j) => {
-                  const a0 = -2.4 + (8 - j) * 0.32,
-                    x0 = 1020 + Math.cos(a0) * (8 - j) * 60 * 0.7,
-                    y0 = 300 + Math.sin(a0) * (8 - j) * 40;
-                  const a1 = j * 1.9 + t * 0.4,
-                    r1 = 40 + (j % 3) * 34,
-                    x1 = 960 + Math.cos(a1) * r1,
-                    y1 = 330 + Math.sin(a1) * r1 * 0.8;
-                  return [mix(x0, x1, fp), mix(y0, y1, fp)] as P;
-                })}
-                r={30}
-                ks={[...Array(9)].map((_, j) => AA[j % 7].k)}
-              />
+              <Key t={t} x={SITE + pr(t, fold - 0.3, fold + 0.5, ei) * 1300} y={SLIP_Y - S10s * 0.7} s={0.9} />
+              {fp < 1 && (
+                <g opacity={1 - fp}>
+                  <Waiter t={t} x={SITE - 3 * S10s - fp * 500} y={SLIP_Y - S10s * 0.68 - fp * 160} s={0.86} badge={anti(codon(6))} k={AA[6].k} bead={0} mood="happy" seed={6} walk={1} />
+                </g>
+              )}
+              {(() => {
+                // where the chain hung when it was let go (as the reader drew it), and the folded shape
+                const tx = SITE - 3 * S10s + 0.86 * 70,
+                  ty = SLIP_Y - S10s * 0.68 - 0.86 * 264 - 300;
+                const F: P[] = [[-70, 40], [-20, 80], [40, 60], [60, 0], [10, -40], [-50, -30], [-10, 10]];
+                const pts = [...Array(7)].map((_, j) => {
+                  const back = 6 - j,
+                    a = -2.4 + back * 0.32;
+                  const x0 = tx + Math.cos(a) * back * 60 * 0.7,
+                    y0 = ty + Math.sin(a) * back * 40 - back * back * 3 - back * 10;
+                  const w = sn(t, 2.6, j * 0.3) * 4;
+                  return [mix(x0, 960 + F[j][0] * 1.6 + w, fp), mix(y0, 340 + F[j][1] * 1.6 + w, fp)] as P;
+                });
+                return <Chain pts={pts} r={mix(23, 34, fp)} ks={AA.map((x) => x.k)} t={t} />;
+              })()}
               <Glow x={960} y={330} r={260} c="#fff6c0" o={pr(t, pro - 0.3, pro + 0.2) * 0.7} />
             </g>
           )}
@@ -1249,7 +1386,7 @@ const S11: React.FC<T> = ({t}) => {
     );
   }
   /* the chef nods once; far off, one waiter claps */
-  const v = keep(fly(t, [[cutC, 1500, 520, 1.45], [nod + 0.6, 1520, 500, 1.5], [ova - 0.3, 1300, 560, 1.35], [LE(11) + 0.6, 1250, 560, 1.4]]));
+  const v = keep(fly(t, [[cutC, 1640, 520, 1.85], [nod + 0.7, 1650, 500, 1.95], [ova - 0.5, 1600, 520, 1.9], [ova + 0.3, 1250, 600, 1.3], [LE(11) + 0.6, 1230, 600, 1.34]]));
   const nd = t > nod && t < nod + 0.8 ? Math.sin(pr(t, nod, nod + 0.8) * Math.PI) : 0;
   return (
     <g>
@@ -1259,9 +1396,9 @@ const S11: React.FC<T> = ({t}) => {
         <g transform={`translate(0 ${nd * 14})`}>
           <Person t={t} id="rukmini_stand" x={1680} y={1100} gh={720} mood="calm" lx={-0.6} ly={nd * 0.8} shut={nd > 0.4 ? 1 : 0} a={nd * -1.5} />
         </g>
-        <Waiter t={t} x={880} y={740} s={0.34} badge="UAC" k={0} mood={t > ova ? 'clap' : 'calm'} seed={7} />
+        <Waiter t={t} x={880} y={742} s={0.55} badge="UAC" k={0} bead={0} mood={t > ova ? 'clap' : 'calm'} seed={7} />
       </Set>
-      {t > ova && <Point t={t} a={ova + 0.1} x={proj(v, 880, 650)[0]} y={proj(v, 880, 650)[1]} dx={-160} dy={-120} s={40}>clap</Point>}
+      {t > ova && <Pop t={t} a={ova + 0.1} x={proj(v, 880, 560)[0] - 40} y={proj(v, 880, 560)[1]} s={56} c="#fff" edge="#e8960c" r={-8}>clap!</Pop>}
     </g>
   );
 };
@@ -1384,35 +1521,36 @@ const S13: React.FC<T> = ({t}) => {
     kab = W(13, 'Kabir'),
     mol = W(13, 'Molecules');
   if (t < cop) {
-    const v = fly(t, [[L(13) - 0.4, 960, 600, 1.15], [alp, 960, 560, 1.1], [ord, 960, 600, 1.15], [cop, 960, 620, 1.2]]);
+    const v = fly(t, [[L(13) - 0.4, 960, 560, 1.08], [alp, 960, 540, 1.02], [ord, 960, 560, 1.06], [cop, 960, 580, 1.1]]);
     const re = pr(t, ord - 0.2, ord + 0.9, eio);
-    const tigerSeq = 'ATGCCGTAGGCA',
-      mangoSeq = 'GCATAGGCTACG';
+    const tigerSeq = 'ATGCCGGTAGCA',
+      mangoSeq = 'GACCTGTGCAGA';
     // the same twelve letters, moved into a different order
-    const perm = [3, 0, 7, 1, 10, 4, 2, 11, 5, 9, 6, 8];
+    const perm = [1, 6, 10, 8, 2, 0, 5, 4, 11, 7, 3, 9];
     return (
       <g>
         <Paint />
         <Place id="archive" v={v} d={0.4} />
         <Warm />
         <Layer v={v}>
-          <Tiger t={t} x={140} y={640} w={720} snore={0} />
-          <Mango t={t} x={1450} y={760} s={0.75} win={0} />
+          {/* the two of them slide in to face each other: why is one a tiger and the other a mango? */}
+          <Tiger t={t} x={mix(-900, 150, pr(t, L(13) - 0.4, why + 0.3, eo))} y={700} w={700} snore={0} />
+          <Mango t={t} x={mix(2400, 1450, pr(t, L(13) - 0.2, why + 0.5, eo))} y={860 - Math.abs(Math.sin(t * 5)) * 30 * (1 - pr(t, why + 0.3, why + 0.8))} s={0.72} win={0} />
           {[0, 1].map((r) => (
             <g key={r}>
               {[...tigerSeq].map((c, i) => {
                 const j = r === 0 ? i : perm[i];
-                const x0 = (r === 0 ? 170 : 1110) + i * 54,
-                  x1 = (r === 0 ? 170 : 1110) + j * 54;
+                const x0 = (r === 0 ? 200 : 1130) + i * 54,
+                  x1 = (r === 0 ? 200 : 1130) + j * 54;
                 const x = r === 0 ? x0 : mix(x0, x1, re),
-                  y = 380 - (r === 1 ? Math.sin(re * Math.PI) * 60 * (i % 2 ? 1 : -1) : 0);
+                  y = 470 - (r === 1 ? Math.sin(re * Math.PI) * 60 * (i % 2 ? 1 : -1) : 0);
                 return <Letter key={i} x={x} y={y} s={52} ch={c} o={popIn(t, alp - 0.3 + i * 0.04)} />;
               })}
               {/* the beads each order makes */}
-              <Chain pts={[...Array(4)].map((_, i) => [(r === 0 ? 230 : 1170) + i * 160, 470 + (r === 1 ? Math.sin(i * 2 + re * 3) * 30 * re : 0)] as P)} r={30} ks={r === 0 ? [0, 9, 3, 1] : re > 0.5 ? [5, 12, 18, 7] : [0, 9, 3, 1]} o={pr(t, alp + 0.3, alp + 0.6)} />
+              <Chain pts={[...Array(4)].map((_, i) => [(r === 0 ? 260 : 1190) + i * 160, 570 + (r === 1 ? Math.sin(i * 2 + re * 3) * 30 * re : 0)] as P)} r={30} ks={r === 0 ? [0, 5, 3, 6] : re > 0.5 ? [1, 4, 11, 10] : [0, 5, 3, 6]} o={pr(t, alp + 0.3, alp + 0.6)} />
             </g>
           ))}
-          <text x={960} y={420} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={90} fill="#fff" stroke={NAVY} strokeWidth={14} paintOrder="stroke" opacity={popIn(t, why)}>
+          <text x={960} y={560} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={150} fill="#fff" stroke={NAVY} strokeWidth={14} paintOrder="stroke" opacity={cl(popIn(t, why))} transform={`rotate(${sn(t, 1.2) * 8} 960 510) translate(0 ${-Math.abs(sn(t, 0.8)) * 16})`}>
             ?
           </text>
         </Layer>
@@ -1445,9 +1583,27 @@ const S13: React.FC<T> = ({t}) => {
           })}
         </Layer>
         <Clock x={1480} y={380} r={150} turns={(t - cop) * (t > W(13, 'second') ? 6 : 0.5)} />
-        <text x={1480} y={680} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={90} fill="#b3203a" stroke="#fffaf0" strokeWidth={12} paintOrder="stroke">
-          {yrs} years
-        </text>
+        {t > W(13, 'second') && (
+          <text x={1480} y={680} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={90} fill="#b3203a" stroke="#fffaf0" strokeWidth={12} paintOrder="stroke">
+            {yrs} years
+          </text>
+        )}
+        {/* the years pass: cobwebs spin across the corner of the clock */}
+        {yrs > 2 && (
+          <g transform="translate(1636 222)" opacity={0.9 * cl(yrs / 30)} stroke="#7d7390" strokeWidth={3.5} fill="none" strokeLinecap="round">
+            {[0, 1, 2, 3, 4].map((i) => (
+              <path key={i} d={`M0 0L${-Math.cos((i * Math.PI) / 8) * 170 * cl(yrs / 60)} ${Math.sin((i * Math.PI) / 8) * 170 * cl(yrs / 60)}`} />
+            ))}
+            {[0.35, 0.6, 0.85].map((r, j) =>
+              yrs > 20 + j * 25 ? (
+                <path key={j} d={[0, 1, 2, 3].map((i) => {
+                  const a0 = (i * Math.PI) / 8, a1 = ((i + 1) * Math.PI) / 8, R = 170 * r;
+                  return `${i ? '' : `M${-Math.cos(a0) * R} ${Math.sin(a0) * R}`}Q${-Math.cos((a0 + a1) / 2) * R * 0.8} ${Math.sin((a0 + a1) / 2) * R * 0.8} ${-Math.cos(a1) * R} ${Math.sin(a1) * R}`;
+                }).join('')} />
+              ) : null,
+            )}
+          </g>
+        )}
         <Card t={t} a={W(13, 'letter') - 0.1} b={no - 0.3} x={800} y={140} s={52} c="#2c63d6">
           1 letter a second
         </Card>
@@ -1459,7 +1615,7 @@ const S13: React.FC<T> = ({t}) => {
   const peel = pr(t, kab - 0.2, kab + 0.6, ei);
   const s = 60,
     x0 = 260,
-    y0 = 990;
+    y0 = 930;
   const kc = (t - mol) * 2;
   return (
     <g>
@@ -1468,7 +1624,7 @@ const S13: React.FC<T> = ({t}) => {
         <Warm />
         {peel < 1 && (
           <g transform={`translate(1200 1100) scale(${1 - peel} 1) rotate(${peel * 8}) translate(-1200 -1100)`}>
-            <Person t={t} id="kabir_stand" x={1200} y={1100} gh={700} mood="happy" lx={-0.4} />
+            <Person t={t} id="kabir_stand" x={mix(1700, 1200, pr(t, no - 0.4, kab - 0.4, eo))} y={1100 - (t < kab - 0.4 ? Math.abs(Math.sin(t * 7)) * 20 : 0)} gh={700} mood={t > W(13, 'real') ? 'sly' : 'happy'} lx={-0.4} a={sn(t, 1.3) * 2} />
           </g>
         )}
         <Slip x={x0 - Math.max(0, kc) * 3 * s} y={y0} s={s} text={RNA + RNA} />
@@ -1518,7 +1674,7 @@ const S14: React.FC<T> = ({t}) => {
   const u = kf(t, [[L(14) - 0.6, 1.0], [L(14) + 1.0, 2]], eio);
   const {Z, C} = nest(u);
   // after the pull-out, a slow push on the tiger's face, then a gentle drift back for the last card
-  const v = fly(t, [[L(14) + 1.0, 960, 540, 1.0], [lon - 0.4, 1200, 760, 1.55], [sl, 1160, 760, 1.5], [boy - 0.6, 1240, 790, 1.7], [end + 0.8, 1180, 760, 1.4], [end + 6.5, 1060, 700, 1.15]]);
+  const v = keep(fly(t, [[L(14) + 1.0, 960, 540, 1.0], [lon - 0.4, 1280, 760, 1.55], [sl, 1240, 760, 1.5], [boy - 0.6, 1290, 780, 1.62], [end + 0.8, 1150, 700, 1.25], [end + 6.5, 1060, 640, 1.15]]));
   const grow = pr(t, lon - 0.3, lon + 0.8, eo);
   const tw = t > snz - 0.1 && t < snz + 1.2 ? Math.sin(pr(t, snz - 0.1, snz + 1.2) * Math.PI * 3) ** 2 : 0;
   const card = pr(t, end + 0.8, end + 1.6, eo);
@@ -1541,20 +1697,38 @@ const S14: React.FC<T> = ({t}) => {
       ) : (
         <Layer v={v}>
           <Jungle t={t} grow={grow} twitch={tw} snore={t > sl - 0.3 ? 1 : 0.4} />
-          {/* four letters drift up from the tiger, three at a time */}
+          {/* four letters drift up from the new whisker, three at a time */}
           {t > four - 0.3 &&
             [...Array(9)].map((_, i) => {
-              const q = ((t - four + 0.3) * 0.25 + i / 9) % 1,
+              const q = ((t - four + 0.3) * 0.22 + Math.floor(i / 3) / 3) % 1,
                 g = Math.floor(i / 3);
-              return <Letter key={i} x={900 + g * 160 + (i % 3) * 40 + sn(t, 3, i) * 20} y={700 - q * 500} s={40} ch={'ATGC'[(i * 3 + g) % 4]} o={Math.sin(q * Math.PI) * pr(t, four - 0.3, four + 0.4)} />;
+              return <Letter key={i} x={1600 + (i % 3) * 52 + sn(t, 3, g) * 30 + q * 140} y={880 - q * 520} s={54} ch={'ATGC'[(i * 3 + g) % 4]} o={Math.sin(q * Math.PI) * pr(t, four - 0.3, four + 0.4)} />;
             })}
+          {/* a butterfly settles on the new whisker; the tiger sleeps on */}
+          {t > sl - 1.2 &&
+            (() => {
+              const land = pr(t, sl - 1.2, sl + 0.3, eio),
+                off = pr(t, snz - 0.1, snz + 1.2, ei);
+              const x = mix(1950, 1662, land) + off * 400 + sn(t, 1.7) * 8 * (1 - land + off),
+                y = mix(640, 905, land) - Math.sin(land * Math.PI) * 60 - off * 300;
+              const f = land < 1 || off > 0 ? Math.abs(Math.sin(t * 11)) : 0.55 + 0.45 * Math.abs(Math.sin(t * 1.6));
+              return (
+                <g transform={`translate(${x} ${y - 10}) scale(1.5)`} stroke={INK} strokeWidth={2.5}>
+                  <ellipse cx={-14} cy={-6} rx={14 * f + 3} ry={18} fill="#ffd23a" />
+                  <ellipse cx={14} cy={-6} rx={14 * f + 3} ry={18} fill="#ffd23a" />
+                  <ellipse cx={-10} cy={10} rx={9 * f + 2} ry={10} fill="#ff9a3c" />
+                  <ellipse cx={10} cy={10} rx={9 * f + 2} ry={10} fill="#ff9a3c" />
+                  <path d="M0 -14V16" strokeWidth={5} strokeLinecap="round" />
+                </g>
+              );
+            })()}
           {/* one tiny sneeze-sparkle from the kitchen drifts past the nose */}
           {t > boy && <Spark x={mix(1450, 1120, pr(t, boy, snz + 0.3, eo)) + sn(t, 1.3) * 10} y={mix(700, 830, pr(t, boy, snz + 0.3))} r={22 * (0.7 + 0.3 * sn(t, 0.5))} c="#bfe8ff" />}
         </Layer>
       )}
       {/* a memory of the sneeze, in a bubble */}
       {t > boy - 0.3 && t < end + 1.2 && (
-        <g transform={`translate(1650 600) scale(${popIn(t, boy - 0.3) * (1 - pr(t, end + 0.9, end + 1.2))})`}>
+        <g transform={`translate(1620 290) scale(${popIn(t, boy - 0.3) * (1 - pr(t, end + 0.9, end + 1.2))})`}>
           {[0, 1].map((i) => (
             <circle key={i} cx={-150 - i * 50} cy={110 + i * 40} r={22 - i * 8} fill="#fffaf0" stroke={INK} strokeWidth={4} />
           ))}
@@ -1602,7 +1776,7 @@ const S14: React.FC<T> = ({t}) => {
 
 export const SCENES: Scene[] = [
   {C: S0},
-  {C: S1, k: 'dis'},
+  {C: S1, k: 'cut'},
   {C: S2, k: 'dis'},
   {C: S3, from: ['#ffd23a', 960, 540]},
   {C: S4, from: ['#ffd23a', 960, 420]},
@@ -1614,6 +1788,6 @@ export const SCENES: Scene[] = [
   {C: S10, k: 'zoom'},
   {C: S11, k: 'cut'},
   {C: S12, k: 'dis'},
-  {C: S13, from: ['#fff6c0', 960, 540]},
+  {C: S13, k: 'dis'},
   {C: S14, k: 'zoom'},
 ];
