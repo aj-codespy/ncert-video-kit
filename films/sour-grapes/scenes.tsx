@@ -401,8 +401,8 @@ const S4: React.FC<T> = ({t}) => {
       [L(4) - 0.4, 960, 540, 1.5],
       [two + 0.5, 960, 540, 1.12],
       [grand, 900, 560, 1.1],
-      [choose, 640, 520, 1.3],
-      [fire, 1280, 520, 1.3],
+      [choose, 720, 520, 1.2],
+      [fire, 1200, 520, 1.2],
       [leon - 0.1, 960, 560, 1.05],
       [cog, 960, 540, 1.08],
       [LE(4) + 0.8, 960, 520, 1.16],
@@ -650,9 +650,9 @@ const S6: React.FC<T> = ({t}) => {
   const v = fly(t, [
     [L(6) - 0.4, 960, 540, 1.04],
     [nine, 900, 420, 1.2],
-    [stud, 1300, 560, 1.3],
-    [onto - 0.3, 1150, 520, 1.5],
-    [off + 0.5, 1180, 515, 1.52],
+    [stud, 1400, 560, 1.3],
+    [onto - 0.3, 1470, 520, 1.46],
+    [off + 0.5, 1475, 515, 1.48],
     [pegs, 1480, 510, 1.5],
     [LE(6) + 0.8, 1470, 505, 1.55],
   ]);
@@ -688,7 +688,7 @@ const S6: React.FC<T> = ({t}) => {
           <rect x={0} y={-200} width={2200} height={TY - 4 + 200} />
         </clipPath>
         <g clipPath="url(#behindTable)">
-          <Fox t={t} x={TX + 560} y={TY + 110} h={280} flip nose={t > hour ? 18 + sn(t, 2.2) * 4 : 6} />
+          <Fox t={t} x={TX + 560} y={TY + 410 - 300 * pr(t, stud - 0.4, stud + 0.1, back)} h={280} flip nose={t > hour ? 18 + sn(t, 2.2) * 4 : 6} />
         </g>
         {/* the tray and spools */}
         <g transform={`translate(${TX + 40} ${TY + 4}) scale(1.5)`}>
@@ -766,6 +766,7 @@ const S7: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="lab" v={v} d={1}>
+        <ClockFace x={1462} y={238} r={52} h={4} m={5} ring="#7a4a22" />
         <Glow x={460} y={500} r={420} c="#fff6d8" o={0.6 * pr(t, wait - 0.2, wait + 0.4)} />
         {/* a door ajar in the panelled wall, with someone waiting outside: we only see their shadow on the glass */}
         <g transform="translate(470 860)" strokeLinejoin="round">
@@ -872,6 +873,7 @@ const S8: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="lab" v={v} d={1}>
+        <ClockFace x={1462} y={238} r={52} h={4} m={30} ring="#7a4a22" />
         {!board && (
           <g>
             {/* the two piles look at each other */}
@@ -881,7 +883,7 @@ const S8: React.FC<T> = ({t}) => {
               <rect x={0} y={-200} width={2200} height={TY - 4 + 200} />
             </clipPath>
             <g clipPath="url(#behindTable8)">
-              <Fox t={t} x={1560} y={TY + 110} h={280} flip nose={t > later ? 14 : 4} />
+              <Fox t={t} x={1530} y={TY + 110} h={280} flip nose={t > later ? 14 : 4} />
             </g>
             {t > later && (
               <g transform={`translate(1110 420) scale(${popIn(t, later)})`}>
@@ -1144,7 +1146,7 @@ const S11: React.FC<T> = ({t}) => {
     [L(11) - 0.4, 960, 470, 1.06],
     [shop, 1400, 560, 1.18],
     [eight, 1500, 560, 1.22],
-    [tw - 0.2, 960, 400, 1.3],
+    [tw - 0.2, 1010, 400, 1.3],
     [minute, 960, 460, 1.1],
     [LE(11) + 0.8, 1080, 520, 1.02],
   ]);
@@ -1244,6 +1246,7 @@ const S12: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="lobby" v={v} d={1}>
+        <ClockFace x={960} y={373} r={58} h={7} m={47} />
         <Glow x={hx} y={hy} r={400} c="#fff6d8" o={0.5} />
         {/* the fox peeks out from behind the pillar, and slinks off */}
         <clipPath id="pillar">
@@ -1372,6 +1375,7 @@ const S13: React.FC<T> = ({t}) => {
       {atShop && (
         <g>
           <Place id="lobby" v={vShop} d={1}>
+            <ClockFace x={960} y={373} r={58} h={7} m={58} />
             <Glow x={1800} y={640} r={320} c="#fff3c0" o={0.8} />
             <g transform="translate(1600 880)">
               <path d="M-300 0H300V220H-300Z" fill="url(#gWood)" stroke={INK} strokeWidth={7} />
