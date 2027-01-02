@@ -260,7 +260,7 @@
   "chapter": "1-aejm1-06",
   "topic": "Adding up to 20 by counting on",
   "video": "1-aejm1-06-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/eight-and-five"
  },
  "ek-bhutta": {
@@ -418,7 +418,7 @@
   "chapter": "1-aejm1-09",
   "topic": "Repeating patterns",
   "video": "1-aejm1-09-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/garland-thief"
  },
  "gold-ghost": {
@@ -800,7 +800,7 @@
   "chapter": "1-ahsr1-05",
   "topic": "The short i sign stands before its letter (इ की मात्रा)",
   "video": "1-ahsr1-05-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/mithai-first"
  },
  "money-sleep": {
@@ -887,7 +887,7 @@
   "chapter": "1-aejm1-12",
   "topic": "The value of coins and notes",
   "video": "1-aejm1-12-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/one-coin-king"
  },
  "one-cupcake": {
