@@ -1,0 +1,40 @@
+{
+ "title": "Why Throw Salt on the Ice?",
+ "chapter": "12-lech1-01",
+ "topic": "Depression of freezing point and colligative properties",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "9PvnT6XRzlljoaDG6Knu",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Equilibrium of melting and freezing",
+  "Salt lowers the freezing point",
+  "Melting takes in heat",
+  "Colligative: the number of particles counts, not the kind"
+ ],
+ "mustSay": [
+  "freezing point",
+  "colligative",
+  "particles",
+  "depression",
+  "equilibrium"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Festive, kitchen-chaos instrumental for an animated comedy: tabla, sitar plucks, trumpet, accordion, clinking glass percussion and strings at 112 BPM in G major. Hurried at first, sly and wise in the middle, icy sparkling bells, warm applause at the end. No vocals.",
+  "dips": []
+ },
+ "done": {
+  "film": "kulfi-salt",
+  "on": "2027-01-02",
+  "length": "3:06"
+ }
+}
