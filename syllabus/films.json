@@ -433,7 +433,8 @@
   "title": "Why Do Fish Not Freeze Under a Frozen Lake?",
   "chapter": "11-keph2-03",
   "topic": "The strange expansion of water",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:36",
   "branch": "film/frozen-lake"
  },
  "garland-thief": {
@@ -645,8 +646,9 @@
   "title": "Why Throw Salt on the Ice?",
   "chapter": "12-lech1-01",
   "topic": "Depression of freezing point and colligative properties",
-  "stage": "built",
-  "branch": "film/best-box"
+  "stage": "made",
+  "length": "3:06",
+  "branch": "film/kulfi-salt"
  },
  "lift-elephant": {
   "title": "How Can One Girl Lift an Elephant?",
@@ -816,7 +818,8 @@
   "title": "How Did She Know Your Number?",
   "chapter": "8-hegp2-06",
   "topic": "Number tricks explained with algebra",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:26",
   "branch": "film/mind-reader"
  },
  "missing-frog": {
@@ -974,7 +977,8 @@
   "title": "Which Lockers Stay Open?",
   "chapter": "8-hegp1-01",
   "topic": "Perfect squares and the odd number of factors",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:30",
   "branch": "film/open-lockers"
  },
  "ox-shoes": {
@@ -1057,8 +1061,9 @@
   "title": "How Did a Pinch of Salt Shake an Empire?",
   "chapter": "10-jess3-02",
   "topic": "The Salt March and civil disobedience",
-  "stage": "built",
-  "branch": "film/best-box"
+  "stage": "made",
+  "length": "3:17",
+  "branch": "film/pinch-salt"
  },
  "pineapple-jelly": {
   "title": "Why Won't the Jelly Set When Pineapple Is Invited?",

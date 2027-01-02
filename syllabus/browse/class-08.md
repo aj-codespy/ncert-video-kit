@@ -6,7 +6,7 @@
 
 [Official book](https://ncert.nic.in/textbook.php?hegp1=0-7) · Reprint 2026-27
 
-- `8-hegp1-01` **A Square and A Cube**
+- `8-hegp1-01` 🎬 **A Square and A Cube** · *Which Lockers Stay Open?*
   - Square Numbers
   - Cubic Numbers
   - A Pinch of History
@@ -74,7 +74,7 @@
 - `8-hegp2-05` **Tales by Dots and Lines**
   - The Balancing Act
   - Visualising and Interpreting Data
-- `8-hegp2-06` **Algebra Play**
+- `8-hegp2-06` 🎬 **Algebra Play** · *How Did She Know Your Number?*
   - Thinking about ‘Think of a Number’ Tricks
   - Number Pyramids
   - Fun with Grids

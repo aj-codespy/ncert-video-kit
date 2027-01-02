@@ -203,7 +203,7 @@
   - Angle of contact
   - Excess of pressure across a curved surface
   - Application of surface tension ideas to drops, bubbles and capillary rise
-- `11-keph2-03` **Thermal Properties of Matter**
+- `11-keph2-03` 🎬 **Thermal Properties of Matter** · *Why Do Fish Not Freeze Under a Frozen Lake?*
   - Heat
   - Temperature
   - Thermal expansion

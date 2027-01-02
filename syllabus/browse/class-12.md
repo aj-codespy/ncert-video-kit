@@ -212,7 +212,7 @@
 
 [Official book](https://ncert.nic.in/textbook.php?lech1=0-5) · Reprint 2026-27
 
-- `12-lech1-01` **Solutions**
+- `12-lech1-01` 🎬 **Solutions** · *Why Throw Salt on the Ice?*
   - Types of Solutions
   - Expression of Concentration of Solutions
   - Solubility

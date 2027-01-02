@@ -137,7 +137,7 @@
   - The Strange Case of Britain
   - Visualising the Nation
   - Nationalism and Imperialism
-- `10-jess3-02` **Nationalism in India**
+- `10-jess3-02` 🎬 **Nationalism in India** · *How Did a Pinch of Salt Shake an Empire?*
   - The First World War, Khilafat and Non-Cooperation
   - The Idea of Satyagraha
   - The Rowlatt Act
