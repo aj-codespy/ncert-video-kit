@@ -1,0 +1,40 @@
+{
+ "title": "Why Is Nobody Home on Venus?",
+ "chapter": "8-hecu1-13",
+ "topic": "What makes a planet habitable",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "9PvnT6XRzlljoaDG6Knu",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "The greenhouse effect",
+  "The habitable zone",
+  "Size, gravity and an atmosphere",
+  "Ozone and the magnetic field"
+ ],
+ "mustSay": [
+  "greenhouse effect",
+  "habitable zone",
+  "ozone",
+  "magnetic field",
+  "atmosphere"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Bright, witty retro-space lounge instrumental for an animated comedy: vibraphone, theremin-like synth, bongos, upright bass and playful brass at 108 BPM in F major. Cheeky salesman swagger, a wide-eyed wonder section, a tender warm ending. No vocals.",
+  "dips": []
+ },
+ "done": {
+  "film": "planet-agent",
+  "on": "2027-01-02",
+  "length": "3:01"
+ }
+}
