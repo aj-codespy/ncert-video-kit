@@ -184,8 +184,11 @@ export const Ball: React.FC<{x: number; y: number; r: number; spin?: number; nos
         })}
         {seams > 0 && (
           <g opacity={seams}>
-            <circle r={r * 0.66} fill="none" stroke="#ffcf4a" strokeWidth={r * 0.04} strokeDasharray={`${r * 0.06} ${r * 0.06}`} />
-            <polygon points={pent(r * 0.34)} fill="none" stroke="#ffcf4a" strokeWidth={r * 0.04} strokeDasharray={`${r * 0.05} ${r * 0.05}`} />
+            {/* raised stitching and a pimpled skin: a rough ball */}
+            <polygon points={pent(r * 0.4)} fill="none" stroke="#ffffff" strokeWidth={r * 0.035} strokeDasharray={`${r * 0.035} ${r * 0.04}`} />
+            {[...Array(28)].map((_, i) => (
+              <circle key={i} cx={Math.cos(i * 2.4) * r * (0.45 + 0.45 * ((i * 7) % 10) / 10)} cy={Math.sin(i * 2.4) * r * (0.45 + 0.45 * ((i * 7) % 10) / 10)} r={r * 0.022} fill="#3a4a7a" opacity={0.55} />
+            ))}
           </g>
         )}
       </g>
@@ -338,17 +341,24 @@ export const Sheet: React.FC<{t: number; x: number; y: number; h: number; w?: nu
     by = y + h * (1 - Math.abs(bend) * 0.12),
     cx = x + bend * h * 0.12;
   const d = `M${x - w / 2} ${y}Q${cx - w / 2} ${y + h * 0.55} ${bx - w / 2} ${by}L${bx + w / 2} ${by}Q${cx + w / 2} ${y + h * 0.55} ${x + w / 2} ${y}Z`;
-  const fx = mix(x, bx, 0.45) + side * -10,
+  const fx = mix(x, bx, 0.45),
     fy = mix(y, by, 0.42);
   return (
     <g>
       <path d={d} fill="url(#pPaper)" stroke={INK} strokeWidth={3} strokeLinejoin="round" />
       {face > 0 && (
         <g transform={`translate(${fx} ${fy}) scale(${face})`}>
+          {/* a gossiping auntie: wide eyes glancing at the other sheet, raised brows, a little "o" */}
           {[-1, 1].map((k) => (
-            <ellipse key={k} cx={side * 4} cy={k * 11 - 8} rx={4} ry={5.5} fill={INK} />
+            <g key={k}>
+              <ellipse cx={k * 7} cy={-6} rx={4.6} ry={6} fill="#ffffff" stroke={INK} strokeWidth={1.6} />
+              <circle cx={k * 7 + side * 1.8} cy={-5} r={2.8} fill={INK} />
+              <path d={`M${k * 7 - 5} ${-16 - (k === side ? 2 : 0)}L${k * 7 + 5} ${-15}`} stroke={INK} strokeWidth={2.2} strokeLinecap="round" />
+            </g>
           ))}
-          <ellipse cx={side * 6} cy={16} rx={5} ry={7} fill="#7a2236" />
+          <ellipse cx={side * 2} cy={10} rx={3.6} ry={5} fill="#7a2236" />
+          <circle cx={-11} cy={4} r={3} fill="#ff9aa8" opacity={0.6} />
+          <circle cx={11} cy={4} r={3} fill="#ff9aa8" opacity={0.6} />
         </g>
       )}
     </g>
