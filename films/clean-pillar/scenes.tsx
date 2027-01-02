@@ -238,6 +238,13 @@ const S2: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="qutb" v={v} d={1}>
+        {/* the sun of the years going by: in the open sky, behind the pillar, never in front of a building */}
+        {t > stood && t < it2 && (
+          <g transform={`translate(${910 - Math.cos((cyc % 1) * Math.PI) * 470} ${330 - Math.sin((cyc % 1) * Math.PI) * 230})`} opacity={(1 - wet) * pr(t, stood, stood + 0.15)}>
+            <Glow x={0} y={0} r={160} c="#fff2a0" />
+            <circle r={44} fill="url(#pSun)" />
+          </g>
+        )}
         {/* the ground cut open beside the pillar, to show the part that is buried */}
         <g opacity={diag}>
           <path d={`M${PX - 150} ${PY - 4}L${PX - 120} ${PY + 160}H${PX + 130}L${PX + 160} ${PY - 4}Z`} fill="url(#pWood)" stroke={INK} strokeWidth={4} />
@@ -266,16 +273,12 @@ const S2: React.FC<T> = ({t}) => {
         <Who t={t} id="kapoor_cross" x={1330} y={1072} gh={600} mood={t > late ? 'sly' : 'calm'} lx={-0.9} o={pr(t, it2 - 0.4, it2)} />
       </Place>
       {rod > 0.95 && diag > 0 && <Pop t={t} a={long} b={stood - 0.1} x={1340} y={330} s={84} c="#ffffff" edge={NAVY}>over 7 m</Pop>}
-      {/* the years go by: sun, rain, sun, rain */}
+      {/* the years go by: rain between the suns */}
       {t > stood - 0.1 && t < it2 && (
         <g>
           <rect width={1920} height={1080} fill="#3a4c96" opacity={wet * 0.3} />
           <Rain t={t} n={90} o={wet * 0.6} />
-          <g transform={`translate(${960 + Math.cos((cyc % 1) * Math.PI) * -820} ${360 - Math.sin((cyc % 1) * Math.PI) * 260})`} opacity={1 - wet}>
-            <Glow x={0} y={0} r={160} c="#fff2a0" />
-            <circle r={44} fill="url(#pSun)" />
-          </g>
-          <Pop t={t} a={stood} b={it2 - 0.1} x={560} y={170} s={110} c={GOLD} edge={NAVY}>{`${yrs} years`}</Pop>
+          <Pop t={t} a={stood} b={it2 - 0.1} x={500} y={170} s={110} c={GOLD} edge={NAVY}>{`${yrs} years`}</Pop>
         </g>
       )}
       {t > late && <Pop t={t} a={late} x={1580} y={330} s={80} c="#ff9a80" edge={NAVY} r={6}>LATE!</Pop>}
@@ -856,7 +859,7 @@ const S8: React.FC<T> = ({t}) => {
   return (
     <g>
       <Paint />
-      <g transform={`rotate(${shrug * 3} 960 540)`}>
+      <g transform={`translate(960 540) rotate(${shrug * 3}) scale(${1 + shrug * 0.1}) translate(-960 -540)`}>
         <Place id="smithy" v={v} d={1}>
           <Glow x={510} y={610} r={260 + 20 * sn(t, 0.5)} c="#ffb04a" o={0.65} />
           {/* the glowing iron bloom, just out of the furnace */}
@@ -1105,7 +1108,12 @@ const S10: React.FC<T> = ({t}) => {
       <g transform={`translate(960 ${mix(1500, 600, z)}) scale(${mix(3.2, 1, z)})`}>
         <Earth t={t} x={0} y={0} r={300} lon={100 - (t - pull) * 30} lat={22} id="e10b" />
         <g transform="translate(0 -300) scale(0.14)">
-          <Who t={t} id="neel_sit" x={20} y={190} gh={560} shadow={0} />
+          <clipPath id="inboat">
+            <rect x={-600} y={-700} width={1200} height={760} />
+          </clipPath>
+          <g clipPath="url(#inboat)">
+            <Who t={t} id="neel_sit" x={20} y={190} gh={560} shadow={0} />
+          </g>
           <Boat t={t} x={0} y={50} L={1150} front />
         </g>
         <path d="M-400 120A420 140 0 0 0 400 120" stroke="#ffffff" strokeWidth={14} fill="none" strokeLinecap="round" opacity={z} />
@@ -1269,6 +1277,13 @@ const S12: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <g transform={`rotate(${flip * 180} 960 540)`}>
+        {/* more sky and more stone, for the corners while it turns */}
+        {flip > 0 && flip < 1 && (
+          <g>
+            <rect x={-300} y={-700} width={2520} height={1300} fill="#62a7e6" />
+            <rect x={-300} y={600} width={2520} height={1200} fill="#d2b591" />
+          </g>
+        )}
         <Place id="qutb" v={v} d={1}>
           <Clouds t={t} y={160} n={3} c="#ffffff" o={0.5} v={18} />
           <Pillar t={t} x={PX} y={PY} h={PH} glow={pr(t, look, look + 0.5) * 0.8} />
@@ -1347,7 +1362,7 @@ const S13: React.FC<T> = ({t}) => {
           </Txt>
         </g>
       )}
-      {t > weather - 0.1 && t < copper - 0.3 && <Point t={t} a={weather - 0.1} b={copper - 0.3} x={proj(v, 960, 300)[0]} y={proj(v, 960, 300)[1]} dx={0} dy={-170} s={50}>weathering steel</Point>}
+      {t > weather - 0.1 && t < copper - 0.3 && <Point t={t} a={weather - 0.1} b={copper - 0.3} x={proj(v, 960, 362)[0]} y={proj(v, 960, 362)[1]} dx={0} dy={-170} s={50}>weathering steel</Point>}
       <Inset t={t} a={copper - 0.3} b={bridges - 0.2} x={1400} y={380} r={250} id="ws13" bg="#e8f4ff">
         <rect x={-260} y={-260} width={520} height={520} fill="#dfeefa" />
         <g transform="translate(-260 60)">
