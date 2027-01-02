@@ -1074,7 +1074,7 @@ const S8: React.FC<T> = ({t}) => {
                 strokeLinecap="round"
                 opacity={cl(p)}
               />
-              <g transform={`translate(${x} ${Math.max(top - 40 - i * 6, 150)}) scale(${p * (0.7 + i * 0.12)})`}>
+              <g transform={`translate(${x} ${Math.max(top - 40 - i * 6, 150)}) scale(${p * (0.7 + i * 0.12)})`} opacity={1 - pr(t, eye - 0.25, eye)}>
                 <circle r={30} fill={PLUM} stroke="#fffaf0" strokeWidth={6} />
                 <Txt x={0} y={13} s={38} c="#fffaf0">
                   {String(i + 1)}
