@@ -1,1 +1,326 @@
-{}
+{
+ "joy_stand": [
+  640,
+  1343,
+  "webp",
+  "class1"
+ ],
+ "joy_walk": [
+  707,
+  1330,
+  "webp",
+  "class1"
+ ],
+ "joy_think": [
+  571,
+  1344,
+  "webp",
+  "class1"
+ ],
+ "joy_cheer": [
+  866,
+  1286,
+  "webp",
+  "class1"
+ ],
+ "dada_stand": [
+  497,
+  1334,
+  "webp",
+  "class1"
+ ],
+ "dada_walk": [
+  629,
+  1326,
+  "webp",
+  "class1"
+ ],
+ "dada_shrug": [
+  934,
+  1330,
+  "webp",
+  "class1"
+ ],
+ "dada_sit": [
+  691,
+  1222,
+  "webp",
+  "class1"
+ ],
+ "mouse": [
+  582,
+  724,
+  "webp",
+  "class1"
+ ],
+ "fair": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "shopkeeper": [
+  778,
+  1267,
+  "webp",
+  "class1"
+ ],
+ "mummy_stand": [
+  476,
+  1324,
+  "webp",
+  "class1"
+ ],
+ "mummy_point": [
+  719,
+  1328,
+  "webp",
+  "class1"
+ ],
+ "mummy_hips": [
+  579,
+  1317,
+  "webp",
+  "class1"
+ ],
+ "mummy_bend": [
+  660,
+  1229,
+  "webp",
+  "class1"
+ ],
+ "papa_stand": [
+  503,
+  1335,
+  "webp",
+  "class1"
+ ],
+ "papa_carry": [
+  713,
+  1316,
+  "webp",
+  "class1"
+ ],
+ "papa_shock": [
+  639,
+  1314,
+  "webp",
+  "class1"
+ ],
+ "papa_cheer": [
+  695,
+  1322,
+  "webp",
+  "class1"
+ ],
+ "farmer": [
+  494,
+  1295,
+  "webp",
+  "class1"
+ ],
+ "singer": [
+  963,
+  1300,
+  "webp",
+  "class1"
+ ],
+ "teacher": [
+  748,
+  1258,
+  "webp",
+  "class1"
+ ],
+ "kabir_stand": [
+  497,
+  1268,
+  "webp",
+  "class1"
+ ],
+ "kabir_walk": [
+  662,
+  1247,
+  "webp",
+  "class1"
+ ],
+ "kabir_point": [
+  784,
+  1261,
+  "webp",
+  "class1"
+ ],
+ "kabir_think": [
+  435,
+  1269,
+  "webp",
+  "class1"
+ ],
+ "kabir_cheer": [
+  820,
+  1246,
+  "webp",
+  "class1"
+ ],
+ "kabir_sit": [
+  603,
+  948,
+  "webp",
+  "class1"
+ ],
+ "kabir_reach": [
+  649,
+  1282,
+  "webp",
+  "class1"
+ ],
+ "kabir_run": [
+  920,
+  1168,
+  "webp",
+  "class1"
+ ],
+ "tara_stand": [
+  637,
+  1278,
+  "webp",
+  "class1"
+ ],
+ "tara_walk": [
+  691,
+  1255,
+  "webp",
+  "class1"
+ ],
+ "tara_point": [
+  902,
+  1277,
+  "webp",
+  "class1"
+ ],
+ "tara_think": [
+  571,
+  1278,
+  "webp",
+  "class1"
+ ],
+ "tara_cheer": [
+  895,
+  1258,
+  "webp",
+  "class1"
+ ],
+ "tara_sit": [
+  631,
+  1008,
+  "webp",
+  "class1"
+ ],
+ "tara_reach": [
+  693,
+  1267,
+  "webp",
+  "class1"
+ ],
+ "tara_shock": [
+  890,
+  1266,
+  "webp",
+  "class1"
+ ],
+ "meenu_stand": [
+  756,
+  1330,
+  "webp",
+  "class1"
+ ],
+ "meenu_walk": [
+  863,
+  1297,
+  "webp",
+  "class1"
+ ],
+ "meenu_point": [
+  864,
+  1325,
+  "webp",
+  "class1"
+ ],
+ "meenu_laugh": [
+  620,
+  1232,
+  "webp",
+  "class1"
+ ],
+ "monkey_sit": [
+  660,
+  760,
+  "webp",
+  "class1"
+ ],
+ "jalebi": [
+  775,
+  664,
+  "webp",
+  "class1"
+ ],
+ "laddoo": [
+  641,
+  632,
+  "webp",
+  "class1"
+ ],
+ "teddy": [
+  644,
+  800,
+  "webp",
+  "class1"
+ ],
+ "ball": [
+  674,
+  674,
+  "webp",
+  "class1"
+ ],
+ "toy_car": [
+  925,
+  534,
+  "webp",
+  "class1"
+ ],
+ "gift": [
+  744,
+  784,
+  "webp",
+  "class1"
+ ],
+ "dog_sit": [
+  694,
+  815,
+  "webp",
+  "class1"
+ ],
+ "goat": [
+  787,
+  841,
+  "webp",
+  "class1"
+ ],
+ "duck": [
+  657,
+  826,
+  "webp",
+  "class1"
+ ],
+ "tortoise": [
+  1001,
+  614,
+  "webp",
+  "class1"
+ ],
+ "hen": [
+  780,
+  830,
+  "webp",
+  "class1"
+ ]
+}
