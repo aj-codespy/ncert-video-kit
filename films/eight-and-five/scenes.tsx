@@ -300,7 +300,7 @@ const S7: React.FC<{t: number}> = ({t}) => {
   const both = wd(7, 'both'), sum: [string, string, number][] = [['8', 'Eight', 560], ['+', 'and', 700], ['5', 'five', 840], ['=', 'make', 980], ['13', 'thirteen', 1170]];
   return (
     <Farm t={t} knocks={[wd(7, 'thirteen') + 0.1]} shots={[[L(7) - 1, 1140, 640, 1.45], [L(7) + 0.3, 930, 560, 1.22], [wd(7, 'The'), 900, 560, 1.25], [wd(7, 'yawn'), 890, 590, 1.9], [both, 900, 590, 2.1], [L(8), 980, 620, 1.9]]}>
-      {sum.map(([s, w, x]) => <Word key={s} t={t} text={s} tile={s === '+' || s === '=' ? undefined : 'card'} tileC={s === '8' ? '#ffd23a' : undefined} x={x} y={395} size={s === '13' ? 170 : 125} show={[wd(7, w), wd(7, 'yawn') - 0.4]} />)}
+      {sum.map(([s, w, x]) => <Word key={s} t={t} text={s} tile={s === '+' || s === '=' ? undefined : 'card'} tileC={s === '8' ? '#ffd23a' : undefined} x={x} y={395} size={s === '13' ? 170 : 125} show={[wd(7, w), wd(7, 'The') + 0.2]} />)}
       <Petals t={t} a={wd(7, 'thirteen')} x={1170} y={380} n={22} />
       <Zzz t={t} at={[LE(7) + 0.1, L(8)]} />
     </Farm>
@@ -329,7 +329,7 @@ const S10: React.FC<{t: number}> = ({t}) => {
   const and = wd(10, 'And'), six = wd(10, 'six');
   return (
     <Farm t={t} shots={[[L(10) - 1, 960, 680, 1.25], [and - 0.3, 950, 690, 1.3], [off, 1180, 860, 1.55], [six, 980, 930, 2], [LE(10), 860, 930, 2], [PEEP, 800, 740, 1.55], [PEEP + 1, 810, 740, 1.55], [YAWN + 0.5, 830, 710, 1.6], [YAWN + 3, 760, 730, 1.45]]}>
-      <Score t={t} text="10" show={[0, off - 0.5]} hop={[ten]} />
+      <Score t={t} text={[[0, '?'], [ten, '10']]} show={[0, off - 0.5]} hop={[ten]} />
       <Petals t={t} a={ten} x={1225} y={440} n={22} />
       <Zzz t={t} at={[and, off + 0.8]} />
       <Zzz t={t} at={[YAWN + 1.4, 99]} />
