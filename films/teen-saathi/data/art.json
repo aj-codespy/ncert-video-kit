@@ -1,1 +1,68 @@
-{}
+{
+ "cat_sit": [
+  728,
+  817,
+  "webp",
+  "class1"
+ ],
+ "cat_walk": [
+  963,
+  782,
+  "webp",
+  "class1"
+ ],
+ "cat_shock": [
+  963,
+  800,
+  "webp",
+  "class1"
+ ],
+ "cat_sleep": [
+  848,
+  517,
+  "webp",
+  "class1"
+ ],
+ "dog_sit": [
+  694,
+  815,
+  "webp",
+  "class1"
+ ],
+ "dog_run": [
+  969,
+  777,
+  "webp",
+  "class1"
+ ],
+ "dog_sad": [
+  1014,
+  439,
+  "webp",
+  "class1"
+ ],
+ "dog_tilt": [
+  821,
+  831,
+  "webp",
+  "class1"
+ ],
+ "chick": [
+  523,
+  805,
+  "webp",
+  "class1"
+ ],
+ "pond": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "garden": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ]
+}
