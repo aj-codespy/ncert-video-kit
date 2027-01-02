@@ -1,1 +1,44 @@
-{}
+{
+ "bear": [
+  722,
+  856,
+  "webp",
+  "class1"
+ ],
+ "elephant": [
+  1034,
+  795,
+  "webp",
+  "class1"
+ ],
+ "elephant_sad": [
+  780,
+  786,
+  "webp",
+  "class1"
+ ],
+ "forest": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "pond": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "hills": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "sunset": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ]
+}
