@@ -12,8 +12,26 @@
   "Colour names in Hindi (रंग)",
   "Talking about the festival of Holi"
  ],
- "mustSay": ["रंग", "होली", "लाल", "पीला", "हरा", "नीला", "गुलाबी"],
- "pauses": {"default": 0.7, "8": 2.2},
- "music": {"shared": "mela"},
- "video": "1-ahsr1-15-v1"
+ "mustSay": [
+  "रंग",
+  "होली",
+  "लाल",
+  "पीला",
+  "हरा",
+  "नीला",
+  "गुलाबी"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "8": 2.2
+ },
+ "music": {
+  "shared": "mela"
+ },
+ "video": "1-ahsr1-15-v1",
+ "done": {
+  "film": "rang-wala-chehra",
+  "on": "2027-01-02",
+  "length": "1:22"
+ }
 }
