@@ -25,5 +25,10 @@
  "music": {
   "shared": "rainy"
  },
- "video": "1-aemr1-09-v1"
+ "video": "1-aemr1-09-v1",
+ "done": {
+  "film": "rainbow-queue",
+  "on": "2027-01-02",
+  "length": "1:25"
+ }
 }
