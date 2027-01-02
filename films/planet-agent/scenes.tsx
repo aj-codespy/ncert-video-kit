@@ -633,7 +633,7 @@ const S4: React.FC<T> = ({t}) => {
           <Point t={t} a={sun + 0.3} b={ground - 0.1} x={600} y={640} dx={-200} dy={-40} s={40}>
             sunlight
           </Point>
-          <Point t={t} a={ground + 0.6} b={gas} x={1090} y={700} dx={200} dy={10} s={40}>
+          <Point t={t} a={ground + 0.9} b={gas} x={proj(vb, 1078, 435)[0]} y={proj(vb, 1078, 435)[1]} dx={185} dy={40} s={40}>
             heat
           </Point>
         </g>
@@ -961,9 +961,6 @@ const S7: React.FC<T> = ({t}) => {
         {t > water && <Sparks t={t} n={10} x={300} y={500} w={1100} h={450} seed={4} r={14} c="#ffffff" />}
       </Place>
       <Motes t={t} n={20} c="#ffd8c0" o={0.45} r={3} vx={30} vy={-4} />
-      <Point t={t} a={dry} b={water - 0.6} x={proj(held(v), 450, 885)[0]} y={proj(held(v), 450, 885)[1]} dx={120} dy={-170} s={42}>
-        dry river bed
-      </Point>
       <Layer v={v}>
         {t < water && <Tumble t={t} x={mix(-100, 880, pr(t, L(7) - 0.3, water, lin))} y={mix(960, 850, pr(t, L(7) - 0.3, water, lin))} s={0.9} />}
         {shotB && (
@@ -986,6 +983,9 @@ const S7: React.FC<T> = ({t}) => {
         )}
         <Ira t={t} id={shotB ? 'ira_stand' : 'ira_write'} x={shotB ? 470 : 1500} y={shotB ? 1040 : 1080} gh={shotB ? 580 : 540} mood={t > roof ? 'sour' : shotB ? 'sly' : 'happy2'} lx={shotB ? 0.7 : -0.5} ly={shotB ? -0.2 : 0.7} bubble />
       </Layer>
+      <Point t={t} a={dry} b={water - 0.6} x={proj(held(v), 450, 885)[0]} y={proj(held(v), 450, 885)[1]} dx={120} dy={-170} s={42}>
+        dry river bed
+      </Point>
     </g>
   );
 };
@@ -1133,7 +1133,7 @@ const S9: React.FC<T> = ({t}) => {
     water = wd(9, 'water'),
     hab = wd(9, 'habitable');
   const shotB = t > one + 0.4;
-  const va = fly(t, [[L(9) - 0.6, 860, 560, 1.28], [one, 780, 560, 1.36]]);
+  const va = fly(t, [[L(9) - 0.6, 860, 560, 1.28], [one, 900, 560, 1.3]]);
   const flip = pr(t, makes - 0.1, makes + 0.5, eio);
   const v = fly(t, [[one + 0.4, 520, 560, 1.4], [near + 0.4, 480, 560, 1.36], [far - 0.3, 900, 560, 1.18], [far + 0.3, 1220, 560, 1.36], [water - 0.1, 1100, 560, 1.3], [water + 0.6, 860, 560, 1.4], [hab - 0.6, 900, 560, 1.12], [LE(9) + 0.7, 940, 560, 1.06]]);
   const zone = pr(t, water + 0.6, hab, eo);
@@ -1261,7 +1261,7 @@ const S10: React.FC<T> = ({t}) => {
     heavy = wd(10, 'Heavy'),
     atm = wd(10, 'atmosphere');
   const shotB = t > two - 0.4;
-  const v = fly(t, [[L(10) - 0.6, 960, 700, 1.3], [moon, 960, 640, 1.12], [far, 1040, 560, 1.06], [nobody, 980, 760, 1.3], [lunch + 0.5, 980, 780, 1.38], [two - 0.4, 980, 700, 1.2]]);
+  const v = fly(t, [[L(10) - 0.6, 960, 700, 1.3], [moon, 960, 640, 1.12], [far, 1040, 560, 1.06], [nobody, 980, 715, 1.28], [lunch + 0.5, 980, 720, 1.34], [two - 0.4, 980, 700, 1.2]]);
   const vb = fly(t, [[two - 0.4, 960, 600, 1.12], [size, 960, 470, 1.06], [heavy, 960, 460, 1.08], [LE(10) + 0.7, 980, 460, 1.12]]);
   const pour = pr(t, nobody - 0.3, nobody + 0.3);
   const boil = pr(t, lunch - 0.1, lunch + 0.5);
@@ -1354,7 +1354,7 @@ const S11: React.FC<T> = ({t}) => {
     stop = wd(11, 'stop'),
     uv = wd(11, 'ultraviolet');
   const shotB = t > high - 0.2;
-  const va = fly(t, [[L(11) - 0.6, 960, 600, 1.1], [oxy, 940, 680, 1.3], [carbon, 960, 620, 1.36], [high - 0.2, 980, 480, 1.44]]);
+  const va = fly(t, [[L(11) - 0.6, 960, 600, 1.1], [oxy, 910, 640, 1.18], [carbon, 900, 620, 1.21], [high - 0.2, 900, 540, 1.24]]);
   const vb = fly(t, [[high - 0.2, 1100, 900, 1.3], [ozone, 1000, 640, 1.1], [stop, 940, 600, 1.06], [LE(11) + 0.7, 920, 580, 1.1]]);
   const breathe = pr(t, oxy, oxy + 0.5) * (1 - pr(t, oxy + 0.8, oxy + 1.4));
   const E: [number, number, number] = [1450, 1350, 700];
@@ -1382,10 +1382,10 @@ const S11: React.FC<T> = ({t}) => {
           <Point t={t} a={oxy} b={carbon - 0.1} x={proj(va, 860, 760)[0]} y={proj(va, 860, 760)[1]} dx={-260} dy={-60} s={42}>
             oxygen
           </Point>
-          <Point t={t} a={carbon} b={high - 0.2} x={proj(va, 1060, 630)[0]} y={proj(va, 1060, 630)[1]} dx={240} dy={-80} s={42}>
+          <Point t={t} a={carbon} b={high - 0.2} x={proj(va, 1060, 630)[0]} y={proj(va, 1060, 630)[1]} dx={222} dy={-80} s={42}>
             carbon dioxide
           </Point>
-          <Notebook t={t} x={1500} y={190} s={0.5} a={5} rows={LIST().slice(0, 3)} />
+          <Notebook t={t} x={1450} y={190} s={0.5} a={5} rows={LIST().slice(0, 3)} />
         </g>
       )}
       {shotB && (
@@ -1559,10 +1559,10 @@ const S12: React.FC<T> = ({t}) => {
         <Agent t={t} id="agent_sweat" x={420} y={1080} gh={420} mood={t > mag ? 'happy2' : 'worry'} lx={0.6} ly={-0.8} bubble />
         <Ira t={t} id="ira_stand" x={640} y={1080} gh={400} mood={t > mag ? 'happy2' : 'calm'} lx={0.6} ly={-0.8} bubble />
       </Layer>
-      <Point t={t} a={dang} b={mag - 0.2} x={proj(v, 300, 400)[0]} y={proj(v, 300, 400)[1]} dx={40} dy={-150} s={40}>
+      <Point t={t} a={dang} b={mag - 0.2} x={proj(v, 300, 400)[0]} y={proj(v, 300, 400)[1]} dx={90} dy={-150} s={40}>
         particles from the Sun
       </Point>
-      <Pop t={t} a={mag} x={760} y={150} s={96} c={MINT}>
+      <Pop t={t} a={mag} x={680} y={150} s={96} c={MINT}>
         magnetic field
       </Pop>
       <Notebook t={t} x={1720} y={900} s={0.42} a={5} rows={LIST()} />
