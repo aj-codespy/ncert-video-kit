@@ -30,7 +30,13 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Sleepy, sly school comedy instrumental for an animated film: celesta, pizzicato strings, soft clarinet, tabla brushes and a muted trumpet at 92 BPM in F major. Drowsy and yawning at first, quickening into nimble, clever counting patterns as the puzzles get harder, a hushed curious turn for the old story, then a gentle, contented lullaby finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a warm, witty animated story about a school speech, no vocals, 106 BPM, C major. Clarinet, pizzicato strings, soft marimba, upright bass, brushed drums, light hand percussion, one small brass section used rarely. 0-24s a drowsy lullaby waltz with a slow snoring bass; 24-32s a sudden tiny triumphal fanfare; 32-53s calm and clear, clarinet over plucked strings; 53-59s a much too big march that stops at once; 59-77s light and curious; 77-98s a tender music-box patient theme that slowly grows long and wide; 98-119s cheeky, a mango dance, then dusty and old; 119-142s precise, steady pulse, serious but warm; 142-154s one held breath, then relief; 154-173s far too sweet strings, then a comic collapse; 173-180s nearly silent, one soft warm note; 180-203s quiet and hopeful, building step by step to a glad arrival; 203-225s bright and purposeful; 225-239s the lullaby again, sunny and content, one last wink and a clean final chord.",
+  "dips": [],
+  "from": "patient-earth"
+ },
+ "done": {
+  "film": "hundred-steps",
+  "on": "2027-01-02",
+  "length": "3:15"
  }
 }
