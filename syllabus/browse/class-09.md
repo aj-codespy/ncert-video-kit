@@ -142,7 +142,7 @@
   - Mechanical Energy
   - Power
   - Simple Machines
-- `9-iesc1-08` **Journey Inside the Atom**
+- `9-iesc1-08` 🎬 **Journey Inside the Atom** · *What Bounced Back From the Gold?*
   - Rediscovering the Roots of Atomic Theory
   - A Short Historical Journey Through Atomic Models
   - Symbols of Elements

@@ -364,7 +364,8 @@
   "title": "How Did a Letter Outrun an Army?",
   "chapter": "11-kehs1-03",
   "topic": "The Mongol courier system and how a nomadic empire was run",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:30",
   "branch": "film/fast-letter"
  },
  "first-bill": {
@@ -408,7 +409,8 @@
   "title": "How Can Four Letters Write a Tiger?",
   "chapter": "12-lebo1-05",
   "topic": "The genetic code: from DNA to protein",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:35",
   "branch": "film/four-letters"
  },
  "free-ticket": {
@@ -447,8 +449,9 @@
   "title": "What Bounced Back From the Gold?",
   "chapter": "9-iesc1-08",
   "topic": "The gold foil experiment and the nucleus",
-  "stage": "built",
-  "branch": "film/best-box"
+  "stage": "made",
+  "length": "3:14",
+  "branch": "film/gold-ghost"
  },
  "good-night-robot": {
   "title": "Why Don't We Say Good Night When We Meet?",
@@ -567,7 +570,8 @@
   "title": "How Do You Add a Hundred Numbers in a Breath?",
   "chapter": "10-jemh1-05",
   "topic": "The sum of an arithmetic progression",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:15",
   "branch": "film/hundred-steps"
  },
  "hungry-robot": {
@@ -723,7 +727,8 @@
   "title": "What Is Your Heart Slamming Shut?",
   "chapter": "11-kebo1-15",
   "topic": "The heart, its valves and double circulation",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:25",
   "branch": "film/lub-dub"
  },
  "lunch-walks-back": {

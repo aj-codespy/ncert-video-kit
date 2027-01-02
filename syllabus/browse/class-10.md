@@ -18,7 +18,7 @@
 - `10-jemh1-04` **Quadratic Equations**
   - Solution of a Quadratic Equation by Factorisation
   - Nature of Roots
-- `10-jemh1-05` **Arithmetic Progressions**
+- `10-jemh1-05` 🎬 **Arithmetic Progressions** · *How Do You Add a Hundred Numbers in a Breath?*
   - nth Term of an AP
   - Sum of First n Terms of an AP
 - `10-jemh1-06` **Triangles**

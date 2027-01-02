@@ -344,7 +344,7 @@
   - Mendelian disorders in humans - thalassemia
   - Chromosomal disorders in humans
   - Down's syndrome, Turner's and Klinefelter's syndromes
-- `12-lebo1-05` **Molecular Basis of Inheritance**
+- `12-lebo1-05` 🎬 **Molecular Basis of Inheritance** · *How Can Four Letters Write a Tiger?*
   - Search for genetic material and DNA as genetic material
   - Structure of DNA and RNA
   - DNA packaging
