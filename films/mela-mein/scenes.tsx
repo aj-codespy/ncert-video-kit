@@ -460,9 +460,9 @@ const S9: React.FC<{t: number}> = ({t}) => {
       />
       {t <= end + 0.95 && <Who t={t} name="tara" walk={[[end, PLACE.tara], [end + 0.45, 1430], [end + 0.95, 1558, 936]]} hop={end + 0.45} high={150} flip={[[0, true], [end - 0.1, false]]} mood="happy" look={[[0, [850, 400]]]} />}
       <Who t={t} name="kabir" {...step(PLACE.kabir, PLACE.tara)} flip={[[0, true], [end, false]]} mood={[[0, 'laugh'], [two, 'proud'], [end, 'happy']]} hop={kids} high={40} look={[[0, [850, 400]], [end, 'right']]} />
-      <Who t={t} name="dada" {...step(PLACE.dada, 1045, 0.15)} hop={[L(9) + 0.1, turn, end + 2.1, end + 2.65, end + 3.2, end + 3.75]} high={34} look={[[0, 'right'], [hush - 0.4, [690, 640]], [two, 'right'], [turn, 'me'], [end, 'right']]} talk={[[hush, hush + 0.8], [wd(9, 'बस'), LE(9)]]} mood={[[0, 'shock'], [hush, 'sly'], [turn, 'laugh'], [end, 'wow'], [end + 2, 'laugh']]} />
+      <Who t={t} name="dada" {...step(PLACE.dada, 1045, 0.15)} hop={[L(9) + 0.1, turn, end + 2.1, end + 3.25]} high={34} look={[[0, 'right'], [hush - 0.4, [690, 640]], [two, 'right'], [turn, 'me'], [end, 'right']]} talk={[[hush, hush + 0.8], [wd(9, 'बस'), LE(9)]]} mood={[[0, 'shock'], [hush, 'sly'], [turn, 'laugh'], [end, 'wow'], [end + 2, 'laugh']]} />
       <Tail t={t} wow={L(9) + 0.3} move={(n) => (n === 'dog' ? {hop: [L(9) + 0.3]} : {})} />
-      <Who t={t} name="joy" walk={[[L(9) - 0.3, 330], [call, 690], [end + 1.4, 690], [end + 1.9, 880]]} pose={[[0, 'stand'], [call, 'cheer'], [hush - 0.1, 'stand']]} mood={[[0, 'laugh'], [hush, 'wow'], [two, 'think'], [turn, 'happy'], [end + 2, 'laugh']]} look={[[0, [850, 420]], [two, 'right'], [turn, [850, 420]], [end + 2, [1085, 420]]]} talk={[L(9), L(9) + 0.5]} hop={[end + 2.4, end + 2.95, end + 3.5]} high={34} />
+      <Who t={t} name="joy" walk={[[L(9) - 0.3, 330], [call, 690], [end + 1.4, 690], [end + 1.9, 880]]} pose={[[0, 'stand'], [call, 'cheer'], [hush - 0.1, 'stand']]} mood={[[0, 'laugh'], [hush, 'wow'], [two, 'think'], [turn, 'happy'], [end + 2, 'laugh']]} look={[[0, [850, 420]], [two, 'right'], [turn, [850, 420]], [end + 2, [1085, 420]]]} talk={[L(9), L(9) + 0.5]} hop={[end + 2.5, end + 3.6]} high={34} />
       <Puffs t={t} at={[end, end + 0.9]} x={1850} y={690} text="note" size={70} />
     </Fair>
   );
