@@ -1,6 +1,6 @@
 // "What Made the Compass Look Away?"  One scene per line of script.txt.
 import React from 'react';
-import {Glow, L, LE, Layer, Motes, Place, Pop, Rain, Rays, Sparks, Txt, back, cl, ei, eio, eo, fly, fontFamily, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
+import {held, Glow, L, LE, Layer, Motes, Place, Pop, Rain, Rays, Sparks, Txt, back, cl, ei, eio, eo, fly, fontFamily, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
 import {
   Apple, Ask, Bar, Binnacle, Book, Bubble, Card, Clip, Coil, Compass, CURRENT, DoorBell, Fan, FIELD, INKY, Jar, Kid, NAVY, Nail, Note, Paint, PaperBird, Puff, Rings, Shade, Speaker, Stamp, Stump, VoltaPile, Wire, at, cxy, pileFoot, pileTop, popIn, BarField, type Who,
 } from './cast';
@@ -297,7 +297,7 @@ const S2: React.FC<T> = ({t}) => {
   if (t < cur - 0.1 || t >= stu) {
     const late = t >= stu;
     const v = late
-      ? fly(t, [[stu, 1000, 700, 1.1], [yawn - 0.5, 1200, 640, 1.15], [yawn + 0.2, 1450, 620, 1.5], [LE(2) + 0.8, 1460, 610, 1.55]])
+      ? fly(t, [[stu, 1000, 700, 1.1], [yawn - 0.5, 1200, 640, 1.15], [yawn + 0.2, 1180, 640, 1.5], [LE(2) + 0.8, 1190, 630, 1.55]])
       : fly(t, [[L(2) - 0.3, 1380, 660, 1.4], [wd(2, 'students') + 0.3, 1100, 700, 1.3], [bat - 0.2, 1080, 780, 1.25], [held + 0.4, 1020, 850, 1.45], [cur, 1000, 860, 1.5]]);
     const hy = pr(t, yawn - 0.45, yawn - 0.05, back);
     return (
@@ -313,8 +313,8 @@ const S2: React.FC<T> = ({t}) => {
               </g>
             ))}
           {/* Henrik stands up in the second row, yawning */}
-          <Behind id="b2h" y={835}>
-            <Act t={t} id="henrik_yawn" x={1580} y={mix(1500, 1250, hy)} gh={600} shut={1} seed={2} a={sn(t, 1.2) * 2} />
+          <Behind id="b2h" y={838}>
+            <Act t={t} id="henrik_yawn" x={1150} y={mix(1500, 1250, hy)} gh={600} shut={1} seed={2} a={sn(t, 1.2) * 2} />
           </Behind>
           <Behind id="b2" y={945}>
             <Act t={t} id="oersted_teach" x={600} y={1325} gh={760} mood={t > tw ? 'shock' : 'happy2'} lx={0.8} ly={0.5} />
@@ -546,10 +546,11 @@ const S4: React.FC<T> = ({t}) => {
 
 /* the compass seen from straight above, under (or on) a wire that runs north-south across it.
    below = 0: the wire passes over the glass; 1: the compass sits on the wire. up = the current flows north (up the screen). */
-const TopRig: React.FC<{t: number; x: number; y: number; r: number; a: number; below?: number; up?: boolean; on?: number; mood?: any; shy?: number; look?: number; lift?: number; seed?: number; arrow?: number}> = ({t, x, y, r, a, below = 0, up = true, on = 1, mood = 'calm', shy = 0, look = 0, lift = 0, seed = 0, arrow = 1}) => {
+const TopRig: React.FC<{t: number; x: number; y: number; r: number; a: number; below?: number; up?: boolean; on?: number; mood?: any; shy?: number; look?: number; lift?: number; seed?: number; arrow?: number; tight?: boolean}> = ({t, x, y, r, a, below = 0, up = true, on = 1, mood = 'calm', shy = 0, look = 0, lift = 0, seed = 0, arrow = 1, tight = false}) => {
   const w = r * 0.07,
     wire = <Wire d={`M${x} -300V1400`} w={w} on={on} flow={t * 300} back={!up} />,
-    ay = y - r - 120;
+    ay = y - r - (tight ? 85 : 120),
+    al = tight ? 55 : 70;
   return (
     <g>
       {below > 0.5 && wire}
@@ -562,7 +563,7 @@ const TopRig: React.FC<{t: number; x: number; y: number; r: number; a: number; b
           {wire}
         </g>
       )}
-      {arrow > 0 && <Dart a={[x + w * 2.6, up ? ay + 70 : ay - 70]} b={[x + w * 2.6, up ? ay - 70 : ay + 70]} p={arrow} c={CURRENT} w={Math.max(10, r * 0.05)} />}
+      {arrow > 0 && <Dart a={[x + w * 2.6, up ? ay + al : ay - al]} b={[x + w * 2.6, up ? ay - al : ay + al]} p={arrow} c={CURRENT} w={Math.max(10, r * 0.05)} />}
     </g>
   );
 };
@@ -711,7 +712,7 @@ const S6: React.FC<T> = ({t}) => {
               <path key={i} d={`M-400 ${-380 + i * 95}C-100 ${-400 + i * 95} 100 ${-360 + i * 95} 400 ${-380 + i * 95}`} stroke="#d9b47e" strokeWidth={6} fill="none" />
             ))}
             <g transform="translate(-960 -560) ">
-              <TopRig t={t} x={960} y={600} r={250} a={a} below={q} up={up} lift={lift} mood={t > rev && t < rev + 1.2 ? 'shock' : 'calm'} seed={4} />
+              <TopRig t={t} x={960} y={600} r={250} a={a} tight below={q} up={up} lift={lift} mood={t > rev && t < rev + 1.2 ? 'shock' : 'calm'} seed={4} />
             </g>
           </g>
         </g>
@@ -721,7 +722,7 @@ const S6: React.FC<T> = ({t}) => {
         <Card t={t} a={top + 0.2} b={ab} x={1390} y={980} s={46} c="#fff3c4">
           WIRE BELOW
         </Card>
-        <Card t={t} a={rev} b={ab} x={560} y={200} s={50} c="#ffe0c4" r={-3}>
+        <Card t={t} a={rev} b={ab} x={560} y={110} s={50} c="#ffe0c4" r={-3}>
           CURRENT REVERSED
         </Card>
         <Sun t={t} o={0.12} />
@@ -731,14 +732,15 @@ const S6: React.FC<T> = ({t}) => {
   }
   // both at once
   const v = fly(t, [[ab, 960, 540, 1.0], [LE(6) + 0.8, 960, 540, 1.05]]);
+  const no = t > nev ? 9 * Math.sin((t - nev) * 16) * Math.exp(-(t - nev) * 2.2) : 0;
   return (
     <g>
       <Paint />
       <Place id="lab" v={{cx: 900, cy: 900, z: 1.5}} d={1} />
       <rect width={1920} height={1080} fill="#fff6e0" opacity={0.35} />
       <Layer v={v}>
-        <TopRig t={t} x={520} y={560} r={250} a={-65} below={0} seed={5} />
-        <TopRig t={t} x={1400} y={560} r={250} a={65} below={1} seed={6} />
+        <TopRig t={t} x={520} y={560} r={250} a={swing(t, wd(6, 'Above'), 0, -65, 1.1) + no} below={0} seed={5} mood={t > nev ? 'sly' : 'calm'} />
+        <TopRig t={t} x={1400} y={560} r={250} a={swing(t, wd(6, 'below'), 0, 65, 1.1) - no} below={1} seed={6} mood={t > nev ? 'sly' : 'calm'} />
       </Layer>
       <Card t={t} a={wd(6, 'Above')} x={520} y={940} s={50}>
         WIRE ABOVE
@@ -761,10 +763,10 @@ const S7: React.FC<T> = ({t}) => {
     aw = wd(7, 'away'),
     so = wd(7, 'So') - 0.1,
     rd = wd(7, 'round');
-  const v = fly(t, [[L(7) - 0.3, 520, 520, 1.25], [st + 0.6, 520, 640, 1.22], [tw - 0.2, 960, 800, 1.35], [aw + 0.5, 1000, 800, 1.35], [so + 0.3, 1220, 640, 1.12], [rd + 0.5, 1250, 620, 1.28], [LE(7) + 0.8, 1250, 610, 1.3]]);
+  const v = fly(t, [[L(7) - 0.3, 420, 430, 1.55], [st - 0.2, 430, 500, 1.45], [st + 0.6, 560, 640, 1.25], [tw - 0.2, 960, 800, 1.3], [aw + 0.5, 1000, 800, 1.35], [so + 0.3, 1220, 640, 1.12], [rd + 0.5, 1250, 620, 1.28], [LE(7) + 0.8, 1250, 610, 1.3]]);
   // the apple falls straight down
   const fall = pr(t, st - 0.2, st + 0.45, (x) => x * x),
-    ay = mix(280, 880, fall) - (t > st + 0.45 ? Math.abs(Math.sin((t - st - 0.45) * 7)) * 40 * cl(1 - (t - st - 0.45)) : 0);
+    ay = mix(290, 838, fall) - (t > st + 0.45 ? Math.abs(Math.sin((t - st - 0.45) * 7)) * 40 * cl(1 - (t - st - 0.45)) : 0);
   const nail = pr(t, tw + 0.1, tw + 0.5, ei),
     push = pr(t, aw, aw + 0.4, eo);
   const rod = pr(t, so, so + 0.5, back);
@@ -772,17 +774,17 @@ const S7: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="orchard" v={v} d={1}>
-        <Dart a={[330, 300]} b={[330, 850]} p={pr(t, st, st + 0.5)} c="#ffffff" w={10} o={0.8 * (1 - pr(t, tw, tw + 0.5))} />
+        <Dart a={[330, 380]} b={[330, 790]} p={pr(t, st, st + 0.5)} c="#ffffff" w={10} o={0.8 * (1 - pr(t, tw, tw + 0.5))} />
         <ellipse cx={330} cy={906} rx={34} ry={8} fill="#2a4a10" opacity={0.3} />
-        <Apple x={330} y={ay} s={1} a={fall * 40} />
+        <Apple x={330} y={ay} s={1.7} a={fall * 40 + (t < st - 0.2 ? sn(t, 0.45) * 16 * pr(t, L(7), st - 0.2) : 0)} />
         {/* the magnet pulls a nail straight in, and pushes another magnet straight away */}
         <g opacity={popIn(t, tw - 0.4) * (1 - pr(t, so - 0.5, so))}>
-          <Bar x={780} y={830} w={200} />
-          <Nail x={mix(1160, 950, nail)} y={836} s={0.9} a={180} />
-          <Dart a={[1180, 770]} b={[980, 770]} p={pr(t, tw, tw + 0.4)} c="#ffffff" w={10} />
-          <Bar x={780} y={960} w={200} />
-          <Bar x={mix(1010, 1260, push)} y={960} w={200} flip />
-          <Dart a={[1000, 900]} b={[1300, 900]} p={pr(t, aw, aw + 0.4)} c="#ffffff" w={10} />
+          <Bar x={760} y={820} w={300} />
+          <Nail x={mix(1260, 1005, nail)} y={826} s={1.3} a={180} />
+          <Dart a={[1270, 745]} b={[1030, 745]} p={pr(t, tw, tw + 0.4)} c="#ffffff" w={12} />
+          <Bar x={760} y={990} w={300} />
+          <Bar x={mix(1065, 1380, push)} y={990} w={300} flip />
+          <Dart a={[1080, 905]} b={[1420, 905]} p={pr(t, aw, aw + 0.4)} c="#ffffff" w={12} />
         </g>
       </Place>
       {/* a wire standing in the grass, and a push that goes round it */}
@@ -892,7 +894,8 @@ const S9: React.FC<T> = ({t}) => {
     rule = wd(9, 'righthand'),
     st = wd(9, 'Students') - 0.15,
     hs = wd(9, 'handshake');
-  const [fx, fy] = at('anaya_thumb', AX, AY, AH, 96, 356);
+  const [fx0, fy] = at('anaya_thumb', AX, AY, AH, 96, 356),
+    fx = fx0 - 22;
   if (t < st) {
     const v = fly(t, [[L(9) - 0.3, 420, 720, 1.35], [gr - 0.3, 1000, 640, 1.12], [th, 1050, 560, 1.22], [fi + 0.6, 1060, 560, 1.28], [rule, 1080, 540, 1.2], [st, 1100, 540, 1.22]]);
     const rod = pr(t, gr - 0.1, gr + 0.4, back);
@@ -917,13 +920,13 @@ const S9: React.FC<T> = ({t}) => {
           )}
           <Dart a={[fx + 40, fy - 120]} b={[fx + 40, fy - 300]} p={pr(t, th, th + 0.4)} c={CURRENT} w={14} />
         </Place>
-        <Card t={t} a={wd(9, 'current') - 0.1} b={rule - 0.1} x={inX(proj(v, fx - 230, fy - 230)[0])} y={proj(v, fx - 230, fy - 230)[1]} s={44} c="#ffe8c4">
+        <Card t={t} a={wd(9, 'current') - 0.1} b={rule - 0.1} x={inX(proj(held(v), fx - 230, fy - 230)[0])} y={proj(held(v), fx - 230, fy - 230)[1]} s={44} c="#ffe8c4">
           CURRENT
         </Card>
-        <Card t={t} a={wd(9, 'field')} b={rule - 0.1} x={inX(proj(v, fx - 260, fy + 120)[0])} y={proj(v, fx - 260, fy + 120)[1]} s={44} c="#dbe7ff">
+        <Card t={t} a={wd(9, 'field')} b={rule - 0.1} x={inX(proj(held(v), fx - 260, fy + 120)[0])} y={proj(held(v), fx - 260, fy + 120)[1]} s={44} c="#dbe7ff">
           FIELD
         </Card>
-        <Card t={t} a={rule} b={st} x={620} y={180} s={58} c="#ffd23a" r={-3}>
+        <Card t={t} a={rule} b={st} x={470} y={180} s={52} c="#ffd23a" r={-3}>
           RIGHT-HAND THUMB RULE
         </Card>
         <Motes t={t} n={22} c="#ffffff" o={0.5} r={3.5} />
@@ -1041,7 +1044,7 @@ const S10: React.FC<T> = ({t}) => {
     );
   }
   // back in the lecture: a small battery, a small twitch, and Henrik's enormous yawn
-  const v = fly(t, [[lec, 1080, 860, 1.4], [sm + 0.4, 1060, 880, 1.45], [yw - 0.6, 1150, 700, 1.15], [yw + 0.3, 1400, 640, 1.3], [LE(10) + 0.8, 1410, 630, 1.34]]);
+  const v = fly(t, [[lec, 1080, 860, 1.4], [sm + 0.4, 1060, 880, 1.45], [yw - 0.6, 1150, 700, 1.15], [yw + 0.3, 1160, 640, 1.3], [LE(10) + 0.8, 1170, 630, 1.34]]);
   const a = needle(t, 0, [[wd(10, 'twitch') - 0.1, -6]], 0.7);
   const hy = pr(t, yw - 0.5, yw - 0.1, back),
     blow = pr(t, yw, yw + 0.4) * (1 - pr(t, mi, mi + 0.8));
@@ -1050,8 +1053,8 @@ const S10: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="lecture" v={v} d={1}>
         <Candles t={t} blow={blow} />
-        <Behind id="b10h" y={835}>
-          <Act t={t} id="henrik_yawn" x={1580} y={mix(1500, 1250, hy)} gh={600} shut={1} seed={2} a={sn(t, 1.2) * 2} />
+        <Behind id="b10h" y={838}>
+          <Act t={t} id="henrik_yawn" x={1150} y={mix(1500, 1250, hy)} gh={600} shut={1} seed={2} a={sn(t, 1.2) * 2} />
         </Behind>
         <LectureKit t={t} bat={1} wire={1} low={1} on={1} flow={t * 120} a={a} />
         <Card t={t} a={wd(10, 'battery')} b={yw - 0.4} x={1350} y={720} s={40}>
@@ -1060,7 +1063,7 @@ const S10: React.FC<T> = ({t}) => {
         {blow > 0 &&
           [0, 1, 2, 3].map((i) => {
             const q = (t * 1.6 + i / 4) % 1;
-            return <path key={i} d={`M${1300 - q * 900} ${520 + i * 60}q-60 -20 -120 0`} stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" opacity={blow * Math.sin(q * Math.PI)} />;
+            return <path key={i} d={`M${1080 - q * 800} ${540 + i * 50}q-60 -20 -120 0`} stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" opacity={blow * Math.sin(q * Math.PI)} />;
           })}
       </Place>
       <Pop t={t} a={yw} b={mi} x={760} y={260} s={110} c="#ffffff" r={-6}>
@@ -1226,10 +1229,10 @@ const S12: React.FC<T> = ({t}) => {
         <Card t={t} a={sol} b={add + 0.4} x={600} y={260} s={56} c="#fff3c4">
           SOLENOID
         </Card>
-        <Card t={t} a={no} x={proj(v, CX + 400, CY)[0]} y={proj(v, CX + 400, CY)[1]} s={60} c="#e5484d" fg="#ffffff">
+        <Card t={t} a={no} x={proj(held(v), CX + 400, CY)[0]} y={proj(held(v), CX + 400, CY)[1]} s={60} c="#e5484d" fg="#ffffff">
           N
         </Card>
-        <Card t={t} a={so} x={proj(v, CX - 400, CY)[0]} y={proj(v, CX - 400, CY)[1]} s={60} c="#3f6fd8" fg="#ffffff">
+        <Card t={t} a={so} x={proj(held(v), CX - 400, CY)[0]} y={proj(held(v), CX - 400, CY)[1]} s={60} c="#3f6fd8" fg="#ffffff">
           S
         </Card>
         <Card t={t} a={bar} b={put} x={1400} y={260} s={50} c="#dbe7ff">
@@ -1313,13 +1316,13 @@ const S13: React.FC<T> = ({t}) => {
             return <path key={i} d={`M${600 + q * 900} ${200 + i * 30}q30 -20 60 0t60 0t60 0`} stroke="#ffffff" strokeWidth={6} fill="none" strokeLinecap="round" opacity={pr(t, hu - 0.4, hu) * Math.sin(q * Math.PI) * 0.8} />;
           })}
         </Place>
-        <Card t={t} a={mo} b={db - 0.3} x={inX(proj(v, 1720, 600)[0])} y={proj(v, 1720, 600)[1]} s={42}>
+        <Card t={t} a={mo} b={lo + 0.4} x={inX(proj(held(v), 1720, 600)[0])} y={proj(held(v), 1720, 600)[1]} s={42}>
           MOTOR
         </Card>
-        <Card t={t} a={lo} b={db - 0.3} x={inX(proj(v, 1440, 640)[0])} y={proj(v, 1440, 640)[1]} s={42}>
+        <Card t={t} a={lo} b={db - 0.3} x={inX(proj(held(v), 1440, 640)[0])} y={proj(held(v), 1440, 640)[1]} s={42}>
           LOUDSPEAKER
         </Card>
-        <Card t={t} a={db} b={an} x={inX(proj(v, 225, 290)[0])} y={proj(v, 225, 290)[1]} s={42}>
+        <Card t={t} a={db} b={an} x={inX(proj(held(v), 225, 290)[0])} y={proj(held(v), 225, 290)[1]} s={42}>
           DOORBELL
         </Card>
         <Motes t={t} n={26} c="#fff4d6" o={0.6} r={3.5} />
@@ -1343,7 +1346,7 @@ const S13: React.FC<T> = ({t}) => {
           </clipPath>
           <g clipPath="url(#por)">
             <rect x={312} y={202} width={256} height={316} fill="#7a2e3a" opacity={0.25} />
-            <Act t={t} id="oersted_think" x={440} y={1240} gh={1140} mood={t > ig ? 'happy2' : 'calm'} lx={0.5} />
+            <Act t={t} id="oersted_think" x={440} y={1070} gh={850} mood={t > ig ? 'happy2' : 'calm'} lx={0.5} />
           </g>
         </g>
         <g transform={`translate(440 ${590 + (1 - plate) * 30}) scale(${plate})`}>
@@ -1374,7 +1377,9 @@ const S13: React.FC<T> = ({t}) => {
 /* ================= 14  The compass went back to pointing north ... It recognised family. ================= */
 const S14: React.FC<T> = ({t}) => {
   const no = wd(14, 'north'),
-    al = wd(14, 'always') - 0.2,
+    al = wd(14, 'never') - 0.15,
+    nv = wd(14, 'never'),
+    fo = wd(14, 'followed'),
     hi = wd(14, 'hiding'),
     rec = wd(14, 'recognised'),
     fam = wd(14, 'family'),
@@ -1422,7 +1427,18 @@ const S14: React.FC<T> = ({t}) => {
             </g>
           ))}
           <Wire d="M-200 330H2200" w={20} on={glow} flow={t * 200} />
-          <Compass t={t} x={960} y={720} r={320} a={a + happy} tilt={0.42} turn={90} mood={t > fam ? 'happy' : 'calm'} glint={1} seed={4} shy={t > rec && t < fam ? 0.3 : 0} />
+          {/* the Earth's magnetism it always followed: faint lines running north across the table */}
+          {t > fo - 0.3 && t < hi + 0.4 &&
+            [540, 905].map((y, i) => (
+              <g key={i} opacity={pr(t, fo - 0.3, fo + 0.3) * (1 - pr(t, hi - 0.2, hi + 0.4))}>
+                <path d={`M80 ${y}H1840`} stroke={FIELD} strokeWidth={10} strokeDasharray="30 24" strokeDashoffset={-t * 120} strokeLinecap="round" />
+                {[0, 1, 2].map((k) => {
+                  const x = 200 + (((t * 120 + k * 600) % 1800) + 1800) % 1800;
+                  return <path key={k} d={`M${x} ${y - 20}L${x + 34} ${y}L${x} ${y + 20}`} stroke={FIELD} strokeWidth={8} fill="none" strokeLinecap="round" strokeLinejoin="round" />;
+                })}
+              </g>
+            ))}
+          <Compass t={t} x={960} y={720} r={320} a={a + happy + (t > nv ? 8 * Math.sin((t - nv) * 16) * Math.exp(-(t - nv) * 2.4) : 0)} tilt={0.42} turn={90} mood={t > fam ? 'happy' : 'calm'} glint={1} seed={4} shy={t > rec && t < fam ? 0.3 : 0} />
           {t > fam && <Book t={t} x={460} y={mix(1300, 900, books)} s={1.4} kind="el" mood="happy" seed={1} />}
           {t > fam && <Book t={t} x={620} y={mix(1300, 905, books)} s={1.4} kind="mag" mood="happy" seed={2} flip />}
           {t > fam + 0.4 && <path d={`M520 ${760 - Math.abs(sn(t, 1)) * 6}q20 -30 40 0q20 -30 40 0q-20 40 -40 50q-20 -10 -40 -50Z`} fill="#ff5c8a" stroke="#8a1a3a" strokeWidth={3} opacity={pr(t, fam + 0.4, fam + 0.8)} />}
@@ -1472,8 +1488,8 @@ export const SCENES: Scene[] = [
   {C: S2, from: ['#fff3c4', 960, 700]},
   {C: S3, k: 'cut'},
   {C: S4, from: ['#ffe9a0', 960, 600]},
-  {C: S5, k: 'dis'},
-  {C: S6, k: 'dis'},
+  {C: S5, from: ['#fff6e0', 960, 800]},
+  {C: S6, from: ['#fff3c4', 1390, 520]},
   {C: S7, from: ['#bfe6ff', 960, 540]},
   {C: S8, k: 'cut'},
   {C: S9, from: ['#dbe7ff', 960, 540]},

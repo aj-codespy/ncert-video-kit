@@ -6,7 +6,7 @@ So a few months later, he came back with a much bigger battery. Switch on. This 
 It did not point at the wire. It did not point away from it. It turned sideways, as if it wanted to stand right across the wire. As if it was trying, very politely, not to look.
 Then he put the compass on top of the wire. Now it swung the other way. He reversed the current. It swung back. Above or below, it turned across the wire. Never towards it.
 Every push anybody knew went in a straight line. Towards a thing, or away from it. So why was this one going round?
-Because a current makes a magnetic field around its wire, in rings, like the rings of a tree around its trunk. Draw them, and you have field lines. The needle swings to line up with its ring.
+Because a current makes a magnetic field around its wire, in rings, like the rings inside a tree trunk. Draw them, and you have field lines. The needle swings to line up with its ring.
 Which way round? Grip the wire in your right hand, thumb along the current. Your fingers curl the way the field goes. That is the right-hand thumb rule. Students do it silently in exams, like a secret handshake.
 More current, stronger field. Further away, weaker field, like a rumour. In the lecture, the battery was small, so the twitch was small. One more yawn, and it could have been missed.
 But Oersted wrote four pages in Latin, and sent them all over Europe. Within months, scientists in Paris were repeating it, and could talk about nothing else.
