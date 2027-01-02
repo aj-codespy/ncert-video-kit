@@ -759,7 +759,7 @@ const S7: React.FC<T> = ({t}) => {
           <Pop t={t} a={france} b={melts - 0.1} x={560} y={262} s={58} c="#fff" edge="#d8283a">
             Gallia = France
           </Pop>
-          <Pop t={t} a={melts + 0.2} b={LE(7) + 0.6} x={960} y={140} s={84} c="#fff" edge={NEVA}>
+          <Pop t={t} a={melts + 0.2} b={LE(7) + 0.6} x={850} y={140} s={84} c="#fff" edge={NEVA}>
             melts at 29.8 °C
           </Pop>
           <g opacity={pr(t, melts, melts + 0.4)}>
