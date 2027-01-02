@@ -28,7 +28,7 @@ Lines are counted from 0, as in `film.json`. The painted words are always large 
 
 **People and animals:** Meenu as रीना, tortoise, crow. Butterfly and ant drawn in code.
 **Things, drawn in code:** slide with a ladder of four steps, two lunch boxes, a चीकू fruit, sand, the painted words.
-**Places (two):** playground by day (morning, noon and evening light), playground at night. Names to be matched with `packs/class1/` when the kit is there.
+**Place (one, at four times of the day):** `garden` in morning, noon, evening and night light, with a slide of our own drawn from the side. The slide in the painted `playground` is too small for a story that happens on its steps.
 
 **Checked by hand:** दिन, चिकू have ि; रीना, चीकू have ी; तितली has ि first and ी second. चीकू is the fruit (sapota); चिकू is only the crow's name. Nothing is taken from the textbook.
 

@@ -1,1 +1,44 @@
-{}
+{
+ "meenu_stand": [
+  756,
+  1330,
+  "webp",
+  "class1"
+ ],
+ "meenu_walk": [
+  863,
+  1297,
+  "webp",
+  "class1"
+ ],
+ "meenu_point": [
+  864,
+  1325,
+  "webp",
+  "class1"
+ ],
+ "meenu_laugh": [
+  620,
+  1232,
+  "webp",
+  "class1"
+ ],
+ "tortoise": [
+  1001,
+  614,
+  "webp",
+  "class1"
+ ],
+ "crow": [
+  830,
+  772,
+  "webp",
+  "class1"
+ ],
+ "garden": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ]
+}
