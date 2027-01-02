@@ -10,7 +10,7 @@
 
 1. Garden, small heaps of colour on plates, petals in the air. Tara walks in and holds a plate with one गुझिया very carefully. The cat follows the plate with its eyes.
 2. Four people turn round, each in one colour from head to foot; each colour word lights its own face, in the order of the words. The cat steps on the pink heap.
-3. Short look back: Kabir holds out a hand with colour and asks, Dadi nods, he dabs her cheek, eyes shut. Then all four hands go up at once for "मैं हूँ!". The cat sleeps.
+3. Short look back: Kabir holds out a hand with colour and asks, Tara says yes, he dabs her cheek, eyes shut. She keeps that red dab until the evening. Then all four hands go up at once for "मैं हूँ!". The cat sleeps.
 4. The red one comes close with Dadi's shawl over the head. The moustache pops out under it on "मूँछें". Dada tries to hide it with two fingers.
 5. The yellow one hops past like a frog. On "इतवार" a small thought picture: Dadi, in the air, very serious. Kabir lands at Tara's feet.
 6. The green one walks into the flowerpot, bows and says sorry to it. The flower in the pot nods back. The pink heap is empty.
