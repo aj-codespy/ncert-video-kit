@@ -1,11 +1,21 @@
 // Makes the music from film.json "music.prompt": work/music.bin. Or put your own music there.
 import fs from 'node:fs';
+import path from 'node:path';
 import {spawnSync} from 'node:child_process';
-import {made, stop, wallet, models, openrouter, audioStream, read} from './lib.mjs';
+import {ROOT, made, stop, wallet, models, openrouter, audioStream, read} from './lib.mjs';
 
 export async function music(film, {redo} = {}) {
   const out = film.at('work/music.bin');
   if (made(out) && redo === undefined) return console.log('✓ music: already made (add --redo to make it again)');
+  // "music": {"shared": "cosy"}: a piece that many short films use, made once and kept in packs/
+  const shared = film.conf.music?.shared;
+  if (shared) {
+    const from = path.join(ROOT, 'packs/class1/music', `${shared}.mp3`);
+    if (!fs.existsSync(from)) stop(`There is no shared music "${shared}". There is: ${fs.readdirSync(path.dirname(from)).map((x) => x.replace('.mp3', '')).join(', ')}`);
+    fs.mkdirSync(film.at('work'), {recursive: true});
+    fs.copyFileSync(from, out);
+    return console.log(`✓ music: ${shared}, shared and free`);
+  }
   const p = film.conf.music?.prompt || stop('Write "music": {"prompt": "..."} in film.json first.');
   const len = fs.existsSync(film.at('data/timing.json')) ? Math.round(read(film.at('data/timing.json')).length) : null;
   const money = wallet(film);
