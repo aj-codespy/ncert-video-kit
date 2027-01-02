@@ -288,7 +288,7 @@ const S2: React.FC<{t: number}> = ({t}) => {
   const box = wd(2, 'box'), flat = wd(2, 'flat'), sides = wd(2, 'sides'), just = wd(2, 'Just'), am = wd(2, 'I'), end = wd(2, 'rolling'), said = wd(2, 'said', 2);
   const try1 = pr(t, am, am + 0.3) * (1 - pr(t, said + 0.5, said + 0.8)), glow = (a: number) => pr(t, a - 0.1, a + 0.2) * (1 - pr(t, sides + 0.7, sides + 1));
   return (
-    <Hill t={t} v={view(t, [[L(2) - 1, 560, -120, 1.9], [box, 250, -90, 2], [just - 0.3, 240, -90, 2], [just + 0.3, 400, -90, 1.7], [am, 300, -90, 1.9], [said + 0.4, 215, -130, 2.3], [L(3), 215, -150, 2.35]])}>
+    <Hill t={t} v={view(t, [[L(2) - 1, 560, -120, 1.9], [box, 250, -90, 2], [just - 0.3, 240, -90, 2], [just + 0.3, 400, -90, 1.7], [am, 300, -90, 1.9], [said + 0.4, 240, -95, 2.1], [L(3), 240, -95, 2.15]])}>
       <Row t={t} mood={[[0, 'happy'], [end, 'think']]} look={[[0, 'right'], [box, 'left']]} talk={[just, just + 0.9]} />
       <Box t={t} x={210 + sn(t, 0.07) * 3 * try1} y={lane(0)} squash={0.05 * try1 + 0.03 * sn(t, 0.3) * try1} lit={[glow(flat), glow(sides)]} mood={[[0, 'calm'], [flat, 'proud'], [just - 0.3, 'think'], [am, 'cross'], [said, 'proud']]} look={[[0, 'right'], [am, 'up']]} talk={[am, end + 0.4]} snail={<Snail t={t} look={t > said + 0.3 ? 0 : 1} />} />
       {try1 > 0 && [-1, 1].map((d) => <path key={d} d={`M${210 + d * 160} -100l${d * 30} -16M${210 + d * 166} -56l${d * 32} 0M${210 + d * 160} -14l${d * 30} 14`} stroke="#fff" strokeWidth={8} strokeLinecap="round" opacity={try1 * (0.5 + 0.5 * sn(t, 0.3))} />)}
@@ -352,7 +352,7 @@ const S6: React.FC<{t: number}> = ({t}) => {
     <Hill t={t} v={{z: f.z, cx: mid + f.cx, cy: gy(mid) + f.cy, r: 0}}>
       <Bunting t={t} />
       <Pebbles />
-      <Who t={t} name="kabir" h={H} x={790} y={gy(790) + 10} flip={[[0, true], [names[1], false]]} pose={[[0, 'stand'], [go - 0.15, 'cheer'], [names[0], 'stand'], [fast - 0.3, 'run']]} mood={[[0, 'proud'], [go - 0.1, 'laugh'], [fast - 0.2, 'wow']]} look={[[0, 'left'], [names[1], 'right']]} talk={[go, go + 0.5]} hold={t < names[1] ? <Flag t={t} /> : ''} />
+      <Who t={t} name="kabir" h={H} x={790} y={gy(790) + 10} flip={[[0, true], [names[1], false]]} pose={[[0, 'stand'], [go - 0.15, 'cheer'], [names[0], 'stand'], [fast - 0.3, 'run']]} mood={[[0, 'proud'], [go - 0.1, 'laugh'], [fast - 0.2, 'wow']]} look={[[0, 'left'], [names[1], 'right']]} talk={[go, go + 0.5]} hold={t < names[0] ? <Flag t={t} /> : ''} />
       <Gate t={t} down={0} up={go + 0.1} />
       <Tin t={t} x={n} y={gy(n) + 90} down={lie} roll={deg(n - at.tin, 43)} mood={mood} look="right" />
       <Car t={t} x={c} y={gy(c) + 66 - up(2)} a={ang(c)} roll={deg(c, 18)} mood={mood} look="right" />
