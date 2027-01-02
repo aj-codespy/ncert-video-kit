@@ -28,14 +28,18 @@ People, animals, 24 places and the music are made already and shared, so nobody 
 
 **Never** retell, quote or show a poem, story, character or picture of the textbook: use the idea only. Names: Tara, Kabir, Meenu, Joy, Dadi, Dada, Mummy, Papa (तारा, कबीर, मीनू, जॉय, दादी, दादा, मम्मी, पापा) unless the table gives another.
 
-## Part 2: the film (about 30 minutes, when you are told that the voice is there)
+## Part 2: the film (when you are told that the voice is there)
 
 1. `git pull`. `data/timing.json` now has every spoken word. Merge `origin/main` if the kit is newer.
 2. `npm run film -- pack <film> tara cat garden ...`
 3. `scenes.tsx`, 200 to 300 lines, one scene per line, with the parts of `@class1`. Something new every two to three seconds, people who act (they walk, hop, peek, hold, look at each other), a camera that travels, something alive in every place. Draw your own hero prop if the story needs one. Every moment hangs on a spoken word with `wd()`.
 4. `sounds.json`: three or four sounds per line, on words.
 5. `check`, then `look` with about sixteen frames over the whole film. Open them. Fix what is wrong: feet that float, hands that miss, things cut off or on top of each other, empty seconds, wrong spelling, wrong count. **Count everything that is counted.** Look again at what you changed. One full round and one repair round, then stop: do not polish for hours.
-6. Commit `films/<film>/` and push. Report in five lines: what you checked, what you could not, what you are not happy with. No names, private links, co-author or "generated with" lines anywhere.
+6. Commit `films/<film>/` and push, so that nothing is lost.
+7. **Sound:** `npm run film -- music <film>` (copies the shared music, free), then `npm run film -- mix <film>` (voice, music and sounds; the narration is in `data/voice.opus`). Fix every cue it refuses. It writes `public/audio/mix.m4a`; commit it with `data/timing.json`.
+8. **Render here, in 4K:** `npm run film -- render <film>` **in the background** with its output in a file, because it takes longer than one command may. It works in ten-second pieces and goes on where it was if it is stopped: start it again. Never add `--cloud`. While it runs, look at the finished pieces in `work/pieces/`: take one frame a second of a piece with ffmpeg into one contact sheet and look for the same faults as in step 5, and for jumps between scenes.
+9. Repair what you find once (`render <film> --only 24-32` renders only those seconds again), then `npm run film -- deliver <film>`: the film goes to the branch `out/<film>`. Push `film/<film>` as well.
+10. Report in five lines: what you checked, what you could not, what you are not happy with, how long the render took. No names, private links, co-author or "generated with" lines anywhere.
 
 ## The films
 
