@@ -1,1 +1,134 @@
-{}
+{
+ "tara_stand": [
+  637,
+  1278,
+  "webp",
+  "class1"
+ ],
+ "tara_walk": [
+  691,
+  1255,
+  "webp",
+  "class1"
+ ],
+ "tara_point": [
+  902,
+  1277,
+  "webp",
+  "class1"
+ ],
+ "tara_think": [
+  571,
+  1278,
+  "webp",
+  "class1"
+ ],
+ "tara_cheer": [
+  895,
+  1258,
+  "webp",
+  "class1"
+ ],
+ "tara_sit": [
+  631,
+  1008,
+  "webp",
+  "class1"
+ ],
+ "tara_reach": [
+  693,
+  1267,
+  "webp",
+  "class1"
+ ],
+ "tara_shock": [
+  890,
+  1266,
+  "webp",
+  "class1"
+ ],
+ "kabir_stand": [
+  497,
+  1268,
+  "webp",
+  "class1"
+ ],
+ "kabir_walk": [
+  662,
+  1247,
+  "webp",
+  "class1"
+ ],
+ "kabir_point": [
+  784,
+  1261,
+  "webp",
+  "class1"
+ ],
+ "kabir_think": [
+  435,
+  1269,
+  "webp",
+  "class1"
+ ],
+ "kabir_cheer": [
+  820,
+  1246,
+  "webp",
+  "class1"
+ ],
+ "kabir_sit": [
+  603,
+  948,
+  "webp",
+  "class1"
+ ],
+ "kabir_reach": [
+  649,
+  1282,
+  "webp",
+  "class1"
+ ],
+ "kabir_run": [
+  920,
+  1168,
+  "webp",
+  "class1"
+ ],
+ "hen": [
+  780,
+  830,
+  "webp",
+  "class1"
+ ],
+ "chick": [
+  523,
+  805,
+  "webp",
+  "class1"
+ ],
+ "goat": [
+  787,
+  841,
+  "webp",
+  "class1"
+ ],
+ "farm_field": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "hills": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "crow": [
+  830,
+  772,
+  "webp",
+  "class1"
+ ]
+}
