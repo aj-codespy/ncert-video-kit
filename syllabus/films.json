@@ -7,6 +7,14 @@
   "stage": "script",
   "branch": "film/aloo-ki-sadak"
  },
+ "an-egg-please": {
+  "title": "Why Is It a Farm but an Egg?",
+  "chapter": "1-aemr1-05",
+  "topic": "Using a and an",
+  "video": "1-aemr1-05-v1",
+  "stage": "script",
+  "branch": "film/an-egg-please"
+ },
  "baccha-kaccha": {
   "title": "Why Does the च in बच्चा Sound So Strong?",
   "chapter": "1-ahsr1-19",
@@ -14,6 +22,14 @@
   "video": "1-ahsr1-19-v1",
   "stage": "script",
   "branch": "film/baccha-kaccha"
+ },
+ "backwards-day": {
+  "title": "What Happens if You Brush Your Teeth After Going to Bed?",
+  "chapter": "1-aejm1-10",
+  "topic": "Putting the day's events in order",
+  "video": "1-aejm1-10-v1",
+  "stage": "script",
+  "branch": "film/backwards-day"
  },
  "balance-twins": {
   "title": "Who Emptied the Cash Box?",
@@ -23,6 +39,14 @@
   "branch": "film/balance-twins",
   "length": "3:44"
  },
+ "ball-party": {
+  "title": "Why Does a Ball Roll but a Box Just Sit There?",
+  "chapter": "1-aejm1-02",
+  "topic": "Round things roll and flat things slide",
+  "video": "1-aejm1-02-v1",
+  "stage": "script",
+  "branch": "film/ball-party"
+ },
  "barfi-squares": {
   "title": "How Do You Add Two Squares of Barfi?",
   "chapter": "8-hegp2-02",
@@ -30,6 +54,14 @@
   "stage": "made",
   "branch": "film/best-box",
   "length": "3:14"
+ },
+ "barkha-aur-megh": {
+  "title": "Which Name Means Rain and Which Means Cloud?",
+  "chapter": "1-ahsr1-14",
+  "topic": "Rain and cloud words: बरखा and मेघ",
+  "video": "1-ahsr1-14-v1",
+  "stage": "script",
+  "branch": "film/barkha-aur-megh"
  },
  "best-box": {
   "title": "How Do You Fold the Biggest Box from One Sheet?",
@@ -223,6 +255,14 @@
   "stage": "made",
   "length": "2:53"
  },
+ "eight-and-five": {
+  "title": "Can You Add 8 and 5 Without Starting From One?",
+  "chapter": "1-aejm1-06",
+  "topic": "Adding up to 20 by counting on",
+  "video": "1-aejm1-06-v1",
+  "stage": "script",
+  "branch": "film/eight-and-five"
+ },
  "ek-bhutta": {
   "title": "One भुट्टा, but How Many भुट्टे?",
   "chapter": "1-ahsr1-11",
@@ -373,12 +413,28 @@
   "stage": "built",
   "branch": "film/frozen-lake"
  },
+ "garland-thief": {
+  "title": "Which Flower Comes Next in the Garland?",
+  "chapter": "1-aejm1-09",
+  "topic": "Repeating patterns",
+  "video": "1-aejm1-09-v1",
+  "stage": "script",
+  "branch": "film/garland-thief"
+ },
  "gold-ghost": {
   "title": "What Bounced Back From the Gold?",
   "chapter": "9-iesc1-08",
   "topic": "The gold foil experiment and the nucleus",
   "stage": "built",
   "branch": "film/best-box"
+ },
+ "good-night-robot": {
+  "title": "Why Don't We Say Good Night When We Meet?",
+  "chapter": "1-aemr1-02",
+  "topic": "Greetings for different times of the day",
+  "video": "1-aemr1-02-v1",
+  "stage": "script",
+  "branch": "film/good-night-robot"
  },
  "growing-mountain": {
   "title": "How Did a Seashell Climb Mount Everest?",
@@ -534,6 +590,14 @@
   "stage": "made",
   "length": "2:54"
  },
+ "jhoola-jhanda": {
+  "title": "Which Words Begin With झ?",
+  "chapter": "1-ahsr1-10",
+  "topic": "The letter झ",
+  "video": "1-ahsr1-10-v1",
+  "stage": "script",
+  "branch": "film/jhoola-jhanda"
+ },
  "joke-border": {
   "title": "What Happens to a Joke at the Border?",
   "chapter": "11-khsr1-04",
@@ -637,6 +701,14 @@
   "stage": "built",
   "branch": "film/lub-dub"
  },
+ "lunch-walks-back": {
+  "title": "Where Did Your Lunch Come From?",
+  "chapter": "1-aemr1-07",
+  "topic": "Words for the food we eat",
+  "video": "1-aemr1-07-v1",
+  "stage": "script",
+  "branch": "film/lunch-walks-back"
+ },
  "lying-hand": {
   "title": "Your Hand Is Lying to You",
   "chapter": "6-fecu1-07",
@@ -676,6 +748,14 @@
   "stage": "made",
   "branch": "film/maybe-machine",
   "length": "3:51"
+ },
+ "meena-ka-parivar": {
+  "title": "Who Is Who in a Hindi Family?",
+  "chapter": "1-ahsr1-01",
+  "topic": "Family words in Hindi (परिवार)",
+  "video": "1-ahsr1-01-v1",
+  "stage": "script",
+  "branch": "film/meena-ka-parivar"
  },
  "mela-mein": {
   "title": "What Would You See First at a मेला?",
@@ -802,6 +882,14 @@
   "branch": "film/nothing-wall",
   "length": "3:54"
  },
+ "one-coin-king": {
+  "title": "Can One Coin Be Worth More Than Five Coins?",
+  "chapter": "1-aejm1-12",
+  "topic": "The value of coins and notes",
+  "video": "1-aejm1-12-v1",
+  "stage": "script",
+  "branch": "film/one-coin-king"
+ },
  "one-cupcake": {
   "title": "How Many People Make One Cupcake?",
   "chapter": "8-hees1-07",
@@ -899,6 +987,22 @@
   "stage": "script",
   "branch": "film/peas-storm"
  },
+ "ped-ka-janmdin": {
+  "title": "What Birthday Gift Keeps Growing Every Year?",
+  "chapter": "1-ahsr1-16",
+  "topic": "Planting a tree to mark a special day",
+  "video": "1-ahsr1-16-v1",
+  "stage": "script",
+  "branch": "film/ped-ka-janmdin"
+ },
+ "phooli-roti": {
+  "title": "Is the Roti Flat or Fluffy?",
+  "chapter": "1-ahsr1-12",
+  "topic": "फूली, गोल, गरम: words for a roti, and the letter फ",
+  "video": "1-ahsr1-12-v1",
+  "stage": "script",
+  "branch": "film/phooli-roti"
+ },
  "picky-kidney": {
   "title": "Why Does Your Kidney Throw Everything Out First?",
   "chapter": "11-kebo1-16",
@@ -906,6 +1010,14 @@
   "stage": "made",
   "branch": "film/picky-kidney",
   "length": "4:11"
+ },
+ "picture-detective": {
+  "title": "How Much Can One Picture Tell You?",
+  "chapter": "1-aemr1-03",
+  "topic": "Naming and talking about what is in a picture",
+  "video": "1-aemr1-03-v1",
+  "stage": "script",
+  "branch": "film/picture-detective"
  },
  "pinch-salt": {
   "title": "How Did a Pinch of Salt Shake an Empire?",
@@ -1094,6 +1206,14 @@
   "stage": "built",
   "branch": "film/best-box"
  },
+ "sentence-train": {
+  "title": "Can You Turn a Picture Into a Sentence?",
+  "chapter": "1-aemr1-06",
+  "topic": "Saying a full sentence about a picture",
+  "video": "1-aemr1-06-v1",
+  "stage": "script",
+  "branch": "film/sentence-train"
+ },
  "serious-uncle": {
   "title": "Why Is a Very Serious Man So Funny?",
   "chapter": "10-jhsp1-08",
@@ -1109,12 +1229,28 @@
   "branch": "film/seven-relatives",
   "length": "4:06"
  },
+ "shoe-pairs": {
+  "title": "Can You Count Shoes Two at a Time?",
+  "chapter": "1-aejm1-11",
+  "topic": "Adding the same number again and again",
+  "video": "1-aejm1-11-v1",
+  "stage": "script",
+  "branch": "film/shoe-pairs"
+ },
  "shy-compass": {
   "title": "What Made the Compass Look Away?",
   "chapter": "10-jesc1-12",
   "topic": "The magnetic field of an electric current",
   "stage": "built",
   "branch": "film/shy-compass"
+ },
+ "sing-singer": {
+  "title": "What Do We Call Someone Who Sells?",
+  "chapter": "1-aemr1-04",
+  "topic": "Words for people made from what they do",
+  "video": "1-aemr1-04-v1",
+  "stage": "script",
+  "branch": "film/sing-singer"
  },
  "sky-lettuce": {
   "title": "Can a Lettuce Live without Soil?",
@@ -1212,6 +1348,14 @@
   "branch": "main",
   "length": "1:59"
  },
+ "stretchy-mangoes": {
+  "title": "Do Spread-Out Mangoes Make a Bigger Number?",
+  "chapter": "1-aejm1-03",
+  "topic": "Counting objects from 1 to 9",
+  "video": "1-aejm1-03-v1",
+  "stage": "script",
+  "branch": "film/stretchy-mangoes"
+ },
  "stubborn-metal": {
   "title": "Why Did the Brightest Red Light Do Nothing?",
   "chapter": "12-leph2-03",
@@ -1233,6 +1377,14 @@
   "stage": "made",
   "branch": "film/summer-far",
   "length": "1:59"
+ },
+ "sweater-in-may": {
+  "title": "Which Season Needs a Sweater?",
+  "chapter": "1-aemr1-08",
+  "topic": "Names of the four seasons",
+  "video": "1-aemr1-08-v1",
+  "stage": "script",
+  "branch": "film/sweater-in-may"
  },
  "swing-clock": {
   "title": "Why Can't You Cheat a Swing?",
@@ -1256,6 +1408,14 @@
   "topic": "Customisation of Plots",
   "stage": "script",
   "branch": "film/tall-chart"
+ },
+ "tall-stool": {
+  "title": "Who Is Taller if One of Them Stands on a Stool?",
+  "chapter": "1-aejm1-07",
+  "topic": "Comparing heights from the same level",
+  "video": "1-aejm1-07-v1",
+  "stage": "built",
+  "branch": "main"
  },
  "teen-saathi": {
   "title": "Can You Count Your Friends in Hindi?",
@@ -1354,6 +1514,14 @@
   "branch": "film/best-box",
   "length": "3:09"
  },
+ "toy-vote": {
+  "title": "Which Toy Do We Have the Most Of?",
+  "chapter": "1-aejm1-13",
+  "topic": "Sorting and counting to answer a question",
+  "video": "1-aejm1-13-v1",
+  "stage": "script",
+  "branch": "film/toy-vote"
+ },
  "trapped-light": {
   "title": "How Do You Trap Light Inside a Hair of Glass?",
   "chapter": "12-leph2-01",
@@ -1383,6 +1551,14 @@
   "branch": "film/best-box",
   "length": "2:53"
  },
+ "twins-52-25": {
+  "title": "Why Is 52 Not the Same as 25?",
+  "chapter": "1-aejm1-08",
+  "topic": "Tens and ones in numbers from 21 to 99",
+  "video": "1-aejm1-08-v1",
+  "stage": "script",
+  "branch": "film/twins-52-25"
+ },
  "two-guests": {
   "title": "Can You Trust a Traveller Who Is Always Surprised?",
   "chapter": "12-lehs2-01",
@@ -1396,6 +1572,14 @@
   "topic": "The doha: its beats, its pictures, and saying more with less",
   "stage": "script",
   "branch": "film/two-lines"
+ },
+ "two-little-hands": {
+  "title": "What Can Two Little Hands Do?",
+  "chapter": "1-aemr1-01",
+  "topic": "Action words for what hands do; one hand, two hands",
+  "video": "1-aemr1-01-v1",
+  "stage": "script",
+  "branch": "film/two-little-hands"
  },
  "two-loans": {
   "title": "Why Did One Loan Help and the Other Hurt?",

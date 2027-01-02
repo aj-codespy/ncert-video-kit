@@ -1,0 +1,782 @@
+{
+ "tara_stand": [
+  637,
+  1278,
+  "webp"
+ ],
+ "tara_stand_sh": [
+  637,
+  1278,
+  "webp"
+ ],
+ "tara_walk": [
+  691,
+  1255,
+  "webp"
+ ],
+ "tara_walk_sh": [
+  691,
+  1255,
+  "webp"
+ ],
+ "tara_point": [
+  902,
+  1277,
+  "webp"
+ ],
+ "tara_point_sh": [
+  902,
+  1277,
+  "webp"
+ ],
+ "tara_think": [
+  571,
+  1278,
+  "webp"
+ ],
+ "tara_think_sh": [
+  571,
+  1278,
+  "webp"
+ ],
+ "tara_cheer": [
+  895,
+  1258,
+  "webp"
+ ],
+ "tara_cheer_sh": [
+  895,
+  1258,
+  "webp"
+ ],
+ "tara_sit": [
+  631,
+  1008,
+  "webp"
+ ],
+ "tara_sit_sh": [
+  631,
+  1008,
+  "webp"
+ ],
+ "tara_reach": [
+  693,
+  1267,
+  "webp"
+ ],
+ "tara_reach_sh": [
+  693,
+  1267,
+  "webp"
+ ],
+ "tara_shock": [
+  890,
+  1266,
+  "webp"
+ ],
+ "tara_shock_sh": [
+  890,
+  1266,
+  "webp"
+ ],
+ "kabir_stand": [
+  497,
+  1268,
+  "webp"
+ ],
+ "kabir_stand_sh": [
+  497,
+  1268,
+  "webp"
+ ],
+ "kabir_walk": [
+  662,
+  1247,
+  "webp"
+ ],
+ "kabir_walk_sh": [
+  662,
+  1247,
+  "webp"
+ ],
+ "kabir_point": [
+  784,
+  1261,
+  "webp"
+ ],
+ "kabir_point_sh": [
+  784,
+  1261,
+  "webp"
+ ],
+ "kabir_think": [
+  435,
+  1269,
+  "webp"
+ ],
+ "kabir_think_sh": [
+  435,
+  1269,
+  "webp"
+ ],
+ "kabir_cheer": [
+  820,
+  1246,
+  "webp"
+ ],
+ "kabir_cheer_sh": [
+  820,
+  1246,
+  "webp"
+ ],
+ "kabir_sit": [
+  603,
+  948,
+  "webp"
+ ],
+ "kabir_sit_sh": [
+  603,
+  948,
+  "webp"
+ ],
+ "kabir_reach": [
+  649,
+  1282,
+  "webp"
+ ],
+ "kabir_reach_sh": [
+  649,
+  1282,
+  "webp"
+ ],
+ "kabir_run": [
+  920,
+  1168,
+  "webp"
+ ],
+ "kabir_run_sh": [
+  920,
+  1168,
+  "webp"
+ ],
+ "dadi_stand": [
+  481,
+  1326,
+  "webp"
+ ],
+ "dadi_stand_sh": [
+  481,
+  1326,
+  "webp"
+ ],
+ "dadi_point": [
+  697,
+  1328,
+  "webp"
+ ],
+ "dadi_point_sh": [
+  697,
+  1328,
+  "webp"
+ ],
+ "dadi_laugh": [
+  713,
+  1322,
+  "webp"
+ ],
+ "dadi_laugh_sh": [
+  713,
+  1322,
+  "webp"
+ ],
+ "dadi_sit": [
+  608,
+  1192,
+  "webp"
+ ],
+ "dadi_sit_sh": [
+  608,
+  1192,
+  "webp"
+ ],
+ "dada_stand": [
+  497,
+  1334,
+  "webp"
+ ],
+ "dada_stand_sh": [
+  497,
+  1334,
+  "webp"
+ ],
+ "dada_walk": [
+  629,
+  1326,
+  "webp"
+ ],
+ "dada_walk_sh": [
+  629,
+  1326,
+  "webp"
+ ],
+ "dada_shrug": [
+  934,
+  1330,
+  "webp"
+ ],
+ "dada_shrug_sh": [
+  934,
+  1330,
+  "webp"
+ ],
+ "dada_sit": [
+  691,
+  1222,
+  "webp"
+ ],
+ "dada_sit_sh": [
+  691,
+  1222,
+  "webp"
+ ],
+ "mummy_stand": [
+  476,
+  1324,
+  "webp"
+ ],
+ "mummy_stand_sh": [
+  476,
+  1324,
+  "webp"
+ ],
+ "mummy_point": [
+  719,
+  1328,
+  "webp"
+ ],
+ "mummy_point_sh": [
+  719,
+  1328,
+  "webp"
+ ],
+ "mummy_hips": [
+  579,
+  1317,
+  "webp"
+ ],
+ "mummy_hips_sh": [
+  579,
+  1317,
+  "webp"
+ ],
+ "mummy_bend": [
+  660,
+  1229,
+  "webp"
+ ],
+ "mummy_bend_sh": [
+  660,
+  1229,
+  "webp"
+ ],
+ "papa_stand": [
+  503,
+  1335,
+  "webp"
+ ],
+ "papa_stand_sh": [
+  503,
+  1335,
+  "webp"
+ ],
+ "papa_carry": [
+  713,
+  1316,
+  "webp"
+ ],
+ "papa_carry_sh": [
+  713,
+  1316,
+  "webp"
+ ],
+ "papa_shock": [
+  639,
+  1314,
+  "webp"
+ ],
+ "papa_shock_sh": [
+  639,
+  1314,
+  "webp"
+ ],
+ "papa_cheer": [
+  695,
+  1322,
+  "webp"
+ ],
+ "papa_cheer_sh": [
+  695,
+  1322,
+  "webp"
+ ],
+ "meenu_stand": [
+  756,
+  1330,
+  "webp"
+ ],
+ "meenu_stand_sh": [
+  756,
+  1328,
+  "webp"
+ ],
+ "meenu_walk": [
+  863,
+  1297,
+  "webp"
+ ],
+ "meenu_walk_sh": [
+  861,
+  1296,
+  "webp"
+ ],
+ "meenu_point": [
+  864,
+  1325,
+  "webp"
+ ],
+ "meenu_point_sh": [
+  864,
+  1322,
+  "webp"
+ ],
+ "meenu_laugh": [
+  620,
+  1232,
+  "webp"
+ ],
+ "meenu_laugh_sh": [
+  621,
+  1226,
+  "webp"
+ ],
+ "joy_stand": [
+  640,
+  1343,
+  "webp"
+ ],
+ "joy_stand_sh": [
+  640,
+  1343,
+  "webp"
+ ],
+ "joy_walk": [
+  707,
+  1330,
+  "webp"
+ ],
+ "joy_walk_sh": [
+  707,
+  1330,
+  "webp"
+ ],
+ "joy_think": [
+  571,
+  1344,
+  "webp"
+ ],
+ "joy_think_sh": [
+  571,
+  1344,
+  "webp"
+ ],
+ "joy_cheer": [
+  866,
+  1286,
+  "webp"
+ ],
+ "joy_cheer_sh": [
+  866,
+  1286,
+  "webp"
+ ],
+ "teacher": [
+  748,
+  1258,
+  "webp"
+ ],
+ "teacher_sh": [
+  748,
+  1258,
+  "webp"
+ ],
+ "baker": [
+  1029,
+  1320,
+  "webp"
+ ],
+ "baker_sh": [
+  1029,
+  1320,
+  "webp"
+ ],
+ "farmer": [
+  494,
+  1295,
+  "webp"
+ ],
+ "farmer_sh": [
+  494,
+  1295,
+  "webp"
+ ],
+ "shopkeeper": [
+  778,
+  1267,
+  "webp"
+ ],
+ "shopkeeper_sh": [
+  778,
+  1267,
+  "webp"
+ ],
+ "driver": [
+  556,
+  1302,
+  "webp"
+ ],
+ "driver_sh": [
+  556,
+  1302,
+  "webp"
+ ],
+ "doctor": [
+  693,
+  1314,
+  "webp"
+ ],
+ "doctor_sh": [
+  693,
+  1314,
+  "webp"
+ ],
+ "singer": [
+  963,
+  1300,
+  "webp"
+ ],
+ "singer_sh": [
+  963,
+  1300,
+  "webp"
+ ],
+ "gardener": [
+  682,
+  1210,
+  "webp"
+ ],
+ "gardener_sh": [
+  682,
+  1210,
+  "webp"
+ ],
+ "cat_sit": [
+  728,
+  817,
+  "webp"
+ ],
+ "cat_walk": [
+  963,
+  782,
+  "webp"
+ ],
+ "cat_shock": [
+  963,
+  800,
+  "webp"
+ ],
+ "cat_sleep": [
+  848,
+  517,
+  "webp"
+ ],
+ "dog_sit": [
+  694,
+  815,
+  "webp"
+ ],
+ "dog_run": [
+  969,
+  777,
+  "webp"
+ ],
+ "dog_sad": [
+  1014,
+  439,
+  "webp"
+ ],
+ "dog_tilt": [
+  821,
+  831,
+  "webp"
+ ],
+ "monkey_sit": [
+  660,
+  760,
+  "webp"
+ ],
+ "monkey_jump": [
+  1034,
+  786,
+  "webp"
+ ],
+ "monkey_think": [
+  734,
+  824,
+  "webp"
+ ],
+ "mouse": [
+  582,
+  724,
+  "webp"
+ ],
+ "elephant": [
+  1034,
+  795,
+  "webp"
+ ],
+ "elephant_sad": [
+  780,
+  786,
+  "webp"
+ ],
+ "cow": [
+  1021,
+  816,
+  "webp"
+ ],
+ "hen": [
+  780,
+  830,
+  "webp"
+ ],
+ "chick": [
+  523,
+  805,
+  "webp"
+ ],
+ "duck": [
+  657,
+  826,
+  "webp"
+ ],
+ "snake": [
+  739,
+  780,
+  "webp"
+ ],
+ "camel": [
+  944,
+  862,
+  "webp"
+ ],
+ "bear": [
+  722,
+  856,
+  "webp"
+ ],
+ "tortoise": [
+  1001,
+  614,
+  "webp"
+ ],
+ "crow": [
+  830,
+  772,
+  "webp"
+ ],
+ "goat": [
+  787,
+  841,
+  "webp"
+ ],
+ "mango": [
+  754,
+  701,
+  "webp"
+ ],
+ "roti": [
+  982,
+  650,
+  "webp"
+ ],
+ "bhutta": [
+  808,
+  749,
+  "webp"
+ ],
+ "laddoo": [
+  641,
+  632,
+  "webp"
+ ],
+ "jalebi": [
+  775,
+  664,
+  "webp"
+ ],
+ "birthday_cake": [
+  749,
+  691,
+  "webp"
+ ],
+ "basket": [
+  915,
+  650,
+  "webp"
+ ],
+ "gift": [
+  744,
+  784,
+  "webp"
+ ],
+ "ball": [
+  674,
+  674,
+  "webp"
+ ],
+ "teddy": [
+  644,
+  800,
+  "webp"
+ ],
+ "toy_car": [
+  925,
+  534,
+  "webp"
+ ],
+ "sapling": [
+  487,
+  809,
+  "webp"
+ ],
+ "living": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "bedroom": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "night": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "kitchen": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "garden": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "veranda": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "terrace": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "dining": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "classroom": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "playground": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "library": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "lobby": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "market": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "sweetshop": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "toyshop": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "fair": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "farm_field": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "pond": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "forest": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "hills": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "rain": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "snow": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "sunset": [
+  2560,
+  1440,
+  "jpg"
+ ],
+ "skyworld": [
+  2560,
+  1440,
+  "jpg"
+ ]
+}

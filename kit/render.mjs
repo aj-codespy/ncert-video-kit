@@ -1,6 +1,8 @@
 // Stills and films, on this computer or on your own AWS account (Remotion Lambda).
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 import {spawnSync} from 'node:child_process';
 import {ROOT, read, py, stop, wallet, pool, freeMB} from './lib.mjs';
 import {withFilm} from './webpack.mjs';
@@ -244,7 +246,7 @@ export async function look(film, {times, inCloud, full} = {}) {
   py(film, 'sheet.py');
 }
 
-export async function render(film, {inCloud, from, to} = {}) {
+export async function render(film, {inCloud, from, to, only} = {}) {
   const T = read(film.at('data/timing.json'));
   if (T.missing) stop(`The narrator does not say: ${T.missing.map(([i, w]) => `"${w}" (line ${i})`).join(', ')}. Record it again with voice --redo, then time and mix.`);
   // a cloud render costs money, so it never starts on a film whose sound is missing or was switched off by a new `time`
@@ -264,7 +266,8 @@ export async function render(film, {inCloud, from, to} = {}) {
       await c.clean();
     }
     spent(film, 'cloud render', cost);
-  } else {
+  } else if (from === undefined) await inPieces(film, T, out, only);
+  else {
     room(film);
     const l = await local(film);
     let shown = 0;
@@ -290,6 +293,79 @@ export async function render(film, {inCloud, from, to} = {}) {
     }
   }
   console.log('✓ ' + path.relative(ROOT, out));
+}
+
+const PIECE = 10; // seconds
+/** The whole film on this computer, ten seconds at a time: a stopped render goes on where it was.
+ *  only: ["24-32"] renders just the pieces with these seconds again and keeps the rest (after a small repair). */
+async function inPieces(film, T, out, only) {
+  room(film);
+  const dir = film.at('work/pieces'),
+    mark = path.join(dir, 'made-from.txt');
+  const hash = createHash('sha1');
+  for (const f of ['scenes.tsx', 'film.json', 'data/art.json']) if (fs.existsSync(film.at(f))) hash.update(fs.readFileSync(film.at(f)));
+  hash.update(JSON.stringify({...T, audio: 0})); // a new sound mix leaves the pictures as they are
+  const now = hash.digest('hex');
+  if (!only && !(fs.existsSync(mark) && fs.readFileSync(mark, 'utf8') === now)) fs.rmSync(dir, {recursive: true, force: true});
+  fs.mkdirSync(dir, {recursive: true});
+  fs.writeFileSync(mark, now);
+  const end = Math.round(T.length * 60),
+    pieces = Array.from({length: Math.ceil(T.length / PIECE)}, (_, i) => ({file: path.join(dir, String(i).padStart(3, '0') + '.mp4'), a: i * PIECE, b: Math.min(T.length, (i + 1) * PIECE)}));
+  for (const r of only ?? []) {
+    const [a, b] = r.split('-').map(Number);
+    if (!(b > a)) stop('Give the changed seconds like this: --only 24-32,40-44');
+    pieces.filter((p) => p.a < b && p.b > a).forEach((p) => fs.rmSync(p.file, {force: true}));
+  }
+  const todo = pieces.filter((p) => !fs.existsSync(p.file));
+  if (todo.length) {
+    const l = await local(film);
+    try {
+      for (const p of todo) {
+        const t = Date.now(),
+          part = p.file.replace('.mp4', '.part.mp4');
+        await l.r.renderMedia({
+          ...PATIENCE,
+          serveUrl: l.serveUrl,
+          composition: l.composition,
+          outputLocation: part,
+          ...l.chrome,
+          ...QUALITY,
+          muted: true,
+          scale: big(film) ? 2 : 1,
+          concurrency: os.totalmem() > 12e9 ? os.availableParallelism() : null,
+          frameRange: [p.a * 60, Math.min(end, Math.round(p.b * 60)) - 1],
+        });
+        fs.renameSync(part, p.file);
+        console.log(`✓ ${p.a}-${p.b} s of ${T.length} (${Math.round((Date.now() - t) / 1000)} s of work)`);
+      }
+    } finally {
+      l.clean();
+    }
+  }
+  fs.writeFileSync(path.join(dir, 'list.txt'), pieces.map((p) => `file '${path.basename(p.file)}'\n`).join(''));
+  const sound = T.audio ? ['-i', film.at('public/audio/mix.m4a'), '-map', '0:v', '-map', '1:a', '-t', String(T.length)] : [];
+  const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-i', path.join(dir, 'list.txt'), ...sound, '-c', 'copy', '-movflags', '+faststart', out], {encoding: 'utf8'});
+  if (r.status) stop('The pieces could not be joined: ' + r.stderr);
+}
+
+/** Puts the finished film on a branch of its own, out/<film>, for whoever collects it. A big file goes in parts of 90 MB. */
+export function deliver(film) {
+  const mp4 = film.at('out', film.name + '.mp4');
+  if (!fs.existsSync(mp4)) stop('There is no finished film yet. Run the render step first.');
+  const dir = film.at('work/deliver'),
+    git = (args, input) => {
+      const r = spawnSync('git', args, {cwd: ROOT, encoding: 'utf8', input, maxBuffer: 1e8});
+      return r.status ? stop(`git ${args[0]}: ${r.stderr.trim()}`) : r.stdout.trim();
+    };
+  fs.rmSync(dir, {recursive: true, force: true});
+  fs.mkdirSync(dir, {recursive: true});
+  const all = fs.readFileSync(mp4);
+  for (let i = 0, n = 0; i < all.length; i += 9e7, n++) fs.writeFileSync(path.join(dir, `${film.name}.mp4.${n}`), all.subarray(i, i + 9e7));
+  const tree = git(['mktree'], fs.readdirSync(dir).sort().map((f) => `100644 blob ${git(['hash-object', '-w', path.join(dir, f)])}\t${f}\n`).join(''));
+  const commit = git(['-c', 'user.name=ncert-video-kit', '-c', 'user.email=ncert-video-kit@users.noreply.github.com', 'commit-tree', tree, '-m', `${film.name}: finished film, ${createHash('sha256').update(all).digest('hex').slice(0, 16)}`]);
+  git(['-c', 'http.postBuffer=157286400', 'push', '-f', 'origin', `${commit}:refs/heads/out/${film.name}`]);
+  fs.rmSync(dir, {recursive: true, force: true});
+  console.log(`✓ on the branch out/${film.name}, ${(all.length / 1e6).toFixed(0)} MB`);
 }
 
 /** renders only the seconds you changed (even numbers, e.g. 24-32) in the cloud and puts them into the finished film */
