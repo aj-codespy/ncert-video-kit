@@ -416,10 +416,10 @@ export const OrderSlip: React.FC<{x: number; y: number; s?: number; a?: number; 
       BOXES
     </Txt>
     <path d="M-110 40H110M-110 76H60" stroke="#c9b48c" strokeWidth={8} strokeLinecap="round" />
-    <Txt x={0} y={132} s={30} c={NAVY}>
+    <Txt x={0} y={118} s={30} c={NAVY}>
       PAY IN 1 MONTH
     </Txt>
-    {signed > 0 && <path d="M-100 160q20 -30 36 -6t30 -6t26 4t40 -14" stroke={NAVY} strokeWidth={5} fill="none" strokeLinecap="round" strokeDasharray={260} strokeDashoffset={260 * (1 - signed)} />}
+    {signed > 0 && <path d="M-100 166q20 -30 36 -6t30 -6t26 4t40 -14" stroke={NAVY} strokeWidth={5} fill="none" strokeLinecap="round" strokeDasharray={260} strokeDashoffset={260 * (1 - signed)} />}
   </g>
 );
 
@@ -651,11 +651,11 @@ export const Deed: React.FC<{x: number; y: number; s?: number; a?: number}> = ({
 );
 
 /** a kindly hand reaching from the left edge, in a white sleeve; grip = 0 open, 1 closed. points along +x */
-export const Hand: React.FC<{x: number; y: number; s?: number; a?: number; grip?: number; sleeve?: string; plump?: boolean; skin?: string}> = ({x, y, s = 1, a = 0, grip = 0, sleeve = '#fdf8ee', plump, skin = 'url(#gSkin)'}) => {
+export const Hand: React.FC<{x: number; y: number; s?: number; a?: number; grip?: number; sleeve?: string; plump?: boolean; arm?: number; skin?: string}> = ({x, y, s = 1, a = 0, grip = 0, sleeve = '#fdf8ee', plump, arm = 330, skin = 'url(#gSkin)'}) => {
   const f = plump ? 1.35 : 1;
   return (
     <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`} strokeLinejoin="round" stroke={INK} strokeWidth={6}>
-      <path d={`M-330 ${-62 * f}Q-200 ${-80 * f} -70 ${-66 * f}Q-56 0 -70 ${66 * f}Q-200 ${84 * f} -330 ${62 * f}Z`} fill={sleeve} />
+      <path d={`M${-arm} ${-62 * f}L-330 ${-62 * f}Q-200 ${-80 * f} -70 ${-66 * f}Q-56 0 -70 ${66 * f}Q-200 ${84 * f} -330 ${62 * f}L${-arm} ${62 * f}Z`} fill={sleeve} />
       <path d={`M-300 ${-20 * f}Q-200 ${-34 * f} -120 ${-20 * f}M-290 ${30 * f}Q-200 ${18 * f} -110 ${34 * f}`} stroke={INK} strokeWidth={3} fill="none" opacity={0.35} />
       <path d={`M-320 ${-50 * f}Q-200 ${-66 * f} -80 ${-52 * f}`} stroke="#fff" strokeWidth={10} fill="none" opacity={0.5} strokeLinecap="round" />
       <path d={`M-84 ${-72 * f}Q-60 0 -84 ${72 * f}H-44Q-30 0 -44 ${-72 * f}Z`} fill={plump ? MARIGOLD : '#e8d6b0'} />
