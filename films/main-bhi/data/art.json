@@ -1,1 +1,122 @@
-{}
+{
+ "tara_stand": [
+  637,
+  1278,
+  "webp",
+  "class1"
+ ],
+ "tara_walk": [
+  691,
+  1255,
+  "webp",
+  "class1"
+ ],
+ "tara_point": [
+  902,
+  1277,
+  "webp",
+  "class1"
+ ],
+ "tara_think": [
+  571,
+  1278,
+  "webp",
+  "class1"
+ ],
+ "tara_cheer": [
+  895,
+  1258,
+  "webp",
+  "class1"
+ ],
+ "tara_sit": [
+  631,
+  1008,
+  "webp",
+  "class1"
+ ],
+ "tara_reach": [
+  693,
+  1267,
+  "webp",
+  "class1"
+ ],
+ "tara_shock": [
+  890,
+  1266,
+  "webp",
+  "class1"
+ ],
+ "mouse": [
+  582,
+  724,
+  "webp",
+  "class1"
+ ],
+ "dog_sit": [
+  694,
+  815,
+  "webp",
+  "class1"
+ ],
+ "dog_run": [
+  969,
+  777,
+  "webp",
+  "class1"
+ ],
+ "dog_sad": [
+  1014,
+  439,
+  "webp",
+  "class1"
+ ],
+ "dog_tilt": [
+  821,
+  831,
+  "webp",
+  "class1"
+ ],
+ "cow": [
+  1021,
+  816,
+  "webp",
+  "class1"
+ ],
+ "elephant": [
+  1034,
+  795,
+  "webp",
+  "class1"
+ ],
+ "elephant_sad": [
+  780,
+  786,
+  "webp",
+  "class1"
+ ],
+ "veranda": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "garden": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "pond": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "basket": [
+  915,
+  650,
+  "webp",
+  "class1"
+ ]
+}
