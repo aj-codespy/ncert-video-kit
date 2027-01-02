@@ -25,5 +25,10 @@
  "music": {
   "shared": "bounce"
  },
- "video": "1-aejm1-03-v1"
+ "video": "1-aejm1-03-v1",
+ "done": {
+  "film": "stretchy-mangoes",
+  "on": "2027-01-02",
+  "length": "1:24"
+ }
 }
