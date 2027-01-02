@@ -287,7 +287,7 @@ const S2: React.FC<T> = ({t}) => {
   const v0 = fly(t, [
     [a, 1500, 860, 1.5],
     [wd(2, 'straight'), 1480, 760, 1.45],
-    [comes, 1420, 420, 1.3],
+    [comes, 1420, 505, 1.3],
     [tilts - 0.2, 1400, 520, 1.25],
     [beam, 1300, 640, 1.3],
     [bends, 1120, 560, 1.55],
@@ -319,7 +319,7 @@ const S2: React.FC<T> = ({t}) => {
           </text>
         )}
         <Lumi t={t} x={lu[0]} y={lu[1]} r={34} a={lu[2]} mood={t < tilts ? 'laugh' : 'happy2'} arms={t > comes - 0.3 && t < tilts ? 'up' : 'none'} o={pr(t, wd(2, 'straight'), wd(2, 'straight') + 0.3)} />
-        <Tick t={t} a={comes} x={A.hit[0] + 110} y={250} s={44} />
+        <Tick t={t} a={comes} x={A.hit[0] + 110} y={325} s={44} />
         <QBubbles t={t} x={A.hit[0] + 330} y={SY + 220} p={pr(t, why - 0.1, why + 0.7, lin)} s={0.9} />
       </Split>
     </g>
@@ -1707,7 +1707,7 @@ const S14: React.FC<T> = ({t}) => {
             <g transform="translate(0 196)">
               <Kid t={t} id="meher_edge" x={0} y={0} gh={330} mood="laugh" seed={0.6} ly={-0.2} />
             </g>
-            <Mango t={t} x={-58} y={-30} s={0.36} a={-10} />
+            <Mango t={t} x={at('meher_edge', 0, 196, 330, 800, 330)[0]} y={at('meher_edge', 0, 196, 330, 800, 330)[1] - 14} s={0.36} a={-10} />
           </Phone>
         </Place>
         <Card t={t} a={week + 0.2} b={perfect} x={700} y={180} s={58} c="#ffd23a" r={-3}>
