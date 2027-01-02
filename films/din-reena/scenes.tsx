@@ -211,7 +211,7 @@ const S0: React.FC<{t: number}> = ({t}) => {
   const up = wd(0, 'फिसलपट्टी'), wing = wd(0, 'पंख'), jump = wd(0, 'कूद'), no = wd(0, 'नहीं'), again = wd(0, 'कूद', 2);
   const p = go(t, [[0, 190, F], [1.5, 240, F, 40], [up + 0.1, ...STEP[0]], [up + 0.5, ...STEP[1]], [up + 0.9, ...STEP[2]], [up + 1.3, ...STEP[3]], [jump + 0.75, 1120, F + 20, 170, 0.85], [again + 0.45, 1230, F + 20, 90]]);
   return (
-    <Yard t={t} when="morning" sun={[520, mix(330, 262, pr(t, 0, 3))]} shots={[[0, 640, 480, 1.35], [1.6, 560, 620, 1.35], [wing, 760, 480, 1.4], [jump, 900, 560, 1.25], [no, 1080, 680, 1.35], [L(1), 1120, 740, 1.5]]} knocks={[jump + 0.75]}
+    <Yard t={t} when="morning" sun={[520, mix(330, 262, pr(t, 0, 3))]} shots={[[0, 600, 610, 1.35], [1.6, 560, 620, 1.35], [wing, 760, 480, 1.4], [jump, 900, 560, 1.25], [no, 1080, 680, 1.35], [L(1), 1120, 740, 1.5]]} knocks={[jump + 0.75]}
       over={<Name t={t} x={240} y={762} text="चिकू" show={[wd(0, 'चिकू'), up - 0.1]} />}>
       <Crow t={t} x={p.x} y={p.y} a={p.air ? mix(-12, 12, p.air) : 0} wing={pr(t, wing, wing + 0.3, back) * (1 - pr(t, jump + 0.7, jump + 0.95))} flip={[[0, false], [no - 0.3, true], [no, false], [no + 0.3, true], [again - 0.05, false]]} beak={t > 0.5 && t < 1.1 ? 0.7 * Math.abs(sn(t, 0.5)) : 0} />
       <Tortoise t={t} walk={[[0, 20, 1010], [7.6, 150, 1010]]} />
@@ -309,12 +309,12 @@ const S5: React.FC<{t: number}> = ({t}) => {
       over={<Word t={t} text="रीना" tile="card" x={mix(1430, 1160, pr(t, long, calm + 0.5))} y={mix(462, 565, pr(t, long, calm + 0.5))} size={160} show={word} hot={[[0, -1], [sign, 'ी']]} hotC={LONG} jump={[[wd(5, 'मात्रा'), 'ी']]} />}
       on={t < lap ? (
         <g>
+          <Ant t={t} x={778} y={400} />
           <Tortoise t={t} x={855} y={STEP[3][1] - 4 - 70 * pr(t, lap - 0.35, lap)} shell shade={0.4} />
           <Who t={t} name="meenu" x={mix(665, 790, pr(t, L(5) - 0.1, L(5) + 0.35))} y={mix(655, 560, pr(t, L(5) - 0.1, L(5) + 0.25)) - 30 * Math.sin(Math.PI * cl((t - L(5) + 0.1) / 0.45))} pose={[[0, 'stand'], [lap - 0.4, 'point']]} mood={[[0, 'worry'], [L(5) + 0.4, 'happy']]} look={[860, 540]} shade={0.3} />
         </g>
-      ) : <g><Rider t={t} u={u} show={lap} mood={[[0, 'happy'], [start, 'wow'], [word, 'happy'], [long, 'laugh'], [calm, 'proud'], [LE(5), 'laugh']]} /></g>}>
+      ) : <g><Ant t={t} x={778} y={400} /><Rider t={t} u={u} show={lap} mood={[[0, 'happy'], [start, 'wow'], [word, 'happy'], [long, 'laugh'], [calm, 'proud'], [LE(5), 'laugh']]} /></g>}>
       <Ribbon u={t < lap ? 0 : u - 0.02} />
-      <Ant t={t} x={778} y={400} />
       <Crow t={t} x={960} y={F + 20} beak={0} flip={false} wow={t > start} hop={start + 0.3} high={24} />
       {t > start && [0, 1, 2, 3].map((i) => <path key={i} d={`M${p.x - 90 - i * 22} ${p.y - 120 - i * 34}h${-30 - 12 * sn(t, 0.5, i * 0.3)}`} stroke="#fff" strokeWidth={6} strokeLinecap="round" opacity={0.7 * (1 - pr(t, LE(5) - 0.3, LE(5)))} />)}
     </Yard>
@@ -379,7 +379,7 @@ const S8: React.FC<{t: number}> = ({t}) => {
 const START = wd(9, 'फिसला') - 0.05,
   LAND = wd(10, 'नीचे') + 0.12;
 const night = (t: number) => mix(0.05, 1, cl((t - START) / (LAND - START)) ** 1.35);
-const NightWord: React.FC<{t: number}> = ({t}) => <Name t={t} x={855} y={385} text="चिकू" show={wd(9, 'चिकू')} size={105} hot="ि" />;
+const NightWord: React.FC<{t: number}> = ({t}) => <Name t={t} x={865} y={342} text="चिकू" show={wd(9, 'चिकू')} size={105} hot="ि" />;
 const Slider: React.FC<{t: number}> = ({t}) => {
   const p = curve(night(t));
   return t > LAND ? null : <g><g transform={`translate(${p.x} ${p.y}) rotate(${p.a * 0.85 + 8})`}><Crow t={t} x={0} y={0} sit wow beak={0.75 * pr(t, START + 0.3, START + 0.7)} wing={0.8 * pr(t, START + 0.5, START + 0.9)} shake={t < START ? wd(9, 'बैठा') + 0.15 : undefined} /></g></g>;
@@ -441,7 +441,7 @@ const S10: React.FC<{t: number}> = ({t}) => {
       <Act t={t} x={1625} y={F + 18} w={100} h={100} drop={fruit} shade={0.9}><Fruit w={104} /></Act>
       {t > LAND - 0.05 && t < LAND + 1.3 && [...Array(34)].map((_, i) => {
         const d = t - LAND + 0.16, g = -Math.PI * (0.08 + 0.84 * rnd(i * 3.1)), v = 220 + 420 * rnd(i * 7);
-        return <circle key={i} cx={1530 + Math.cos(g) * v * d} cy={920 + Math.sin(g) * v * d * 1.3 + 560 * d * d} r={(9 + 16 * rnd(i)) * (1 - d / 1.4)} fill={i % 3 ? '#f2d391' : '#d9b06a'} stroke={INK} strokeWidth={2.5} />;
+        return <circle key={i} cx={1530 + Math.cos(g) * v * d} cy={920 + Math.sin(g) * v * d * 1.3 + 560 * d * d} r={(9 + 16 * rnd(i)) * Math.max(0, 1 - d / 1.4)} fill={i % 3 ? '#f2d391' : '#d9b06a'} stroke={INK} strokeWidth={2.5} />;
       })}
     </Yard>
   );
@@ -454,7 +454,7 @@ export const SCENES: Scene[] = [
   {C: S3, from: ['#ffd23a', 960, 300]},
   {C: S4, from: ['#ff9a4d', 960, 420]},
   {C: S5, k: 'cut'},
-  {C: S6, k: 'cut'},
+  {C: S6, from: ['#ff8fb3', 1300, 300]},
   {C: S7, k: 'cut'},
   {C: S8, k: 'zoom', from: ['#ff7d6b', 960, 700]},
   {C: S9, from: ['#4b5bbd', 960, 400]},
