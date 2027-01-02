@@ -288,7 +288,7 @@ const S7: React.FC<{t: number}> = ({t}) => {
     go = all - 0.1;
   const yell: [number, number] = [wd(7, 'चाचा'), LE(7)];
   return (
-    <Market t={t} heavy knocks={[fast, ...pop]} shots={[[L(7) - 1, 760, 540, 1.1], [one, 620, 540, 1.3], [dada, 560, 560, 1.35], [dada + 0.02, 360, 470, 2.1], [all - 0.05, 350, 480, 2.25], [all - 0.03, 780, 560, 1.1], [L(8), 800, 560, 1.07]]}>
+    <Market t={t} heavy knocks={[fast, ...pop]} shots={[[L(7) - 1, 760, 540, 1.1], [one - 0.3, 790, 560, 1.1], [dada, 790, 560, 1.14], [dada + 0.02, 360, 470, 2.1], [all - 0.05, 350, 480, 2.25], [all - 0.03, 780, 560, 1.1], [L(8), 800, 560, 1.07]]}>
       <Animal t={t} id="crow" x={1180} y={274} shake={fast} shade={0} />
       <Cart t={t} chacha={{mood: [[0, 'worry'], [many, 'laugh']], look: 'left'}} word={<Turn t={t} one="छाता" many="छाते" at={many + 0.1} x={SHOP} y={946} size={118} card show={one} />}>
         <Row t={t} at={[-1, -1, -1, -1]} x={1010} gap={72} top={172}>{COB}</Row>
@@ -309,7 +309,7 @@ const S8: React.FC<{t: number}> = ({t}) => {
   // the grain that gets away: out of his mouth, down, one bounce, and it lies still
   const g1 = cl((t - fell + 0.1) / 0.45),
     g2 = cl((t - fell - 0.35) / 0.4),
-    gx = mix(505, 640, g1) + 90 * g2,
+    gx = mix(505, 620, g1) + 70 * g2,
     gy = mix(462, 950, g1 * g1) - Math.sin(g2 * Math.PI) * 90;
   return (
     <Market t={t} shots={[[L(8) - 1, 640, 540, 1.15], [cob, 580, 540, 1.25], [now8, 560, 520, 1.45], [feed, 620, 540, 1.45], [ate, 600, 520, 1.7], [fell, 600, 560, 1.6], [ground + 0.1, 700, 800, 1.9], [L(9), 740, 850, 2.1]]}>
@@ -328,8 +328,8 @@ const S8: React.FC<{t: number}> = ({t}) => {
         {[0, 1, 2, 3].map((i) => t > ban + i * 0.08 - 0.1 && <g key={`b${i}`} transform={`translate(${i * 42 - 62} ${34 - 60 * (1 - pr(t, ban + i * 0.08 - 0.1, ban + i * 0.08 + 0.15))})`}><Banana s={0.66} /></g>)}
       </g>
       <Thing t={t} id="box" x={830} w={200} />
-      <Who t={t} name="meenu" x={830} y={G - 150} shade={0.3} flip pose={[[0, 'stand'], [feed, 'point']]} mood={[[0, 'happy'], [now8, 'think'], [feed, 'happy'], [fell, 'wow']]} look={[[0, 'right'], [now8 + 0.5, 'right'], [fell, 'down']]} hold={took ? <Cob a={-66} eaten={ease([[0, 0], [ate, 0.12], [fell - 0.2, 0.24]], t, 0.2)} s={0.98} /> : undefined} />
-      {t > fell - 0.1 && <g transform={`translate(${gx} ${gy}) rotate(${g1 * 300 + g2 * 150})`}><Grain s={1.15} /></g>}
+      <Who t={t} name="meenu" x={830} y={G - 150} shade={0.3} flip pose={[[0, 'stand'], [feed, 'point']]} mood={[[0, 'happy'], [now8, 'think'], [feed, 'happy'], [fell, 'wow']]} look={[[0, 'right'], [now8 + 0.5, 'right'], [fell, 'down']]} hold={took ? <g transform="translate(-26 -6)"><Cob a={-66} eaten={ease([[0, 0], [ate, 0.12], [fell - 0.2, 0.24]], t, 0.2)} s={0.98} /></g> : undefined} />
+      {t > fell - 0.1 && <g transform={`translate(${gx} ${gy}) rotate(${g1 * 300 + g2 * 150})`}><Grain s={1.6} /></g>}
     </Market>
   );
 };
@@ -422,10 +422,10 @@ export const SCENES: Scene[] = [
   {C: S2, from: ['#ffc23d', 860, 560]},
   {C: S3, k: 'cut'},
   {C: S4, k: 'cut'},
-  {C: S5, k: 'zoom'},
+  {C: S5, from: ['#68c466', 1000, 560]},
   {C: S6, k: 'cut'},
   {C: S7, from: ['#4fb4ea', 600, 400]},
   {C: S8, k: 'dis'},
-  {C: S9, k: 'zoom'},
+  {C: S9, from: ['#ffc23d', 900, 800]},
   {C: S10, k: 'cut'},
 ];
