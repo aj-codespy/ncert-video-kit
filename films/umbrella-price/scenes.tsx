@@ -157,7 +157,7 @@ const S0: React.FC<T> = ({t}) => {
             <Cloudy t={t} x={cx} y={cy} s={0.95} go={go} lean={lean} lx={t > look ? -1 : t < walk - 0.3 ? 0 : -0.6} ly={t < land ? -0.6 : 0.2} mood={t > look ? 'sly' : t < land + 0.3 ? 'shock' : 'happy'} rain={0.25} />
           </g>
           <Poof t={t} a={land} x={900} y={1030} r={150} c="#e8f6ff" n={10} />
-          <Point t={t} a={wd(0, 'Mall')} b={mon - 0.3} x={1240} y={930} dx={60} dy={-170} s={44}>
+          <Point t={t} a={wd(0, 'Mall')} b={look + 0.1} x={1240} y={930} dx={-80} dy={-290} s={44}>
             MALL ROAD
           </Point>
         </Place>
@@ -581,7 +581,7 @@ const Flashback: React.FC<{t: number; a: number; b: number}> = ({t, a, b}) => {
   const p = pr(t, a, a + 0.4, back) * (1 - pr(t, b - 0.25, b, ei)),
     pay = pr(t, a + 0.6, a + 1.4, eio);
   return (
-    <g transform={`translate(560 400) scale(${p})`}>
+    <g transform={`translate(1612 340) scale(${p * 0.92})`}>
       <clipPath id="fb4">
         <circle r={300} />
       </clipPath>
@@ -657,12 +657,12 @@ const S5: React.FC<T> = ({t}) => {
     near = wd(5, 'nearest');
   if (t < umb - 0.2) {
     const vL = fly(t, [[L(5) - 0.4, 1000, 560, 1.1], [moved, 1120, 600, 1.32], [umb, 1100, 600, 1.3]]),
-      vR = fly(t, [[L(5) - 0.4, 760, 580, 1.14], [moved, 780, 600, 1.16], [suit + 0.4, 900, 520, 1.36], [umb, 920, 520, 1.38]]);
+      vR = fly(t, [[L(5) - 0.4, 760, 580, 1.14], [moved, 780, 600, 1.16], [suit + 0.4, 825, 530, 1.27], [umb, 830, 530, 1.28]]);
     const pocket = at('suri_sell', SUX, SUY, SUH, 600, 560),
       [pkx, pky] = [960 + (pocket[0] - vR.cx) * vR.z, 540 + (pocket[1] - vR.cy) * vR.z];
     // the high price: it starts above the queue at the shop window, goes out of the door, through the rain, into the suit
     const q = pr(t, moved - 0.1, suit + 0.2, eio),
-      pts: [number, number][] = [[560, 300], [950, 640], [1200, 330], [pkx, pky]];
+      pts: [number, number][] = [[560, 300], [950, 640], [1150, 520], [pkx, pky]];
     const seg = Math.min(2, Math.floor(q * 3)),
       u = q * 3 - seg,
       tx = mix(pts[seg][0], pts[seg + 1][0], u),
@@ -730,7 +730,7 @@ const S5: React.FC<T> = ({t}) => {
         <Splashes t={t} y0={880} y1={1100} x0={600} x1={1920} o={0.8} />
       </Place>
       <Silver t={t} o={0.7} seed={8} />
-      <Point t={t} a={near} x={520} y={520} dx={200} dy={-330} s={46}>
+      <Point t={t} a={near} x={960 + (350 - v.cx) * v.z} y={540 + (590 - v.cy) * v.z} dx={330} dy={-210} s={46}>
         NEAREST THE DOOR
       </Point>
     </g>
@@ -738,7 +738,7 @@ const S5: React.FC<T> = ({t}) => {
 };
 
 /* 6  Kabir orders five hundred more ... That is a surplus. */
-const ROAD: [number, number][] = [[1760, 1120], [1640, 930], [1400, 820], [1080, 700], [820, 590], [700, 540]];
+const ROAD: [number, number][] = [[1760, 1120], [1640, 930], [1450, 790], [1110, 665], [890, 605], [790, 560]];
 const onRoad = (u: number): [number, number, number] => {
   const k = cl(u) * (ROAD.length - 1),
     i = Math.min(ROAD.length - 2, Math.floor(k)),
@@ -748,7 +748,7 @@ const onRoad = (u: number): [number, number, number] => {
   return [mix(a[0], b[0], f), mix(a[1], b[1], f), (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI + 180];
 };
 /** a gentle tilt for a truck facing left along the road */
-const tilt = (a: number) => -cl((((a % 360) + 540) % 360) - 180, -22, 22);
+const tilt = (a: number) => cl((((a % 360) + 540) % 360) - 180, -22, 22);
 const S6: React.FC<T> = ({t}) => {
   const five = wd(6, 'five'),
     arrive = wd(6, 'arrive'),
@@ -893,7 +893,7 @@ const S7: React.FC<T> = ({t}) => {
         {/* what he tried: one shop, one price */}
         {t > tried - 0.2 && up <= 0 && (
           <g transform={`translate(820 ${330 + sn(t, 1.6) * 6}) scale(${popIn(t, tried - 0.2)})`}>
-            {[[-120, 330, 14], [-80, 270, 22]].map(([x, y, r], i) => (
+            {[[-118, 246, 11], [-96, 214, 17]].map(([x, y, r], i) => (
               <circle key={i} cx={x} cy={y} r={r} fill="#fff" stroke={INK} strokeWidth={5} />
             ))}
             <path d="M-170 140Q-220 60 -150 10Q-140 -70 -40 -60Q20 -110 100 -60Q190 -60 180 30Q230 110 140 160Q60 220 -40 180Q-140 210 -170 140Z" fill="#fff" stroke={INK} strokeWidth={6} />
@@ -907,7 +907,7 @@ const S7: React.FC<T> = ({t}) => {
         {up > 0 &&
           [0, 1, 2, 3, 4, 5].map((i) => {
             const left = i < 3,
-              x = left ? 150 + i * 230 : 1180 + (i - 3) * 260;
+              x = left ? 110 + i * 190 : 1180 + (i - 3) * 260;
             const yy = mix(1500, 900, pr(t, watch + i * 0.12, watch + i * 0.12 + 0.5, back));
             return (
               <g key={i}>
@@ -1058,9 +1058,9 @@ const S8: React.FC<T> = ({t}) => {
         <Glow x={960} y={300} r={900} c="#fff6d0" o={0.5} />
         <BigSlate title="BUYERS">
           <Axes b={SB} />
+          <GLine b={SB} f={(q) => dLine(q)} p={pD} c={BLUE} w={14} label={t > law ? 'DEMAND' : undefined} lq={0.72} />
           <Icons b={SB} q={0.17} p={dLine(0.17)} n={1} kind="brolly" o={pr(t, higher, higher + 0.4)} />
           <Icons b={SB} q={0.83} p={dLine(0.83)} n={8} kind="brolly" o={pr(t, higher + 0.6, higher + 1)} />
-          <GLine b={SB} f={(q) => dLine(q)} p={pD} c={BLUE} w={14} label={t > law ? 'DEMAND' : undefined} lq={0.72} />
         </BigSlate>
         <Shade x={1640} y={1000} w={120} />
         <Who t={t} id="neelam_tea" x={1640} y={996} h={740} mood="sly" lx={-1} />
@@ -1131,9 +1131,9 @@ const S9: React.FC<T> = ({t}) => {
         <BigSlate title="SELLERS" c={RUBY}>
           <Axes b={SB} />
           <GLine b={SB} f={(q) => dLine(q)} p={1} c="#9cc3e6" w={8} />
+          <GLine b={SB} f={sLine} p={pS} c="#f08a1c" w={14} label={t > law ? 'SUPPLY' : undefined} lq={0.62} />
           <Icons b={SB} q={0.17} p={sLine(0.17)} n={1} kind="box" o={pr(t, higher, higher + 0.4)} />
           <Icons b={SB} q={0.83} p={sLine(0.83)} n={9} kind="box" o={pr(t, higher + 0.6, higher + 1)} />
-          <GLine b={SB} f={sLine} p={pS} c="#f08a1c" w={14} label={t > law ? 'SUPPLY' : undefined} lq={0.62} />
         </BigSlate>
         <Shade x={310} y={1004} w={150} />
         <Who t={t} id="kabir_point" x={280} y={1000} h={740} mood={t > law ? 'grin' : 'happy'} lx={1} />
