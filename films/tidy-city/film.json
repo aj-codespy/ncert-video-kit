@@ -30,7 +30,13 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Cool, sly detective comedy instrumental for an animated film: upright bass, brushed drums, muted trumpet, santoor and tabla at 96 BPM in D minor. A sneaky walking bass while the inspector searches, a hopeful lift each time a clue appears and a deflating slide when the king is not there, a warm, tender turn for the unknown cleaners, then a proud, gently funny finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny, elegant, very funny animated detective comedy, no vocals, 112 BPM, D minor turning to D major. Tiptoe swing: upright bass, brushed drums, muted trumpet, clarinet, vibraphone, soft typewriter clicks used as percussion. 0-8s a confident accusation, one brass stab, then a light flutter; 8-29s sly walking bass, curious; 29-54s mock-serious, too loud on purpose; 54-75s a cheeky trick, a dead stop, then a small stamping tantrum; 75-107s airy and thoughtful, vibraphone, paper-light; 107-128s a wild false chase with trumpet, ending on a sweet puppy-sized clarinet; 128-149s ticking, suspicious, bass alone; 149-181s clear and bright, one idea after another, steadily rising; 181-191s almost silent, single vibraphone notes; 191-210s sly bass again, very polite; 210-228s joyful full swing; 228-244s warm and slow, one last wink, ending on a clean D major chord.",
+  "dips": [],
+  "from": "hidden-clue"
+ },
+ "done": {
+  "film": "tidy-city",
+  "on": "2027-01-02",
+  "length": "3:21"
  }
 }
