@@ -8,7 +8,7 @@
 
 **Ending:** a royal parade for a one-rupee coin; then the big ten in the money box moves over for him. Last four seconds, no words: King One sits down on the best place, his crown slips over his eyes, and the mouse salutes.
 
-**Who and where:** Joy, Meenu, shopkeeper, mouse, teddy and toy car from the pack. Places: toyshop (also seen from the floor, under the counter) and the money box seen close, drawn in code. Own props in code: coins, red kite with a 20 tag, bottle-cap crown, drum, trumpet. Coins carry a big clear number and no emblem; King One has two small eyes. Sizes grow with the value, 1 smallest; the 20 has twelve edges.
+**Who and where:** Joy, Meenu, shopkeeper, mouse, teddy and toy car from the pack. Places: toyshop (also seen from the floor, under the counter) and the money box seen close, drawn in code. Own props in code: coins, red kite with a 20 tag, bottle-cap crown, drum, trumpet. Coins carry a big clear number and no emblem; King One has two small eyes. They are the toy coins of the kit: round, and not to scale.
 
 | Line | What we see | What moves | The joke |
 |---|---|---|---|
@@ -31,7 +31,6 @@
 | What the film says | Where it is checked |
 |---|---|
 | There are coins of 1, 2, 5, 10 and 20 rupees | Reserve Bank of India, questions and answers on currency, no. 1 |
-| Coins get bigger with their value; the 20 has twelve edges (pictures only) | Coinage Rules 2019 (1, 2, 5, 10 and 20 rupees) |
 | One price can be made with different coins | the chapter: make 20 and 10 in different ways (Reprint 2026-27, opened as text) |
 | Every sum in the script | added twice, see above |
 
