@@ -510,7 +510,7 @@ const S4: React.FC<T> = ({t}) => {
               <Place id="moonbeach" v={{cx: 900, cy: 760, z: 1.1}} d={1} />
             </g>
             <rect x={-220} y={-220} width={440} height={440} fill="#b4c4ff" opacity={0.22} style={{mixBlendMode: 'screen'}} />
-            <Naaz t={t} id="horror" x={0} y={560} gh={900} mood="shock" lx={0.1} ly={-0.6} a={sn(t, 0.4) * 2} />
+            <Naaz t={t} id="horror" x={0} y={715} gh={900} mood="shock" lx={0.1} ly={-0.6} a={sn(t, 0.4) * 2} />
           </g>
           <g transform={`translate(170 -200) rotate(${sn(t, 1.2) * 10})`}>
             <Txt x={0} y={0} s={120} c={GOLD}>
@@ -951,8 +951,9 @@ const S9: React.FC<T> = ({t}) => {
   const sunR = kf(t, [[sun - 0.3, 0], [sun + 0.3, 200], [enorm, 200], [enorm + 0.5, 520], [far - 0.1, 520], [far + 1.0, 110]]),
     sunX = kf(t, [[sun - 0.3, -300], [sun + 0.3, 200], [enorm + 0.5, 240], [far - 0.1, 240], [far + 1.0, 180]]);
   const mPos = kf(t, [[full - 0.3, 0], [full + 0.3, 1], [nw - 0.1, 1], [nw + 0.4, 2], [line, 2], [line + 0.5, 1]]),
-    mX = mPos < 1 ? mix(EX + 300, EX + 420, mPos) : mix(EX + 420, EX - 380, (mPos - 1) * 1) ,
-    mY = mPos < 1 ? mix(EY - 260, EY, mPos) : EY - Math.sin((mPos - 1) * Math.PI) * 340;
+    mX = mPos < 1 ? mix(EX + 350, EX + 420, mPos) : mix(EX + 420, EX - 380, (mPos - 1) * 1) ,
+    mY = mPos < 1 ? mix(EY - 305, EY, mPos) : EY - Math.sin((mPos - 1) * Math.PI) * 340;
+  const room = pr(t, moon - 0.3, moon + 0.2, eio); // the Moon steps back so that its arrow ends before its face
   const sp = pr(t, line - 0.2, spring + 0.2, back);
   const [ex0, ey0] = [EX, EY];
   return (
@@ -964,7 +965,7 @@ const S9: React.FC<T> = ({t}) => {
         <Sun t={t} x={sunX} y={EY + sn(t, 4) * 6} r={sunR} mood={t > moon && t < two + 0.6 ? 'sour' : 'sly'} lx={1} arms={inLine ? pr(t, line, line + 0.5) : 0} />
         {inLine && mPos > 1.05 && mPos < 2.95 && <circle cx={EX + 420} cy={EY} r={56} fill="none" stroke="#ffffff" strokeWidth={5} strokeDasharray="12 10" opacity={0.6} />}
         <Earth t={t} x={ex0} y={ey0} R={150} spin={t * 30} moon={0} m={inLine ? 0.3 + 0.42 * sp : 0.28} sunDir={180} eyes={inLine ? 1 : 0} eyeMood={t > spring ? 'proud' : 'polite'} />
-        <Moon t={t} x={inLine ? mX : EX + 300} y={inLine ? mY : EY - 260} r={56} mood={t > moon && t < two + 0.6 ? 'happy2' : 'calm'} lx={-1} arms={inLine ? pr(t, line, line + 0.5) : 0} phase={inLine && mPos > 1.5 ? 1 : 0} />
+        <Moon t={t} x={inLine ? mX : EX + 300 + room * 50} y={inLine ? mY : EY - 260 - room * 45} r={56} mood={t > moon && t < two + 0.6 ? 'happy2' : 'calm'} lx={-1} arms={inLine ? pr(t, line, line + 0.5) : 0} phase={inLine && mPos > 1.5 ? 1 : 0} />
         {t > moon && !inLine && (
           <g>
             <Arw x={EX + 130} y={EY - 80} l={200 * popIn(t, moon)} a={-41} c="#c9d2ea" text={t > two ? 'more than 2' : 'Moon'} ts={42} />
@@ -1080,7 +1081,7 @@ const S10: React.FC<T> = ({t}) => {
         )}
         {mad &&
           [0, 1].map((i) => {
-            const [ax, ay] = i ? [mx - 70, my + 20] : [SX + 140, EY - 90];
+            const [ax, ay] = i ? [mx - 112, my + 20] : [SX + 140, EY - 90];
             return <path key={i} d={`M${ax} ${ay}l14 -22l10 16l14 -24`} fill="none" stroke={CORAL} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" opacity={0.6 + 0.4 * Math.abs(sn(t, 0.3, i * 0.5))} />;
           })}
       </Layer>

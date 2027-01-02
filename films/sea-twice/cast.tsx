@@ -370,7 +370,7 @@ export const Clock: React.FC<{x: number; y: number; r?: number; h: number; c?: s
       {[...Array(12)].map((_, i) => (
         <rect key={i} x={-r * 0.03} y={-r * 0.88} width={r * 0.06} height={i % 3 ? r * 0.1 : r * 0.18} rx={r * 0.03} fill={INK} transform={`rotate(${i * 30})`} />
       ))}
-      <rect x={-r * 0.05} y={-r * 0.5} width={r * 0.1} height={r * 0.56} rx={r * 0.05} fill={INK} transform={`rotate(${ha + ma / 12})`} />
+      <rect x={-r * 0.05} y={-r * 0.5} width={r * 0.1} height={r * 0.56} rx={r * 0.05} fill={INK} transform={`rotate(${ha})`} />
       <rect x={-r * 0.035} y={-r * 0.78} width={r * 0.07} height={r * 0.84} rx={r * 0.035} fill={CORAL} transform={`rotate(${ma})`} />
       <circle r={r * 0.08} fill={INK} />
       <ellipse cx={-r * 0.4} cy={-r * 0.55} rx={r * 0.25} ry={r * 0.1} fill="#fff" opacity={0.6} transform={`rotate(-35 ${-r * 0.4} ${-r * 0.55})`} />
