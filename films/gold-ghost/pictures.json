@@ -1,0 +1,110 @@
+{
+ "palette": "gleaming gold, sky blue, coral, warm cream, emerald glass and lilac light; bright Edwardian laboratory",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two men who look the same in every drawing. MARSDEN: a slim, eager young man of twenty with neat side-parted brown hair, a cream shirt, coral-red bow tie, sky-blue waistcoat, brown trousers, sleeves rolled up. RUTHERFORD: a big, broad, cheerful man of about forty with a thick sandy moustache, a warm tan three-piece tweed suit, a golden watch chain. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "marsden_stand",
+     "draw": "Marsden standing facing the viewer, hands in his pockets, a little bored"
+    },
+    {
+     "name": "marsden_peer",
+     "draw": "Marsden side-on facing right, bending forward and peering closely as if through a small microscope, hands on his knees"
+    },
+    {
+     "name": "marsden_jump",
+     "draw": "Marsden leaping backwards in surprise, side-on facing right, arms flung up"
+    },
+    {
+     "name": "marsden_point",
+     "draw": "Marsden facing the viewer, one arm pointing far out to the left, amazed"
+    },
+    {
+     "name": "ruth_stand",
+     "draw": "Rutherford standing facing the viewer, thumbs hooked in his waistcoat, chest out"
+    },
+    {
+     "name": "ruth_shock",
+     "draw": "Rutherford facing the viewer, both hands on his head, knees slightly bent, astonished"
+    },
+    {
+     "name": "ruth_think",
+     "draw": "Rutherford side-on facing left, one hand stroking his chin, other hand behind his back"
+    },
+    {
+     "name": "ruth_throw",
+     "draw": "Rutherford side-on facing right, arm drawn back like a cricket bowler about to throw a ball"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lab",
+     "inset": 0.03,
+     "draw": "a bright elegant university laboratory of about 1910 seen straight on: tall windows with sunshine, brass instruments, glass bottles, a long EMPTY polished wooden bench across the bottom third, no writing"
+    },
+    {
+     "name": "bench",
+     "inset": 0.03,
+     "draw": "a close side view of a sunlit wooden laboratory bench across the bottom third, brass and glass glinting softly out of focus behind, EMPTY middle"
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a warm professor's study in daylight seen straight on: big window over a green garden, bookshelves, a large EMPTY blackboard in the middle, armchair"
+    },
+    {
+     "name": "tea",
+     "inset": 0.03,
+     "draw": "a bright English tea room seen straight on, flowered wallpaper, sunny window, a round table with a white cloth across the bottom third, EMPTY top"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "goldwall",
+     "inset": 0.03,
+     "draw": "a landscape made of gold seen from very close: an endless wall of huge soft glowing golden spheres packed together like oranges, warm light between them, shining"
+    },
+    {
+     "name": "stadium",
+     "inset": 0.03,
+     "draw": "a gigantic bright modern cricket stadium seen from high in the stands, completely EMPTY seats and an EMPTY green field, blue sky, sunlight"
+    },
+    {
+     "name": "pitch",
+     "inset": 0.03,
+     "draw": "the centre of a huge cricket field seen from ground level, very low: short grass blades in front, the EMPTY pitch, far away hazy stands all around, blue sky"
+    },
+    {
+     "name": "void",
+     "inset": 0.03,
+     "draw": "a vast glowing dreamy space in pale lilac, peach and light blue, faint golden mist far away, almost nothing in it, very bright and airy"
+    }
+   ]
+  }
+ ]
+}
