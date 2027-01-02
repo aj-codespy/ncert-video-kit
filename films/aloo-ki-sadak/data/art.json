@@ -1,1 +1,170 @@
-{}
+{
+ "joy_stand": [
+  640,
+  1343,
+  "webp",
+  "class1"
+ ],
+ "joy_walk": [
+  707,
+  1330,
+  "webp",
+  "class1"
+ ],
+ "joy_think": [
+  571,
+  1344,
+  "webp",
+  "class1"
+ ],
+ "joy_cheer": [
+  866,
+  1286,
+  "webp",
+  "class1"
+ ],
+ "mummy_stand": [
+  476,
+  1324,
+  "webp",
+  "class1"
+ ],
+ "mummy_point": [
+  719,
+  1328,
+  "webp",
+  "class1"
+ ],
+ "mummy_hips": [
+  579,
+  1317,
+  "webp",
+  "class1"
+ ],
+ "mummy_bend": [
+  660,
+  1229,
+  "webp",
+  "class1"
+ ],
+ "papa_stand": [
+  503,
+  1335,
+  "webp",
+  "class1"
+ ],
+ "papa_carry": [
+  713,
+  1316,
+  "webp",
+  "class1"
+ ],
+ "papa_shock": [
+  639,
+  1314,
+  "webp",
+  "class1"
+ ],
+ "papa_cheer": [
+  695,
+  1322,
+  "webp",
+  "class1"
+ ],
+ "dadi_stand": [
+  481,
+  1326,
+  "webp",
+  "class1"
+ ],
+ "dadi_point": [
+  697,
+  1328,
+  "webp",
+  "class1"
+ ],
+ "dadi_laugh": [
+  713,
+  1322,
+  "webp",
+  "class1"
+ ],
+ "dadi_sit": [
+  608,
+  1192,
+  "webp",
+  "class1"
+ ],
+ "dada_stand": [
+  497,
+  1334,
+  "webp",
+  "class1"
+ ],
+ "dada_walk": [
+  629,
+  1326,
+  "webp",
+  "class1"
+ ],
+ "dada_shrug": [
+  934,
+  1330,
+  "webp",
+  "class1"
+ ],
+ "dada_sit": [
+  691,
+  1222,
+  "webp",
+  "class1"
+ ],
+ "cat_sit": [
+  728,
+  817,
+  "webp",
+  "class1"
+ ],
+ "cat_walk": [
+  963,
+  782,
+  "webp",
+  "class1"
+ ],
+ "cat_shock": [
+  963,
+  800,
+  "webp",
+  "class1"
+ ],
+ "cat_sleep": [
+  848,
+  517,
+  "webp",
+  "class1"
+ ],
+ "toy_car": [
+  925,
+  534,
+  "webp",
+  "class1"
+ ],
+ "kitchen": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "gardener": [
+  682,
+  1210,
+  "webp",
+  "class1"
+ ],
+ "basket": [
+  915,
+  650,
+  "webp",
+  "class1"
+ ]
+}

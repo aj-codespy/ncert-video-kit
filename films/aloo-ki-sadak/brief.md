@@ -6,9 +6,9 @@
 
 **Story:** Joy's toy car has no road, so he builds a whole town from lunch. In a hurry he writes "आल" on the road sign, the potatoes are offended and roll away, and the car lands in the curd. The cat's tail shows which sign is missing, the potatoes come back, and then the hungry giants arrive: his own family.
 
-**Ending:** the town is eaten in one minute and its mayor, a single pea, straightens his hat and declares a holiday. Last four seconds, no words: he lies down in the toy car as if on a sunbed and hangs a tiny "छुट्टी" sign on it.
+**Ending:** the town is eaten in one minute and its mayor, a single pea, declares a holiday and the road board turns over: आज छुट्टी है! Last four seconds, no words: he hops on the roof of the toy car, and the cat walks past behind him, so that he has a tail once more.
 
-**Who and where:** Joy, Mummy, Papa, Dadi, Dada, farmer, cat; toy car, potatoes, board, and food drawn in code (okra train, radish swing, roti moon, pea with hat and sash). Places: kitchen, and the kitchen counter seen close as a town.
+**Who and where:** Joy, Mummy, Papa, Dadi, Dada, farmer (the picture `gardener` with a straw hat and a basket, because the voice says काका), cat; toy car, potatoes, board, and food drawn in code (okra train, radish swing, roti moon, pea with turban and sash). Places: kitchen, and the kitchen counter seen close as a town.
 
 | Line | What we see | What moves | The joke |
 |---|---|---|---|
