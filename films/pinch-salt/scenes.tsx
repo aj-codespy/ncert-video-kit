@@ -1,6 +1,6 @@
 // "How Did a Pinch of Salt Shake an Empire?"  One scene per line of script.txt.
 import React from 'react';
-import {Coin, GOLD, fontFamily, Glow, INDIA, L, LE, Layer, Motes, Pic, Place, Point, Poof, Pop, Rays, Recap, Shimmer, Spark, Sparks, Tag, Txt, back, cl, ei, eio, eo, fly, kf, knock, mapXY, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
+import {Coin, GOLD, fontFamily, Glow, INDIA, L, LE, Layer, Motes, Pic, Place, Point, Poof, Pop, Rays, Recap, Shimmer, Spark, Sparks, Tag, Txt, back, cl, ei, eio, eo, fly, held, kf, knock, mapXY, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
 import {
   Balance,
   Cube,
@@ -650,7 +650,7 @@ const S5: React.FC<T> = ({t}) => {
           <Shafts t={t} x={1150} o={0.1} dir={-1} />
           <Layer v={av}>
             {/* the bamboo stick waits by the door; then it is lifted */}
-            <Stick x={mix(372, 400, st)} y={mix(860, 300, st)} l={380} a={mix(-6, 0, st)} />
+            <Stick x={mix(372, 400, st)} y={mix(860, -60, st)} l={380} a={mix(-6, 0, st)} />
             {t > began - 0.3 && (
               <g>
                 {[...Array(10)].map((_, i) => {
@@ -735,7 +735,7 @@ const S6: React.FC<T> = ({t}) => {
       </Place>
       <Layer v={v}>
         <RoadCrowd t={t} n={34} near={[930, 1180]} far={[1130, 660]} s0={0.42} spread={260} show={crowd} move={(t - L(6)) * 0.012} />
-        <Strider t={t} id="walker_back" x={1120} y={690} s={0.11} pace={1.6} seed={1} />
+        <Strider t={t} id="walker_back" x={1330} y={770} s={0.15} pace={1.6} seed={1} />
       </Layer>
       <Pop t={t} a={n78 - 0.05} b={from - 0.3} x={1420} y={260} s={170} c="#ffffff" edge="#b0402a">
         78
@@ -855,7 +855,7 @@ const S7: React.FC<T> = ({t}) => {
         {t > walk - 0.4 && (
           <g>
             <RoadCrowd t={t} n={14} near={[960, 1060]} far={[900, 700]} s0={0.22} spread={70} move={goal * 0.3} />
-            <Strider t={t} id="walker_back" x={mix(930, 905, goal)} y={mix(860, 760, goal)} s={mix(0.13, 0.09, goal)} pace={1.7} seed={1} />
+            <Strider t={t} id="walker_back" x={mix(832, 858, goal)} y={mix(860, 760, goal)} s={mix(0.13, 0.09, goal)} pace={1.7} seed={1} />
           </g>
         )}
         {SIDE.slice(0, crowdN)
@@ -930,7 +930,7 @@ const S8: React.FC<T> = ({t}) => {
         {t > what - 0.5 && (
           <g opacity={pr(t, what - 0.5, what)}>
             <RoadCrowd t={t} n={10} near={[1010, 1140]} far={[930, 740]} s0={0.3} spread={90} move={walk * 0.25} />
-            <Strider t={t} id="walker_back" x={mix(990, 935, walk)} y={mix(960, 770, walk)} s={mix(0.2, 0.11, walk)} pace={2.6} seed={1} />
+            <Strider t={t} id="walker_back" x={mix(1150, 1070, walk)} y={mix(960, 770, walk)} s={mix(0.2, 0.11, walk)} pace={2.6} seed={1} />
           </g>
         )}
         <Branch t={t} x0={-200} y0={470} x1={340} y1={546} w={86} />
@@ -1274,7 +1274,8 @@ const S12: React.FC<T> = ({t}) => {
     found = wd(12, 'found'),
     works = wd(12, 'works'),
     obey = wd(12, 'obey');
-  const v = fly(t, [
+  // held: the salt, the coin and the calendar stay on the painted desk
+  const v = held(fly(t, [
     [L(12) - 0.5, 760, 600, 1.06],
     [tax, 900, 700, 1.2],
     [freedom - 0.2, 1200, 760, 1.3],
@@ -1282,7 +1283,7 @@ const S12: React.FC<T> = ({t}) => {
     [changed - 0.2, 960, 560, 1.18],
     [obey, 960, 600, 1.28],
     [LE(12) + 1, 960, 600, 1.2],
-  ]);
+  ]));
   const year = Math.round(mix(1930, 1947, pr(t, freedom, years + 0.1, lin))),
     crack = pr(t, changed - 0.3, works, lin),
     lift = pr(t, obey, obey + 0.9, eio),
@@ -1337,8 +1338,8 @@ const S13: React.FC<T> = ({t}) => {
     [kit + 0.4, 1120, 700, 1.24],
     [most + 0.2, 900, 690, 1.18],
     [dal + 0.3, 800, 700, 1.2],
-    [pinch - 0.3, 1000, 760, 1.42],
-    [LE(13) + 1, 1000, 766, 1.48],
+    [pinch - 0.3, 1000, 722, 1.28],
+    [LE(13) + 1, 1000, 722, 1.32],
   ]);
   const [px, py] = [1318, 1026];
   const arc = pr(t, most - 0.2, dal, lin),
