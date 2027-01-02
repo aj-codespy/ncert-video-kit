@@ -1,0 +1,41 @@
+{
+ "title": "Why Does the Sea Come Back Twice a Day?",
+ "chapter": "11-kegy2-13",
+ "topic": "Tides",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "zJrRUu1KEcKH8qdpNaPJ",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "The Moon's pull makes two bulges",
+  "The Earth turns through both",
+  "Spring and neap tides",
+  "The shape of the coast"
+ ],
+ "mustSay": [
+  "tide",
+  "bulge",
+  "spring tides",
+  "neap tides",
+  "gravity",
+  "centrifugal"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Breezy, comic beach-wedding instrumental for an animated film: Goan acoustic guitar, accordion, ukulele, steel pan, light brass and shakers at 108 BPM in C major. Festive disaster at first, moonlit wonder in the middle, sunny and satisfied at the end. No vocals.",
+  "dips": []
+ },
+ "done": {
+  "film": "sea-twice",
+  "on": "2027-01-02",
+  "length": "3:20"
+ }
+}

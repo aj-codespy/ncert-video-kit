@@ -1,0 +1,111 @@
+{
+ "palette": "turquoise, coral, sunflower yellow, white, orchid pink and silver-blue moonlight; dazzling beach brightness",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "smallest": 0.008,
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same person in every drawing. NAAZ: a stylish Indian wedding planner of twenty-eight, sleek black hair in a low ponytail, large coral earrings, a sunflower-yellow silk jumpsuit, white sandals, a headset with a small microphone, a white tablet computer often in her hand. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "command",
+     "draw": "standing facing the viewer, one arm raised as if directing people, tablet in the other hand, confident"
+    },
+    {
+     "name": "horror",
+     "draw": "facing the viewer, both hands on her head, mouth area wide, knees bent, tablet falling"
+    },
+    {
+     "name": "wade",
+     "draw": "side-on facing right, wading as if in knee-deep water, both arms raised holding her sandals high"
+    },
+    {
+     "name": "count",
+     "draw": "facing the viewer, counting on the fingers of one hand with the other"
+    },
+    {
+     "name": "sit",
+     "draw": "sitting on the ground side-on facing right, arms round her knees, looking up at the sky"
+    },
+    {
+     "name": "point",
+     "draw": "side-on facing right, one arm pointing far out ahead"
+    },
+    {
+     "name": "relax",
+     "draw": "standing side-on facing right, hands in her pockets, weight on one leg, pleased"
+    },
+    {
+     "name": "twirl",
+     "draw": "facing the viewer, dancing, both arms out to the sides, one foot lifted"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "beach",
+     "inset": 0.03,
+     "draw": "a dazzling tropical Indian beach seen straight on: wide pale sand across the bottom half, turquoise sea, palm trees at both sides, blue sky, completely EMPTY, no people, no furniture"
+    },
+    {
+     "name": "moonbeach",
+     "inset": 0.03,
+     "draw": "the same kind of beach on a bright silver-blue moonlit night, huge full Moon with a sparkling path of light on the sea, EMPTY sand across the bottom third"
+    },
+    {
+     "name": "lowtide",
+     "inset": 0.03,
+     "draw": "a beach at very low tide at midday: enormous wide shining wet sand with ripples and small pools, the sea a thin line far away, blue sky, EMPTY"
+    },
+    {
+     "name": "harbour",
+     "inset": 0.03,
+     "draw": "a colourful fishing harbour in morning sun seen side-on: painted wooden boats, stone quay across the bottom third, nets, EMPTY quay, no people"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "space",
+     "inset": 0.03,
+     "draw": "bright cobalt-blue space with small pale stars and soft pink and aqua mist, completely EMPTY, no planets"
+    },
+    {
+     "name": "ballroom",
+     "inset": 0.03,
+     "draw": "an imaginary bright ballroom floating in a blue starry sky, a smooth shining round floor seen at an angle, soft light, EMPTY"
+    },
+    {
+     "name": "fundy",
+     "inset": 0.03,
+     "draw": "a dramatic narrow sea bay between tall red cliffs at low tide seen from inside the bay: muddy red floor across the bottom third, tall wooden pier standing high and dry at the left, bright sky, EMPTY"
+    },
+    {
+     "name": "openocean",
+     "inset": 0.03,
+     "draw": "a huge calm deep-blue open ocean under a bright sky with small clouds, gentle swell, EMPTY horizon"
+    }
+   ]
+  }
+ ]
+}
