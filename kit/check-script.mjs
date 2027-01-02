@@ -63,7 +63,8 @@ export function checkScript(film) {
   const ch = film.conf.chapter && allChapters().find((c) => c.id === film.conf.chapter),
     age = AGE.find((a) => (ch?.class ?? 8) <= a.upTo);
   const sheets = fs.existsSync(film.at('pictures.json')) ? read(film.at('pictures.json')).sheets.length : 0;
-  const e = estimate(film, sheets || undefined);
+  // a film made of the shared Class 1 pictures and music buys neither
+  const e = estimate(film, sheets || (film.conf.music?.shared ? 0 : undefined));
 
   // --- things that are simply wrong
   L.forEach((l, i) => {

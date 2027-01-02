@@ -1,0 +1,147 @@
+{
+ "palette": "sunny yellow, clear sky blue, fresh leaf green, coral, soft lilac, crisp white, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "parents",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Top row: the same Indian mother of about thirty-three four times: shoulder-length black hair, teal kurta, white trousers, flat tan shoes. Bottom row: the same Indian father of about thirty-five four times: short neat hair, trimmed beard, sky-blue shirt with rolled sleeves, beige trousers, white sneakers. Polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced with clear gaps. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "mummy_stand",
+     "draw": "the mother standing facing the viewer, relaxed"
+    },
+    {
+     "name": "mummy_point",
+     "draw": "the mother facing three-quarters right, one open hand showing something to the right"
+    },
+    {
+     "name": "mummy_hips",
+     "draw": "the mother with both hands on her hips, head tipped"
+    },
+    {
+     "name": "mummy_bend",
+     "draw": "the mother bending down towards the right, both arms out, as if to a small child"
+    },
+    {
+     "name": "papa_stand",
+     "draw": "the father standing facing the viewer, relaxed"
+    },
+    {
+     "name": "papa_carry",
+     "draw": "the father walking to the right, both arms bent in front as if carrying a big box that is not drawn"
+    },
+    {
+     "name": "papa_shock",
+     "draw": "the father leaning back in surprise, both hands up"
+    },
+    {
+     "name": "papa_cheer",
+     "draw": "the father with both fists raised in triumph"
+    }
+   ]
+  },
+  {
+   "name": "friends",
+   "kind": "people",
+   "key": "magenta",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Top row: the same Indian girl of six four times: short curly hair, round face, purple T-shirt dress with white leggings and pink sneakers. Bottom row: the same Indian boy of six four times: round glasses, neat side-parted hair, green checked shirt, beige shorts, brown sandals. Glasses are drawn as a thin frame only. Polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced with clear gaps. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "meenu_stand",
+     "draw": "the girl standing facing the viewer, waving one hand high"
+    },
+    {
+     "name": "meenu_walk",
+     "draw": "the girl skipping to the right, seen from the side"
+    },
+    {
+     "name": "meenu_point",
+     "draw": "the girl facing three-quarters right, pointing to the right"
+    },
+    {
+     "name": "meenu_laugh",
+     "draw": "the girl bent forward laughing, hands on her tummy"
+    },
+    {
+     "name": "joy_stand",
+     "draw": "the boy standing facing the viewer, arms a little away from the sides"
+    },
+    {
+     "name": "joy_walk",
+     "draw": "the boy walking to the right, seen from the side"
+    },
+    {
+     "name": "joy_think",
+     "draw": "the boy facing the viewer, one finger on his cheek, thinking"
+    },
+    {
+     "name": "joy_cheer",
+     "draw": "the boy jumping with both arms high"
+    }
+   ]
+  },
+  {
+   "name": "helpers",
+   "kind": "people",
+   "key": "magenta",
+   "size": "4K",
+   "peel": 0.6,
+   "rows": 2,
+   "shadows": true,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Eight different Indian grown-ups, each in neat, stylish working clothes. Polished, well-groomed, good-looking and stylish; warm natural Indian skin, big round head, neat hair, clean modern clothes. Identical in face, size, hair and clothes in every drawing. Four figures in the top row and four in the bottom row, evenly spaced with clear gaps. Every pose is lively, like a key pose from an animated feature film. Hands are always empty and no objects are drawn.",
+   "items": [
+    {
+     "name": "teacher",
+     "draw": "a young woman teacher in a mustard kurta and white trousers, one arm pointing up to the right"
+    },
+    {
+     "name": "baker",
+     "draw": "a cheerful round man baker in a white chef coat and tall white hat, arms open wide"
+    },
+    {
+     "name": "farmer",
+     "draw": "a woman farmer in a clean checked shirt, denim dungarees, straw hat and boots, one hand on her hip"
+    },
+    {
+     "name": "shopkeeper",
+     "draw": "a man shopkeeper with a neat moustache, striped shirt and navy apron, both hands flat in front as if on a counter"
+    },
+    {
+     "name": "driver",
+     "draw": "a smiling woman bus driver in a sky-blue uniform shirt, navy trousers and cap, one hand saluting"
+    },
+    {
+     "name": "doctor",
+     "draw": "a young man doctor in a white coat over a light blue shirt, one hand raised"
+    },
+    {
+     "name": "singer",
+     "draw": "a young man in a bright pink festive kurta, one arm flung out as if singing"
+    },
+    {
+     "name": "gardener",
+     "draw": "an elderly man gardener in a green apron over a white shirt, bending down towards the right"
+    }
+   ]
+  }
+ ]
+}
