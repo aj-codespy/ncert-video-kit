@@ -30,7 +30,13 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Sunny, playful Goan holiday comedy instrumental for an animated film: nylon guitar, marimba, upright bass, soft brushed drums and a glassy celesta at 104 BPM in A major. Lazy and teasing by the pool at first, sparkling and curious in the middle, a wide, gliding swell as the light races under the sea, then a warm, cheeky finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a warm, funny animated story about a girl, her elegant grandmother and one photograph of a sunset by the sea, no vocals, 112 BPM, D major. Nylon guitar, light bansuri, pizzicato strings, soft hand percussion, vibraphone, small camera-click and teacup accents. 0-12s a sly riddle, almost whispered; 12-45s sunny, playful seaside morning; 45-80s neat and curious, light ticking; 80-105s sparkling and bright, glass-like runs; 105-140s bouncing taxi groove, then one empty bar for a black sky; 140-160s golden and impatient; 160-185s wide and glowing, slow strings; 185-200s a ten-second countdown that stops dead; 200-245s tender and amused, ending on one clean warm chord and a last soft teacup ting.",
+  "dips": [],
+  "from": "evening-red"
+ },
+ "done": {
+  "film": "trapped-light",
+  "on": "2027-01-02",
+  "length": "3:10"
  }
 }

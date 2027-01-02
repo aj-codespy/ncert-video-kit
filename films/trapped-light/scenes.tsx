@@ -1,6 +1,6 @@
 // "How Do You Trap Light Inside a Hair of Glass?"  One scene per line of script.txt.
 import React from 'react';
-import {ASIA, INDIA, mapXY, Confetti, Glow, L, LE, Layer, Motes, Pic, Place, Poof, Pop, Rays, Recap, Shimmer, Spark, Sparks, Txt, back, cl, ei, eio, eo, fly, fontFamily, kf, knock, mix, pr, proj, rnd, sn, wd, type P, type Scene, type View} from '@kit';
+import {held, ASIA, INDIA, mapXY, Confetti, Glow, L, LE, Layer, Motes, Pic, Place, Poof, Pop, Rays, Recap, Shimmer, Spark, Sparks, Txt, back, cl, ei, eio, eo, fly, fontFamily, kf, knock, mix, pr, proj, rnd, sn, wd, type P, type Scene, type View} from '@kit';
 import {
   AngleArc, Splash, Bubbles, Cable, Card, Cone, Gem, INK, Kid, Lumi, Mango, Mirror, N_DIAMOND, N_GLASS, N_WATER, Normal, Paint, Phone, Photo, Ray, Repeater, RingGem, Small, Soda, Split, SY, Thread, Tick, Torch,
   inside, mixc, along, at, atR, bendLine, brilliant, crit, cut, inOut, lin, outAngle, plen, popIn, tip, trace, tube,
@@ -105,8 +105,9 @@ const S0: React.FC<T> = ({t}) => {
     water = wd(0, 'water') - 0.15,
     ref = wd(0, 'refuses');
   if (t < fromW) {
-    // shot A: under the water, Meher swims in with her new torch
-    const v = fly(t, [[0, 700, 600, 1.35], [fromW, 1000, 620, 1.22]]);
+    // shot A: under the water, Meher swims in and clicks on her new torch: a burst of light, in the middle
+    const CLICK = 0.55;
+    const v = fly(t, [[0, 560, 600, 1.35], [fromW, 1000, 620, 1.22]]);
     const sx = mix(-380, 980, pr(t, 0, fromW - 0.2, eo)),
       sy = 760 + sn(t, 1.6) * 14,
       [fx, fy] = at('meher_swim', sx, sy, 560, 1330, 282);
@@ -117,9 +118,16 @@ const S0: React.FC<T> = ({t}) => {
         <Layer v={v}>
           <Shimmer t={t} y0={0} y1={300} n={60} c="#ffffff" o={0.4} />
           <ellipse cx={sx + 40} cy={1010} rx={300} ry={24} fill="#1d5a78" opacity={0.18} />
-          <Cone x={fx + 40} y={fy} a={-2} len={900} w={0.16} id="c0a" o={0.9} />
-          <Kid t={t} id="meher_swim" x={sx} y={sy} gh={560} a={sn(t, 1.6) * 2} mood="calm" lx={0.8} seed={0.3} />
-          <Torch t={t} x={fx + 26} y={fy} a={-2} s={0.62} on={1} tag={1} />
+          <Cone x={fx + 40} y={fy} a={-2} len={mix(200, 900, pr(t, CLICK, CLICK + 0.5, eo))} w={0.16} id="c0a" o={0.9 * pr(t, CLICK, CLICK + 0.15)} />
+          {t > CLICK && t < CLICK + 1.2 && <Rays x={fx + 40} y={fy} n={14} r={mix(100, 380, pr(t, CLICK, CLICK + 0.6, eo))} c="#fff6c0" o={0.5 * (1 - pr(t, CLICK + 0.5, CLICK + 1.2))} a={t * 40} />}
+          <Kid t={t} id="meher_swim" x={sx} y={sy} gh={560} a={sn(t, 1.6) * 2} mood={t > CLICK + 0.3 ? 'happy2' : 'calm'} lx={0.8} seed={0.3} />
+          <Torch t={t} x={fx + 26} y={fy} a={-2} s={0.62} on={t > CLICK ? 1 : 0} tag={1} />
+          {t > CLICK && t < CLICK + 1.2 && (
+            <g opacity={1 - pr(t, CLICK + 0.5, CLICK + 1.2)}>
+              <Glow x={fx + 40} y={fy} r={mix(60, 260, pr(t, CLICK, CLICK + 0.3, eo))} c="#ffffff" o={0.95} />
+              <Spark x={fx + 44} y={fy} r={mix(30, 110, pr(t, CLICK, CLICK + 0.25, back))} c="#ffffff" />
+            </g>
+          )}
           <Bubbles t={t} x={sx + 160} y={sy - 250} top={0} n={8} seed={1} />
         </Layer>
         <Motes t={t} n={30} c="#ffffff" o={0.45} r={3} vy={-26} />
@@ -166,7 +174,7 @@ const S0: React.FC<T> = ({t}) => {
         <NaniLounge t={t} />
         <Light t={t} th={th} len={3000} id="c0c" />
         <MeherKneel t={t} th={th} tag={1} mood="worry" />
-        <Lumi t={t} x={pos[0]} y={pos[1] + (back2 > 0 ? 0 : 0)} r={30} a={pos[2]} mood={t > ref ? 'sly' : 'happy2'} arms={t > ref ? 'cross' : 'none'} sq={bonk} tail={t > ref ? 0.6 : 1} ly={-0.6} />
+        <Lumi t={t} x={pos[0]} y={pos[1]} r={38} a={pos[2]} mood={t > ref ? 'sly' : 'happy2'} arms={t > ref ? 'cross' : 'none'} sq={bonk} tail={t > ref ? 0.6 : 1} ly={-0.6} />
       </Split>
       <Card t={t} a={wd(0, 'clear')} b={wd(0, 'torch', 2)} x={A.hit[0] - 160} y={SY - 120} s={44}>
         clear water
@@ -212,8 +220,8 @@ const S1: React.FC<T> = ({t}) => {
     [thirty - 0.2, 360, 600, 1.5],
     [mango - 0.5, 380, 650, 1.45],
     [mango + 0.3, 470, 720, 1.55],
-    [that, 520, 700, 1.4],
-    [that + 0.6, 800, 700, 1.14],
+    [that - 0.35, 560, 700, 1.38],
+    [that + 0.3, 800, 700, 1.14],
     [again, 800, 690, 1.12],
     [again + 0.5, 700, 700, 1.3],
     [LE(1) + 0.6, 680, 720, 1.36],
@@ -247,17 +255,17 @@ const S1: React.FC<T> = ({t}) => {
       <Photo id="s1p" pic="ship" x={1240} y={330} w={480} h={290} a={-5 + sn(t, 3) * 1.5} p={card} fx={1450} fy={560} zoom={1.7} />
       {card > 0.5 && (
         <g opacity={card}>
-          <circle cx={proj(v, 330, 470)[0] + 60} cy={proj(v, 330, 470)[1] - 40} r={16} fill="#fffdf6" stroke={INK} strokeWidth={4} />
-          <circle cx={proj(v, 330, 470)[0] + 130} cy={proj(v, 330, 470)[1] - 100} r={24} fill="#fffdf6" stroke={INK} strokeWidth={4} />
+          <circle cx={proj(held(v), 330, 470)[0] + 60} cy={proj(held(v), 330, 470)[1] - 40} r={16} fill="#fffdf6" stroke={INK} strokeWidth={4} />
+          <circle cx={proj(held(v), 330, 470)[0] + 130} cy={proj(held(v), 330, 470)[1] - 100} r={24} fill="#fffdf6" stroke={INK} strokeWidth={4} />
         </g>
       )}
       <Card t={t} a={thirty} b={mango - 0.3} x={1240} y={530} s={50} c="#ffd23a">
         30 years
       </Card>
-      <Card t={t} a={mango} b={that} x={proj(v, 470, 600)[0]} y={proj(v, 470, 600)[1] - 40} s={52} c="#ffd23a" r={-4}>
+      <Card t={t} a={mango} b={that} x={proj(held(v), 470, 600)[0]} y={proj(held(v), 470, 600)[1] - 40} s={52} c="#ffd23a" r={-4}>
         the prize
       </Card>
-      <Pop t={t} a={wd(1, 'cheating')} b={wd(1, 'How')} x={proj(v, 1250, 480)[0]} y={proj(v, 1250, 480)[1]} s={86} c="#ff7a5c" r={4}>
+      <Pop t={t} a={wd(1, 'cheating')} b={wd(1, 'How')} x={proj(held(v), 1250, 480)[0]} y={proj(held(v), 1250, 480)[1]} s={86} c="#ff7a5c" r={4}>
         CHEATING!
       </Pop>
     </g>
@@ -279,7 +287,7 @@ const S2: React.FC<T> = ({t}) => {
   const v0 = fly(t, [
     [a, 1500, 860, 1.5],
     [wd(2, 'straight'), 1480, 760, 1.45],
-    [comes, 1420, 420, 1.3],
+    [comes, 1420, 505, 1.3],
     [tilts - 0.2, 1400, 520, 1.25],
     [beam, 1300, 640, 1.3],
     [bends, 1120, 560, 1.55],
@@ -310,8 +318,8 @@ const S2: React.FC<T> = ({t}) => {
             {`${Math.round(out)}°`}
           </text>
         )}
-        <Lumi t={t} x={lu[0]} y={lu[1]} r={26} a={lu[2]} mood={t < tilts ? 'laugh' : 'happy2'} arms={t > comes - 0.3 && t < tilts ? 'up' : 'none'} o={pr(t, wd(2, 'straight'), wd(2, 'straight') + 0.3)} />
-        <Tick t={t} a={comes} x={A.hit[0] + 110} y={250} s={44} />
+        <Lumi t={t} x={lu[0]} y={lu[1]} r={34} a={lu[2]} mood={t < tilts ? 'laugh' : 'happy2'} arms={t > comes - 0.3 && t < tilts ? 'up' : 'none'} o={pr(t, wd(2, 'straight'), wd(2, 'straight') + 0.3)} />
+        <Tick t={t} a={comes} x={A.hit[0] + 110} y={325} s={44} />
         <QBubbles t={t} x={A.hit[0] + 330} y={SY + 220} p={pr(t, why - 0.1, why + 0.7, lin)} s={0.9} />
       </Split>
     </g>
@@ -343,7 +351,7 @@ const S3: React.FC<T> = ({t}) => {
     X0 = 250,
     X1 = 1690;
   if (t < how) {
-    const v = fly(t, [[a, 980, 590, 1.16], [quarters, 1000, 580, 1.12], [how, 1010, 580, 1.14]]);
+    const v = fly(t, [[a, 1000, 560, 1.12], [slow, 975, 570, 1.02], [quarters, 970, 575, 1.0], [how, 980, 570, 1.04]]);
     const dur = quarters + 0.25 - slow,
       g = cl((t - slow + 0.15) / dur),
       ax = mix(X0, X1, g),
@@ -365,13 +373,13 @@ const S3: React.FC<T> = ({t}) => {
             <path d={`M${X0 + (X1 + 40 - X0) * 0.75} ${WAT + 110}H${X1 + 40}`} stroke="#ffffff" strokeWidth={12} strokeLinecap="round" opacity={0.8} />
           </g>
         </Split>
-        <Card t={t} a={slow} x={proj(v, X0 + 20, AIR - 90)[0]} y={proj(v, X0 + 20, AIR - 90)[1]} s={44}>
+        <Card t={t} a={slow} x={proj(inside(v), X0 + 330, AIR - 95)[0]} y={proj(inside(v), X0 + 330, AIR - 95)[1]} s={48}>
           air
         </Card>
-        <Card t={t} a={slow + 0.15} x={proj(v, X0 + 40, WAT - 90)[0]} y={proj(v, X0 + 40, WAT - 90)[1]} s={44} c="#bdf0ff">
+        <Card t={t} a={slow + 0.15} x={proj(inside(v), X0 + 330, WAT - 95)[0]} y={proj(inside(v), X0 + 330, WAT - 95)[1]} s={48} c="#bdf0ff">
           water
         </Card>
-        <Card t={t} a={quarters} x={proj(v, X0 + (X1 - X0) * 0.75, WAT + 190)[0]} y={proj(v, X0 + (X1 - X0) * 0.75, WAT + 190)[1] - 20} s={56} c="#ffd23a">
+        <Card t={t} a={quarters} x={proj(inside(v), X0 + (X1 - X0) * 0.75, WAT + 190)[0]} y={proj(inside(v), X0 + (X1 - X0) * 0.75, WAT + 190)[1] - 20} s={56} c="#ffd23a">
           3/4 as fast
         </Card>
       </g>
@@ -487,10 +495,10 @@ const S4: React.FC<T> = ({t}) => {
     [bends, 1260, 720, 1.42],
     [at_, 1200, 700, 1.36],
     [nine + 0.3, 1060, 640, 1.45],
-    [flat + 0.2, lie[0] + 200, SY - 30, 1.58],
-    [that, lie[0] + 260, SY, 1.5],
-    [cw + 0.5, 1000, 640, 1.22],
-    [LE(4) + 0.6, 1020, 650, 1.2],
+    [flat + 0.2, lie[0] + 300, SY - 30, 1.58],
+    [that, lie[0] + 340, SY, 1.5],
+    [cw + 0.5, 1140, 640, 1.22],
+    [LE(4) + 0.6, 1150, 650, 1.2],
   ]);
   const ride = pr(t, nine + 0.3, flat, eio),
     p0 = along([A.hit, lie], ride * 560);
@@ -505,11 +513,11 @@ const S4: React.FC<T> = ({t}) => {
         <MeherKneel t={t} th={th} mood={t > flat ? 'happy2' : 'calm'} />
         <Normal x={A.hit[0]} y={SY} p={1} up={280} down={260} />
         <AngleArc x={A.hit[0]} y={SY} r={170} a0={90} a1={90 - th} c={glow > 0 ? '#ffb23a' : '#7fe3ff'} />
-        <AngleArc x={A.hit[0]} y={SY} r={200} a0={-90} a1={-90 - out} c="#ffb23a" p={1 - pr(t, nine, nine + 0.4) * 0.3} />
+        <AngleArc x={A.hit[0]} y={SY} r={200} a0={-90} a1={-90 - out} c="#ffb23a" />
         <text x={A.hit[0] - 130} y={SY + 200} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={72} fill={glow > 0 ? '#ffd23a' : '#ffffff'} stroke={INK} strokeWidth={12} paintOrder="stroke">
           {`${Math.round(th)}°`}
         </text>
-        <Lumi t={t} x={p0[0]} y={p0[1]} r={30} a={180} mood={t > wd(4, 'tired') - 0.2 ? 'worry' : 'calm'} sweat={t > flat} tail={t > flat ? 0.3 : 1} o={pr(t, nine + 0.2, nine + 0.5)} ly={-0.4} />
+        <Lumi t={t} x={p0[0]} y={p0[1]} r={36} a={180} mood={t > wd(4, 'tired') - 0.2 ? 'worry' : 'calm'} sweat={t > flat} tail={t > flat ? 0.3 : 1} o={pr(t, nine + 0.2, nine + 0.5)} ly={-0.4} />
         {t > flat &&
           [0, 1].map((i) => {
             const q = (t * 0.6 + i * 0.5) % 1;
@@ -583,8 +591,8 @@ const S5: React.FC<T> = ({t}) => {
     [noway, A.hit[0] + 20, SY + 70, 1.6],
     [mirror, A.hit[0] - 120, SY + 120, 1.35],
     [not, A.hit[0] - 80, SY + 140, 1.3],
-    [tot - 0.2, 1000, 640, 1.08],
-    [LE(5) + 0.6, 980, 640, 1.04],
+    [tot - 0.2, 960, 600, 1.0],
+    [LE(5) + 0.6, 960, 600, 1.02],
   ]);
   const v = knock(v0, t, noway, 12);
   const level = kf(t, [[not, 0], [all + 0.15, 1]], eo);
@@ -602,7 +610,7 @@ const S5: React.FC<T> = ({t}) => {
         <text x={A.hit[0] + 90} y={SY + 330} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={72} fill="#ffd23a" stroke={INK} strokeWidth={12} paintOrder="stroke" opacity={1 - pr(t, mirror, mirror + 0.4)}>
           {`${Math.round(th)}°`}
         </text>
-        <Lumi t={t} x={pos[0]} y={pos[1]} r={30} a={pos[2]} mood={t > noway ? 'shock' : 'calm'} sq={bonk} ly={t < noway ? -0.7 : 0.5} />
+        <Lumi t={t} x={pos[0]} y={pos[1]} r={36} a={pos[2]} mood={t > noway ? 'shock' : 'calm'} sq={bonk} ly={t < noway ? -0.7 : 0.5} />
         {t > noway && t < noway + 0.9 && <Sparks t={t} n={5} x={A.hit[0] - 60} y={SY - 40} w={120} h={60} r={20} />}
       </Split>
       <Card t={t} a={noway} b={surf} x={proj(inside(v), A.hit[0], SY)[0]} y={proj(inside(v), A.hit[0], SY)[1] - 150} s={54} c="#ff7a5c" fg="#ffffff">
@@ -627,45 +635,78 @@ const S5: React.FC<T> = ({t}) => {
 
 /* the sky through the round window, as Meher sees it from the floor (the painting of the pool, from below) */
 const WX = 960,
-  WY = 470;
-const Window: React.FC<{t: number; r: number; feet: number; nani: number; ring?: number}> = ({t, r, feet, nani, ring = 1}) => {
-  const k = GH / 1574, // nani squeezed into the rim
-    na = 128;
+  WY = 470,
+  NA = 114; // where Nani sits on the rim, in degrees (0 = right, 90 = down)
+/** the feet, poking into the bottom of Meher's view; `mirror` draws their reflection in the silver */
+const Feet: React.FC<{t: number; o: number; mirror?: boolean}> = ({t, o, mirror}) =>
+  o <= 0 ? null : (
+    <g opacity={o} transform={mirror ? 'translate(0 1120) scale(1 -1)' : undefined}>
+      <clipPath id={mirror ? 'feetM' : 'feet'}>
+        <rect x={1000} y={330} width={420} height={380} />
+      </clipPath>
+      <g transform={`translate(1540 1150) rotate(${-90 + sn(t, 0.6) * 6}) scale(0.95) translate(-1000 -520)`}>
+        <g clipPath={`url(#${mirror ? 'feetM' : 'feet'})`}>
+          <Pic id="meher_float" x={0} y={0} w={1400} />
+        </g>
+      </g>
+    </g>
+  );
+const Window: React.FC<{t: number; r: number; feet: number; nani: number; silver: number; ring?: number}> = ({t, r, feet, nani, silver, ring = 1}) => {
+  const k = GH / 1574,
+    sP = 0.8 + cl((r - 360) / 940) * 0.36, // the painting always covers the window: no edge of it shows
+    sr = mix(r, 1500, silver); // how far the silver has spread from the rim
   return (
     <g>
-      {/* outside the window: silver, showing the pool floor upside down */}
+      {/* outside the window: the pool floor, upside down, turning to silver */}
       <g transform={`translate(0 ${1080}) scale(1 -1)`}>
         <Pic id="deep" x={-96} y={-100} w={2112} />
       </g>
       <rect width={1920} height={1080} fill="#eef6fb" opacity={0.42} />
       <Shimmer t={t} y0={0} y1={1080} n={70} c="#ffffff" o={0.55} />
-      {feet > 0 && (
-        <g opacity={feet}>
-          <clipPath id="feet">
-            <rect x={1000} y={330} width={420} height={380} />
+      {silver > 0 && (
+        <g>
+          <clipPath id="silv">
+            <circle cx={WX} cy={WY} r={sr} />
           </clipPath>
-          <g transform={`translate(1540 1150) rotate(${-90 + sn(t, 0.6) * 6}) scale(0.95) translate(-1000 -520)`}>
-            <g clipPath="url(#feet)">
-              <Pic id="meher_float" x={0} y={0} w={1400} />
+          {/* a mirror: the reflection comes up sharp, with a cool metal sheen and glints sliding across */}
+          <g clipPath="url(#silv)">
+            <g transform={`translate(0 ${1080}) scale(1 -1)`}>
+              <Pic id="deep" x={-96} y={-100} w={2112} />
             </g>
+            <Feet t={t} o={feet * 0.85} mirror />
+            <rect x={-100} y={-100} width={2120} height={1280} fill="url(#pChrome)" opacity={0.6} />
+            {[0, 1, 2, 3].map((i) => {
+              const x = ((t * 300 + i * 650) % 2600) - 500;
+              return (
+                <g key={i}>
+                  <path d={`M${x} -100l90 0l-420 1300l-90 0Z`} fill="#ffffff" opacity={0.6} />
+                  <path d={`M${x + 130} -100l26 0l-420 1300l-26 0Z`} fill="#ffffff" opacity={0.7} />
+                </g>
+              );
+            })}
           </g>
+          {silver < 1 && <circle cx={WX} cy={WY} r={sr} fill="none" stroke="#ffffff" strokeWidth={16} opacity={0.9 * (1 - silver)} />}
         </g>
       )}
+      <Feet t={t} o={feet} />
       <clipPath id="win">
         <circle cx={WX} cy={WY} r={r} />
       </clipPath>
       <g clipPath="url(#win)">
-        <g transform={`translate(${WX} ${WY}) rotate(${sn(t, 7) * 3}) scale(${0.35 + r / 1400}) translate(-1200 -360)`}>
+        <circle cx={WX} cy={WY} r={r} fill="#9fdcff" />
+        <g transform={`translate(${WX} ${WY}) rotate(${sn(t, 7) * 3}) scale(${sP}) translate(-1000 -440)`}>
           <Pic id="pool" x={-96} y={-54} w={2112} />
         </g>
         <rect x={0} y={0} width={1920} height={1080} fill="#bfeaff" opacity={0.12} />
         {nani > 0 && (
-          <g opacity={nani} transform={`translate(${WX + Math.cos(na * DEG) * (r - 26)} ${WY + Math.sin(na * DEG) * (r - 26)}) rotate(${na - 90})`}>
-            <g transform="scale(1 0.16)">
-              <Pic id="nani_sip" x={-470 * k * 1.3} y={-1420 * k * 1.3} w={940 * k * 1.3} />
+          <g opacity={nani} transform={`translate(${WX + Math.cos(NA * DEG) * (r - 12)} ${WY + Math.sin(NA * DEG) * (r - 12)}) rotate(${NA - 90})`}>
+            <ellipse cx={0} cy={-4} rx={150} ry={16} fill="#5d6f80" opacity={0.25} />
+            <g transform={`scale(1 ${0.42 + 0.02 * sn(t, 2)})`}>
+              <Pic id="nani_sip" x={-470 * k} y={-1420 * k} w={940 * k} />
             </g>
           </g>
         )}
+        <circle cx={WX} cy={WY} r={r - 18} fill="none" stroke="#ffffff" strokeWidth={36} opacity={0.22} />
       </g>
       {ring > 0 && (
         <g opacity={ring} fill="none">
@@ -686,6 +727,7 @@ const S6: React.FC<T> = ({t}) => {
     sq = wd(6, 'squeezed'),
     nani = wd(6, 'Nani'),
     every = wd(6, 'Everywhere') - 0.1,
+    silverW = wd(6, 'silver'),
     feet = wd(6, 'feet');
   if (t < the) {
     const v = fly(t, [[a, 900, 640, 1.3], [the, 960, 700, 1.42]]);
@@ -704,30 +746,37 @@ const S6: React.FC<T> = ({t}) => {
       </g>
     );
   }
-  const r = kf(t, [[the, 1300], [sq + 0.6, 360]], eio),
-    zoom = kf(t, [[the, 1.0], [every, 1.04], [LE(6) + 0.6, 1.12]]);
+  const r = kf(t, [[the, 1300], [sq + 0.6, 360]], eio);
+  // the camera: the window forms; a push in to Nani on its rim; back out as the silver spreads
+  const P: P = [WX + Math.cos(NA * DEG) * 300, WY + Math.sin(NA * DEG) * 300];
+  const go = pr(t, nani - 0.35, nani + 0.4, eio) * (1 - pr(t, every - 0.1, every + 0.7, eio));
+  const zoom = mix(kf(t, [[the, 1.0], [every, 1.02], [LE(6) + 0.6, 1.1]]), 1.75, go),
+    fx = mix(960, P[0], go),
+    fy = mix(540, P[1], go);
+  const S = (x: number, y: number): P => [960 + (x - fx) * zoom, 540 + (y - fy) * zoom];
+  const nq = S(WX + Math.cos(NA * DEG) * 290, WY + Math.sin(NA * DEG) * 290);
   return (
     <g>
       <Paint />
-      <g transform={`translate(960 540) scale(${zoom}) rotate(${sn(t, 6) * 1.2}) translate(-960 -540)`}>
-        <Window t={t} r={r} feet={pr(t, every + 0.6, feet - 0.2)} nani={pr(t, nani - 0.3, nani + 0.2)} />
+      <g transform={`translate(960 540) scale(${zoom}) rotate(${sn(t, 6) * 1.2 * (1 - go)}) translate(${-fx} ${-fy})`}>
+        <Window t={t} r={r} feet={pr(t, every + 0.6, feet - 0.4)} nani={pr(t, nani - 0.3, nani + 0.2)} silver={pr(t, every + 0.2, silverW + 0.3, eio)} />
         <Bubbles t={t} x={1500} y={1100} top={-40} n={6} s={1.4} seed={9} />
       </g>
-      <Card t={t} a={wd(6, 'window')} b={every} x={WX} y={WY + 440} s={50}>
+      <Card t={t} a={wd(6, 'window')} b={nani - 0.4} x={WX} y={WY + 440} s={50}>
         97° of sky
       </Card>
-      {t > nani && t < every + 0.3 && (
-        <g opacity={inOut(t, nani, every + 0.3)}>
-          <path d={`M${WX + Math.cos(128 * DEG) * 360} ${WY + Math.sin(128 * DEG) * 360}L${520} ${930}`} stroke="#ffffff" strokeWidth={8} strokeLinecap="round" />
-          <Card t={t} a={nani} b={every + 0.3} x={470} y={960} s={48} c="#ffd23a">
+      {t > nani && t < every + 0.2 && (
+        <g opacity={inOut(t, nani, every + 0.2)}>
+          <path d={`M${nq[0] + 40} ${nq[1] - 70}L${nq[0] + 210} ${nq[1] - 260}`} stroke="#ffffff" strokeWidth={8} strokeLinecap="round" />
+          <Card t={t} a={nani} b={every + 0.2} x={nq[0] + 250} y={nq[1] - 300} s={56} c="#ffd23a">
             Nani
           </Card>
         </g>
       )}
-      <Card t={t} a={wd(6, 'silver')} x={1500} y={170} s={56}>
+      <Card t={t} a={silverW - 0.1} x={430} y={170} s={60}>
         silver
       </Card>
-      <Card t={t} a={feet - 0.1} x={600} y={720} s={50} c="#ffd23a" r={-6}>
+      <Card t={t} a={feet - 0.1} x={1580} y={560} s={52} c="#ffd23a" r={-4}>
         her own feet
       </Card>
     </g>
@@ -749,17 +798,20 @@ const S7: React.FC<T> = ({t}) => {
     wl = EX - (EY - SY) * Math.tan(half),
     wr = EX + (EY - SY) * Math.tan(half);
   const v = fly(t, [
-    [a, 1000, 760, 1.35],
-    [going, 1000, 700, 1.22],
-    [cannot, 980, 680, 1.18],
-    [clear, 1000, 650, 1.12],
-    [LE(7) + 0.6, 960, 620, 1.06],
+    [a, 1210, 800, 1.42],
+    [going, 1150, 720, 1.25],
+    [cannot, 972, 600, 1.04],
+    [clear, 970, 595, 1.03],
+    [LE(7) + 0.6, 965, 590, 1.02],
   ]);
+  // Lumi floats just beside her head, on the window side, and the rays start from it
+  const LX = EX - 120,
+    LY = EY - 70;
   const ray = (th: number, d: number) => {
-    const hx = EX - (EY - SY) * Math.tan(th * DEG),
+    const hx = LX - (LY - SY) * Math.tan(th * DEG),
       o = outAngle(th);
-    const end: P = o === null ? [hx - (EY - SY) * Math.tan(th * DEG), EY] : [hx - Math.sin(o * DEG) * 900, SY - Math.cos(o * DEG) * 900];
-    return {pts: [[EX, EY], [hx, SY], end] as P[], len: pr(t, d, d + 1.0, eo) * 1900, hx};
+    const end: P = o === null ? [hx - (LY - SY) * Math.tan(th * DEG), LY] : [hx - Math.sin(o * DEG) * 900, SY - Math.cos(o * DEG) * 900];
+    return {pts: [[LX, LY], [hx, SY], end] as P[], len: pr(t, d, d + 1.0, eo) * 1900, hx};
   };
   const r1 = ray(24, water - 0.3),
     r2 = ray(GRAZE, air - 0.3),
@@ -785,7 +837,7 @@ const S7: React.FC<T> = ({t}) => {
         <Ray t={t} pts={r3.pts} len={r3.len} w={7} />
         <Tick t={t} a={water + 0.5} x={r1.hx - 260} y={SY - 300} s={40} />
         {t > beyond + 0.6 && <Glow x={r3.hx} y={SY} r={90} c="#ffffff" o={0.8} />}
-        <Lumi t={t} x={EX - 40} y={EY - 30} r={26} mood={t > beyond ? 'sly' : 'happy2'} tail={0} ly={-1} arms={t > beyond + 0.6 ? 'cross' : 'none'} o={1 - cone} />
+        <Lumi t={t} x={LX} y={LY} r={36} mood={t > beyond ? 'sly' : 'happy2'} tail={0} lx={-0.5} ly={-1} arms={t > beyond + 0.6 ? 'cross' : 'none'} o={1 - cone} />
         {/* the surface flips, tile by tile */}
         {t > clear &&
           [...Array(22)].map((_, i) => {
@@ -803,10 +855,10 @@ const S7: React.FC<T> = ({t}) => {
       <Card t={t} a={a + 0.4} b={going} x={proj(inside(v), EX, EY - 190)[0]} y={proj(inside(v), EX, EY - 190)[1]} s={52} c="#ffd23a">
         97°
       </Card>
-      <Card t={t} a={wd(7, 'denser')} b={clear} x={proj(inside(v), 380, 820)[0]} y={proj(inside(v), 380, 820)[1]} s={52} c="#bdf0ff">
+      <Card t={t} a={wd(7, 'denser')} b={clear} x={330} y={850} s={56} c="#bdf0ff">
         denser
       </Card>
-      <Card t={t} a={wd(7, 'rarer')} b={clear} x={proj(inside(v), 1450, 400)[0]} y={proj(inside(v), 1450, 400)[1]} s={52}>
+      <Card t={t} a={wd(7, 'rarer')} b={clear} x={1480} y={340} s={56}>
         rarer
       </Card>
       <Pop t={t} a={mir} x={960} y={140} s={96} c="#ffd23a">
@@ -825,16 +877,16 @@ const BLOCKS = [
 const BT = 330,
   BH = 270,
   BW = 300,
-  BD = 150; // blocks on the terrace railing: top, height, width, depth of the light under the top
+  BD = 120; // blocks on the terrace railing: top, height, width, depth of the light under the top
 /** a block of a material with a light inside it: only the light inside its cone gets out of the top */
-const Block: React.FC<{t: number; x: number; n: number; fill: string; name: string; p: number; hot: number}> = ({t, x, n, fill, name, p, hot}) => {
+const Block: React.FC<{t: number; x: number; n: number; fill: string; name: string; p: number; hot: number; o?: number}> = ({t, x, n, fill, name, p, hot, o = 1}) => {
   const c = crit(n),
     sx = x,
     sy = BT + BD,
     hw = BD * Math.tan(c * DEG);
   const up = (g: number, L0: number): P => [sx + Math.sin(g * DEG) * L0, sy - Math.cos(g * DEG) * L0];
   return (
-    <g strokeLinejoin="round" opacity={cl(p * 2)} transform={`translate(${x} ${BT + BH}) scale(${0.6 + 0.4 * p}) translate(${-x} ${-BT - BH})`}>
+    <g strokeLinejoin="round" opacity={cl(p * 2) * o} transform={`translate(${x} ${BT + BH}) scale(${0.6 + 0.4 * p}) translate(${-x} ${-BT - BH})`}>
       <ellipse cx={x} cy={BT + BH + 6} rx={BW * 0.6} ry={16} fill="#5a2e1a" opacity={0.25} />
       <rect x={x - BW / 2} y={BT} width={BW} height={BH} rx={12} fill={fill} stroke={INK} strokeWidth={6} />
       {name === 'diamond' && <path d={`M${x - BW / 2} ${BT + 60}L${x - 40} ${BT}M${x + 30} ${BT}L${x + BW / 2} ${BT + 90}M${x - BW / 2} ${BT + BH - 40}L${x + 60} ${BT + BH}`} stroke="#86c3dc" strokeWidth={3} />}
@@ -848,7 +900,8 @@ const Block: React.FC<{t: number; x: number; n: number; fill: string; name: stri
           <path d={`M${sx} ${sy}L${up(d * (c + 18), BD / Math.cos((c + 18) * DEG))[0]} ${BT}L${sx + d * BD * Math.tan((c + 18) * DEG) * 2} ${sy}`} stroke="#ffffff" strokeWidth={3} fill="none" opacity={0.5} strokeDasharray="10 8" />
         </g>
       ))}
-      <AngleArc x={sx} y={sy} r={110} a0={-90} a1={-90 + c} c="#ffb23a" w={7} />
+      <path d={`M${sx} ${sy}V${BT - 70}`} stroke="#ffffff" strokeWidth={5} strokeDasharray="12 9" opacity={0.95} />
+      <AngleArc x={sx} y={sy} r={95} a0={-90} a1={-90 + c} c="#ffb23a" w={7} />
       <Glow x={sx} y={sy} r={70} c="#fff3b0" o={0.9} />
       <circle cx={sx} cy={sy} r={12} fill="#fff" stroke="#e9a530" strokeWidth={3} />
       <text x={x} y={BT + BH - 22} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={40} fill={INK}>
@@ -872,11 +925,11 @@ const S8: React.FC<T> = ({t}) => {
     wed = wd(8, 'wedding'),
     stub = wd(8, 'stubborn');
   const v = fly(t, [
-    [a, 1250, 520, 1.2],
-    [wW, 1040, 500, 1.45],
-    [wG, 1330, 500, 1.45],
-    [wD, 1600, 500, 1.5],
-    [wd(8, 'four') + 0.2, 1330, 520, 1.25],
+    [a, 1330, 520, 1.12],
+    [wW, 1060, 500, 1.27],
+    [wG, 1330, 500, 1.3],
+    [wD, 1590, 500, 1.27],
+    [wd(8, 'four') + 0.2, 1330, 520, 1.2],
     [nani, 1000, 520, 1.12],
     [wd(8, 'finger'), RING[0] + 80, RING[1] + 40, 1.5],
     [stub - 0.4, RING[0] + 30, RING[1] + 20, 1.6],
@@ -892,23 +945,23 @@ const S8: React.FC<T> = ({t}) => {
           <Glow key={i} x={x + 60} y={70 + (i % 3) * 40} r={60 + 8 * sn(t, 1.3, i * 0.2)} c="#ffd98a" o={0.7} />
         ))}
         {BLOCKS.map((b, i) => (
-          <Block key={b.name} t={t} x={b.x} n={b.n} fill={b.fill} name={b.name} p={pr(t, a + 0.2 + i * 0.25, a + 0.8 + i * 0.25, back)} hot={hotOf(b.word, i)} />
+          <Block key={b.name} t={t} x={b.x} n={b.n} fill={b.fill} name={b.name} p={pr(t, a + 0.2 + i * 0.25, a + 0.8 + i * 0.25, back)} hot={hotOf(b.word, i)} o={1 - pr(t, nani + 0.1, nani + 0.7)} />
         ))}
         {ninP > 0 && (
           <g>
             <ellipse cx={NRX + 20} cy={NRY + 6} rx={200} ry={22} fill="#5a2e1a" opacity={0.25 * ninP} />
             <g transform={`translate(${(1 - ninP) * -500} 0)`}>
+              {t > wd(8, 'ring') && <Rays x={RING[0]} y={RING[1]} n={10} r={300} c="#ffffff" o={0.3} a={t * 15} />}
               <Kid t={t} id="nani_ring" x={NRX} y={NRY} gh={NRH} mood={t > stub ? 'happy' : t > wed ? 'happy2' : 'sly'} lx={0.6} ly={-0.3} seed={0.8} />
               <RingGem t={t} x={RING[0] + 2} y={RING[1] - 4} s={0.9} shine={0.6 + pr(t, wd(8, 'ring'), wd(8, 'ring') + 0.4)} />
-              {t > stub - 0.4 && <Lumi t={t} x={RING[0] + 2} y={RING[1] - 8} r={15} mood="sly" arms="cross" tail={0} o={pr(t, stub - 0.4, stub)} />}
-              {t > wd(8, 'ring') && <Rays x={RING[0]} y={RING[1]} n={10} r={260} c="#ffffff" o={0.35} a={t * 15} />}
+              {t > stub - 0.4 && <Lumi t={t} x={RING[0] + 2} y={RING[1] - 12} r={21} mood="sly" arms="cross" tail={0} o={pr(t, stub - 0.4, stub)} />}
             </g>
           </g>
         )}
       </Place>
       <Motes t={t} n={30} c="#ffe2a0" o={0.6} r={4} vy={-10} />
       {BLOCKS.map((b, i) => {
-        const [x, y] = proj(v, b.x, BT + BH + 80);
+        const [x, y] = proj(held(v), b.x, BT + BH + 80);
         return (
           <Card key={b.name} t={t} a={wd(8, b.word) + 0.3} b={nani + 0.2} x={x} y={y} s={64} c="#ffd23a">
             {`${Math.round(crit(b.n))}°`}
@@ -965,18 +1018,30 @@ const S9: React.FC<T> = ({t}) => {
                 })}
                 {i === 0 && len > 10 && (() => {
                   const q = along(pts, len - 10);
-                  return <Lumi t={t} x={q[0]} y={q[1]} r={24} a={q[2]} mood="laugh" />;
+                  return <Lumi t={t} x={q[0]} y={q[1]} r={32} a={q[2]} mood="laugh" />;
                 })()}
               </g>
             );
           })}
-          {t > esc + 0.6 && <Rays x={960} y={top - 40} n={16} r={700} c="#ffffff" o={0.45 * pr(t, esc + 0.6, esc + 1)} a={t * 12} />}
+          {t > esc + 0.6 && (
+            // the blaze leaves through the top only: a fan of light above the table, none below
+            <g opacity={0.5 * pr(t, esc + 0.6, esc + 1)} style={{mixBlendMode: 'screen'}}>
+              {[...Array(9)].map((_, i) => {
+                const g = (-160 + i * 17.5 + sn(t, 3.2, i * 0.13) * 4) * DEG,
+                  w = 2.6 * DEG,
+                  L1 = 520 + 160 * rnd(i + 3) + 60 * sn(t, 1.4, i * 0.2);
+                return (
+                  <path key={i} d={`M960 ${top + 4}L${960 + Math.cos(g - w) * L1} ${top + Math.sin(g - w) * L1}L${960 + Math.cos(g + w) * L1} ${top + Math.sin(g + w) * L1}Z`} fill={['#fff6c8', '#ffffff', '#d9f6ff'][i % 3]} />
+                );
+              })}
+            </g>
+          )}
           {t > esc + 0.6 && <Sparks t={t} n={10} x={560} y={40} w={800} h={300} r={28} />}
         </Layer>
         <Card t={t} a={wd(9, 'mirror')} b={esc} x={1500} y={760} s={50}>
           mirror, mirror...
         </Card>
-        <Pop t={t} a={sparkle} x={960} y={150} s={110} c="#ffd23a">
+        <Pop t={t} a={sparkle} x={960} y={150} s={96} c="#ffd23a">
           SPARKLE!
         </Pop>
       </g>
@@ -1025,10 +1090,10 @@ const S9: React.FC<T> = ({t}) => {
           );
         })}
       </Place>
-      <Card t={t} a={wd(9, 'glass') + 0.1} x={proj(v, gx + 250, gy - 160)[0]} y={proj(v, gx + 250, gy - 160)[1]} s={48} c="#bfe6dc">
+      <Card t={t} a={wd(9, 'glass') + 0.1} x={proj(held(v), gx + 250, gy - 160)[0]} y={proj(held(v), gx + 250, gy - 160)[1]} s={48} c="#bfe6dc">
         glass copy
       </Card>
-      <Card t={t} a={leaks} x={proj(v, gx + 260, 900)[0]} y={proj(v, gx + 260, 900)[1]} s={50} c="#ff7a5c" fg="#ffffff">
+      <Card t={t} a={leaks} x={proj(held(v), gx + 260, 900)[0]} y={proj(held(v), gx + 260, 900)[1]} s={50} c="#ff7a5c" fg="#ffffff">
         leaks!
       </Card>
     </g>
@@ -1113,7 +1178,7 @@ const S10: React.FC<T> = ({t}) => {
         <Cable pts={shown} w={34} />
         {lay < 1 && <Glow x={shown[shown.length - 1][0]} y={shown[shown.length - 1][1]} r={50} c="#ffffff" o={0.6} />}
         {t > light && <Ray t={t} pts={beam} len={beamLen} w={8} />}
-        {t > light && beamLen > 10 && <Lumi t={t} x={head[0]} y={head[1]} r={30} a={6} mood={beamLen > 330 ? 'shock' : 'happy2'} />}
+        {t > light && beamLen > 10 &&  <Lumi t={t} x={head[0]} y={head[1]} r={36} a={6} mood={beamLen > 330 ? 'shock' : 'happy2'} />}
         {t > first && <Poof t={t} a={first} x={420} y={725} r={80} c="#ffffff" />}
         <QBubbles t={t} x={680} y={560} p={pr(t, bend - 0.2, bend + 0.5, lin)} s={1.4} />
         <Shimmer t={t} y0={0} y1={260} n={50} c="#ffffff" o={0.4} />
@@ -1245,7 +1310,7 @@ const S11: React.FC<T> = ({t}) => {
       <rect width={1920} height={1080} fill="#f4fbff" opacity={0.25} />
       <Thread t={t} c={c} w={260} clad={2.3} />
       <Ray t={t} pts={rayIn} len={pr(t, wall, wall + 1.2, lin) * 1200} w={8} />
-      <Lumi t={t} x={hx + 30} y={YW + 40} r={26} mood={t > pool ? 'shock' : 'happy2'} tail={0} ly={-1} o={pr(t, wall + 0.6, wall + 0.9)} />
+      <Lumi t={t} x={hx + 40} y={YW + 50} r={34} mood={t > pool ? 'shock' : 'happy2'} tail={0} ly={-1} o={pr(t, wall + 0.6, wall + 0.9)} />
       {slide > 0 && (
         <g transform={`translate(${mix(2300, 1460, slide)} ${YW})`}>
           <clipPath id="s11i">
@@ -1305,7 +1370,7 @@ const S12: React.FC<T> = ({t}) => {
             const ago = d - plen(tr.pts.slice(0, k + 2));
             return ago > 0 && ago < 300 ? <Spark key={k} x={h.p[0]} y={h.p[1]} r={50 * Math.sin((ago / 300) * Math.PI)} c="#ffffff" /> : null;
           })}
-          <Lumi t={t} x={head[0]} y={head[1]} r={30} a={head[2]} mood={t > b1 ? 'laugh' : 'happy2'} />
+          <Lumi t={t} x={head[0]} y={head[1]} r={36} a={head[2]} mood={t > b1 ? 'laugh' : 'happy2'} />
           {t > glance && t < and && mark && (
             <g opacity={pr(t, glance, glance + 0.4)}>
               <Normal x={mark.p[0]} y={mark.p[1]} p={1} up={0} down={170} />
@@ -1356,7 +1421,7 @@ const S12: React.FC<T> = ({t}) => {
           const ago = d - plen(tr.pts.slice(0, k + 2));
           return ago > 0 && ago < 260 ? <Spark key={k} x={h.p[0]} y={h.p[1]} r={36 * Math.sin((ago / 260) * Math.PI)} c="#ffffff" /> : null;
         })}
-        <Lumi t={t} x={head[0]} y={head[1]} r={24} a={head[2]} mood="laugh" />
+        <Lumi t={t} x={head[0]} y={head[1]} r={30} a={head[2]} mood="laugh" />
       </Layer>
       <Card t={t} a={wd(12, 'gentle')} b={corner} x={960} y={200} s={54}>
         a gentle bend
@@ -1530,7 +1595,7 @@ const S13: React.FC<T> = ({t}) => {
         <Shimmer t={t} y0={0} y1={260} n={50} c="#ffffff" o={0.4} />
       </Place>
       <Motes t={t} n={30} c="#ffffff" o={0.4} r={3} vy={-18} />
-      <Card t={t} a={wd(13, 'boxes')} x={proj(v, R[0], R[1] - 170)[0]} y={proj(v, R[0], R[1] - 170)[1]} s={50} c="#ffd23a">
+      <Card t={t} a={wd(13, 'boxes')} x={proj(held(v), R[0], R[1] - 170)[0]} y={proj(held(v), R[0], R[1] - 170)[1]} s={50} c="#ffd23a">
         booster
       </Card>
       <Small x={1880} y={1040}>not to scale</Small>
@@ -1564,7 +1629,7 @@ const S14: React.FC<T> = ({t}) => {
     AT = aim(TH);
   if (t < wins) {
     const dive = pr(t, a, aims - 0.2, eio);
-    const v = fly(t, [[a, 1300, 700, 1.3], [aims, 1250, 720, 1.25], [edge, 900, 600, 1.08], [sits, 600, 520, 1.2], [wins, 520, 500, 1.3]]);
+    const v = fly(t, [[a, 1300, 700, 1.3], [aims, 1250, 720, 1.25], [edge, 900, 600, 1.08], [sits, 800, 560, 1.08], [wins, 806, 560, 1.1]]);
     const th = kf(t, [[aims - 0.1, 60], [edge, TH]]),
       len = t < aims ? 0 : t < edge ? 0 : pr(t, edge, sits, eio) * 2200;
     const hitN = t > sits - 0.05;
@@ -1597,7 +1662,7 @@ const S14: React.FC<T> = ({t}) => {
           the edge
         </Card>
         <Pop t={t} a={sits + 0.1} x={proj(inside(v), NANI_EYE[0] + 430, NANI_EYE[1] + 40)[0]} y={proj(inside(v), NANI_EYE[0] + 430, NANI_EYE[1] + 40)[1]} s={80} c="#ffd23a" r={-6}>
-          I SEE IT!
+          SPOTTED!
         </Pop>
       </g>
     );
@@ -1642,7 +1707,7 @@ const S14: React.FC<T> = ({t}) => {
             <g transform="translate(0 196)">
               <Kid t={t} id="meher_edge" x={0} y={0} gh={330} mood="laugh" seed={0.6} ly={-0.2} />
             </g>
-            <Mango t={t} x={-58} y={-30} s={0.36} a={-10} />
+            <Mango t={t} x={at('meher_edge', 0, 196, 330, 800, 330)[0]} y={at('meher_edge', 0, 196, 330, 800, 330)[1] - 14} s={0.36} a={-10} />
           </Phone>
         </Place>
         <Card t={t} a={week + 0.2} b={perfect} x={700} y={180} s={58} c="#ffd23a" r={-3}>
@@ -1686,7 +1751,7 @@ const S14: React.FC<T> = ({t}) => {
           <clipPath id="s14f">
             <circle cx={960} cy={560} r={mix(1400, 0, pull)} />
           </clipPath>
-          <g clipPath="url(#s14f)">
+          <g clipPath="url(#s14f)" opacity={cl(mix(1400, 0, pull) / 260)}>
             <Place id="lab" v={{...vf, cx: 960}} d={0.2} />
             <rect width={1920} height={1080} fill="#eaf8ff" opacity={0.6} />
             <Layer v={vf}>
@@ -1699,7 +1764,7 @@ const S14: React.FC<T> = ({t}) => {
               <Lumi t={t} x={head[0]} y={head[1]} r={34} a={head[2]} mood="laugh" arms="wave" />
             </Layer>
           </g>
-          <circle cx={960} cy={560} r={mix(1400, 0, pull)} fill="none" stroke="#ffffff" strokeWidth={14} />
+          <circle cx={960} cy={560} r={mix(1400, 0, pull)} fill="none" stroke="#ffffff" strokeWidth={14 * cl(mix(1400, 0, pull) / 260)} opacity={cl(mix(1400, 0, pull) / 120)} />
         </g>
       )}
       <Recap
