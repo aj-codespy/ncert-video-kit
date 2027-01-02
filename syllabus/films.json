@@ -251,15 +251,17 @@
   "title": "Why Does a Bell Make Your Mouth Water?",
   "chapter": "11-kepy1-05",
   "topic": "Classical conditioning",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:27",
   "branch": "film/dinner-bell"
  },
  "dull-photo": {
   "title": "Why Is Your Photo So Dull?",
   "chapter": "9-iemr1-16",
   "topic": "Visual composition",
-  "stage": "built",
-  "branch": "film/best-box"
+  "stage": "made",
+  "length": "3:08",
+  "branch": "film/dull-photo"
  },
  "earth-stops": {
   "title": "What If Earth Stopped Spinning?",

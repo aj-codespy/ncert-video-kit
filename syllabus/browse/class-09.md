@@ -410,7 +410,7 @@
 - `9-iemr1-13` **Dance Choreography**
 - `9-iemr1-14` **Exploring the Fundamentals of Visual Arts**
 - `9-iemr1-15` **Mediums and Techniques in Visual Art**
-- `9-iemr1-16` **Visual Composition**
+- `9-iemr1-16` 🎬 **Visual Composition** · *Why Is Your Photo So Dull?*
 - `9-iemr1-17` **Branches of Visual Arts**
 
 </details>
