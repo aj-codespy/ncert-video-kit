@@ -30,7 +30,13 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Playful, tense-then-triumphant Indian school comedy instrumental for an animated film: pizzicato strings, tabla, bansuri, marimba and a soft brass section at 112 BPM in D minor moving to D major. A ticking, prowling pulse at first, quick and curious in the middle, a warm brave lift when she picks up her pencil, then a light confident finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a funny animated detective journey about one broken street lamp, no vocals, 116 BPM, D major. Pizzicato strings, light tabla and hand percussion, clarinet, marimba, whistling, upright bass. 0-10s tense match point, then a sudden soft gap; 10-32s sly small mystery; 32-85s jaunty night train and a very grand, slightly pompous office; 85-100s gentle comic trouble at home; 100-150s quick, clever, question and answer; 150-185s warm and hopeful, many small instruments joining; 185-200s held breath; 200-235s bright happy ending with one playful last note.",
+  "dips": [],
+  "from": "who-decides"
+ },
+ "done": {
+  "film": "exam-tiger",
+  "on": "2027-01-02",
+  "length": "3:09"
  }
 }
