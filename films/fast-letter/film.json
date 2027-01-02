@@ -31,5 +31,10 @@
  "music": {
   "prompt": "Driving, proud steppe adventure instrumental for an animated film: morin khuur fiddle, frame drums, galloping low strings, plucked lute and a distant horn at 116 BPM in D minor. A sly, regal opening for a vain letter, a galloping relay that keeps handing the tune from instrument to instrument, one quiet, grave passage for the cities that were destroyed, then a wide, warm major-key arrival and a light, cheeky finish. No vocals.",
   "dips": []
+ },
+ "done": {
+  "film": "fast-letter",
+  "on": "2027-01-02",
+  "length": "3:30"
  }
 }
