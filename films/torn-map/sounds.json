@@ -1,4 +1,6 @@
 [
+ {"on": "0:Tanvi", "play": "tick", "gain": 0.7},
+ {"on": "0:Tanvi", "plus": 0.05, "play": "ding", "with": [1318], "gain": 0.3},
  {"on": "0:finish", "play": "ding", "with": [988], "gain": 0.35},
  {"on": "0:finish", "plus": 0.15, "play": "pop", "with": [620], "gain": 0.35, "times": 4, "every": 0.12, "pan": -0.5},
  {"on": "0:birthday", "play": "bell", "with": [784, 1.2], "gain": 0.3, "pan": -0.6},

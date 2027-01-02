@@ -14,8 +14,8 @@ export const fade = (t: number, a: number, b: number, d = 0.3) => cl((t - a) / d
 /* ---------------- people ---------------- */
 const tan = {skin: '#d59463', brow: '#2a1812', lips: '#8a3434'};
 const PEOPLE = {
-  tanvi_think: {face: [182, 156, 27], ...tan, size: 0.9, tilt: 4},
-  tanvi_cheer: {face: [309, 205, 28], ...tan, size: 0.93},
+  tanvi_think: {face: [182, 156, 27], ...tan, size: 1.05, tilt: 4},
+  tanvi_cheer: {face: [309, 205, 28], ...tan, size: 1.06},
   tanvi_kneel: {face: [728, 262, 24], ...tan, size: 0.8, tilt: 20},
   wegener_point: {face: [457, 124, 23], skin: '#f5c09b', brow: '#4a2c1a', size: 0.78, mouth: false, tilt: 3},
   wegener_plead: {face: [390, 138, 29], skin: '#f5c099', brow: '#4a2c1a', size: 0.97, mouth: false},
@@ -318,7 +318,9 @@ export const Cake: React.FC<{t: number; x: number; y: number; s?: number; lit?: 
         const top = [-160, -170, -168, -158][i];
         return (
           <g key={i} opacity={lit}>
-            <Glow x={cx} y={top - 14} r={34} c="#ffd86a" o={0.8} />
+            <g stroke="none">
+              <Glow x={cx} y={top - 14} r={34} c="#ffd86a" o={0.8} />
+            </g>
             <path d={`M${cx} ${top - 4}q-10 -12 ${sn(t, 0.5, i * 0.3) * 3} -30q10 18 0 30z`} fill="#ffb02e" stroke="#e06a10" strokeWidth={2.5} />
           </g>
         );
@@ -570,8 +572,9 @@ export const Scissors: React.FC<{x: number; y: number; s?: number; open?: number
       <g key={k} transform={`rotate(${k * open * 16})`}>
         <path d={`M-10 ${k * -4}L230 ${k * -6}Q240 ${k * 2} 226 ${k * 8}L10 ${k * 26}Z`} fill="#e8eef6" />
         <path d={`M20 ${k * 4}L220 ${k * -2}`} stroke="#ffffff" strokeWidth={4} />
-        <ellipse cx={-80} cy={k * 34} rx={46} ry={30} fill="none" stroke={CORAL} strokeWidth={18} />
-        <ellipse cx={-80} cy={k * 34} rx={46} ry={30} fill="none" stroke={INK} strokeWidth={4} />
+        <path d={`M16 ${k * 14}L-58 ${k * -14}L-54 ${k * -36}L10 ${k * -8}Z`} fill={CORAL} />
+        <ellipse cx={-92} cy={k * -40} rx={46} ry={30} fill="none" stroke={INK} strokeWidth={26} />
+        <ellipse cx={-92} cy={k * -40} rx={46} ry={30} fill="none" stroke={CORAL} strokeWidth={17} />
       </g>
     ))}
     <circle r={10} fill="url(#brass)" />
@@ -640,11 +643,18 @@ export const Globe: React.FC<{t: number; x: number; y: number; r: number; spin: 
     </clipPath>
     <circle r={r} fill="#5ab8e8" />
     <g clipPath="url(#globe)" stroke="none">
-      {[0, 1, 2, 3, 4].map((i) => {
-        const ph = (((spin + i / 5) % 1) + 1) % 1,
-          gx = Math.cos(ph * Math.PI) * -r * 1.2;
-        const sq = Math.sin(ph * Math.PI);
-        return <ellipse key={i} cx={gx} cy={(rnd(i * 3) - 0.5) * r * 1.1} rx={r * 0.34 * sq} ry={r * (0.22 + rnd(i) * 0.25)} fill={['#9ed46a', '#ffc77a', '#b9eb8a', '#ffd36b', '#e4c4ff'][i]} />;
+      {[-1, 0].map((k) => {
+        const W = 2100,
+          off = ((((spin * W) % W) + W) % W) + k * W,
+          sc = r / 470;
+        return (
+          <g key={k} transform={`scale(${sc}) translate(${off - 300} 40)`}>
+            {NAMES.map((n) => {
+              const [, px, py] = TODAY[n];
+              return <path key={n} d={SHAPE[n]} transform={`translate(${px} ${py})`} fill={`url(#lg-${n})`} stroke="#2a5a7a" strokeWidth={6} />;
+            })}
+          </g>
+        );
       })}
     </g>
     <circle r={r} fill="url(#ball)" />
@@ -698,7 +708,7 @@ export const Card: React.FC<{t: number; a: number; b?: number; x: number; y: num
 }) => {
   if (t < a || t > b) return null;
   const p = pr(t, a, a + 0.35, back) * (1 - pr(t, b - 0.2, b, eio)),
-    w = [...children].reduce((n, ch) => n + (/[MW]/.test(ch) ? 0.95 : /[il.,:'1 ]/.test(ch) ? 0.34 : /[A-Z0-9]/.test(ch) ? 0.74 : 0.6), 0) * s + s * 1.1;
+    w = [...children].reduce((n, ch) => n + (/[MW]/.test(ch) ? 0.95 : /[il.,:'1 ]/.test(ch) ? 0.34 : /[A-Z0-9]/.test(ch) ? 0.74 : 0.6), 0) * s + s * 1.5;
   return (
     <g transform={`translate(${x} ${y + sn(t, 3.3) * 3}) rotate(${r + sn(t, 4.1) * 0.6}) scale(${p})`}>
       <rect x={-w / 2 + 6} y={-s * 0.82 + 8} width={w} height={s * 1.64} rx={s * 0.4} fill="#3a1206" opacity={0.22} />
