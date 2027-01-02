@@ -11,8 +11,21 @@
  "concepts": [
   "The word भी, meaning also"
  ],
- "mustSay": ["मैं भी", "हाथी भी बैठेगा"],
- "pauses": {"default": 0.7, "6": 2.2},
- "music": {"shared": "parade"},
- "video": "1-ahsr1-04-v1"
+ "mustSay": [
+  "मैं भी",
+  "हाथी भी बैठेगा"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "6": 2.2
+ },
+ "music": {
+  "shared": "parade"
+ },
+ "video": "1-ahsr1-04-v1",
+ "done": {
+  "film": "main-bhi",
+  "on": "2027-01-02",
+  "length": "1:21"
+ }
 }
