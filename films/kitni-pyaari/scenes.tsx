@@ -245,7 +245,7 @@ const Says: React.FC<{t: number; at: [number, number]; text: string; sign: strin
 /** the ride: the bear on the elephant's back */
 const Duo: React.FC<{t: number; x: number; y: number; flip?: boolean; look: Dir; hop?: number; talk?: [number, number]}> = ({t, x, y, flip, look, hop, talk}) => (
   <g>
-    <Bear t={t} x={x + (flip ? 128 : -128)} y={y - 218} flip={flip} look={look} eyes="wide" mouth="smile" talk={talk} hop={hop !== undefined ? hop + 0.08 : undefined} high={52} shade={0} />
+    <Bear t={t} x={x + (flip ? 128 : -128)} y={y - 218} flip={flip} look={look} eyes="wide" mouth="smile" talk={talk} hop={hop} high={46} shade={0} />
     <Ele t={t} x={x} y={y} flip={flip} look={look} hop={hop} high={46} talk={talk} />
   </g>
 );
@@ -286,7 +286,7 @@ const S1: React.FC<{t: number}> = ({t}) => {
     <Meadow t={t} sun={up} sunMood={[[0, 'happy'], [one, 'proud']]} shots={[[L(1) - 1, 1000, 520, 1.15], [up + 0.4, 1000, 520, 1.25], [wow, 860, 600, 1.55], [ele, 660, 590, 1.5], [says, 640, 570, 1.5], [one, 800, 520, 1.25], [L(2), 840, 520, 1.3]]}>
       <Ele t={t} walk={[[wow - 0.9, -260], [ele + 0.1, 400]]} y={912} pose={[[0, 'stand'], [thinks, 'sit'], [says - 0.1, 'stand']]} look={[[0, 'front'], [thinks, 'up'], [says, 'upfront'], [one, 'me']]} hop={one - 0.1} high={50} talk={[says, LE(1)]} />
       <Bear t={t} x={815} look={[[0, 'upfront'], [ele, 'back'], [says, 'back'], [one + 0.2, 'me']]} eyes={[[0, 'wide'], [one + 0.2, 'open']]} mouth={[[0, 'line'], [up, 'o'], [ele, 'smile'], [one, 'line']]} arms={[[[0, -40], [wow - 0.1, 8], [one + 0.1, -44]], [[0, 40], [wow - 0.1, -8], [one + 0.1, 44]]]} hop={wow - 0.1} a={t > one + 0.2 ? 0 : -4} talk={[wow, wow + 0.6]} />
-      <Snail t={t} walk={[[7, 560, 962], [16, 610, 962]]} />
+      <Snail t={t} walk={[[7, 590, 937], [16, 640, 937]]} />
       <Say t={t} at={[wow, ele + 0.25]} x={1040} y={470} to={[915, 690]} text="कितना!" />
       <Say t={t} at={[thinks, says - 0.1]} x={690} y={330} to={[520, 560]} think text="1, 2, 3?" />
       <Say t={t} at={[one - 0.1, L(2)]} x={640} y={330} to={[560, 590]} text="1" size={110} />
@@ -326,8 +326,8 @@ const S2: React.FC<{t: number}> = ({t}) => {
       <Branch t={t} wind={oh - 0.1} count={n} />
       <Ele t={t} walk={[[wow - 0.6, 330], [n[0] - 0.1, at(0)], [n[1] - 0.45, at(0)], [n[1] - 0.05, at(1)], [n[2] - 0.3, at(1)], [n[2], at(2)]]} y={925} look={[[0, 'front'], [leaves, 'upfront'], [stop - 0.2, 'up']]} eyes={[[0, 'open'], [oh, 'wide']]} hop={stop - 0.1} high={40} talk={[n[0], LE(2)]} />
       <Bear t={t} walk={[[L(2) - 0.4, 420], [tall - 0.1, 800]]} y={950} look={[[0, 'front'], [tall - 0.1, 'upfront'], [leaves, 'front'], [oh, 'me'], [stop, 'upfront']]} eyes={[[0, 'open'], [tall - 0.1, 'wide'], [leaves, 'open']]} mouth={[[0, 'smile'], [tall, 'o'], [leaves, 'line']]} arms={[[[0, -40], [wow - 0.1, 8], [leaves + 0.3, -42]], [[0, 40], [wow - 0.1, -8], [leaves + 0.3, 42]]]} a={kf(t, [[tall - 0.1, 0], [tall + 0.3, -13], [leaves, -11], [leaves + 0.4, 0]])} hop={wow - 0.05} talk={[wow, wow + 0.5]} />
-      <Snail t={t} walk={[[15, 1010, 985], [24, 1060, 985]]} />
-      <Say t={t} at={[wow, leaves + 0.1]} x={990} y={440} to={[880, 690]} text="कितना!" />
+      <Snail t={t} walk={[[15, 1010, 942], [24, 1060, 942]]} />
+      <Say t={t} at={[wow, leaves - 0.45]} x={990} y={440} to={[880, 690]} text="कितना!" />
     </Stage>
   );
 };
@@ -365,7 +365,7 @@ const S4: React.FC<{t: number}> = ({t}) => {
         </g></g>
         {t > jump + 0.3 && <ellipse rx={74 + sn(t, 0.8) * 8} ry={13} fill="none" stroke="#fff" strokeWidth={5} />}
       </g>
-      <Says t={t} at={[cold, L(5) + 0.3]} text="कितनी ठंडी नदी!" sign="ी" x={760} y={370} size={126} />
+      <Says t={t} at={[cold, L(5) + 0.3]} text="कितनी ठंडी नदी!" sign="ी" x={715} y={370} size={120} />
     </Meadow>
   );
 };
@@ -376,12 +376,12 @@ const S5: React.FC<{t: number}> = ({t}) => {
     <Meadow t={t} shots={[[L(5) - 1, 600, 620, 1.5], [eyes, 480, 625, 1.85], [ah - 0.1, 470, 625, 1.9], [ask, 660, 600, 1.45], [you, 700, 590, 1.4], [L(6), 720, 570, 1.5]]}>
       <Ele t={t} x={410} y={912} look={[[0, 'front'], [eyes, 'me'], [ah, 'front']]} eyes={[[0, 'open'], [eyes, 'wide']]} big={ease([[0, 1], [eyes + 0.3, 1.38], [ask, 1.05]], t, 0.35)} hop={[ah, love]} high={60} talk={[ah, LE(5)]} dance={[you + 0.1, L(6)]} />
       <Bear t={t} x={850} flip look={[[0, 'front'], [you, 'me']]} eyes={[[0, 'open'], [ask, 'wide'], [love, 'shut']]} mouth={[[0, 'line'], [you, 'smile']]} arms={[[[0, -44], [you, 8]], [[0, 44], [you, -8]]]} hop={[no, no + 0.45]} high={46} dance={[love, L(6)]} />
-      <Snail t={t} walk={[[34, 640, 968], [42, 690, 968]]} />
+      <Snail t={t} walk={[[34, 640, 937], [42, 690, 937]]} />
       {['1', '2', '3'].map((q, i) => {
         const a = ah + 0.15 + i * 0.13, d = Math.max(0, t - a), k = Math.min(1, d / 0.75), b = Math.max(0, d - 0.75);
         return b > 1.1 ? null : <text key={q} x={430 + i * 80 + (i - 0.4) * 130 * d} y={b ? 930 - Math.abs(Math.sin(b * 5)) * 90 * Math.exp(-b * 2) : 462 + 468 * k * k} transform={`rotate(${d * 90 * (i - 0.5)} ${430 + i * 80 + (i - 0.4) * 130 * d} ${462 + 468 * k * k})`} textAnchor="middle" fontWeight={800} fontFamily={fontFamily} fontSize={92} fill={RED} stroke="#fff" strokeWidth={12} paintOrder="stroke" opacity={pr(t, L(5) + 0.1, L(5) + 0.4) * (1 - pr(b, 0.7, 1.1))}>{q}</text>;
       })}
-      <Word t={t} text={[[0, '?'], [you, '!']]} x={650} y={440} size={210} c={RED} show={ask - 0.1} jump={[[no, 0], [no + 0.45, 0], [love, 0]]} />
+      <Word t={t} text={[[0, '?'], [you, '!']]} x={650} y={485} size={200} c={RED} show={ask - 0.1} jump={[[no, 0], [no + 0.45, 0], [love, 0]]} />
       <Puffs t={t} at={[love, L(6) - 0.6]} x={760} y={560} text="heart" />
     </Meadow>
   );
@@ -420,7 +420,7 @@ const S7: React.FC<{t: number}> = ({t}) => {
   const fly = wd(7, 'तितली'), sit = wd(7, 'बैठी'), you = wd(7, 'तुम'), one = wd(7, 'कितना'), two = wd(7, 'कितनी'), wait = LE(7) + 0.5,
     r = pr(t, sit - 0.2, sit + 0.2),
     x = kf(t, [[L(7) - 0.4, 1350], [fly + 0.3, 960], [wd(7, 'हाथी'), 620], [sit, TX]]) + sn(t, 1.3) * 40 * (1 - r),
-    y = kf(t, [[L(7) - 0.4, 330], [fly + 0.3, 560], [wd(7, 'हाथी'), 400], [sit, TY - 26]]) + sn(t, 0.8) * 26 * (1 - r);
+    y = kf(t, [[L(7) - 0.4, 590], [fly + 0.3, 540], [wd(7, 'हाथी'), 400], [sit, TY - 26]]) + sn(t, 0.8) * 26 * (1 - r);
   return (
     <Meadow t={t} shots={[[L(7) - 1, 860, 560, 1.35], [fly + 0.3, 800, 560, 1.45], [sit, 660, 590, 1.9], [you, 700, 560, 1.5], [one, 765, 510, 1.36], [L(8), 765, 515, 1.4]]}>
       <Ele t={t} x={420} y={912} look={[[0, 'upfront'], [sit, 'front'], [you, 'me'], [wait + 0.8, 'front']]} eyes={[[0, 'open'], [fly, 'wide'], [you, 'open'], [wait + 0.8, 'cross']]} shake={wait + 1} />
@@ -447,7 +447,7 @@ const S8: React.FC<{t: number}> = ({t}) => {
       <Bear t={t} x={850} flip look={[[0, 'upfront'], [but, 'front'], [not, 'me']]} eyes={[[0, 'wide']]} mouth={[[0, 'o'], [fly + 0.6, 'smile'], [sneeze, 'line'], [not, 'smile']]} arms={[[[0, 5], [ele, -35], [sneeze, 14]], [[0, -5], [ele, 35], [sneeze, -14]]]} talk={[ki, ele - 0.1]} hop={ki} high={40} brow={[[0, 0], [sneeze, 1]]} />
       <Word t={t} tile="card" text="कितना सुंदर" size={66} x={345} y={t < ki ? 400 : 400 + 1500 * (t - ki) ** 2} a={(t - ki) * 30 * (t > ki ? 1 : 0)} hot={['ा', 2]} show={[0, ki + 0.8]} />
       {t < ki && <Word t={t} tile="card" text="कितनी सुंदर" size={66} x={880} y={400} hot={['ी', 2]} />}
-      <Says t={t} at={[ki, ele + 0.3]} text="कितनी सुंदर तितली!" sign="ी" x={790} y={400} size={118} />
+      <Says t={t} at={[ki, ele + 0.3]} text="कितनी सुंदर तितली!" sign="ी" x={640} y={390} size={108} />
     </Meadow>
   );
 };
@@ -475,8 +475,8 @@ const S9: React.FC<{t: number}> = ({t}) => {
       <Glow x={1455} y={735} r={130 + sn(t, 2) * 6} c="#ffc46b" o={0.75} />
       <Snail t={t} k={0.8} walk={[[62, 800, 880], [71, 850, 880]]} />
       <Act t={t} walk={[[L(9) - 0.5, 200], [ran, 560], [w[3] + 0.2, 1020], [all + 0.4, 1150], [nap, 1180], [L(10) + 0.3, 1260]]} y={930} w={BH * 0.6} h={BH} gait="waddle">
-        <Bear t={t} x={0} y={0} shade={0} look={[[0, 'front'], [w[0] - 0.1, 'up'], [all, 'front']]} eyes={[[0, 'open'], [but - 0.2, 'half'], [nap + 0.35, 'shut'], [nap + 0.9, 'half']]} mouth={[[0, 'smile'], [but, 'line'], [nap, 'yawn'], [nap + 0.9, 'line']]} arms={[[[0, 8], [but, -46]], [[0, -8], [but, 46]]]} talk={[w[0], all + 0.4]} a={kf(t, [[but, 0], [nap + 0.5, 6]])} />
         {w.map((a, i) => <Idea key={i} t={t} i={i} a={a} tired={but - 0.2} />)}
+        <Bear t={t} x={0} y={0} shade={0} look={[[0, 'front'], [w[0] - 0.1, 'up'], [all, 'front']]} eyes={[[0, 'open'], [but - 0.2, 'half'], [nap + 0.35, 'shut'], [nap + 0.9, 'half']]} mouth={[[0, 'smile'], [but, 'line'], [nap, 'yawn'], [nap + 0.9, 'line']]} arms={[[[0, 8], [but, -46]], [[0, -8], [but, 46]]]} talk={[w[0], all + 0.4]} a={kf(t, [[but, 0], [nap + 0.5, 6]])} />
       </Act>
       <Puffs t={t} at={[nap + 0.2, L(10)]} x={1330} y={600} text="Z" size={60} />
     </Stage>
@@ -538,8 +538,8 @@ const S10: React.FC<{t: number}> = ({t}) => {
           return <path key={i} transform={`translate(${x} ${y}) rotate(${-70 + rnd(i * 7) * 140}) scale(1.5)`} d="M0 -40Q24 -10 0 34Q-24 -10 0 -40Z" fill={['#8fc656', '#6fae4b', '#c8d65a', '#e0b84c'][i % 4]} stroke="#4f7d35" strokeWidth={3} />;
         })}
       </g>
-      <Snail t={t} walk={[[70, 1150, 985], [84, 1215, 985]]} flip={false} />
-      <Say t={t} at={[says, asks - 0.2]} x={1020} y={440} to={[985, 745]} text="कितनी प्यारी!" size={66} />
+      <Snail t={t} walk={[[70, 1110, 918], [84, 1175, 918]]} flip={false} />
+      <Say t={t} at={[says, asks - 0.2]} x={1020} y={440} to={[1035, 735]} text="कितनी प्यारी!" size={66} />
       <Say t={t} at={[who, slept - 0.1]} x={960} y={330} to={[720, 440]} text="कौन, दुनिया?" size={60} />
       <Puffs t={t} at={[nod + 1.3, end + 1.2]} x={900} y={690} text="Z" size={54} />
       <Puffs t={t} at={[end + 1.2, end + 2.2]} x={690} y={330} text="heart" size={50} />
