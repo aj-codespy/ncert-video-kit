@@ -1,0 +1,36 @@
+{
+ "title": "How Did She Know Your Number?",
+ "chapter": "8-hegp2-06",
+ "topic": "Number tricks explained with algebra",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "zJrRUu1KEcKH8qdpNaPJ",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "A letter stands for any number",
+  "Following a trick step by step as an algebraic expression",
+  "Simplifying an expression so the number cancels",
+  "Building a trick that gives the number back"
+ ],
+ "mustSay": [
+  "letter",
+  "algebraic expression",
+  "simplified",
+  "algebra",
+  "whole number"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for an elegant, very funny animated whodunit about a broken vase, no vocals, 108 BPM, G minor to G major. Pizzicato strings, clarinet, harpsichord, light marimba, upright bass, brushed drums, small hand percussion. 0-6s a glittering harp, then one sudden stop; 6-28s a polite detective waltz with a ticking clock; 28-60s sly and light, tiptoe pizzicato; 60-75s a mock-heroic jungle hunt with hand drums; 75-114s curious and bright, clarinet and marimba in conversation; 114-138s wide and floating, then a quick domino run; 138-150s suspicious, low strings and one clarinet; 150-161s thinner and thinner, then silence; 161-183s a proud, tender little violin waltz; 183-193s playful, a wink; 193-212s a grand entrance, held breath, harp again; 212-226s warm and clear; 226-240s the detective waltz whole and sunny, one last tiptoe note.",
+  "dips": [],
+  "from": "who-tells"
+ }
+}

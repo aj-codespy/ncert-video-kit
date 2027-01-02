@@ -1,0 +1,37 @@
+{
+ "title": "What Is Your Heart Slamming Shut?",
+ "chapter": "11-kebo1-15",
+ "topic": "The heart, its valves and double circulation",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "vYENaCJHl4vFKNDYPr8y",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Four rooms of the heart: atria and ventricles",
+  "One-way valves make lub and dub",
+  "Double circulation: lungs, then body",
+  "The pacemaker and cardiac output"
+ ],
+ "mustSay": [
+  "atria",
+  "ventricles",
+  "valves",
+  "double circulation",
+  "pacemaker",
+  "cardiac output"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for two cucumber slices at a luxury spa, 100 BPM, F major. Spa harp and singing bowls that keep turning into light bossa nova, marimba drops, upright bass, flute. 0-30s a tiny kitchen mystery, then perfect calm; 30-45s calm again, but one theme is thin and wobbly; 45-100s inside the cell: many small drops in rhythm; 100-135s swap: the two themes change places; 135-180s wider and warm; 180-220s everything clicks, peace, then one grain of salt.",
+  "dips": [],
+  "from": "salad-puddle"
+ }
+}

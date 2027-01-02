@@ -1,0 +1,110 @@
+{
+ "palette": "sea turquoise, white cotton, marigold, terracotta, rose dawn and warm silver; luminous Gujarat light",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three different people; each looks the same in every drawing. NAINA: a modern Indian girl of thirteen, shoulder-length black hair, a cobalt-blue linen dress, white sneakers. KAMALA: a village girl of eleven in 1930, two oiled plaits with red ribbons, a marigold-yellow long skirt and white blouse, bare feet. THE WALKER: a thin old man seen ONLY from behind, shaved head, white cotton shawl over his shoulders and white dhoti to the knees, a tall bamboo walking stick, simple sandals. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "naina_box",
+     "draw": "Naina facing the viewer, holding a tiny closed silver box on her open palm at chest height, looking down at it"
+    },
+    {
+     "name": "naina_table",
+     "draw": "Naina sitting side-on facing right as if at a dinner table, one arm reaching forward"
+    },
+    {
+     "name": "kamala_tree",
+     "draw": "Kamala sitting on an invisible branch facing the viewer, legs dangling, one hand shading her brow"
+    },
+    {
+     "name": "kamala_run",
+     "draw": "Kamala running side-on facing right, plaits flying, happy"
+    },
+    {
+     "name": "kamala_stir",
+     "draw": "Kamala side-on facing right, bending over and stirring a pot with a long wooden spoon"
+    },
+    {
+     "name": "walker_back",
+     "draw": "The Walker seen from directly behind, striding away with his bamboo stick, shawl moving"
+    },
+    {
+     "name": "marcher_a",
+     "draw": "an Indian man in white cotton clothes and white cap seen from behind, striding away, cloth bag on his shoulder"
+    },
+    {
+     "name": "marcher_b",
+     "draw": "an Indian woman in a white saree with a red border seen from behind, striding away, carrying a small clay pot on her hip"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "home",
+     "inset": 0.03,
+     "draw": "an elegant modern Indian living and dining room in soft evening gold light seen straight on: art, plants, an open steel safe door in the wall at the far left, a long EMPTY dining table across the bottom third"
+    },
+    {
+     "name": "ashram",
+     "inset": 0.03,
+     "draw": "a peaceful riverside ashram of simple white cottages under big trees at rose dawn, a sandy road leading away into the distance, EMPTY road across the bottom half"
+    },
+    {
+     "name": "village",
+     "inset": 0.03,
+     "draw": "a bright Gujarati village street of 1930 seen from under a huge banyan tree, whitewashed houses with coloured doors, garlands, a long road into the distance, EMPTY dusty street across the bottom third, no people"
+    },
+    {
+     "name": "shore",
+     "inset": 0.03,
+     "draw": "the wide flat seashore of Dandi at glowing sunrise: turquoise sea, pale wet sand with white crusts of natural salt, pink sky, completely EMPTY"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "saltland",
+     "inset": 0.03,
+     "draw": "a grain of salt magnified into a landscape: giant clear and white glass-like cubes glowing in turquoise and rose light, stretching to the horizon"
+    },
+    {
+     "name": "mansion",
+     "inset": 0.03,
+     "draw": "a grand cold-looking viceroy's office seen straight on, white columns, huge polished desk across the bottom third, tall windows with harsh white light, a big EMPTY map-shaped pale panel on the wall, no people, no writing, no flags"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a simple, spotless village kitchen of 1930 lit by warm firelight and moonlight: clay stove, brass pots shining, EMPTY swept floor across the bottom third"
+    },
+    {
+     "name": "coast",
+     "inset": 0.03,
+     "draw": "a high bird's-eye view of a long curving Indian coastline at golden morning, beaches, palm trees, dozens of tiny threads of white smoke rising from cooking fires all along the shore, sparkling sea"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "title": "How Do You Add Two Squares of Barfi?",
+ "chapter": "8-hegp2-02",
+ "topic": "The Baudhayana-Pythagoras theorem",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "zJrRUu1KEcKH8qdpNaPJ",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Adding sides does not add areas",
+  "The diagonal doubles a square",
+  "Squares on the two short sides together equal the square on the hypotenuse",
+  "It needs a right angle"
+ ],
+ "mustSay": [
+  "diagonal",
+  "right angle",
+  "hypotenuse",
+  "Baudhayana"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Festive, comic Indian wedding instrumental for an animated film: shehnai, dhol, clarinet, harmonium and bouncing strings at 112 BPM in G major. Bickering and playful at first, curious in the middle, grand and dancing at the end. No vocals.",
+  "dips": []
+ }
+}

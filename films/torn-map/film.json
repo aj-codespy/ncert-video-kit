@@ -1,0 +1,37 @@
+{
+ "title": "Who Tore the Map of the World?",
+ "chapter": "11-kegy2-04",
+ "topic": "Continental drift and its evidence",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "KpkcVNSAebGT2vy7uBUA",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Evidence that the continents were once joined",
+  "Pangaea and Panthalassa",
+  "Why Wegener's continental drift was rejected",
+  "Convection currents and sea floor spreading move the continents"
+ ],
+ "mustSay": [
+  "continental drift",
+  "Pangaea",
+  "placer deposits",
+  "tillite",
+  "convection currents",
+  "sea floor spreading"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, elegant detective comedy in an old Indian house, no vocals, 108 BPM, D major. Pizzicato strings, clarinet, bassoon, celesta, upright piano, light brushed snare, soft tabla, a little teacup ting as a motif. 0-9s a polite butler, dry and exact, one ting; 9-40s curious, a clock ticking gently underneath; 40-65s wide-eyed and sparkling, a rising waltz, then a comic splash and a stop; 65-100s warm and sunny, light hand drums, a breath of sea air; 100-130s very stiff and correct on bassoon, slowly emptier, then one sly pause; 130-160s sly and thoughtful, plucked strings leaning to one side; 160-195s the detective theme, one instrument joins for each clue, brighter each time; 195-215s calm and clear, celesta; 215-240s tiptoe, held breath, a clock strikes, then a joyful sweeping waltz; 240-262s tender piano, the butler motif again, now warm, ending on one clean chord and one teacup ting.",
+  "dips": [],
+  "from": "two-guests"
+ }
+}

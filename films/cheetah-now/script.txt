@@ -1,0 +1,15 @@
+This cheetah has just been given a speeding ticket. Eighty six kilometres an hour, past a sign that says thirty. Will she pay? No. She intends to fight it.
+Her name is Laila. She was chasing a sun hat blown off a tourist. The fine is two thousand rupees. But Laila does not have pockets.
+Inspector Meera Joshi has the photo. You set off at seven exactly, says Meera. This is three seconds later. Laila studies it. With respect, Inspector, in this picture I am not moving.
+She has a point. A perfect photo is one instant, and in one instant nothing can go anywhere. So how can anything have a speed right now? A Greek called Zeno asked this about an arrow, two and a half thousand years ago. Laila has read him. Twice.
+Meera does not argue. Speed needs two moments, she says. Luckily, this camera takes a thousand pictures a second.
+At three seconds, you had run thirty six metres. At four, sixty four. So, twenty eight metres in one second. That is your average speed.
+Objection, says Laila. I was speeding up. At four seconds I was faster than at three. An average is not now. Fair, says Meera. So she brings the second photo closer.
+A tenth of a second later, she is two point four four metres on. That is twenty four point four metres a second. Still an average, says Laila. Closer. A hundredth gives twenty four point zero four. A thousandth, twenty four point zero zero four.
+Twenty eight. Twenty four point four. Twenty four point zero four. They are creeping towards one number, slower and slower, never stepping past it.
+But Laila has one last trick. Look backwards, she says. I was slower before. So Meera tries photos from before. A tenth before gives twenty three point six. A hundredth before, twenty three point nine six. They climb towards the same number. Laila is surrounded.
+Photos after lead to the right hand limit. Photos before, to the left hand limit. When they agree, that number is the limit. Twenty four. And that limit of average speeds, as the gap shrinks, is the speed at that instant. Instantaneous speed.
+But notice what never happens. The gap never becomes zero. Zero metres in zero seconds tells you nothing. Zeno was right that an instant has no movement in it. He just looked for speed in the wrong place. It lives in where the averages are heading.
+And Laila's distance follows a rule. Four times the time, times the time again. So her speed follows a rule too. Eight times the time. That is the derivative. At three seconds, eight threes are twenty four.
+Twenty four metres a second. Times three point six, that is eighty six point four kilometres an hour. The ticket was right. Laila looks at it a long time. Then she offers to pay in sun hats.
+The lodge has framed the photo for its hall. Under it, the label says, Perfectly still. Eighty six kilometres an hour.

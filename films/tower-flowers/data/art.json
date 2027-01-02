@@ -1,0 +1,82 @@
+{
+ "zara_stand": [
+  636,
+  1272,
+  "webp"
+ ],
+ "zara_sight": [
+  690,
+  1272,
+  "webp"
+ ],
+ "zara_back": [
+  748,
+  1256,
+  "webp"
+ ],
+ "zara_shout": [
+  740,
+  1354,
+  "webp"
+ ],
+ "zara_write": [
+  911,
+  956,
+  "webp"
+ ],
+ "zara_sip": [
+  587,
+  1312,
+  "webp"
+ ],
+ "man_cut": [
+  926,
+  1292,
+  "webp"
+ ],
+ "man_wait": [
+  708,
+  1346,
+  "webp"
+ ],
+ "square": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "market": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "rooftop": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "evening": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lakeside": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "himalaya": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "stonewall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "towerdetail": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

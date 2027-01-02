@@ -1,0 +1,110 @@
+{
+ "palette": "fresh birch white, moss teal, honey gold, plum, sky blue and robin red; misty bright mornings",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same person in every drawing. INSPECTOR IYER: a brilliant, stylish Indian woman detective of about forty-five with a neat grey-streaked bob, a long plum-coloured coat over a honey-gold silk saree, small round glasses, polished brown boots, a brass magnifying glass often in her hand. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "enter",
+     "draw": "side-on facing right, striding in, coat flying, one hand in her pocket"
+    },
+    {
+     "name": "magnify",
+     "draw": "side-on facing right, bending forward and looking closely through a magnifying glass held in front of her"
+    },
+    {
+     "name": "think",
+     "draw": "facing the viewer, one hand on her chin, other arm folded across her body"
+    },
+    {
+     "name": "ask",
+     "draw": "side-on facing right, crouching, leaning forward, one hand cupped behind her ear as if listening to something tiny"
+    },
+    {
+     "name": "wash",
+     "draw": "facing the viewer, holding a tiny brush in one hand and looking at something small in the palm of the other"
+    },
+    {
+     "name": "hide",
+     "draw": "side-on facing right, crouching low and very still, holding binoculars to her eyes"
+    },
+    {
+     "name": "aha",
+     "draw": "facing the viewer, one finger raised high, other hand on her hip"
+    },
+    {
+     "name": "close",
+     "draw": "facing the viewer, closing a small notebook with both hands, calm"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "palewood",
+     "inset": 0.03,
+     "draw": "a bright misty birch and oak wood in England at early morning, pale tree trunks covered in white and silver lichen, bluebells, sunbeams, one very large pale trunk at the right third, EMPTY path across the bottom quarter"
+    },
+    {
+     "name": "sootwood",
+     "inset": 0.03,
+     "draw": "the same kind of wood with trunks blackened by soot, but in clear bright morning light with golden mist, far away brick factory chimneys with smoke, one very large black trunk at the right third, EMPTY path across the bottom quarter"
+    },
+    {
+     "name": "museum",
+     "inset": 0.03,
+     "draw": "an elegant sunlit museum study seen straight on: tall windows, wooden cabinets with many small EMPTY glass drawers, a wide EMPTY table across the bottom third, no writing"
+    },
+    {
+     "name": "town",
+     "inset": 0.03,
+     "draw": "a lively 1890 English mill town in bright morning sun seen from a hill: brick chimneys, bridges, river, trees, EMPTY grassy foreground across the bottom quarter"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bark_light",
+     "inset": 0.03,
+     "draw": "a close, large-scale painting of pale tree bark covered in white, silver and mint lichen, soft sunlight, filling the whole picture"
+    },
+    {
+     "name": "bark_dark",
+     "inset": 0.03,
+     "draw": "a close, large-scale painting of soot-black tree bark with plum and blue highlights in bright sunlight, filling the whole picture"
+    },
+    {
+     "name": "field",
+     "inset": 0.03,
+     "draw": "a sunny modern farm field with neat rows of golden crops, blue sky, EMPTY earth path across the bottom third"
+    },
+    {
+     "name": "cleanwood",
+     "inset": 0.03,
+     "draw": "a fresh modern spring wood after rain, trunks pale again with new lichen, brilliant green and gold light, blue sky, EMPTY path across the bottom quarter"
+    }
+   ]
+  }
+ ]
+}

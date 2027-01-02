@@ -1,0 +1,110 @@
+{
+ "palette": "marigold orange, turmeric yellow, cobalt sky, rose sandstone, white and fresh leaf-teal; brilliant festival sunshine",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two people who look the same in every drawing. ZARA: a quick, bright Indian girl of fifteen with long curly black hair tied with a yellow scarf, a cobalt-blue short kurta, white jeans, orange sneakers, a small white satchel. FLOWER MAN: a jolly Indian man of sixty with white hair and moustache, a crisp white kurta, a marigold-orange waistcoat, round spectacles, a big pair of brass scissors on his belt. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "zara_stand",
+     "draw": "Zara facing the viewer, head tilted back looking up at something very high, one hand on her hip"
+    },
+    {
+     "name": "zara_sight",
+     "draw": "Zara side-on facing right, one hand holding a thin straw to her eye pointing up at an angle, other hand supporting it"
+    },
+    {
+     "name": "zara_back",
+     "draw": "Zara side-on facing right, walking backwards to the left, looking up, one arm out for balance"
+    },
+    {
+     "name": "zara_shout",
+     "draw": "Zara facing the viewer, one arm shot up with the palm out as if shouting stop"
+    },
+    {
+     "name": "zara_write",
+     "draw": "Zara crouching side-on facing right, writing on the ground with chalk"
+    },
+    {
+     "name": "zara_sip",
+     "draw": "Zara facing the viewer, relaxed, holding a glass of juice with a straw to her mouth"
+    },
+    {
+     "name": "man_cut",
+     "draw": "the Flower Man side-on facing left, holding big open scissors in front of him, about to cut"
+    },
+    {
+     "name": "man_wait",
+     "draw": "the Flower Man facing the viewer, arms full of a big heap of marigold garlands"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "square",
+     "inset": 0.03,
+     "draw": "a grand sunny Indian town square seen straight on from ground level, colourful old buildings, bunting, trees, a wide EMPTY stone floor across the bottom third and a wide EMPTY gap of blue sky in the middle where a tower could stand, no tower, no people"
+    },
+    {
+     "name": "market",
+     "inset": 0.03,
+     "draw": "a bright flower market street seen side-on: heaps of marigolds and roses, awnings, a chai stall at the left, EMPTY stone ground across the bottom third, no people"
+    },
+    {
+     "name": "rooftop",
+     "inset": 0.03,
+     "draw": "a sunny rooftop cafe terrace above an old Indian town seen side-on, white tables, plants, big sky at the right, EMPTY tiled floor across the bottom third"
+    },
+    {
+     "name": "evening",
+     "inset": 0.03,
+     "draw": "the same kind of grand square at golden early evening with thousands of small lamps and flower carpets, EMPTY middle, glowing sky, no tower, no people"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lakeside",
+     "inset": 0.03,
+     "draw": "a still blue palace lake seen side-on with a narrow stone bank at the right, water lilies, bright sky, EMPTY"
+    },
+    {
+     "name": "himalaya",
+     "inset": 0.03,
+     "draw": "a breathtaking clear view from green plains of the far-off snowy Himalaya in brilliant morning light, one highest peak in the middle, EMPTY meadow across the bottom third"
+    },
+    {
+     "name": "stonewall",
+     "inset": 0.03,
+     "draw": "a sunlit rose sandstone wall and pavement, very plain and smooth, filling the picture, EMPTY, for chalk drawings"
+    },
+    {
+     "name": "towerdetail",
+     "inset": 0.03,
+     "draw": "a tall sky-blue background with soft clouds seen looking up, two flags fluttering at the very bottom edge, otherwise EMPTY"
+    }
+   ]
+  }
+ ]
+}

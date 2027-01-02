@@ -1,0 +1,106 @@
+{
+ "palette": "burgundy, saffron, royal blue, ivory, polished brass and warm candle gold; Copenhagen sunshine and lamplit evenings",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two men of the year 1820 and one girl of today, drawn in the same style and at one scale. OERSTED: a lively Danish professor of forty-two with swept-back light brown hair going grey at the temples, long sideburns, bright curious eyes, a well-cut burgundy tailcoat with brass buttons, an ivory waistcoat, a crisp white cravat, dark trousers and polished black shoes. HENRIK: his student, a slim young man of nineteen with tousled dark blond hair, a royal blue tailcoat, a mustard-yellow waistcoat, a white shirt and a loosely tied cravat. ANAYA: a confident Indian girl of fifteen with long black hair in a neat high ponytail, a saffron-yellow cotton kurta with fine white embroidery, slim white trousers, a plum dupatta draped over one shoulder and white sneakers. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "oersted_teach",
+     "draw": "Oersted standing side-on facing right, mid-lecture, his right hand raised high with the index finger pointing up, his left hand resting open on his waistcoat, mouth open as if speaking"
+    },
+    {
+     "name": "oersted_peer",
+     "draw": "Oersted side-on facing right, bent forward from the waist, staring hard at something low in front of him, both hands empty and resting on his knees, eyebrows raised in astonishment"
+    },
+    {
+     "name": "oersted_think",
+     "draw": "Oersted facing the viewer, his right hand cupping his chin, his left arm folded across his body under the right elbow, eyes looking sideways, deep in thought"
+    },
+    {
+     "name": "oersted_joy",
+     "draw": "Oersted facing the viewer, both arms flung up and wide with open empty hands, laughing with delight, one foot lifted off the floor"
+    },
+    {
+     "name": "henrik_yawn",
+     "draw": "Henrik facing the viewer, yawning enormously with his eyes shut, his left hand covering his open mouth, his right arm stretched up and back"
+    },
+    {
+     "name": "anaya_thumb",
+     "draw": "Anaya facing the viewer, her right hand held up in front of her chest in a loose fist with the thumb pointing straight up, her left hand empty at her side, a small sly smile, eyes on her fist"
+    },
+    {
+     "name": "anaya_turn",
+     "draw": "Anaya side-on facing left, half turned back towards the viewer in surprise, her left hand raised open beside her face, her right hand empty and relaxed, eyebrows up"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lecture",
+     "inset": 0.03,
+     "draw": "an elegant university lecture room of the year 1820 seen straight on, on a warm evening full of light: tall arched windows glowing gold, rows of polished wooden benches rising at the back, brass candle chandeliers, cream and burgundy walls, a long EMPTY polished wooden demonstration table across the lower middle"
+    },
+    {
+     "name": "ship",
+     "inset": 0.03,
+     "draw": "the sunlit wooden deck of a handsome old sailing ship seen side-on, white sails, brass rails, rope coils, sparkling blue sea with white spray, bright sky with tall clouds, an EMPTY stretch of deck across the bottom third"
+    },
+    {
+     "name": "library",
+     "inset": 0.03,
+     "draw": "a grand two-storey library of the year 1820 seen straight on, an upper gallery with a carved balcony and a lower floor, tall shelves of red and blue leather books on both floors, a spiral staircase at one side, warm sunlight through high windows, EMPTY floor space in the middle of both storeys"
+    },
+    {
+     "name": "lab",
+     "inset": 0.03,
+     "draw": "a bright private study laboratory of the year 1820 seen side-on in summer daylight: glass jars, brass instruments and books on shelves along the back wall, a large window with blue sky, a big EMPTY wooden workbench across the lower half"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "orchard",
+     "inset": 0.03,
+     "draw": "a sunny apple orchard seen side-on, rows of trees heavy with red apples, soft grass, a wooden fence and distant hills under a blue sky, a wide EMPTY lawn across the middle and bottom"
+    },
+    {
+     "name": "paris",
+     "inset": 0.03,
+     "draw": "a magnificent gilded academy hall in Paris of the year 1820 seen straight on, marble columns, painted ceiling, red velvet seats in a curve, crystal chandeliers blazing with light, an EMPTY parquet floor across the bottom third"
+    },
+    {
+     "name": "exam",
+     "inset": 0.03,
+     "draw": "a bright, modern, premium Indian school examination hall seen from the front at desk height, neat rows of empty white desks fading back, tall windows with morning sun, potted palms, a big clock high on the wall with no numbers, EMPTY space in the front middle"
+    },
+    {
+     "name": "home",
+     "inset": 0.03,
+     "draw": "an elegant modern Indian apartment living room seen straight on in warm afternoon light, ivory sofa with saffron and plum cushions, brass lamps, carved wooden door at one side, a sleek speaker on a shelf, city view through glass, an EMPTY polished floor across the bottom third"
+    }
+   ]
+  }
+ ]
+}

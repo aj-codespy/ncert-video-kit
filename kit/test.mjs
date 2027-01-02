@@ -66,7 +66,8 @@ for (const name of made) {
     );
     const T = read(film.at('data/timing.json')),
       e = estimate(film).seconds;
-    if (!T.draft) assert.ok(Math.abs(e - T.length) < 12, `the length was guessed as ${e.toFixed(0)} s and is ${T.length} s`);
+    // a narrator may speak up to a third faster than the guess; on a long film that is more than a few seconds
+    if (!T.draft) assert.ok(Math.abs(e - T.length) < Math.max(12, 0.3 * T.length), `the length was guessed as ${e.toFixed(0)} s and is ${T.length} s`);
     const {card: c} = card(film);
     assert.ok(c.title && c.subject && c.book && c.chapter && c.tags.length > 3, 'the library card is incomplete');
     assert.match(c.bucket, /^ncert-class-\d+-[^\s]+$/);

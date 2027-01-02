@@ -1,0 +1,77 @@
+{
+ "kapoor_sit": [
+  710,
+  1245,
+  "webp"
+ ],
+ "kapoor_stand": [
+  755,
+  1385,
+  "webp"
+ ],
+ "bhalla_smile": [
+  1013,
+  1425,
+  "webp"
+ ],
+ "bhalla_bow": [
+  859,
+  1279,
+  "webp"
+ ],
+ "bhalla_shock": [
+  608,
+  1333,
+  "webp"
+ ],
+ "zoya_point": [
+  782,
+  1306,
+  "webp"
+ ],
+ "zoya_sit": [
+  720,
+  1021,
+  "webp"
+ ],
+ "lounge": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lobby": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "reception": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "corridor": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "steps": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "clinic": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "study": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "press": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

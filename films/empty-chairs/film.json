@@ -1,0 +1,37 @@
+{
+ "title": "How Do You Describe a Guest Who Has Not Arrived?",
+ "chapter": "11-kech1-03",
+ "topic": "Mendeleev’s periodic table and its gaps",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "MgKG6W05zBkvXijkNguO",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Mendeleev's periodic law: properties repeat in order of atomic weight",
+  "Similar elements share a group",
+  "Gaps that predicted gallium and germanium",
+  "The modern periodic law: atomic number puts iodine after tellurium"
+ ],
+ "mustSay": [
+  "atomic weight",
+  "periodic",
+  "eka aluminium",
+  "eka silicon",
+  "atomic number",
+  "modern periodic law"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, elegant birthday lunch comedy, no vocals, 106 BPM, D major. Light chamber jazz: clarinet, pizzicato strings, brushed snare, upright bass, celesta, small paintbrush-on-canvas swishes. 0-26s a confident strolling tune that stops, puzzled, whenever nobody smiles back; 26-52s tiptoe bass, curious, one tiny woodblock like an eyebrow; 52-88s busy and comic, a list that gets longer and longer; 88-104s warm and simple, celesta alone at first; 104-148s a gentle journey through childhood in which each new instrument adds one stroke, family, school, playground, cinema; 148-158s open and free; 158-178s far too proper, a stiff little march, ending in two dry notes and silence; 178-206s soft, wide and respectful, strings and celesta, no national or folk colour; 206-226s ticking, then nearly nothing, one held note; 226-246s the strolling tune comes back and this time everybody joins in, a short silence, and one clean final chord.",
+  "dips": [],
+  "from": "queue-lesson"
+ }
+}

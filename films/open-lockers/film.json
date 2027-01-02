@@ -1,0 +1,36 @@
+{
+ "title": "Which Lockers Stay Open?",
+ "chapter": "8-hegp1-01",
+ "topic": "Perfect squares and the odd number of factors",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "9PvnT6XRzlljoaDG6Knu",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "The factors of a number",
+  "Factors come in pairs",
+  "Only perfect squares have an odd number of factors",
+  "The square root is the factor paired with itself"
+ ],
+ "mustSay": [
+  "factors",
+  "perfect square",
+  "square root",
+  "odd number",
+  "prime"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, dry-witted school sports comedy, no vocals, 120 BPM, D major. Hand claps, light snare rolls, plucky electric bass, marimba, bright brass stabs, a little dholak. 0-12s a proud fanfare that deflates; 12-35s neat and confident, ticking like a stopwatch; 35-60s a drive that keeps stopping dead, then starting again from nothing; 60-85s wide and gliding, one long smooth line; 85-115s clever plucked strings, counting on fingers; 115-150s comic failure, bassoon and slipping rhythm; 150-172s warm and curious, a quiet spark of hope; 172-205s building, claps getting tighter; 205-222s full speed, brass and dholak, never pausing; 222-250s a relaxed, gliding lunch-time groove that ends on one clean final chord.",
+  "dips": [],
+  "from": "lost-relay"
+ }
+}

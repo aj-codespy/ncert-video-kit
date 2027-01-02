@@ -1,0 +1,106 @@
+{
+ "palette": "ruby red, rose gold, champagne ivory, sapphire blue and warm lamp gold; glowing festive hotel lamps in the evening, bright sunshine by day",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One girl and one man, drawn in the same style and at the same scale. TARA: a sharp, confident Indian girl of fifteen with long wavy black hair in a loose side braid, a coral and gold silk pyjama set with piping, a soft lilac cashmere shawl over her shoulders, rose-gold velvet slippers. MR BOSE: a tall, calm, kind Indian hotel night manager in his fifties, neat silver hair and a trim silver moustache, gold-rimmed spectacles, a deep maroon bandhgala jacket with gold buttons and a crisp white pocket square, navy trousers, polished brown shoes. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "tara_phone",
+     "draw": "Tara standing facing the viewer, cross and sleepy, her right hand raised to her ear with the fingers curled as if holding a phone, her left hand on her hip"
+    },
+    {
+     "name": "tara_count",
+     "draw": "Tara side-on facing right, her right hand raised in front of her counting on open fingers, her left hand under her chin, thinking hard"
+    },
+    {
+     "name": "tara_chest",
+     "draw": "Tara facing the viewer, both open hands pressed flat on the middle of her chest, eyes wide, astonished and delighted"
+    },
+    {
+     "name": "tara_sleep",
+     "draw": "Tara lying asleep on her back seen side-on, head at the left, eyes closed, a small smile, both hands folded on her stomach, shawl over her legs"
+    },
+    {
+     "name": "bose_bow",
+     "draw": "Mr Bose side-on facing left, a polite small bow, his right hand flat on his chest, his left arm folded behind his back"
+    },
+    {
+     "name": "bose_show",
+     "draw": "Mr Bose facing the viewer, smiling warmly, his right arm sweeping out wide to the side with an open palm as if presenting a grand room, his left hand behind his back"
+    },
+    {
+     "name": "bose_listen",
+     "draw": "Mr Bose side-on facing right, leaning forward from the waist, listening carefully with his head tilted, his right hand held out low and open in front of him, his left hand cupped beside his ear"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "suite",
+     "inset": 0.03,
+     "draw": "a luxurious hotel suite on a warm festive evening seen straight on, brightly lit by many glowing golden lamps and fairy lights: a big carved bed with ivory and ruby cushions at the left, silk curtains, a festive lit city glowing through tall windows, EMPTY carpet across the bottom third and EMPTY space in the middle"
+    },
+    {
+     "name": "lobby",
+     "inset": 0.03,
+     "draw": "the grand lobby of a heritage hotel in bright morning sunshine seen side-on: a polished wooden front desk at the right, a crystal chandelier, marble floor with a ruby rug, tall arched windows, EMPTY marble floor across the left half and bottom third"
+    },
+    {
+     "name": "corridor",
+     "inset": 0.03,
+     "draw": "a long, elegant hotel corridor on a warm festive evening seen side-on, brightly lit by glowing golden wall lamps between a row of tall carved wooden doors, a deep red carpet with a gold border, EMPTY carpet across the bottom third"
+    },
+    {
+     "name": "avenue",
+     "inset": 0.03,
+     "draw": "a wide, sunny, elegant city boulevard seen side-on: tree-lined pavement, cream colonial buildings with balconies, flower stalls, a fountain far away, blue sky, EMPTY pavement across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "house",
+     "inset": 0.03,
+     "draw": "a grand, warm-coloured four-room building cut open like a doll's house seen straight on: two small elegant rooms upstairs and two large tall rooms downstairs, a solid ivory wall running down the middle from roof to floor, rose and cream walls, chandeliers, EMPTY floors and EMPTY wide openings in the ceilings between the floors"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a vast, tall, empty ballroom seen straight on in warm rose and gold, high curved ceiling with a wide EMPTY opening at the top centre and a wide EMPTY archway at the right, polished floor, sunlight, EMPTY middle"
+    },
+    {
+     "name": "roof",
+     "inset": 0.03,
+     "draw": "a bright rooftop garden spa high above a city seen side-on: airy white canopies, potted palms, rippling pale blue pool at the right, a huge clear sky full of soft light, EMPTY wooden deck across the bottom third"
+    },
+    {
+     "name": "clock",
+     "inset": 0.03,
+     "draw": "a small, elegant, sunlit clock room high in a tower seen straight on: big polished brass gears and a round glowing clock face on the back wall, a velvet stool, warm wood panels, EMPTY floor across the bottom third"
+    }
+   ]
+  }
+ ]
+}

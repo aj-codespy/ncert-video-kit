@@ -30,6 +30,8 @@ const frame = (v: View, d: number, free = false) => {
     Y = 588 - 540 / z;
   return {z, cx: 960 + cl((v.cx - 960) * d, -X, X), cy: 540 + cl((v.cy - 540) * d, -Y, Y)};
 };
+/** the camera as a Place really uses it: held back where the painting ends. To put a label on something inside a <Place>, use proj(held(v), x, y) */
+export const held = (v: View, d = 1): View => frame(v, d);
 /** a painted place behind the action; it never shows its own edge */
 export const Place: React.FC<{id: string; v: View; d?: number; op?: number; children?: any}> = ({id, v, d = 0.4, op, children}) => {
   const f = frame(v, d);

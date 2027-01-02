@@ -1,0 +1,82 @@
+{
+ "anaya_order": [
+  863,
+  1307,
+  "webp"
+ ],
+ "anaya_despair": [
+  650,
+  1307,
+  "webp"
+ ],
+ "anaya_taste": [
+  618,
+  1305,
+  "webp"
+ ],
+ "anaya_wow": [
+  514,
+  1278,
+  "webp"
+ ],
+ "rahmat_stand": [
+  484,
+  1319,
+  "webp"
+ ],
+ "rahmat_throw": [
+  807,
+  1293,
+  "webp"
+ ],
+ "rahmat_turn": [
+  670,
+  1289,
+  "webp"
+ ],
+ "rahmat_offer": [
+  595,
+  1318,
+  "webp"
+ ],
+ "kitchen": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "party": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "yard": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bucket": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "iceface": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "icecave": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "snowroad": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "sweetshelf": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

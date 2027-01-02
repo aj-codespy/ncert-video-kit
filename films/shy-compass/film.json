@@ -1,0 +1,37 @@
+{
+ "title": "What Made the Compass Look Away?",
+ "chapter": "10-jesc1-12",
+ "topic": "The magnetic field of an electric current",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "tTZ0TVc9Q1bbWngiduLK",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "An electric current makes a magnetic field",
+  "The field lines round a straight wire are rings",
+  "The right-hand thumb rule gives the direction",
+  "A coil with a current acts like a bar magnet"
+ ],
+ "mustSay": [
+  "magnetic field",
+  "current",
+  "field lines",
+  "right-hand thumb rule",
+  "solenoid",
+  "electromagnet"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a polite detective story in a glasshouse, 104 BPM, F minor to F major. Harpsichord, pizzicato strings, clarinet, soft timpani, vibraphone. 0-30s two innocent faces; 30-80s careful clues, one instrument each; 80-105s a masked ball with one unmasked guest; 105-140s waiting, buds, a slow drum; 140-155s the reveal; 155-210s morning light, honest and warm, a small curtsey.",
+  "dips": [],
+  "from": "hidden-white"
+ }
+}

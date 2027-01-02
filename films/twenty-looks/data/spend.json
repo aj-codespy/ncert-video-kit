@@ -1,0 +1,37 @@
+[
+ {
+  "what": "pictures: people",
+  "cost": 0.14689,
+  "at": "2026-12-27T12:23:12.533Z"
+ },
+ {
+  "what": "pictures: places",
+  "cost": 0.13818,
+  "at": "2026-12-27T12:23:13.750Z"
+ },
+ {
+  "what": "pictures: worlds",
+  "cost": 0.14322,
+  "at": "2026-12-27T12:23:17.353Z"
+ },
+ {
+  "what": "cloud stills",
+  "cost": 0.00249,
+  "at": "2026-12-27T15:04:32.732Z"
+ },
+ {
+  "what": "cloud stills",
+  "cost": 0.00056,
+  "at": "2026-12-27T15:14:38.215Z"
+ },
+ {
+  "what": "cloud stills",
+  "cost": 0.00021,
+  "at": "2026-12-27T15:25:22.473Z"
+ },
+ {
+  "what": "cloud render",
+  "cost": 0.27546,
+  "at": "2026-12-27T15:47:09.331Z"
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "title": "Why Does a Bell Make Your Mouth Water?",
+ "chapter": "11-kepy1-05",
+ "topic": "Classical conditioning",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Pairing a neutral sound with an unconditioned stimulus makes a conditioned stimulus",
+  "Extinction and spontaneous recovery",
+  "Generalisation and discrimination",
+  "Delayed and backward conditioning"
+ ],
+ "mustSay": [
+  "unconditioned stimulus",
+  "conditioned stimulus",
+  "conditioned response",
+  "extinction",
+  "spontaneous recovery",
+  "generalisation"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a dry, warm comedy about a very strict grandmother who inspects a very small kitchen, no vocals, 108 BPM, F major. Light chamber jazz with an Indian touch: pizzicato strings, clarinet, bansuri, soft tabla, upright bass, celesta, small wooden spoon and teacup taps. 0-20s proud and scandalised, a tiptoe march with a handbag; 20-45s wide and curious, then tender and steady, never sad; 45-65s a small bow to the past, then a cheeky clarinet for the cook; 65-85s two comic refusals, paper snips, a little deflation; 85-105s a sly discovery, then one silent second; 105-137s neat and precise, a clockwork groove, two clicks and a warm chord as the ring closes; 137-168s a door opens, a polite waltz, one tiny celesta note alone; 168-200s one instrument becomes two, then four, then eight, a joyful growing round; 200-213s a comic wedding band that stops short; 213-223s calm and honest, soft bansuri; 223-240s full, homely, happy tune passed from one instrument to the next, ending on one clean chord and a single spoon tap.",
+  "dips": [],
+  "from": "borrowed-page"
+ }
+}

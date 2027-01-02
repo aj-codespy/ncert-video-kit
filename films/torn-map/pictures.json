@@ -1,0 +1,106 @@
+{
+ "palette": "cobalt blue, coral, maroon velvet, ivory, Persian red and gold, ocean blue and warm sandstone; bright Mumbai sea light",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three people, drawn in the same style and at one scale. TANVI: a bright, confident Indian girl of fifteen, a high glossy ponytail with a coral band, a cobalt-blue linen kurta with fine white embroidery at the neck, slim cream trousers, coral leather flats. DADAJI: her grandfather, a tall, elegant retired geologist of seventy, neat silver hair and short silver beard, round gold spectacles, an ivory silk kurta under a maroon velvet waistcoat with gold buttons, brown leather sandals. WEGENER: a slim European scientist of about thirty in the 1910s, short dark hair with a side parting, a neat moustache, a camel-brown tweed three-piece suit with a burgundy silk tie and a white collar, polished brown boots. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "tanvi_kneel",
+     "draw": "Tanvi kneeling on the floor, side-on facing right, leaning forward, both palms flat and low in front of her as if pressing a big puzzle piece into place, concentrating"
+    },
+    {
+     "name": "tanvi_think",
+     "draw": "Tanvi standing facing the viewer, weight on one leg, right hand on her chin, left hand on her hip, one eyebrow up, unconvinced"
+    },
+    {
+     "name": "tanvi_cheer",
+     "draw": "Tanvi standing facing the viewer, both fists raised high in triumph, mouth open in a grin"
+    },
+    {
+     "name": "dadaji_chair",
+     "draw": "Dadaji sitting comfortably in a carved rosewood armchair with a maroon cushion, side-on facing left, legs crossed, right index finger raised as if making a point, left hand resting on the armrest"
+    },
+    {
+     "name": "dadaji_stand",
+     "draw": "Dadaji standing facing the viewer, both hands clasped behind his back, one eyebrow raised, a small amused smile"
+    },
+    {
+     "name": "wegener_point",
+     "draw": "Wegener standing side-on facing right, leaning forward eagerly, right arm stretched out pointing ahead at something at chest height, left hand open at his side"
+    },
+    {
+     "name": "wegener_plead",
+     "draw": "Wegener standing facing the viewer, both palms open in front of him, shoulders raised, pleading to be believed, earnest face"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "library",
+     "inset": 0.03,
+     "draw": "a grand sunlit library in an old Mumbai sea-facing apartment seen side-on: tall teak bookshelves, brass globe stand, arched windows full of bright sea light, potted palms, a rich red and gold Persian rug across an EMPTY polished wooden floor in the bottom third"
+    },
+    {
+     "name": "rug",
+     "inset": 0.03,
+     "draw": "a rich red, gold and royal blue Persian rug on warm teak floorboards seen straight down from above, morning sunlight falling across it in a soft stripe, EMPTY plain centre of the rug"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a grand old European lecture hall of 1912 seen straight on from the speaker's floor: curved rows of empty polished wooden seats rising up, brass lamps, tall bright windows, a large clean blackboard with nothing written on it, EMPTY wooden stage across the bottom"
+    },
+    {
+     "name": "ice",
+     "inset": 0.03,
+     "draw": "the vast Greenland ice sheet seen side-on under a clear pale blue sky, a low golden sun, wind-carved snow ridges, a tiny red flag far away, EMPTY white snow across the bottom half"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "coast",
+     "inset": 0.03,
+     "draw": "a bright tropical West African beach seen side-on: tall coconut palms, a river winding out of golden hills into the sea, sand glittering with tiny gold sparkles, deep blue sea, EMPTY sand across the bottom third"
+    },
+    {
+     "name": "lagoon",
+     "inset": 0.03,
+     "draw": "a warm prehistoric shallow coastal lagoon seen side-on in bright sunshine: clear golden-brown water, giant ferns and tree ferns on the banks, sandbars, a hazy sea far away, EMPTY shallow water across the middle and bottom"
+    },
+    {
+     "name": "cliff",
+     "inset": 0.03,
+     "draw": "a sunlit sandstone cliff in the forested hills of central India seen straight on: warm red, cream and ochre rock layers in stripes, a thick band of jumbled boulders and pebbles set in grey rock at the base, a waterfall at one side, EMPTY flat rocky ground in front"
+    },
+    {
+     "name": "seabed",
+     "inset": 0.03,
+     "draw": "the deep floor of the Atlantic Ocean seen side-on, lit by bright blue shafts of light from above: a long range of underwater mountains along the back, a deep valley crack in the middle glowing warm orange, EMPTY open water across the middle"
+    }
+   ]
+  }
+ ]
+}

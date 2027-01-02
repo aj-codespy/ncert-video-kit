@@ -1,0 +1,106 @@
+{
+ "palette": "terracotta brick, sandstone gold, lapis blue, saffron, plum and ivory; clear Sindh sunshine and warm museum spotlight",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One woman and one man, drawn in the same style and at one scale. TARA BOSE: a sharp, calm Indian police inspector in her early thirties, a sleek low bun, small gold studs, a tailored mustard-yellow trench coat over a crisp white shirt, navy trousers, tan ankle boots. MR SETHI: a plump, grand Indian museum director of about sixty, a neat silver moustache, round gold spectacles, a plum-purple velvet bandhgala jacket with gold buttons, cream trousers, a magenta pocket square, polished brown shoes. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "tara_stand",
+     "draw": "Tara standing facing the viewer, weight on one leg, left hand in her coat pocket, right hand raised at shoulder height with fingers curled as if holding something small, calm and amused"
+    },
+    {
+     "name": "tara_crouch",
+     "draw": "Tara side-on facing right, crouched low on one knee, peering at the ground, right hand reaching down with the palm open, left hand resting on her knee"
+    },
+    {
+     "name": "tara_point",
+     "draw": "Tara side-on facing left, striding, right arm stretched out pointing ahead with one finger, left hand at her side, eyes bright as she spots a clue"
+    },
+    {
+     "name": "tara_think",
+     "draw": "Tara three-quarter view facing right, one hand on her chin, the other arm folded across her waist, thinking hard"
+    },
+    {
+     "name": "sethi_proud",
+     "draw": "Mr Sethi standing facing the viewer, chest out, both arms spread wide with open palms as if presenting something magnificent, beaming"
+    },
+    {
+     "name": "sethi_worry",
+     "draw": "Mr Sethi standing three-quarter view facing left, both hands clasped together at his chest, eyebrows up, anxious"
+    },
+    {
+     "name": "sethi_faint",
+     "draw": "Mr Sethi side-on facing right, leaning back dramatically, the back of his left hand pressed to his forehead, right hand on his heart, overcome"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "gallery",
+     "inset": 0.03,
+     "draw": "a grand, brand-new museum gallery seen straight on: polished pale stone floor, deep plum walls, one golden spotlight shining down on an EMPTY round velvet-topped plinth in the middle, tall windows with sunlight at the sides, nothing on the plinth"
+    },
+    {
+     "name": "citadel",
+     "inset": 0.03,
+     "draw": "a bright reconstruction of an ancient Indus city seen side-on from a distance: a high mound with a raised mud-brick platform and a brick wall on the left, flat-roofed baked-brick houses of the town spread out lower on the right, a wide river and blue sky, EMPTY open ground across the bottom third"
+    },
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "a long, dead-straight ancient baked-brick street seen side-on in bright sunshine, plain windowless house walls along the back, a neat brick drain channel running along the street edge covered by a row of loose flat bricks, EMPTY brick paving across the bottom third"
+    },
+    {
+     "name": "house",
+     "inset": 0.03,
+     "draw": "the sunny inner courtyard of a large ancient Indus brick house seen straight on: a round brick well, a small brick-paved bathing floor with a drain hole leading to the wall, a wooden stair to the roof, blue sky above, EMPTY courtyard floor in the middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a huge, plain, roofless ancient brick hall seen straight on in strong sunlight: rows of thick brick walls and bare floor, long shadows, absolutely nothing inside, EMPTY floor across the bottom half"
+    },
+    {
+     "name": "dig",
+     "inset": 0.03,
+     "draw": "a clean, sunlit archaeological excavation seen side-on: neat square trenches with string grids and plain wooden pegs, white canvas sunshades, sieves and brushes on a trestle table at the far right, golden earth, EMPTY trench floor across the middle"
+    },
+    {
+     "name": "archive",
+     "inset": 0.03,
+     "draw": "an elegant museum archive seen straight on: tall walnut cabinets with glass fronts and soft lamps, rows of small trays and boxes, a long leather-topped reading table in the foreground, warm light, EMPTY table top and EMPTY space in front of it"
+    },
+    {
+     "name": "market",
+     "inset": 0.03,
+     "draw": "a busy-looking but empty ancient Indus bazaar street seen side-on in morning sun: brick shop fronts with awnings in saffron and lapis cloth, clay jars, baskets of beads, a wooden counter with a balance pan, EMPTY street across the bottom third"
+    }
+   ]
+  }
+ ]
+}

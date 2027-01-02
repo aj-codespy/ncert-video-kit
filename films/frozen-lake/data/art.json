@@ -1,0 +1,77 @@
+{
+ "tara_feed": [
+  1004,
+  1260,
+  "webp"
+ ],
+ "tara_lower": [
+  582,
+  1356,
+  "webp"
+ ],
+ "tara_explain": [
+  650,
+  1368,
+  "webp"
+ ],
+ "tara_sit": [
+  929,
+  1286,
+  "webp"
+ ],
+ "bhalla_boast": [
+  1100,
+  1368,
+  "webp"
+ ],
+ "bhalla_quiet": [
+  507,
+  1360,
+  "webp"
+ ],
+ "sultan_swim": [
+  1400,
+  692,
+  "webp"
+ ],
+ "lake": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "jetty": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lounge": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "kitchen": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "under": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bottom": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "party": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "library": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

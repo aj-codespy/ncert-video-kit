@@ -1,0 +1,35 @@
+{
+ "title": "Who Painted the Moths Black?",
+ "chapter": "12-lebo1-06",
+ "topic": "Natural selection",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "KpkcVNSAebGT2vy7uBUA",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Variation is already there",
+  "It is inherited",
+  "Some survive more often",
+  "Populations change, individuals do not"
+ ],
+ "mustSay": [
+  "natural selection",
+  "genes",
+  "population",
+  "survive",
+  "lichen"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Elegant, witty detective instrumental for an animated nature mystery: bass clarinet, pizzicato strings, harpsichord, soft bongos and flute at 98 BPM in A minor turning to A major. Tiptoeing curiosity, a clever twist in the middle, sunlit reveal, calm wise ending. No vocals.",
+  "dips": []
+ }
+}

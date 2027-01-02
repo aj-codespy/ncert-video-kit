@@ -1,0 +1,37 @@
+{
+ "title": "Why Did the Dinner Stay on the Table?",
+ "chapter": "9-iesc1-06",
+ "topic": "Inertia and balanced and unbalanced forces",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "vYENaCJHl4vFKNDYPr8y",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Balanced forces cancel; an unbalanced force changes motion",
+  "Inertia: objects resist a change in motion",
+  "Newton's first law of motion",
+  "More mass, more inertia"
+ ],
+ "mustSay": [
+  "balanced",
+  "unbalanced force",
+  "friction",
+  "inertia",
+  "Newton's first law of motion",
+  "mass"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for an elegant, funny detective story at a sunny palace dance, no vocals, 116 BPM, G major. Playful light orchestra with an Indian colour: pizzicato strings, clarinet, sitar plucks, santoor, light tabla and dholak, and small polite silver-bell tings. 0-22s a lively garden dance interrupted by one comic splat; 22-62s tiptoeing curiosity, neat and tidy like a filing cabinet; 62-81s a held breath, then a grand comic march of far too many guests; 81-135s brisk clockwork, with short stops for two dry jokes; 135-146s the dance returns faster, with a ticking urgency; 146-187s puzzled and hushed, soft santoor, bright and misty; 187-199s one long confident build; 199-217s a very quiet reveal, then a warm chuckle; 217-247s the full happy garden dance, one last big kick, ending on one clean chord and a single silver-bell ting.",
+  "dips": [],
+  "from": "lost-shoe"
+ }
+}

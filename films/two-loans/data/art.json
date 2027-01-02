@@ -1,0 +1,77 @@
+{
+ "dadi_point": [
+  650,
+  1405,
+  "webp"
+ ],
+ "dadi_sew": [
+  772,
+  1277,
+  "webp"
+ ],
+ "meera_talk": [
+  783,
+  1398,
+  "webp"
+ ],
+ "meera_carry": [
+  762,
+  1375,
+  "webp"
+ ],
+ "meera_read": [
+  587,
+  1379,
+  "webp"
+ ],
+ "arjun_stand": [
+  721,
+  1444,
+  "webp"
+ ],
+ "arjun_kneel": [
+  803,
+  1172,
+  "webp"
+ ],
+ "haveli": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "kitchen": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bank": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "wedding": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "field": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lane": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "coop": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "terrace": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

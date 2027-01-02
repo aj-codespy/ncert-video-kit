@@ -1,0 +1,82 @@
+{
+ "marsden_stand": [
+  477,
+  1339,
+  "webp"
+ ],
+ "marsden_peer": [
+  636,
+  1152,
+  "webp"
+ ],
+ "marsden_jump": [
+  945,
+  1285,
+  "webp"
+ ],
+ "marsden_point": [
+  925,
+  1274,
+  "webp"
+ ],
+ "ruth_stand": [
+  699,
+  1332,
+  "webp"
+ ],
+ "ruth_shock": [
+  783,
+  1282,
+  "webp"
+ ],
+ "ruth_think": [
+  633,
+  1329,
+  "webp"
+ ],
+ "ruth_throw": [
+  1058,
+  1223,
+  "webp"
+ ],
+ "lab": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bench": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "study": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "tea": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "goldwall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "stadium": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "pitch": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "void": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

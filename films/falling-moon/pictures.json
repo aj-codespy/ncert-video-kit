@@ -1,0 +1,110 @@
+{
+ "palette": "electric cobalt, hot coral, lemon, white, cricket-ball red and aqua; brilliant, high-contrast daylight above the clouds",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same person in every drawing. TANVI: a powerful, athletic Indian fast bowler of twenty, long black plait, an electric-blue cricket kit with coral stripes, coral headband, white bowling shoes, white wristbands. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "run",
+     "draw": "side-on facing right, sprinting in to bowl, ball hand low, fierce"
+    },
+    {
+     "name": "leap",
+     "draw": "side-on facing right, high in the air in the bowling leap, front arm up, back arm down holding a red ball"
+    },
+    {
+     "name": "release",
+     "draw": "side-on facing right, follow-through just after releasing the ball, bowling arm swung down across her body, one leg behind"
+    },
+    {
+     "name": "stand",
+     "draw": "standing facing the viewer, hands on hips, grinning posture, chin up"
+    },
+    {
+     "name": "watch",
+     "draw": "facing the viewer, looking at the watch on her raised wrist, other hand on her hip"
+    },
+    {
+     "name": "eat",
+     "draw": "sitting on the ground facing the viewer, cross-legged, holding a sandwich up to her mouth"
+    },
+    {
+     "name": "float",
+     "draw": "floating weightlessly, body stretched, arms and legs loose, plait drifting up"
+    },
+    {
+     "name": "step",
+     "draw": "facing the viewer, taking a big light step sideways to the left, one arm out"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "peak",
+     "inset": 0.03,
+     "draw": "the flat top of an impossibly tall imaginary mountain high above the clouds seen side-on: a neat green cricket pitch on it, brilliant deep-blue sky with pale stars, the curved bright horizon of the Earth far below, EMPTY"
+    },
+    {
+     "name": "stadium",
+     "inset": 0.03,
+     "draw": "a bright packed cricket stadium by day seen from the pitch, colourful blurred crowd, EMPTY green grass across the bottom third, huge blue sky with a pale daytime Moon"
+    },
+    {
+     "name": "plain",
+     "inset": 0.03,
+     "draw": "an endless flat sunny green plain seen side-on with a tiny line of trees on the horizon, huge sky, EMPTY"
+    },
+    {
+     "name": "clouds",
+     "inset": 0.03,
+     "draw": "a brilliant view from very high up over a white sea of clouds with blue ocean gaps, the horizon gently curved, bright sky above, EMPTY"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "earthspace",
+     "inset": 0.03,
+     "draw": "bright cobalt-blue space with small pale stars, soft aqua and violet nebula mist, completely EMPTY middle, no planets"
+    },
+    {
+     "name": "moonland",
+     "inset": 0.03,
+     "draw": "the sunlit silver-white surface of the Moon with soft craters across the bottom third, bright deep-blue sky with pale stars, EMPTY"
+    },
+    {
+     "name": "station",
+     "inset": 0.03,
+     "draw": "the inside of a bright white and blue space station module seen straight on, round window with blue light, soft panels, cables, EMPTY middle, no writing"
+    },
+    {
+     "name": "orchard",
+     "inset": 0.03,
+     "draw": "a sunny English garden with one big apple tree heavy with red apples at the left, green grass, blue sky with a pale daytime Moon, EMPTY right half"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "palette": "plum, saffron, coral, sky blue, cream and warm gold; bright Mumbai sea light and crisp Himalayan sunshine",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two people, drawn in the same style and at the same scale. DADI: a graceful Indian grandmother of seventy-six, silver hair in a neat low bun, small gold earrings, a rich plum silk saree with a gold border and a soft cream pashmina shawl over her shoulders. VIR: a tall Indian man of thirty-two, neat short black hair and a trimmed beard, a crisp sky-blue linen shirt with rolled sleeves, navy chinos, tan loafers. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "dadi_wait",
+     "draw": "Dadi sitting upright in a cane armchair seen three-quarter facing right, one open palm held up at chest height as if holding a phone, the other hand resting in her lap, eager"
+    },
+    {
+     "name": "dadi_pat",
+     "draw": "Dadi standing facing the viewer, leaning forward, both hands patting flat on an invisible table top in front of her, searching, puzzled"
+    },
+    {
+     "name": "dadi_joy",
+     "draw": "Dadi standing facing the viewer, both hands clasped together under her chin, eyes shining, overjoyed"
+    },
+    {
+     "name": "dadi_talk",
+     "draw": "Dadi standing side-on facing right, one open palm raised near her mouth as if speaking into a phone, the other hand on her chest, smiling proudly"
+    },
+    {
+     "name": "vir_send",
+     "draw": "Vir standing side-on facing left, one arm stretched forward with the palm flat and up as if holding out a phone, the other hand pointing at it, grinning"
+    },
+    {
+     "name": "vir_throw",
+     "draw": "Vir facing the viewer, both arms flung up high and wide with open hands, as if tossing confetti into the sky, delighted"
+    },
+    {
+     "name": "vir_worry",
+     "draw": "Vir standing three-quarter facing left, one hand on the top of his head, the other palm up at chest height, anxious"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "suite",
+     "inset": 0.03,
+     "draw": "a luxurious bright private hospital suite in Mumbai seen straight on: big window with the Arabian Sea and a sunny skyline, white orchids, soft cream sofa, wooden floor, EMPTY floor area across the bottom third"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "the sunny stone terrace of an elegant old hill villa in Shimla seen side-on: carved wooden railings, deodar trees, snowy peaks under a blue sky, a small round tea table on the left, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "highway",
+     "inset": 0.03,
+     "draw": "a very wide modern expressway seen side-on in golden afternoon sun, crossing green hills on a tall bridge, mountains far away, EMPTY road across the middle"
+    },
+    {
+     "name": "exchange",
+     "inset": 0.03,
+     "draw": "a grand bright old telephone exchange hall seen straight on: long rows of polished wooden switchboards with brass plugs and cords, tall arched windows full of sunlight, EMPTY floor in the middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "routers",
+     "inset": 0.03,
+     "draw": "a glowing city of light seen from slightly above: many luminous roads in gold, coral and blue meeting at round junctions with small glowing towers, bright evening sky, EMPTY roads"
+    },
+    {
+     "name": "sorting",
+     "inset": 0.03,
+     "draw": "a vast bright sorting hall seen side-on: long gleaming conveyor belts, walls of plain wooden pigeonholes, skylights pouring sunlight, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "lab",
+     "inset": 0.03,
+     "draw": "a bright, cheerful computer room from the late nineteen sixties seen straight on: tall cream and orange computer cabinets with spinning tape reels, a desk with a typing terminal, sunlit windows, EMPTY floor in the middle"
+    },
+    {
+     "name": "skyline",
+     "inset": 0.03,
+     "draw": "a bright blue sky over India with soft sculpted clouds and a few kites, a thin line of a sunny Mumbai skyline and sea at the bottom edge"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "title": "How Do You Find One Book in a Million?",
+ "chapter": "12-lecs1-06",
+ "topic": "Linear search and binary search",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Linear search",
+  "Binary search halves what is left",
+  "How the number of looks grows",
+  "It only works on a sorted list"
+ ],
+ "mustSay": [
+  "linear search",
+  "binary search",
+  "sorted",
+  "middle",
+  "half"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Quick-witted storybook chase instrumental for an animated comedy: harpsichord, bouncing bassoon, pizzicato strings, marimba and light snare at 120 BPM in B flat major. Plodding bassoon for one librarian, nimble strings for the other, a sparkling race, one last tiny joke. No vocals.",
+  "dips": []
+ }
+}

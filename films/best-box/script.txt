@@ -1,0 +1,15 @@
+Dadi's Diwali contest has already ended two friendships and one engagement. Each player gets one square of gold card, thirty centimetres a side. One pair of scissors. And no second sheet.
+Cut the same square from every corner, fold up the sides, and you have a box with no lid. The biggest box gets filled with Dadi's laddoos. Zoya is seventeen. She wants those laddoos more than she wants a university.
+So how big should the corners be? Tiny ones, one centimetre, give an enormous floor with walls one centimetre high. That is a tray. Seven hundred and eighty four cubic centimetres, and every laddoo rolls off.
+Huge corners, fourteen centimetres, give tall proud walls round a floor two centimetres wide. That is a chimney. Fifty six cubic centimetres. Cashews only, in single file.
+Somewhere in between is the best box. But with one sheet, you cannot experiment. Uncle Vicky has solved it. Halfway between nothing and everything, he says. Seven and a half. Simple economics. And he cuts.
+Zoya picks up a pencil instead. Call the cut x. Every wall is x high. Each side of the floor loses x at both ends, so it is thirty minus two x. The volume is x, times the square of thirty minus two x.
+Now the box is a function, and a function can be drawn. Cut nothing, and the volume is zero. Cut fifteen, and nothing is left. Zero again. In between, the curve rises and falls. A hill, with the best box on top.
+How do you find the top without climbing? On the way up, the volume is increasing. On the way down, decreasing. At the very top, for one step, the ground is flat. Slope is the derivative. So at the top, the derivative is zero.
+Zoya differentiates, and sets it to zero. Two answers fall out. Five, or fifteen. These are the critical points. Uncle Vicky, meanwhile, is choosing a ribbon.
+But fifteen? At fifteen there is no card left. That box holds nothing. The ground is flat there too, because it is the bottom of a valley. Flat can mean top, or bottom.
+So she asks the second derivative, which says how the curve bends. At five it is negative. The curve bends down, like the top of a laddoo. A maximum. At fifteen it is positive. A minimum, like the bottom of a bowl.
+So, five. A floor twenty by twenty, walls five high. Two thousand cubic centimetres. Uncle Vicky's box holds about sixteen hundred and ninety. Halfway was not the top.
+But look how flat the top is. Four or six would have done nearly as well. Seven and a half was already well down the other side. For any square sheet, cut one sixth of the side.
+But real card is thick and laddoos leave gaps, so real boxes hold a good deal less. Dadi pours anyway. Uncle Vicky's box is full first. Zoya's keeps taking.
+Next Diwali, Dadi hands out the gold card again. Uncle Vicky does not reach for the scissors. He reaches for a pencil.

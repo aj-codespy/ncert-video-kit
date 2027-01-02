@@ -1,0 +1,37 @@
+{
+ "title": "Why Does an Exam Feel Like a Tiger?",
+ "chapter": "11-kebo1-19",
+ "topic": "Adrenaline and the fight or flight response",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "F9ouWFOKQi80JiC8qo7i",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "The adrenal medulla releases adrenaline and noradrenaline",
+  "Emergency hormones prepare the body for fight or flight",
+  "Catecholamines break down glycogen to raise blood glucose",
+  "The same alarm can be used as fuel"
+ ],
+ "mustSay": [
+  "adrenal medulla",
+  "adrenaline",
+  "noradrenaline",
+  "catecholamines",
+  "emergency hormones",
+  "glycogen"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a funny animated detective journey about one broken street lamp, no vocals, 116 BPM, D major. Pizzicato strings, light tabla and hand percussion, clarinet, marimba, whistling, upright bass. 0-10s tense match point, then a sudden soft gap; 10-32s sly small mystery; 32-85s jaunty night train and a very grand, slightly pompous office; 85-100s gentle comic trouble at home; 100-150s quick, clever, question and answer; 150-185s warm and hopeful, many small instruments joining; 185-200s held breath; 200-235s bright happy ending with one playful last note.",
+  "dips": [],
+  "from": "who-decides"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "palette": "palace pink, marigold, turquoise, royal blue, ivory marble and elephant lilac-grey; blazing Rajasthan sunshine",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One girl and one elephant, drawn in the same style. RHEA: a sporty Indian girl of fourteen with a short curly bob, a warm coral cotton shirt with rolled sleeves, white dungarees, marigold-yellow sneakers. MOTI: a huge, plump, dignified lilac-grey elephant with small tusks, wearing a royal blue velvet blanket with gold tassels and a gold forehead ornament. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "rhea_stand",
+     "draw": "Rhea standing facing the viewer, hands on hips, thinking"
+    },
+    {
+     "name": "rhea_lift",
+     "draw": "Rhea side-on facing right, knees bent, both hands low as if straining to lift something enormous"
+    },
+    {
+     "name": "rhea_push",
+     "draw": "Rhea side-on facing right, leaning hard with both palms flat forward, one leg stretched back"
+    },
+    {
+     "name": "rhea_hang",
+     "draw": "Rhea seen from the front hanging from a bar above her with both hands, legs dangling, body straight"
+    },
+    {
+     "name": "rhea_phone",
+     "draw": "Rhea facing the viewer, one hand held to her ear as if holding a phone, the other hand on her chest"
+    },
+    {
+     "name": "moti_sit",
+     "draw": "Moti the elephant sitting down heavily on his bottom, side-on facing right, front legs straight, trunk curled, very comfortable"
+    },
+    {
+     "name": "moti_up",
+     "draw": "Moti the elephant standing on all fours, side-on facing right, back straight, trunk raised, surprised"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "court",
+     "inset": 0.03,
+     "draw": "the vast sunlit marble courtyard of a pink Rajasthani palace hotel seen side-on: carved arches, fountain, bougainvillea, blue sky, EMPTY ivory marble floor across the bottom third"
+    },
+    {
+     "name": "wide",
+     "inset": 0.03,
+     "draw": "an extremely wide view of a long pale palace terrace seen side-on under a huge blue sky, tiny palace domes on the horizon, EMPTY flat stone floor across the bottom quarter"
+    },
+    {
+     "name": "stairs",
+     "inset": 0.03,
+     "draw": "an elegant white palace staircase two floors high seen side-on, going up from left to right, coloured glass windows, sunlight, EMPTY steps"
+    },
+    {
+     "name": "ramp",
+     "inset": 0.03,
+     "draw": "a palace garden seen side-on with a long gentle stone ramp rising from left to right to a terrace, flower beds, peacocks far away, bright sky, EMPTY ramp"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "under",
+     "inset": 0.03,
+     "draw": "a view from the ground, very low, beneath something huge: warm lilac shade above, a bright strip of sunlit marble floor and arches in the distance, EMPTY middle"
+    },
+    {
+     "name": "park",
+     "inset": 0.03,
+     "draw": "a cheerful sunny modern children's park seen side-on: slides, trees, colourful railings, EMPTY soft floor across the bottom third"
+    },
+    {
+     "name": "machine",
+     "inset": 0.03,
+     "draw": "a clean bright pastel workshop of enormous smooth wooden cogs, pulleys and planks seen side-on, sunbeams, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "sky",
+     "inset": 0.03,
+     "draw": "a bright blue sky with soft sculpted clouds and a few kites, palace towers just peeking in at the bottom edge"
+    }
+   ]
+  }
+ ]
+}

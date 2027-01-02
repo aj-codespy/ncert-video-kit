@@ -4,7 +4,7 @@ Every sound effect is made here by code (no sound files, nothing to license) and
   {"on": "3:waves", "plus": 0.2, "play": "bell", "with": [392, 1.4], "gain": 0.4, "pan": -0.3}
   "on" is line:word, line:start, line:end, or line:word#2 for the second time the line says it. "times" and "every" repeat it.
 """
-import json, os, re, subprocess, unicodedata, wave
+import inspect, json, os, re, subprocess, unicodedata, wave
 import numpy as np
 
 SR = 48000
@@ -92,7 +92,8 @@ for l in LINES[1:]:                                          # the scene change,
 for c in cues:
     if c['play'] not in SOUNDS: raise SystemExit(f"sounds: no sound called \"{c['play']}\". There is: {', '.join(SOUNDS)}")
     for k in range(c.get('times', 1)):
-        put(when(c['on']) + c.get('plus', 0) + k * c.get('every', .3), SOUNDS[c['play']](*c.get('with', [])), c.get('gain', .5), c.get('pan', 0))
+        takes = len(inspect.signature(SOUNDS[c['play']]).parameters)       # a cue with more numbers than its sound takes keeps the first ones
+        put(when(c['on']) + c.get('plus', 0) + k * c.get('every', .3), SOUNDS[c['play']](*c.get('with', [])[:takes]), c.get('gain', .5), c.get('pan', 0))
 
 # ---- the music ----
 def longer(m, need):
@@ -120,6 +121,24 @@ def longer(m, need):
     return m, joins
 
 
+
+def shorter(m, need):
+    """A piece that is too long leaves out one part of its middle, joined where it sounds most like itself, so its own ending still closes the film."""
+    H, F, W = SR // 50, int(1.5 * SR), 200
+    f = np.fft.rfftfreq(4096, 1 / SR); on = (f > 80) & (f < 2000); note = np.round(12 * np.log2(f[on] / 440)).astype(int) % 12
+    mono = np.pad(m.mean(1), (0, 4096)); e = np.array([np.bincount(note, np.abs(np.fft.rfft(mono[s:s + 4096] * np.hanning(4096)))[on], 12) for s in range(0, len(m), H)])
+    loud = np.sqrt((e ** 2).sum(1, keepdims=True)) + 1e-9; e = np.hstack([e / loud, 1.5 * loud / loud.max()])
+    cut, slack, best = (len(m) - need) / H, .03 * need / H, (1e9, 0, 0)     # how much to leave out; the stretch below hides the rest
+    for out in range(max(50, int(cut - slack)), int(cut + slack)):
+        for i in range(1000, len(e) - 1000 - out, 25):                      # the first 20 s and the last 20 s stay whole
+            d = float(((e[i:i + W] - e[i + out:i + out + W]) ** 2).sum())
+            if d < best[0]: best = (d, i, out)
+    _, i, out = best
+    if not i: return m, []
+    i, j = i * H, (i + out) * H; k = np.linspace(0, np.pi / 2, F)[:, None]
+    return np.concatenate([m[:i], m[i:i + F] * np.cos(k) + m[j:j + F] * np.sin(k), m[j + F:]]).astype(np.float32), [i / SR]
+
+
 mu = np.zeros((N, 2), np.float32)
 if os.path.exists('work/music.bin'):
     def music(*f): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', 'work/music.bin', *f, '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-'], capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
@@ -129,6 +148,9 @@ if os.path.exists('work/music.bin'):
     if last < .94 * (D - 1.2) and D > 40:                    # more than the stretch below can hide
         was = last; m, joins = longer(m[:int(last * SR)], int((D - 1.2) * SR)); last = len(m) / SR
         print(f'the music is {was:.0f} s long, the film {D:.0f} s: a part of it plays again. Listen to the join at ' + ', '.join(f'{x:.0f} s' for x in joins))
+    elif last > 1.06 * (D - 1.2) and D > 60:
+        was = last; m, joins = shorter(m[:int(last * SR)], int((D - 1.2) * SR)); last = len(m) / SR
+        print(f'the music is {was:.0f} s long, the film {D:.0f} s: a part of its middle is left out. Listen to the join at ' + ', '.join(f'{x:.0f} s' for x in joins))
     rate = min(1.06, max(.94, last / (D - 1.2)))             # a small stretch, so the final chord lands at the end of the film
     if joins: m = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', '-af', f'atempo={rate:.5f}', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-'], input=m.astype('<f4').tobytes(), capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)[:N]
     else: m = music('-af', f'atempo={rate:.5f}')[:N]

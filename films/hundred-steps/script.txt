@@ -1,0 +1,15 @@
+Mr Mehra needs a nap. The family next door has had a wedding band playing for three nights. So he tells his class to add every number from one to a hundred, and lays his head on the desk.
+Eleven seconds later, Zoya puts down her pen. Five thousand and fifty. Mr Mehra opens one eye. You copied, he says. From whom? says Zoya. Everybody else is still on nine.
+She did not add at all. She drew. Each number is a column of tiles. One, two, three, up to a hundred. It makes a staircase. A very long, very boring staircase.
+Now build its twin, turn it upside down, and lay it on top. The steps close like a zip. One meets a hundred. Two meets ninety nine. Every column is a hundred and one tiles high.
+So now it is a rectangle, a hundred columns wide. Ten thousand one hundred tiles. Cut it in half. Five thousand and fifty. Mr Mehra sits up. He is not angry. He is tired, which is worse.
+Fine. Seven, eleven, fifteen, up to two hundred and three. A list that moves by the same step is an arithmetic progression. The step is the common difference. Here, four. Head down.
+The twin still fits. Seven and two hundred and three make two hundred and ten. So do eleven and one hundred and ninety nine. But how many numbers are there?
+From seven to two hundred and three is forty nine jumps of four. That is fifty numbers, because the first one needs no jump. Twenty five pairs of two hundred and ten. Five thousand two hundred and fifty.
+So it is half the rectangle, every time. The sum is the number of terms, divided by two, times the first term plus the last term. Mr Mehra opens both eyes.
+Start at five, he says, go up by three, and stop after forty numbers. He smiles. He has not told her the last one.
+But she does not need it. Forty numbers, thirty nine jumps. Five plus thirty nine threes is one hundred and twenty two. Twenty pairs of one hundred and twenty seven. Two thousand five hundred and forty.
+Where did you learn this? Everybody knows, says Zoya. A German schoolboy called Gauss, about two hundred and forty years ago. His teacher wanted some peace too. Mr Mehra had thought the plan was his own.
+But the first man to write the story down mentions no hundred and no trick. Only a long sum in equal steps, and a small boy who put his slate down first and said, there it lies. He was right.
+Why does it never fail? Because the steps are equal. From the front, each number goes up by the common difference. From the back, each goes down by the same amount. On one, two, four, eight, the twin does not fit.
+By Friday, he has taught the whole class. On Monday he writes, one to a thousand. Thirty pens go down together. Five hundred thousand five hundred. Then thirty one heads go down on thirty one desks.

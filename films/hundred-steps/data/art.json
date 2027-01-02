@@ -1,0 +1,77 @@
+{
+ "mehra_sleep": [
+  840,
+  1430,
+  "webp"
+ ],
+ "mehra_peek": [
+  515,
+  1617,
+  "webp"
+ ],
+ "mehra_point": [
+  951,
+  1625,
+  "webp"
+ ],
+ "mehra_teach": [
+  851,
+  1629,
+  "webp"
+ ],
+ "zoya_done": [
+  434,
+  1516,
+  "webp"
+ ],
+ "zoya_draw": [
+  607,
+  1511,
+  "webp"
+ ],
+ "zoya_sleep": [
+  796,
+  1395,
+  "webp"
+ ],
+ "classroom": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "desks": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "corridor": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "wedding": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "tiles": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "stairs": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "oldschool": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "oldtown": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

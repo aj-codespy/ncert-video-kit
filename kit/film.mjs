@@ -37,6 +37,7 @@ npm run film -- <step> ...
     check    my-film              run every scene without rendering
     preview  my-film              open it in the browser
     look     my-film [--at 3,9.5] contact sheets of real frames  [--cloud] [--full]
+    fit      my-film              finds words and heads that are cut off, covered, too small, or wider than their card
     render   my-film [--part 0-10] the finished mp4  [--cloud]
     render   my-film --only 24-32 after a repair: only the ten-second pieces with these seconds again
     deliver  my-film              the finished mp4 goes to the branch out/my-film, for whoever collects it
@@ -204,6 +205,7 @@ const steps = {
       inCloud: flags.cloud,
       full: flags.full,
     }),
+  fit: async () => (await import('./fit.mjs')).fit(open(name)),
   render: async () => {
     if (flags.only === true) stop('Which seconds? e.g. --only 24-32,40-44');
     const [from, to] = typeof flags.part === 'string' ? flags.part.split('-').map(Number) : [];

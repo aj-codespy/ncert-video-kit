@@ -1,0 +1,106 @@
+{
+ "palette": "ice blue, snow white, deep lake sapphire, koi orange and gold, plum and burgundy wool, warm lantern amber; crisp Himalayan winter sunshine",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two people and one fish, drawn in the same style, at one scale. TARA: an Indian girl of fourteen with long glossy black hair in a thick side plait, bright eyes, a plum-purple quilted puffer jacket, a cream knitted scarf with coral stripes, a mustard-yellow knitted beanie, dark navy jeans and white snow boots. MR BHALLA: her father, a tall, broad Indian hotel owner of about fifty with a neatly trimmed salt-and-pepper beard and swept-back grey hair, a long camel wool overcoat, a burgundy cashmere scarf, charcoal trousers and polished brown leather boots. SULTAN: a large, elegant koi fish, glowing orange and gold with a few pearly white patches, long flowing translucent fins, big calm round eyes, a dignified old gentleman of a fish. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "tara_feed",
+     "draw": "Tara kneeling on one knee, side-on facing right, leaning forward, her right arm stretched down and forward with the palm open and empty as if scattering food onto water, left hand resting on her knee, smiling"
+    },
+    {
+     "name": "tara_lower",
+     "draw": "Tara standing side-on facing right, leaning forward with both fists held together low in front of her as if lowering something on a string, eyes looking down, concentrating"
+    },
+    {
+     "name": "tara_explain",
+     "draw": "Tara standing facing the viewer, turned slightly to the right, right index finger raised high making a point, left hand on her hip, confident and a little triumphant"
+    },
+    {
+     "name": "tara_sit",
+     "draw": "Tara sitting cross-legged facing the viewer, both palms resting flat on the ground in front of her, looking down between her hands with a soft happy smile"
+    },
+    {
+     "name": "bhalla_boast",
+     "draw": "Mr Bhalla standing facing the viewer, both arms spread wide with open palms, chest out, a huge confident grin"
+    },
+    {
+     "name": "bhalla_quiet",
+     "draw": "Mr Bhalla standing side-on facing right, hands clasped behind his back, head tilted down, thoughtful and humbled, a small embarrassed smile"
+    },
+    {
+     "name": "sultan_swim",
+     "draw": "Sultan the koi swimming side-on facing right, body gently curved, fins spread and flowing, mouth slightly open, calm"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lake",
+     "inset": 0.03,
+     "draw": "a wide still mountain lake seen straight on in crisp winter sunshine: a grand timber and stone luxury lodge with warm windows on the far shore, snowy pine slopes and white Himalayan peaks under a deep blue sky, EMPTY smooth sapphire water across the bottom half"
+    },
+    {
+     "name": "jetty",
+     "inset": 0.03,
+     "draw": "an elegant polished wooden jetty seen side-on, running out from the left over calm deep blue lake water, brass lamp posts, snow on the far shore, bright sky, EMPTY end of the jetty on the right and open water below it"
+    },
+    {
+     "name": "lounge",
+     "inset": 0.03,
+     "draw": "the grand lounge of a luxury mountain lodge seen straight on: a big stone fireplace with a blazing fire, carved wooden beams, rich rugs and velvet sofas in burgundy and gold, tall windows onto a sunny snowy lake, EMPTY polished wooden floor across the bottom third"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a gleaming premium hotel kitchen seen side-on: brushed steel counters, copper pans, a tall double-door steel freezer on the left, morning sun through a window onto snow, EMPTY floor and counter space in the middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "under",
+     "inset": 0.03,
+     "draw": "under the surface of a clear mountain lake looking sideways, sunlight streaming down in soft rays from a bright shimmering surface across the top, luminous blue water fading darker below, EMPTY open water in the middle"
+    },
+    {
+     "name": "bottom",
+     "inset": 0.03,
+     "draw": "the floor of a deep clear lake seen side-on: smooth round pebbles and pale stones in soft blue light, a few gentle rays from far above, no plants, EMPTY water above the floor"
+    },
+    {
+     "name": "party",
+     "inset": 0.03,
+     "draw": "a frozen lake at a warm festive golden dusk seen side-on, the sky glowing rose, amber and soft lilac: strings of golden fairy lights and paper lanterns all along the shore, the brightly lit lodge behind, a few sparkling fireworks, EMPTY smooth white ice across the bottom third"
+    },
+    {
+     "name": "library",
+     "inset": 0.03,
+     "draw": "a cosy wood-panelled library in a luxury lodge seen straight on: tall bookshelves, brass lamps glowing, a big arched window onto snowy mountains in bright sunshine, a wide leather-topped desk, EMPTY rug in the middle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "palette": "ivory marble, saffron, rose pink, royal blue, gold and warm lamplight; a festive Rajasthani palace evening",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two people and one bird, drawn in the same style. MR BHANDARI: a tall, slim, very upright Indian head butler of about sixty-five, neat silver hair combed back, a trim silver moustache, a long ivory achkan coat with gold buttons and a saffron sash, a rose-pink turban, white gloves, polished brown shoes. TARA: his granddaughter, a confident Indian girl of fourteen with a high ponytail, a royal blue kurta with a little gold embroidery at the neck, white palazzo trousers, small gold earrings, saffron flats. THE PEACOCK: a proud, plump, pure white peacock with a long white train, a little gold crest and pink feet. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "bhandari_proud",
+     "draw": "Mr Bhandari standing very straight facing the viewer, chin up, both hands clasped behind his back, calm and dignified"
+    },
+    {
+     "name": "bhandari_horror",
+     "draw": "Mr Bhandari facing the viewer, eyes wide, both gloved hands raised beside his cheeks, open palms, shocked"
+    },
+    {
+     "name": "bhandari_catch",
+     "draw": "Mr Bhandari side-on facing right, lunging forward on one knee, both gloved hands cupped together low in front of him as if catching something falling, empty hands"
+    },
+    {
+     "name": "bhandari_push",
+     "draw": "Mr Bhandari side-on facing right, leaning forward, both arms stretched forward at waist height with open hands as if pushing a heavy trolley, back foot braced, empty hands"
+    },
+    {
+     "name": "tara_explain",
+     "draw": "Tara facing the viewer, smiling, her right hand raised with the palm up as if explaining something, her left hand on her hip"
+    },
+    {
+     "name": "tara_pull",
+     "draw": "Tara side-on facing left, leaning back hard, both fists low at her hips pulling something towards herself very fast, ponytail flying, empty fists"
+    },
+    {
+     "name": "peacock_strut",
+     "draw": "the white peacock walking side-on facing right, head high, one foot lifted, long white train behind it, very pleased with itself"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "the open marble dining terrace of a pink Rajasthani palace hotel at a festive golden evening, seen side-on: carved arches, hanging brass lanterns, strings of warm lights, a lake glowing behind, EMPTY ivory marble floor across the bottom third"
+    },
+    {
+     "name": "hall",
+     "inset": 0.03,
+     "draw": "a grand palace banquet hall seen straight on in warm evening light: crystal chandeliers, mirror-work walls, tall arched doors open to a terrace, rose-pink and gold, EMPTY polished floor across the bottom third"
+    },
+    {
+     "name": "pantry",
+     "inset": 0.03,
+     "draw": "a bright, elegant palace butler's pantry seen side-on: polished wooden cabinets of fine china and silver, brass lamps, a tall window, EMPTY marble floor and EMPTY wall space in the middle"
+    },
+    {
+     "name": "gate",
+     "inset": 0.03,
+     "draw": "the great carved gateway of a palace at a festive evening seen straight on, lit with hundreds of small lamps and marigold garlands, a wide EMPTY sandstone driveway in front"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "bus",
+     "inset": 0.03,
+     "draw": "the inside of a luxurious cream and royal blue palace shuttle bus seen side-on in bright morning sun: velvet seats, polished brass hand rails, big windows with a sunny city outside, EMPTY aisle across the middle"
+    },
+    {
+     "name": "avenue",
+     "inset": 0.03,
+     "draw": "a wide, clean, sunny palace avenue seen side-on in the morning: pink sandstone walls, tall palms, bougainvillea, blue sky, EMPTY smooth road across the bottom third"
+    },
+    {
+     "name": "corridor",
+     "inset": 0.03,
+     "draw": "a very long palace corridor seen side-on in warm light: a row of carved arches going away, chequered marble floor, brass lamps, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "garden",
+     "inset": 0.03,
+     "draw": "a palace garden at a festive evening seen side-on: fountains, rose beds, fairy lights in the trees, a lit pavilion far away, EMPTY lawn and path across the bottom third"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "title": "How Can a Whisper Cross a Crowded Hall?",
+ "chapter": "11-kemh1-10",
+ "topic": "The ellipse and its two foci",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "2zRM7PkgwBPiau2jvVXc",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "An ellipse is every point whose distances from two foci add up to the same number",
+  "The sum equals the major axis",
+  "Sound from one focus reflects to the other focus",
+  "Eccentricity is c divided by a"
+ ],
+ "mustSay": [
+  "ellipse",
+  "foci",
+  "focus",
+  "major axis",
+  "eccentricity",
+  "centre"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a sunny, dry comedy about a very polite dinner plate at a grand birthday lunch, 112 BPM, G major. Small elegant chamber band: plucked sitar and santoor, pizzicato strings, clarinet, light tabla, upright bass, celesta, tiny china-and-spoon tings. 0-10s one held note and a sly question; 10-35s a pompous little brass march for nine proud digits, with one shy ting for the plate; 35-65s busy lunch swing that stumbles, then three clear rising steps, each fuller than the last; 65-90s confident, then comically too much, everything piling up; 90-105s a small brave tiptoe that lands on one bright chord; 105-130s wide, warm and old, santoor and soft drum, sunlit stone; 130-165s quiet puzzled searching, long gaps between notes; 165-190s calm discovery, one clear bell; 190-215s sly stepping rhythm, one sudden full stop; 215-240s bright and growing, each phrase one step higher; 240-260s warm birthday waltz, ending on one soft clean china ting.",
+  "dips": [],
+  "from": "empty-circle"
+ }
+}

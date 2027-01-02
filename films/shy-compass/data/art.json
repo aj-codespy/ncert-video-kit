@@ -1,0 +1,77 @@
+{
+ "oersted_teach": [
+  733,
+  1381,
+  "webp"
+ ],
+ "oersted_peer": [
+  702,
+  1221,
+  "webp"
+ ],
+ "oersted_think": [
+  495,
+  1379,
+  "webp"
+ ],
+ "oersted_joy": [
+  1041,
+  1331,
+  "webp"
+ ],
+ "henrik_yawn": [
+  838,
+  1409,
+  "webp"
+ ],
+ "anaya_thumb": [
+  642,
+  1358,
+  "webp"
+ ],
+ "anaya_turn": [
+  682,
+  1352,
+  "webp"
+ ],
+ "lecture": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "ship": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "library": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lab": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "orchard": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "paris": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "exam": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "home": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

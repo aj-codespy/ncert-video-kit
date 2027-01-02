@@ -1,0 +1,35 @@
+{
+ "title": "How Can One Girl Lift an Elephant?",
+ "chapter": "9-iesc1-07",
+ "topic": "Work, levers and mechanical advantage",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "F9ouWFOKQi80JiC8qo7i",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Work is force times distance",
+  "A machine trades force for distance",
+  "The lever rule",
+  "Mechanical advantage"
+ ],
+ "mustSay": [
+  "work",
+  "force",
+  "fulcrum",
+  "lever",
+  "mechanical advantage"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Playful, swaggering Indian palace comedy instrumental for an animated film: tuba, sarangi, dholak, pizzicato strings and clarinet at 100 BPM in B flat major. Heavy, lazy elephant steps at first, clever and bouncy in the middle, a slow majestic rise near the end, then a cheeky finish. No vocals.",
+  "dips": []
+ }
+}

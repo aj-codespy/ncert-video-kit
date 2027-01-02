@@ -1,0 +1,15 @@
+Vir has just torn up a photo of his newborn son. Into two thousand pieces. Then he threw them into the sky. On purpose. Why? His grandmother is waiting.
+Dadi lives in Shimla, fourteen hundred kilometres from Mumbai. She has one wish. To see the baby before anybody else in the family. Forty relatives are waiting too. Dadi has a head start. She cannot find her glasses.
+So why tear it up at all? The old telephone sent things whole. A call booked one line, from end to end, for as long as you talked. That is circuit switching.
+It is like closing the highway from Mumbai to Shimla for one car. Nobody else may use it. Not even while you say nothing. Not even while Dadi looks for her glasses. Now do that for forty relatives.
+Fine. Share the road, and send the photo as one enormous lorry. It blocks everybody behind it. And if one bridge is down, the whole lorry turns round, and starts again.
+So Vir's phone does something that looks like vandalism. It cuts the picture into small pieces called packets. Each one gets a label. Where it is from. Where it is going. And its number.
+The addresses are IP addresses. Every device on a network has one, often four numbers with dots between them. Dadi's phone has one. Dadi has a pin code, and thinks that is plenty.
+But how does a piece find the way? It does not. At every junction stands a router. It reads the label, and sends each piece on by the best road at that moment. It never looks at the picture. It does not care that he is adorable.
+But here is the part nobody believes. The pieces need not travel together. One goes through Delhi. One goes through Chennai. The baby's left ear takes the long way round. That is packet switching.
+So they arrive in the wrong order. Number nine hundred lands before number one. Dadi's phone does not mind. It sorts them by number, like a jigsaw with the answers on the back.
+Then something goes wrong. Number eight hundred and forty six never comes. Every piece carries a countdown. Too many junctions, and it is quietly thrown away. The internet has no lost luggage office.
+So Dadi's phone simply asks. Eight hundred and forty six, please. Vir's phone sends another copy. Just that one. Not the whole baby. A polite rule like this is called a protocol.
+One of the first networks to work like this was ARPANET, in America, in nineteen sixty nine. The first word sent was meant to be login. The computer crashed after two letters. So it was lo.
+Two thousand pieces, a dozen roads, one lost and found again, in about a second. In Shimla, the picture appears, whole. Dadi is still patting the table. Her glasses are on her head.
+She sees him first. Then she records a reply. Without knowing it, she has just torn her own voice into pieces and thrown them at Mumbai. They all arrive. He has my nose, they say.

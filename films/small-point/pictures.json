@@ -1,0 +1,106 @@
+{
+ "palette": "ivory marble, champagne gold, deep plum, saffron, rose pink and royal blue; warm chandelier light and bright afternoon sun through tall windows",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three Indian people, drawn in the same style and at one scale. MRS KAPOOR: an elegant, composed Indian woman of about sixty, silver hair in a neat low bun, small pearl earrings, a deep plum silk saree with a wide gold border, a gold bangle on each wrist. MR BHALLA: a grand, cheerful Indian hotel manager of about fifty, tall and round, neat black moustache, slicked-back hair greying at the temples, an ivory bandhgala jacket with gold buttons, a rose pink pocket square, navy trousers, polished brown shoes. ZOYA: his niece, a bright, serious Indian girl of twelve with a high black ponytail, a saffron cotton kurta with small white embroidery, white trousers, royal blue sneakers. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "kapoor_sit",
+     "draw": "Mrs Kapoor sitting very upright on a small gold velvet stool, side-on facing right, both hands raised together in front of her chest, empty, fingers curled as if holding a teacup and saucer, face calm, one eyebrow slightly raised"
+    },
+    {
+     "name": "kapoor_stand",
+     "draw": "Mrs Kapoor standing, three-quarter view facing right, her right hand held up flat at chest height, palm up and empty as if reading a slip of paper, her left hand resting on her hip, a small dry smile"
+    },
+    {
+     "name": "bhalla_smile",
+     "draw": "Mr Bhalla standing facing the viewer, a broad confident smile, both hands spread open at chest height, palms up, as if explaining that something is nothing at all"
+    },
+    {
+     "name": "bhalla_bow",
+     "draw": "Mr Bhalla side-on facing left, bowing deeply from the waist, his right hand flat on his heart, his left arm stretched out low in front of him with the palm up and empty"
+    },
+    {
+     "name": "bhalla_shock",
+     "draw": "Mr Bhalla side-on facing left, leaning back in shock, both hands pressed to his cheeks, mouth open in a round O, eyebrows high"
+    },
+    {
+     "name": "zoya_point",
+     "draw": "Zoya standing side-on facing right, one arm stretched forward and up, index finger pointing, the other hand on her hip, chin up, confident"
+    },
+    {
+     "name": "zoya_sit",
+     "draw": "Zoya sitting cross-legged on the floor facing the viewer, both hands resting flat and empty on her knees, looking up with raised eyebrows, unimpressed"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "lounge",
+     "inset": 0.03,
+     "draw": "an elegant tea lounge in a grand Indian palace hotel seen side-on: tall arched windows full of afternoon sun, a sunny garden beyond, rose pink and gold armchairs pushed to the far sides, a low marble table at the left edge, EMPTY ivory marble floor across the bottom third and EMPTY middle"
+    },
+    {
+     "name": "lobby",
+     "inset": 0.03,
+     "draw": "the vast lobby of a luxury Indian palace hotel seen straight on: a huge crystal chandelier hanging high in the centre, white marble columns, a double staircase far behind, gold and plum carpets, warm light, EMPTY polished marble floor across the bottom third"
+    },
+    {
+     "name": "reception",
+     "inset": 0.03,
+     "draw": "a long, grand hotel reception counter seen side-on, polished honey-coloured wood and gold trim, a wall of brass key hooks behind it with no keys, a vase of tall saffron flowers at the right end, EMPTY wide marble floor in front across the bottom third and EMPTY wall space above"
+    },
+    {
+     "name": "corridor",
+     "inset": 0.03,
+     "draw": "an extremely long sunlit hotel corridor seen side-on, a straight row of tall ornate ivory doors with gold handles stretching from the left edge to the right edge, royal blue carpet, wall lamps, EMPTY carpet across the bottom quarter, no numbers or signs"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "steps",
+     "inset": 0.03,
+     "draw": "a wide grand white marble staircase of exactly ten broad shallow steps seen side-on, rising evenly from the lower left to a sunlit terrace at the upper right, gold railings, potted bougainvillea, bright blue sky, EMPTY steps"
+    },
+    {
+     "name": "clinic",
+     "inset": 0.03,
+     "draw": "a bright, calm, modern premium hospital pharmacy room seen straight on: white and soft blue cabinets, tidy shelves of plain boxes with no writing, big window with sunlight, a clean white counter across the middle, EMPTY space above the counter"
+    },
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "the courtyard of a scholar's house in old Damascus a thousand years ago seen straight on: carved stone arches, a small fountain, brass lamps, low cushions, shelves of rolled manuscripts, warm golden daylight, EMPTY stone floor across the bottom third"
+    },
+    {
+     "name": "press",
+     "inset": 0.03,
+     "draw": "a bright, polished back office of a palace hotel seen side-on, with a large handsome brass and walnut printing machine on the right, sunlight through a round window, gold trim, EMPTY floor and EMPTY wall on the left half"
+    }
+   ]
+  }
+ ]
+}

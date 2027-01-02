@@ -1,0 +1,37 @@
+{
+ "title": "Why Has This Iron Pillar Not Rusted Away?",
+ "chapter": "7-gees1-07",
+ "topic": "The Gupta age: metal, numbers and stars",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "MgKG6W05zBkvXijkNguO",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Iron rusts when it meets oxygen and water",
+  "A tight layer of rust can protect the iron under it",
+  "The Gupta age: the iron pillar of Chandragupta the Second",
+  "Aryabhata: the Earth spins, eclipses are shadows, pi"
+ ],
+ "mustSay": [
+  "rust",
+  "oxygen",
+  "inscription",
+  "Chandragupta",
+  "Gupta",
+  "Aryabhata"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a sunny comedy about a stubborn sign over a very small door, 108 BPM, D major. Santoor and nylon guitar, pizzicato strings, clarinet, light hand percussion, upright bass, small wooden clicks like tiles. 0-24s neat and hopeful, a ticking clock; 24-60s tiptoe comedy, the same four-note phrase that always has one note too many, stopping short each time; 60-82s curious and warm, a secret is told; 82-106s two clarinets in thirds that melt into one long note; 106-116s a puzzled stop; 116-148s sunrise, bright rising strings, then a proud little march that trips; 148-158s dry and patient; 158-182s very light, only plucked strings and breath, getting faster; 182-192s the four-note phrase, complete at last, full band; 192-228s easy swing played as if running backwards and tidy again; 228-246s warm and smiling, one last click of a tile and a clean final chord.",
+  "dips": [],
+  "from": "small-door"
+ }
+}

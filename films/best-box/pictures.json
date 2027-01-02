@@ -1,0 +1,106 @@
+{
+ "palette": "saffron, magenta, royal blue, ivory, pink sandstone and festive gold; warm Diwali lamplight",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three members of one wealthy Jaipur family, drawn in the same style at one scale. ZOYA: a bright Indian girl of seventeen with a long glossy braid and small gold jhumkas, a saffron-orange silk kurta with a wide gold border, ivory palazzo trousers, gold embroidered juttis. UNCLE VICKY: a cheerful, confident Indian man in his forties with a neatly trimmed moustache and swept-back hair, a royal blue silk bandhgala jacket with gold buttons over a cream kurta, cream trousers, polished tan shoes. DADI: an elegant, upright Indian grandmother in her seventies with silver hair in a neat bun, thin gold spectacles, a pearl necklace, a rich magenta Banarasi silk saree with a broad gold border. Nobody wears green, turquoise or teal. Hands hold nothing; they are open or shaped so that small objects can be added later. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "zoya_think",
+     "draw": "Zoya standing facing the viewer, head tilted, right hand touching her chin, left arm folded across her waist, eyes looking up, thinking hard"
+    },
+    {
+     "name": "zoya_write",
+     "draw": "Zoya seen side-on facing right, leaning forward over an unseen table at waist height, right hand low and forward with fingers pinched as if writing, left hand flat beside it"
+    },
+    {
+     "name": "zoya_cheer",
+     "draw": "Zoya facing the viewer, both fists raised above her shoulders in quiet triumph, a huge grin, braid swinging"
+    },
+    {
+     "name": "vicky_proud",
+     "draw": "Uncle Vicky standing three-quarter view facing left, chest out, chin up, left hand on his hip, right index finger raised high as if announcing a brilliant plan"
+    },
+    {
+     "name": "vicky_cut",
+     "draw": "Uncle Vicky side-on facing right, leaning forward eagerly, right arm stretched straight forward at chest height with the hand open and curled, left hand raised at chest height with fingers open as if holding up a sheet"
+    },
+    {
+     "name": "dadi_hold",
+     "draw": "Dadi standing facing the viewer, both forearms forward at chest height with palms up and flat, as if presenting something precious, a calm knowing smile"
+    },
+    {
+     "name": "dadi_pour",
+     "draw": "Dadi side-on facing left, both hands raised in front of her at shoulder height and tilted forward, as if tipping a large bowl, concentrating"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "courtyard",
+     "inset": 0.03,
+     "draw": "the grand courtyard of a pink sandstone Jaipur haveli at golden sunset on Diwali evening seen straight on: carved arches lined with hundreds of glowing diyas, marigold garlands, a bright rangoli, the first golden fireworks in a glowing pink and gold sunset sky, warm festive light everywhere, EMPTY marble floor across the bottom third"
+    },
+    {
+     "name": "table",
+     "inset": 0.03,
+     "draw": "a long polished rosewood table seen side-on in a lavish haveli drawing room on Diwali evening: brass lamps, silk cushions, glowing lanterns, a wide EMPTY tabletop across the lower half"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a haveli rooftop terrace seen side-on on Diwali evening: carved stone parapet along the bottom, strings of warm fairy lights, paper lanterns, the glowing city and a pink fort far away, a wide EMPTY parapet and sky"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a bright, luxurious family kitchen seen straight on: white marble counter across the bottom, polished brass and copper vessels on open shelves, warm pendant lights, marigolds in a bowl, a wide EMPTY stretch of counter in the middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "hill",
+     "inset": 0.03,
+     "draw": "a single smooth golden grassy hill seen side-on, rising from the lower left to one gently rounded summit in the middle and falling to the lower right, a warm peach and gold evening sky, a few lanterns floating far away, EMPTY sky above the summit"
+    },
+    {
+     "name": "valley",
+     "inset": 0.03,
+     "draw": "a smooth round bowl-shaped valley seen side-on, slopes falling from both upper sides to one soft flat bottom in the middle, glowing pink and gold dusk sky, a few lit lanterns on the far rims, EMPTY air above the valley floor"
+    },
+    {
+     "name": "paper",
+     "inset": 0.03,
+     "draw": "a huge sheet of fine cream drawing paper seen straight on, lying on a gold silk cloth, faint pale blue grid lines, warm lamplight from the upper left, EMPTY paper filling almost the whole frame"
+    },
+    {
+     "name": "gallery",
+     "inset": 0.03,
+     "draw": "a long haveli gallery seen side-on on a bright Diwali afternoon, sunlight pouring through the arches: a row of five carved arches, each with a glowing lantern, mirror work glittering on the walls, warm golden light, EMPTY polished floor across the bottom third"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "title": "How Did a Letter Outrun an Army?",
+ "chapter": "11-kehs1-03",
+ "topic": "The Mongol courier system and how a nomadic empire was run",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "tTZ0TVc9Q1bbWngiduLK",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "The yam: relay stations with fresh horses and riders",
+  "The paiza pass and the qubchur tax",
+  "Fast news holds a nomadic empire together",
+  "An empire built by conquest"
+ ],
+ "mustSay": [
+  "yam",
+  "paiza",
+  "qubchur",
+  "kurultai",
+  "nomadic empire"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Driving, proud steppe adventure instrumental for an animated film: morin khuur fiddle, frame drums, galloping low strings, plucked lute and a distant horn at 116 BPM in D minor. A sly, regal opening for a vain letter, a galloping relay that keeps handing the tune from instrument to instrument, one quiet, grave passage for the cities that were destroyed, then a wide, warm major-key arrival and a light, cheeky finish. No vocals.",
+  "dips": []
+ }
+}

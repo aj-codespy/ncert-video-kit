@@ -1,0 +1,37 @@
+{
+ "title": "Why Is Your Photo Torn Up Before It Is Sent?",
+ "chapter": "12-lecs1-10",
+ "topic": "Packet switching and how the internet delivers",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "bajNon13EdhNMndG3z05",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Circuit switching books one line for the whole call",
+  "Data is cut into numbered packets with addresses",
+  "Routers send each packet on its own best route",
+  "Lost packets are asked for again by a protocol"
+ ],
+ "mustSay": [
+  "circuit switching",
+  "packets",
+  "IP addresses",
+  "router",
+  "packet switching",
+  "protocol"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, sunny family comedy on a cricket lawn, inside an animated first aid film, no vocals, 108 BPM, G major. Light tabla and brushes, pizzicato strings, clarinet, marimba, nylon-string guitar, one friendly tuba for the uncles. 0-6s five heavy running steps and a sudden stop; 6-24s a lazy, sunny match, a little too pleased with itself; 24-37s quick run, then a soft wobble when the ankle turns, never frightening; 37-58s five comic entrances, one instrument each, all at once, too much; 58-69s everything tiptoes, one clear guitar, a click and quiet; 69-88s curious, held breath; 88-106s calm and steady; 106-122s busy telephone chatter that goes round in circles; 122-130s one clean, sure phrase; 130-144s nearly silent, then an idea; 144-178s the same five comic instruments again, one after the other, now in perfect order, warm and satisfying; 178-200s gentle pride and a small laugh; 200-212s serious, simple, steady pulse, no jokes; 212-222s the lazy match again, holding its breath; 222-end joyful, everybody together, a sudden comic stop of one second, then one big warm final chord.",
+  "dips": [],
+  "from": "five-uncles"
+ }
+}

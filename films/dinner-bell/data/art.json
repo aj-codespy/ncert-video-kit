@@ -1,0 +1,77 @@
+{
+ "meher_laugh": [
+  1180,
+  1902,
+  "webp"
+ ],
+ "meher_ring": [
+  1006,
+  1921,
+  "webp"
+ ],
+ "meher_flute": [
+  772,
+  1915,
+  "webp"
+ ],
+ "meher_phone": [
+  855,
+  1919,
+  "webp"
+ ],
+ "toffee_sit": [
+  928,
+  1162,
+  "webp"
+ ],
+ "toffee_tilt": [
+  691,
+  1124,
+  "webp"
+ ],
+ "toffee_turn": [
+  1004,
+  1137,
+  "webp"
+ ],
+ "dining": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "kitchen": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "hall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "study": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lab": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "garden": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lane": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "terrace": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "palette": "pool blue, coral, marigold, ivory, rose gold and diamond white; blazing Goan sunshine and warm festive evening light",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One girl and her grandmother, drawn in the same style and at the same scale. MEHER: a sporty Indian girl of fifteen with long black hair in one thick wet plait, a coral long-sleeved swim top with a marigold stripe across the chest, navy swim leggings, bare feet. NANI: an elegant, tall Indian grandmother of seventy with a silver bob and small gold-rimmed glasses, a flowing ivory linen kurta with fine rose-gold embroidery, a royal blue silk stole over one shoulder, coral-pink lipstick, gold bangles. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "meher_swim",
+     "draw": "Meher swimming underwater, body horizontal, side-on facing right, right arm stretched forward with the hand in a loose fist as if holding a torch, left arm by her side, legs kicking, cheeks puffed, eyes open"
+    },
+    {
+     "name": "meher_float",
+     "draw": "Meher lying on her back underwater, side-on with her head to the left, face turned up, both arms spread wide with open palms, eyes wide with wonder"
+    },
+    {
+     "name": "meher_aim",
+     "draw": "Meher kneeling underwater, side-on facing right, both arms raised up and forward at an angle with the hands together in a loose fist as if aiming a torch upward, determined frown"
+    },
+    {
+     "name": "meher_edge",
+     "draw": "Meher standing in waist-deep water seen from the front, wet, both hands raised palms up in protest, mouth open as if saying that is cheating"
+    },
+    {
+     "name": "nani_sip",
+     "draw": "Nani sitting upright and relaxed seen three-quarter facing left, legs crossed, right hand raised near her chin in a loose curl as if holding a glass, left hand resting on her knee, amused knowing smile"
+    },
+    {
+     "name": "nani_ring",
+     "draw": "Nani standing seen from the front, left hand raised to shoulder height with the back of the hand towards the viewer and fingers spread to show a ring, right hand on her hip, proud raised eyebrow"
+    },
+    {
+     "name": "nani_call",
+     "draw": "Nani standing seen from the front, right arm held out in front of her with the hand in a loose curl as if holding a phone for a video call, left hand waving, beaming"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "pool",
+     "inset": 0.03,
+     "draw": "a luxurious Goan villa swimming pool seen side-on in blazing sunshine: white villa with terracotta roof, tall palm trees, a cream lounger at the far left, EMPTY clear blue water across the bottom third and EMPTY stone deck"
+    },
+    {
+     "name": "deep",
+     "inset": 0.03,
+     "draw": "a side-on view under the water of a clear blue luxury pool: pale mosaic floor with soft rippling light patterns, the silvery underside of the water surface along the top, EMPTY water filling the middle"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a villa terrace above the Arabian Sea on a warm festive evening seen side-on: strings of golden lanterns, carved wooden railing, a glowing sunset sea, EMPTY tiled floor across the bottom third"
+    },
+    {
+     "name": "lounge",
+     "inset": 0.03,
+     "draw": "an elegant Goan villa drawing room seen straight on: a sparkling crystal chandelier, ivory sofas, tall shuttered windows full of sunlight, EMPTY polished floor across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "seabed",
+     "inset": 0.03,
+     "draw": "a bright, sunlit shallow sea floor seen side-on: rocks, a gentle valley, corals and pale sand, shafts of light from above, EMPTY clear water across the middle"
+    },
+    {
+     "name": "ship",
+     "inset": 0.03,
+     "draw": "the sunny white deck of a modern cable-laying ship seen side-on on a calm deep blue sea: a huge cable drum at the far right, railings, blue sky, EMPTY deck across the bottom third"
+    },
+    {
+     "name": "lab",
+     "inset": 0.03,
+     "draw": "a spotless bright optics laboratory seen straight on: white benches, glowing coils of fine glass fibre on reels, big windows with sunlight, EMPTY middle"
+    },
+    {
+     "name": "london",
+     "inset": 0.03,
+     "draw": "an elegant London flat seen straight on on a bright morning: tall sash windows with a view of the Thames and old bridges, cream walls, flowers, a velvet armchair at the far left, EMPTY middle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "title": "Why Does an Umbrella Cost More in the Rain?",
+ "chapter": "9-iest1-09",
+ "topic": "Demand, supply and price",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Law of demand: a higher price means fewer wanted",
+  "Law of supply: a higher price means more for sale",
+  "Equilibrium price: too low makes a shortage, too high a surplus",
+  "A change like rain moves the whole demand"
+ ],
+ "mustSay": [
+  "law of demand",
+  "law of supply",
+  "equilibrium price",
+  "shortage",
+  "surplus"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny, dry travel comedy about a proud courier who never arrives where he promised, no vocals, 112 BPM, G major. Bansuri flute as the wind, plucked sarod, light dholak and hand percussion, pizzicato strings, upright bass, glockenspiel, whistling. 0-20s a stately little wedding march that trips over its own feet; 20-55s confident marching courier theme; 55-65s one comic stop, then an innocent shrug; 65-105s a merry-go-round waltz feel, curious and bright, turning; 105-145s high, smooth, gliding flute over long strings, getting further and further away; 145-165s quiet and thoughtful, a clock ticking; 165-195s the idea arrives, rising and determined; 195-225s wedding band joyful, two themes meeting, a swell of soft rain; 225-245s warm and sly, ending on one small flute phrase that bends upward and lands.",
+  "dips": [],
+  "from": "crooked-wind"
+ }
+}

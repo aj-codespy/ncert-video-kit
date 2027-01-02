@@ -1,0 +1,37 @@
+{
+ "title": "Why Did One Dead Bulb Darken the Whole Wedding?",
+ "chapter": "10-jesc1-11",
+ "topic": "Series and parallel circuits",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "F9ouWFOKQi80JiC8qo7i",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "A current needs a complete loop",
+  "Resistors in series add up and carry the same current",
+  "Ohm's law",
+  "Resistors in parallel share the voltage and lower the total resistance"
+ ],
+ "mustSay": [
+  "current",
+  "resistance",
+  "Ohm's law",
+  "series circuit",
+  "parallel circuit",
+  "potential difference"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny Indian wedding comedy in an animated explainer, no vocals, 112 BPM, D major. Light dholak and hand percussion, plucked strings, clarinet, pizzicato, small brass, finger snaps. 0-20s cheeky and busy, three little motifs that keep interrupting each other; 20-55s the three motifs tangle and trip, quicker and sillier, then stop dead; 55-85s one clear warm melody takes over, relaxed; 85-125s a playful search, then everything clicks neatly into step; 125-185s ticking, clever and light, like a friendly stopwatch, building steadily, with one lazy breath near the end; 185-215s a joyful wedding procession with dhol and brass, a tiny pause, then one confident tune; 215-245s sweet and satisfied, a warm final chord with a small bell.",
+  "dips": [],
+  "from": "three-bosses"
+ }
+}

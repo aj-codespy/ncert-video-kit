@@ -1,0 +1,34 @@
+{
+ "title": "How Tall Is a Tower You Cannot Climb?",
+ "chapter": "10-jemh1-09",
+ "topic": "Angle of elevation and tangent",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "vYENaCJHl4vFKNDYPr8y",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Line of sight and angle of elevation",
+  "At 45 degrees height equals distance",
+  "Add the height of the eye",
+  "Tan works for any angle"
+ ],
+ "mustSay": [
+  "line of sight",
+  "angle of elevation",
+  "tan",
+  "right angled triangle"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Sunny, bustling Indian festival instrumental for an animated film: santoor, acoustic guitar, tabla, clapping, flute and plucked strings at 114 BPM in E major. Racing against time, clicking with cleverness in the middle, a breathless pause near the end, then joyful. No vocals.",
+  "dips": []
+ }
+}

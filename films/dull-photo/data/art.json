@@ -1,0 +1,82 @@
+{
+ "kabir_shoot": [
+  558,
+  1325,
+  "webp"
+ ],
+ "kabir_slump": [
+  410,
+  1263,
+  "webp"
+ ],
+ "kabir_lie": [
+  1352,
+  513,
+  "webp"
+ ],
+ "kabir_smile": [
+  434,
+  1322,
+  "webp"
+ ],
+ "nani_look": [
+  660,
+  1258,
+  "webp"
+ ],
+ "nani_frame": [
+  628,
+  1314,
+  "webp"
+ ],
+ "nani_point": [
+  874,
+  1319,
+  "webp"
+ ],
+ "nani_sit": [
+  650,
+  1196,
+  "webp"
+ ],
+ "ghat": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lake": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "arches": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "low": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "studio": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "gallery": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "clutter": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "terrace": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

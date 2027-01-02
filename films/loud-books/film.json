@@ -1,0 +1,36 @@
+{
+ "title": "What Happened When Books Became Cheap?",
+ "chapter": "10-jess3-05",
+ "topic": "Print culture and the spread of ideas",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "2zRM7PkgwBPiau2jvVXc",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Manuscripts were copied by hand and were costly",
+  "The printing press and the print revolution",
+  "The hearing public becomes a reading public",
+  "Cheap print spreads new ideas, and the powerful fear it"
+ ],
+ "mustSay": [
+  "manuscript",
+  "print revolution",
+  "hearing public",
+  "reading public",
+  "Protestant Reformation",
+  "Index of Prohibited Books"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Witty Renaissance comedy instrumental for an animated film: lute, recorder, harpsichord, frame drum and pizzicato strings at 104 BPM in D major. A pompous, theatrical tavern dance at first, a busy clattering rhythm like a printing press in the middle, one hushed and serious minor passage, then a warm, quiet, smiling finish. No vocals.",
+  "dips": []
+ }
+}

@@ -34,6 +34,7 @@ export const SCENES: Scene[] = [{C: S0}, {C: S1, from: ['#ffd23a', 960, 600]}];
 | `Bg`, `Stars`, `Glow`, `Rays`, `Poof`, `Confetti`, `Streaks`, `Sparks` | Atmosphere |
 | `Face`, `Eye`, `Grin`, `Laugh`, `Worry`, `Gritted`, `sweat` | Faces for anything: a Sun, a drop, a nail |
 | `makePeople` | Turns the people sheet into actors with faces, shadows and exact hand positions |
+| `INDIA`, `LANKA`, `ASIA`, `RIVERS`, `mapXY`, `PIECES` | True map outlines on one grid; `mapXY(lon, lat)` finds any town. Never draw a country from memory |
 
 To place faces, run `grid`, open `heads.jpg` and read off `[x, y, gap]`: the point between the eyes, and half the distance between them. See `films/light-corner/cast.tsx`.
 
@@ -55,6 +56,7 @@ const v = fly(t, [[L(2), 960, 540, 1], [wd(2, 'wire'), 1200, 600, 1.6], [LE(2), 
 | `Place`, `Roll` | A painted place; one that rolls past for ever (walking, riding, following something) |
 | `Lit` | Light that reveals a place (needs `"lit": true` in pictures.json) |
 | `Layer`, `proj` | Things at a depth; where a point of the world is on the screen |
+| `held` | The camera as a `Place` really uses it: held back where the painting ends. A label for something inside a `Place` goes to `proj(held(v), x, y)`, or it slides away from the thing it names |
 | `Motes`, `Shimmer`, `Clouds`, `Rain` | Air, water, sky and weather that are always moving |
 | `Pop`, `Point` | Big words that jump in; a small sign with a pointer |
 

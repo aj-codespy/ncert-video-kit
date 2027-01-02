@@ -1,0 +1,35 @@
+{
+ "title": "How Did a Pinch of Salt Shake an Empire?",
+ "chapter": "10-jess3-02",
+ "topic": "The Salt March and civil disobedience",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "MgKG6W05zBkvXijkNguO",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "The salt law and the salt tax",
+  "Why Gandhi chose salt",
+  "The march to Dandi",
+  "Civil disobedience"
+ ],
+ "mustSay": [
+  "salt",
+  "Dandi",
+  "civil disobedience",
+  "tax",
+  "without violence"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Moving, noble cinematic instrumental for an animated historical story: solo sarangi, soft harmonium, steady walking frame drum, acoustic guitar and swelling strings at 84 BPM in D major. Tender and mysterious at first, the walking beat grows with the crowd, a still hush at the sea, a gentle personal ending. No vocals.",
+  "dips": []
+ }
+}

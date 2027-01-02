@@ -1,0 +1,37 @@
+{
+ "title": "Why Did One Loan Help and the Other Hurt?",
+ "chapter": "10-jess2-03",
+ "topic": "Credit, collateral and the terms of a loan",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "9PvnT6XRzlljoaDG6Knu",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Credit is money now, paid back later",
+  "Collateral and the terms of credit",
+  "Risk and support decide whether credit helps",
+  "Formal and informal credit, and the debt trap"
+ ],
+ "mustSay": [
+  "credit",
+  "collateral",
+  "terms of credit",
+  "interest",
+  "debt trap",
+  "formal sector"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny family comedy about a coin toss and a home-made machine, no vocals, 120 BPM, D major. Pizzicato strings, bright santoor, light tabla, clarinet, upright bass, finger snaps, small clockwork ticks. 0-22s cheeky and sure of itself; 22-32s a tiny pompous fanfare; 32-48s it deflates, one sad clarinet, then suspicion; 48-100s clear, curious, bouncing like a children's puzzle, with one deep comic whale-sized note near 75s; 100-126s a clockwork machine starts up and finds its groove; 126-157s it grows wider and calmer, like a crowd filling a square; 157-180s sly, a shrug, then empty and serene; 180-205s walking upward, thoughtful, warm; 205-222s held breath, then joyful santoor and tabla; 222-242s tiptoe pizzicato, a wink, and one clean last note.",
+  "dips": [],
+  "from": "maybe-machine"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "title": "How Do You Trap Light Inside a Hair of Glass?",
+ "chapter": "12-leph2-01",
+ "topic": "Total internal reflection",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "F9ouWFOKQi80JiC8qo7i",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Refraction and refractive index",
+  "The critical angle",
+  "Total internal reflection",
+  "Diamonds and optical fibres"
+ ],
+ "mustSay": [
+  "refractive index",
+  "refraction",
+  "critical angle",
+  "total internal reflection",
+  "denser medium",
+  "cladding"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a warm, funny animated story about a girl, her elegant grandmother and one photograph of a sunset by the sea, no vocals, 112 BPM, D major. Nylon guitar, light bansuri, pizzicato strings, soft hand percussion, vibraphone, small camera-click and teacup accents. 0-12s a sly riddle, almost whispered; 12-45s sunny, playful seaside morning; 45-80s neat and curious, light ticking; 80-105s sparkling and bright, glass-like runs; 105-140s bouncing taxi groove, then one empty bar for a black sky; 140-160s golden and impatient; 160-185s wide and glowing, slow strings; 185-200s a ten-second countdown that stops dead; 200-245s tender and amused, ending on one clean warm chord and a last soft teacup ting.",
+  "dips": [],
+  "from": "evening-red"
+ }
+}

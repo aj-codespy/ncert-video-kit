@@ -1,0 +1,37 @@
+{
+ "title": "How Can Four Letters Write a Tiger?",
+ "chapter": "12-lebo1-05",
+ "topic": "The genetic code: from DNA to protein",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "zJrRUu1KEcKH8qdpNaPJ",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "DNA stays in the nucleus and is copied into messenger RNA",
+  "The code is read in three-letter codons: start, stop, degenerate, nearly universal",
+  "A frameshift or one changed letter changes the protein",
+  "Transfer RNA and the ribosome join amino acids into a protein"
+ ],
+ "mustSay": [
+  "transcription",
+  "amino acids",
+  "codon",
+  "frameshift",
+  "ribosome",
+  "translation"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore, no vocals, for a kitchen spy story inside a laptop, 112 BPM, E minor to E major. Spy guitar, soft synth bleeps in ones and zeros, santoor, upright bass, spoon and steel-bowl percussion. 0-40s a mystery with a ticking clock; 40-108s light and logical, switches click in rhythm; 108-136s the plot thickens in three cities; 136-177s everything untangles, santoor melody whole for the first time; 177-197s one unanswered note; 197-234s family dinner, warm, a wink.",
+  "dips": [],
+  "from": "dadi-secret"
+ }
+}

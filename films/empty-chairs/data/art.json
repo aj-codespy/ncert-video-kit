@@ -1,0 +1,77 @@
+{
+ "dmitri_host": [
+  1100,
+  1420,
+  "webp"
+ ],
+ "dmitri_place": [
+  847,
+  1343,
+  "webp"
+ ],
+ "dmitri_point": [
+  1000,
+  1421,
+  "webp"
+ ],
+ "dmitri_write": [
+  669,
+  1341,
+  "webp"
+ ],
+ "dmitri_doubt": [
+  492,
+  1430,
+  "webp"
+ ],
+ "lecoq_show": [
+  791,
+  1412,
+  "webp"
+ ],
+ "lecoq_huff": [
+  843,
+  1416,
+  "webp"
+ ],
+ "hall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "study": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lab": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "quay": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "cloth": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "town": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "salon": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "school": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

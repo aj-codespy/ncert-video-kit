@@ -1,0 +1,106 @@
+{
+ "palette": "vermilion, saffron, ivory, indigo, rose pink and gold; Mughal miniature brightness under a blazing Indian sun",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Two men drawn in the same style and at the same scale. THE GUEST: a tall, slim, very polite English merchant of about forty from the seventeen hundreds, clean-shaven, pink cheeks, a neat white powdered wig tied back with a black ribbon, a scarlet frock coat with gold buttons and gold cuffs, a white lace cravat, a cream waistcoat, cream breeches, white stockings and black buckled shoes. THE HOST: a handsome, dignified Indian nawab of about thirty with a trimmed black beard, a saffron silk angrakha embroidered in gold, a rose-pink turban with a pearl string and a small ruby, a deep indigo sash, white churidar and gold embroidered jutti slippers. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "guest_bow",
+     "draw": "The Guest side-on facing right, bowing deeply from the waist, right hand flat on his chest, left arm swept out low behind him, open palm, a very polite smile"
+    },
+    {
+     "name": "guest_ask",
+     "draw": "The Guest three-quarter view facing right, standing upright, head tilted, eyebrows raised, right hand raised with the thumb and first finger almost touching to mean just a tiny bit, left hand open at his side"
+    },
+    {
+     "name": "guest_book",
+     "draw": "The Guest facing the viewer, both forearms held level in front of his waist with palms up and empty, as if holding a large open book, looking down with a satisfied little smile"
+    },
+    {
+     "name": "guest_walk",
+     "draw": "The Guest side-on facing right, striding briskly, chin up, left arm swinging forward with an open hand, right arm back, coat tails flying"
+    },
+    {
+     "name": "host_welcome",
+     "draw": "The Host side-on facing left, stepping forward, both arms opened wide in a warm welcome, open palms, a generous smile"
+    },
+    {
+     "name": "host_stop",
+     "draw": "The Host side-on facing left, standing very straight, right arm stretched out with the palm up and facing forward to say stop, left fist on his hip, frowning"
+    },
+    {
+     "name": "host_sit",
+     "draw": "The Host facing the viewer, sitting cross-legged very upright as if on a low throne, hands resting open on his knees, a calm, tired, thoughtful face"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "door",
+     "inset": 0.03,
+     "draw": "the grand carved entrance of a rich Indian haveli seen straight on in bright morning sun: tall double doors of dark teak with brass studs, sandstone arches, marigold garlands, rangoli on the step, a wide EMPTY marble forecourt across the bottom third"
+    },
+    {
+     "name": "surat",
+     "inset": 0.03,
+     "draw": "a busy, sunny seventeenth-century Indian river port seen side-on: tall sailing ships with white sails, a long stone quay, piled bales of cotton cloth under striped awnings, a domed customs house, blue sky, EMPTY stone quay across the bottom third"
+    },
+    {
+     "name": "fort",
+     "inset": 0.03,
+     "draw": "a white European trading fort on a wide river seen side-on in bright sunshine: thick walls with cannons on the ramparts, warehouses with tiled roofs inside, a flag pole with no flag, sailing boats on the river, EMPTY sandy ground across the bottom third"
+    },
+    {
+     "name": "durbar",
+     "inset": 0.03,
+     "draw": "a magnificent Mughal audience hall seen straight on: rows of carved white marble arches inlaid with flowers, silk curtains in saffron and rose, a raised gold-and-marble throne platform at the back centre, sunlight streaming in, EMPTY polished floor across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "grove",
+     "inset": 0.03,
+     "draw": "a wide flat plain beside a river in Bengal seen side-on on a bright summer morning: a long mango grove, distant tents and banners on the horizon, dust in the sunlight, EMPTY open ground across the bottom third"
+    },
+    {
+     "name": "office",
+     "inset": 0.03,
+     "draw": "an elegant eighteenth-century London counting house seen straight on: tall sash windows full of daylight, mahogany desks, shelves of leather ledgers, a big brass scale, a painted map on the wall without any words, EMPTY wooden floor across the bottom third"
+    },
+    {
+     "name": "village",
+     "inset": 0.03,
+     "draw": "a Bengal village seen side-on under a hard pale sky: thatched mud houses, a dry pond, cracked empty rice fields, one bare tree, quiet and still, no animals, EMPTY dry ground across the bottom third"
+    },
+    {
+     "name": "jhansi",
+     "inset": 0.03,
+     "draw": "a great sandstone hill fort in central India seen from below on a blazing bright afternoon: high walls and bastions on a rocky hill, a carved gateway, saffron banners on the walls, deep blue sky, EMPTY rocky ground across the bottom third"
+    }
+   ]
+  }
+ ]
+}

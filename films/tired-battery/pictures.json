@@ -1,0 +1,106 @@
+{
+ "palette": "marigold, coral, royal blue, copper, silvery zinc grey, ivory sandstone and the clear blue of copper sulphate; warm, bright Diwali-evening light",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One young woman and one small boy, cousins, dressed for a Diwali evening party, drawn in the same style and at the same scale. TARA: a confident Indian girl of seventeen with a long glossy braid, small gold jhumka earrings, a marigold-yellow silk kurta with coral embroidery at the neck and cuffs, ivory palazzo trousers, coral flat sandals. KABIR: a small, serious Indian boy of eight with neatly side-parted hair and round cheeks, a royal blue velvet kurta with gold buttons, cream churidar trousers, coral embroidered mojari shoes. Nobody wears green, turquoise or teal. Hands hold nothing; small objects are added later. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "tara_torch",
+     "draw": "Tara side-on facing right, standing on one foot as if stepping down a stair, her right arm stretched forward at shoulder height with an empty loosely closed fist as if pointing a torch into darkness, her left hand flat at her side, frowning"
+    },
+    {
+     "name": "tara_draw",
+     "draw": "Tara side-on facing left, her left arm raised high in front of her with fingertips pinched together as if writing on a wall, her right hand resting on her hip, concentrating"
+    },
+    {
+     "name": "tara_explain",
+     "draw": "Tara facing the viewer, both hands open at chest height with palms up and apart as if holding two invisible houses, eyebrows raised, a small knowing smile"
+    },
+    {
+     "name": "tara_build",
+     "draw": "Tara kneeling on the floor facing the viewer, leaning forward, both hands low in front of her with fingers curved as if placing something on the floor, delighted"
+    },
+    {
+     "name": "kabir_shake",
+     "draw": "Kabir facing the viewer, both fists raised beside his right ear as if shaking something to listen to it, eyes squeezed half shut, lips pursed, very serious"
+    },
+    {
+     "name": "kabir_weigh",
+     "draw": "Kabir side-on facing left, his left palm held flat and open upward at chest height as if weighing something, his right hand stroking his chin like an expert, eyebrows low"
+    },
+    {
+     "name": "kabir_lie",
+     "draw": "Kabir lying flat on his back on the floor seen side-on, head at the left, arms spread out, tummy round, eyes closed, a blissful full smile"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "stairs",
+     "inset": 0.03,
+     "draw": "a grand old haveli staircase of warm carved sandstone seen side-on, going down from the upper left to the lower right into a vaulted cellar, brass lanterns glowing in niches, marigold garlands on the rail, EMPTY steps"
+    },
+    {
+     "name": "cellar",
+     "inset": 0.03,
+     "draw": "an elegant vaulted sandstone cellar seen straight on, warm lantern light, old brass-bound trunks and a rich Persian carpet at the right, a large plain whitewashed wall filling the left half, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "court",
+     "inset": 0.03,
+     "draw": "the open courtyard of a grand haveli on a Diwali evening seen straight on, hundreds of glowing diyas along every ledge, strings of warm fairy lights, marigold garlands, a big rangoli at the edge, carved balconies, EMPTY marble floor across the bottom third"
+    },
+    {
+     "name": "bedroom",
+     "inset": 0.03,
+     "draw": "a stylish teenager's bedroom in an elegant old house on a festive evening seen side-on, warm lamps, a low carved wooden bed with coral cushions at the left, bookshelves, fairy lights round the window, a wide EMPTY rug across the bottom half"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "street",
+     "inset": 0.03,
+     "draw": "a sunny storybook lane seen straight on with two charming little houses facing each other across it, the left house silvery-grey with a zinc roof, the right house warm copper with a copper roof, flower boxes, bright blue sky, a wide EMPTY lane in the middle"
+    },
+    {
+     "name": "water",
+     "inset": 0.03,
+     "draw": "the inside of a clear glass beaker seen from within, filled with luminous pale blue water, soft rays of light slanting down from above, tiny glints, EMPTY middle"
+    },
+    {
+     "name": "slope",
+     "inset": 0.03,
+     "draw": "a bright sunlit landscape seen side-on with one long smooth grassy slope running from a high hill at the upper left down to a low meadow at the lower right, wildflowers, soft clouds, EMPTY slope"
+    },
+    {
+     "name": "niche",
+     "inset": 0.03,
+     "draw": "a cosy arched niche at the far end of a sandstone cellar seen straight on, glowing with warm golden lantern light, an ornate brass-bound wooden treasure chest with its lid closed on a low step, silk cushions, EMPTY floor in front"
+    }
+   ]
+  }
+ ]
+}

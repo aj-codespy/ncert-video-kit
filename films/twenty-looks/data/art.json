@@ -1,0 +1,82 @@
+{
+ "queen_sit": [
+  643,
+  1231,
+  "webp"
+ ],
+ "queen_demand": [
+  926,
+  1299,
+  "webp"
+ ],
+ "queen_read": [
+  644,
+  1259,
+  "webp"
+ ],
+ "lal_look": [
+  702,
+  1204,
+  "webp"
+ ],
+ "lal_walk": [
+  611,
+  1305,
+  "webp"
+ ],
+ "bina_skate": [
+  1099,
+  1236,
+  "webp"
+ ],
+ "bina_stop": [
+  933,
+  1288,
+  "webp"
+ ],
+ "bina_give": [
+  935,
+  1046,
+  "webp"
+ ],
+ "throne": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "shelf": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "hall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "balcony": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "bookroad": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "mess": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "reading": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "mapview": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

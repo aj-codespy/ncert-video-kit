@@ -100,7 +100,7 @@ export const Txt: React.FC<{x: number; y: number; s: number; c?: string; childre
   o = 1,
   anchor = 'middle',
 }) => (
-  <text x={x} y={y} textAnchor={anchor} fontFamily={fontFamily} fontWeight={800} fontSize={s} fill={c} opacity={o}>
+  <text x={x} y={y} textAnchor={anchor} fontFamily={fontFamily} fontWeight={800} fontSize={s} fill={c} stroke="none" opacity={o}>
     {children}
   </text>
 );

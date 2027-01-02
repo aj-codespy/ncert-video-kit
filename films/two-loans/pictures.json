@@ -1,0 +1,106 @@
+{
+ "palette": "saffron, fuchsia, marigold, ivory, deep maroon, indigo and warm gold; bright Rajasthan sunshine and festive lamplight",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three members of one Indian family, drawn in the same style and at one scale. DADI: a dignified Indian grandmother of seventy-five, silver hair in a neat bun, round gold spectacles, an ivory silk saree with a deep maroon and gold border, a plum pashmina shawl over one shoulder, small gold earrings. MEERA: a lively Indian woman of twenty-five, glossy black hair in a high ponytail, a saffron-orange silk kurta with fine gold embroidery at the neck, slim white trousers, a fuchsia dupatta, small gold hoops, tan flat sandals. ARJUN: her calm older brother of twenty-eight, short neat hair and a trimmed beard, a crisp indigo linen shirt with the sleeves rolled to the elbow, cream cotton trousers, brown leather sandals, a steel watch. No green, turquoise or teal anywhere on anyone. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "dadi_point",
+     "draw": "Dadi standing, facing the viewer, the index finger of her right hand raised in a firm but loving warning, her left hand resting on her hip, eyebrows raised"
+    },
+    {
+     "name": "dadi_sew",
+     "draw": "Dadi sitting upright on a carved wooden stool seen side-on, facing right, both hands raised together in front of her chest, thumbs and fingers pinched as if pulling a fine thread, a small satisfied smile; her hands hold nothing"
+    },
+    {
+     "name": "meera_talk",
+     "draw": "Meera standing in three-quarter view facing left, mid-sentence, both hands up and open at shoulder height, talking fast and excitedly, eyes bright"
+    },
+    {
+     "name": "meera_carry",
+     "draw": "Meera side-on facing right, striding briskly, both forearms held level in front of her at waist height as if carrying a tall stack of boxes, chin up; her hands hold nothing"
+    },
+    {
+     "name": "meera_read",
+     "draw": "Meera facing the viewer, both hands held up in front of her chest as if holding a sheet of paper open, eyebrows drawn together, lips pressed, reading closely; her hands hold nothing"
+    },
+    {
+     "name": "arjun_stand",
+     "draw": "Arjun standing facing the viewer, relaxed, his left hand in his trouser pocket, his right hand lifted a little with the palm up in an easy shrug, a quiet confident smile"
+    },
+    {
+     "name": "arjun_kneel",
+     "draw": "Arjun side-on facing left, down on one knee, his right forearm resting on his raised knee, his left hand reaching low towards the ground as if touching a plant, worried brow"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "haveli",
+     "inset": 0.03,
+     "draw": "the sunlit sitting room of an elegant old Jaipur haveli seen straight on: carved sandstone arches, coloured glass windows, a low ivory sofa with embroidered silk cushions to one side, brass lamps, a deep red rug, EMPTY marble floor across the middle and bottom third"
+    },
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a bright premium Indian sweet kitchen seen side-on: polished brass pots, gleaming steel counters along the back wall, shelves of glass jars of pistachios, saffron and rose petals, sunlight through tall windows, EMPTY tiled floor across the bottom third"
+    },
+    {
+     "name": "bank",
+     "inset": 0.03,
+     "draw": "a bright modern Indian bank branch interior seen side-on: cream marble, a long polished wooden counter with glass panels along the back, potted orchids, warm ceiling lights, big windows, EMPTY marble floor across the bottom third"
+    },
+    {
+     "name": "wedding",
+     "inset": 0.03,
+     "draw": "a lavish Indian wedding lawn at sunset, the sky still bright pink and gold, seen side-on: strings of marigold and golden fairy lights, a glowing fuchsia and gold canopy, round tables far behind, lanterns everywhere, EMPTY lawn across the bottom third"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "field",
+     "inset": 0.03,
+     "draw": "a wide sunny groundnut farm in Rajasthan seen side-on: neat rows of low leafy plants, a smart white farmhouse with a red tiled roof far away, a neem tree, huge blue sky, EMPTY bare earth path across the bottom quarter"
+    },
+    {
+     "name": "lane",
+     "inset": 0.03,
+     "draw": "a cheerful sunlit village lane seen straight on: a freshly painted ochre house with a bright blue wooden door, a shady verandah with steps, potted marigolds, a bicycle against the wall, EMPTY paved lane across the bottom third"
+    },
+    {
+     "name": "coop",
+     "inset": 0.03,
+     "draw": "the bright clean front of a small-town cooperative bank seen straight on: white and saffron painted building, wide glass doors, steps with a polished brass railing, a gulmohar tree in flower, blue sky, EMPTY forecourt across the bottom third"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "a rooftop terrace in Jaipur at golden hour seen side-on: carved sandstone railing, potted bougainvillea, pink city domes and hills on the horizon, kites in a glowing sky, EMPTY stone floor across the bottom third"
+    }
+   ]
+  }
+ ]
+}

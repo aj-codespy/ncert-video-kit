@@ -1,0 +1,37 @@
+{
+ "title": "What Runs Out When a Battery Dies?",
+ "chapter": "12-lech1-02",
+ "topic": "The galvanic cell",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "vYENaCJHl4vFKNDYPr8y",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "A galvanic cell turns a reaction into a current",
+  "Electrons go round the circuit; they are not used up",
+  "The voltage falls as the reaction runs, and is zero at equilibrium",
+  "A salt bridge keeps both half-cells neutral"
+ ],
+ "mustSay": [
+  "galvanic cell",
+  "anode",
+  "cathode",
+  "salt bridge",
+  "equilibrium",
+  "primary cell"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Instrumental underscore for a sunny family comedy that behaves like a spy film, no vocals, 112 BPM, D minor turning to D major. Tiptoeing pizzicato strings, upright bass, sitar plucks, light tabla, clarinet, glockenspiel, finger snaps. 0-20s sneaking, with a sudden stop; 20-45s cheeky spy theme; 45-90s curious and bouncing, a pattern passed from instrument to instrument; 90-125s plans failing one after another, short comic stops; 125-140s open air, light flute; 140-180s wonder rising, shimmering vibraphone, everything meeting on one bright chord; 180-205s warm and proud, then very quiet; 205-240s grand happy party, ending on one small, dry, playful note.",
+  "dips": [],
+  "from": "loud-whisper"
+ }
+}

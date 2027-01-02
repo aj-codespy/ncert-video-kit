@@ -1,0 +1,110 @@
+{
+ "palette": "electric blue, warm coral, butter yellow, mint, clean white and soft pink; glossy modern daylight",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "The same boy in every drawing. ARJUN: a lanky, likeable Indian boy of fifteen with messy black hair, a butter-yellow hooded sweatshirt, dark blue jeans, white socks, an electric-blue wristwatch. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "reach",
+     "draw": "side-on facing right, leaning forward, one arm stretched out with fingers reaching towards something at waist height, sneaky"
+    },
+    {
+     "name": "jerk",
+     "draw": "side-on facing right, leaping back, the reaching hand pulled up high, other arm flung behind him"
+    },
+    {
+     "name": "shake",
+     "draw": "facing the viewer, shaking one hand in the air, knees bent, one foot up"
+    },
+    {
+     "name": "puzzled",
+     "draw": "standing facing the viewer, looking at his own open hand held in front of him"
+    },
+    {
+     "name": "cool",
+     "draw": "side-on facing right, holding one hand forward and down as if under a tap, calm"
+    },
+    {
+     "name": "walk",
+     "draw": "side-on facing right, walking with perfect balance, carrying an invisible tray level on one raised hand"
+    },
+    {
+     "name": "tongs",
+     "draw": "side-on facing right, standing up straight, one hand held forward as if using kitchen tongs, careful"
+    },
+    {
+     "name": "bat",
+     "draw": "side-on facing right, in a cricket batting stance, both hands together low by his back foot as if gripping a bat"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "kitchen",
+     "inset": 0.03,
+     "draw": "a bright, luxurious modern Indian kitchen seen straight on: white marble, coral tiles, copper pans, big window with a garden, a wide EMPTY counter across the bottom third"
+    },
+    {
+     "name": "stove",
+     "inset": 0.03,
+     "draw": "a close side view of a sleek white cooker top across the bottom third in a sunny kitchen, soft shapes behind, EMPTY space above it"
+    },
+    {
+     "name": "basin",
+     "inset": 0.03,
+     "draw": "a sunny modern kitchen sink seen from the side with a shining tap at the right, window, herbs in pots, EMPTY wall"
+    },
+    {
+     "name": "cricket",
+     "inset": 0.03,
+     "draw": "a sunny school cricket ground seen from behind the batter's end, EMPTY pitch, trees and white building far away"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "rich",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "office",
+     "inset": 0.03,
+     "draw": "a gorgeous glass top-floor office high above the clouds: huge curved desk, plush chair, many big EMPTY screens, sunlight, slightly pompous, no people, no writing"
+    },
+    {
+     "name": "skinland",
+     "inset": 0.03,
+     "draw": "an imaginary landscape inside the skin of a fingertip: soft coral and pink hills and layers seen from the side in cutaway, glowing bulbs like flower buds buried in it, warm light"
+    },
+    {
+     "name": "nerve",
+     "inset": 0.03,
+     "draw": "an imaginary glowing tunnel-like highway inside the body: long smooth electric-blue and white tubes stretching into the distance over soft pink clouds, bright and beautiful, EMPTY middle"
+    },
+    {
+     "name": "spine",
+     "inset": 0.03,
+     "draw": "an imaginary tall bright tower room inside the spine: pale ivory round floors stacked like a lift shaft, blue cables running up and down, one small round EMPTY desk in the middle"
+    }
+   ]
+  }
+ ]
+}

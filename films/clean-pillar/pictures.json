@@ -1,0 +1,106 @@
+{
+ "palette": "wrought-iron black, burnished gold, warm rust orange, red Delhi sandstone, ivory marble, sapphire blue and marigold; clear Delhi winter sunshine",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One young man and one older woman, drawn in the same style, at the same scale. NEEL: a lanky Indian man of nineteen with thick wavy black hair and a neat short beard, a crisp sky-blue linen shirt with sleeves rolled to the elbow, charcoal trousers, tan leather boots, a slim steel watch. MRS KAPOOR: a tall, very elegant Indian woman of sixty with a silver bob, large gold-rimmed glasses, a royal sapphire-blue silk saree with a wide gold border, a cream pashmina shawl over one shoulder, pearl earrings. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "neel_explain",
+     "draw": "Neel side-on facing right, mid-step, right hand raised at shoulder height with the palm open as if explaining, left hand relaxed by his side, eager face"
+    },
+    {
+     "name": "neel_shrug",
+     "draw": "Neel facing the viewer, both shoulders up, both hands out to the sides with palms up and empty, a small sheepish smile"
+    },
+    {
+     "name": "neel_sit",
+     "draw": "Neel sitting on a low invisible step, facing the viewer, elbows on his knees, both hands on his cheeks, eyes wide, stunned"
+    },
+    {
+     "name": "kapoor_point",
+     "draw": "Mrs Kapoor side-on facing left, her right arm stretched straight out pointing with one finger, left hand on her hip, chin up, very sure of herself"
+    },
+    {
+     "name": "kapoor_cross",
+     "draw": "Mrs Kapoor facing the viewer, arms folded across her chest, one eyebrow raised, completely unconvinced"
+    },
+    {
+     "name": "kapoor_cup",
+     "draw": "Mrs Kapoor three-quarter view facing right, both hands raised in front of her face, fingertips close together as if holding something small to inspect it closely, peering through her glasses"
+    },
+    {
+     "name": "kapoor_proud",
+     "draw": "Mrs Kapoor facing the viewer, both hands clasped together under her chin, a wide delighted smile, eyes half closed with pleasure"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "drive",
+     "inset": 0.03,
+     "draw": "the front of a grand white colonial bungalow in Lutyens' Delhi seen straight on on a bright morning after rain: tall stone gateposts with an EMPTY gap between them, glistening wet red driveway, bougainvillea, palm trees, puddles shining, EMPTY driveway across the bottom third"
+    },
+    {
+     "name": "qutb",
+     "inset": 0.03,
+     "draw": "the sunlit Qutb complex in Delhi seen side-on: red sandstone and grey stone arches and carved colonnades, the tall fluted minaret rising in the distance at the right, clear blue sky, EMPTY stone courtyard across the middle and bottom"
+    },
+    {
+     "name": "workshop",
+     "inset": 0.03,
+     "draw": "a bright, clean, premium metalwork design studio seen side-on: high windows with sunbeams, polished concrete floor, elegant wrought-iron gate panels hanging on the far wall, an anvil and neat racks of tools, EMPTY floor across the bottom third"
+    },
+    {
+     "name": "lab",
+     "inset": 0.03,
+     "draw": "a bright modern university materials laboratory seen side-on: white benches, large microscopes, glass cabinets, big windows onto trees and sunshine, EMPTY bench and floor in the middle"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "smithy",
+     "inset": 0.03,
+     "draw": "an ancient Indian ironworks seen side-on in warm golden light: a tall clay furnace glowing orange, bellows of leather, stacks of charcoal, carved wooden pillars, a sunny courtyard beyond, EMPTY earth floor across the bottom third"
+    },
+    {
+     "name": "river",
+     "inset": 0.03,
+     "draw": "a wide calm river seen side-on from low over the water on a bright morning: a long bank of palm trees, mango trees and small stone temples, blue sky with soft clouds, EMPTY water across the bottom third"
+    },
+    {
+     "name": "terrace",
+     "inset": 0.03,
+     "draw": "an elegant Delhi rooftop terrace on a warm festive evening seen side-on: strings of golden lights, brass lamps, potted marigolds, pale marble floor, a glowing sapphire and gold dusk sky with the first bright stars above the city domes, EMPTY terrace floor and EMPTY sky in the middle"
+    },
+    {
+     "name": "bridge",
+     "inset": 0.03,
+     "draw": "a graceful modern footbridge of rust-brown weathering steel over a sunny landscaped garden pond, seen side-on, lotus leaves, lawns, blue sky, EMPTY path in front across the bottom third"
+    }
+   ]
+  }
+ ]
+}

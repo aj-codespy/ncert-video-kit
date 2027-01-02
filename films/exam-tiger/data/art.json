@@ -1,0 +1,77 @@
+{
+ "tanvi_write": [
+  851,
+  1445,
+  "webp"
+ ],
+ "tanvi_panic": [
+  836,
+  1506,
+  "webp"
+ ],
+ "tanvi_think": [
+  514,
+  1535,
+  "webp"
+ ],
+ "tanvi_fight": [
+  902,
+  1457,
+  "webp"
+ ],
+ "tanvi_smile": [
+  681,
+  1561,
+  "webp"
+ ],
+ "tiger_sit": [
+  834,
+  1197,
+  "webp"
+ ],
+ "tiger_leap": [
+  1400,
+  828,
+  "webp"
+ ],
+ "hall": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "corridor": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "library": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "lawn": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "body": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "jungle": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "track": [
+  2432,
+  1368,
+  "jpg"
+ ],
+ "museum": [
+  2432,
+  1368,
+  "jpg"
+ ]
+}

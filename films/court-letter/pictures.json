@@ -1,0 +1,106 @@
+{
+ "palette": "warm sandstone, marigold, sky blue, white, leaf-shadow teal and brick rose; clear morning light",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "One woman who looks the same in every drawing. THE LAWYER: a calm, determined Indian woman in her early fifties, black hair with a grey streak in a low bun, round gold-rimmed glasses, a plain white cotton saree with a thin blue border under an open black lawyer's coat with white neck bands, sensible black sandals. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "read",
+     "draw": "sitting side-on facing right on an invisible chair, holding a wide newspaper open with both hands"
+    },
+    {
+     "name": "stand",
+     "draw": "standing facing the viewer, a bundle of papers held against her chest with one arm, other arm at her side"
+    },
+    {
+     "name": "walk",
+     "draw": "side-on facing right, walking briskly, carrying a thick file under one arm, coat moving"
+    },
+    {
+     "name": "speak",
+     "draw": "standing side-on facing right, one hand raised, palm up, making a point, the other holding a paper"
+    },
+    {
+     "name": "write",
+     "draw": "sitting facing the viewer behind an invisible desk, leaning forward, writing with a pen"
+    },
+    {
+     "name": "back",
+     "draw": "standing seen from directly behind, looking up, a file in one hand"
+    },
+    {
+     "name": "listen",
+     "draw": "standing facing left side-on, head slightly bowed, hands folded in front of her"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "study",
+     "inset": 0.03,
+     "draw": "a sunlit book-lined study in an elegant old Delhi house, tall window with a tree outside, a wide EMPTY wooden desk across the bottom third, morning light"
+    },
+    {
+     "name": "court",
+     "inset": 0.03,
+     "draw": "the grand domed Supreme Court building of India seen straight on from its gardens: red and white sandstone, tall columns, wide steps, blue sky, EMPTY lawn and path across the bottom third, no writing"
+    },
+    {
+     "name": "courtroom",
+     "inset": 0.03,
+     "draw": "a dignified bright courtroom seen from the visitors' side: high wooden judges' bench far away in the middle, tall windows with sunbeams, rows of EMPTY benches, no people, no writing"
+    },
+    {
+     "name": "gate",
+     "inset": 0.03,
+     "draw": "the inside of a high sandstone prison wall with one very large closed wooden gate in the middle, warm early sunlight coming over the wall, EMPTY dusty yard across the bottom half"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "openroad",
+     "inset": 0.03,
+     "draw": "a wide sunny country road leading away from a large open sandstone gate at the left towards green fields, trees and a village under a huge morning sky, EMPTY road"
+    },
+    {
+     "name": "pillars",
+     "inset": 0.03,
+     "draw": "three enormous pale stone pillars standing apart in a bright garden, holding up one wide stone roof, blue sky between them, EMPTY grass in front"
+    },
+    {
+     "name": "staircase",
+     "inset": 0.03,
+     "draw": "a grand pale marble staircase of three broad landings rising through sunlit arches from bottom left to top right, EMPTY steps"
+    },
+    {
+     "name": "riverside",
+     "inset": 0.03,
+     "draw": "a sweeping view of a wide river at golden morning with ghats and trees on one bank and a white marble domed monument far away, clear sky, EMPTY foreground stone"
+    }
+   ]
+  }
+ ]
+}

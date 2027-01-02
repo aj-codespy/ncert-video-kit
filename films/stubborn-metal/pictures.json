@@ -1,0 +1,106 @@
+{
+ "palette": "festive marigold, rani pink, royal blue, ivory, warm gold lamplight and one electric violet accent; a glowing Diwali evening",
+ "sheets": [
+  {
+   "name": "people",
+   "kind": "people",
+   "key": "green",
+   "size": "4K",
+   "rows": 2,
+   "peel": 0.6,
+   "maxWidth": 1400,
+   "refs": [
+    "kit/style/people.jpg"
+   ],
+   "about": "Three people drawn in the same style and at one scale. MR MALHOTRA: a tall, broad-shouldered, confident Indian businessman of fifty with a neat grey-streaked moustache and swept-back hair, in a royal blue silk bandhgala jacket with gold buttons, ivory churidar trousers and polished tan jutti shoes. ANYA: his calm, clever daughter of sixteen with a long glossy plait, in a marigold-yellow silk kurta with a small rani-pink border, ivory palazzo trousers and gold juttis. MS RAO: an elegant, amused physics teacher of forty-five with a low bun and small round glasses, in a rich maroon silk saree with a gold border. Upper-middle-class, polished, well-groomed, expressive; warm natural skin, big round heads. Each person is identical in face, size, hair and clothes in every drawing. Every pose is lively, like a key pose from an animated feature film. Drawn as finished character art for a premium animated feature film: fully painted with soft light from the upper left, a warm rim light along one side, gentle colour gradients in skin, glossy hair and cloth folds, appealing stylish proportions, expressive hands. Edges are made only by colour against colour: absolutely no black or dark outlines, no line art, not clip art.",
+   "items": [
+    {
+     "name": "malhotra_proud",
+     "draw": "Mr Malhotra facing the viewer, chest out, both arms flung wide and open-palmed as if presenting something enormous, a huge proud grin"
+    },
+    {
+     "name": "malhotra_point",
+     "draw": "Mr Malhotra side-on facing right, right arm stretched straight forward with an open hand, left hand on his hip, determined"
+    },
+    {
+     "name": "malhotra_slump",
+     "draw": "Mr Malhotra three-quarter view facing left, shoulders dropped, both arms hanging loose at his sides, empty hands, deflated and baffled"
+    },
+    {
+     "name": "anya_torch",
+     "draw": "Anya side-on facing right, calm, right arm raised forward at shoulder height with the fingers closed loosely around nothing, as if holding a tiny torch, left hand relaxed at her side"
+    },
+    {
+     "name": "anya_throw",
+     "draw": "Anya side-on facing right in a strong overarm throwing pose, right arm swung high behind her head with the fingers curled around nothing, left arm pointing forward, front foot stepping out"
+    },
+    {
+     "name": "rao_explain",
+     "draw": "Ms Rao three-quarter view facing right, left hand raised at chest height with an open palm as if explaining, right hand resting at her side, gently amused"
+    },
+    {
+     "name": "rao_smile",
+     "draw": "Ms Rao facing the viewer, both hands clasped calmly in front of her waist, a small knowing smile, eyebrows slightly raised"
+    }
+   ]
+  },
+  {
+   "name": "places",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "gate",
+     "inset": 0.03,
+     "draw": "the grand gateway and curving driveway of an elegant heritage school at a glowing golden Diwali sunset seen side-on: a sandstone arch, rows of glowing diyas and marigold garlands, a peach and rose-pink sky, EMPTY smooth driveway across the bottom third"
+    },
+    {
+     "name": "fair",
+     "inset": 0.03,
+     "draw": "a wide view of a lavish school Diwali fair on a manicured lawn at a warm festive evening seen straight on: striped silk stall canopies far away, hundreds of warm paper lanterns and fairy lights, an ivory colonnaded school building behind, EMPTY lawn across the bottom half"
+    },
+    {
+     "name": "stall",
+     "inset": 0.03,
+     "draw": "close and straight on, a polished wooden fair stall counter draped in royal blue silk under a canopy of warm bulbs, brass lamps at both ends, a softly blurred fair behind, EMPTY counter top and EMPTY space in front of it"
+    },
+    {
+     "name": "wedding",
+     "inset": 0.03,
+     "draw": "the lawn of a grand wedding venue next door seen side-on over a low ivory wall: a flower-covered mandap, chandeliers hanging from trees, pink and gold drapes, strings of bulbs, EMPTY lawn in the foreground"
+    }
+   ]
+  },
+  {
+   "name": "worlds",
+   "kind": "places",
+   "look": "bright",
+   "grid": "2x2",
+   "size": "4K",
+   "items": [
+    {
+     "name": "shy",
+     "inset": 0.03,
+     "draw": "a festive fair game booth seen straight on: a painted wooden back wall in rani pink and marigold stripes, a row of seven tall EMPTY wooden posts with flat tops, a low rope barrier, warm bulbs along the top, EMPTY floor in front"
+    },
+    {
+     "name": "lab",
+     "inset": 0.03,
+     "draw": "a grand sunlit physics laboratory of about the year nineteen hundred seen side-on: tall arched windows, polished wooden benches with brass instruments and glass vessels, bookshelves, EMPTY floor and EMPTY bench space in the middle"
+    },
+    {
+     "name": "office",
+     "inset": 0.03,
+     "draw": "a bright patent office of about nineteen hundred and five seen straight on: a tall window with sunlit European rooftops and a clock tower, a tidy wooden desk with stacked papers and an inkwell, EMPTY space to the left of the desk"
+    },
+    {
+     "name": "inside",
+     "inset": 0.03,
+     "draw": "an imagined world inside a metal: endless neat rows of glossy silver spheres stretching into the distance like a polished floor, soft warm golden light from above, a pale lilac glow on the horizon, a wide EMPTY space above the rows"
+    }
+   ]
+  }
+ ]
+}
