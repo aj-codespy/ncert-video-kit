@@ -44,7 +44,7 @@
   "chapter": "1-aejm1-02",
   "topic": "Round things roll and flat things slide",
   "video": "1-aejm1-02-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/ball-party"
  },
  "barfi-squares": {
@@ -268,7 +268,7 @@
   "chapter": "1-ahsr1-11",
   "topic": "One and many: आ changes to ए",
   "video": "1-ahsr1-11-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/ek-bhutta"
  },
  "ek-bindi": {
