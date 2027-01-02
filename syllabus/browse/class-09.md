@@ -128,7 +128,7 @@
   - Methods of Separation of Homogeneous Mixtures
   - How Can We Separate the Components of Heterogeneous Mixtures?
   - Tyndall Effect
-- `9-iesc1-06` **How Forces Affect Motion**
+- `9-iesc1-06` 🎬 **How Forces Affect Motion** · *Why Did the Dinner Stay on the Table?*
   - The Concept of Force
   - Balanced and Unbalanced Forces
   - Newton’s First Law of Motion
