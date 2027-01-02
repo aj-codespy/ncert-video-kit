@@ -34,7 +34,7 @@ export async function checkScenes(film) {
     jsx: 'automatic',
     outfile: out,
     logLevel: 'error',
-    alias: {'@kit': path.join(ROOT, 'src/kit/index.ts'), '@film': film.dir},
+    alias: {'@kit': path.join(ROOT, 'src/kit/index.ts'), '@class1': path.join(ROOT, 'src/class1/index.tsx'), '@film': film.dir},
     nodePaths: [path.join(ROOT, 'node_modules')],
   });
   const r = spawnSync(process.execPath, [out], {encoding: 'utf8', maxBuffer: 1e8, env: {...process.env, NODE_ENV: 'production'}});
@@ -44,9 +44,10 @@ export async function checkScenes(film) {
     return {problems: [...problems, 'The scenes could not start: ' + (r.stderr || r.stdout).slice(-600)], frames: 0};
   const d = JSON.parse(line);
   // every bought picture has to earn its place
-  const art = fs.existsSync(film.at('data/art.json')) ? Object.keys(read(film.at('data/art.json'))) : [];
+  const all = fs.existsSync(film.at('data/art.json')) ? read(film.at('data/art.json')) : {},
+    art = Object.keys(all);
   const pictures = art
     .filter((id) => !/_(sh|lit|blur)$/.test(id) || d.use[id])
-    .map((id) => ({id, seconds: Math.round(d.use[id]?.s ?? 0), scenes: Object.keys(d.use[id]?.k ?? {}).length}));
+    .map((id) => ({id, pack: !!all[id][3], seconds: Math.round(d.use[id]?.s ?? 0), scenes: Object.keys(d.use[id]?.k ?? {}).length}));
   return {problems: [...problems, ...d.bad], frames: d.n, pictures, signs: d.signs};
 }
