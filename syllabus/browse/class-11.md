@@ -473,7 +473,7 @@
   - Nervous system in humans - central nervous system
   - Peripheral nervous system and visceral nervous system
   - Generation and conduction of nerve impulse
-- `11-kebo1-19` **Chemical Coordination and Integration**
+- `11-kebo1-19` 🎬 **Chemical Coordination and Integration** · *Why Does an Exam Feel Like a Tiger?*
   - Endocrine glands and hormones
   - Mechanism of hormone action (elementary idea)
 

@@ -79,7 +79,7 @@
   - Nutrition
   - Respiration
   - Excretion
-- `10-jesc1-06` **Control and Coordination**
+- `10-jesc1-06` 🎬 **Control and Coordination** · *Who Moved Your Hand?*
   - Animals: Nervous System
   - Hormones in Animals
 - `10-jesc1-07` **How do Organisms Reproduce?**
