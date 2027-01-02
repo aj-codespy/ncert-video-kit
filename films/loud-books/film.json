@@ -32,5 +32,10 @@
  "music": {
   "prompt": "Witty Renaissance comedy instrumental for an animated film: lute, recorder, harpsichord, frame drum and pizzicato strings at 104 BPM in D major. A pompous, theatrical tavern dance at first, a busy clattering rhythm like a printing press in the middle, one hushed and serious minor passage, then a warm, quiet, smiling finish. No vocals.",
   "dips": []
+ },
+ "done": {
+  "film": "loud-books",
+  "on": "2027-01-02",
+  "length": "3:20"
  }
 }

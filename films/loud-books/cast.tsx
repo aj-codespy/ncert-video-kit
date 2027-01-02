@@ -321,14 +321,9 @@ export const Folk: React.FC<{t: number; x: number; y: number; s?: number; seed?:
       <path d={`M${60 * w} -110Q${108 * w} -90 ${110 * w} -8`} stroke="#000" strokeWidth={22} opacity=".14" fill="none" strokeLinecap="round" />
       {rnd(seed * 8.3) > 0.5 && <path d="M-40 -124Q0 -108 40 -124" stroke="#fff4dc" strokeWidth={9} fill="none" strokeLinecap="round" />}
       {book > 0 && (
-        <g opacity={cl(book * 2)}>
-          {/* the corners of a book held in front, peeking past the head */}
-          {[-1, 1].map((d) => (
-            <g key={d} transform={`scale(${d} 1)`}>
-              <path d="M-50 -150L-98 -168L-92 -204L-44 -186Z" fill={cover || COVERS[Math.floor(rnd(seed * 3.9) * COVERS.length)]} stroke={INKY} strokeWidth={4} strokeLinejoin="round" />
-              <path d="M-50 -156L-90 -171L-86 -198L-46 -183Z" fill="#fff6e0" />
-            </g>
-          ))}
+        <g opacity={cl(book * 2)} transform={`translate(${(rnd(seed * 6.6) > 0.5 ? 1 : -1) * 62} ${-112 - book * 8})`}>
+          {/* an open book held up in front, seen over the shoulder */}
+          <Book t={t} x={0} y={0} w={150} open={1} fy={0.62} a={(rnd(seed * 6.6) > 0.5 ? 1 : -1) * 7} cover={cover || COVERS[Math.floor(rnd(seed * 3.9) * COVERS.length)]} seed={Math.floor(seed * 3) % 50} lines={6} />
         </g>
       )}
       {/* the head */}
@@ -348,8 +343,8 @@ export const Folk: React.FC<{t: number; x: number; y: number; s?: number; seed?:
         {hat === 1 && <path d="M-62 30Q-70 -70 0 -74Q70 -70 62 30Q30 10 0 12Q-30 10 -62 30Z" fill={c} stroke={INKY} strokeWidth={4} />}
         {hat === 2 && (
           <g stroke={INKY} strokeWidth={4}>
-            <path d="M-62 24Q-66 -66 0 -70Q66 -66 62 24Q54 70 34 80H-34Q-54 70 -62 24Z" fill="#efe2c8" />
-            <path d="M0 -68V76M-40 40Q0 56 40 40" fill="none" stroke="#c8b48e" strokeWidth={4} />
+            <path d="M-62 24Q-66 -66 0 -70Q66 -66 62 24Q54 70 34 80H-34Q-54 70 -62 24Z" fill={mixc(c, '#ffffff', 0.3)} />
+            <path d="M0 -68V76M-40 40Q0 56 40 40" fill="none" stroke={mixc(c, '#000000', 0.25)} strokeWidth={4} />
           </g>
         )}
         {hat === 3 && (
@@ -412,7 +407,7 @@ export const TaleIcon: React.FC<{t: number; kind: Tale; s?: number}> = ({t, kind
         </g>
       )}
       {kind === 'princess' && (
-        <g transform="scale(.7)">
+        <g transform="scale(1.05)">
           <path d="M-40 10L-46 -40L-20 -14L0 -50L20 -14L46 -40L40 10Z" fill="url(#pGold)" />
           <circle cy={-50} r={8} fill="#ff6a9a" />
           <circle cx={-46} cy={-40} r={6} fill="#6ad0ff" />
@@ -508,11 +503,11 @@ export const CoinIcon: React.FC<{x: number; y: number; r: number; a?: number}> =
   </g>
 );
 /** a gold price tag hanging from a string at x,y. coins = how many coins are drawn on it */
-export const PriceTag: React.FC<{t: number; x: number; y: number; s?: number; coins?: number; sw?: number; o?: number}> = ({t, x, y, s = 1, coins = 9, sw = 1, o = 1}) => {
+export const PriceTag: React.FC<{t: number; x: number; y: number; s?: number; coins?: number; sw?: number; o?: number; str?: number}> = ({t, x, y, s = 1, coins = 9, sw = 1, o = 1, str = 0}) => {
   const a = sn(t, 1.9) * 7 * sw;
   return (
     <g opacity={o} transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`}>
-      <path d="M0 0V60" stroke="#7a3a1a" strokeWidth={5} />
+      <path d={`M0 ${-str}V60`} stroke="#7a3a1a" strokeWidth={5} />
       <g transform="translate(0 60)">
         <path d="M0 0L60 40V240H-60V40Z" fill="url(#pGold)" stroke={INKY} strokeWidth={6} strokeLinejoin="round" />
         <circle cy={30} r={12} fill="#7a3a1a" stroke={INKY} strokeWidth={4} />
@@ -670,7 +665,7 @@ export const Calendar: React.FC<{t: number; x: number; y: number; s?: number; pa
   const page = (txt: string, extra?: string) => (
     <g transform={extra}>
       <rect x={-110} y={-60} width={220} height={210} rx={10} fill="#fffaf0" stroke={INKY} strokeWidth={5} />
-      <text textAnchor="middle" y={80} fontFamily={fontFamily} fontWeight={800} fontSize={txt.length > 4 ? 54 : 78} fill="#3a1a0c">
+      <text textAnchor="middle" y={80} fontFamily={fontFamily} fontWeight={800} fontSize={txt.length > 6 ? 44 : txt.length > 4 ? 50 : 78} fill="#3a1a0c">
         {txt}
       </text>
     </g>
