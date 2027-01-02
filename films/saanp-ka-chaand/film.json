@@ -1,0 +1,27 @@
+{
+ "title": "Why Does साँप Wear a Moon and a Dot?",
+ "chapter": "1-ahsr1-08",
+ "topic": "The nose sound sign (चंद्रबिंदु)",
+ "language": "hi",
+ "voice": "indian-female",
+ "speed": 1,
+ "look": "bright",
+ "budget": 0.6,
+ "concepts": [
+  "The nose sound sign (चंद्रबिंदु)"
+ ],
+ "mustSay": [
+  "चंद्रबिंदु",
+  "साँप",
+  "चाँद"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "7": 2
+ },
+ "music": {
+  "shared": "sneak"
+ },
+ "video": "1-ahsr1-08-v1",
+ "ending": 4
+}
