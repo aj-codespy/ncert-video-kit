@@ -30,7 +30,13 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Witty, elegant Delhi comedy instrumental for an animated film: santoor, sitar, pizzicato strings, tabla and a soft bass clarinet at 96 BPM in D major. Prim and fussy at the start, curious and ticking during the rust mystery, a sudden hush at the surprise, a wide starry swell for Aryabhata, then a proud, cheeky finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore, no vocals, for a sunny comedy about a stubborn sign over a very small door, 108 BPM, D major. Santoor and nylon guitar, pizzicato strings, clarinet, light hand percussion, upright bass, small wooden clicks like tiles. 0-24s neat and hopeful, a ticking clock; 24-60s tiptoe comedy, the same four-note phrase that always has one note too many, stopping short each time; 60-82s curious and warm, a secret is told; 82-106s two clarinets in thirds that melt into one long note; 106-116s a puzzled stop; 116-148s sunrise, bright rising strings, then a proud little march that trips; 148-158s dry and patient; 158-182s very light, only plucked strings and breath, getting faster; 182-192s the four-note phrase, complete at last, full band; 192-228s easy swing played as if running backwards and tidy again; 228-246s warm and smiling, one last click of a tile and a clean final chord.",
+  "dips": [],
+  "from": "small-door"
+ },
+ "done": {
+  "film": "clean-pillar",
+  "on": "2027-01-02",
+  "length": "3:33"
  }
 }
