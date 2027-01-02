@@ -222,7 +222,7 @@ const S2: React.FC<{t: number}> = ({t}) => {
   return (
     <Room t={t} shots={[[L(2) - 1, 890, 720, 1.6], [in_, 900, 720, 1.7], [inside - 0.1, 985, 720, 2.5], [ah - 0.5, 985, 715, 2.6], [ah + 0.1, 1110, 620, 1.55], [L(3), 1120, 610, 1.6]]}>
       <Thing t={t} id="stool" x={X} />
-      <Dada t={t} walk={[[inside + 0.6, 1800], [ah - 0.1, D]]} pose="shrug" flip={t > ah - 0.2} look={[[0, 'left'], [ah, [px, py - 60]], [wd(2, 'said'), 'me']]} />
+      <Dada t={t} walk={[[ah - 0.65, 1800], [ah + 0.05, D]]} pose="shrug" flip={t > ah} look={[[0, 'left'], [ah, [px, py - 60]], [wd(2, 'said'), 'me']]} />
       <Act t={t} x={X} y={top} w={200} h={150} shade={0} hop={ah - 0.2} high={16} s={1.2}><Teapot t={t} open={pr(t, inside - 0.15, inside + 0.25) * (1 - pr(t, ah, ah + 0.3))} lid={up <= 0} full={!out} /></Act>
       {out && <Animal t={t} id="mouse" {...m} shade={0} s={pr(t, ah - 0.15, ah + 0.15) * 0.5 + 0.5} hop={sock} high={24} />}
       <Who t={t} name="tara" walk={[[L(2) - 0.5, 600], [in_ - 0.1, 790]]} pose={[[0, 'stand'], [in_, 'reach'], [ah, 'shock']]} mood={[[0, 'think'], [inside, 'wow'], [ah, 'laugh']]} look={[[0, 'right'], [inside, [X, top - 60]], [ah, [px, py]]]} />
@@ -331,7 +331,7 @@ const S6: React.FC<{t: number}> = ({t}) => {
       <Animal t={t} id="hen" x={440} y={775} shade={0.6} hop={cut + 0.5} high={40} />
       <Animal t={t} id="mouse" x={320} y={790} shade={0.6} hop={cut + 0.6} high={40} />
       <Bar t={t} x={560} y={G - 60} h={300} at={[cut + 0.25, who]} c="#ef4f5f" />
-      <Bar t={t} x={902} y={G + 15} h={ELE} at={[cut + 0.5, who]} c="#2f8fd0" />
+      <Bar t={t} x={902} y={G + 15} h={ELE * 0.95} at={[cut + 0.5, who]} c="#2f8fd0" />
       <Animal t={t} id="goat" x={215} y={G + 70} hop={cut + 0.55} high={40} />
       <Dada t={t} walk={[[who - 0.75, 690], [who - 0.05, D]]} pose={[[0, 'stand'], [who - 0.1, 'shrug']]} look={[[0, 'right'], [who, 'up'], [wall + 0.6, 'me']]} x={D} a={Math.max(0, ...knock.map((k) => 5 * (1 - Math.abs(t - k) / 0.14)))} />
       <Who t={t} name="tara" x={790} y={G - 20} mood={[[0, 'wow'], [who, 'laugh']]} look={[[0, 'right'], [who, [D, 400]]]} />
@@ -343,11 +343,11 @@ const S6: React.FC<{t: number}> = ({t}) => {
 // 7: Tara asked the cat. "In something? Under something? On something?" At "on", up went its tail.
 const S7: React.FC<{t: number}> = ({t}) => {
   const i = wd(7, 'In'), u = wd(7, 'Under'), o = wd(7, 'On'), on = wd(7, 'on', 2), up = wd(7, 'up');
-  const B = 640, S = 850, X = 1060, m = leap(t, [[0, 520, G], [i - 0.1, B, G - 128], [u - 0.15, S, G], [o - 0.15, X, G - high('box')]], 190, 0.42);
+  const B = 640, S = 850, X = 1060, m = leap(t, [[0, 520, G], [i - 0.1, B, G - 128], [u - 0.15, S, G], [o - 0.15, X, G - high('box') * 0.91]], 190, 0.42);
   const mouse = <Animal t={t} id="mouse" {...m} s={0.9} shade={0} hop={[on]} high={30} />;
   const inBucket = t > i + 0.1 && t < u + 0.05;
   return (
-    <Room t={t} shots={[[L(7) - 1, 900, 700, 1.4], [i, 850, 760, 1.5], [o, 900, 760, 1.5], [on + 0.3, 1060, 770, 1.55], [up + 0.1, 1290, 770, 2.05], [L(8), 1300, 770, 2.1]]}>
+    <Room t={t} shots={[[L(7) - 1, 900, 700, 1.4], [i, 850, 760, 1.5], [o, 900, 760, 1.5], [on + 0.3, 1060, 770, 1.55], [up + 0.1, 1270, 790, 1.82], [L(8), 1280, 790, 1.86]]}>
       <Animal t={t} id="elephant" s={BIG} x={1720} y={G - 20} flip />
       {inBucket && mouse}
       <Thing t={t} id="bucket" x={B} hop={i + 0.25} high={14} />
@@ -372,8 +372,8 @@ const Crowd: React.FC<{t: number; shots: Shots; up: number; dada?: any; circle?:
   return (
     <Room t={t} shots={shots} knocks={circle ? [circle] : undefined}>
       <Animal t={t} id="elephant" s={BIG} x={1420} y={G + 10} flip a={a * 0.3} />
-      <Animal t={t} id="hen" x={345} y={goatY - 172} a={-a} shade={0} hop={up} high={30} />
-      <Animal t={t} id="mouse" x={352} y={goatY - 172 - HEN * 0.56} a={-a} shade={0} hop={up + 0.12} high={40} s={0.9} />
+      <Animal t={t} id="hen" x={372} y={goatY - 172} a={-a} shade={0} hop={up} high={30} />
+      <Animal t={t} id="mouse" x={322} y={goatY - 172 - HEN * 0.56} a={-a} shade={0} hop={up + 0.12} high={40} s={0.9} />
       <Animal t={t} id="goat" x={390} y={goatY} a={-a * 0.6} />
       <Dada t={t} x={D8} pose="shrug" {...dada} />
       <Who t={t} name="tara" x={630} pose={[[0, 'think'], [up, 'reach']]} mood={[[0, 'think'], [up, 'wow'], [circle ?? 999, 'laugh']]} look={[[0, 'right'], [up, [D8, 385]]]} />
