@@ -154,7 +154,7 @@ const S0: React.FC<{t: number}> = ({t}) => {
         <Table t={t} x={1560} n={5} />
         <Thing t={t} id="stool" x={1340} w={210} still />
         <g transform={`rotate(${bow} 1340 ${G - high('stool', 210)})`}>
-          <Sign t={t} sign="ा" size={230} c="#ffb52e" x={1340} y={G - high('stool', 210) + 6} drop={0.55} shake={wd(0, 'गड़बड़')} face={[[0, 'calm'], [wd(0, 'छोटी-सी'), 'wow'], [hat, 'proud']]} />
+          <Sign t={t} sign="ा" size={230} c="#ffb52e" x={1340} y={G - high('stool', 210) + 6} drop={0.4} shake={wd(0, 'गड़बड़')} face={[[0, 'calm'], [wd(0, 'छोटी-सी'), 'wow'], [hat, 'proud']]} />
           {t > hat - 0.45 && <g transform={`translate(1340 ${mix(200, G - high('stool', 210) - 226, fall)}) rotate(${(1 - fall) * 30})`}><Topi s={1.15} /></g>}
         </g>
         <Crow t={t} x={1800} y={722} flip hop={hat + 0.1} />
@@ -316,7 +316,7 @@ const S7: React.FC<{t: number}> = ({t}) => {
       {t > goat && (
         <Act t={t} x={mix(1500, 380, cl((t - goat) / 2.7))} y={370 + sn(t, 0.55) * 20} shade={0} flip>
           <Animal t={t} id="crow" x={0} y={0} shade={0} a={-12} />
-          <Thing t={t} id="laddoo" x={84} y={-62} w={54} shade={0} still />
+          <Thing t={t} id="laddoo" x={60} y={-72} w={50} shade={0} still />
         </Act>
       )}
     </Stage>
@@ -333,7 +333,7 @@ const S8: React.FC<{t: number}> = ({t}) => {
       <Who t={t} name="dadi" x={DX} pose="point" mood={[[0, 'laugh'], [stop, 'wow'], [there, 'worry']]} look={[[0, 'right'], [hat, [930, 300]]]} hold={<HeldStick t={t} a={-6 + sn(t, 1.6) * 5} />} />
       <Who t={t} name="dada" x={EX} pose="shrug" mood={[[0, 'happy'], [stop, 'wow'], [there, 'worry']]} look={[[0, [1460, 480]], [stop, [960, 640]], [hat, [930, 300]]]} hat={dadaHead(t)} hold={<g transform="translate(6 4)"><Plate t={t} n={4} s={0.9} /><Slip t={t} x={0} y={-4} s={0.8} /></g>} />
       <Who t={t} name="kabir" walk={[[L(8) - 0.4, 1180], [see - 0.1, 930]]} pose={[[0, 'stand'], [stop, 'point'], [hat, 'stand']]} mood={[[0, 'happy'], [see, 'shock'], [stop, 'worry'], [hat, 'think'], [there, 'happy']]} flip={[[0, false], [see + 0.35, true], [see + 0.75, false]]} look={[[0, 'right'], [hat, 'up']]} hop={see} talk={[stop, LE(8)]} hold={t > stop - 0.1 ? <Brush /> : ''} hat={inkNose} />
-      <Say t={t} at={[hat - 0.35, L(9) + 0.05]} x={930} y={290} to={[930, 560]} think w={330}>
+      <Say t={t} at={[hat - 0.35, L(9) + 0.05]} x={930} y={322} to={[930, 560]} think w={330}>
         <g transform="translate(0 -58) scale(.74)">
           <Slip t={t} x={125} y={0} thread={0} />
           <Slip t={t} x={-125} y={0} hat={1} dx={(q * 250) / 98} dy={-Math.sin(q * Math.PI) * 0.9} thread={0} />
@@ -357,8 +357,8 @@ const S9: React.FC<{t: number}> = ({t}) => {
         const k = (t - leave - 0.15) / 0.85;
         return <g transform={`translate(${mix(880, 470, k)} ${mix(810, 900, k) - 4 * k * (1 - k) * 600}) rotate(${-k * 460})`}><Brush /></g>;
       })()}
-      <Say t={t} at={[no - 0.05, sweet - 0.3]} x={930} y={300} to={[EX - 55, 440]} text="नहीं!" size={96} />
-      <Say t={t} at={[no - 0.05, sweet - 0.3]} x={930} y={300} to={[715, 440]} text="नहीं!" size={96} />
+      <Say t={t} at={[no - 0.05, sweet - 0.3]} x={930} y={318} to={[EX - 55, 440]} text="नहीं!" size={96} />
+      <Say t={t} at={[no - 0.05, sweet - 0.3]} x={930} y={318} to={[715, 440]} text="नहीं!" size={96} />
     </Room>
   );
 };
@@ -375,8 +375,8 @@ const S10: React.FC<{t: number}> = ({t}) => {
       <Who t={t} name="dadi" x={M} flip={false} pose={[[0, 'point'], [on - 0.05, 'stand'], [her, 'laugh'], [E, 'stand']]} mood={[[0, 'sly'], [on, 'proud'], [slip, 'happy'], [her, 'laugh'], [E, 'happy'], [e2, 'wow'], [e2 + 0.55, 'proud']]} look={[[0, [N, 400]], [slip, [480, 500]], [E, [PX, 800]]]} talk={[slip, her]} hop={her} high={30} hat={t > on ? <g transform={`translate(0 ${20 - beat * 90})`}><Topi s={0.96} /></g> : undefined} />
       {t >= off && t <= on && <g transform={`translate(${mix(N, M, q)} ${mix(DADA_Y + 19, DADI_Y + 20, q) - Math.sin(q * Math.PI) * 130}) rotate(${-360 * q})`}><Topi /></g>}
       <Petals t={t} a={on} x={M} y={420} n={20} />
-      {t < slip - 0.1 || close <= 0 ? null : <Close t={t} q={close} dy={-beat} from={[590, 720]} to={[440, 290, 2]} />}
       <Act t={t} x={600} y={G - 12} w={60} h={STICK} a={-3}><Stick /></Act>
+      {t < slip - 0.1 || close <= 0 ? null : <Close t={t} q={close} dy={-beat} from={[590, 720]} to={[440, 290, 2]} />}
       {close <= 0 && <Slip t={t} x={590} y={G - 240} hat={1} />}
       <Slip t={t} x={PX} y={TOP + 22} s={0.8} />
       <Flying t={t} a={e1} d={0.5} from={[PX, TOP - 50]} to={[N, MOUTH - 10]} />
@@ -385,8 +385,8 @@ const S10: React.FC<{t: number}> = ({t}) => {
       {t > put - 0.2 && <Act t={t} x={PX} y={TOP - 60} show={put - 0.2} shade={0}><path d="M0 4V-60" stroke="#c07a3a" strokeWidth={6} strokeLinecap="round" /><Slip t={t} x={0} y={-134} s={0.5} name="कबीर" thread={6} /></Act>}
       {t > crow - 0.5 && (
         <g>
-          <Animal t={t} id="crow" x={1262} y={G} drop={crow} flip={[[0, false], [crow + 1.25, true]]} />
-          <Slip t={t} x={t > crow + 1.25 ? 1205 : 1312} y={G - 118 + pr(t, crow + 0.8, crow + 1.2) * 20 + (t < crow ? -1100 * (1 - ((t - crow + 0.5) / 0.5) ** 2) : 0)} s={0.5} name="कौआ" a={pr(t, crow + 0.8, crow + 1.2) * 20} thread={6} />
+          <Animal t={t} id="crow" x={1205} y={G} drop={crow} flip={[[0, false], [crow + 1.25, true]]} />
+          <Slip t={t} x={t > crow + 1.25 ? 1148 : 1258} y={G - 118 + pr(t, crow + 0.8, crow + 1.2) * 20 + (t < crow ? -1100 * (1 - ((t - crow + 0.5) / 0.5) ** 2) : 0)} s={0.5} name="कौआ" a={pr(t, crow + 0.8, crow + 1.2) * 20} thread={6} />
         </g>
       )}
     </Room>
