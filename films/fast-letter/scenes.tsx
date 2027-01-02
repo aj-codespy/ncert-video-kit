@@ -65,6 +65,14 @@ const Rider: React.FC<{t: number; pose?: Pose; x: number; y: number; gh: number;
   );
 };
 
+/* the rolling land twice, 3 px apart: where two copies of the painting meet, sky shows through the join and not a light line */
+const Rolling: React.FC<{id: string; x: number; v: View; d?: number}> = (p) => (
+  <g>
+    <Roll {...p} x={p.x + 3} />
+    <Roll {...p} />
+  </g>
+);
+
 /* ========== 0  I am a letter, and I have one job ... I have no legs. ========== */
 const S0: React.FC<T> = ({t}) => {
   const back0 = wd(0, 'letter'),
@@ -434,7 +442,7 @@ const S3: React.FC<T> = ({t}) => {
           {t > mag && <Sparks t={t} n={14} x={SX - 160} y={SY - 260} w={320} h={260} c="#fff6c0" r={18} />}
         </Layer>
         <Motes t={t} n={30} c="#fff3c4" o={0.5} />
-        {t > bolad - 0.1 && <Point t={t} a={bolad} b={tucks + 0.4} x={proj(v, bx - 90, by - 470)[0]} y={proj(v, bx - 90, by - 470)[1]} dx={-230} dy={30} s={48}>Bolad</Point>}
+        {t > bolad - 0.1 && <Point t={t} a={bolad} b={tucks + 0.4} x={proj(v, bx - 90, by - 470)[0]} y={proj(v, bx - 90, by - 470)[1]} dx={-260} dy={-150} s={48}>Bolad</Point>}
       </g>
     );
   }
@@ -447,7 +455,7 @@ const S3: React.FC<T> = ({t}) => {
   return (
     <g>
       <Paint />
-      <Roll id="steppe" x={dist * 0.25} v={v} d={0.4} />
+      <Rolling id="steppe" x={dist * 0.25} v={v} d={0.4} />
       <Layer v={v}>
         <Dust t={t} x={rx - 140} y={GROUND - 30} k={1.1} />
         <NearRoad x={dist} y={GROUND - 40} t={t} />
@@ -499,7 +507,7 @@ const S4: React.FC<T> = ({t}) => {
   return (
     <g>
       <Paint />
-      <Roll id="steppe" x={dist * 0.22} v={v} d={0.4} />
+      <Rolling id="steppe" x={dist * 0.22} v={v} d={0.4} />
       <rect width={1920} height={1080} fill="url(#fSky)" opacity={pr(t, no + 1, late, lin) * 0.8} />
       <Layer v={v} d={0.45}>
         <Sun t={t} x={sx} y={sy} r={62} c={sunP > 0.7 ? '#ffd27a' : '#fff4b8'} />
@@ -768,8 +776,8 @@ const S6: React.FC<T> = ({t}) => {
           </g>
           <g clipPath="url(#spr)">
             <Place id="station" v={vr} d={1}>
-              <ellipse cx={1330} cy={960} rx={220} ry={20} fill="#5a3a10" opacity={0.25} />
-              <Kid t={t} id="bolad_tired" x={1330} y={958} gh={580} mood={t > I ? 'happy2' : 'happy'} lx={-0.5} a={sn(t, 3) * 1.2} />
+              <ellipse cx={1530} cy={960} rx={220} ry={20} fill="#5a3a10" opacity={0.25} />
+              <Kid t={t} id="bolad_tired" x={1530} y={958} gh={580} mood={t > I ? 'happy2' : 'happy'} lx={-0.5} a={sn(t, 3) * 1.2} />
             </Place>
           </g>
           <path d={`M${mix(-40, 1110, sp)} -40L${mix(-40, 830, sp)} 1120`} stroke="#fffaf0" strokeWidth={14} />
@@ -810,9 +818,12 @@ const Relay: React.FC<{t: number; t0: number; t1: number; n: number; v0: View; v
   const v: View = {cx: lx + 200, cy: mix(v0.cy, v1.cy, 0.5), z: mix(v0.z, v1.z, pr(t, t0, t1))};
   return (
     <g>
-      <Roll id={id} x={ride * 0.3 + lx * 0.25} v={v} d={0.4} />
+      <Rolling id={id} x={ride * 0.3 + lx * 0.25} v={v} d={0.4} />
       <Layer v={v}>
-        <NearRoad x={lx * 1.2} y={GROUND - 40} t={t} kind={id} />
+        {/* the road goes along with the camera: it never comes to an end */}
+        <g transform={`translate(${v.cx - 960} 0)`}>
+          <NearRoad x={lx} y={GROUND - 40} t={t} kind={id} />
+        </g>
         {[...Array(n + 1)].map((_, i) => {
           const x = X(i),
             bob = Math.abs(Math.sin((t * 2.4 + i * 0.37) * Math.PI)) * 16;
@@ -850,7 +861,7 @@ const S7: React.FC<T> = ({t}) => {
     return (
       <g>
         <Paint />
-        <Roll id="steppe" x={dist * 0.25} v={v} d={0.4} />
+        <Rolling id="steppe" x={dist * 0.25} v={v} d={0.4} />
         <Layer v={v}>
           <NearRoad x={dist} y={GROUND - 40} t={t} />
           <Rider t={t} x={RX} y={GROUND} gh={GH} peek mood="calm" lx={0.7} letterMood={t > shock - 0.1 && t < thought ? 'shock' : 'sly'} ll={t > thought ? -0.2 : 0.4} />
@@ -893,7 +904,7 @@ const S7: React.FC<T> = ({t}) => {
         <Place id="station" v={v} d={1}>
           <ellipse cx={540} cy={902} rx={210} ry={22} fill="#5a3a10" opacity={0.28} />
           <Kid t={t} id="bolad_home" x={540} y={900} gh={560} mood="happy" />
-          <Bowl t={t} x={bx} y={by + 4} s={0.62} />
+          <Bowl t={t} x={bx} y={by + 4} s={0.62} steam={0.35} />
           {/* a little family table: a second steaming bowl and a toy horse */}
           <g transform="translate(820 880)">
             <rect x={-80} y={-20} width={160} height={24} rx={8} fill="#b0662e" stroke={INK} strokeWidth={4} />
@@ -927,7 +938,7 @@ const S7: React.FC<T> = ({t}) => {
   return (
     <g>
       <Paint />
-      <Roll id="steppe" x={dist * 0.25} v={v} d={0.4} />
+      <Rolling id="steppe" x={dist * 0.25} v={v} d={0.4} />
       <Layer v={v}>
         <NearRoad x={dist} y={GROUND - 40} t={t} />
         <Rider t={t} x={RX} y={GROUND} gh={GH} peek a={nod * -2.5} bob={0.6} mood={nod > 0.2 ? 'sly' : 'calm'} lx={-0.5} letterMood={nod > 0.2 ? 'sly' : 'calm'} ll={-0.9} />
@@ -970,9 +981,9 @@ const S8: React.FC<T> = ({t}) => {
     py = mix(hy - 10, SBY - 70, slide) - Math.sin(slide * Math.PI) * 140;
   const shine = pr(t, most - 0.2, wd(8, 'powerful'), eo) * (1 - pr(t, fits - 0.3, fits, lin));
   const icons: [number, string, number][] = [
-    [horse, 'horse', 600],
-    [meal, 'meal', 960],
-    [bed, 'bed', 1320],
+    [horse, 'horse', 1170],
+    [meal, 'meal', 1440],
+    [bed, 'bed', 1710],
   ];
   return (
     <g>
@@ -988,7 +999,7 @@ const S8: React.FC<T> = ({t}) => {
         )}
         {slide < 0.97 && (
           <g>
-            <Rays x={px} y={py + 10} n={14} r={600} c="#fff1a8" o={0.22 * shine} a={t * 10} />
+            <Rays x={px} y={py + 10} n={14} r={1500} c="#fff1a8" o={0.22 * shine} a={t * 10} />
             <Paiza t={t} x={px} y={py + 10} s={0.62 * (1 - slide * 0.35)} a={sn(t, 2.2) * 4 + slide * 30} shine={0.4 + shine} />
           </g>
         )}
@@ -1323,7 +1334,7 @@ const S11: React.FC<T> = ({t}) => {
             const q = ((t - under) * 0.22 + i * 0.18) % 1,
               x = mix(480, -480, q);
             return (
-              <g key={i} transform={`translate(${x} ${-8 - Math.sin(q * Math.PI) * 26})`}>
+              <g key={i} transform={`translate(${x} ${-8 - Math.sin(q * Math.PI) * 26}) scale(-1 1)`}>
                 <path d="M-26 0Q-30 -18 -14 -20Q-6 -34 4 -20L20 -22Q30 -30 34 -40L40 -36L34 -16Q30 -4 16 -2H-18Z" fill="#c9853a" stroke="#4a2410" strokeWidth={2.5} />
                 <path d="M-16 -2v18M-6 -2v18M8 -2v18M18 -2v18" stroke="#4a2410" strokeWidth={3} />
                 <rect x={-16} y={-34} width={20} height={14} rx={4} fill={CRIMSON} stroke="#4a2410" strokeWidth={2} />
@@ -1458,7 +1469,7 @@ const S13: React.FC<T> = ({t}) => {
     ]);
     const TX = 640,
       TY = 690; // the dark opening of the tall tent
-    const R = kf(t, [[camp - 0.4, -300], [prince - 0.3, 250]], eo);
+    const R = kf(t, [[camp - 0.4, -300], [prince - 0.3, 220]], eo);
     const [hx, hy] = at('bolad_reach', R, 960, 600, HAND.reach[0], HAND.reach[1]);
     const take = pr(t, prince - 0.1, reads + 0.25, eio),
       pull = pr(t, silence + 0.1, soon - 0.1, eio);
@@ -1485,7 +1496,7 @@ const S13: React.FC<T> = ({t}) => {
             <g>
               <ellipse cx={R} cy={964} rx={210} ry={18} fill="#5a3a10" opacity={0.25} />
               <Kid t={t} id="bolad_reach" x={R} y={960} gh={600} mood="calm" lx={0.9} />
-              {take < 1 && <Letter t={t} x={mix(hx + 6, TX - 70, take)} y={mix(hy + 40, TY + 16, take) - Math.sin(take * Math.PI) * 80} s={0.26} a={-70 + take * 20} mood="calm" lx={0.8} shadow={false} />}
+              {take < 1 && <Letter t={t} x={mix(hx + 6, TX - 30, take)} y={mix(hy + 40, TY + 16, take) - Math.sin(take * Math.PI) * 80} s={0.26} a={-70 + take * 20} mood="calm" lx={0.8} shadow={false} />}
             </g>
           )}
           {t > prince - 0.6 && t < soon && (
@@ -1495,13 +1506,13 @@ const S13: React.FC<T> = ({t}) => {
                 <rect x={TX - 400} y={TY - 200} width={400 + 30} height={400} />
               </clipPath>
               <g clipPath="url(#flap13)">
-                <Hand x={TX + 70 - pr(t, prince - 0.6, prince - 0.1, eo) * 120 + pull * 140} y={TY - 10} s={0.6} a={180} grip={take} />
+                <Hand x={TX + 70 - pr(t, prince - 0.6, prince - 0.1, eo) * 80 + pull * 140} y={TY - 10} s={0.6} a={180} grip={take} />
+                {take >= 1 && pull < 1 && (
+                  <g transform={`translate(${TX - 30 + pull * 140} ${TY + 16}) rotate(-50)`}>
+                    <Letter t={t} x={0} y={0} s={0.26} crack={pr(t, silence - 0.4, silence, back)} mood="calm" shut={1} shadow={false} />
+                  </g>
+                )}
               </g>
-              {take >= 1 && pull < 1 && (
-                <g transform={`translate(${TX - 70 + pull * 110} ${TY + 16}) rotate(-50)`}>
-                  <Letter t={t} x={0} y={0} s={0.26} crack={pr(t, silence - 0.4, silence, back)} mood="calm" shut={1} shadow={false} />
-                </g>
-              )}
             </g>
           )}
         </Place>
