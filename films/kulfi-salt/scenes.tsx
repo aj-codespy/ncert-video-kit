@@ -309,7 +309,7 @@ const S1: React.FC<T> = ({t}) => {
 const TX = 760,
   TB = 1010,
   TL = 3000; // the thermometer is taller than the screen: the camera travels along it
-const Cave: React.FC<{t: number; v: View; T: number; floor: number; children?: any; door?: number; front?: any}> = ({t, v, T, floor, children, door = 1, front}) => {
+const Cave: React.FC<{t: number; v: View; T: number; floor: number; children?: any; door?: number; front?: any; marks?: number[]}> = ({t, v, T, floor, children, door = 1, front, marks = [10, 0, -10, -20]}) => {
   const fy = TB + tY(floor, TL),
     dy = TB + tY(-12, TL);
   return (
@@ -317,7 +317,7 @@ const Cave: React.FC<{t: number; v: View; T: number; floor: number; children?: a
       <Place id="icecave" v={v} d={0.35} />
       <Shafts t={t} o={0.8} />
       <Layer v={v}>
-        <Thermo t={t} x={TX} y={TB} L={TL} T={T} marks={[10, 0, -10, -20]} w={90} />
+        <Thermo t={t} x={TX} y={TB} L={TL} T={T} marks={marks} w={90} />
         {door > 0 && (
           <g transform={`translate(${TX + 230} ${dy})`} opacity={door}>
             <rect x={-20} y={0} width={300} height={40} rx={12} fill="url(#pIce)" stroke="#3a78a8" strokeWidth={5} />
@@ -382,7 +382,11 @@ const S2: React.FC<T> = ({t}) => {
   return (
     <g>
       <Paint />
-      <Cave t={t} v={v2} T={T} floor={0} door={pr(t, ne - 0.3, ne + 0.2)}>
+      <Cave t={t} v={v2} T={T} floor={0} door={pr(t, ne - 0.3, ne + 0.2)} marks={[10, -10, -20]}>
+        {/* the 0 stands on the floor, which would hide it at its own height */}
+        <text x={TX - 68} y={fy - 24} textAnchor="end" fontFamily={fontFamily} fontWeight={800} fontSize={72} fill="#e0405a">
+          0
+        </text>
         {t > ne && t < ho + 0.4 && (
           <g opacity={1 - pr(t, ho, ho + 0.4)}>
             <path d={`M${mx + 40} ${fy + 120}V${dy - 300}`} stroke="#ffffff" strokeWidth={10} strokeDasharray="10 26" strokeLinecap="round" />
@@ -408,15 +412,15 @@ const S2: React.FC<T> = ({t}) => {
         )}
         {sug > 0 && sug < 1 && <g transform={`translate(${mix(mx + 300, mx, sug)} ${fy - 200 - Math.sin(sug * Math.PI) * 160 - 30})`}><SugarCube t={t} x={0} y={0} s={90} a={sug * 300} /></g>}
         {mil > 0 && mil < 1 && <path transform={`translate(${mix(mx + 300, mx, mil)} ${fy - 200 - Math.sin(mil * Math.PI) * 180 - 20}) scale(44)`} d="M0-1.4C.5-.5 .8 0 .8.4A.8.8 0 0 1-.8.4C-.8 0-.5-.5 0-1.4Z" fill="#fffdf6" stroke={INK} strokeWidth={0.08} />}
-        <Person t={t} id="anaya_despair" x={1560} y={fy + 30} gh={560} o={pr(t, ho - 0.3, ho + 0.1)} mood="worry" look={-0.8} lookY={-0.3} />
+        <Person t={t} id="anaya_despair" x={1560} y={fy + 30} gh={480} o={pr(t, ho - 0.3, ho + 0.1)} mood="worry" look={-0.8} lookY={-0.3} />
       </Cave>
-      <Point t={t} a={su} b={ne - 0.1} x={proj(v2, mx + 30, fy - 230)[0]} y={proj(v2, mx + 30, fy - 300)[1]} dx={230} dy={-130} s={40}>
+      <Point t={t} a={su} b={ne - 0.1} x={proj(v2, mx + 30, fy - 230)[0]} y={proj(v2, mx + 30, fy - 210)[1]} dx={360} dy={130} s={40}>
         sugar + milk
       </Point>
-      <Pop t={t} a={cd - 0.05} x={1460} y={965} s={88} c="#bfe6ff" edge="#1f4a7a" r={-3}>
+      <Pop t={t} a={cd - 0.05} x={1460} y={740} s={88} c="#bfe6ff" edge="#1f4a7a" r={-3}>
         colder than ice?
       </Pop>
-      <Ask t={t} a={on} x={proj(v2, 1760, fy - 560)[0]} y={proj(v2, 1760, fy - 560)[1]} s={100} />
+      <Ask t={t} a={on} x={proj(v2, 1790, fy - 400)[0]} y={proj(v2, 1790, fy - 400)[1]} s={100} />
     </g>
   );
 };
@@ -892,7 +896,7 @@ const S6: React.FC<T> = ({t}) => {
           {[...Array(30)].map((_, i) => <rect key={i} x={500 + rnd(i * 3) * 1000} y={380 + rnd(i * 7) * 500} width={12} height={12} fill="#fff" stroke="#8fb6d6" strokeWidth={1.4} transform={`rotate(${rnd(i) * 90} ${500 + rnd(i * 3) * 1000} ${380 + rnd(i * 7) * 500})`} />)}
           <Thermo t={t} x={1130} y={800} L={560} T={mix(0, -4, pr(t, me, te, eio))} marks={[0, -10, -20]} w={50} feel={t > fz ? 'shock' : 'calm'} a={6} />
         </Layer>
-        <Point t={t} a={te} b={c1 + 0.2} x={proj(v, 1100, 800 + tY(-4, 560))[0]} y={proj(v, 1100, 800 + tY(-4, 560))[1]} dx={250} dy={-60} s={42}>
+        <Point t={t} a={te} b={c1 + 0.2} x={proj(v, 1237, 800 + tY(-4, 560))[0]} y={proj(v, 1237, 800 + tY(-4, 560))[1]} dx={350} dy={-80} s={42}>
           below 0, still melting
         </Point>
       </g>
@@ -1166,7 +1170,7 @@ const S8: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="yard" v={v} d={0.5} />
       <Layer v={v}>
-        <Person t={t} id="rahmat_stand" x={330} y={1010} gh={600} wink={t > on ? 1 : 0} look={1} />
+        <Person t={t} id="rahmat_stand" x={t < c1 ? 330 : 520} y={1010} gh={600} wink={t > on ? 1 : 0} look={1} />
         <Tub t={t} x={TBX} y={TBY} w={TW} lids={3} salt={1} frost={frost * 0.6} />
         {/* icicles grow under the rim */}
         {[...Array(9)].map((_, i) => {
@@ -1182,8 +1186,8 @@ const S8: React.FC<T> = ({t}) => {
         {/* ice and salt hop up on the rim and slap hands */}
         {hop > 0 && (
           <g>
-            <Cube t={t} x={mix(TBX - 400, TBX - 110, hop) + five * 30} y={TBY - TW * 0.66 - Math.sin(hop * Math.PI) * 120} s={130} feel="joy" look={1} a={five * 10} />
-            <Grain t={t} x={mix(TBX + 400, TBX + 110, hop) - five * 30} y={TBY - TW * 0.66 - 30 - Math.sin(hop * Math.PI) * 120} s={110} feel="joy" a={-five * 10} salute={five} />
+            <Cube t={t} x={mix(TBX - 400, TBX - 175, hop) + five * 30} y={TBY - TW * 0.66 - Math.sin(hop * Math.PI) * 120} s={130} feel="joy" look={1} a={five * 10} />
+            <Grain t={t} x={mix(TBX + 400, TBX + 190, hop) - five * 30} y={TBY - TW * 0.66 - 30 - Math.sin(hop * Math.PI) * 120} s={110} feel="joy" a={-five * 10} salute={five} />
             {t > sa && t < sa + 0.6 && <Sparks t={t} n={10} x={TBX - 120} y={TBY - TW * 0.66 - 200} w={240} h={200} r={30} c="#fff6b0" />}
           </g>
         )}
@@ -1199,7 +1203,7 @@ const S8: React.FC<T> = ({t}) => {
       </Pop>
       <Cross t={t} a={mo} x={proj(v, 1450, 860)[0]} y={proj(v, 1450, 860)[1]} s={60} />
       <Cross t={t} a={pl + 0.1} x={proj(v, 720, 900)[0]} y={proj(v, 720, 900)[1]} s={50} />
-      <Pop t={t} a={on + 0.1} x={960} y={200} s={100} c={GOLD}>
+      <Pop t={t} a={on + 0.1} x={1480} y={200} s={100} c={GOLD}>
         ice + salt
       </Pop>
       <Frost t={t} k={pr(t, re, tw + 0.5) * (1 - pr(t, c1, c1 + 0.5)) * 0.8} />
@@ -1721,7 +1725,7 @@ const S13: React.FC<T> = ({t}) => {
           <Hat x={1330} y={608} s={115} a={sn(t, 1.5) * 3} />
           <Person t={t} id="rahmat_turn" x={RX} y={1040} gh={600} a={sn(t, 0.5) * 2} wink={1} look={1} />
           {[0, 1, 2].map((i) => (
-            <Kulfi key={i} t={t} x={tray[0] - 70 + i * 70} y={tray[1] - 8} h={110} fl={FLAV[i]} seed={i} a={(i - 1) * 10} />
+            <Kulfi key={i} t={t} x={tray[0] - 28 + i * 52} y={tray[1] - 8} h={92} fl={FLAV[i]} seed={i} a={(i - 1) * 10} />
           ))}
         </Layer>
         <Pop t={t} a={th} x={proj(v, 1350, 420)[0]} y={proj(v, 1350, 420)[1]} s={130} c={GOLD}>
