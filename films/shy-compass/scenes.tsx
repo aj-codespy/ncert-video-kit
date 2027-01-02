@@ -546,10 +546,11 @@ const S4: React.FC<T> = ({t}) => {
 
 /* the compass seen from straight above, under (or on) a wire that runs north-south across it.
    below = 0: the wire passes over the glass; 1: the compass sits on the wire. up = the current flows north (up the screen). */
-const TopRig: React.FC<{t: number; x: number; y: number; r: number; a: number; below?: number; up?: boolean; on?: number; mood?: any; shy?: number; look?: number; lift?: number; seed?: number; arrow?: number}> = ({t, x, y, r, a, below = 0, up = true, on = 1, mood = 'calm', shy = 0, look = 0, lift = 0, seed = 0, arrow = 1}) => {
+const TopRig: React.FC<{t: number; x: number; y: number; r: number; a: number; below?: number; up?: boolean; on?: number; mood?: any; shy?: number; look?: number; lift?: number; seed?: number; arrow?: number; tight?: boolean}> = ({t, x, y, r, a, below = 0, up = true, on = 1, mood = 'calm', shy = 0, look = 0, lift = 0, seed = 0, arrow = 1, tight = false}) => {
   const w = r * 0.07,
     wire = <Wire d={`M${x} -300V1400`} w={w} on={on} flow={t * 300} back={!up} />,
-    ay = y - r - 120;
+    ay = y - r - (tight ? 85 : 120),
+    al = tight ? 55 : 70;
   return (
     <g>
       {below > 0.5 && wire}
@@ -562,7 +563,7 @@ const TopRig: React.FC<{t: number; x: number; y: number; r: number; a: number; b
           {wire}
         </g>
       )}
-      {arrow > 0 && <Dart a={[x + w * 2.6, up ? ay + 70 : ay - 70]} b={[x + w * 2.6, up ? ay - 70 : ay + 70]} p={arrow} c={CURRENT} w={Math.max(10, r * 0.05)} />}
+      {arrow > 0 && <Dart a={[x + w * 2.6, up ? ay + al : ay - al]} b={[x + w * 2.6, up ? ay - al : ay + al]} p={arrow} c={CURRENT} w={Math.max(10, r * 0.05)} />}
     </g>
   );
 };
@@ -711,7 +712,7 @@ const S6: React.FC<T> = ({t}) => {
               <path key={i} d={`M-400 ${-380 + i * 95}C-100 ${-400 + i * 95} 100 ${-360 + i * 95} 400 ${-380 + i * 95}`} stroke="#d9b47e" strokeWidth={6} fill="none" />
             ))}
             <g transform="translate(-960 -560) ">
-              <TopRig t={t} x={960} y={600} r={250} a={a} below={q} up={up} lift={lift} mood={t > rev && t < rev + 1.2 ? 'shock' : 'calm'} seed={4} />
+              <TopRig t={t} x={960} y={600} r={250} a={a} tight below={q} up={up} lift={lift} mood={t > rev && t < rev + 1.2 ? 'shock' : 'calm'} seed={4} />
             </g>
           </g>
         </g>
@@ -721,7 +722,7 @@ const S6: React.FC<T> = ({t}) => {
         <Card t={t} a={top + 0.2} b={ab} x={1390} y={980} s={46} c="#fff3c4">
           WIRE BELOW
         </Card>
-        <Card t={t} a={rev} b={ab} x={560} y={200} s={50} c="#ffe0c4" r={-3}>
+        <Card t={t} a={rev} b={ab} x={560} y={110} s={50} c="#ffe0c4" r={-3}>
           CURRENT REVERSED
         </Card>
         <Sun t={t} o={0.12} />
@@ -925,7 +926,7 @@ const S9: React.FC<T> = ({t}) => {
         <Card t={t} a={wd(9, 'field')} b={rule - 0.1} x={inX(proj(held(v), fx - 260, fy + 120)[0])} y={proj(held(v), fx - 260, fy + 120)[1]} s={44} c="#dbe7ff">
           FIELD
         </Card>
-        <Card t={t} a={rule} b={st} x={620} y={180} s={58} c="#ffd23a" r={-3}>
+        <Card t={t} a={rule} b={st} x={470} y={180} s={52} c="#ffd23a" r={-3}>
           RIGHT-HAND THUMB RULE
         </Card>
         <Motes t={t} n={22} c="#ffffff" o={0.5} r={3.5} />
@@ -1345,7 +1346,7 @@ const S13: React.FC<T> = ({t}) => {
           </clipPath>
           <g clipPath="url(#por)">
             <rect x={312} y={202} width={256} height={316} fill="#7a2e3a" opacity={0.25} />
-            <Act t={t} id="oersted_think" x={440} y={1240} gh={1140} mood={t > ig ? 'happy2' : 'calm'} lx={0.5} />
+            <Act t={t} id="oersted_think" x={440} y={1070} gh={850} mood={t > ig ? 'happy2' : 'calm'} lx={0.5} />
           </g>
         </g>
         <g transform={`translate(440 ${590 + (1 - plate) * 30}) scale(${plate})`}>
