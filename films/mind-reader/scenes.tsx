@@ -916,7 +916,7 @@ const S7: React.FC<T> = ({t}) => {
   const queue = (walking: boolean) =>
     t > every - 0.3
       ? [...Array(14)].map((_, i) => {
-          const q = (t - every + 0.3) * 0.55 - i * 0.16;
+          const q = (t - every + 0.3) * 0.55 - i * 0.16 - cl(i - 4, 0, 2) * 0.13; // minus one crore is long: room before and after it
           if (q < 0 || q > 1) return null;
           const hop = q > 0.85 ? (q - 0.85) / 0.15 : 0;
           if (hop > 0 === walking) return null;
