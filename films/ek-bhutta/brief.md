@@ -8,7 +8,7 @@
 
 | Line | We see | What moves | The joke |
 |---|---|---|---|
-| 0 | Garden in the rain, Papa under his one umbrella with a steaming cob | rain, steam, Papa's feet dance | a crow on a branch already stares at the cob |
+| 0 | A street in the rain, Papa under his one umbrella with a steaming cob | rain, steam, Papa's feet dance | a crow on a branch already stares at the cob |
 | 1 | Meenu, Dadi and Dada lean in from three sides; the cob gets barer with each | heads pop in, grains vanish row by row | Dada does not ask; his moustache has a grain in it from now on |
 | 2 | Market stall with a warm coal stove; Papa asks, the seller gives one | a "2" in Papa's thought bubble, a giving hand in the seller's | both are right: दो and दो |
 | 3 | Close on Meenu on tiptoe at Papa's ear; the word भुट्टा over one cob | the ा folds over and hops up as े, one cob turns into several | Papa's eyebrows rise together with the sign |
@@ -17,10 +17,10 @@
 | 6 | केला becomes केले, three more land: exactly 4 | the sign hops, bananas swing in | Dada has peeled his already |
 | 7 | One umbrella, four people; then 4 open umbrellas (Papa's and three new) | rain gets heavy, umbrellas pop open | Dada's moustache drips like a tap |
 | 8 | Papa loaded with 4 umbrellas, 4 bananas, 4 cobs; Meenu feeds him | the pile sways, one grain falls and bounces | he owns four cobs and has no hand for one |
-| 9 | Garden, puddle: the crow guards the grain; a second, wet crow sits down | wings spread over the grain, water drips from the other | it looks around for thieves and finds a sad face |
+| 9 | The market street, under a big leaf: the crow guards the grain; a second, wet crow sits down | wings spread over the grain, water drips from the other | it looks around for thieves and finds a sad face |
 | 10 | The crow moves over, then pushes the grain; two beaks, one grain; कौआ becomes कौए | two small steps, one push, the sign hops a last time | no more words: the rain stops on the two of them |
 
-**People:** papa, meenu, dadi, dada, a shopkeeper (चाचा). **Animals:** crow (twice, the second one wet). **Places:** garden, market. **Things:** rain, umbrella; drawn in code: cob in five stages from full to bare, banana, grain of corn, coal stove.
+**People:** papa, meenu, dadi, dada, a shopkeeper (चाचा). **Animals:** crow (twice, the second one wet). **Places:** rain (a street), market. **Things:** rain, umbrella; drawn in code: cob in five stages from full to bare, banana, grain of corn, coal stove.
 
 **Counts:** 4 people without the seller. Every "four" includes the first one: 1 + 3 cobs, 1 + 3 bananas, 1 + 3 umbrellas. 1 grain, 2 crows.
 
