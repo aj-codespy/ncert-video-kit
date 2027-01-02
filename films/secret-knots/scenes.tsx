@@ -319,7 +319,7 @@ const S3: React.FC<T> = ({t}) => {
             return <path key={i} d={`M${x} ${y - 34}Q${x - 18} ${y - 4} ${x - 14} ${y + 6}A15 15 0 0 0 ${x + 14} ${y + 6}Q${x + 18} ${y - 4} ${x} ${y - 34}Z`} fill="#f0223a" stroke={INK} strokeWidth={3} opacity={rain} />;
           })}
         {open > 0 && <Umbrella t={t} x={ux + lift * 600} y={uy - lift * 700} s={1.0} open={open} a={lift * 20 + sn(t, 1.3) * 2} />}
-        <Red t={t} x={kf(t, [[dye - 0.6, -200], [dye, 560], [stays, 720], [was, 600]])} y={250} r={150} sy={0.62} flat={0} mood={t > stays + 0.3 ? 'shock' : 'happy'} lx={0.3} ly={0.9} crown={0.7} arms={t > stays + 0.3 ? [[-200, -60], [200, -60]] : []} o={pr(t, dye - 0.6, dye - 0.4)} />
+        <Red t={t} x={kf(t, [[dye - 0.6, -200], [dye, 540], [stays, 560], [was, 600]])} y={kf(t, [[stays, 390], [was, 250]])} r={150} sy={0.62} flat={0} mood={t > stays + 0.3 ? 'shock' : 'happy'} lx={0.3} ly={0.9} crown={0.7} arms={t > stays + 0.3 ? [[-200, -60], [200, -60]] : []} o={pr(t, dye - 0.6, dye - 0.4)} />
       </Place>
       <Motes t={t} n={24} c="#fff" o={0.5} />
       <Card t={t} a={res} b={gd - 0.1} x={960} y={160} s={86} fg="#d10a22">
@@ -627,7 +627,7 @@ const S6: React.FC<T> = ({t}) => {
     const a = (u * 0.6 + v * 0.4) * 0.95;
     return lapse > a ? {k: 2, p: popIn(t, wd(6, 'ninety-nine') + 0.5 + a * (cous - wd(6, 'ninety-nine') - 0.5), 0.2)} : {k: 1};
   };
-  const count = Math.max(1, Math.round(lapse * 300 * 0.62));
+  const count = DOTS.filter(([u, v], i) => tied(i, u, v).k === 2).length;
   const sun = lapse;
   return (
     <g>
@@ -655,7 +655,7 @@ const S6: React.FC<T> = ({t}) => {
           {/* the sun crosses the sky: the light sweeps */}
           <rect width={1920} height={1080} fill="#ffb347" opacity={0.12 * Math.sin(sun * Math.PI)} style={{mixBlendMode: 'multiply'}} />
           <Card t={t} a={only + 0.6} b={band - 0.2} x={1500} y={150} s={84} fg="#d10a22">
-            299 TO GO
+            {300 - count + ' TO GO'}
           </Card>
           {t > band - 0.2 && (
             <Card t={t} a={band - 0.2} x={1560} y={150} s={70}>
@@ -849,7 +849,7 @@ const S8: React.FC<T> = ({t}) => {
               sp = 500 + 500 * rnd(i * 3);
             return <circle key={i} cx={1150 + Math.cos(an) * sp * d} cy={790 + Math.sin(an) * sp * d + 1200 * d * d} r={14 + 10 * rnd(i * 7)} fill={RED} stroke={INK} strokeWidth={3} />;
           })}
-          <Pop t={t} a={goes} x={1150} y={300} s={140} c="#ff4155" edge="#ffffff" r={-5}>
+          <Pop t={t} a={goes} x={1150} y={400} s={140} c="#ff4155" edge="#ffffff" r={-5}>
             SPLASH!
           </Pop>
         </Place>
@@ -934,7 +934,7 @@ const S9: React.FC<T> = ({t}) => {
     says = wd(9, 'knot', 2) - 0.2,
     no = wd(9, 'no');
   const vA = fly(t, [[L(9) - 0.4, 960, 540, 1.04], [sq, 960, 640, 1.2], [room, 960, 760, 1.5], [push, 960, 780, 1.55]]);
-  const vB = knock(fly(t, [[push, 960, 420, 1.4], [hard, 960, 440, 1.5], [says, 960, 450, 1.45]]), t, hard, 10);
+  const vB = knock(fly(t, [[push, 960, 395, 1.4], [hard, 960, 395, 1.5], [says, 960, 395, 1.45]]), t, hard, 10);
   const vC = knock(fly(t, [[says, 1100, 560, 1.4], [no, 1060, 560, 1.25], [LE(9) + 0.7, 1060, 560, 1.22]]), t, no, 26);
   const close = pr(t, sq - 0.2, sq + 0.6, back);
   /* the painted fold itself closes in: its two sides slide towards the seed */
@@ -948,7 +948,7 @@ const S9: React.FC<T> = ({t}) => {
         {[-1, 1].map((d) => (
           <g key={d} transform={`translate(${-d * dx} 0)`}>
             <clipPath id={'sq' + d}>
-              <path d={d < 0 ? `M-100 -100H${cx - g}Q${cx - g * 0.7} 540 ${cx - g} 1200H-100Z` : `M2100 -100H${cx + g}Q${cx + g * 0.7} 540 ${cx + g} 1200H2100Z`} />
+              <path d={d < 0 ? `M-400 -100H${cx - g}Q${cx - g * 0.7} 540 ${cx - g} 1200H-400Z` : `M2400 -100H${cx + g}Q${cx + g * 0.7} 540 ${cx + g} 1200H2400Z`} />
             </clipPath>
             <g clipPath={`url(#sq${d})`}>
               <Place id="knotcave" v={v} d={1} />
@@ -985,15 +985,15 @@ const S9: React.FC<T> = ({t}) => {
               const tip = 330 + finger * 300,
                 col = mixc('#f0223a', '#b02a9c', pr(t, hard - 0.3, hard + 0.3)),
                 wob = sn(t, 0.25) * 6;
-              const d = `M905 240Q930 ${tip * 0.6} ${953 + wob} ${tip}Q960 ${tip + 14} ${967 + wob} ${tip}Q990 ${tip * 0.6} 1015 240Z`;
+              const d = `M905 300Q930 ${tip * 0.6} ${953 + wob} ${tip}Q960 ${tip + 14} ${967 + wob} ${tip}Q990 ${tip * 0.6} 1015 300Z`;
               return (
                 <g>
                   <path d={d} fill={col} stroke={INK} strokeWidth={7} strokeLinejoin="round" />
-                  <path d={`M935 260Q948 ${tip * 0.55} 958 ${tip - 40}`} stroke="#fff" strokeWidth={6} fill="none" opacity={0.6} strokeLinecap="round" />
+                  <path d={`M935 320Q948 ${tip * 0.55} 958 ${tip - 40}`} stroke="#fff" strokeWidth={6} fill="none" opacity={0.6} strokeLinecap="round" />
                 </g>
               );
             })()}
-            <Red t={t} x={960} y={190 + sn(t, 0.18) * 6} r={150} sy={0.9} mood={t > hard - 0.3 ? 'strain' : 'cross'} purple={pr(t, hard - 0.3, hard + 0.4)} lx={0} ly={0.9} crown={1} shadow={false} />
+            <Red t={t} x={960} y={250 + sn(t, 0.18) * 6} r={140} sy={0.9} mood={t > hard - 0.3 ? 'strain' : 'cross'} purple={pr(t, hard - 0.3, hard + 0.4)} lx={0} ly={0.9} crown={1} shadow={false} />
           </Squeeze>
           <Pop t={t} a={wd(9, 'pushes')} b={hard - 0.1} x={1500} y={620} s={90} c="#ffffff">
             push...
@@ -1010,7 +1010,7 @@ const S9: React.FC<T> = ({t}) => {
           </Tint>
           <Knot t={t} x={1250} y={1000} s={2.3} mood={t > no ? 'no' : 'firm'} />
           <Red t={t} x={kf(t, [[says, 870], [no, 900], [no + 0.2, 640], [no + 1, 600]])} y={680} r={150} mood={t > no ? 'sad' : 'strain'} purple={1 - pr(t, no, no + 0.8)} lx={0.9} crown={1} flat={t > no ? 0.3 : 0} sy={t > no ? 0.8 : 1} lean={t > no ? -12 : 8} />
-          <Card t={t} a={no} x={1250} y={250} s={150} fg="#d10a22">
+          <Card t={t} a={no} x={800} y={275} s={150} fg="#d10a22">
             NO.
           </Card>
         </Place>
@@ -1441,7 +1441,7 @@ const S13: React.FC<T> = ({t}) => {
         believed to be bandhani
       </Card>
       {t > fif - 0.6 && (
-        <Card t={t} a={fif - 0.6} x={960} y={150} s={80}>
+        <Card t={t} a={fif - 0.6} x={960} y={970} s={72}>
           {`about ${years.toLocaleString('en-IN')} years`}
         </Card>
       )}
