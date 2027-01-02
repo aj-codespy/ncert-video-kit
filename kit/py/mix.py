@@ -23,7 +23,11 @@ def smooth(x, k):
     return (c[np.minimum(i, n)] - c[np.clip(i - k, 0, n)]) / k
 
 
-vo = np.load('work/voice.npy')[:N]; vo = np.pad(vo, (0, N - len(vo)))
+if os.path.exists('work/voice.npy'): vo = np.load('work/voice.npy')[:N]
+else:                                                                             # a copy without the recordings: the narration as one file
+    if not os.path.exists('data/voice.opus'): raise SystemExit('There is no narration here: neither work/voice.npy (the time step) nor data/voice.opus.')
+    vo = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', 'data/voice.opus', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-'], capture_output=True, check=True).stdout, np.float32)[:N]
+vo = np.pad(vo, (0, N - len(vo)))
 
 
 def when(on):
