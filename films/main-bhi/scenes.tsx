@@ -32,6 +32,7 @@ const Mat: React.FC<T & {x?: number; w?: number; d?: number; yf?: number; open?:
       const [a, b] = at(u, i / 10);
       return <path key={i} d={`M${a} ${b}q${s * 13} ${3 + sn(t, 0.5, i * 0.19) * 7 * wig} ${s * 27} ${6 + sn(t, 0.5, i * 0.19 + 0.2) * 13 * wig}`} stroke={i % 2 ? '#ffe3a0' : '#f6c766'} strokeWidth={6} fill="none" strokeLinecap="round" />;
     });
+  if (open < 0.02) return null;
   const end = at(open, 0),
     far = at(open, 1),
     r = 12 + 34 * Math.sqrt(1 - open);
@@ -225,7 +226,7 @@ const S0: React.FC<T> = ({t}) => {
       </Basket>
       <Who t={t} name="tara" walk={[[0, 380], [1.5, 690]]} pose={[[0, 'stand'], [me, 'shock'], [since, 'think'], [inside - 0.3, 'reach'], [inside + 0.7, 'stand']]} mood={[[0, 'happy'], [me, 'shock'], [since, 'think'], [inside, 'wow'], [sam, 'laugh']]} look={[[0, 'right'], [me, [BX, 640]]]} hop={me + 0.1} high={50} />
       <Me t={t} line={0} x={1190} y={400} to={[BX + 20, 610]} />
-      <Say t={t} at={[since, inside - 0.1]} x={560} y={330} to={[680, 440]} think text="?" size={90} />
+      <Say t={t} at={[since, inside - 0.1]} x={500} y={440} to={[650, 510]} think text="?" size={90} />
     </Stage>
   );
 };
@@ -281,7 +282,7 @@ const S3: React.FC<T> = ({t}) => {
     <Garden t={t} shots={[[L(3) - 1, 800, 720, 1.25], [came, 760, 700, 1.3], [small, 860, 720, 1.3], [m, 900, 760, 1.55], [on + 0.4, 800, 640, 1.6], [LE(3) + 0.4, 800, 620, 1.75]]} knocks={[small + 0.1]}>
       <Mat t={t} lift={bump(t, wd(3, 'भी') + 0.1, 0.9)} wig={0.4} />
       {lies ? <Lying t={t} id="cow" x={CX} y={CY} /> : <Animal t={t} id="cow" walk={[[L(3) - 0.5, -260, 920], [came + 0.3, CX, CY]]} />}
-      <Who t={t} name="tara" walk={[[small - 0.1, 1150, 935], [small + 0.5, 1310, 935]]} {...(t < small - 0.1 || t > small + 0.5 ? {walk: undefined, x: t < small ? 1150 : 1310, y: 935} : {})} pose="sit" mood={[[0, 'happy'], [came, 'wow'], [small, 'worry'], [on, 'laugh']]} look={[[0, 'left'], [on, [hx, hy]]]} />
+      <Who t={t} name="tara" walk={[[came - 0.65, 1150, 935], [came - 0.05, 1310, 935]]} {...(t < came - 0.65 || t > came - 0.05 ? {walk: undefined, x: t < came - 0.3 ? 1150 : 1310, y: 935} : {})} pose="sit" mood={[[0, 'happy'], [came, 'wow'], [small, 'worry'], [on, 'laugh']]} look={[[0, 'left'], [on, [hx, hy]]]} />
       <Animal t={t} id="dog_sit" walk={[[came - 0.7, 690, 950], [came, 1080, 955]]} hop={small + 0.1} high={36} />
       {t < on - 0.2 ? <Mouse t={t} walk={[[came - 0.5, 945, 925], [came - 0.1, 1190, 960], [m, 1190, 962], [on - 0.2, 890, 975]]} has="samosa" shake={small + 0.3} /> : <Mouse t={t} x={mix(890, hx, up)} y={mix(975, hy, up) - Math.sin(up * Math.PI) * 130} flip={up < 1} has="samosa" shade={0} hop={wd(3, 'बैठा') + 0.3} high={16} />}
       <Me t={t} line={3} x={1100} y={430} to={[925, 590]} />
@@ -388,9 +389,9 @@ const S8: React.FC<T> = ({t}) => {
     <Garden t={t} near={false} shots={[[L(8) - 1, 930, 660, 1.2], [done, 930, 680, 1.25], [where, 930, 780, 1.45], [no + 0.3, 1060, 800, 1.5], [low, 860, 860, 1.7], [sigh, 850, 880, 1.9], [LE(8) + 0.4, 880, 720, 1.35]]} knocks={[again + 0.3, sit + 0.3, done + 0.3]}>
       <Mat t={t} w={mix(900, 640, pr(t, L(8) - 0.3, sit))} d={mix(110, 44, pr(t, L(8) - 0.3, sit))} yf={958 - up * 0.3} wig={0.3 + up / 14} />
       <g transform={`translate(752 ${966 - up * 0.3}) rotate(${4 + sn(t, 0.4) * up * 0.35})`}>
-        {[...Array(7)].map((_, i) => <path key={i} d={`M${-38 + i * 13} 34q${sn(t, 0.3, i * 0.2) * up * 0.3} 10 ${sn(t, 0.3, i * 0.2) * up * 0.5} 24`} stroke={i % 2 ? '#ffe3a0' : '#f6c766'} strokeWidth={6} fill="none" strokeLinecap="round" />)}
-        <path d="M-52 -12H52L44 16H-46Z" fill="#fff1cf" {...K} />
-        <path d="M-46 14H45L42 34H-41Z" fill="#ef6a5a" {...K} />
+        {[...Array(7)].map((_, i) => <path key={i} d={`M${-51 + i * 17} 34q${sn(t, 0.3, i * 0.2) * up * 0.3} 10 ${sn(t, 0.3, i * 0.2) * up * 0.5} 24`} stroke={i % 2 ? '#ffe3a0' : '#f6c766'} strokeWidth={6} fill="none" strokeLinecap="round" />)}
+        <path d="M-46 -14H46L53 16H-53Z" fill="#fff1cf" {...K} />
+        <path d="M-53 15H53L57 34H-57Z" fill="#ef6a5a" {...K} />
         <path d="M-26 2l9 -6l9 6l-9 6ZM8 2l9 -6l9 6l-9 6Z" fill="#3f9fb0" />
       </g>
       <g transform={`translate(0 ${-up})`}>
@@ -423,7 +424,7 @@ const S9: React.FC<T> = ({t}) => {
       <Animal t={t} id="dog_sit" walk={go(2)} hop={call[2]} high={60} />
       <Mouse t={t} walk={go(1)} h={h} hop={call[1]} high={60} />
       <Who t={t} name="tara" walk={go(0)} mood="happy" hop={call[0]} high={40} hold="basket" holdW={120} />
-      {call.map((c, i) => <Word key={i} t={t} text="भी" tile="card" size={62} x={X(off[i])} y={tops[i]} show={[wd(9, 'भी', i + 1) - 0.12, wd(9, 'भी', i + 1) + 1.1]} hot={0} />)}
+      {call.map((c, i) => <Word key={i} t={t} text="भी" tile="card" size={62} x={X(off[i]) + (i === 2 ? 55 : 0)} y={tops[i]} show={[wd(9, 'भी', i + 1) - 0.12, wd(9, 'भी', i + 1) + 0.72]} hot={0} />)}
     </Garden>
   );
 };
