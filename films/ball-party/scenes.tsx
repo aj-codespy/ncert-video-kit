@@ -233,15 +233,16 @@ const S0: React.FC<{t: number}> = ({t}) => {
   const put = wd(0, 'line') - 0.1, away = wd(0, 'rolled'), back = wd(0, 'back'), again = wd(0, 'rolled', 2), X = GATE - 20;
   const roll1 = 74 * (t - away) ** 2 * 3.2, home = back + 0.1, grab = away + 0.95, far = X + 74 * 0.95 ** 2 * 3.2;
   const kx = kf(t, [[0, 250], [put - 0.9, 530], [away + 0.15, 530], [grab, far - 40], [grab + 0.15, far - 40], [back - 0.15, 530]], line);
+  const onHand = t < grab ? pr(t, put - 1, put - 0.8) : pr(t, back - 0.2, back - 0.1);
   const inHand = t < put || (t > grab && t < home);
   const d = t - put, down = t < grab ? pr(t, put - 0.35, put) : pr(t, home - 0.3, home);
-  const bx = inHand ? mix(kx + (t > grab + 0.15 && t < back - 0.1 ? -66 : 72), X, down) : t < away ? X : t < grab ? X + roll1 : X + (t > again ? 150 * (t - again) ** 2 + 120 * (t - again) : 0);
-  const by = inHand ? mix(-120, gy(X) + 66, down) : gy(bx) + 66;
+  const bx = inHand ? mix(kx + (t > grab + 0.15 && t < back - 0.1 ? -66 : mix(72, 112, onHand)), X, down) : t < away ? X : t < grab ? X + roll1 : X + (t > again ? 150 * (t - again) ** 2 + 120 * (t - again) : 0);
+  const by = inHand ? mix(mix(-120, -222, onHand), gy(X) + 66, down) : gy(bx) + 66;
   return (
     <Hill t={t} v={view(t, [[0, 420, -150, 1.6], [put, 560, -130, 1.85], [away, 620, -130, 1.7], [grab, 700, -140, 1.55], [home, 600, -140, 1.75], [again, 660, -130, 1.6], [L(1), 740, -130, 1.5]])}>
       <Pebbles />
       <Who t={t} name="kabir" h={H} y={10} walk={[[0, 250, 10], [put - 0.9, 530, 10], [away + 0.15, 530, 10], [grab, far - 40, gy(far) + 8], [grab + 0.15, far - 40, gy(far) + 8], [back - 0.15, 530, 10]]} flip={[[0, false], [grab + 0.1, true], [back - 0.1, false]]}
-        pose={[[0, 'stand'], [put + 0.1, 'point'], [away, 'stand'], [home + 0.15, 'point'], [again + 0.1, 'think']]} mood={[[0, 'happy'], [put, 'proud'], [away - 0.1, 'wow'], [grab, 'laugh'], [home, 'sly'], [again, 'shock'], [again + 0.55, 'think']]} look={[[0, 'right'], [again + 0.75, 'me']]} />
+        pose={[[0, 'stand'], [put - 0.9, 'point'], [away, 'stand'], [back - 0.15, 'point'], [again + 0.1, 'think']]} mood={[[0, 'happy'], [put, 'proud'], [away - 0.1, 'wow'], [grab, 'laugh'], [home, 'sly'], [again, 'shock'], [again + 0.55, 'think']]} look={[[0, 'right'], [again + 0.75, 'me']]} />
       <Ball t={t} x={bx} y={by} roll={inHand ? 0 : deg(bx - X, 55)} shade={inHand ? 0 : 1} mood={[[0, 'happy'], [put, 'proud'], [away - 0.15, 'sly'], [grab, 'happy'], [home, 'calm'], [again - 0.1, 'laugh']]} look="right" />
       {t > away + 0.25 && t < grab && <Streaks t={t} x={bx - 70} y={by - 20} n={3} />}
       {t > again + 0.3 && <Streaks t={t} x={bx - 70} y={by - 20} n={3} />}
