@@ -92,8 +92,8 @@ const car = (t: number): {p: P; flip: boolean; a: number} => {
   const down = EAT + 6 * 0.16 - 0.1;
   return {p: [q[0] + push(t), q[1] + (t > down ? R * pr(t, down, down + 0.18, (x) => x * x) : 0) + jolt(t)], flip: true, a: 0};
 };
-const Car: React.FC<{t: number}> = ({t}) => {
-  const q = car(t), curd = t > FALL && t < wd(8, 'भूखे');
+const Car: React.FC<{t: number; rice?: boolean}> = ({t, rice}) => {
+  const q = car(rice ? Math.min(t, L(1) - 0.33) : t), curd = t > FALL && t < wd(8, 'भूखे');
   return (
     <g>
       <Thing t={t} id="toy_car" w={200} x={q.p[0]} y={q.p[1]} flip={q.flip} a={q.a} shade={0.7} still />
@@ -286,27 +286,27 @@ const Cap = (t: number, a: number, b: number, x: number, y: number, text: string
 const EARS = <g {...K}><circle cx={-46} cy={-2} r={25} fill="#8a5a34" /><circle cx={46} cy={-2} r={25} fill="#8a5a34" /><circle cx={-46} cy={-2} r={12} fill="#e8b48a" /><circle cx={46} cy={-2} r={12} fill="#e8b48a" /><path d="M-58 24Q0 -30 58 24" fill="none" stroke="#8a5a34" strokeWidth={13} /></g>;
 const STRAW = <g {...K}><ellipse cy={6} rx={92} ry={20} fill="#eec274" /><path d="M-50 4Q-50 -54 0 -56Q50 -54 50 4Q0 16 -50 4Z" fill="#f4d08a" /><path d="M-50 -6Q0 8 50 -6" stroke="#d2603a" strokeWidth={11} fill="none" /></g>;
 
-const People: React.FC<{t: number}> = ({t}) => {
-  const C = t < L(1) - 0.32, lids = wd(0, 'रसोई'), light = t > FAMILY ? pr(t, FAMILY - 0.05, FAMILY + 0.15) : 0;
+const People: React.FC<{t: number; era: number}> = ({t, era}) => {
+  const C = era === 0, lids = wd(0, 'रसोई'), light = t > FAMILY ? pr(t, FAMILY - 0.05, FAMILY + 0.15) : 0;
   const bites: [number, number][] = [[PAPA + 0.5, PAPA + 1.3]];
   return (
     <g>
       {C && <Who t={t} name="joy" walk={[[lids, 1190], [lids + 1, 640]]} pose={[[0, 'stand'], [wd(0, 'नहीं'), 'think']]} mood={[[0, 'happy'], [wd(0, 'फँस'), 'shock'], [lids, 'think'], [wd(0, 'नहीं'), 'sad']]} look={[[0, [905, 800]], [lids, 'left'], [wd(0, 'सड़क'), [420, 820]], [wd(0, 'नहीं'), 'me']]} />}
-      {!C && t < L(2) && (
+      {era === 1 && (
         <g>
           <Who t={t} name="gardener" x={farmerX(t)} flip={t > BUILD - 0.5} hat={STRAW} hold={<g><Thing t={t} id="basket" x={10} y={54} w={250} shade={0} still /></g>} />
           <Who t={t} name="mummy" pose={[[0, 'bend'], [BOIL + 0.5, 'point'], [BUILD, 'stand']]} walk={[[BRING - 0.2, 2050], [wd(1, 'मम्मी'), 1480]]} flip mood={[[0, 'happy'], [BUILD, 'proud']]} look={[[0, [1235, 760]], [BUILD, [JOY, 620]]]} />
         </g>
       )}
-      {t > L(8) + 1.4 && t < L(10) - 0.32 && (
+      {t > L(8) + 1.4 && era === 2 && (
         <g opacity={mix(0.42, 1, light)} style={{filter: light < 1 ? `brightness(${light})` : undefined}}>
           <Who t={t} name="mummy" walk={[[wd(8, 'जैसे') - 0.7, -420], [wd(8, 'भालू') + 0.3, 250]]} mood={[[0, 'happy'], [PAPA + 0.5, 'laugh']]} look="right" />
           <Who t={t} name="papa" walk={[[wd(8, 'जैसे') - 0.9, -200], [wd(8, 'भालू'), 560]]} pose={[[0, 'stand'], [FAMILY + 0.1, 'cheer'], [FAMILY + 1.5, 'stand']]} hat={EARS} mood={[[0, 'laugh'], [L(9), 'sly'], [PAPA, 'wow'], [PAPA + 0.5, 'happy']]} talk={bites} look={[[0, 'me'], [L(9), 'down'], [PAPA + 0.4, 'me']]} />
-          <Who t={t} name="dadi" walk={[[wd(8, 'जैसे') - 0.8, 2150], [wd(8, 'भालू') + 0.2, 1200]]} flip={[[0, true], [FAMILY - 0.2, false]]} pose={[[0, 'stand'], [FAMILY + 0.3, 'laugh'], [L(9), 'stand']]} mood={[[0, 'happy'], [DADI, 'wow'], [DADI + 0.55, 'happy']]} talk={[DADI + 0.55, DADI + 1.4]} look={[[0, 'me'], [DADI - 0.6, 'down'], [DADI + 0.5, 'me']]} />
+          <Who t={t} name="dadi" walk={[[wd(8, 'जैसे') - 0.8, 2150], [wd(8, 'भालू') + 0.2, 1200]]} flip={[[0, true], [FAMILY - 0.2, false]]} pose={[[0, 'stand'], [FAMILY + 0.3, 'laugh'], [L(9), 'stand'], [DADI + 1.5, 'laugh']]} mood={[[0, 'happy'], [DADI, 'wow'], [DADI + 0.55, 'happy']]} talk={[DADI + 0.55, DADI + 1.4]} look={[[0, 'me'], [DADI - 0.6, 'down'], [DADI + 0.5, 'me']]} />
           <Who t={t} name="dada" walk={[[wd(8, 'जैसे') - 0.6, 2400], [wd(8, 'भालू') + 0.3, 1560]]} flip={[[0, true], [FAMILY - 0.2, false]]} mood={[[0, 'happy'], [DADA - 0.4, 'sly'], [DADA, 'wow'], [DADA + 0.5, 'proud']]} talk={[DADA + 0.1, DADA + 1.5]} look={[[0, 'me'], [DADA - 1, [1365, 400]], [DADA + 0.6, 'me']]} />
         </g>
       )}
-      {!C && t < L(10) - 0.32 && (
+      {(era === 1 || era === 2) && (
         <Who t={t} name="joy" x={JOY} h={760}
           pose={[[0, 'stand'], [ROAD, 'cheer'], [LE(1) + 0.5, 'stand'], [wd(2, 'चमका'), 'cheer'], [LE(2), 'stand'], [ROLL + 0.3, 'think'], [OO, 'cheer'], [L(6), 'stand'], [BACK, 'cheer'], [L(7), 'stand']]}
           mood={[[0, 'wow'], [BUILD, 'happy'], [ROAD, 'laugh'], [L(3), 'calm'], [BOARD, 'proud'], [SULK, 'worry'], [ROLL, 'shock'], [ASK, 'think'], [OO, 'laugh'], [GONE, 'worry'], [WRITE, 'sly'], [BACK, 'laugh'], [L(7), 'happy'], [MATOOR, 'laugh'], [DHAM[0], 'shock'], [FAMILY + 0.3, 'happy'], [PAPA, 'wow'], [DADA + 0.3, 'sly'], [EAT - 0.1, 'happy'], [EAT + 1.75, 'laugh']]}
@@ -318,11 +318,11 @@ const People: React.FC<{t: number}> = ({t}) => {
 };
 
 /** the whole world at the moment t; a line only adds its camera */
-const Town: React.FC<{t: number; shots: [number, number, number, number][]; children?: React.ReactNode}> = ({t, shots, children}) => {
-  const C = t < L(1) - 0.32, sit = [...Array(N)].map((_, i) => i).sort((a, b) => (potato(t, a)?.p[1] ?? 0) - (potato(t, b)?.p[1] ?? 0)), cooking = !C && t < L(2), inBowl = t > FALL - 0.2 && t < OUT + 0.2;
+const Town: React.FC<{t: number; era?: number; shots: [number, number, number, number][]; children?: React.ReactNode}> = ({t, era = 2, shots, children}) => {
+  const C = era === 0, sit = [...Array(N)].map((_, i) => i).sort((a, b) => (potato(t, a)?.p[1] ?? 0) - (potato(t, b)?.p[1] ?? 0)), cooking = era === 1, inBowl = t > FALL - 0.2 && t < OUT + 0.2;
   return (
-    <Stage t={t} place="kitchen" shots={shots} knocks={[BOARD + 0.35, FALL, ...DHAM]} behind={<People t={t} />}>
-      {C && <g><Thing t={t} id="pot" x={420} y={G - 20} w={210} hop={wd(0, 'सड़क')} high={50} /><Rice t={t} /><Car t={t} /><Rice t={t} front /></g>}
+    <Stage t={t} place="kitchen" shots={shots} knocks={[BOARD + 0.35, FALL, ...DHAM]} behind={<People t={t} era={era} />}>
+      {C && <g><Thing t={t} id="pot" x={420} y={G - 20} w={210} hop={wd(0, 'सड़क')} high={50} /><Rice t={t} /><Car t={t} rice /><Rice t={t} front /></g>}
       {!C && (
         <g>
           <Animal t={t} id="cat_walk" walk={[[wd(6, 'गई') + 0.1, 800, 806], [WRITE + 0.6, 2150, 806]]} o={t > wd(6, 'गई') && t < WRITE + 0.6 ? 1 : 0} />
@@ -331,7 +331,7 @@ const Town: React.FC<{t: number; shots: [number, number, number, number][]; chil
           {t > SWING - 0.5 && <Swing t={t} />}
           <Train t={t} />
           {t > LAZY && <Animal t={t} id="cat_walk" walk={[[LAZY + 0.9, -200, G - 26], [LAZY + 2.9, 1044, G - 26]]} s={1.1} />}
-          {t > CLEAN - 2 && <Plates t={t} />}
+          {era === 3 && <Plates t={t} />}
           {t > CLEAN && t < LE(10) && <Weed t={t} />}
           {!cooking && <Bowl t={t} />}
           {inBowl && <Car t={t} />}
@@ -352,10 +352,10 @@ const Town: React.FC<{t: number; shots: [number, number, number, number][]; chil
   );
 };
 
-const S0: React.FC<{t: number}> = ({t}) => <Town t={t} shots={[[0, 930, 740, 1.75], [1.6, 940, 720, 1.6], [wd(0, 'गई'), 960, 730, 1.7], [wd(0, 'रसोई') + 0.2, 880, 680, 1.25], [wd(0, 'सड़क') + 0.3, 660, 690, 1.35], [L(1), 600, 690, 1.45]]}>
+const S0: React.FC<{t: number}> = ({t}) => <Town t={t} era={0} shots={[[0, 930, 740, 1.75], [1.6, 940, 720, 1.6], [wd(0, 'गई'), 960, 730, 1.7], [wd(0, 'रसोई') + 0.2, 880, 680, 1.25], [wd(0, 'सड़क') + 0.3, 660, 690, 1.35], [L(1), 600, 690, 1.45]]}>
   <Puffs t={t} at={[wd(0, 'नहीं'), L(1) - 0.9]} x={760} y={560} text="?" />
 </Town>;
-const S1: React.FC<{t: number}> = ({t}) => <Town t={t} shots={[[L(1) - 0.3, 560, 640, 1.3], [BRING, 680, 640, 1.35], [BOIL - 0.2, 1180, 660, 1.45], [BUILD - 0.2, 1080, 690, 1.3], [ROAD + 0.2, 800, 700, 1.3], [L(2), 740, 720, 1.4]]}>
+const S1: React.FC<{t: number}> = ({t}) => <Town t={t} era={1} shots={[[L(1) - 0.3, 560, 640, 1.3], [BRING, 680, 640, 1.35], [BOIL - 0.2, 1180, 660, 1.45], [BUILD - 0.2, 1080, 690, 1.3], [ROAD + 0.2, 800, 700, 1.3], [L(2), 740, 720, 1.4]]}>
   {Cap(t, wd(1, 'आलू', 2), L(2) + 9, 640, 720, 'आलू की सड़क', 'की')}
 </Town>;
 const S2: React.FC<{t: number}> = ({t}) => <Town t={t} shots={[[L(2) - 0.3, 740, 720, 1.4], [TRAIN, 560, 690, 1.5], [SWING - 0.3, 660, 690, 1.45], [SWING + 0.3, 1340, 680, 1.5], [MOON, 1350, 640, 1.5], [wd(2, 'रोटी'), 1290, 480, 1.45], [L(3), 1230, 540, 1.3]]}>
@@ -376,7 +376,7 @@ const S7: React.FC<{t: number}> = ({t}) => <Town t={t} shots={[[L(7) - 0.3, 1100
 </Town>;
 const S8: React.FC<{t: number}> = ({t}) => <Town t={t} shots={[[L(8) - 0.3, 1060, 700, 1.3], [DHAM[1], 960, 660, 1.15], [wd(8, 'जैसे'), 940, 600, 1.06], [FAMILY, 920, 560, 1.06], [L(9), 760, 540, 1.25]]} />;
 const S9: React.FC<{t: number}> = ({t}) => <Town t={t} shots={[[L(9) - 0.3, 720, 600, 1.35], [PAPA + 0.3, 590, 540, 1.6], [DADI - 0.8, 620, 530, 1.6], [DADI - 0.1, 1330, 580, 1.5], [DADI + 0.5, 1330, 500, 1.6], [DADA, 1440, 480, 1.65], [EAT - 0.2, 1400, 520, 1.5], [EAT + 0.4, 850, 700, 1.3], [LE(9), 1020, 700, 1.7], [L(10), 1040, 700, 1.75]]} />;
-const S10: React.FC<{t: number}> = ({t}) => <Town t={t} shots={[[L(10) - 0.3, 900, 620, 1.1], [CLEAN, 760, 680, 1.3], [wd(10, 'मटर'), 1180, 790, 1.8], [wd(10, 'बोले'), 1230, 790, 2.2], [wd(10, 'आज') + 0.3, 1160, 770, 1.9], [HOLIDAY - 0.1, 860, 680, 1.35], [LAZY + 0.5, 880, 690, 1.4], [LAZY + 2, 930, 720, 1.75], [81, 930, 715, 1.9]]}>
+const S10: React.FC<{t: number}> = ({t}) => <Town t={t} era={3} shots={[[L(10) - 0.3, 900, 620, 1.1], [CLEAN, 760, 680, 1.3], [wd(10, 'मटर'), 1180, 790, 1.8], [wd(10, 'बोले'), 1230, 790, 2.2], [wd(10, 'आज') + 0.3, 1160, 770, 1.9], [HOLIDAY - 0.1, 860, 680, 1.35], [LAZY + 0.5, 880, 690, 1.4], [LAZY + 2, 930, 720, 1.75], [81, 930, 715, 1.9]]}>
   <Petals t={t} a={HOLIDAY} x={640} y={640} n={26} kind="paper" />
   <Puffs t={t} at={[LAZY + 1.7, 79.6]} x={940} y={650} text="note" size={40} />
 </Town>;
@@ -384,6 +384,7 @@ const S10: React.FC<{t: number}> = ({t}) => <Town t={t} shots={[[L(10) - 0.3, 90
 export const SCENES: Scene[] = [
   {C: S0},
   {C: S1, from: ['#ffc23d', 640, 640]},
-  ...[S2, S3, S4, S5, S6, S7, S8, S9].map((C) => ({C, k: 'cut' as const})),
+  {C: S2, from: ['#4fb4ea', 740, 640]},
+  ...[S3, S4, S5, S6, S7, S8, S9].map((C) => ({C, k: 'cut' as const})),
   {C: S10, from: ['#68c466', 1040, 640]},
 ];
