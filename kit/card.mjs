@@ -28,7 +28,7 @@ export function card(film) {
   const c = allChapters().find((x) => x.id === film.conf.chapter) || stop(`film.json says chapter "${film.conf.chapter}", which is not in the syllabus.`);
   const b = brief(film),
     T = fs.existsSync(film.at('data/timing.json')) ? read(film.at('data/timing.json')) : null;
-  const concept = capital(first(part(b, 'the one idea', 'one idea')).replace(/^after this film,? (a|the) student can\s*(explain\b)?\s*:?\s*/i, '')).replace(/^\.+$/, '');
+  const concept = capital(first(part(b, 'the one idea', 'one idea', 'the idea') || b.idea || '').replace(/^after this film,? (a|the) student can\s*(explain\b)?\s*:?\s*/i, '')).replace(/^\.+$/, '');
   const mistake = capital(first(part(b, 'wrong idea', 'common mistake')).replace(/^what most students believe before watching:?\s*/i, ''));
   const d = {
     title: film.conf.title,
@@ -54,7 +54,7 @@ export function card(film) {
   const missing = [
     !d.topic && 'topic: add "topic" to film.json, spelled as in `show ' + c.id + '`',
     !d.concept && 'concept: fill in "The one idea" in brief.md',
-    !d.mistake && 'common mistake: fill in "The wrong idea it fixes" in brief.md',
+    !d.mistake && d.class > 2 && 'common mistake: fill in "The wrong idea it fixes" in brief.md',
     !d.length && 'length: the words are not timed yet',
   ].filter(Boolean);
   return {card: d, missing};
