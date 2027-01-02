@@ -248,8 +248,8 @@ const S2: React.FC<T> = ({t}) => {
         <Actor t={t} id={close && t < abs ? 'bhandari_horror' : 'bhandari_proud'} x={560} y={1040} h={720} look={!close ? (t > pull ? 'sour' : 'calm') : t < abs ? 'shock' : 'sour'} lx={close && t < abs ? 0.7 : 0.8} talk={t > abs - 0.05 && t < LE(2) ? 1 : 0} a={t > abs ? -1.5 * pr(t, abs, abs + 0.3) : 0} />
         <Actor t={t} id="tara_explain" x={tx} y={ty - tb} h={th} look={t > pull ? 'happy' : 'calm'} lx={-0.7} talk={t > pull - 0.1 && t < pull + 1.2 ? 1 : 0} a={sn(t, 1.3) * 1.5} />
         {!close && (
-          <Bubble x={hx - 300} y={hy - 250} w={440} h={250} tx={hx - 30} ty={hy - 40} p={popIn(t, pull - 0.15) * (1 - pr(t, looks - 0.4, looks - 0.1))}>
-            <g transform={`translate(${hx - 300} ${hy - 330}) scale(0.26)`}>
+          <Bubble x={hx - 220} y={hy - 250} w={440} h={250} tx={hx - 30} ty={hy - 40} p={popIn(t, pull - 0.15) * (1 - pr(t, looks - 0.4, looks - 0.1))}>
+            <g transform={`translate(${hx - 220} ${hy - 330}) scale(0.26)`}>
               <Table t={t} x0={-650} x1={650} y={300} st={{bare: t > pull + 0.4}}>
                 <Places t={t} x0={-650} x1={650} y={300} step={300} s={170} />
               </Table>
@@ -1137,7 +1137,7 @@ const S11: React.FC<T> = ({t}) => {
     );
   }
   // a few quiet words to the candlesticks
-  const v = fly(t, [[mr - 0.1, 160, 470, 1.8], [qu, 200, 450, 1.95], [LE(11) + 0.6, 230, 440, 2.0]], 0.5);
+  const v = fly(t, [[mr - 0.1, 160, 458, 1.65], [qu, 200, 450, 1.7], [LE(11) + 0.6, 230, 440, 1.75]], 0.5);
   const bow = pr(t, qu - 0.4, qu, eio) * (1 - pr(t, qu + 1.0, qu + 1.6, eio));
   const lean = bow * 12;
   return (
@@ -1184,7 +1184,7 @@ const S12: React.FC<T> = ({t}) => {
   const go = two + 0.05,
     gone = t > go;
   const [fx] = at('tara_pull', 0, 0, 640, 190, 510);
-  const v = knock(fly(t, [[L(12) - 0.4, 980, 600, 1.03], [go, 980, 600, 1.03], [sa, 960, 560, 1.06], [hu, 760, 600, 1.12], [ex + 0.5, 420, 560, 1.25], [ba + 0.6, 520, 590, 1.32], [LE(12) + 0.6, 560, 560, 1.22]]), t, go, 10);
+  const v = knock(fly(t, [[L(12) - 0.4, 980, 600, 1.03], [go, 980, 600, 1.03], [sa, 960, 560, 1.06], [hu, 760, 600, 1.12], [ex + 0.5, 420, 560, 1.25], [ba + 0.6, 520, 555, 1.32], [LE(12) + 0.6, 560, 560, 1.22]]), t, go, 10);
   const tug = gone ? 1 : 0;
   return (
     <g>
