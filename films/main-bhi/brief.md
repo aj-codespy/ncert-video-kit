@@ -4,7 +4,7 @@
 
 **Story:** Tara goes on a picnic, and one animal after another says "मैं भी!" and sits down, until the big mat looks tiny. Then Tara forgets the little word: she says "हाथी बैठेगा", and all the others politely get up to go. "हाथी भी बैठेगा" brings them back, and when everybody walks on to the pond, the one who was never asked speaks up: the mat.
 
-**The running secret:** the mat is alive from the first picture, and nobody notices. Its fringe wiggles when Tara unrolls it, a corner lifts at each "मैं भी!" as if it wanted to say something, and it goes flatter with each guest. It never has a face.
+**The running secret:** the mat is alive from the first picture, and nobody notices. Its fringe wiggles when Tara unrolls it, a corner lifts at each "मैं भी!" as if it wanted to say something, and it goes flatter with each guest. It opens its eyes for the first time in line 10, when it speaks.
 
 **Lines** (numbered from 0, as in the script check):
 
@@ -20,7 +20,7 @@
 9. An empty basket, crumbs. They leave in a row to the pond, and each one gets a hop and a small भी over the head at its own name. The mat lies alone in front, crumpled. The word list is complete, except for one.
 10. At the pond path. They stop at "आवाज़". The mouse looks into the basket, then turns it upside down: empty. They all turn round. The mat stands up on two corners, and waves a third.
 
-**Ending (4 s, no words):** the mat hurries after them on its two corners, fringe flapping, falls in step behind the elephant, and then hops up on its back. Now the mat is the one that sits.
+**Ending (4 s, no words):** the mat hurries after them on its two corners, fringe flapping, turns a somersault and lands on the elephant's back. Now the mat is the one that sits.
 
 **Needs:** people Tara. Animals mouse, puppy, cow, elephant. Places veranda, garden, pond. Own props in code: mat (flat, rolled, walking), basket with lid, samosa, bundle on a stick, thin tree.
 

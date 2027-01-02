@@ -146,14 +146,15 @@ const Lying: React.FC<Moves & {id: 'cow' | 'elephant'; children?: React.ReactNod
     cut = h * (cow ? 0.27 : 0.2);
   const foot = (x: number, l: number) => (
     <g key={x} {...K} stroke={cow ? INK : '#3d3f63'}>
-      <path d={`M${x} -46Q${x - 8} 2 ${x + 22} 2H${x + l}Q${x + l + 16} -2 ${x + l + 14} -22Q${x + l + 8} -44 ${x + l - 12} -44Z`} fill={cow ? '#fff6ea' : '#a3aed0'} />
-      {cow ? <path d={`M${x + l - 8} -43Q${x + l + 26} -42 ${x + l + 16} 0H${x + l - 10}Z`} fill="#7c5340" /> : [0, 1, 2].map((i) => <path key={i} d={`M${x + l + 9 - i * 15} -1q-2 -13 -10 -1Z`} fill="#fdf0dc" strokeWidth={3} />)}
+      <path d={`M${x - 4} -34Q${x + 4} -62 ${x + 34} -52Q${x + 60} -40 ${x + l} -34Q${x + l + 20} -30 ${x + l + 18} -12Q${x + l + 14} 3 ${x + l} 3H${x + 16}Q${x - 12} 0 ${x - 4} -34Z`} fill={cow ? '#fdf3e4' : '#a3aed0'} />
+      {cow ? <path d={`M${x + l - 4} -33Q${x + l + 26} -30 ${x + l + 23} -6Q${x + l + 20} 4 ${x + l - 2} 3Q${x + l - 10} -14 ${x + l - 4} -33Z`} fill="#7c5340" /> : [0, 1, 2].map((i) => <path key={i} d={`M${x + l + 9 - i * 15} -1q-2 -13 -10 -1Z`} fill="#fdf0dc" strokeWidth={3} />)}
     </g>
   );
   return (
     <Act {...p} w={w} h={h - cut} gait="waddle">
       <clipPath id={key}><path d={`M${-w} ${-h * 1.3}H${w}V-22Q${w * 0.2} 2 ${-w * 0.36} -2Q${-w * 0.5} -6 ${-w} -60Z`} /></clipPath>
       <g clipPath={`url(#${key})`}><Animal t={p.t} id={id} x={0} y={cut} shade={0} /></g>
+      <path d={`M${-w * (cow ? 0.4 : 0.32)} -7Q${-w * 0.05} 1 ${w * 0.27} -5`} fill="none" stroke={cow ? INK : '#3d3f63'} strokeWidth={4} strokeLinecap="round" />
       {foot(-w * 0.38, 86)}
       {foot(w * (cow ? 0.06 : 0.08), cow ? 104 : 96)}
       {children}
@@ -169,7 +170,8 @@ const ThinTree: React.FC<T & {x: number; y: number; shake: number}> = ({t, x, y,
   <g transform={`translate(${x} ${y}) rotate(${sn(t, 3.3) * 0.8 + Math.sin(t * 40) * shake})`} {...K}>
     <path d="M-15 0Q-8 -240 -11 -500H11Q8 -240 17 0Z" fill="#a9713d" />
     <path d="M-2 -300Q-40 -350 -66 -366M3 -360Q40 -400 60 -410" fill="none" stroke="#a9713d" strokeWidth={13} />
-    {[[-70, -400, 62], [66, -440, 66], [-22, -500, 84], [44, -540, 66], [-50, -560, 56]].map(([a, b, r], i) => <circle key={i} cx={a + sn(t, 2.7, i * 0.2) * 4} cy={b} r={r} fill={['#6fb64c', '#82c65a', '#7cc054', '#94d268', '#8acb60'][i]} />)}
+    {[[-70, -400, 62], [66, -440, 66], [-22, -500, 84], [44, -540, 66], [-50, -560, 56]].map(([a, b, r], i) => <circle key={i} cx={a + sn(t, 2.7, i * 0.2) * 4} cy={b} r={r} fill="#7cc054" strokeWidth={10} />)}
+    {[[-70, -400, 62], [66, -440, 66], [-22, -500, 84], [44, -540, 66], [-50, -560, 56]].map(([a, b, r], i) => <circle key={i} cx={a + sn(t, 2.7, i * 0.2) * 4} cy={b} r={r - 1} fill={['#74ba4f', '#7cc054', '#7cc054', '#8acb60', '#84c75b'][i]} stroke="none" />)}
     <path d="M-60 -540q20 -24 44 -22M30 -470q22 -18 40 -14M-76 -410q16 -16 32 -14" fill="none" stroke="#c6ec92" strokeWidth={8} />
   </g>
 );
@@ -193,7 +195,8 @@ const Basket: React.FC<T & {lid: number; out: number; children?: React.ReactNode
       <Act t={t} x={BX} y={BY} w={w} h={h} shade={0} shake={[wd(0, 'मैं'), wd(0, 'भी')]}>
         <Thing t={t} id="basket" x={0} y={0} w={w} shade={0} still />
       </Act>
-      {children}
+      <clipPath id="bin"><path d={`M${BX - w} 0H${BX + w}V${BY - h * 0.3}H${BX - w}Z`} /></clipPath>
+      <g clipPath="url(#bin)">{children}</g>
       <clipPath id="bfront"><path d={`M${BX - w} ${BY + 20}V${BY - h * 0.68}H${BX - w * 0.44}A${w * 0.44} ${h * 0.25} 0 0 0 ${BX + w * 0.44} ${BY - h * 0.68}H${BX + w}V${BY + 20}Z`} /></clipPath>
       <g clipPath="url(#bfront)">
         <Act t={t} x={BX} y={BY} w={w} h={h} shade={0} shake={[wd(0, 'मैं'), wd(0, 'भी')]}>
@@ -237,7 +240,7 @@ const S1: React.FC<T> = ({t}) => {
           <Act t={t} x={1370} y={950} w={90} h={300} hop={wd(1, 'चलो')} high={22}><Roll k={1.05} /></Act>
           <Basket t={t} lid={0} out={1}><Mouse t={t} x={BX} y={BY - 60} h={740} has="samosa" shade={0} hop={[ok + 0.2, ok + 0.8]} high={34} /></Basket>
           <Who t={t} name="tara" x={690} pose={[[0, 'stand'], [ok, 'point']]} mood={[[0, 'laugh'], [ok, 'happy']]} look={[BX, 640]} talk={[L(1), swap]} />
-          <Say t={t} at={[ok - 0.1, swap - 0.05]} x={800} y={330} to={[715, 480]} text="तुम भी चलो!" size={54} />
+          <Say t={t} at={[ok - 0.1, swap - 0.05]} x={800} y={330} to={[692, 480]} text="तुम भी चलो!" size={54} />
         </Stage>
         {leaves}
       </g>
@@ -281,7 +284,7 @@ const S3: React.FC<T> = ({t}) => {
       <Who t={t} name="tara" walk={[[small - 0.1, 1150, 935], [small + 0.5, 1310, 935]]} {...(t < small - 0.1 || t > small + 0.5 ? {walk: undefined, x: t < small ? 1150 : 1310, y: 935} : {})} pose="sit" mood={[[0, 'happy'], [came, 'wow'], [small, 'worry'], [on, 'laugh']]} look={[[0, 'left'], [on, [hx, hy]]]} />
       <Animal t={t} id="dog_sit" walk={[[came - 0.7, 690, 950], [came, 1080, 955]]} hop={small + 0.1} high={36} />
       {t < on - 0.2 ? <Mouse t={t} walk={[[came - 0.5, 945, 925], [came - 0.1, 1190, 960], [m, 1190, 962], [on - 0.2, 890, 975]]} has="samosa" shake={small + 0.3} /> : <Mouse t={t} x={mix(890, hx, up)} y={mix(975, hy, up) - Math.sin(up * Math.PI) * 130} flip={up < 1} has="samosa" shade={0} hop={wd(3, 'बैठा') + 0.3} high={16} />}
-      <Me t={t} line={3} x={830} y={270} to={[900, 560]} />
+      <Me t={t} line={3} x={1100} y={430} to={[925, 590]} />
     </Garden>
   );
 };
@@ -335,19 +338,19 @@ const Sentence: React.FC<T> = ({t}) => {
   const q = Math.abs(sn(t, 0.9));
   return (
     <g>
-      <Word t={t} text="हाथी भी बैठेगा।" x={960} y={330} size={132} tile="card" show={gap - 0.1} gap arrive={[[in2 + 0.12, 'भी']]} start={[960, 900]} hot={[[0, -1], [in2 + 0.1, 'भी']]} jump={[[wd(7, 'भी', 2), 'भी'], [wd(7, 'भी', 3), 'भी']]} />
-      {t > ask + 0.2 && t < in2 - 0.5 && <text x={883} y={244 - q * 12} fontSize={92} fontWeight={800} textAnchor="middle" fill="#ef4f5f" stroke="#fff" strokeWidth={12} paintOrder="stroke" fontFamily="sans-serif">?</text>}
+      <Word t={t} text="हाथी भी बैठेगा।" x={960} y={236} size={132} tile="card" show={gap - 0.1} gap arrive={[[in2 + 0.12, 'भी']]} start={[960, 900]} hot={[[0, -1], [in2 + 0.1, 'भी']]} jump={[[wd(7, 'भी', 2), 'भी'], [wd(7, 'भी', 3), 'भी']]} />
+      {t > ask + 0.2 && t < in2 - 0.5 && <text x={914} y={152 - q * 12} fontSize={92} fontWeight={800} textAnchor="middle" fill="#ef4f5f" stroke="#fff" strokeWidth={12} paintOrder="stroke" fontFamily="sans-serif">?</text>}
     </g>
   );
 };
-const DOG: P = [330, 1000],
-  MOU: P = [560, 1030],
+const DOG: P = [290, 985],
+  MOU: P = [430, 1035],
   COWS: P = [520, 840];
 const S6: React.FC<T> = ({t}) => {
   const only = wd(6, 'सिर्फ़'), sits = wd(6, 'बैठेगा'), forgot = wd(6, 'भूल'), you = wd(6, 'तुम'), word = wd(6, 'शब्द', 2);
   return (
     <g>
-      <Garden t={t} near={false} shots={[[L(6) - 1, 900, 680, 1.2], [only, 960, 680, 1.25], [sits + 0.5, 930, 640, 1.15], [you, 930, 620, 1.12], [L(7), 930, 640, 1.2]]} knocks={[sits + 0.15]}>
+      <Garden t={t} near={false} shots={[[L(6) - 1, 900, 680, 1.2], [only, 960, 680, 1.25], [sits + 0.5, 930, 590, 1.15], [you, 930, 570, 1.12], [L(7), 920, 590, 1.16]]} knocks={[sits + 0.15]}>
         <Animal t={t} id="cow" x={COWS[0]} y={COWS[1]} flip={[[0, true], [you, false]]} />
         <Mat t={t} wig={0.3} lift={bump(t, word + 0.9, 1)} />
         {t < sits ? <Animal t={t} id="elephant" walk={[[L(6) - 0.4, 1480, 905], [sits - 0.05, 985, 935]]} /> : <Animal t={t} id="elephant_sad" x={985} y={940} shake={undefined} />}
@@ -363,7 +366,7 @@ const S7: React.FC<T> = ({t}) => {
   const too = wd(7, 'भी'), says = wd(7, 'हाथी'), means = wd(7, 'हाथी', 2), rest = wd(7, 'बाक़ी'), all = wd(7, 'सब'), end = wd(7, 'भी', 3);
   return (
     <g>
-      <Garden t={t} near={false} shots={[[L(7) - 1, 930, 640, 1.2], [too, 940, 650, 1.18], [says, 1060, 660, 1.3], [means, 960, 660, 1.25], [rest, 800, 680, 1.25], [L(8), 800, 680, 1.35]]} knocks={[too + 0.15]}>
+      <Garden t={t} near={false} shots={[[L(7) - 1, 920, 590, 1.16], [too, 940, 570, 1.12], [says, 1010, 590, 1.18], [means, 940, 590, 1.16], [rest, 860, 590, 1.18], [L(8), 850, 600, 1.22]]} knocks={[too + 0.15]}>
         <Animal t={t} id="cow" x={COWS[0]} y={COWS[1]} hop={[all, all + 0.55]} high={60} />
         <Mat t={t} wig={1} lift={bump(t, end, 0.9)} />
         <Animal t={t} id={[[0, 'elephant_sad'], [means, 'elephant']]} x={985} y={940} hop={means} high={40} />
@@ -378,24 +381,24 @@ const S7: React.FC<T> = ({t}) => {
 };
 
 const S8: React.FC<T> = ({t}) => {
-  const again = wd(8, 'वापस'), sit = wd(8, 'बैठ'), done = wd(8, 'गए'), where = wd(8, 'चटाई'), no = wd(8, 'नहीं'), low = wd(8, 'नीचे'), sigh = wd(8, 'साँस'), [hx, hy] = horn(660, 944, true);
+  const again = wd(8, 'वापस'), sit = wd(8, 'बैठ'), done = wd(8, 'गए'), where = wd(8, 'चटाई'), no = wd(8, 'नहीं'), low = wd(8, 'नीचे'), sigh = wd(8, 'साँस'), [hx, hy] = horn(660, 962, true);
   const up = ease([[0, 0], [low + 0.5, 0.35], [sigh, 1], [sigh + 0.75, 0]], t, 0.6) * 30;
   const blow = cl((t - sigh - 0.25) / 1.1);
   return (
     <Garden t={t} near={false} shots={[[L(8) - 1, 930, 660, 1.2], [done, 930, 680, 1.25], [where, 930, 780, 1.45], [no + 0.3, 1060, 800, 1.5], [low, 860, 860, 1.7], [sigh, 850, 880, 1.9], [LE(8) + 0.4, 880, 720, 1.35]]} knocks={[again + 0.3, sit + 0.3, done + 0.3]}>
-      <Mat t={t} w={880} d={90} yf={972 - up * 0.3} wig={0.3 + up / 14} />
-      <g transform={`translate(0 ${-up})`}>
-        <Lying t={t} id="elephant" x={1150} y={948} drop={undefined} hop={t < done ? again : []} high={50} />
-        <Lying t={t} id="cow" x={660} y={944} hop={again - 0.1} high={110} />
-        <Mouse t={t} x={hx} y={hy} has="samosa" shade={0} drop={done} />
-        <Who t={t} name="tara" x={930} y={972} pose="sit" mood={[[0, 'laugh'], [where, 'think'], [no, 'worry'], [low, 'wow'], [sigh, 'shock']]} look={[[0, 'me'], [where, 'left'], [no - 0.2, 'right'], [low, 'down']]} hop={sit - 0.1} high={70} />
-        <Animal t={t} id={[[0, 'dog_sit'], [low, 'dog_tilt']]} x={1260} y={985} hop={done - 0.1} high={80} flip={[[0, false], [low, true]]} />
-      </g>
-      <g transform={`translate(752 ${984 - up * 0.4}) rotate(${4 + sn(t, 0.4) * up * 0.35})`}>
+      <Mat t={t} w={mix(900, 640, pr(t, L(8) - 0.3, sit))} d={mix(110, 44, pr(t, L(8) - 0.3, sit))} yf={958 - up * 0.3} wig={0.3 + up / 14} />
+      <g transform={`translate(752 ${966 - up * 0.3}) rotate(${4 + sn(t, 0.4) * up * 0.35})`}>
         {[...Array(7)].map((_, i) => <path key={i} d={`M${-38 + i * 13} 34q${sn(t, 0.3, i * 0.2) * up * 0.3} 10 ${sn(t, 0.3, i * 0.2) * up * 0.5} 24`} stroke={i % 2 ? '#ffe3a0' : '#f6c766'} strokeWidth={6} fill="none" strokeLinecap="round" />)}
         <path d="M-52 -12H52L44 16H-46Z" fill="#fff1cf" {...K} />
         <path d="M-46 14H45L42 34H-41Z" fill="#ef6a5a" {...K} />
         <path d="M-26 2l9 -6l9 6l-9 6ZM8 2l9 -6l9 6l-9 6Z" fill="#3f9fb0" />
+      </g>
+      <g transform={`translate(0 ${-up})`}>
+        <Lying t={t} id="elephant" x={1150} y={966} hop={t < done ? again : []} high={50} />
+        <Lying t={t} id="cow" x={660} y={962} hop={again - 0.1} high={110} />
+        <Mouse t={t} x={hx} y={hy} has="samosa" shade={0} drop={done} />
+        <Who t={t} name="tara" x={925} y={986} pose="sit" mood={[[0, 'laugh'], [where, 'think'], [no, 'worry'], [low, 'wow'], [sigh, 'shock']]} look={[[0, 'me'], [where, 'left'], [no - 0.2, 'right'], [low, 'down']]} hop={sit - 0.1} high={70} />
+        <Animal t={t} id={[[0, 'dog_sit'], [low, 'dog_tilt']]} x={1270} y={998} hop={done - 0.1} high={80} flip={[[0, false], [low, true]]} />
       </g>
       {blow > 0 && blow < 1 && [0, 1, 2].map((i) => <path key={i} d={`M${690 - blow * (90 + i * 26)} ${1022 - i * 20 - blow * 20}q-34 -16 -48 4q-4 18 14 16`} stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" opacity={Math.sin(blow * Math.PI)} />)}
     </Garden>
@@ -429,30 +432,30 @@ const S10: React.FC<T> = ({t}) => {
   const h = 380,
     back1 = wd(10, 'पीछे'), voice = wd(10, 'आवाज़'), bask = wd(10, 'टोकरी'), empty = wd(10, 'ख़ाली'), mat = wd(10, 'चटाई'), me = wd(10, 'मैं'), end = LE(10) + 0.35,
     run = end + 0.25, jump = run + 1.1, on = jump + 0.6;
-  const EX = 640, EY = 705, back0: P = [EX - 0.24 * h * 0.78 * 1.3, EY - 0.6 * 0.78 * h];
+  const EX = 630, EY = 680, back0: P = [EX - 0.24 * h * 0.78 * 1.3, EY - 0.6 * 0.78 * h];
   const walk = pr(t, run, jump), fly = pr(t, jump, on), tip = pr(t, empty - 0.1, empty + 0.35, back);
-  const mx = mix(mix(330, 395, walk), back0[0], fly), my = mix(715, back0[1] + 14, fly) - Math.sin(fly * Math.PI) * 120;
+  const mx = mix(mix(330, 395, walk), back0[0], fly), my = mix(692, back0[1] + 14, fly) - Math.sin(fly * Math.PI) * 120;
   const rug = <MatUp t={t} h={205} go={t > run && t < jump ? (t - run) * 5 : 0} wave={t > me - 0.3 && t < run ? 1 : t > on + 1 ? 1 : 0} mood={[[0, 'worry'], [me, 'happy'], [run, 'wow'], [on, 'proud'], [on + 1, 'laugh']]} eyes={pr(t, mat + 0.35, mat + 0.65, back)} talk={[me, LE(10) + 0.1]} />;
   const turn: [number, boolean][] = [[0, false], [voice, true]];
   return (
-    <Stage t={t} place="pond" h={h} floor={705} shots={[[L(10) - 1, 900, 560, 1.4], [voice, 880, 560, 1.45], [bask - 0.1, 940, 580, 1.5], [bask + 0.35, 1010, 610, 2], [mat - 0.15, 1000, 610, 2], [mat + 0.35, 560, 580, 1.9], [end, 560, 570, 1.9], [on, 620, 520, 1.6], [on + 1.3, 760, 540, 1.35], [LE(10) + 5, 640, 480, 1.75]]} knocks={[on]}>
-      {t < on && <g><ellipse cx={mx} cy={mix(715, 715, fly)} rx={70 * (1 - fly)} ry={9} fill="#24411f" opacity={0.22} /></g>}
-      <Animal t={t} id="cow" x={880} y={700} flip={turn} hop={[voice + 0.05, on + 0.2]} high={24} />
+    <Stage t={t} place="pond" h={h} floor={680} shots={[[L(10) - 1, 900, 530, 1.4], [voice, 880, 530, 1.45], [bask - 0.1, 960, 540, 1.5], [bask + 0.35, 1080, 560, 2], [mat - 0.15, 1080, 560, 2], [mat + 0.35, 560, 550, 1.9], [end, 560, 540, 1.9], [on, 680, 480, 1.5], [on + 1.3, 840, 470, 1.36], [LE(10) + 5, 840, 460, 1.5]]} knocks={[on]}>
+      {t < on && <g><ellipse cx={mx} cy={mix(692, 692, fly)} rx={70 * (1 - fly)} ry={9} fill="#24411f" opacity={0.22} /></g>}
+      <Animal t={t} id="cow" x={890} y={648} flip={turn} hop={[voice + 0.05, on + 0.2]} high={24} />
       {t < on ? <Animal t={t} id="elephant" walk={[[L(10) - 0.6, EX - 90, EY], [back1 + 0.2, EX, EY]]} flip={[[0, false], [voice, true], [run, false]]} hop={voice + 0.1} high={20} /> : (
         <Act t={t} x={EX} y={EY} w={380} h={290} hop={on + 0.05} high={18} dance={[on + 0.9, LE(10) + 9]}>
           <Animal t={t} id="elephant" x={0} y={0} shade={0} />
           <g transform={`translate(${back0[0] - EX} ${back0[1] - EY + 14})`}>{rug}</g>
         </Act>
       )}
-      {t < on && t > mat - 0.6 && <g transform={`translate(${mx} ${my}) rotate(${fly * 360})`}>{rug}</g>}
-      <Who t={t} name="tara" walk={[[L(10) - 0.6, 1130], [back1 + 0.1, 1215]]} pose={[[0, 'stand'], [mat, 'shock'], [on, 'cheer']]} flip={turn} mood={[[0, 'happy'], [voice, 'wow'], [bask, 'think'], [mat + 0.3, 'shock'], [on, 'laugh']]} look={[[0, 'right'], [voice, 'right'], [bask, [1120, 700]], [mat, 'right']]} />
-      <Animal t={t} id={[[0, 'dog_sit'], [voice, 'dog_tilt'], [on, 'dog_sit']]} x={1010} y={712} flip={turn} hop={[voice + 0.1, on + 0.2, on + 0.9]} high={26} />
-      <g transform={`translate(1112 ${716 - Math.sin(tip * Math.PI) * 30}) rotate(${-180 * tip} 0 -38)`}><Thing t={t} id="basket" x={0} y={0} w={108} shade={0} still /></g>
-      {t < empty - 0.1 && t > bask - 0.2 ? <clipPath id="inb"><path d="M1000 400H1230V660H1000Z" /></clipPath> : null}
+      {t < on && t > mat - 0.6 && <g transform={`translate(${mx} ${my}) rotate(${fly * 360} 0 -100)`}>{rug}</g>}
+      <Who t={t} name="tara" walk={[[L(10) - 0.6, 1290, 684], [back1 + 0.1, 1340, 684]]} pose={[[0, 'stand'], [mat, 'shock'], [on, 'cheer']]} flip={turn} mood={[[0, 'happy'], [voice, 'wow'], [bask, 'think'], [mat + 0.3, 'shock'], [on, 'laugh']]} look={[[0, 'right'], [voice, 'right'], [bask, [1120, 640]], [mat, 'right']]} />
+      <Animal t={t} id={[[0, 'dog_sit'], [voice, 'dog_tilt'], [on, 'dog_sit']]} x={1020} y={650} flip={turn} hop={[voice + 0.1, on + 0.2, on + 0.9]} high={26} />
+      <g transform={`translate(1112 ${652 - Math.sin(tip * Math.PI) * 30}) rotate(${-180 * tip} 0 -38)`}><Thing t={t} id="basket" x={0} y={0} w={108} shade={0} still /></g>
+      {t < empty - 0.1 && t > bask - 0.2 ? <clipPath id="inb"><path d="M1000 400H1230V596H1000Z" /></clipPath> : null}
       <g clipPath={t < empty - 0.1 && t > bask + 0.1 ? 'url(#inb)' : undefined}>
-        <Mouse t={t} h={h} x={t > bask + 0.1 && t < empty - 0.1 ? 1112 : 1070} y={t > bask + 0.1 && t < empty - 0.1 ? 690 : 722} flip={turn} hop={[bask - 0.2, empty + 0.05, on + 0.3, on + 1]} high={50} shade={0} />
+        <Mouse t={t} h={h} x={t > bask + 0.1 && t < empty - 0.1 ? 1112 : 1180} y={t > bask + 0.1 && t < empty - 0.1 ? 628 : 652} flip={turn} hop={[bask - 0.2, empty + 0.05, on + 0.3, on + 1]} high={50} shade={0} />
       </g>
-      <Say t={t} at={[me - 0.05, LE(10) + 0.9]} x={600} y={385} to={[400, 545]} text="मैं भी!" size={52} />
+      <Say t={t} at={[me - 0.05, LE(10) + 0.9]} x={600} y={360} to={[400, 520]} text="मैं भी!" size={52} />
       <Petals t={t} a={on} x={back0[0]} y={420} n={30} />
     </Stage>
   );
