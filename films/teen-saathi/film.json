@@ -12,8 +12,25 @@
   "Small numbers in Hindi: एक, दो, तीन",
   "The word साथी, a companion"
  ],
- "mustSay": ["एक", "दो", "तीन", "साथी", "दोस्त", "बीच"],
- "pauses": {"default": 0.7, "8": 2.2},
- "music": {"shared": "bounce"},
- "video": "1-ahsr1-06-v1"
+ "mustSay": [
+  "एक",
+  "दो",
+  "तीन",
+  "साथी",
+  "दोस्त",
+  "बीच"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "8": 2.2
+ },
+ "music": {
+  "shared": "bounce"
+ },
+ "video": "1-ahsr1-06-v1",
+ "done": {
+  "film": "teen-saathi",
+  "on": "2027-01-02",
+  "length": "1:23"
+ }
 }
