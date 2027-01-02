@@ -154,7 +154,7 @@ const S1: React.FC<{t: number}> = ({t}) => {
       {[...Array(16)].map((_, i) => <Burst key={i} t={t} a={L(1) - 0.8 + i * 0.24} x={800 + rnd(i * 3) * 660} y={560 + rnd(i * 5) * 260} c={DYES[i % 4]} r={260} />)}
       {PEOPLE.map((p, i) => (
         <g key={i}>
-          <Dye c={p.c}><Who t={t} name={p.name} x={p.x} show={at[i] - 0.25} hop={at[i]} high={45} pose={p.name === 'dadi' ? 'stand' : [[0, p.name === 'dada' ? 'shrug' : 'cheer'], [at[i] + 0.75, 'stand']]} mood={[[0, 'laugh'], [at[i] + 0.9, 'sly']]} look="left" /></Dye>
+          <Dye c={p.c}><Who t={t} name={p.name} x={p.x} show={at[i] - 0.25} hop={at[i]} high={45} pose={p.name === 'dadi' || p.name === 'papa' ? 'stand' : [[0, p.name === 'dada' ? 'shrug' : 'cheer'], [at[i] + 0.75, 'stand']]} mood={[[0, 'laugh'], [at[i] + 0.9, 'sly']]} look="left" /></Dye>
           <Burst t={t} a={at[i] - 0.25} x={p.x} y={700} c={p.c} r={190} />
           <Label t={t} at={[at[i] - 0.05, LE(1) + 1]} x={p.x} y={p.top - (i === 1 ? 50 : 35)} c={p.c} text={p.w} size={76} />
         </g>
@@ -197,7 +197,7 @@ const S2: React.FC<{t: number}> = ({t}) => {
     <g>
       <Garden t={t} shots={[[back, 560, 680, 1.5], [four - 0.6, 620, 660, 1.45], [four, 900, 560, 1.14], [LE(2) + 1, 930, 550, 1.16]]}>
         <Sleeper t={t} zz={[back, L(3)]} />
-        <Row t={t} mood={[[0, 'calm'], [four, 'sly'], [me, 'laugh']]} look={[[0, 'left'], [four, [560, 760]]]} hop={me} cheer={me - 0.05} />
+        <Row t={t} mood={[[0, 'calm'], [four, 'sly'], [me, 'laugh']]} look={[[0, 'left'], [four, [560, 760]]]} hop={me} cheer={me - 0.35} />
         <Tara t={t} x={460} pose="point" talk={[wd(2, 'दादी'), four - 0.1]} mood={[[0, 'think'], [four, 'calm'], [me + 0.2, 'shock']]} look="right" />
         {PEOPLE.map((p, i) => <Say key={i} t={t} at={[me + i * 0.08, L(3) + 0.1]} x={p.x} y={[200, 335, 190, 225][i]} to={[p.x, [300, 430, 290, 325][i]]} text="मैं!" size={46} />)}
       </Garden>
@@ -222,17 +222,19 @@ const Shawl: React.FC<{t: number; a: number}> = ({t, a}) => {
 /** the white moustache: nobody can dye that */
 const Tache = () => <path d="M0 0Q-9 -9 -22 -4Q-33 0 -38 10Q-20 15 0 7Q20 15 38 10Q33 0 22 -4Q9 -9 0 0Z" transform="translate(0 95)" fill="#fff" stroke="#3a0a0d" strokeWidth={3} strokeLinejoin="round" />;
 const S3: React.FC<{t: number}> = ({t}) => {
-  const near = wd(3, 'आया'), says = wd(3, 'बेटी'), hush = wd(3, 'हूँ') + 0.3, mus = wd(3, 'मूँछें'), dada = wd(3, 'दादा');
+  const near = wd(3, 'आया'), says = wd(3, 'बेटी'), hush = wd(3, 'हूँ') + 0.3, mus = wd(3, 'मूँछें'), dada = wd(3, 'दादा'),
+    steps = [L(3) - 0.2, L(3) + 0.4, L(3) + 1]; // he comes on tiptoe
   return (
-    <Garden t={t} shots={[[L(3) - 1, 800, 620, 1.25], [near, 620, 650, 1.55], [hush, 620, 640, 1.6], [mus - 0.5, 690, 520, 1.9], [mus + 0.7, 690, 510, 2], [dada - 0.1, 620, 640, 1.5], [L(4), 640, 640, 1.45]]}>
+    <Garden t={t} shots={[[L(3) - 1, 800, 620, 1.25], [near, 630, 600, 1.48], [hush, 640, 590, 1.52], [mus - 0.5, 690, 520, 1.9], [mus + 0.7, 690, 510, 2], [dada - 0.1, 620, 640, 1.5], [L(4), 640, 640, 1.45]]}>
       <Sleeper t={t} x={930} zz={[L(3), L(4)]} />
       <Row t={t} mood={[[0, 'sly'], [mus, 'laugh']]} only={['papa', 'dadi']} />
       <Dye c="yellow"><Who t={t} name="kabir" x={1040} mood={[[0, 'sly'], [mus, 'laugh']]} look="left" hop={mus + 0.3} /></Dye>
       <Dye c="red">
-        <Who t={t} name="dada" walk={[[L(3) - 0.3, 880], [near + 0.1, 690]]} flip={false} pose={[[0, 'stand'], [dada, 'shrug']]} mood={[[0, 'sly'], [mus, 'shock'], [dada + 0.1, 'laugh']]} look={[[0, 'left'], [mus + 0.5, 'me'], [dada, 'left']]} talk={[says, hush]} hat={<g>{t > mus - 0.1 && <Tache />}<Shawl t={t} a={mus} /></g>} hop={mus + 0.05} high={22} />
+        <Who t={t} name="dada" x={kf(t, steps.flatMap((a, i): [number, number][] => [[a, 880 - i * 63.3], [a + 0.5, 880 - (i + 1) * 63.3]]))} pose={[[0, 'stand'], [dada, 'shrug']]} mood={[[0, 'sly'], [mus, 'shock'], [dada + 0.1, 'laugh']]} look={[[0, 'left'], [mus + 0.5, 'me'], [dada, 'left']]} talk={[says, hush]} hat={<g>{t > mus - 0.1 && <Tache />}<Shawl t={t} a={mus} /></g>} hop={[...steps, mus + 0.05]} high={24} />
       </Dye>
       <Tara t={t} x={460} pose="point" mood={[[0, 'calm'], [says, 'think'], [mus + 0.2, 'wow'], [dada, 'laugh']]} look={[690, 450]} talk={[dada - 0.8, LE(3)]} hop={dada} high={40} />
       <Label t={t} at={[wd(3, 'लाल'), says + 0.3]} x={470} y={470} c="red" text="लाल" size={72} />
+      <Say t={t} at={[wd(3, 'मैं'), hush + 0.15]} x={960} y={400} to={[745, 470]} text="मैं ही दादी हूँ।" size={42} />
       <Burst t={t} a={mus} x={690} y={500} c="red" r={90} />
       <Puffs t={t} at={[mus + 0.3, mus + 0.5]} x={790} y={430} text="!" size={70} c={FULL.red} />
     </Garden>
@@ -244,7 +246,7 @@ const S4: React.FC<{t: number}> = ({t}) => {
   const leaps = [L(4) + 0.1, frog - 0.1, frog + 0.55, jump - 0.12], xs = [1400, 1230, 1060, 890, 720];
   const x = leaps.reduce((v, a, i) => (t >= a ? mix(xs[i], xs[i + 1], cl((t - a) / 0.52)) : v), xs[0]);
   return (
-    <Garden t={t} knocks={[jump + 0.4]} shots={[[L(4) - 1, 1100, 640, 1.35], [frog, 960, 640, 1.4], [jump + 0.4, 700, 640, 1.45], [think + 0.3, 720, 480, 1.22], [sun + 0.8, 740, 480, 1.26], [him, 640, 660, 1.55], [L(5), 640, 660, 1.5]]}>
+    <Garden t={t} knocks={[jump + 0.4]} shots={[[L(4) - 1, 1100, 640, 1.35], [frog, 960, 640, 1.4], [jump + 0.4, 700, 640, 1.45], [think + 0.3, 720, 480, 1.22], [him - 0.3, 740, 480, 1.26], [him + 0.35, 640, 660, 1.55], [L(5), 640, 660, 1.5]]}>
       <Sleeper t={t} x={930} zz={[L(4), L(5)]} />
       <Dye c="green"><Who t={t} name="papa" x={1230} mood="laugh" look="left" /></Dye>
       <Dye c="blue"><Who t={t} name="dadi" x={1440} mood={[[0, 'laugh'], [think, 'calm'], [sun, 'sly']]} look="left" /></Dye>
@@ -307,7 +309,7 @@ const S6: React.FC<{t: number}> = ({t}) => {
   const ha = wd(6, 'हँसा'), ha2 = wd(6, 'हँसा', 2), crow = wd(6, 'कौआ'), off = wd(6, 'उड़'), dadi = wd(6, 'दादी'), pass = wd(6, 'ऐसी'), grab = dadi + 0.35;
   const arm = pr(t, grab - 0.35, grab) * (1 - pr(t, grab + 0.08, grab + 0.45));
   return (
-    <Garden t={t} knocks={[ha2, ha2 + 0.45]} shots={[[L(6) - 1, 1000, 620, 1.35], [ha, 960, 620, 1.5], [ha2 + 0.3, 1000, 560, 1.35], [crow - 0.2, 1120, 430, 1.5], [off + 0.5, 1000, 430, 1.35], [pass + 0.5, 760, 640, 1.5], [L(7), 740, 650, 1.5]]}>
+    <Garden t={t} knocks={[ha2, ha2 + 0.45]} shots={[[L(6) - 1, 1000, 590, 1.35], [ha, 980, 590, 1.42], [ha2 + 0.3, 1000, 560, 1.35], [crow - 0.2, 1120, 430, 1.5], [off + 0.5, 1000, 430, 1.35], [pass + 0.5, 760, 640, 1.5], [L(7), 740, 650, 1.5]]}>
       <Dye c="yellow"><Who t={t} name="kabir" x={310} mood="laugh" look="right" /></Dye>
       <Dye c="red"><Who t={t} name="dada" x={1400} mood={[[0, 'happy'], [off, 'wow']]} look={[[0, 'left'], [crow, 'up']]} flip /></Dye>
       <Dye c="green"><Who t={t} name="papa" x={1190} mood={[[0, 'happy'], [off, 'shock']]} look={[[0, 'left'], [crow, 'up']]} /></Dye>
@@ -331,7 +333,7 @@ const S7: React.FC<{t: number}> = ({t}) => {
   const give = wd(7, 'आगे'), gone = wd(7, 'ग़ायब'), pink = wd(7, 'गुलाबी'), paws = wd(7, 'पंजों');
   const down: any = [[0, 'right'], [gone, [690, 760]], [pink, 'down']];
   return (
-    <Garden t={t} shots={[[L(7) - 1, 700, 620, 1.55], [give, 700, 610, 1.65], [gone - 0.35, 710, 620, 1.75], [gone, 700, 650, 1.95], [pink - 0.1, 700, 650, 1.95], [pink + 0.5, 820, 720, 1.35], [LE(7), 1080, 720, 1.35]]}>
+    <Garden t={t} shots={[[L(7) - 1, 700, 620, 1.55], [give, 700, 610, 1.65], [gone - 0.35, 710, 620, 1.75], [gone, 720, 620, 1.8], [pink - 0.1, 720, 620, 1.8], [pink + 0.5, 820, 720, 1.35], [LE(7), 1080, 720, 1.35]]}>
       <Dye c="yellow"><Who t={t} name="kabir" x={330} mood={[[0, 'happy'], [gone, 'shock'], [pink, 'wow']]} look={down} /></Dye>
       <Dye c="blue"><Who t={t} name="dadi" x={850} flip pose={[[0, 'point'], [gone, 'stand']]} mood={[[0, 'happy'], [gone, 'shock'], [pink, 'think']]} look={[[0, 'right'], [gone, [690, 760]], [pink, 'down']]} /></Dye>
       <Dye c="green"><Who t={t} name="papa" x={1080} mood={[[0, 'happy'], [gone + 0.3, 'shock'], [paws, 'think']]} look={[[0, 'left'], [pink, 'down']]} pose={[[0, 'stand'], [gone + 0.2, 'shock'], [pink, 'stand']]} /></Dye>
@@ -412,9 +414,9 @@ const S9: React.FC<{t: number}> = ({t}) => {
           <g transform={`translate(1240 ${G + 20})`}><Bush t={t} up={1e9} rustle={1} tail={1e9} wh={1e9} /></g>
           <Dye c="red"><Who t={t} name="dada" x={780} mood="laugh" look="right" /></Dye>
           <Tara t={t} x={590} plate={null} pose="cheer" mood="laugh" />
-          <Dye c="pink"><Animal t={t} id={[[0, 'cat_walk'], [L(9) + 0.4, 'cat_sit']]} x={kf(t, [[L(9) - 0.1, 1150], [L(9) + 0.4, 990]])} y={985} hop={L(9) - 0.1} high={130} s={1.35} flip /></Dye>
-          <circle cx={963} cy={810} r={6} fill="#e0a040" stroke={INK} strokeWidth={2} opacity={t > L(9) + 0.5 ? 1 : 0} />
-          <Burst t={t} a={L(9) + 0.35} x={990} y={950} c="pink" r={120} />
+          <Dye c="pink"><Animal t={t} id={[[0, 'cat_walk'], [L(9) + 0.2, 'cat_sit']]} x={kf(t, [[L(9) - 0.3, 1150], [L(9) + 0.2, 990]])} y={985} hop={L(9) - 0.3} high={130} s={1.35} flip /></Dye>
+          <circle cx={963} cy={817} r={6} fill="#e0a040" stroke={INK} strokeWidth={2} opacity={t > L(9) + 0.58 ? 1 : 0} />
+          <Burst t={t} a={L(9) + 0.2} x={990} y={950} c="pink" r={120} />
           <Petals t={t} a={L(9)} x={1100} y={760} n={24} />
         </Garden>
         {end}
