@@ -12,8 +12,24 @@
   "Round things roll and flat things slide",
   "Sorting things by shape: long or round"
  ],
- "mustSay": ["round", "roll", "flat", "slide", "long"],
- "pauses": {"default": 0.7, "9": 2.2},
- "music": {"shared": "bounce"},
- "video": "1-aejm1-02-v1"
+ "mustSay": [
+  "round",
+  "roll",
+  "flat",
+  "slide",
+  "long"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "9": 2.2
+ },
+ "music": {
+  "shared": "bounce"
+ },
+ "video": "1-aejm1-02-v1",
+ "done": {
+  "film": "ball-party",
+  "on": "2027-01-02",
+  "length": "1:19"
+ }
 }
