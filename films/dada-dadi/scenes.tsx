@@ -107,11 +107,11 @@ const Flying: React.FC<{t: number; a: number; d?: number; from: [number, number]
   return <Thing t={t} id="laddoo" x={mix(from[0], to[0], q)} y={mix(from[1], to[1], q) - 4 * q * (1 - q) * up + 20} w={mix(58, 34, q)} a={q * 300} shade={0} still />;
 };
 /** what sits on Dada's head and face: the cap, a mouth that opens (0 to 1) and full cheeks (0 to 1) */
-const dadaHead = (t: number, {cap = true, open = 0, full = 0, lift = 0}: {cap?: boolean; open?: number; full?: number; lift?: number} = {}) => (
+const dadaHead = (t: number, {cap = true, sit = false, open = 0, full = 0, lift = 0}: {cap?: boolean; sit?: boolean; open?: number; full?: number; lift?: number} = {}) => (
   <g>
     {open > 0.02 && <g transform="translate(0 99)"><ellipse rx={12 + 7 * open} ry={2 + 17 * open} cy={10 * open} fill="#6d1f2c" stroke="#8a3430" strokeWidth={3} /><ellipse rx={9 * open} ry={5 * open} cy={20 * open} fill="#f27d76" /></g>}
     {full > 0.02 && [-1, 1].map((d) => <ellipse key={d} cx={d * 25} cy={87} rx={14 * full} ry={(16 + sn(t, 0.5, d * 0.25) * 4) * full} fill="#d98a63" stroke="#a65a36" strokeWidth={1.5} />)}
-    {cap && <g transform={`translate(0 ${19 - lift})`}><Topi /></g>}
+    {cap && <g transform={`translate(${sit ? -19 : 0} ${(sit ? 25 : 19) - lift})`}><Topi s={sit ? 1.07 : 1} /></g>}
   </g>
 );
 const DADA_Y = 960 - 586, // where the caps sit
@@ -137,7 +137,7 @@ const SX = 560, SY = 935; // the stick next to the swing
 const Crow: React.FC<{t: number; x?: number; y?: number; hop?: number | number[]; a?: number; flip?: any; id?: string}> = ({t, x = 745, y = 648, ...p}) => <Animal t={t} id="crow" x={x} y={y} high={24} shade={0} {...p} />;
 const Sleeper: React.FC<{t: number; lift?: number}> = ({t, lift = 0}) => (
   <g>
-    <Who t={t} name="dada" pose="sit" flip x={345} y={868} mood="proud" shade={0.5} look="down" a={sn(t, 3.4) * 1.2} hat={dadaHead(t, {lift})} />
+    <Who t={t} name="dada" pose="sit" flip x={345} y={868} mood="proud" shade={0.5} look="down" a={sn(t, 3.4) * 1.2} hat={dadaHead(t, {lift, sit: true})} />
     <Puffs t={t} at={[L(0), L(3) + 2]} x={330} y={440} text="Z" size={44} />
   </g>
 );
@@ -191,7 +191,7 @@ const S1: React.FC<{t: number}> = ({t}) => {
 
 const S2: React.FC<{t: number}> = ({t}) => {
   const think = wd(2, 'सोचा'), cap = wd(2, 'टोपी'), name = wd(2, 'उनके'), sign = wd(2, 'मात्रा'), hat = wd(2, 'पहना') + 0.15;
-  const fly = pr(t, hat - 0.4, hat), lift = Math.abs(sn(cl((t - cap) / 0.9), 1)) * 24;
+  const fly = pr(t, hat - 0.4, hat), lift = Math.abs(sn(cl((t - cap) / 0.9), 1)) * 6;
   return (
     <Room t={t} line shots={[[L(2) - 1, 1000, 690, 1.5], [think + 0.1, 980, 690, 1.55], [cap - 0.1, 470, 545, 1.8], [name - 0.4, 480, 545, 1.85], [name + 0.3, 1160, 600, 1.45], [hat, 1290, 580, 1.7], [L(3), 1290, 590, 1.8]]} knocks={[hat]}>
       <Sleeper t={t} lift={lift} />
@@ -372,7 +372,7 @@ const S10: React.FC<{t: number}> = ({t}) => {
     <Room t={t} shots={[[L(10) - 1, 940, 600, 1.45], [off, 940, 540, 1.6], [on, 900, 540, 1.6], [slip + 0.3, 760, 540, 1.38], [E, 760, 530, 1.44], [E + 0.9, 1120, 640, 1.42], [put, 1280, 660, 1.5], [E + 5, 1300, 680, 1.6]]}>
       <Table t={t} x={PX} n={n} hop={put + 0.05} />
       <Who t={t} name="dada" x={N} pose={[[0, 'stand'], [on, 'shrug'], [hat, 'stand']]} mood={[[0, 'calm'], [off, 'shock'], [on, 'wow'], [hat, 'calm'], [e1, 'wow'], [e1 + 0.45, 'proud']]} look={[[0, 'left'], [off, 'up'], [on, [M, 430]], [E, [PX, 800]]]} hat={dadaHead(t, {cap: t < off, open: pr(t, e1, e1 + 0.2) * (1 - pr(t, e1 + 0.45, e1 + 0.55)), full: pr(t, e1 + 0.45, e1 + 0.6)})} />
-      <Who t={t} name="dadi" x={M} flip={false} pose={[[0, 'point'], [on - 0.05, 'stand'], [her, 'laugh'], [E, 'stand']]} mood={[[0, 'sly'], [on, 'proud'], [slip, 'happy'], [her, 'laugh'], [E, 'happy'], [e2, 'wow'], [e2 + 0.55, 'proud']]} look={[[0, [N, 400]], [slip, [480, 500]], [E, [PX, 800]]]} talk={[slip, her]} hop={her} high={30} hat={t > on ? <g transform={`translate(0 ${20 - beat * 90})`}><Topi s={0.96} /></g> : undefined} />
+      <Who t={t} name="dadi" x={M} flip={false} pose={[[0, 'point'], [on - 0.05, 'stand'], [her, 'laugh'], [E, 'stand']]} mood={[[0, 'sly'], [on, 'proud'], [slip, 'happy'], [her, 'laugh'], [E, 'happy'], [e2, 'wow'], [e2 + 0.55, 'proud']]} look={[[0, [N, 400]], [slip, [480, 500]], [E, [PX, 800]]]} talk={[slip, her]} hop={her} high={30} hat={t > on ? <g transform={`translate(${t > her && t < E ? -14 : 0} ${21 - beat * 36})`}><Topi s={1} /></g> : undefined} />
       {t >= off && t <= on && <g transform={`translate(${mix(N, M, q)} ${mix(DADA_Y + 19, DADI_Y + 20, q) - Math.sin(q * Math.PI) * 130}) rotate(${-360 * q})`}><Topi /></g>}
       <Petals t={t} a={on} x={M} y={420} n={20} />
       <Act t={t} x={600} y={G - 12} w={60} h={STICK} a={-3}><Stick /></Act>
