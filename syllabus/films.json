@@ -1409,6 +1409,14 @@
   "stage": "script",
   "branch": "film/tall-chart"
  },
+ "tall-stool": {
+  "title": "Who Is Taller if One of Them Stands on a Stool?",
+  "chapter": "1-aejm1-07",
+  "topic": "Comparing heights from the same level",
+  "video": "1-aejm1-07-v1",
+  "stage": "built",
+  "branch": "main"
+ },
  "teen-saathi": {
   "title": "Can You Count Your Friends in Hindi?",
   "chapter": "1-ahsr1-06",
