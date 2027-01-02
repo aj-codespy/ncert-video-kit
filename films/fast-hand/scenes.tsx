@@ -973,7 +973,7 @@ const S6: React.FC<T> = ({t}) => {
     [ax6, ay6] = kpt(520, 330),
     [mx6, my6] = kpt(600, 360),
     [ox, oy] = kpt(620, 330);
-  const v = fly(t, [[cut2, hx, hy, 2.1], [sens, hx, hy, 2.3], [cord, ax6, ay6, 2.35], [mot2, mx6, my6, 2.35], [mus, mx6, my6, 2.4], [mus + 0.5, mx6, my6, 2.35], [arc - 0.3, ox, oy, 2.1], [LE(6) + 0.8, ox, oy, 2.16]]);
+  const v = fly(t, [[cut2, hx, hy, 2.1], [sens, hx, hy - 30, 2.3], [cord, ax6, ay6 - 30, 2.3], [mot2, mx6, my6 - 30, 2.3], [mus, mx6, my6 - 30, 2.3], [mus + 0.5, mx6, my6 - 30, 2.3], [arc - 0.3, ox, oy, 2.1], [LE(6) + 0.8, ox, oy, 2.16]]);
   const P2 = (px: number, py: number) => pin(v, ...kpt(px, py));
   return (
     <g>
@@ -989,16 +989,16 @@ const S6: React.FC<T> = ({t}) => {
       <Point t={t} a={rec} b={sens} x={P2(878, 440)[0]} y={P2(878, 440)[1]} dx={-40} dy={-200} s={50} c="#fff1c4">
         receptor
       </Point>
-      <Point t={t} a={sens} b={cord} x={P2(640, 418)[0]} y={P2(640, 418)[1]} dx={40} dy={-230} s={50} c="#d6ecff">
+      <Point t={t} a={sens} b={cord} x={P2(640, 418)[0]} y={P2(640, 418)[1]} dx={340} dy={-190} s={50} c="#d6ecff">
         sensory neuron
       </Point>
       <Point t={t} a={cord} b={mot2} x={P2(392, 326)[0]} y={P2(392, 326)[1]} dx={-60} dy={-230} s={50} c="#e9fff6">
         spinal cord
       </Point>
-      <Point t={t} a={mot2} b={mus} x={P2(500, 380)[0]} y={P2(500, 380)[1]} dx={120} dy={-260} s={50} c="#ffe0d6">
+      <Point t={t} a={mot2} b={mus} x={P2(500, 380)[0]} y={P2(500, 380)[1]} dx={-260} dy={270} s={50} c="#ffe0d6">
         motor neuron
       </Point>
-      <Point t={t} a={mus} b={arc - 0.3} x={P2(596, 412)[0]} y={P2(596, 412)[1]} dx={100} dy={-240} s={50} c="#ffd0c8">
+      <Point t={t} a={mus} b={arc - 0.3} x={P2(596, 412)[0]} y={P2(596, 412)[1]} dx={320} dy={-210} s={50} c="#ffd0c8">
         muscle
       </Point>
       <Pop t={t} a={arc} x={960} y={190} s={124} c={GOLD}>
@@ -1392,7 +1392,7 @@ const S9: React.FC<T> = ({t}) => {
     );
   }
   /* the knee */
-  const v = knock(fly(t, [[doctor - 0.1, 820, 760, 1.12], [taps, 780, 800, 1.3], [kicks, 800, 760, 1.18], [nobody, 980, 720, 1.08], [LE(9) + 0.8, 1060, 720, 1.1]]), t, kicks, 20);
+  const v = knock(fly(t, [[doctor - 0.1, 820, 670, 1.12], [taps, 800, 655, 1.15], [kicks, 800, 690, 1.15], [nobody, 980, 720, 1.08], [LE(9) + 0.8, 1060, 720, 1.1]]), t, kicks, 20);
   const kicked = t > kicks;
   const hq = pr(t, kicks, kicks + 1.2, lin);
   const hx = kicked ? mix(640, -120, hq) : kf(t, [[doctor - 0.1, 160], [taps - 0.25, 640], [taps, 690]]),
@@ -1411,7 +1411,7 @@ const S9: React.FC<T> = ({t}) => {
           <Brain t={t} x={0} y={0} s={0.95} mood="sweat" la={95} ra={-70} lx={-0.8} ly={0} legs={false} />
         </g>
       </Place>
-      <Pop t={t} a={kicks + 0.05} b={nobody} x={1180} y={260} s={96} c={MINT}>
+      <Pop t={t} a={kicks + 0.05} b={nobody} x={1280} y={260} s={96} c={MINT}>
         kick!
       </Pop>
     </g>
