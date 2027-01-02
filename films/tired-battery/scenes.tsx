@@ -1205,7 +1205,7 @@ const S11: React.FC<T> = ({t}) => {
 const GA: P = [1010, 1040],
   GB: P = [1330, 1040],
   GH = 300;
-const TOPW: P[] = [[GA[0], GA[1] - GH * 1.02], [GA[0], 640], [GB[0], 640], [GB[0], GB[1] - GH * 1.02]];
+const TOPW: P[] = [[GA[0], GA[1] - GH * 1.02], [GA[0], 560], [GB[0], 560], [GB[0], GB[1] - GH * 1.02]];
 const SA: P = [GA[0] + 70, GA[1] - 120],
   SB: P = [GB[0] - 70, GB[1] - 120],
   SAG = -430;
@@ -1226,7 +1226,7 @@ const TwoGlasses: React.FC<{t: number; plus: number; minus: number; on: number; 
     <Glass t={t} x={GB[0]} y={GB[1]} h={GH} blue={1} strip="cu" signs={minus} sign="–" seed={7} />
     <Wire pts={TOPW} w={9} />
     <Flow t={t} pts={TOPW} shift={flow} n={9} r={16} feel={on > 0.5 ? 'go' : 'shock'} />
-    <Bulb t={t} x={(GA[0] + GB[0]) / 2} y={640 + 1.55 * 40} r={40} on={on} />
+    <Bulb t={t} x={(GA[0] + GB[0]) / 2} y={560 + 1.55 * 40} r={40} on={on} />
     <Strip a={SA} b={SB} sag={SAG} grow={bridge} wet={1} />
     {walk >= 0 &&
       [...Array(6)].map((_, i) => {
@@ -1318,7 +1318,7 @@ const S12: React.FC<T> = ({t}) => {
       <Paint />
       <Place id="bedroom" v={knock(v, t, blink, 10)} d={1}>
         <TwoGlasses t={t} plus={sPlus} minus={sMinus} on={halt} flow={flowAt(t)} bridge={shot === 2 ? pr(t, ions - 0.1, ions + 0.6, eio) : 0} walk={shot === 2 && t > walk - 0.3 ? (t - walk) * 0.45 : -1} />
-        {shot === 0 && t > stops && t < hank && <Pop t={t} a={stops} x={1170} y={520} s={70} c="#ff7a6a">STOP!</Pop>}
+        {shot === 0 && t > stops && t < hank && <Pop t={t} a={stops} x={1170} y={466} s={64} c="#ff7a6a">STOP!</Pop>}
       </Place>
       {shot === 0 && (
         <Pop t={t} a={work} b={without + 0.6} x={960} y={160} s={80} c="#ff7a6a">
@@ -1326,7 +1326,7 @@ const S12: React.FC<T> = ({t}) => {
         </Pop>
       )}
       {shot === 2 && (
-        <Card t={t} a={bridge} x={960} y={150} s={64} c="#ffd23a">
+        <Card t={t} a={bridge} x={960} y={104} s={64} c="#ffd23a">
           SALT BRIDGE
         </Card>
       )}
@@ -1368,7 +1368,11 @@ const S13: React.FC<T> = ({t}) => {
               {i < 3 && <Wire pts={[[x + 60, 810], [x + 60, 775], [x + 180, 775], [x + 180, 810]]} w={6} />}
             </g>
           ))}
-          <Wire pts={[[580, 810], [580, 640], [916, 640]]} w={6} />
+          <Wire pts={[[580, 810], [580, 775], [490, 775], [490, 1075], [1540, 1075], [1540, 1050]]} w={6} />
+          <g opacity={pr(t, volts - 0.3, volts)}>
+            <Wire pts={[[580, 810], [580, 640], [960, 640]]} w={6} />
+            <Wire pts={[[1160, 640], [1420, 640], [1420, 760]]} w={6} />
+          </g>
           <Wire pts={[[1420, 810], [1420, 760], [1540, 760], [1540, 1010]]} w={6} />
           <Torch t={t} x={1520} y={1036} s={0.9} a={180} on={glow * 1.4} beam={620} face={t > proudly ? 'happy2' : 'calm'} />
           <g transform={`translate(1060 600) scale(${popIn(t, volts - 0.3) * 0.9})`}>
