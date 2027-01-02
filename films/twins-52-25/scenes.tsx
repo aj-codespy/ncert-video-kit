@@ -164,8 +164,8 @@ const S3: React.FC<{t: number}> = ({t}) => {
       <Num t={t} n="5" x={mix(1275, 745, q)} y={470 + arc * 0.7 - j} h={170} c="#2f8fd0" show={wd(3, 'five') - 0.1} />
       <Who t={t} name="joy" x={560} shake={[tum, not]} mood={[[0, 'think'], [tum, 'shock'], [not, 'worry']]} look={[[0, [1000, 400]], [tum, 'down']]} />
       <Who t={t} name="meenu" x={1535} flip mood={[[0, 'think'], [same, 'cross']]} look={[1000, 400]} />
-      {t > tum && t < tum + 1.6 && [0, 1, 2].map((i) => { const u = ((t - tum) * 1.6 + i / 3) % 1; return <ellipse key={i} cx={560} cy={868} rx={50 + u * 70} ry={40 + u * 56} fill="none" stroke="#ef4f5f" strokeWidth={7 * (1 - u) + 1} opacity={1 - u} />; })}
-      <Say t={t} at={[not - 0.1, LE(3) + 0.9]} x={830} y={800} to={[610, 872]} text="No." size={74} />
+      {t > tum && t < tum + 1.6 && [0, 1, 2].map((i) => { const u = ((t - tum) * 1.6 + i / 3) % 1; return <ellipse key={i} cx={560} cy={812} rx={22 + u * 36} ry={18 + u * 30} fill="none" stroke="#ef4f5f" strokeWidth={7 * (1 - u) + 1} opacity={1 - u} />; })}
+      <Say t={t} at={[not - 0.1, LE(3) + 0.9]} x={830} y={745} to={[566, 812]} text="No." size={74} />
     </Shop>
   );
 };
@@ -300,9 +300,9 @@ const S7: React.FC<{t: number}> = ({t}) => {
   const turn = 180 * pr(t, pr3 - 0.1, pr3 + 0.5) + 180 * pr(t, over + 0.15, over + 0.6);
   const seated = t > L(7);
   return (
-    <Stage t={t} place="kitchen" knocks={[three + 0.1, three + 0.45, three + 0.8]} shots={[[L(7) - 1, 800, 560, 1.3], [he, 660, 620, 1.35], [joy, 1180, 680, 1.45], [pup - 0.1, 960, 860, 1.5], [over + 0.3, 960, 860, 1.6], [three, 900, 680, 1.15], [back3, 900, 680, 1.2]]}
+    <Stage t={t} place="kitchen" knocks={[three + 0.1, three + 0.45, three + 0.8]} shots={[[L(7) - 1, 800, 560, 1.3], [he, 660, 620, 1.35], [joy, 1060, 660, 1.32], [pup - 0.1, 940, 700, 1.28], [over + 0.3, 950, 700, 1.3], [three, 900, 680, 1.15], [back3, 900, 680, 1.2]]}
       behind={<g>
-        <Who t={t} name="baker" x={620} y={1130} mood={[[0, 'think'], [he, 'happy'], [pup, 'laugh'], [three, 'worry']]} look={[[0, 'down'], [pup, [960, 900]], [three, 'down']]} dance={[he, three]} />
+        <Who t={t} name="baker" x={620} y={1150} mood={[[0, 'think'], [he, 'happy'], [pup, 'laugh'], [three, 'worry']]} look={[[0, 'down'], [pup, [960, 900]], [three, 'down']]} dance={[he, three]} />
         <Who t={t} name="joy" x={1260} y={1060} mood={[[0, 'happy'], [joy, 'think'], [pup, 'laugh'], [three, 'proud']]} look={[[0, 'left'], [joy, 'down'], [pup, [960, 900]]]} dance={[joy, three]} />
       </g>}>
       <path d="M-200 1034H2200V1400H-200Z" fill="#ecd3b2" />
