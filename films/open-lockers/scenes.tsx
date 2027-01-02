@@ -1010,7 +1010,7 @@ const S9: React.FC<T> = ({t}) => {
         SQUARE ROOT
       </Pop>
       <Plaque t={t} a={so + 0.3} x={960} y={970} s={56} c="#fffaf0" fg={NAVY}>
-        SQUARE = ODD FACTORS
+        SQUARE = ODD NUMBER OF FACTORS
       </Plaque>
     </g>
   );
@@ -1498,7 +1498,7 @@ const S14: React.FC<T> = ({t}) => {
   if (t < who - 0.2) {
     // locker one hundred opens: thirty-six candles. Mrs Rao turns to us.
     const o = pr(t, touch, touch + 0.5, back);
-    const v = fly(t, [[touch - 0.3, X + 40, 830, 2.3], [c36 + 0.6, X + 10, 870, 3.2], [six + 0.4, X + 30, 860, 3.0], [you - 0.1, X + 160, 780, 1.7], [you + 0.4, X + 220, 760, 1.5], [who, X + 230, 750, 1.55]]);
+    const v = fly(t, [[touch - 0.3, X + 40, 830, 2.3], [c36 + 0.6, X + 10, 815, 2.75], [six + 0.4, X + 30, 815, 2.75], [you - 0.1, X + 160, 780, 1.7], [you + 0.4, X + 220, 760, 1.5], [who, X + 230, 750, 1.55]]);
     const turned = t > six - 0.2;
     return (
       <g>
