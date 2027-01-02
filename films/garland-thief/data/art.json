@@ -1,1 +1,68 @@
-{}
+{
+ "dadi_stand": [
+  481,
+  1326,
+  "webp",
+  "class1"
+ ],
+ "dadi_point": [
+  697,
+  1328,
+  "webp",
+  "class1"
+ ],
+ "dadi_laugh": [
+  713,
+  1322,
+  "webp",
+  "class1"
+ ],
+ "dadi_sit": [
+  608,
+  1192,
+  "webp",
+  "class1"
+ ],
+ "meenu_stand": [
+  756,
+  1330,
+  "webp",
+  "class1"
+ ],
+ "meenu_walk": [
+  863,
+  1297,
+  "webp",
+  "class1"
+ ],
+ "meenu_point": [
+  864,
+  1325,
+  "webp",
+  "class1"
+ ],
+ "meenu_laugh": [
+  620,
+  1232,
+  "webp",
+  "class1"
+ ],
+ "goat": [
+  787,
+  841,
+  "webp",
+  "class1"
+ ],
+ "veranda": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "basket": [
+  915,
+  650,
+  "webp",
+  "class1"
+ ]
+}

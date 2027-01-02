@@ -9,7 +9,7 @@
 **What hangs on the thread** (M marigold, R rose, J jasmine, _ bare thread; count them in every picture):
 
 - Dadi's garland, lines 1 to 6: `M M R M M R M M R`. Line 2 to 4: `M M R M M _ M M R`. Dadi puts the rose back in line 5. Line 6: `M _ R M M R M M R`, then mended.
-- Meenu's first garland, line 7: `yellow pink white red blue pink yellow`, nothing repeats. Line 8: `yellow pink white red _ pink yellow`.
+- Meenu's first garland, line 7: `yellow pink white red blue pink red`, nothing repeats. Line 8: `yellow pink white red _ pink red`.
 - Meenu's second garland, line 9: `R R J R R J R R J`. Line 10 and 11: `R R J R R _ R R J`.
 
 **Lines:**
