@@ -237,7 +237,7 @@ const S3: React.FC<T> = ({t}) => {
     cash = wd(3, 'cashews');
   const c = kf(t, [[huge - 0.1, 1], [wd(3, 'centimetres') + 0.2, 14]], back);
   const H = 14 * TS * Math.cos(TV.pitch);
-  const v = fly(t, [[L(3) - 0.4, 1080, 700, 1.28], [huge + 0.3, 900, 560, 1.15], [tall, 960, 470, 1.5], [floor - 0.2, 960, 560, 1.55], [chim - 0.3, 960, 600, 1.6], [chim + 0.4, 860, 560, 1.18], [cash, 1040, 560, 1.45], [LE(3) + 0.6, 1060, 570, 1.5]]);
+  const v = fly(t, [[L(3) - 0.4, 1080, 700, 1.28], [huge + 0.3, 900, 560, 1.15], [tall, 1120, 470, 1.5], [floor - 0.2, 1120, 560, 1.55], [chim - 0.3, 1120, 600, 1.6], [chim + 0.4, 860, 560, 1.18], [cash, 1040, 560, 1.45], [LE(3) + 0.6, 1060, 570, 1.5]]);
   const ghost = 1 - 0.7 * pr(t, floor - 0.2, floor + 0.3);
   const topY = LEDGE - H - 8;
   const nIn = Math.floor(Math.max(0, t - cash + 0.15) / 0.3);
@@ -687,13 +687,13 @@ const S8: React.FC<T> = ({t}) => {
     crit = wd(8, 'critical'),
     unc = wd(8, 'uncle'),
     rib = wd(8, 'ribbon');
-  const v = fly(t, [[L(8) - 0.4, 1050, 760, 1.28], [zero, 1120, 740, 1.22], [fall, 1180, 640, 1.1], [crit, 1200, 620, 1.08], [unc, 1240, 600, 1.12], [LE(8) + 0.6, 1260, 600, 1.15]]);
+  const v = fly(t, [[L(8) - 0.4, 1050, 625, 1.2], [zero, 1120, 635, 1.16], [fall, 1180, 640, 1.1], [crit, 1200, 620, 1.08], [unc, 1240, 600, 1.12], [LE(8) + 0.6, 1260, 600, 1.15]]);
   const wp = pr(t, L(8), zero + 0.2, lin);
   const ZX = 470 + 140 * wp,
     ZY = 1760,
     ZG = 1700;
   const [px, py] = at('zoya_write', ZX, ZY, ZG, 528, 590);
-  const EX = 1330,
+  const EX = 1425,
     EY = 900;
   const pop = (a: number, x0: number, x1: number, y1: number) => {
     const q = pr(t, a - 0.1, a + 0.55, lin);
