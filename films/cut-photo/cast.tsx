@@ -406,7 +406,7 @@ export const Map: React.FC<{t: number; M: [number, number, number]; children?: a
     </g>
     <path d={INDIA} fill="none" stroke="#ffffff" strokeWidth={14 / M[2] + 8} strokeLinejoin="round" opacity={0.55} />
     <path d={INDIA} fill="url(#gLand)" stroke="#5e7d3a" strokeWidth={2.2} strokeLinejoin="round" />
-    <path d={LANKA} fill="url(#gLand)" stroke="#5e7d3a" strokeWidth={2.2} />
+    <path d={LANKA} fill="#eadfbe" stroke="#a89c74" strokeWidth={2.2} />
     {children}
   </g>
 );
@@ -655,7 +655,7 @@ export const W: React.FC<{x: number; y: number; s: number; c?: string; w?: numbe
 export const Card: React.FC<{t: number; a: number; b?: number; x: number; y: number; s?: number; c?: string; fg?: string; r?: number; children: string}> = ({t, a, b = 1e9, x, y, s = 54, c = CREAM, fg = NAVY, r = 0, children}) => {
   if (t < a || t > b) return null;
   const p = pr(t, a, a + 0.35, back) * (1 - pr(t, b - 0.2, b, eo)),
-    w = [...children].reduce((n, ch) => n + (/[MW]/.test(ch) ? 0.9 : /[A-Z0-9]/.test(ch) ? 0.7 : /[il.,:'!1]/.test(ch) ? 0.32 : ch === ' ' ? 0.3 : 0.58), 0) * s + s * 1.1;
+    w = [...children].reduce((n, ch) => n + (/[MW]/.test(ch) ? 0.9 : /[A-Z0-9]/.test(ch) ? 0.7 : /[il.,:'!1]/.test(ch) ? 0.32 : ch === ' ' ? 0.3 : 0.58), 0) * s * 1.04 + s * 1.5;
   return (
     <g transform={`translate(${x} ${y + sn(t, 3.1) * 3}) rotate(${r + sn(t, 4.4) * 0.6}) scale(${p})`}>
       <rect x={-w / 2 + 6} y={-s * 0.82 + 8} width={w} height={s * 1.64} rx={s * 0.4} fill="#3b1830" opacity={0.2} />
@@ -679,8 +679,20 @@ export const TeaTable: React.FC<{t: number; x: number; y: number; s?: number; ph
     )}
     {part !== 'back' && (
       <>
-        <path d="M-230 0Q-236 120 -190 170Q-100 140 -40 176Q20 140 80 178Q150 140 196 168Q236 120 230 0Q120 52 0 50Q-120 52 -230 0Z" fill="url(#gPaper)" stroke={INK} strokeWidth={5} />
-        <path d="M-214 120Q-100 150 0 150Q110 150 214 118" stroke="#e8b85a" strokeWidth={8} fill="none" />
+        {part === 'front' ? (
+          <>
+            {/* a long cloth to the floor, so whoever stands behind the table is truly behind it */}
+            <ellipse cy={300} rx={250} ry={22} fill="#5a3a6a" opacity={0.2} />
+            <path d="M-230 0Q-242 150 -232 290Q-170 278 -116 296Q-58 280 0 298Q58 280 116 296Q170 278 232 290Q242 150 230 0Q120 52 0 50Q-120 52 -230 0Z" fill="url(#gPaper)" stroke={INK} strokeWidth={5} />
+            <path d="M-120 60Q-128 170 -110 284M110 60Q128 170 116 284" stroke="#e6cfa2" strokeWidth={5} fill="none" opacity={0.7} />
+            <path d="M-234 240Q-110 262 0 262Q112 262 234 240" stroke="#e8b85a" strokeWidth={8} fill="none" />
+          </>
+        ) : (
+          <>
+            <path d="M-230 0Q-236 120 -190 170Q-100 140 -40 176Q20 140 80 178Q150 140 196 168Q236 120 230 0Q120 52 0 50Q-120 52 -230 0Z" fill="url(#gPaper)" stroke={INK} strokeWidth={5} />
+            <path d="M-214 120Q-100 150 0 150Q110 150 214 118" stroke="#e8b85a" strokeWidth={8} fill="none" />
+          </>
+        )}
         <g transform="translate(150 22)">
           <ellipse cy={18} rx={58} ry={14} fill="#fff" stroke={INK} strokeWidth={4} />
           <path d="M-34 -30Q-34 14 0 16Q34 14 34 -30Z" fill="#fff" stroke={INK} strokeWidth={4} />

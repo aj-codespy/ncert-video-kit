@@ -30,7 +30,13 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Warm, cheeky Indian family comedy instrumental for an animated film: santoor, pizzicato strings, light tabla, glockenspiel and clarinet at 108 BPM in D major. A tender lullaby feel at the start, a scurrying busy rhythm as the pieces race across the country, a small comic stumble when one goes missing, then a gentle swelling finish full of affection. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a warm, sunny family comedy on a cricket lawn, inside an animated first aid film, no vocals, 108 BPM, G major. Light tabla and brushes, pizzicato strings, clarinet, marimba, nylon-string guitar, one friendly tuba for the uncles. 0-6s five heavy running steps and a sudden stop; 6-24s a lazy, sunny match, a little too pleased with itself; 24-37s quick run, then a soft wobble when the ankle turns, never frightening; 37-58s five comic entrances, one instrument each, all at once, too much; 58-69s everything tiptoes, one clear guitar, a click and quiet; 69-88s curious, held breath; 88-106s calm and steady; 106-122s busy telephone chatter that goes round in circles; 122-130s one clean, sure phrase; 130-144s nearly silent, then an idea; 144-178s the same five comic instruments again, one after the other, now in perfect order, warm and satisfying; 178-200s gentle pride and a small laugh; 200-212s serious, simple, steady pulse, no jokes; 212-222s the lazy match again, holding its breath; 222-end joyful, everybody together, a sudden comic stop of one second, then one big warm final chord.",
+  "dips": [],
+  "from": "five-uncles"
+ },
+ "done": {
+  "film": "cut-photo",
+  "on": "2027-01-02",
+  "length": "3:13"
  }
 }

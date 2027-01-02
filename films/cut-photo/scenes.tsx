@@ -144,6 +144,8 @@ const S0: React.FC<T> = ({t}) => {
       {!inSky ? (
         <Suite t={t} v={v}>
           <Layer v={v}>
+            <Confetti t={t} a={threw + 0.1} x={1560} y={150} n={40} v={1100} g={300} life={2.4} seed={3} />
+            <Confetti t={t} a={threw + 0.1} x={920} y={150} n={40} v={1100} g={300} life={2.4} seed={7} />
             <Actor t={t} id={pose} x={VX0} y={VY0} gh={VH0} mood={t > purp ? 'happy' : t > torn ? 'happy2' : 'calm'} lx={pose === 'vir_send' ? -0.8 : 0} ly={t < threw ? 0.3 : -0.6} />
             {t < threw && (
               <Phone id="p0" x={hx + 2} y={hy + 4} w={PWID} a={PA}>
@@ -152,15 +154,17 @@ const S0: React.FC<T> = ({t}) => {
               </Phone>
             )}
             {/* the rip */}
-            {t > torn - 0.05 && t < torn + 0.35 && (
-              <path d={`M${hx - 30} ${hy - 190}l20 16l-14 20l24 14l-14 22l22 16l-12 24l20 20`} stroke="#fff" strokeWidth={10} fill="none" strokeLinejoin="round" opacity={1 - pr(t, torn + 0.1, torn + 0.35)} />
+            {t > torn - 0.05 && t < torn + 0.5 && (
+              <g opacity={1 - pr(t, torn + 0.2, torn + 0.5)}>
+                <Glow x={hx} y={hy - 110} r={260 * pr(t, torn - 0.05, torn + 0.2, eo)} c="#fff6d0" o={0.9} />
+                <path d={`M${hx - 70} ${hy - 230}l40 30l-26 34l44 26l-26 40l40 28l-22 42l36 34`} stroke="#fff" strokeWidth={16} fill="none" strokeLinejoin="round" strokeLinecap="round" />
+                <path d={`M${hx - 70} ${hy - 230}l40 30l-26 34l44 26l-26 40l40 28l-22 42l36 34`} stroke={CORAL} strokeWidth={5} fill="none" strokeLinejoin="round" strokeLinecap="round" />
+              </g>
             )}
             {tiles}
-            <Confetti t={t} a={threw + 0.1} x={1560} y={150} n={40} v={1100} g={300} life={2.4} seed={3} />
-            <Confetti t={t} a={threw + 0.1} x={920} y={150} n={40} v={1100} g={300} life={2.4} seed={7} />
             {stream}
           </Layer>
-          <Pop t={t} a={thou} b={threw - 0.1} x={640} y={930} s={96} c={GOLD}>
+          <Pop t={t} a={thou} b={threw - 0.1} x={560} y={975} s={96} c={GOLD}>
             2,000 pieces
           </Pop>
           <Pop t={t} a={why} b={LE(0) + 0.6} x={560} y={300} s={210} c={CORAL} r={-8}>
@@ -248,7 +252,7 @@ const S1: React.FC<T> = ({t}) => {
               if (q <= 0) return null;
               const k = SKYMAP_M[2] * vMap.z;
               return (
-                <g key={i} transform={`translate(${p[0]} ${p[1]}) scale(${(q * 1.5) / k})`}>
+                <g key={i} transform={`translate(${p[0]} ${p[1]}) scale(${(q * 1.15) / k})`}>
                   <Glow x={0} y={-30} r={60} c="#fff3a0" o={0.8} />
                   <rect x={-15} y={-58} width={30} height={52} rx={6} fill="url(#gPlum)" stroke={INK} strokeWidth={3} />
                   <rect x={-11} y={-52} width={22} height={38} rx={3} fill="#fff6d8" />
@@ -271,7 +275,7 @@ const S1: React.FC<T> = ({t}) => {
                 </Phone>
                 {/* a thought: first! */}
                 {t > wish && (
-                  <Bubble x={DWX + 470} y={250} w={300} h={210} tail={[-150, 90]} s={popIn(t, wish)}>
+                  <Bubble x={DWX + 470} y={250} w={300} h={210} tail={[-150, 90]} s={popIn(t, wish) * (1 + [wd(1, 'baby'), wd(1, 'family')].reduce((n, w) => n + (t > w ? Math.exp(-(t - w) * 4) * Math.sin((t - w) * 18) * 0.1 : 0), 0))}>
                     <circle cx={-60} cy={0} r={62} fill="url(#gSaff)" stroke={INK} strokeWidth={5} />
                     <path d="M-84 50L-100 110L-60 90L-20 110L-36 50Z" fill={CORAL} stroke={INK} strokeWidth={4} />
                     <W x={-60} y={22} s={60} c="#fff">
@@ -492,7 +496,7 @@ const S3: React.FC<T> = ({t}) => {
         const [x, y, a, s] = onRoad(FAR, 0.2 - i * 0.06);
         return <Car key={'f' + i} t={t} x={x} y={y} s={s * 0.85} c={['url(#gSaff)', '#ffffff', 'url(#gCoral)'][i]} go={0} seed={i + 9} />;
       })}
-      <Sign x={1820} y={740} s={0.7} text="SHIMLA" />
+      <Sign x={1690} y={740} s={0.7} text="SHIMLA" />
       <Sign x={250} y={520} s={0.5} text="MUMBAI" c="#2f6aa8" />
       {/* the one car */}
       <g transform={`rotate(${ca * 0.8} ${cx} ${cy})`}>
@@ -717,12 +721,12 @@ const S5: React.FC<T> = ({t}) => {
       <Suite t={t} v={shot === 0 ? v : {...v, cx: 700, cy: 420, z: 1.5 + 0.05 * sn(t, 6)}}>
         {shot === 0 && (
           <Layer v={v}>
+            {t > vand && <Rays x={hx} y={hy - 200} n={14} r={500} c="#fff2b0" o={0.35 * popIn(t, vand)} a={t * 10} />}
             <Actor t={t} id="vir_send" x={VX} y={VY} gh={VH} flip mood={t > vand ? 'shock' : 'happy2'} lx={0.8} ly={-0.3} />
             <Phone id="p5" x={hx - 2} y={hy + 4} w={120} a={4}>
               <ChatScreen t={t} photo={1} name="Dadi" />
             </Phone>
             {t > vand - 0.3 && <Scissors x={hx + 90 + sn(t, 0.7) * 10} y={hy - 300} s={0.9 * popIn(t, vand - 0.3)} a={120 + sn(t, 1.3) * 8} open={snip} />}
-            {t > vand && <Rays x={hx} y={hy - 200} n={14} r={500} c="#fff2b0" o={0.35 * popIn(t, vand)} a={t * 10} />}
           </Layer>
         )}
       </Suite>
@@ -748,7 +752,7 @@ const S5: React.FC<T> = ({t}) => {
               s0 = BW / C6,
               isEar = i === EAR,
               x = bx + (c + 0.5) * s0 + (c - 2.5) * 26 * apart,
-              y = by + (r + 0.5) * s0 + (r - 3.5) * 26 * apart;
+              y = by + (r + 0.5) * s0 + (r - 3.5) * 26 * apart + 50 * apart;
             const zx = mix(x, 520, isEar ? zoomP : 0),
               zy = mix(y, 560, isEar ? zoomP : 0),
               zs = mix(s0 * (1 - 0.06 * apart), 300, isEar ? zoomP : 0);
@@ -758,7 +762,7 @@ const S5: React.FC<T> = ({t}) => {
           {(() => {
             const s0 = BW / C6,
               x = bx + (ear.c + 0.5) * s0 + (ear.c - 2.5) * 26 * apart,
-              y = by + (ear.r + 0.5) * s0 + (ear.r - 3.5) * 26 * apart;
+              y = by + (ear.r + 0.5) * s0 + (ear.r - 3.5) * 26 * apart + 50 * apart;
             return <Tile t={t} x={mix(x, 600, zoomP)} y={mix(y, 600, zoomP)} s={mix(s0 * (1 - 0.06 * apart), 330, zoomP)} c={ear.c} r={ear.r} a={apart * -4 + zoomP * 3} edge={apart} glow={zoomP} eyes={zoomP > 0.9 ? 0.6 : 0} />;
           })()}
           {/* the cut lines */}
@@ -777,7 +781,7 @@ const S5: React.FC<T> = ({t}) => {
                 r = Math.floor(i / C6),
                 s0 = BW / C6,
                 x = bx + (c + 0.5) * s0 + (c - 2.5) * 26,
-                y = by + (r + 0.5) * s0 + (r - 3.5) * 26,
+                y = by + (r + 0.5) * s0 + (r - 3.5) * 26 + 50,
                 zx = x + (x - 960) * zoomP * 1.4,
                 zy = y + (y - 540) * zoomP * 1.2;
               return (
@@ -804,10 +808,10 @@ const S5: React.FC<T> = ({t}) => {
       )}
       {shot === 1 && (
         <>
-          <Pop t={t} a={pack} b={each} x={960} y={140} s={110} c={GOLD}>
+          <Pop t={t} a={pack} b={each} x={1540} y={330} s={110} c={GOLD}>
             packets
           </Pop>
-          <Card t={t} a={pack + 0.4} b={each} x={960} y={985} s={44}>
+          <Card t={t} a={pack + 0.4} b={each} x={1540} y={470} s={44}>
             about 2,000 of them
           </Card>
         </>
@@ -895,7 +899,7 @@ const S6: React.FC<T> = ({t}) => {
             </Phone>
             {[
               [270, 640, '192.168.1.31', every + 0.1],
-              [1437, 380, '192.168.1.40', every + 0.5],
+              [1520, 300, '192.168.1.40', every + 0.5],
               [vpx - 60, vpy - 270, '192.168.1.25', every + 0.9],
             ].map(([x, y, s, a], i) => (
               <Card key={i} t={t} a={a as number} x={x as number} y={y as number} s={46} c="#ffffff" r={(i - 1) * 3}>
@@ -922,7 +926,7 @@ const S6: React.FC<T> = ({t}) => {
               {IP}
             </Card>
             {t > pin - 0.1 && (
-              <g transform={`translate(520 ${105 + sn(t, 2.2) * 6}) rotate(-5) scale(${popIn(t, pin - 0.1)})`}>
+              <g transform={`translate(560 ${122 + sn(t, 2.2) * 6}) rotate(-5) scale(${popIn(t, pin - 0.1)})`}>
                 <rect x={-190} y={-90} width={380} height={180} rx={10} fill="url(#gPaper)" stroke={INK} strokeWidth={6} />
                 <path d="M-190 -90L0 20L190 -90" stroke="#d9b98a" strokeWidth={6} fill="none" />
                 <rect x={110} y={-76} width={60} height={70} fill={CORAL} stroke={INK} strokeWidth={4} />
@@ -931,7 +935,7 @@ const S6: React.FC<T> = ({t}) => {
                 </W>
               </g>
             )}
-            {t > plenty && <Sparks t={t} n={5} x={380} y={60} w={360} h={220} r={22} c="#fff3a0" />}
+            {t > plenty && <Sparks t={t} n={5} x={380} y={20} w={360} h={220} r={22} c="#fff3a0" />}
           </Layer>
         </Terrace>
       )}
@@ -1047,9 +1051,9 @@ const S7: React.FC<T> = ({t}) => {
             return (
               <g>
                 <Tile t={t} x={x} y={y} s={150} c={2} r={3} a={sn(t, 0.6) * 6} glow={0.6} />
-                <g transform={`translate(${x + 120} ${y + 10}) scale(${popIn(t, never)})`}>
-                  <path d="M0 0L14 -10H90V10H14Z" fill="url(#gKraft)" stroke={INK} strokeWidth={3} />
-                  <W x={52} y={7} s={16} c={INK}>
+                <g transform={`translate(${x - 90} ${y + 110}) scale(${popIn(t, never) * 1.9})`}>
+                  <path d="M0 0L14 -10H90V10H14Z" fill="url(#gKraft)" stroke={INK} strokeWidth={2} />
+                  <W x={52} y={6} s={16} c={INK}>
                     No. 512
                   </W>
                 </g>
@@ -1100,7 +1104,7 @@ const S8: React.FC<T> = ({t}) => {
       const [x, y] = road.at(u);
       out.push(
         <g key={seed + i} transform={`translate(${x} ${y}) scale(${1 / k})`}>
-          <Tile x={0} y={0} s={46} c={(i * 5 + seed) % C6} r={(i * 3 + seed) % R8} a={sn(t, 1, i * 0.3) * 10} edge={1} />
+          <Tile x={0} y={0} s={62} c={(i * 5 + seed) % C6} r={(i * 3 + seed) % R8} a={sn(t, 1, i * 0.3) * 10} edge={1} />
         </g>,
       );
     }
@@ -1122,7 +1126,7 @@ const S8: React.FC<T> = ({t}) => {
             const sc = pr(t, need, need + 0.6, ei);
             return (
               <g key={'cv' + i} transform={`translate(${x + sc * (rnd(i) - 0.5) * 120} ${y + sc * (rnd(i * 3) - 0.5) * 120}) scale(${(1 - sc) / k})`}>
-                <Tile x={0} y={0} s={40} c={(i * 5) % C6} r={(i * 3) % R8} a={sn(t, 1, i * 0.3) * 6} edge={1} />
+                <Tile x={0} y={0} s={66} c={(i * 5) % C6} r={(i * 3) % R8} a={sn(t, 1, i * 0.3) * 6} edge={1} />
               </g>
             );
           })}
@@ -1135,7 +1139,7 @@ const S8: React.FC<T> = ({t}) => {
         {t > ear - 0.3 && (
           <g transform={`translate(${ex} ${ey}) scale(${1 / k})`}>
             <Tile t={t} x={0} y={0} s={96} c={EAR % C6} r={Math.floor(EAR / C6)} a={sn(t, 0.9) * 14} glow={0.7} eyes={0.7} />
-            <g transform="translate(56 30) scale(1.4)">
+            <g transform="translate(56 30) scale(2.3)">
               <path d="M0 0L10 -9H70V9H10Z" fill="url(#gKraft)" stroke={INK} strokeWidth={2.5} />
               <W x={40} y={6} s={14} c={INK}>
                 846
@@ -1150,7 +1154,7 @@ const S8: React.FC<T> = ({t}) => {
       <Card t={t} a={ear} b={pk - 0.1} x={1400} y={980} s={48} c="#ffffff">
         the left ear, the long way
       </Card>
-      <Pop t={t} a={pk} x={960} y={150} s={110} c={GOLD}>
+      <Pop t={t} a={pk} x={1330} y={900} s={100} c={GOLD}>
         packet switching
       </Pop>
       <W x={80} y={1040} s={36} c={NAVY} anchor="start" edge="#fff" w={700}>
@@ -1184,7 +1188,7 @@ const SortWall: React.FC<{t: number; filled: (i: number) => number; children?: a
           {i === EAR && f <= 0 && (
             <g>
               <rect x={x - HOLE / 2 + 5} y={y - HOLE / 2 + 5} width={HOLE - 10} height={HOLE - 10} fill="none" stroke={CORAL} strokeWidth={4} strokeDasharray="8 6" opacity={0.6 + 0.4 * glowEmpty * Math.abs(sn(t, 0.8))} />
-              <W x={x} y={y + 9} s={22} c={CORAL}>
+              <W x={x} y={y + 11} s={30} c={CORAL}>
                 846
               </W>
             </g>
@@ -1261,7 +1265,7 @@ const S9: React.FC<T> = ({t}) => {
     belt.push(
       <g key={k}>
         <Tile x={x} y={BELT_Y - 48} s={90} c={(k * 5) % C6} r={(k * 3 + 1) % R8} a={(rnd(k) - 0.5) * 12} />
-        <g transform={`translate(${x + 20} ${BELT_Y - 100}) scale(1.2)`}>
+        <g transform={`translate(${x + 4} ${BELT_Y - 104}) scale(1.55)`}>
           <path d="M0 0L10 -12H84V12H10Z" fill="url(#gKraft)" stroke={INK} strokeWidth={3} />
           <W x={48} y={8} s={20} c={INK}>
             {String(n)}
@@ -1328,7 +1332,7 @@ const S9: React.FC<T> = ({t}) => {
       <Card t={t} a={wrong} b={nine - 0.3} x={960} y={180} s={58} c="#ffffff">
         wrong order
       </Card>
-      <Card t={t} a={jig} x={700} y={200} s={52} c={GOLD}>
+      <Card t={t} a={jig} x={470} y={190} s={52} c={GOLD}>
         a jigsaw, numbered
       </Card>
     </g>
@@ -1350,7 +1354,7 @@ const S10: React.FC<T> = ({t}) => {
   const shot = t < every - 0.1 ? 0 : t < inet - 0.1 ? 1 : 2;
   const [hx, hy] = holeXY(EAR);
   // the lonely piece hops from junction to junction; its countdown drops at each one
-  const hopT = [every - 0.1, count + 0.2, too + 0.1, wd(10, 'many') + 0.1, junc + 0.3];
+  const hopT = [every - 0.1, wd(10, 'carries') + 0.2, count + 0.4, too, junc + 0.2];
   let k = 0;
   for (let i = 0; i < hopT.length; i++) if (t >= hopT[i]) k = i;
   const q = pr(t, hopT[k], hopT[k] + 0.45, eio);
@@ -1368,7 +1372,13 @@ const S10: React.FC<T> = ({t}) => {
         <g>
           <Place id="sorting" v={v} d={0.4} />
           <Layer v={v}>
-            <SortWall t={t} filled={(i) => (i === EAR ? 0 : 1)} glowEmpty={1}>
+            <SortWall t={t} filled={(i) => (i === EAR ? 0 : 1)} glowEmpty={pr(t, wrong - 0.2, wrong + 0.3)}>
+              {/* the alarm: a red ring goes out from the empty hole on "wrong" */}
+              {t > wrong - 0.1 &&
+                [0, 1, 2].map((i) => {
+                  const q = cl((t - wrong + 0.1 - i * 0.35) / 1.1);
+                  return q <= 0 || q >= 1 ? null : <rect key={i} x={hx - 33 - q * 70} y={hy - 33 - q * 70} width={66 + q * 140} height={66 + q * 140} rx={10 + q * 20} fill="none" stroke={CORAL} strokeWidth={8 * (1 - q)} opacity={1 - q} />;
+                })}
               {/* a cobweb grows while it waits */}
               <g opacity={pr(t, never, never + 0.8)} stroke="#ffffff" strokeWidth={2} fill="none">
                 {[0, 1, 2, 3, 4, 5].map((i) => (
@@ -1473,7 +1483,7 @@ const S11: React.FC<T> = ({t}) => {
     DY = 1040,
     DH = 860;
   const [dpx, dpy] = at('dadi_wait', DX, DY, DH, 690, 336);
-  const VX = 1480,
+  const VX = 1640,
     VY = 1060,
     VH = 900;
   const [vpx, vpy] = at('vir_send', VX, VY, VH, 70, 410);
@@ -1482,9 +1492,10 @@ const S11: React.FC<T> = ({t}) => {
   // the request flies right, the copy flies left
   const reqP = pr(t, asks + 0.2, please + 0.5, eio);
   const [ax, ay] = proj(vl, dpx, dpy - 140),
-    [bx, by] = proj(vr, vpx, vpy - 140);
-  const rx = mix(ax, bx, reqP),
-    ry = mix(ay, by, reqP) - Math.sin(reqP * Math.PI) * 260;
+    [bx, by] = proj(vr, vpx, vpy - 140),
+    [qx, qy] = proj(vr, vpx - 30, vpy + 60);
+  const rx = mix(ax, qx, reqP),
+    ry = mix(ay, qy, reqP) - Math.sin(reqP * Math.PI) * 260;
   const cpP = pr(t, sends, one + 0.1, eio);
   const cx = mix(bx, ax, cpP),
     cy = mix(by, ay, cpP) - Math.sin(cpP * Math.PI) * 300;
@@ -1567,13 +1578,13 @@ const S11: React.FC<T> = ({t}) => {
         </g>
       )}
       {t > sends && cpP < 1 && <Tile t={t} x={cx} y={cy} s={110} c={EAR % C6} r={Math.floor(EAR / C6)} glow={1} a={cpP * 360} eyes={0.6} />}
-      <Card t={t} a={one - 0.2} b={notW} x={1400} y={170} s={52} c={GOLD}>
+      <Card t={t} a={one - 0.2} b={notW} x={1400} y={64} s={52} c={GOLD}>
         just that one
       </Card>
-      <Pop t={t} a={proto} x={960} y={170} s={120} c={GOLD}>
+      <Pop t={t} a={proto} x={1010} y={100} s={110} c={GOLD}>
         protocol
       </Pop>
-      <Card t={t} a={proto + 0.5} x={960} y={300} s={44} c="#ffffff">
+      <Card t={t} a={proto + 0.5} x={1060} y={990} s={44} c="#ffffff">
         this one is called TCP
       </Card>
     </g>
@@ -1887,6 +1898,7 @@ const S14: React.FC<T> = ({t}) => {
       {shot === 3 && (
         <Suite t={t} v={v3}>
           <Layer v={v3}>
+            <Confetti t={t} a={nose + 0.1} x={vpx} y={vpy - 200} n={50} v={1000} g={500} life={3} />
             <Actor t={t} id={t < nose + 1.2 ? 'vir_send' : 'vir_throw'} x={VX} y={VY} gh={VH} mood={t < nose + 1.2 ? 'happy2' : 'happy'} lx={-0.7} ly={-0.3} />
             {t < nose + 1.2 && (
               <Phone id="p14c" x={vpx + 2} y={vpy + 4} w={120} a={-4} glow={0.4}>
@@ -1904,7 +1916,6 @@ const S14: React.FC<T> = ({t}) => {
               if (q >= 1) return null;
               return <VoicePiece key={i} x={mix(400 + rnd(i * 3) * 1000, vpx, q)} y={mix(-100, vpy - 120, q)} s={mix(56, 16, q)} i={i} a={(1 - q) * 120 * (rnd(i) - 0.5)} />;
             })}
-            <Confetti t={t} a={nose + 0.1} x={vpx} y={vpy - 200} n={50} v={1000} g={500} life={3} />
           </Layer>
           {/* the same nose */}
           {t > nose - 0.1 && (
@@ -1971,7 +1982,7 @@ export const SCENES: Scene[] = [
   {C: S6, k: 'cut'},
   {C: S7, from: ['#ffd23a', 1000, 300]},
   {C: S8, k: 'dis'},
-  {C: S9, from: ['#fff6e4', 960, 540]},
+  {C: S9, k: 'zoom'},
   {C: S10, k: 'dis'},
   {C: S11, from: ['#ffd23a', 960, 540]},
   {C: S12, from: ['#f39a1e', 960, 540]},
