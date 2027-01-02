@@ -1,7 +1,7 @@
 [
-  {"on": "0:died", "play": "pop", "with": [700, 0.12], "gain": 0.4, "pan": -0.5},
-  {"on": "0:o'clock.", "plus": -0.1, "play": "snip", "gain": 0.8, "pan": -0.5},
-  {"on": "0:o'clock.", "play": "boom", "with": [0.45, 70], "gain": 0.6},
+  {"on": "0:bulb", "plus": -0.35, "play": "fizz", "with": [0.4], "gain": 0.3, "pan": -0.3},
+  {"on": "0:died", "play": "snip", "gain": 0.8, "pan": -0.3},
+  {"on": "0:died", "plus": 0.05, "play": "boom", "with": [0.45, 70], "gain": 0.6},
   {"on": "0:hundred", "play": "whoosh", "with": [0.6], "gain": 0.3},
   {"on": "0:groom", "play": "tick", "gain": 0.3, "times": 8, "every": 0.42, "pan": -0.3},
   {"on": "0:very", "play": "ding", "with": [523], "gain": 0.3},

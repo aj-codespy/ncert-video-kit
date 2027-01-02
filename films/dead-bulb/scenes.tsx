@@ -110,7 +110,8 @@ const Garden: React.FC<{t: number; v: View; s: GateState; children?: any; front?
 
 /* 0  One bulb died at eight o'clock. ... The horse took it very well. */
 const S0: React.FC<T> = ({t}) => {
-  const pop = wd(0, 'oclock') - 0.1,
+  const pop = wd(0, 'died'),
+    flare = wd(0, 'bulb') - 0.35,
     why = wd(0, 'why'),
     grm = wd(0, 'groom'),
     horse = wd(0, 'horse', 2),
@@ -120,10 +121,12 @@ const S0: React.FC<T> = ({t}) => {
     walk = t < horse - 0.4 ? 1 : 0.25,
     bob = Math.abs(Math.sin(t * 4.2)) * 10 * walk;
   const head = at('horse_walk', hx, 1076 - bob, 520, 150, 356, true);
+  const [bx, by] = along(PB, ((DEADB + 0.5) / NB) * PB.len);
   const v = knock(
     fly(t, [
-      [0, 420, 640, 1.5],
-      [pop, 470, 650, 1.56],
+      [0, bx + 10, by - 10, 1.5],
+      [pop, bx, by, 1.58],
+      [wd(0, 'oclock') + 0.3, bx - 30, by - 30, 1.56],
       [why + 0.2, 440, 620, 1.5],
       [wd(0, 'hundred') + 0.3, 900, 560, 1.04],
       [grm, 820, 600, 1.08],
@@ -133,18 +136,32 @@ const S0: React.FC<T> = ({t}) => {
     ]),
     t,
     pop,
-    10,
+    16,
   );
-  const [bx, by] = along(PB, ((DEADB + 0.5) / NB) * PB.len);
+  // before it dies, the bulb flares and flickers: the one thing to look at in the first second
+  const fl = t < flare || t > pop ? 0 : pr(t, flare, pop, ei) * (0.75 + 0.25 * Math.sin(t * 47));
   return (
     <g>
       <Paint />
       <Garden t={t} v={v} s={{a: dark ? 0 : 0.55, b: dark ? 0 : 0.55, dimL: true, deadB: t > pop, c: 1}}>
-        {t > pop && t < pop + 0.7 && (
-          <g>
-            <Sparks t={t} n={8} x={bx - 30} y={by - 10} w={60} h={60} r={12} c="#fff6c0" />
-            <circle cx={bx} cy={by + 18} r={20 + (t - pop) * 90} fill="none" stroke="#fff" strokeWidth={6 * (1 - (t - pop) / 0.7)} />
+        {fl > 0 && (
+          <g transform={`translate(${bx} ${by + 18})`}>
+            <circle r={60 + 170 * fl} fill="url(#gHalo)" opacity={0.95} />
+            {[...Array(8)].map((_, i) => (
+              <path key={i} d={`M0 0L${Math.cos(i * 0.785 + t * 2) * (50 + 110 * fl)} ${Math.sin(i * 0.785 + t * 2) * (50 + 110 * fl)}`} stroke="#ffb52a" strokeWidth={5 + 5 * fl} strokeLinecap="round" opacity={0.95 * fl} />
+            ))}
+            <circle r={12 + 14 * fl} fill="#fffef6" opacity={0.6 + 0.4 * fl} />
           </g>
+        )}
+        {t > pop && t < pop + 0.8 && (
+          <g>
+            <circle cx={bx} cy={by + 18} r={160 * (1 - (t - pop) / 0.8)} fill="url(#gHalo)" opacity={1 - (t - pop) / 0.8} />
+            <Sparks t={t} n={12} x={bx - 60} y={by - 30} w={120} h={110} r={14} c="#fff6c0" />
+            <circle cx={bx} cy={by + 18} r={20 + (t - pop) * 160} fill="none" stroke="#fff" strokeWidth={8 * (1 - (t - pop) / 0.8)} />
+          </g>
+        )}
+        {t > pop + 0.3 && t < why + 0.3 && (
+          <circle cx={bx} cy={by + 18} r={30 + 2 * sn(t, 0.6)} fill="none" stroke={NAVY} strokeWidth={3} strokeDasharray="8 6" opacity={pr(t, pop + 0.3, pop + 0.6) * (1 - pr(t, why, why + 0.3))} />
         )}
         <Shadow x={hx + 40} y={1080} w={560} />
         <Actor t={t} id="horse_walk" x={hx} y={1076 - bob} h={520} flip a={sn(t, 0.48) * 1.2 * walk} shut={pulse(t, very, 0.55)} seed={0.7} />
@@ -295,8 +312,8 @@ const S2: React.FC<T> = ({t}) => {
       <Paint />
       {!inRoom && (
         <Lawn t={t} v={v} warm={pr(t, all - 0.3, so)} sun={pr(t, all - 0.4, so - 0.1, eio)}>
-          <Supply t={t} x={330} y={1010} s={0.46} on={0} plug={0} />
-          <Supply t={t} x={1240} y={985} s={0.42} on={0} plug={0} />
+          <Supply t={t} x={330} y={935} s={0.46} on={0} plug={0} />
+          <Supply t={t} x={1240} y={925} s={0.42} on={0} plug={0} />
           <Strand t={t} pa={PR} n={14} r={11} on={0} reveal={hang} seed={5} />
           {hang < 1 && hang > 0 && <path d={`M${fx} ${fy}q-30 60 -10 120`} stroke="#2d5a2a" strokeWidth={4} fill="none" />}
           <Shadow x={rx} y={ry} w={240} />
@@ -411,7 +428,7 @@ const Loop: React.FC<{t: number; shift: number; on: number; gap?: number; gapU?:
       </g>
       <Supply t={t} x={SUP[0]} y={SUP[1] + 120} s={0.9} on={1} plug={1} />
       {meters >= 0 &&
-        [[330, 540], [1590, 540], [640, 240], [1280, 840]].map(([x, y], i) => <Dial key={i} t={t} x={x} y={y} s={0.75} v={meters} shake={meters > 0 ? 1 : 0} />)}
+        [[330, 540], [1590, 540], [640, 240], [1280, 840]].map(([x, y], i) => <Dial key={i} t={t} x={x} y={y} s={1} v={meters} shake={meters > 0 ? 1 : 0} />)}
     </g>
   );
 };
@@ -540,7 +557,7 @@ const S4: React.FC<T> = ({t}) => {
         {t > on2 + 0.3 && (
           <g>
             <Shadow x={800} y={1066} w={260} />
-            <Actor t={t} id={t > how - 0.2 ? 'rohan_slump' : 'rohan_proud'} x={800} y={1066} h={600} mood={t > how - 0.2 ? 'shock' : 'worry'} ly={-0.6} lx={-0.4} sq={GOLDL} seed={0.2} o={pr(t, on2 + 0.3, on2 + 0.6)} />
+            <Actor t={t} id={t > how - 0.2 ? 'rohan_slump' : 'rohan_proud'} x={800} y={1066} h={600} mood={t > how - 0.2 ? 'shock' : t > dim ? 'worry' : 'grin'} ly={-0.7} lx={-0.8} a={t > how - 0.2 ? 0 : -5 * pr(t, dim, dim + 0.5, eio)} sq={GOLDL} seed={0.2} o={pr(t, on2 + 0.3, on2 + 0.6)} />
           </g>
         )}
       </Garden>
@@ -649,7 +666,7 @@ const S5: React.FC<T> = ({t}) => {
   ]);
   const eq = t > ohm - 0.2;
   const sI = mix(1, 0.62, pr(t, ohm + 0.6, ohm + 1.3, back)),
-    sR = mix(1, 1.6, pr(t, ohm + 0.6, ohm + 1.3, back));
+    sR = mix(1, 1.4, pr(t, ohm + 0.6, ohm + 1.3, back));
   return (
     <g>
       <Paint />
@@ -712,17 +729,17 @@ const S5: React.FC<T> = ({t}) => {
             </Txt>
           </g>
           <g opacity={pr(t, pd, pd + 0.3)}>
-            <Txt x={-330} y={118} s={34} c={NAVY}>
+            <Txt x={-330} y={128} s={34} c={NAVY}>
               potential difference
             </Txt>
           </g>
           <g opacity={pr(t, cur, cur + 0.3)}>
-            <Txt x={40} y={118} s={34} c={PINK}>
+            <Txt x={40} y={128} s={34} c={PINK}>
               current
             </Txt>
           </g>
           <g opacity={pr(t, res, res + 0.3)}>
-            <Txt x={300} y={118} s={34} c={ROYAL}>
+            <Txt x={300} y={128} s={34} c={ROYAL}>
               resistance
             </Txt>
           </g>
@@ -790,12 +807,29 @@ const S6: React.FC<T> = ({t}) => {
         </Garden>
       )}
       {!street && (
-        <g transform={`translate(${mx} ${my}) rotate(${sn(t, 0.4) * 12}) scale(2)`}>
-          {[-1, 1].map((d) => (
-            <ellipse key={d} cx={d * 16} cy={-4} rx={18} ry={10 + 8 * Math.abs(Math.sin(t * 28))} fill="#d9b382" stroke="#5a3a1a" strokeWidth={2.5} />
-          ))}
-          <ellipse rx={6} ry={14} fill="#a07a50" stroke="#5a3a1a" strokeWidth={2} />
-          <path d="M-3 -12q-6 -12 -12 -14M3 -12q6 -12 12 -14" stroke="#5a3a1a" strokeWidth={2} fill="none" />
+        <g transform={`translate(${mx} ${my}) rotate(${sn(t, 0.4) * 12 + (t > cut + 0.5 ? 18 : 0)}) scale(2.3)`} strokeLinejoin="round">
+          <defs>
+            <linearGradient id="mothW" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stopColor="#fff3dc" />
+              <stop offset="1" stopColor="#e6c08a" />
+            </linearGradient>
+          </defs>
+          {[-1, 1].map((d) => {
+            const f = 0.35 + 0.65 * Math.abs(Math.sin(t * 26));
+            return (
+              <g key={d} transform={`scale(${d * f} 1)`}>
+                <path d="M2 -6C14 -26 34 -26 36 -12C38 0 22 4 4 0Z" fill="url(#mothW)" stroke="#6a4420" strokeWidth={2.2} />
+                <path d="M3 2C16 4 28 10 24 20C20 26 8 18 2 8Z" fill="url(#mothW)" stroke="#6a4420" strokeWidth={2.2} />
+                <circle cx={24} cy={-12} r={4.5} fill="#e2386f" stroke="#6a4420" strokeWidth={1.5} />
+                <circle cx={24} cy={-12} r={1.6} fill="#fff" />
+              </g>
+            );
+          })}
+          <ellipse rx={5} ry={14} cy={2} fill="#b98a56" stroke="#5a3a1a" strokeWidth={2} />
+          <circle cy={-12} r={5.5} fill="#c99a62" stroke="#5a3a1a" strokeWidth={2} />
+          <circle cx={-2} cy={-13} r={1.6} fill={INK} />
+          <circle cx={2.5} cy={-13} r={1.6} fill={INK} />
+          <path d="M-2 -17q-5 -10 -11 -12M2 -17q5 -10 11 -12" stroke="#5a3a1a" strokeWidth={1.8} fill="none" strokeLinecap="round" />
         </g>
       )}
       {!street && (
@@ -862,8 +896,8 @@ const S7: React.FC<T> = ({t}) => {
     [L(7) - 0.4, 1560, 640, 1.22],
     [side, 1520, 600, 1.3],
     [his - 0.1, 1560, 560, 1.32],
-    [his + 0.4, 1690, 330, 1.58],
-    [fl + 0.3, 1680, 330, 1.58],
+    [his + 0.4, 1690, 300, 1.58],
+    [fl + 0.3, 1680, 300, 1.58],
     [each + 0.2, 1560, 520, 1.12],
     [par, 1440, 560, 1.05],
     [LE(7) + 1, 1420, 560, 1.08],
@@ -873,26 +907,30 @@ const S7: React.FC<T> = ({t}) => {
       <Paint />
       <Garden t={t} v={v} s={{a: 0.45, b: 0.45, dimL: true, c: 1, d: t > adds - 0.3 ? br : -1}}>
         <Supply t={t} x={1660} y={1010} s={0.5} on={1} plug={1} />
-        <Branch x={1480} y={end[1] + 90} s={0.9} on={br} />
-        <path d={`M${end[0]} ${end[1]}V${end[1] + 60}`} stroke="#c2275e" strokeWidth={4} />
+        {/* the new string's own switch, clipped on where its two wires end */}
+        <path d={`M${end[0]} ${end[1]}L${end[0] - 24} ${end[1] + 17}L${end[0]} ${end[1] + 34}`} stroke="#c2275e" strokeWidth={5} fill="none" strokeLinejoin="round" />
+        <Branch x={end[0] - 92} y={end[1] + 17} s={1.15} on={br} />
         {t < each + 0.6 && (
           <g opacity={1 - pr(t, his - 0.3, his + 0.1)}>
             <Shadow x={end[0] - hdx - 20} y={1050} w={260} />
-            <Actor t={t} id="ishaan_join" x={end[0] - hdx - 20} y={end[1] - hdy + mix(160, 0, swing)} h={700} mood="focus" lx={0.6} ly={0.4} seed={0.6} />
+            <Actor t={t} id="ishaan_join" x={end[0] - hdx - 20} y={end[1] - hdy + mix(40, 0, swing)} h={700} mood="focus" lx={0.6} ly={0.4} seed={0.6} />
           </g>
         )}
         {/* a flat line: the first string's brightness, rock steady */}
         {t > his && t < each + 0.4 && (
-          <g transform="translate(1600 150)" opacity={pr(t, his, his + 0.3) * (1 - pr(t, each, each + 0.4))}>
-            <rect x={-150} y={-50} width={300} height={100} rx={20} fill="#fffaf0" stroke={INK} strokeWidth={4} />
-            <path d={`M-130 0${[...Array(26)].map((_, i) => `L${-130 + i * 10.4} ${sn(t + i * 0.1, 0.3) * 1.2}`).join('')}`} stroke="#1f9a4a" strokeWidth={6} fill="none" strokeLinecap="round" />
+          <g transform="translate(1560 170)" opacity={pr(t, his, his + 0.3) * (1 - pr(t, each, each + 0.4))}>
+            <rect x={-190} y={-74} width={380} height={140} rx={24} fill="#fffaf0" stroke={INK} strokeWidth={4} />
+            <Txt x={0} y={-24} s={34} c={NAVY}>
+              first string
+            </Txt>
+            <path d={`M-160 30${[...Array(31)].map((_, i) => `L${-160 + i * 10.6} ${30 + sn(t + i * 0.1, 0.3) * 1.2}`).join('')}`} stroke="#1f9a4a" strokeWidth={7} fill="none" strokeLinecap="round" />
           </g>
         )}
       </Garden>
       <Card t={t} a={side - 0.1} b={his} x={760} y={170} s={60}>
         side by side
       </Card>
-      <Card t={t} a={adds + 0.4} b={each} x={760} y={300} s={50} c="#fffaf0" bg="#d22e3a">
+      <Card t={t} a={adds + 0.3} b={side - 0.2} x={760} y={170} s={56} c="#fffaf0" bg="#d22e3a">
         new string: OFF
       </Card>
       {[0, 1].map((k) => {
@@ -906,7 +944,7 @@ const S7: React.FC<T> = ({t}) => {
           </Card>
         );
       })}
-      <Diagram t={t} x={400} y={560} s={popIn(t, each + 0.6) * 0.8} p={1} title="parallel" />
+      <Diagram t={t} x={400} y={560} s={popIn(t, each + 0.6) * 0.95} p={1} title="parallel" />
       <Pop t={t} a={par} x={960} y={140} s={110} c={GOLDL}>
         parallel circuit
       </Pop>
@@ -1053,8 +1091,14 @@ const S9: React.FC<T> = ({t}) => {
           <g transform={`translate(960 ${150 + sn(t, 2.3) * 8}) rotate(${sn(t, 2.6) * 2})`}>
             <path d="M-700 -40Q0 60 700 -40" stroke="#1a2a14" strokeWidth={26} fill="none" />
             <path d="M-700 -40Q0 60 700 -40" stroke="#2d5a2a" strokeWidth={14} fill="none" />
-            <Bulb x={0} y={8} r={250} on={0.5 * (1 - k)} dim dead={t > snap ? 1 : 0} snap={k} halo={false} />
-            {t < snap && <circle cy={8 + 250 * 1.9} r={700} fill="url(#gHaloDim)" opacity={0.7} />}
+            {t < snap && <circle cy={8 + 250 * 1.9} r={760} fill="url(#gHaloDim)" opacity={0.75} />}
+            <Bulb x={0} y={8} r={250} on={(0.55 + (t > snap - 0.6 ? 0.12 * Math.sin(t * 41) : 0)) * (1 - k)} dim dead={t > snap ? 1 : 0} snap={k} halo={false} />
+            {t < snap && (
+              <g style={{mixBlendMode: 'screen'}} opacity={0.85 + (t > snap - 0.6 ? 0.15 * Math.sin(t * 41) : 0)}>
+                <circle cy={8 + 250 * 1.45} r={170} fill="url(#gHalo)" />
+                <path d={`M-50 ${8 + 200}L-75 ${8 + 400}q25 -50 50 0t50 0t50 0L50 ${8 + 200}`} stroke="#fffbe0" strokeWidth={13} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+              </g>
+            )}
             {t > snap && t < snap + 0.6 && (
               <g>
                 <Sparks t={t} n={10} x={-120} y={300} w={240} h={200} r={30} c="#fff6c0" />
@@ -1074,7 +1118,7 @@ const S9: React.FC<T> = ({t}) => {
             <Loop t={t} shift={moved} on={0} mode={t > gap ? 'freeze' : 'walk'} dead snap={1} meters={t > same - 0.2 ? 0 : -1} />
             <circle cx={BULB[0]} cy={BULB[1] + 40} r={110 + 6 * sn(t, 0.5)} fill="none" stroke="#d22e3a" strokeWidth={10} strokeDasharray="20 14" />
           </Layer>
-          <Card t={t} a={gap} b={stops - 0.1} x={960} y={720} s={60} c="#fffaf0" bg="#d22e3a">
+          <Card t={t} a={gap} b={stops - 0.1} x={1330} y={330} s={60} c="#fffaf0" bg="#d22e3a">
             one gap
           </Card>
           <Card t={t} a={stops} b={same} x={960} y={540} s={60} c={NAVY} bg="#fff3c8">
@@ -1124,10 +1168,12 @@ const S10: React.FC<T> = ({t}) => {
         <Garden t={t} v={v} s={{a: 0, b: 0, deadB: true, c: 1, d: 1, deadC: t > dies}}>
           {t > dies && t < dies + 0.7 && (
             <g>
-              <Sparks t={t} n={8} x={dx - 30} y={dy} w={60} h={60} r={10} c="#fff6c0" />
-              <circle cx={dx + 5} cy={dy + 30} r={14 + (t - dies) * 70} fill="none" stroke="#fff" strokeWidth={5 * (1 - (t - dies) / 0.7)} />
+              <circle cx={dx + 5} cy={dy + 30} r={110 * (1 - (t - dies) / 0.7)} fill="url(#gHalo)" opacity={1 - (t - dies) / 0.7} />
+              <Sparks t={t} n={10} x={dx - 45} y={dy} w={90} h={80} r={12} c="#fff6c0" />
+              <circle cx={dx + 5} cy={dy + 30} r={16 + (t - dies) * 130} fill="none" stroke="#fff" strokeWidth={7 * (1 - (t - dies) / 0.7)} />
             </g>
           )}
+          {t > dies + 0.3 && <circle cx={dx + 5} cy={dy + 30} r={36 + 3 * sn(t, 0.6)} fill="none" stroke={NAVY} strokeWidth={4} strokeDasharray="10 8" opacity={pr(t, dies + 0.3, dies + 0.6)} />}
         </Garden>
       )}
       {ladder && (
@@ -1225,10 +1271,10 @@ const S11: React.FC<T> = ({t}) => {
     [test + 0.2, 560, 420, 1.36],
     [ph - 0.1, 420, 600, 1.2],
     [now + 0.2, 360, 620, 1.24],
-    [bride, 640, 520, 1.45],
-    [looks2 - 0.1, 700, 520, 1.52],
-    [looks2 + 0.3, 1450, 640, 1.5],
-    [LE(11) + 1, 1480, 650, 1.56],
+    [bride, 600, 520, 1.45],
+    [looks2 - 0.1, 620, 520, 1.52],
+    [looks2 + 0.3, 1500, 640, 1.6],
+    [LE(11) + 1, 1520, 650, 1.6],
   ]);
   const glare = pr(t, bride + 0.2, bride + 0.6) * (1 - pr(t, looks2 - 0.2, looks2 + 0.2));
   const fl = flashAt(t, pops);
@@ -1237,13 +1283,13 @@ const S11: React.FC<T> = ({t}) => {
       <Paint />
       <Stage t={t} v={v} a={0} b={0}>
         <Flash t={t} x={230} y={1075} s={0.95} pops={pops} />
-        <Shadow x={700} y={1080} w={300} />
-        <Actor t={t} id="rohan_slump" x={700} y={1084} h={700} mood={t > bride + 0.3 ? 'shock' : 'worry'} ly={t > looks2 ? 0 : -0.7} lx={t > looks2 ? 1 : t > bride ? 0.9 : 0} sq={GOLDL} a={sn(t, 1.6) * 1.2} seed={0.3} />
+        <Shadow x={620} y={1080} w={300} />
+        <Actor t={t} id="rohan_slump" x={620} y={1084} h={700} mood={t > bride + 0.3 ? 'shock' : 'worry'} ly={t > looks2 ? 0 : -0.7} lx={t > looks2 ? 1 : t > bride ? 0.9 : 0} sq={GOLDL} a={sn(t, 1.6) * 1.2} seed={0.3} />
         {t > bride + 0.3 && (
           <g>
             {[0, 1].map((i) => {
               const q = ((t * 0.9 + i * 0.5) % 1);
-              return <path key={i} d={`M${640 + i * 120} ${430 + q * 70}c-8 14 -8 22 0 24c8 -2 8 -10 0 -24Z`} fill="#bfe6ff" stroke="#4a8ab8" strokeWidth={2} opacity={1 - q} />;
+              return <path key={i} d={`M${560 + i * 120} ${430 + q * 70}c-8 14 -8 22 0 24c8 -2 8 -10 0 -24Z`} fill="#bfe6ff" stroke="#4a8ab8" strokeWidth={2} opacity={1 - q} />;
             })}
           </g>
         )}
@@ -1316,11 +1362,11 @@ const S12: React.FC<T> = ({t}) => {
   return (
     <g>
       <Paint />
-      <Garden t={t} v={v} s={{a: pw, b: pw, deadB: true, c: 1, d: 1, openJ: t < puts ? open : 1}}>
-        <Supply t={t} x={330} y={1010} s={0.6} on={lever} plug={1} />
-        {t > other - 0.1 && <path d={dOf(PB)} transform="translate(0 40)" stroke={NAVY} strokeWidth={6} strokeDasharray="14 12" fill="none" opacity={pr(t, other - 0.1, other + 0.3)} />}
+      <Garden t={t} v={v} s={{a: pw, b: 0, deadB: true, c: 1, d: 1, openJ: t < puts ? open : 1}}>
         {/* after the change: B gets its own lead from the supply */}
         {t > puts + 1.2 && <path d={`M${330 + 126 * 0.6 * 0.5} ${1010 - 60 * 0.6}Q260 820 ${J[0] + 12} ${J[1] + 30}`} stroke="#2d5a2a" strokeWidth={6} fill="none" opacity={pr(t, puts + 1.2, puts + 1.6)} />}
+        <Supply t={t} x={330} y={1010} s={0.6} on={lever} plug={1} />
+        {t > other - 0.1 && <path d={dOf(PB)} transform="translate(0 40)" stroke={NAVY} strokeWidth={6} strokeDasharray="14 12" fill="none" opacity={pr(t, other - 0.1, other + 0.3)} />}
         {t < puts + 0.4 && (
           <g opacity={1 - pr(t, puts, puts + 0.4)}>
             <Shadow x={330 - hdx - 120} y={1060} w={240} />
@@ -1329,7 +1375,7 @@ const S12: React.FC<T> = ({t}) => {
         )}
         {t > sw + 0.4 && (
           <g>
-            <Shadow x={700} y={1066} w={260} />
+            <Shadow x={700} y={1066} w={260} o={0.28 * pr(t, sw + 0.4, sw + 0.8)} />
             <Actor t={t} id={t > other ? 'rohan_slump' : 'rohan_proud'} x={700} y={1066} h={640} mood={t > other ? 'worry' : t > blaze ? 'grin' : 'calm'} ly={-0.8} lx={-0.6} sq={GOLDL} seed={0.3} o={pr(t, sw + 0.4, sw + 0.8)} />
           </g>
         )}
@@ -1382,7 +1428,7 @@ const S13: React.FC<T> = ({t}) => {
     wrong = wd(13, 'wrong');
   const pops = [br - 0.1, br + 0.25, br + 0.6];
   const fl = flashAt(t, pops);
-  const sv = fly(t, [[L(13) - 0.4, 520, 360, 1.35], [half, 600, 420, 1.2], [br, 860, 560, 1.06], [rohan, 900, 600, 1.3], [hmm, 840, 600, 1.45], [next, 830, 600, 1.5]]);
+  const sv = fly(t, [[L(13) - 0.4, 520, 360, 1.35], [half, 600, 420, 1.2], [br, 860, 560, 1.06], [br + 0.9, 880, 580, 1.12], [rohan + 0.3, 800, 560, 1.58], [hmm + 0.5, 820, 560, 1.6], [next, 830, 560, 1.6]]);
   const terrace = t > next;
   // he walks along the string, testing, from the plug end to bulb 19 (number 98)
   const k = pr(t, tests - 0.3, nine - 0.2, (x) => x),
@@ -1400,7 +1446,7 @@ const S13: React.FC<T> = ({t}) => {
           <Stage t={t} v={sv} a={1} b={0}>
             <Flash t={t} x={230} y={1075} s={0.95} pops={pops} />
             <Shadow x={760} y={1076} w={270} />
-            <Actor t={t} id="rohan_proud" x={760} y={1080} h={650} a={sn(t, 2.1) * 1.6} mood={t > rohan ? 'sheepish' : 'grin'} lx={t > hmm ? 0.2 : -0.6} ly={t > rohan ? -0.6 : 0} sq={GOLDL} seed={0.3} />
+            <Actor t={t} id="rohan_proud" x={760} y={1080} h={650} a={sn(t, 2.1) * 1.6} mood={t > hmm ? 'focus' : t > rohan ? 'sheepish' : 'grin'} lx={t > hmm ? 0.4 : t > rohan ? 0.7 : -0.6} ly={t > hmm ? -0.8 : t > rohan ? 0.3 : 0} sq={GOLDL} seed={0.3} />
             <Shadow x={1080} y={1076} w={250} />
             <Actor t={t} id="ishaan_think" x={1080} y={1080} h={650} a={t > rohan ? -3 * pr(t, rohan, rohan + 0.6) : 0} mood={t > hmm ? 'shock' : t > br ? 'happy' : 'calm'} lx={-0.9} ly={-0.1} seed={0.6} />
             {t < br && (
@@ -1416,7 +1462,7 @@ const S13: React.FC<T> = ({t}) => {
           <Card t={t} a={half} b={br - 0.1} x={560} y={170} s={64} c={NAVY} bg="#fff3c8">
             200 to check? now 100
           </Card>
-          <Hmm t={t} x={830} y={300} p={pr(t, hmm - 0.1, hmm + 0.9, lin) * 3} s={2.2} />
+          <Hmm t={t} x={960 + (875 - sv.cx) * sv.z} y={540 + (445 - sv.cy) * sv.z} p={pr(t, hmm - 0.1, hmm + 0.9, lin) * 3} s={2.2} />
           {fl > 0 && <rect width={1920} height={1080} fill="#fff" opacity={fl * 0.55} />}
         </g>
       )}
@@ -1462,7 +1508,7 @@ const S13: React.FC<T> = ({t}) => {
               </Txt>
             </g>
           )}
-          <Card t={t} a={wrong} x={640} y={190} s={60} c={NAVY} bg="#fff3c8">
+          <Card t={t} a={wrong} x={560} y={150} s={60} c={NAVY} bg="#fff3c8">
             3rd from the other end
           </Card>
           <Note t={t} a={next + 0.3}>
@@ -1516,7 +1562,7 @@ const S14: React.FC<T> = ({t}) => {
       <Confetti t={t} a={idea + 0.2} x={1300} y={300} n={70} v={1300} life={3.6} />
       <Recap
         t={t}
-        a={LE(14) + 1.4}
+        a={LE(14) + 0.7}
         rows={['Current flows only round a complete loop.', 'Series: resistances add, same current everywhere.', "Ohm's law: V = IR", 'Parallel: full V on each path, total R goes down.', 'Series: one break stops all. Parallel: only that path.']}
       />
     </g>
@@ -1525,7 +1571,7 @@ const S14: React.FC<T> = ({t}) => {
 
 export const SCENES: Scene[] = [
   {C: S0},
-  {C: S1, from: ['#fff3c8', 960, 540]},
+  {C: S1, from: ['#fff3c8', 1500, 120]},
   {C: S2, k: 'dis'},
   {C: S3, from: ['#ffd9a0', 960, 560]},
   {C: S4, from: ['#ffd23a', 330, 800]},
