@@ -1501,7 +1501,7 @@ const S14: React.FC<T> = ({t}) => {
       <Bubble t={t} a={chose - 0.4} b={LE(14) + 1.9} x={490} y={200} tx={proj(v, mth[0] - 70, mth[1] - 10)[0]} ty={proj(v, mth[0] - 70, mth[1] - 10)[1]} s={48} whisper>
         I chose this chair in 1985.
       </Bubble>
-      <Recap t={t} a={LE(14) + 2.1} rows={['Ellipse: distances to the 2 foci add up', 'That sum = the major axis = 2a', 'Focus, wall, focus: always the same length', 'Eccentricity e = c / a, and 0 is a circle', 'The Sun sits at one focus of our orbit']} />
+      <Recap t={t} a={LE(14) + 2.1} rows={['Ellipse: distances to the 2 foci add up to the same number', 'That sum = the major axis = 2a', 'Focus, wall, focus: always the same length', 'Eccentricity e = c / a, and 0 is a circle', 'The Sun sits at one focus of our orbit']} />
     </g>
   );
 };
