@@ -156,7 +156,7 @@ const S3: React.FC<{t: number}> = ({t}) => {
   const sw = wd(3, 'five', 2), same = wd(3, 'Same'), joy = wd(3, "Joy's"), tum = wd(3, 'tummy'), not = wd(3, 'not');
   const q = pr(t, sw - 0.25, sw + 0.4), arc = Math.sin(q * Math.PI) * 120, j = sn(t, 1.3) * 8;
   return (
-    <Shop t={t} knocks={[tum + 0.1]} shots={[[L(3) - 1, 1000, 440, 1.5], [same, 1000, 440, 1.62], [joy - 0.25, 1000, 440, 1.62], [joy - 0.25, 610, 760, 1.7], [not, 580, 800, 2], [LE(3) + 0.5, 580, 800, 2]]}
+    <Shop t={t} knocks={[tum + 0.1]} shots={[[L(3) - 0.32, 1290, 520, 1.55], [L(3) + 0.35, 1000, 440, 1.5], [same, 1000, 440, 1.62], [joy - 0.25, 1000, 440, 1.62], [joy - 0.25, 610, 760, 1.7], [not, 580, 800, 2], [LE(3) + 0.5, 580, 800, 2]]}
       behind={<Who t={t} name="baker" x={1000} y={1050} mood={[[0, 'happy'], [same, 'proud']]} look={[[0, 'left'], [sw, 'right'], [same, 'me']]} talk={[L(3), same + 0.6]} hop={same} high={40} />}>
       <Boxes t={t} n={2} />
       <Loose t={t} n={5} />
@@ -438,12 +438,12 @@ export const SCENES: Scene[] = [
   {C: S0},
   {C: S1, k: 'cut'},
   {C: S2, k: 'cut'},
-  {C: S3, k: 'zoom', from: ['#ffc23d', 960, 420]},
+  {C: S3, k: 'cut'},
   {C: S4, from: ['#ff8a73', 700, 640]},
   {C: S5, k: 'cut'},
   {C: S6, k: 'cut'},
   {C: S7, from: ['#ffc23d', 620, 560]},
   {C: S8, k: 'cut'},
-  {C: S9, k: 'zoom', from: ['#ffc23d', 960, 520]},
+  {C: S9, from: ['#ffc23d', 1100, 560]},
   {C: S10, k: 'cut'},
 ];
