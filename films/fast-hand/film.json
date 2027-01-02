@@ -1,0 +1,41 @@
+{
+ "title": "Who Moved Your Hand?",
+ "chapter": "10-jesc1-06",
+ "topic": "Reflex arc and the brain",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "F9ouWFOKQi80JiC8qo7i",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Neurons and synapses",
+  "The reflex arc goes through the spinal cord",
+  "The brain learns afterwards",
+  "Parts of the brain and their jobs"
+ ],
+ "mustSay": [
+  "receptors",
+  "neuron",
+  "synapse",
+  "spinal cord",
+  "reflex arc",
+  "cerebellum"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Snappy, funny spy-office instrumental for an animated film: electric bass groove, bongos, muted brass stabs, vibraphone and ticking hi-hats at 118 BPM in G minor. Urgent chase in the middle, pompous little marches for the brain, a relaxed warm ending. No vocals.",
+  "dips": []
+ },
+ "done": {
+  "film": "fast-hand",
+  "on": "2027-01-02",
+  "length": "2:26"
+ }
+}
