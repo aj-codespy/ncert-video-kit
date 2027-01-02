@@ -1,7 +1,7 @@
 // "हवा कहाँ?" Meenu plays hide-and-seek with the air. The air itself is never drawn as a person: only what it moves, and a thin curl.
 import React from 'react';
 import {L, LE, cl, mix, pr, rnd, sn, wd, type Scene} from '@kit';
-import {Animal, Change, Moon, Petals, Puffs, Say, Stage, Thing, Who, Word, cutAt, ease, type Track} from '@class1';
+import {Animal, Change, Ground, Moon, Petals, Puffs, Say, Stage, Thing, Who, Word, cutAt, ease, type Track} from '@class1';
 
 const INK = '#5b2c17',
   K = {stroke: INK, strokeWidth: 5, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
@@ -164,9 +164,10 @@ const flying = (t: number, x: number, y: number, k = 1) => ({x: mix(KITE0.x, x +
 
 const S0: React.FC<{t: number}> = ({t}) => {
   const n = [wd(0, 'आठ'), wd(0, 'नौ'), wd(0, 'दस')], eyes = wd(0, 'आँखें') + 0.1, air = wd(0, 'हवा'), no = wd(0, 'नहीं');
+  const meenu = <Who t={t} name="meenu" walk={[[air + 0.1, 900], [air + 0.8, 1010]]} mood={[[0, 'proud'], [eyes, 'wow'], [no, 'think']]} look={[[0, 'me'], [eyes, 'left'], [eyes + 0.45, 'right'], [no, 'up']]} talk={[[n[0], n[0] + 0.35], [n[1], n[1] + 0.4], [n[2], n[2] + 0.5]]} shade={t < eyes ? 0 : 1} />;
   return (
     <Ter t={t} sock wind={0.12} shots={[[0, 960, 660, 1.65], [n[2], 960, 650, 1.7], [eyes, 960, 650, 1.7], [air, 1000, 590, 1.2], [L(1), 960, 580, 1.15]]}>
-      <Who t={t} name="meenu" walk={[[air + 0.1, 900], [air + 0.8, 1010]]} mood={[[0, 'proud'], [eyes, 'wow'], [no, 'think']]} look={[[0, 'me'], [eyes, 'left'], [eyes + 0.45, 'right'], [no, 'up']]} talk={[[n[0], n[0] + 0.35], [n[1], n[1] + 0.4], [n[2], n[2] + 0.5]]} hop={n.map((x) => x - 0.05)} high={22} />
+      {t < eyes ? <Hops t={t} at={n.map((x) => x - 0.05)} high={22} x={900}>{meenu}</Hops> : meenu}
       <Animal t={t} id={[[0, 'dog_sad'], [eyes + 0.2, 'dog_sit'], [no, 'dog_tilt']]} x={680} hop={eyes + 0.25} />
       {['आठ', 'नौ', 'दस'].map((w, i) => <Say key={w} t={t} at={[n[i], i < 2 ? n[i + 1] : eyes]} x={1170} y={520} to={[975, 640]} text={w} size={76} />)}
     </Ter>
@@ -290,25 +291,45 @@ const S6: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-/** hair that the wind takes along; drawn from the top of Meenu's head */
-const Hair: React.FC<{t: number; k: number}> = ({t, k}) => {
-  if (k < 0.03) return null;
-  const tip = (i: number) => `${-88 - [46, 62, 50][i] * k} ${[40, 72, 106][i] + (sn(t, 0.6, i * 0.2) * 9 - 10) * k}`;
-  return <path d={`M-46 20C-66 16 -96 26 ${tip(0)}Q-100 52 -90 60Q-104 62 ${tip(1)}Q-104 84 -92 90Q-104 94 ${tip(2)}Q-96 126 -64 122L-64 60Z`} fill="#3a221b" stroke="#3a221b" strokeWidth={9} strokeLinejoin="round" />;
+/** a few thin locks that the wind lifts out of Meenu's hair, to the left; drawn from the top of her head. k = how much wind */
+const Hair: React.FC<{t: number; k: number}> = ({t, k}) => (
+  <g stroke="#3f2c26" strokeLinecap="round" fill="none" opacity={cl(k * 1.6)}>
+    {k > 0.01 && [[-62, 24, 36], [-72, 44, 44], [-76, 64, 50], [-78, 86, 47], [-76, 106, 42], [-68, 124, 35]].map(([x, y, l], i) => {
+      const at = (q: number) => `${x - l * (0.45 + 0.55 * k) * q} ${y + k * (Math.sin(q * 2.8) * 7 - q * 8 + Math.sin(t * (4.1 + i * 0.37) - q * 2.4 + i * 1.9) * 6 * q)}`;
+      return [...Array(14)].map((_, n) => <path key={i + '_' + n} d={`M${at(n / 14)}L${at((n + 1) / 14)}`} strokeWidth={mix(8.5, 1.8, n / 13)} />);
+    })}
+  </g>
+);
+/** soft little jumps, one after the other, that hardly squash her */
+const Hops: React.FC<{t: number; at: number[]; high: number; x: number; children: any}> = ({t, at, high, x, children}) => {
+  let up = 0, sq = 0;
+  for (const a of at) {
+    const q = (t - a) / 0.46;
+    if (q > 0 && q < 1) up = 4 * q * (1 - q) * high;
+    const d = (t - a - 0.46) / 0.14;
+    if (d > 0 && d < 1) sq = Math.sin(d * Math.PI) * 0.05;
+  }
+  return (
+    <g>
+      <Ground x={x} y={G} w={160} lift={up} />
+      <g transform={`translate(${x} ${G - up}) scale(${1 + sq * 0.5} ${1 - sq}) translate(${-x} ${-G})`}>{children}</g>
+    </g>
+  );
 };
 
 const S7: React.FC<{t: number}> = ({t}) => {
   const stop = wd(7, 'देखना'), shut = wd(7, 'बंद') - 0.15, hair = wd(7, 'बाल'), cheek = wd(7, 'गाल'), nose = wd(7, 'नाक'), tick = wd(7, 'गुदगुदी'), got = wd(7, 'हवा'), M = 900;
-  const blow = pr(t, hair - 0.1, hair + 0.5), fly = pr(t, got - 0.1, got + 0.6), cold = pr(t, cheek, cheek + 0.3) * (1 - pr(t, nose, nose + 0.3)), lq = pr(t, nose - 0.5, nose + 0.1), off = pr(t, tick + 0.55, tick + 1);
+  const blow = Math.max(pr(t, hair - 0.1, hair + 0.5) * (1 - pr(t, hair + 1.1, hair + 1.7)), pr(t, nose - 0.6, nose) * (1 - pr(t, tick, tick + 0.6))), fly = pr(t, got - 0.1, got + 0.6), cold = pr(t, cheek, cheek + 0.3) * (1 - pr(t, nose, nose + 0.3)), lq = pr(t, nose - 0.5, nose + 0.1), off = pr(t, tick + 0.55, tick + 1);
   return (
     <g>
       <Ter t={t} bucket wind={[[0, 0.15], [hair, 0.6], [got, 1.3]]} up={0.3 * fly} kite={flying(t, 1400, 480, fly)} air={t > got ? 'petals' : 'none'}
         shots={[[L(7) - 1, 940, 600, 1.35], [stop, 920, 610, 1.5], [shut, 920, 610, 2], [got - 0.2, 920, 612, 2.1], [got + 0.6, 1020, 570, 1.2], [L(8), 1000, 590, 1.3]]}>
-        <Who t={t} name="meenu" x={M} hat={<Hair t={t} k={blow * (1 - fly)} />} mood={[[0, 'worry'], [stop + 0.3, 'think'], [shut, 'proud'], [tick, 'laugh'], [got, 'laugh']]} look={[[0, 'left'], [L(7) + 0.4, 'right'], [stop, 'up'], [stop + 0.5, 'me']]} shake={tick} hop={[got, got + 0.6]} talk={[got, LE(7)]} />
+        <Hops t={t} at={[got, got + 0.6]} high={70} x={M}><Who t={t} name="meenu" x={M} hat={<Hair t={t} k={blow} />} mood={[[0, 'worry'], [stop + 0.3, 'think'], [shut, 'proud'], [tick, 'laugh'], [got, 'laugh']]} look={[[0, 'left'], [L(7) + 0.4, 'right'], [stop, 'up'], [stop + 0.5, 'me']]} shake={tick} shade={0} talk={[got, LE(7)]} /></Hops>
         {cold > 0.01 && <g opacity={cold}><ellipse cx={M + 27} cy={616} rx={15} ry={10} fill="#a8e2ff" opacity={0.85} /><ellipse cx={M - 27} cy={616} rx={15} ry={10} fill="#a8e2ff" opacity={0.85} /><Curl t={t} x={M - 112} y={650} r={24} /></g>}
         {t > nose - 0.5 && off < 1 && <path transform={`translate(${mix(mix(M + 330, M - 3, lq), M - 260, off)} ${mix(mix(440, 609, lq) + sn(t, 0.7) * 16 * (1 - lq), 470, off)}) rotate(${sn(t, 0.22) * 15 * lq + (1 - lq) * 200 + off * 240})`} d="M-17 0Q0 -15 18 0Q0 15 -17 0Z" fill="#7cc055" stroke={INK} strokeWidth={2.5} />}
-        {t > hair - 0.3 && <Gust t={t} leaves={2} way={[[hair - 0.3, 1260, 540], [hair + 0.2, 950, 470], [hair + 0.7, 560, 560]]} />}
-        <Animal t={t} id={[[0, 'dog_sit'], [stop, 'dog_tilt'], [got, 'dog_sit']]} x={1330} flip hop={[got + 0.1, got + 0.65]} />
+        {t > hair - 0.3 && <Gust t={t} leaves={2} way={[[hair - 0.3, 1260, 540], [hair + 0.2, 950, 470], [hair + 0.7, 560, 560], [hair + 1.2, 300, 480]]} />}
+        <Gust t={t} leaves={0} way={[[nose - 0.6, 1260, 500], [nose - 0.1, 940, 450], [nose + 0.4, 600, 530], [nose + 0.8, 330, 480]]} />
+        <Animal t={t} id={[[0, 'dog_sit'], [stop, 'dog_tilt'], [got, 'dog_sit']]} x={1330} flip hop={[got + 0.1, got + 0.95]} />
         {t > got && <Sock x={mix(360, 1750, pr(t, got, got + 1.25, (x) => x))} y={330 + sn(t, 0.8) * 46} a={t * 300} />}
         <Gust t={t} way={[[got - 0.1, 400, 760], [got + 0.3, 760, 380], [got + 0.7, 1200, 330], [got + 1.1, 1600, 500]]} leaves={9} />
       </Ter>
@@ -373,7 +394,7 @@ const S10: React.FC<{t: number}> = ({t}) => {
       behind={t < burst + 0.25 ? <Who t={t} name="meenu" x={SHEET} pose={[[0, 'stand'], [laugh, 'laugh']]} /> : null}>
       <Thing t={t} id="bucket" x={BUCKET} y={985} w={190} a={12 * sn(t - buck, 0.7) * (t > buck ? Math.exp(-(t - buck) * 2.2) : 0)} />
       <Seek t={t} at={-9} open={nose + 0.9} />
-      {t >= burst + 0.25 && <Who t={t} name="meenu" x={SHEET} pose={[[0, 'laugh'], [found, 'stand'], [found + 1.3, 'laugh']]} flip={[[0, false], [found + 1.3, true]]} mood="laugh" hop={[found, found + 0.6]} />}
+      {t >= burst + 0.25 && <Hops t={t} at={[found + 0.1, found + 0.7]} high={70} x={SHEET}><Who t={t} name="meenu" x={SHEET} pose={[[0, 'laugh'], [found, 'stand'], [found + 1.3, 'laugh']]} flip={[[0, false], [found + 1.3, true]]} mood="laugh" shade={0} /></Hops>}
       <Animal t={t} id={[[0, 'dog_sit'], [quiet, 'dog_tilt'], [burst, 'dog_sit']]} walk={[[buck, 1670], [buck + 0.8, 1440]]} flip hop={[burst + 0.1, found + 0.2]} />
       {t > found && <Sock x={mix(620, 1410, sq)} y={mix(300, 778, sq * sq) - Math.sin(sq * Math.PI) * 120} a={mix(-500, -8, sq) + (sq >= 1 ? sn(t, 1.3) * 3 : 0)} />}
       <Gust t={t} leaves={4} way={[[kite - 0.5, 1700, 480], [kite + 0.1, 1420, 640], [buck - 0.3, 1100, 560], [buck + 0.2, 820, 800], [sheet - 0.2, 900, 640]]} />
