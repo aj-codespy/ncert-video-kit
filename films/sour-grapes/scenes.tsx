@@ -17,6 +17,30 @@ const Shafts: React.FC<{t: number; o?: number; x?: number}> = ({t, o = 0.12, x =
   </g>
 );
 
+/* wedding fireworks: bursts that bloom and fade, again and again (a function of t only) */
+const Fireworks: React.FC<{t: number; spots: [number, number, string][]; every?: number; R?: number}> = ({t, spots, every = 1.5, R = 90}) => (
+  <g strokeLinecap="round">
+    {spots.map(([x, y, c], i) => {
+      const p = (((t + i * (every / spots.length)) % every) + every) % every / every;
+      const r = R * eo(cl(p * 1.4)),
+        o = 1 - cl((p - 0.35) / 0.65);
+      return (
+        <g key={i} opacity={o}>
+          <circle cx={x} cy={y} r={r * 0.5} fill={c} opacity={0.25 * (1 - p)} />
+          {[...Array(12)].map((_, k) => {
+            const g = (k / 12) * Math.PI * 2 + i;
+            return <path key={k} d={`M${x + Math.cos(g) * r * 0.55} ${y + Math.sin(g) * r * 0.55 + p * 20}L${x + Math.cos(g) * r} ${y + Math.sin(g) * r + p * 30}`} stroke={c} strokeWidth={7} />;
+          })}
+          {[...Array(12)].map((_, k) => {
+            const g = (k / 12) * Math.PI * 2 + i + 0.26;
+            return <circle key={'d' + k} cx={x + Math.cos(g) * r * 0.8} cy={y + Math.sin(g) * r * 0.8 + p * 40} r={4} fill="#fffbe8" />;
+          })}
+        </g>
+      );
+    })}
+  </g>
+);
+
 /* ===== 0  For two and a half thousand years, the fox has been called a liar ... The fox had no idea. ===== */
 const DX = 1410; // the dock stands on the right, in front of the rail
 const Dock: React.FC<{front?: boolean}> = ({front}) =>
@@ -44,9 +68,10 @@ const S0: React.FC<T> = ({t}) => {
     had = wd(0, 'had');
   const v = knock(
     fly(t, [
-      [0, 1060, 540, 1.04],
-      [liar - 0.3, 1060, 560, 1.1],
-      [liar + 0.4, 1120, 600, 1.2],
+      [0, 1340, 650, 1.45],
+      [1.6, 1320, 640, 1.4],
+      [liar - 0.35, 1250, 620, 1.3],
+      [liar + 0.3, 1100, 580, 1.12],
       [notR, 1260, 680, 1.36],
       [truth, 1300, 700, 1.5],
       [LE(0) + 0.8, 1330, 690, 1.58],
@@ -183,29 +208,39 @@ const S2: React.FC<T> = ({t}) => {
   const [tx, ty] = mAt('meher_proud', MX, MY, MH, 250, 1400),
     [ux, uy] = mAt('meher_proud', MX, MY, MH, 420, 1400);
   const [fx, fy] = mAt('meher_proud', MX, MY, MH, 312, 220);
+  const wed = wd(2, 'wedding'),
+    pal = wd(2, 'palace');
   const v = fly(t, [
-    [L(2) - 0.4, 260, 420, 1.5],
-    [jai, 300, 430, 1.45],
-    [jai + 1.2, 900, 600, 1.04],
-    [gold - 0.2, 1000, 640, 1.08],
-    [gold + 0.4, MX, MY - 60, 1.55],
-    [hurt, MX, MY - 50, 1.6],
-    [perf - 0.35, MX, MY - 60, 1.58],
+    [L(2) - 0.4, 300, 360, 1.55],
+    [wed, 320, 370, 1.5],
+    [pal + 0.5, 820, 560, 1.06],
+    [jai + 0.6, 900, 600, 1.04],
+    [gold - 0.2, 960, 620, 1.1],
+    [gold + 0.5, MX, 640, 1.28],
+    [hurt, MX, 650, 1.3],
+    [perf - 0.35, MX, 640, 1.3],
     [perf, fx, fy + 30, 1.58],
     [LE(2) + 0.8, fx, fy + 40, 1.6],
   ]);
   const squeeze = t > hurt ? 1 + 0.06 * Math.abs(sn(t, 0.5)) : 1;
-  const mood = t > perf ? 'grin' : t > pun ? 'wince' : t > jai + 0.8 ? 'calm' : 'happy';
+  const mood = t > perf ? 'grin' : t > pun ? 'wince' : t > hurt ? 'shock' : t > bday ? 'calm' : 'happy';
   return (
     <g>
       <Paint />
       <Place id="suite" v={v} d={1}>
         <Glow x={250} y={420} r={500} c="#fff1c0" o={0.5 + 0.1 * sn(t, 3)} />
-        {/* the sunset sparkles on the palace in the window */}
+        {/* the sunset sparkles on the palace in the window; the wedding fireworks go up behind it */}
         <Sparks t={t} n={8} x={120} y={260} w={260} h={300} r={12} c="#fff7d8" />
+        <clipPath id="suiteSky">
+          <path d="M150 420V240Q156 176 206 152Q250 134 284 156Q312 180 322 240L330 300Q360 330 384 340V420Z" />
+        </clipPath>
+        <g clipPath="url(#suiteSky)">
+          <Fireworks t={t} spots={[[212, 228, '#ff5aa5'], [262, 190, '#ffc93a'], [190, 312, '#5ab8ff'], [240, 268, '#ff8a3a']]} every={1.6} R={52} />
+        </g>
         <Shadow x={MX - 40} y={MY + 4} w={420} />
         <Meher t={t} x={MX} y={MY} h={MH} mood={mood as any} lx={t > perf ? 0 : -0.3} sq={t > hurt && t < perf ? 0.006 * sn(t, 0.3) : 0} />
         {/* her toes in the new sandals peep out under the hem */}
+        {t > gold && t < hurt && <Sparks t={t} n={6} x={tx - 120} y={ty - 90} w={ux - tx + 240} h={100} r={16} c="#fff6c0" />}
         <g transform={`translate(${tx} ${ty}) scale(${0.6 * squeeze} .6)`}>
           <Sandal t={t} x={-30} y={0} flip shine={t > gold ? 1 : 0} hurt={t > hurt ? 1 : 0} />
         </g>
@@ -230,7 +265,7 @@ const S2: React.FC<T> = ({t}) => {
       <Pop t={t} a={jai} b={gold - 0.3} x={560} y={170} s={96} c="#ffffff" edge={PINK} r={-3}>
         Jaipur
       </Pop>
-      <Pop t={t} a={pun} b={perf - 0.1} x={960} y={180} s={100} c="#ff5a5a" edge="#fffaf0" r={-3}>
+      <Pop t={t} a={pun} b={perf - 0.1} x={1370} y={250} s={110} c="#ff5a5a" edge="#fffaf0" r={-3}>
         OUCH
       </Pop>
       <Pop t={t} a={perf} x={1400} y={300} s={110} c={GOLD} edge={NAVY} r={4}>
@@ -239,6 +274,21 @@ const S2: React.FC<T> = ({t}) => {
     </g>
   );
 };
+
+/* the little marble-topped side table with gilded legs, where Mum's photo stands */
+const Vanity: React.FC<{x: number; y: number}> = ({x, y}) => (
+  <g transform={`translate(${x} ${y})`} strokeLinejoin="round">
+    <ellipse cx={0} cy={102} rx={150} ry={14} fill="#6a2a3a" opacity=".22" />
+    {[-1, 1].map((d) => (
+      <path key={d} d={`M${d * 118} 40Q${d * 140} 70 ${d * 112} 98L${d * 128} 100Q${d * 152} 70 ${d * 134} 40Z`} fill="url(#gGold)" stroke={INK} strokeWidth={5} />
+    ))}
+    <path d="M-132 4H132V44Q0 60 -132 44Z" fill="#f4e6d0" stroke={INK} strokeWidth={5} />
+    <path d="M-110 14H110" stroke="#d9a441" strokeWidth={4} />
+    <circle cx={0} cy={30} r={8} fill="url(#gGold)" stroke={INK} strokeWidth={3} />
+    <rect x={-150} y={-16} width={300} height={22} rx={9} fill="url(#gMarble)" stroke={INK} strokeWidth={5} />
+    <path d="M-130 -9H40" stroke="#fff" strokeWidth={4} opacity=".8" strokeLinecap="round" />
+  </g>
+);
 
 /* ===== 3  Her mother chose her dress ... she defends them like a lawyer. Why? ===== */
 const S3: React.FC<T> = ({t}) => {
@@ -285,11 +335,8 @@ const S3: React.FC<T> = ({t}) => {
       <Place id="suite" v={v} d={1}>
         <Glow x={945} y={520} r={340} c="#fff6dc" o={0.4} />
         {/* the dressing table with Mum's photo, by the chair */}
-        <g transform="translate(470 905)">
-          <path d="M-120 0H120L104 100H-104Z" fill="url(#gWood)" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
-          <rect x={-136} y={-14} width={272} height={22} rx={8} fill="#f6e4c8" stroke={INK} strokeWidth={5} />
-        </g>
-        <MumFrame x={470} y={790} s={0.62 * popIn(t, mum, 0.4) + (t < mum ? 0 : 0)} a={-4 + sn(t, 3) * 1.5} />
+        <Vanity x={470} y={905} />
+        <MumFrame x={470} y={804} s={0.62 * popIn(t, mum, 0.4)} a={-4 + sn(t, 3) * 1.5} />
         <Bow a={[MX - 120, MY - 360]} c={[620, 560]} b={[520, 700]} p={pr(t, mum + 0.2, mum + 0.8) * (1 - pr(t, comp + 1.6, comp + 2))} col={ROYAL} w={12} />
         <Shadow x={MX} y={MY + 4} w={380} />
         {arg ? (
@@ -300,12 +347,12 @@ const S3: React.FC<T> = ({t}) => {
         {[0, 1, 2, 3].map(grumble)}
         {/* pink, pinker, pinkest */}
         {t > pink - 0.1 && t < say + 0.2 && (
-          <g transform={`translate(1230 470) scale(${popIn(t, pink - 0.1) * (1 - pr(t, say - 0.1, say + 0.2))})`}>
+          <g transform={`translate(1330 640) scale(${popIn(t, pink - 0.1) * (1 - pr(t, say - 0.1, say + 0.2))})`}>
             {['#ff9ec6', '#ff5aa5', '#ff1e86'].map((c, i) => (
-              <g key={i} transform={`translate(${(i - 1) * 170} ${i * -26}) rotate(${(i - 1) * 6})`}>
-                <rect x={-70} y={-90} width={140} height={180} rx={16} fill="#fffaf0" stroke={INK} strokeWidth={5} />
-                <rect x={-54} y={-74} width={108} height={100} rx={10} fill={c} />
-                <Txt x={0} y={66} s={i === 2 ? 26 : 30} c={NAVY}>
+              <g key={i} transform={`translate(${(i - 1) * 178} ${i * -26}) rotate(${(i - 1) * 6})`}>
+                <rect x={-82} y={-96} width={164} height={192} rx={16} fill="#fffaf0" stroke={INK} strokeWidth={5} />
+                <rect x={-64} y={-78} width={128} height={104} rx={10} fill={c} />
+                <Txt x={0} y={70} s={34} c={NAVY}>
                   {['pink', 'pinker', 'pinkest'][i]}
                 </Txt>
               </g>
@@ -354,8 +401,8 @@ const S4: React.FC<T> = ({t}) => {
       [L(4) - 0.4, 960, 540, 1.5],
       [two + 0.5, 960, 540, 1.12],
       [grand, 900, 560, 1.1],
-      [choose, 640, 520, 1.3],
-      [fire, 1280, 520, 1.3],
+      [choose, 720, 520, 1.2],
+      [fire, 1200, 520, 1.2],
       [leon - 0.1, 960, 560, 1.05],
       [cog, 960, 540, 1.08],
       [LE(4) + 0.8, 960, 520, 1.16],
@@ -379,6 +426,14 @@ const S4: React.FC<T> = ({t}) => {
         <Sparks t={t} n={14} x={100} y={100} w={1700} h={800} r={14} c="#fffbe8" />
       </Layer>
       <Layer v={v}>
+        {/* Meher herself, below the two thoughts that fight over her head */}
+        {t > fire - 0.1 && t < leon - 0.2 ? (
+          <Meher t={t} id="meher_wince" x={960} y={1150} h={600} mood="wince" a={sn(t, 0.4) * 1.5} />
+        ) : t > itch - 0.1 ? (
+          <Meher t={t} id="meher_wince" x={960} y={1150} h={600} mood="cross" a={Math.sin(t * 40) * 0.8} />
+        ) : (
+          <Meher t={t} id="meher_think" x={960} y={1150} h={600} mood={t > leon ? 'cross' : t > choose ? 'sly' : 'think'} lx={t > fire ? 0.8 : t > choose - 0.2 ? -0.8 : 0} ly={-0.8} />
+        )}
         {/* I choose well */}
         <Thought t={t} x={L2} y={470} w={460} h={340} s={1 + (t > choose && t < choose + 0.6 ? 0.06 * Math.sin((t - choose) * 10) : 0)} seed={1}>
           <Glow x={0} y={-10} r={170} c="#fff0a0" o={0.6} />
@@ -425,7 +480,7 @@ const S4: React.FC<T> = ({t}) => {
       </Layer>
       {/* "cognition" means a thought */}
       {t > grand - 0.1 && t < choose && (
-        <g transform={`translate(960 860) scale(${popIn(t, grand - 0.1) * (1 - pr(t, choose - 0.25, choose))})`}>
+        <g transform={`translate(1480 940) scale(${popIn(t, grand - 0.1) * (1 - pr(t, choose - 0.25, choose))})`}>
           <Card x={0} y={0} s={58}>
             cognition = a thought
           </Card>
@@ -433,7 +488,7 @@ const S4: React.FC<T> = ({t}) => {
       )}
       {/* the name plate */}
       {t > leon - 0.1 && (
-        <g transform={`translate(960 ${mix(1260, 860, popIn(t, leon - 0.1, 0.5))})`}>
+        <g transform={`translate(430 ${mix(1260, 940, popIn(t, leon - 0.1, 0.5))}) scale(.85)`}>
           <rect x={-380} y={-84} width={760} height={168} rx={20} fill="url(#gGold)" stroke={INK} strokeWidth={7} />
           <rect x={-356} y={-62} width={712} height={124} rx={12} fill="#fff7dc" stroke="#a8650e" strokeWidth={3} />
           <Txt x={0} y={-4} s={54} c={NAVY}>
@@ -444,7 +499,9 @@ const S4: React.FC<T> = ({t}) => {
           </Txt>
         </g>
       )}
-      <Itch t={t} x={960} y={500} r={180} on={t > itch - 0.05 ? 1 - pr(t, itch + 2, itch + 2.6) : 0} />
+      <Layer v={v}>
+        <Itch t={t} x={895} y={650} r={140} on={t > itch - 0.05 ? 1 - pr(t, itch + 2, itch + 2.6) : 0} />
+      </Layer>
       <Pop t={t} a={cog} x={960} y={150} s={100} c="#ffffff" edge={PINK} r={-2}>
         cognitive dissonance
       </Pop>
@@ -466,7 +523,7 @@ const S5: React.FC<T> = ({t}) => {
     [L(5) - 0.4, 960, 760, 1.3],
     [ways + 0.4, 960, 580, 1.02],
     [beh, 760, 580, 1.1],
-    [back_ + 0.4, 720, 570, 1.12],
+    [back_ + 0.4, 830, 570, 1.12],
     [bel, 1160, 540, 1.1],
     [grapes + 0.5, 1200, 520, 1.12],
     [feet, 800, 600, 1.06],
@@ -483,16 +540,25 @@ const S5: React.FC<T> = ({t}) => {
       <Layer v={v}>
         {/* the glowing road that forks */}
         <g fill="none" strokeLinecap="round">
-          <path d="M960 1200C960 950 960 860 960 820C960 720 760 680 420 650" stroke="#fff" strokeWidth={130} opacity=".5" />
-          <path d="M960 1200C960 950 960 860 960 820C960 720 1160 680 1500 650" stroke="#fff" strokeWidth={130} opacity=".5" />
-          <path d="M960 1200C960 950 960 860 960 820C960 720 760 680 420 650" stroke="#ffe3a0" strokeWidth={96} />
-          <path d="M960 1200C960 950 960 860 960 820C960 720 1160 680 1500 650" stroke="#ffd0e4" strokeWidth={96} />
-          <path d="M960 1200V820" stroke="#fff6dc" strokeWidth={96} />
-          <path d="M960 1190V840" stroke="#fff" strokeWidth={8} strokeDasharray="30 40" strokeDashoffset={-t * 60} />
+          <path d="M960 850C960 720 760 680 420 650" stroke="#fff" strokeWidth={130} opacity=".5" />
+          <path d="M960 850C960 720 1160 680 1500 650" stroke="#fff" strokeWidth={130} opacity=".5" />
+          <path d="M600 1240C800 1080 890 960 894 830H1026C1030 960 1120 1080 1320 1240Z" fill="#fff" opacity=".5" />
+          <path d="M960 850C960 720 760 680 420 650" stroke="#ffe3a0" strokeWidth={96} />
+          <path d="M960 850C960 720 1160 680 1500 650" stroke="#ffd0e4" strokeWidth={96} />
+          <path d="M660 1240C830 1080 905 960 912 820C930 790 990 790 1008 820C1015 960 1090 1080 1260 1240Z" fill="#ffdcc0" />
+          <path d="M960 1240V840" stroke="#fff" strokeWidth={9} strokeDasharray="30 40" strokeDashoffset={-t * 60} />
         </g>
         {/* Meher at the fork, deciding */}
         <Shadow x={960} y={1064} w={240} />
-        <Meher t={t} id="meher_think" x={960} y={1060} h={440} mood={t > feet ? 'sly' : 'think'} lx={t > bel ? 0.9 : t > beh ? -0.9 : 0} ly={-0.4} seed={0.7} />
+        {t > beh - 0.1 && t < bel - 0.1 ? (
+          <Meher t={t} id="meher_argue" x={960} y={1060} h={440} flip mood="talk" a={sn(t, 0.8) * 1} seed={0.7} />
+        ) : t > bel - 0.1 && t < feet - 0.1 ? (
+          <Meher t={t} id="meher_argue" x={960} y={1060} h={440} mood="sly" a={sn(t, 0.8) * 1} seed={0.7} />
+        ) : t > feet - 0.1 && t < cheap - 0.1 ? (
+          <Meher t={t} id="meher_wince" x={960} y={1060} h={440} mood="wince" seed={0.7} />
+        ) : (
+          <Meher t={t} id="meher_think" x={960} y={1060} h={440} mood={t > cheap ? 'sly' : 'think'} lx={t > cheap ? 0.9 : 0} ly={-0.4} seed={0.7} />
+        )}
         {/* the left road: take them back */}
         <g transform="translate(520 480)">
           <rect x={-8} y={-10} width={16} height={130} fill="url(#gWood)" stroke={INK} strokeWidth={4} />
@@ -517,7 +583,7 @@ const S5: React.FC<T> = ({t}) => {
           </Txt>
         </g>
         {t > pain - 0.1 && (
-          <Thought t={t} x={1230} y={320} w={360} h={250} s={popIn(t, pain - 0.1) * (1 - 0.3 * float)} seed={3}>
+          <Thought t={t} x={1230} y={320} w={400} h={260} s={popIn(t, pain - 0.1) * (1 - 0.3 * float)} seed={3}>
             <g transform="translate(0 -6) scale(.7)">
               <Sandal t={t} x={0} y={20} shine={1} />
               <path d="M-50 -60L-34 -84L-16 -64L0 -88L16 -64L34 -84L50 -60Z" fill="url(#gGold)" stroke={INK} strokeWidth={5} transform="translate(-10 -20)" />
@@ -540,7 +606,7 @@ const S5: React.FC<T> = ({t}) => {
               <ellipse key={i} cx={70 + i * 18} cy={-34 + i * 3} rx={11} ry={9} fill="#c4bed0" stroke={INK} strokeWidth={4} />
             ))}
             <path d="M-90 -120Q-70 -150 -40 -150" stroke="#fff" strokeWidth={8} opacity=".5" fill="none" strokeLinecap="round" />
-            <Txt x={-10} y={-60} s={36} c="#4a4060">
+            <Txt x={-46} y={-64} s={36} c="#4a4060">
               10 t
             </Txt>
           </g>
@@ -583,12 +649,12 @@ const S6: React.FC<T> = ({t}) => {
     quarter = wd(6, 'quarter');
   const v = fly(t, [
     [L(6) - 0.4, 960, 540, 1.04],
-    [nine, 1000, 360, 1.2],
-    [stud, 1300, 560, 1.3],
-    [onto - 0.3, 1150, 600, 1.5],
-    [off + 0.5, 1180, 600, 1.52],
-    [pegs, 1520, 600, 1.5],
-    [LE(6) + 0.8, 1500, 600, 1.55],
+    [nine, 900, 420, 1.2],
+    [stud, 1400, 560, 1.3],
+    [onto - 0.3, 1470, 520, 1.46],
+    [off + 0.5, 1475, 515, 1.48],
+    [pegs, 1480, 510, 1.5],
+    [LE(6) + 0.8, 1470, 505, 1.55],
   ]);
   const mins = pr(t, hour, LE(6), lin) * 60; // an hour goes by on the clock
   const on = pr(t, onto, onto + 1.2, lin),
@@ -610,7 +676,7 @@ const S6: React.FC<T> = ({t}) => {
         {/* the clock runs through an hour */}
         <ClockFace x={1462} y={238} r={52} h={3} m={mins} ring="#7a4a22" />
         {/* the year, on a calendar pinned to the panelling */}
-        <g transform={`translate(1000 170) scale(${0.8 * popIn(t, nine - 0.2)})`}>
+        <g transform={`translate(770 300) scale(${0.8 * popIn(t, nine - 0.2) * (1 - pr(t, onto - 0.6, onto - 0.2))})`}>
           <rect x={-90} y={-70} width={180} height={150} rx={10} fill="#fffaf0" stroke={INK} strokeWidth={5} />
           <rect x={-90} y={-70} width={180} height={44} rx={10} fill="#d23a4a" stroke={INK} strokeWidth={5} />
           <Txt x={0} y={46} s={58} c={NAVY}>
@@ -622,7 +688,7 @@ const S6: React.FC<T> = ({t}) => {
           <rect x={0} y={-200} width={2200} height={TY - 4 + 200} />
         </clipPath>
         <g clipPath="url(#behindTable)">
-          <Fox t={t} x={TX + 560} y={TY + 110} h={280} flip nose={t > hour ? 18 + sn(t, 2.2) * 4 : 6} />
+          <Fox t={t} x={TX + 560} y={TY + 410 - 300 * pr(t, stud - 0.4, stud + 0.1, back)} h={280} flip nose={t > hour ? 18 + sn(t, 2.2) * 4 : 6} />
         </g>
         {/* the tray and spools */}
         <g transform={`translate(${TX + 40} ${TY + 4}) scale(1.5)`}>
@@ -700,6 +766,7 @@ const S7: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="lab" v={v} d={1}>
+        <ClockFace x={1462} y={238} r={52} h={4} m={5} ring="#7a4a22" />
         <Glow x={460} y={500} r={420} c="#fff6d8" o={0.6 * pr(t, wait - 0.2, wait + 0.4)} />
         {/* a door ajar in the panelled wall, with someone waiting outside: we only see their shadow on the glass */}
         <g transform="translate(470 860)" strokeLinejoin="round">
@@ -712,8 +779,8 @@ const S7: React.FC<T> = ({t}) => {
             <path d="M-70 -240Q-70 -296 -26 -296Q18 -296 18 -240Z" fill="#9aa8c0" opacity={0.6 * pr(t, wait - 0.2, wait + 0.3)} />
             <circle cx={40} cy={-220} r={10} fill="url(#gGold)" stroke={INK} strokeWidth={3} />
           </g>
-          <rect x={-110} y={-500} width={220} height={40} rx={8} fill="#fffaf0" stroke={INK} strokeWidth={4} />
-          <Txt x={0} y={-470} s={26} c={NAVY}>
+          <rect x={-120} y={-508} width={240} height={50} rx={8} fill="#fffaf0" stroke={INK} strokeWidth={4} />
+          <Txt x={0} y={-471} s={32} c={NAVY}>
             WAITING
           </Txt>
         </g>
@@ -722,9 +789,13 @@ const S7: React.FC<T> = ({t}) => {
         {t > tell && (
           <g transform={`translate(800 520) scale(${popIn(t, tell + 0.3) * (1 - pr(t, twenty - 0.3, twenty))})`}>
             <path d="M-140 -60H140Q160 -60 160 -40V40Q160 60 140 60H60L110 110L10 60H-140Q-160 60 -160 40V-40Q-160 -60 -140 -60Z" fill="#fff" stroke={INK} strokeWidth={6} strokeLinejoin="round" transform="scale(-1.3 1)" />
-            <Txt x={0} y={18} s={t > fun ? 50 : 40} c={PINK}>
-              {t > fun ? 'It was FUN!' : '...'}
-            </Txt>
+            {t > fun ? (
+              <Txt x={0} y={18} s={50} c={PINK}>
+                It was FUN!
+              </Txt>
+            ) : (
+              [-1, 0, 1].map((k) => <circle key={k} cx={k * 50} cy={-Math.max(0, Math.sin((t - tell) * 7 - k * 0.9)) * 16} r={15} fill={PINK} />)
+            )}
           </g>
         )}
         {/* the pay arrives on the table */}
@@ -802,6 +873,7 @@ const S8: React.FC<T> = ({t}) => {
     <g>
       <Paint />
       <Place id="lab" v={v} d={1}>
+        <ClockFace x={1462} y={238} r={52} h={4} m={30} ring="#7a4a22" />
         {!board && (
           <g>
             {/* the two piles look at each other */}
@@ -811,7 +883,7 @@ const S8: React.FC<T> = ({t}) => {
               <rect x={0} y={-200} width={2200} height={TY - 4 + 200} />
             </clipPath>
             <g clipPath="url(#behindTable8)">
-              <Fox t={t} x={1560} y={TY + 110} h={280} flip nose={t > later ? 14 : 4} />
+              <Fox t={t} x={1530} y={TY + 110} h={280} flip nose={t > later ? 14 : 4} />
             </g>
             {t > later && (
               <g transform={`translate(1110 420) scale(${popIn(t, later)})`}>
@@ -825,7 +897,7 @@ const S8: React.FC<T> = ({t}) => {
       </Place>
       {board && (
         <Layer v={v}>
-          <rect x={-200} y={-200} width={2320} height={1480} fill="#fff6e6" opacity={0.5} />
+          <rect x={-200} y={-200} width={2320} height={1480} fill="#fff6e6" opacity={0.22} />
           {/* the rating board, on an easel in the lab */}
           <g strokeLinejoin="round">
             <path d="M560 1000L700 300M1360 1000L1220 300" stroke="#7a4a22" strokeWidth={24} strokeLinecap="round" />
@@ -991,8 +1063,8 @@ const S10: React.FC<T> = ({t}) => {
     [paid, 1240, 760, 1.3],
     [job - 0.6, 1100, 640, 1.06],
     [every - 0.2, 1100, 660, 1.06],
-    [every + 0.5, 1240, 780, 1.4],
-    [LE(10) + 0.8, 1300, 800, 1.45],
+    [every + 0.5, 1250, 670, 1.3],
+    [LE(10) + 0.8, 1300, 660, 1.34],
   ]);
   const stepping = t > every;
   const steps = stepping ? Math.floor((t - every) / 0.62) : 0;
@@ -1005,17 +1077,16 @@ const S10: React.FC<T> = ({t}) => {
       <Place id="suite" v={v} d={1}>
         <Glow x={1180} y={500} r={500} c="#fff4d8" o={0.4} />
         {/* Mum's photo on the dressing table again */}
-        <g transform="translate(470 905)">
-          <path d="M-120 0H120L104 100H-104Z" fill="url(#gWood)" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
-          <rect x={-136} y={-14} width={272} height={22} rx={8} fill="#f6e4c8" stroke={INK} strokeWidth={5} />
-        </g>
-        <MumFrame x={470} y={790} s={0.62} a={-4} />
+        <Vanity x={470} y={905} />
+        <MumFrame x={470} y={804} s={0.62} a={-4} />
         <Bow a={[MX - 130, MY - 380]} c={[820, 380]} b={[540, 700]} p={pr(t, mum - 0.2, mum + 0.5) * (1 - pr(t, job - 0.8, job - 0.4))} col={ROYAL} w={14} />
         <Shadow x={MX} y={MY + 4} w={380} />
         {stepping ? (
           <Meher t={t} id="meher_wince" x={MX + steps * 22} y={MY - Math.sin(stepP * Math.PI) * 16} h={MH} mood="wince" a={Math.sin(stepP * Math.PI * 2) * 3} />
+        ) : t > none && t < blame - 0.1 ? (
+          <Meher t={t} id="meher_think" x={MX} y={MY} h={MH} mood={t > paid ? 'sly' : 'think'} lx={0.3} ly={0.8} />
         ) : (
-          <Meher t={t} x={MX} y={MY} h={MH} mood={t > blame ? 'grin' : t > dress ? 'calm' : 'sly'} lx={t < none ? -0.7 : 0.2} ly={t > none && t < blame ? 0.8 : 0} />
+          <Meher t={t} x={MX} y={MY} h={MH} mood={t > blame ? 'grin' : t > dress ? 'calm' : 'sly'} lx={t < none ? -0.7 : 0.2} />
         )}
         {!stepping && (
           <g transform={`translate(${tx} ${ty}) scale(.42)`}>
@@ -1075,7 +1146,7 @@ const S11: React.FC<T> = ({t}) => {
     [L(11) - 0.4, 960, 470, 1.06],
     [shop, 1400, 560, 1.18],
     [eight, 1500, 560, 1.22],
-    [tw - 0.2, 960, 400, 1.3],
+    [tw - 0.2, 1010, 400, 1.3],
     [minute, 960, 460, 1.1],
     [LE(11) + 0.8, 1080, 520, 1.02],
   ]);
@@ -1151,7 +1222,8 @@ const S12: React.FC<T> = ({t}) => {
     changes = wd(12, 'changes'),
     mist = wd(12, 'mistakes'),
     fix = wd(12, 'fix'),
-    cons = wd(12, 'consistent');
+    cons = wd(12, 'consistent'),
+    sens = wd(12, 'Sensible');
   const MX = 760,
     MY = 1060,
     MH = 800;
@@ -1167,12 +1239,14 @@ const S12: React.FC<T> = ({t}) => {
   const [hx, hy] = mAt('meher_think', MX, MY, MH, 286, 150);
   const frozen = t > itch + 0.7;
   const peek = pr(t, hello - 0.2, hello + 0.4, back);
-  const rewrite = pr(t, changes + 0.3, changes + 0.9);
+  const rewrite = pr(t, sens - 0.3, sens + 0.3),
+    fixW = pr(t, fix - 0.2, fix + 0.3);
   const join = pr(t, cons - 0.2, cons + 0.5, back);
   return (
     <g>
       <Paint />
       <Place id="lobby" v={v} d={1}>
+        <ClockFace x={960} y={373} r={58} h={7} m={47} />
         <Glow x={hx} y={hy} r={400} c="#fff6d8" o={0.5} />
         {/* the fox peeks out from behind the pillar, and slinks off */}
         <clipPath id="pillar">
@@ -1194,22 +1268,22 @@ const S12: React.FC<T> = ({t}) => {
         <Itch t={t} x={hx} y={hy} r={150} on={t > notice - 0.1 ? (frozen ? 1 - pr(t, itch + 0.7, itch + 1.2) : 1) : 0} />
         {/* the thought she rewrites */}
         {t > changes - 0.3 && (
-          <Thought t={t} x={mix(1240, 1200, join)} y={330} w={500} h={260} s={popIn(t, changes - 0.3)} tail={[-260, 140]} seed={5}>
+          <Thought t={t} x={mix(1240, 1200, join)} y={330} w={560} h={280} s={popIn(t, changes - 0.3)} tail={[-280, 150]} seed={5}>
             {rewrite < 0.5 ? (
-              <Txt x={0} y={14} s={48} c={NAVY} o={1 - rewrite * 2}>
+              <Txt x={0} y={14} s={52} c={NAVY} o={1 - rewrite * 2}>
                 I choose well
               </Txt>
             ) : (
               <g opacity={(rewrite - 0.5) * 2}>
-                <Txt x={0} y={-12} s={40} c={ROYAL}>
+                <Txt x={0} y={-14} s={42} c={ROYAL}>
                   sensible people
                 </Txt>
-                <Txt x={0} y={42} s={48} c="#3cae6a">
-                  fix mistakes
+                <Txt x={0} y={44} s={48} c={fixW > 0.5 ? '#3cae6a' : '#e0562f'} o={Math.abs(fixW - 0.5) * 2}>
+                  {fixW > 0.5 ? 'fix them' : 'make mistakes'}
                 </Txt>
               </g>
             )}
-            {t > changes + 0.3 && t < changes + 1.0 && <Sparks t={t} n={8} x={-220} y={-60} w={440} h={120} r={18} c="#ffe066" />}
+            {((t > sens - 0.1 && t < sens + 0.6) || (t > fix && t < fix + 0.7)) && <Sparks t={t} n={8} x={-220} y={-60} w={440} h={120} r={18} c="#ffe066" />}
           </Thought>
         )}
         {t > fix - 0.2 && (
@@ -1245,26 +1319,37 @@ const S13: React.FC<T> = ({t}) => {
     sci = wd(13, 'Scientists'),
     real = wd(13, 'real');
   const lawn = t > dance - 0.25;
-  const atShop = t > box - 0.9 && !lawn;
+  const atShop = t > box - 0.35 && !lawn;
   const run = t - L(13);
   const vRun = fly(t, [
     [L(13) - 0.4, 960, 600, 1.15],
-    [box - 0.9, 960, 560, 1.1],
+    [box - 0.35, 960, 560, 1.1],
   ]);
   const vShop = fly(t, [
-    [box - 0.9, 1640, 720, 1.4],
-    [dance, 1600, 740, 1.5],
+    [box - 0.35, 1500, 690, 1.38],
+    [dance, 1490, 710, 1.45],
   ]);
   const vLawn = fly(t, [
-    [dance - 0.25, 1080, 800, 1.5],
-    [flat + 0.4, 1000, 700, 1.25],
+    [dance - 0.25, 1110, 650, 1.3],
+    [flat + 0.4, 1020, 660, 1.22],
     [sci, 960, 660, 1.2],
     [LE(13) + 0.8, 960, 650, 1.24],
   ]);
   const [hx, hy] = mAt('meher_run', 900, 1040, 780, 1075, 350);
-  const beat = (t - dance) / 0.45,
-    spin = Math.floor(beat) % 2 ? -1 : 1,
-    turn = 1 - 0.5 * Math.max(0, 1 - (beat % 1) * 5);
+  // the dance: a new move on every beat, a little spin between moves
+  const beat = Math.max(0, (t - dance) / 0.55),
+    move = Math.floor(beat) % 4,
+    bp = beat % 1,
+    hop = t > dance ? Math.abs(Math.sin(bp * Math.PI)) * 30 : 0,
+    turn = t > dance ? 1 - 0.6 * Math.max(0, 1 - bp * 5) : 1;
+  const dId = t < dance || move % 2 ? 'meher_proud' : 'meher_think',
+    dFlip = t > dance && move === 2;
+  const DX = 1100,
+    DY = 1000,
+    DH = 700;
+  const [ax, ay] = mAt(dId, DX, DY, DH, dId === 'meher_think' ? 230 : 250, dId === 'meher_think' ? 1398 : 1405, dFlip),
+    [bx, by] = mAt(dId, DX, DY, DH, dId === 'meher_think' ? 410 : 420, dId === 'meher_think' ? 1398 : 1405, dFlip);
+  const [hdx, hdy] = mAt(dId, DX, DY, DH, dId === 'meher_think' ? 286 : 312, 185, dFlip);
   return (
     <g>
       <Paint />
@@ -1290,6 +1375,7 @@ const S13: React.FC<T> = ({t}) => {
       {atShop && (
         <g>
           <Place id="lobby" v={vShop} d={1}>
+            <ClockFace x={960} y={373} r={58} h={7} m={58} />
             <Glow x={1800} y={640} r={320} c="#fff3c0" o={0.8} />
             <g transform="translate(1600 880)">
               <path d="M-300 0H300V220H-300Z" fill="url(#gWood)" stroke={INK} strokeWidth={7} />
@@ -1320,21 +1406,16 @@ const S13: React.FC<T> = ({t}) => {
             {[...Array(18)].map((_, i) => (
               <Glow key={i} x={[530, 645, 750, 860, 965, 1080, 1190, 1290, 1530, 1600, 1670, 1780, 690, 840, 1000, 1160, 1300, 1420][i]} y={[115, 120, 118, 110, 105, 98, 90, 85, 190, 200, 205, 195, 232, 240, 238, 225, 215, 200][i]} r={30 + 8 * sn(t, 1.2, i * 0.17)} c="#fff2b0" o={0.7} />
             ))}
-            <Shadow x={1100} y={1004} w={360} />
-            <g transform={`translate(1100 0) scale(${t > dance ? turn : 1} 1) translate(-1100 0)`}>
-              <Meher t={t} x={1100} y={1000 - (t > dance ? Math.abs(Math.sin(beat * Math.PI)) * 34 : 0)} h={700} mood="happy" flip={t > dance && spin < 0} a={t > dance ? Math.sin(beat * Math.PI) * 8 * spin : 0} />
+            <Shadow x={DX} y={DY + 4} w={360 - hop * 2} />
+            <g transform={`translate(${DX} 0) scale(${turn} 1) translate(${-DX} 0) translate(0 ${-hop})`}>
+              <Meher t={t} id={dId} x={DX} y={DY} h={DH} mood={t > real - 0.1 && t < real + 1.4 ? 'sly' : 'happy'} flip={dFlip} a={t > dance ? Math.sin(bp * Math.PI) * 6 * (move === 2 ? -1 : 1) : 0} />
+              <Jutti x={Math.min(ax, bx) - 6} y={ay + 6} s={0.45} flip />
+              <Jutti x={Math.max(ax, bx) + 6} y={by + 6} s={0.45} />
             </g>
-            {(() => {
-              const [ax, ay] = mAt('meher_proud', 1100, 1000, 700, 250, 1405),
-                [bx, by] = mAt('meher_proud', 1100, 1000, 700, 420, 1405);
-              return (
-                <g>
-                  <Jutti x={ax - 6} y={ay + 6 - (t > dance ? Math.abs(Math.sin(beat * Math.PI)) * 34 : 0)} s={0.45} flip />
-                  <Jutti x={bx + 6} y={by + 6 - (t > dance ? Math.abs(Math.sin(beat * Math.PI)) * 34 : 0)} s={0.45} />
-                </g>
-              );
-            })()}
+            {/* the itch is real: it still prickles around her head */}
+            <Itch t={t} x={hdx} y={hdy - hop + 10} r={110} on={t > real - 0.1 ? 1 - pr(t, real + 1.2, real + 1.6) : 0} />
             <Confetti t={t} a={dance} x={1100} y={500} n={60} v={1000} />
+            <Confetti t={t} a={dance + 2.2} x={700} y={420} n={40} v={900} />
           </Place>
           <Petals t={t} n={20} seed={5} />
           {t > sci - 0.1 && (
@@ -1373,16 +1454,29 @@ const S14: React.FC<T> = ({t}) => {
     MY = 1010,
     MH = 700;
   const v = fly(t, [
-    [L(14) - 0.4, 1380, 660, 1.14],
-    [tower, 1640, 560, 1.32],
-    [reaches, 1560, 560, 1.4],
-    [cannot + 0.4, 1560, 520, 1.5],
-    [prob, 1500, 560, 1.38],
+    [L(14) - 0.4, 1200, 640, 1.14],
+    [tower, 1640, 490, 1.3],
+    [reaches, 1580, 470, 1.38],
+    [cannot + 0.4, 1580, 445, 1.46],
+    [prob, 1500, 530, 1.36],
     [end + 0.6, 1020, 600, 1.06],
     [end + 6, 960, 590, 1.03],
   ]);
   const stretch = pr(t, reaches, reaches + 0.5, back) * (1 - pr(t, prob - 0.3, prob + 0.2));
   const nose = pr(t, just, just + 1.2) * 22;
+  // she steps up to the tower and reaches: the raised finger stops short of the top bunch
+  const step = pr(t, reaches - 0.15, reaches + 0.25, eio);
+  const reaching = t > reaches - 0.1;
+  const tall = wd(14, 'tall');
+  const walkIn = pr(t, L(14) - 0.2, tall, eo);
+  const mx = mix(mix(1060, MX, walkIn), 1520, step),
+    my = MY - stretch * 26 - Math.sin(step * Math.PI) * 18 - (walkIn < 1 ? Math.abs(Math.sin(t * 7)) * 10 : 0);
+  const lean = 7 * stretch;
+  const [fx0, fy0] = mAt('meher_think', mx, my, MH, 92, 165, true),
+    lr = (lean * Math.PI) / 180,
+    fx = mx + (fx0 - mx) * Math.cos(lr) - (fy0 - my) * Math.sin(lr),
+    fy = my + (fx0 - mx) * Math.sin(lr) + (fy0 - my) * Math.cos(lr);
+  const topY = 760 - 650 * 0.95;
   return (
     <g>
       <Paint />
@@ -1392,13 +1486,15 @@ const S14: React.FC<T> = ({t}) => {
         ))}
         {/* the fox, far off behind a lantern post, lowers his nose */}
         <Fox t={t} x={1110} y={775} h={110} flip nose={-14 + nose} />
-        <GrapeTower t={t} x={1700} y={760} s={0.78 * popIn(t, tower - 0.3, 0.6) + 0.0001} />
-        <Shadow x={MX} y={MY + 4} w={360} />
-        <Meher t={t} id={t > reaches - 0.1 ? 'meher_think' : 'meher_proud'} x={MX} y={MY - stretch * 26} h={MH} sq={stretch * 0.03} mood={t > prob ? 'happy' : t > cannot ? 'cross' : 'calm'} lx={0.8} ly={-0.8} flip={t > reaches - 0.1} />
-        {t > cannot + 0.3 && t < prob && (
-          <g transform={`translate(${1610} ${300})`}>
-            <path d="M0 -40V40" stroke={PINK} strokeWidth={6} strokeDasharray="8 10" />
-            <path d="M-14 -26L0 -44L14 -26M-14 26L0 44L14 26" stroke={PINK} strokeWidth={6} fill="none" strokeLinecap="round" />
+        <GrapeTower t={t} x={1700} y={760} s={0.95 * popIn(t, tower - 0.3, 0.6) + 0.0001} />
+        <Shadow x={mx} y={MY + 4} w={330} />
+        <Meher t={t} id={reaching ? 'meher_think' : 'meher_proud'} x={mx} y={my} h={MH} sq={stretch * 0.03} mood={t > prob ? 'happy' : t > cannot ? 'cross' : t > reaches ? 'think' : t > tall ? 'shock' : 'happy'} lx={0.8} ly={t > tall ? -0.9 : 0} flip={reaching} a={lean + (walkIn < 1 ? Math.sin(t * 7) * 1.5 : 0)} />
+        {t > cannot && t < prob && (
+          <g opacity={pr(t, cannot, cannot + 0.3) * (1 - pr(t, prob - 0.3, prob))} strokeLinecap="round">
+            <path d={`M${fx + 6} ${fy - 16}L${1700} ${topY + 44}`} stroke="#fff" strokeWidth={14} strokeDasharray="10 14" />
+            <path d={`M${fx + 6} ${fy - 16}L${1700} ${topY + 44}`} stroke={PINK} strokeWidth={7} strokeDasharray="10 14" />
+            <circle cx={fx + 4} cy={fy - 8} r={11} fill={PINK} stroke="#fff" strokeWidth={4} />
+            <circle cx={1700} cy={topY + 40} r={11} fill={PINK} stroke="#fff" strokeWidth={4} />
           </g>
         )}
         <Sparks t={t} n={10} x={1500} y={160} w={400} h={300} r={14} c="#ffffff" />
@@ -1441,18 +1537,18 @@ const S14: React.FC<T> = ({t}) => {
 export const SCENES: Scene[] = [
   {C: S0},
   {C: S1, from: ['#f2e93a', 1250, 560]},
-  {C: S2, k: 'dis'},
+  {C: S2, from: ['#fff1c0', 340, 220]},
   {C: S3, from: ['#ffb21f', 1180, 900]},
   {C: S4, from: ['#ffe7f0', 1000, 380]},
   {C: S5, k: 'zoom'},
   {C: S6, from: ['#fff3c8', 960, 600]},
-  {C: S7, k: 'dis'},
+  {C: S7, k: 'cut'},
   {C: S8, from: ['#d8f0c8', 960, 690]},
   {C: S9, from: ['#ffe7f0', 1100, 400]},
   {C: S10, from: ['#ff8cc0', 960, 540]},
-  {C: S11, k: 'dis'},
+  {C: S11, k: 'zoom'},
   {C: S12, from: ['#fff3c0', 760, 500]},
   {C: S13, from: ['#3cae6a', 1300, 470]},
-  {C: S14, k: 'dis'},
+  {C: S14, from: ['#fff2b0', 1600, 300]},
 ];
 void [Rays, Spark, ei, kf, rnd, MARI];
