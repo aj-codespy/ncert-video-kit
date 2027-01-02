@@ -1,1 +1,62 @@
-{}
+{
+ "meenu_stand": [
+  756,
+  1330,
+  "webp",
+  "class1"
+ ],
+ "meenu_walk": [
+  863,
+  1297,
+  "webp",
+  "class1"
+ ],
+ "meenu_point": [
+  864,
+  1325,
+  "webp",
+  "class1"
+ ],
+ "meenu_laugh": [
+  620,
+  1232,
+  "webp",
+  "class1"
+ ],
+ "cat_sit": [
+  728,
+  817,
+  "webp",
+  "class1"
+ ],
+ "cat_walk": [
+  963,
+  782,
+  "webp",
+  "class1"
+ ],
+ "mouse": [
+  582,
+  724,
+  "webp",
+  "class1"
+ ],
+ "hills": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "farm_field": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "papa_carry": [
+  713,
+  1316,
+  "webp",
+  "class1"
+ ]
+}
