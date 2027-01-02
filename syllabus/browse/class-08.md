@@ -193,7 +193,7 @@
 - `8-hees2-01` **World Geography: Some Glimpses**
 - `8-hees2-02` **India’s Long Road to Independence**
 - `8-hees2-03` **A Journey Through Indian Architecture**
-- `8-hees2-04` **The Role of the Judiciary in Our Society**
+- `8-hees2-04` 🎬 **The Role of the Judiciary in Our Society** · *Who Do You Complain To About the Government?*
 - `8-hees2-05` **Citizenship: Rights and Duties**
 - `8-hees2-06` **Dynamics of Population**
 - `8-hees2-07` **India’s Urban Landscape**
