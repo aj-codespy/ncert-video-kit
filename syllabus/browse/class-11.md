@@ -189,7 +189,7 @@
   - Poisson's ratio
   - Elastic energy
   - Application of elastic behavior of materials (qualitative idea only)
-- `11-keph2-02` **Mechanical Properties of Fluids**
+- `11-keph2-02` 🎬 **Mechanical Properties of Fluids** · *How Can a Football Turn a Corner in the Air?*
   - Pressure due to a fluid column
   - Pascal's law and its applications (hydraulic lift and hydraulic brakes)
   - Effect of gravity on fluid pressure
