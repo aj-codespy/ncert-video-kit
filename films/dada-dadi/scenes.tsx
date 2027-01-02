@@ -200,7 +200,7 @@ const S2: React.FC<{t: number}> = ({t}) => {
       <Slip t={t} x={A} y={LY} hat={t > hat - 0.4 ? cl((t - hat + 0.4) / 0.1) : 0} dx={(1 - fly) * -0.5} dy={(1 - fly) * 0.8 - Math.sin(fly * Math.PI) * 0.7} a={t > sign ? sn(t, 0.5) * 5 * cl(1 - (t - sign) / 0.7) : 0} />
       <Slip t={t} x={B} y={LY} />
       <Table t={t} x={TX} n={6} />
-      <Who t={t} name="kabir" walk={[[name, 1000], [hat - 1.3, 1000], [hat - 0.6, 1190], [hat + 0.2, 1190], [hat + 0.5, 1070]]} flip={[[0, true], [name + 0.3, false], [hat + 0.4, true], [hat + 0.52, false]]} pose={[[0, 'think'], [name + 0.2, 'stand'], [hat - 0.6, 'reach'], [hat + 0.3, 'point']]} mood={[[0, 'think'], [cap - 0.6, 'wow'], [name, 'sly'], [hat + 0.3, 'proud']]} look={[[0, [345, 500]], [hat - 0.6, 'up']]} hold={t > name + 0.2 && t < hat + 0.3 ? <Brush /> : ''} hat={inkNose} />
+      <Who t={t} name="kabir" walk={[[name, 1000], [hat - 1.3, 1000], [hat - 0.6, 1190], [hat, 1190], [hat + 0.22, 1070]]} flip={[[0, true], [name + 0.3, false], [hat + 0.1, true], [hat + 0.23, false]]} pose={[[0, 'think'], [name + 0.2, 'stand'], [hat - 0.6, 'reach'], [hat, 'stand'], [hat + 0.34, 'point']]} mood={[[0, 'think'], [cap - 0.6, 'wow'], [name, 'sly'], [hat + 0.3, 'proud']]} look={[[0, [345, 500]], [hat - 0.6, 'up']]} hold={t > name + 0.2 && t < hat + 0.05 ? <Brush /> : ''} hat={inkNose} />
       <Say t={t} at={[name - 0.1, hat - 1.15]} x={975} y={392} to={[1010, 560]} think w={180}>
         <g transform="translate(0 66)">
           <rect x={-9} y={-96} width={18} height={104} rx={5} fill="#4a2717" />
