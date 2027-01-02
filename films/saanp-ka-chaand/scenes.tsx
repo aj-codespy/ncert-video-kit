@@ -279,7 +279,7 @@ const S3: React.FC<{t: number}> = ({t}) => {
 const S4: React.FC<{t: number}> = ({t}) => {
   const kheer = wd(4, 'खीर'), self = wd(4, 'अपने-आप'), less = wd(4, 'कम'), snake = wd(4, 'साँप') - 0.1, moon = wd(4, 'चाँद'), name = wd(4, 'नाम'), lack = wd(4, 'कमी');
   return (
-    <Terrace t={t} board={<Word t={t} {...NAME} text="साप" />} pot={<Pot t={t} tail full={1 - 0.95 * pr(t, self, snake + 0.4)} spoon={t < snake ? (t - kheer + 0.3) / 1.05 : undefined} />} shots={[[L(4) - 0.4, 1440, 720, 1.5], [less, 1480, 690, 1.8], [snake, 1480, 690, 1.85], [snake, 930, 640, 1.5], [moon - 0.1, 1100, 440, 1.35], [name, 1130, 420, 1.42], [LE(4) + 0.4, 1150, 410, 1.5]]}
+    <Terrace t={t} board={<Word t={t} {...NAME} text="साप" />} pot={<Pot t={t} tail full={1 - 0.95 * pr(t, self, snake + 0.4)} spoon={t < snake ? (t - kheer + 0.3) / 1.05 : undefined} />} shots={[[L(4) - 0.4, 1440, 720, 1.5], [less, 1480, 690, 1.8], [snake, 1480, 690, 1.85], [snake, 930, 640, 1.5], [moon - 0.1, 1100, 385, 1.35], [name, 1130, 378, 1.4], [LE(4) + 0.4, 1140, 372, 1.42]]}
       moon={<g><Moon t={t} x={MX} y={MY} w={230} mood={[[0, 'calm'], [moon, 'wow'], [name, 'think'], [lack, 'happy']]} look="down" /><Hat x={MX} y={MY - 226} a={-8 + sn(t, 3) * 2} dot={Math.max(0, sn(t, 1.2)) * pr(t, lack, lack + 0.3)} /></g>}>
       <Snake t={t} wrap={1} a={-20 * pr(t, snake + 0.3, moon)} talk={[[wd(4, 'मेरे'), LE(4)]]} mood={[[0, 'worry'], [moon, 'sad']]} pts={shape(t, [[0, LIE], [moon, moved(LIE, 14, -46)]])} />
       <Say t={t} at={[name - 0.1, LE(4) + 0.3]} x={700} y={330} to={[880, 500]} text="साप?" size={92} />
@@ -362,15 +362,15 @@ const S8: React.FC<{t: number}> = ({t}) => {
 const S9: React.FC<{t: number}> = ({t}) => {
   const shine = wd(9, 'चमककर'), me = wd(9, 'चाँद', 2), g = pr(t, shine - 0.2, shine + 0.4);
   return (
-    <Terrace t={t} board={null} lit={0.7 * g} shots={[[L(9) - 0.4, 1120, 400, 1.5], [shine, 1160, 400, 1.35], [me, 1080, 480, 1.2], [LE(9) + 0.5, 1060, 480, 1.25]]} pot={<Aside><Pot t={t} full={0} lid={0} /></Aside>}
-      moon={<g><Glow x={MX} y={MY - 115} r={200 + 330 * g + 14 * sn(t, 1.3)} c="#fff0b0" o={0.35 + 0.5 * g} /><Moon t={t} x={MX} y={MY} w={mix(230, 262, g)} mood={[[0, 'happy'], [shine, 'laugh']]} look="left" talk={[wd(9, 'मेरा'), LE(9)]} hop={[me]} high={34} /></g>}>
+    <Terrace t={t} board={null} lit={0.7 * g} shots={[[L(9) - 0.4, 1120, 380, 1.5], [shine, 1130, 360, 1.35], [me, 1080, 412, 1.2], [LE(9) + 0.5, 1060, 406, 1.22]]} pot={<Aside><Pot t={t} full={0} lid={0} /></Aside>}
+      moon={<g><Glow x={MX} y={MY - 115} r={200 + 330 * g + 14 * sn(t, 1.3)} c="#fff0b0" o={0.35 + 0.5 * g} /><Moon t={t} x={MX} y={MY} w={mix(230, 262, g)} mood={[[0, 'happy'], [shine, 'laugh']]} look="left" talk={[wd(9, 'मेरा'), LE(9)]} hop={[me]} high={16} /></g>}>
       <Word t={t} {...BIG} text="चाद" c="#ffd766" jump={[[me, 0], [me + 0.14, 1]]} />
       <g transform={`translate(0 ${-Math.abs(Math.sin(cl((t - me) / 0.42) * Math.PI)) * 70})`}>
         <Glow x={SIT[0]} y={SIT[1] + 20} r={270} c="#ffe27a" o={0.8} />
         <Snake t={t} k={0.36} moon={1} wig={0} shade={false} a={12} mood={[[0, 'happy'], [me, 'laugh']]} pts={bowl(SIT[0], SIT[1], 138)} />
         <Animal t={t} {...mouse} s={0.72} x={SIT[0] + 22} y={SIT[1] + 62} shade={0} />
       </g>
-      {(() => { const f = pr(t, shine - 0.35, shine + 0.45); return <g><Hat x={mix(SIT[0], MX, f)} y={mix(SIT[1] + 60, MY - 256, f) - Math.sin(f * Math.PI) * 60 - Math.abs(Math.sin(cl((t - me) / 0.52) * Math.PI)) * 34} s={mix(0.3, 1.05, f)} a={-8 * f} moon={1 - f} />{f > 0 && f < 1 && [1, 2, 3].map((i) => <Spark key={i} x={mix(SIT[0], MX, f - i * 0.08)} y={mix(SIT[1] + 60, MY - 256, f - i * 0.08) - Math.sin(f * Math.PI) * 60} r={24 - i * 5} />)}</g>; })()}
+      {(() => { const f = pr(t, shine - 0.35, shine + 0.45); return <g><Hat x={mix(SIT[0], MX, f)} y={mix(SIT[1] + 60, MY - 256, f) - Math.sin(f * Math.PI) * 60 - Math.abs(Math.sin(cl((t - me) / 0.52) * Math.PI)) * 16} s={mix(0.3, 1.05, f)} a={-8 * f} moon={1 - f} />{f > 0 && f < 1 && [1, 2, 3].map((i) => <Spark key={i} x={mix(SIT[0], MX, f - i * 0.08)} y={mix(SIT[1] + 60, MY - 256, f - i * 0.08) - Math.sin(f * Math.PI) * 60} r={24 - i * 5} />)}</g>; })()}
       <Say t={t} at={[me - 0.05, LE(9) + 0.6]} x={1530} y={470} to={[1400, 290]} text="चाँद" size={100} />
     </Terrace>
   );
