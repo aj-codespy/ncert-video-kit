@@ -12,8 +12,23 @@
   "The letters ड and ड़",
   "Showing joy with वाह!"
  ],
- "mustSay": ["बिंदी", "डिब्बे", "घोड़ा", "वाह"],
- "pauses": {"default": 0.7, "6": 2.2},
- "music": {"shared": "parade"},
- "video": "1-ahsr1-07-v1"
+ "mustSay": [
+  "बिंदी",
+  "डिब्बे",
+  "घोड़ा",
+  "वाह"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "6": 2.2
+ },
+ "music": {
+  "shared": "parade"
+ },
+ "video": "1-ahsr1-07-v1",
+ "done": {
+  "film": "ek-bindi",
+  "on": "2027-01-02",
+  "length": "1:22"
+ }
 }
