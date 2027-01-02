@@ -217,7 +217,7 @@ const S1: React.FC<P> = ({t}) => {
     <Ver t={t} shots={[[L(1) - 1, 440, 430, 2], [stop + 0.3, 450, 430, 2], [hole, 905, 720, 2], [some - 0.2, 900, 720, 1.9], [some + 0.8, 1160, 640, 1.25], [LE(1) + 0.6, 1240, 640, 1.3]]}>
       <Goat t={t} walk={[[some - 0.2, 1440], [fl + 0.5, 1600]]} chew={[[0, 99]]} full shade={0.9} />
       <DadiSits t={t} mood={[[0, 'happy'], [stop, 'shock']]} look={[[0, 'right'], [stop, [905, 740]]]} shake={stop} />
-      <Who t={t} name="meenu" x={690} mood={[[0, 'happy'], [some, 'wow']]} look={[[0, 'right'], [hole, [905, 740]]]} />
+      <Who t={t} name="meenu" x={690} mood={[[0, 'calm'], [stop, 'worry'], [some, 'wow']]} look={[[0, 'right'], [hole, [905, 740]]]} />
       <Garland t={t} rope={LEFT} k={MMR} hole={[5, 0, 99]} />
       <Fall t={t} a={hole - 0.3} x={925} y={760} to={990} c={RED} d={2.6} s={0.8} />
       <Basket t={t} x={1100} y={1035} k={['M', 'R', 'M']} />
@@ -366,7 +366,7 @@ const S9: React.FC<P> = ({t}) => {
 const S10: React.FC<P> = ({t}) => {
   const j = wd(10, 'jasmine'), said = wd(10, 'said'), mouth = wd(10, 'mouth'), end = LE(10), still = end + 0.5;
   return (
-    <Ver t={t} shots={[[L(10) - 1, 1400, 640, 1.42], [j - 0.1, 1500, 680, 1.7], [said, 1500, 680, 1.7], [mouth, 1600, 770, 1.95], [still, 1590, 750, 1.85], [still + 0.9, 1330, 620, 1.35], [still + 1.9, 1340, 620, 1.35], [still + 2.9, 1440, 760, 1.48], [86, 1450, 770, 1.56]]}>
+    <Ver t={t} shots={[[L(10) - 1, 1400, 640, 1.42], [j - 0.1, 1500, 680, 1.7], [said, 1500, 680, 1.7], [mouth, 1600, 770, 1.95], [still, 1590, 750, 1.85], [still + 0.9, 1330, 620, 1.35], [still + 1.9, 1340, 620, 1.35], [still + 2.9, 1370, 676, 1.34], [86, 1375, 678, 1.34]]}>
       <Arch
         t={t}
         ghost={[[0, ''], [j + 0.1, 'J']]}
