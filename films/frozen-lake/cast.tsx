@@ -422,7 +422,7 @@ export const Card: React.FC<{x: number; y: number; w: number; h: number; a?: num
 );
 /** words drawn without an outline, for cards */
 export const Word: React.FC<{x: number; y: number; s: number; c?: string; children: any; w?: number; anchor?: any; o?: number}> = ({x, y, s, c = INK, children, w = 800, anchor = 'middle', o = 1}) => (
-  <text x={x} y={y} textAnchor={anchor} fontFamily={fontFamily} fontWeight={w} fontSize={s} fill={c} opacity={o}>
+  <text x={x} y={y} textAnchor={anchor} fontFamily={fontFamily} fontWeight={w} fontSize={s} fill={c} stroke="none" opacity={o}>
     {children}
   </text>
 );
@@ -632,9 +632,11 @@ export const Reserved: React.FC<{x: number; y: number; s?: number; a?: number}> 
 /** a little label that says "not to scale" or "exaggerated" */
 export const Small: React.FC<{x: number; y: number; children: string; anchor?: any; c?: string}> = ({x, y, children, anchor = 'middle', c = '#ffffff'}) => (
   <g>
-    <text x={x} y={y} textAnchor={anchor} fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={INK} stroke={INK} strokeWidth={8} strokeLinejoin="round" opacity={0.55}>
-      {children}
-    </text>
+    {c === '#ffffff' && (
+      <text x={x} y={y} textAnchor={anchor} fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={INK} stroke={INK} strokeWidth={8} strokeLinejoin="round" opacity={0.55}>
+        {children}
+      </text>
+    )}
     <text x={x} y={y} textAnchor={anchor} fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={c}>
       {children}
     </text>

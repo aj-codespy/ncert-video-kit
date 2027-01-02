@@ -368,6 +368,7 @@ const S2: React.FC<T> = ({t}) => {
 const loopPt = (cx: number, cy: number, rx: number, ry: number, g: number): [number, number] => [cx + Math.cos(g) * rx, cy + Math.sin(g) * ry];
 
 /* 3  Every night, the icy air cools the top of the lake ... That is convection. */
+const SHORE = 'M-100 764L336 752L342 738L600 736L588 788L708 798L862 818L1110 824L1242 818L1416 822L1656 836L1770 856L2020 864';
 const S3: React.FC<T> = ({t}) => {
   const icy = wd(3, 'icy'),
     top = wd(3, 'top'),
@@ -405,11 +406,11 @@ const S3: React.FC<T> = ({t}) => {
                 <stop offset="1" stopColor="#4d9ee0" stopOpacity="0" />
               </linearGradient>
             </defs>
-            <rect x={-100} y={770} width={2120} height={120} fill="url(#coldTop)" opacity={pr(t, top - 0.2, top + 0.5)} />
-            <rect x={-100} y={770} width={2120} height={8} fill="#ffffff" opacity={0.8 * pr(t, top - 0.2, top + 0.5)} />
+            {/* only the water turns cold: the edge follows the painted shore */}
+            <path d={`${SHORE}V980H-100Z`} fill="url(#coldTop)" opacity={pr(t, top - 0.2, top + 0.5)} />
+            <Moon t={t} x={1010} y={185} r={34} />
           </Place>
           <Dusk o={1} />
-          <Moon t={t} x={1580} y={150} r={56} />
           <Pop t={t} a={icy} b={cut} x={760} y={300} s={86} c="#dff6ff">
             icy air
           </Pop>
@@ -598,7 +599,7 @@ const S5: React.FC<T> = ({t}) => {
         <Dive id="d5" p={p3}>
           <Layer v={v3}>
             <Depth t={t} />
-            <path d={`M960 -100V${d2 - 340}`} stroke="#fff6e0" strokeWidth={5} />
+            <path d={`M960 -100V${d2 - 250}`} stroke="#fff6e0" strokeWidth={5} />
             <Thermo t={t} x={960} y={d1} h={240} s={0.9} T={11} />
             <Thermo t={t} x={960} y={d2} h={240} s={0.9} T={11} />
             <Sultan t={t} x={mix(1500, 1300, pr(t, bot - 0.6, bot + 1))} y={1520} w={520} flip a={-2} beat={0.6} />
@@ -681,7 +682,7 @@ const S6: React.FC<T> = ({t}) => {
           {nights.map((a, i) => {
             const q = cl((t - a + 0.6) / 1.1);
             return q > 0 && q < 1 ? (
-              <g key={i} transform={`rotate(${mix(-70, 70, q)} 960 1500)`}>
+              <g key={i} transform={`rotate(${mix(-35, 35, q)} 960 1500)`}>
                 <Glow x={960} y={150} r={150} c="#f2f6ff" o={0.8} />
                 <path d="M960 90A60 60 0 1 0 972 208A47 47 0 1 1 960 90Z" fill="#fffbe8" stroke="#c9b26a" strokeWidth={3} />
               </g>
@@ -1068,7 +1069,7 @@ const S9: React.FC<T> = ({t}) => {
                     </g>
                   );
                 })}
-                <path d="M200 -200H226V-218H200" stroke="#e8543f" strokeWidth={6} fill="none" opacity={pr(t, nine, nine + 0.4)} />
+                <path d="M200 -200H226V-218H200" stroke="#e8543f" strokeWidth={6} fill="none" opacity={pr(t, nine, nine + 0.4) * (1 - pr(t, that - 0.3, that))} />
               </g>
               {/* the freezer door swings open on a row of burst bottles */}
               {t > that && (
@@ -1095,7 +1096,7 @@ const S9: React.FC<T> = ({t}) => {
             <Pop t={t} a={nine} b={that} x={1350} y={230} s={110} c={GOLD}>
               +9% room
             </Pop>
-            <Pop t={t} a={burst} x={1300} y={220} s={84} c="#ffd25a">
+            <Pop t={t} a={burst} x={1390} y={220} s={84} c="#ffd25a">
               pop! pop! pop!
             </Pop>
           </g>
