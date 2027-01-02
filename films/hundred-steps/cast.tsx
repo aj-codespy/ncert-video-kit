@@ -1,6 +1,6 @@
 // The cast and props of "How Do You Add a Hundred Numbers in a Breath?". People and places are painted; tiles, chalk, desks and the rest are drawn here.
 import React from 'react';
-import {Pic, Txt, back, blink, cl, ei, eo, fontFamily, hOf, makePeople, mix, pr, rnd, sn, type Person} from '@kit';
+import {Eye, Pic, Txt, back, blink, cl, ei, eo, fontFamily, hOf, makePeople, mix, pr, rnd, sn, type Person} from '@kit';
 
 export const INK = '#3a230f'; // warm dark outline, as in the paintings
 export const NAVY = '#1b2a4a';
@@ -12,7 +12,7 @@ export const popIn = (t: number, a: number, d = 0.35) => (t < a ? 0 : pr(t, a, a
 export const lin = (x: number) => x;
 
 /* ---------- people ---------- */
-// Zoya's poses are painted without a face: hers is drawn here. Mr Mehra's poses all came with painted faces, so nothing is drawn on him.
+// Zoya's poses are painted without a face: hers is drawn here. Mr Mehra's face is painted, but his glasses are empty: only his eyes are drawn.
 const girl = {skin: '#d99a6c', brow: '#2a1a14', lips: '#9c3b3b', size: 1.75};
 const ZOYA = {
   zoya_done: {face: [212, 212, 40], ...girl},
@@ -30,8 +30,16 @@ export const Zoya: React.FC<{t: number; id: ZPose; x: number; y: number; gh: num
 );
 /** where a pixel of Zoya's picture is on screen */
 export const atZ = (id: ZPose, x: number, y: number, gh: number, px: number, py: number, flip = false) => Z.at(id, x, y, (gh * ZH) / MH, px, py, flip);
-/** Mr Mehra. x,y = between his feet; gh = his standing height on screen. sag squashes him (tired), lean tips him */
-export const Mehra: React.FC<{t: number; id: MPose; x: number; y: number; gh: number; flip?: boolean; a?: number; sag?: number; o?: number}> = ({t, id, x, y, gh, flip, a = 0, sag = 0, o = 1}) => {
+/** his eyes: x, y, half width in the pixels of each picture, and the slant of his head */
+const MEYES: Record<MPose, {at: [number, number, number][]; tilt: number; lx: number; ly: number}> = {
+  mehra_sleep: {at: [[602, 233, 17], [672, 272, 13]], tilt: 24, lx: 0, ly: 0},
+  mehra_peek: {at: [[178, 222, 15], [286, 200, 15]], tilt: -11, lx: 0, ly: 0},
+  mehra_point: {at: [[374, 195, 14.5], [444, 181, 8.5]], tilt: 0, lx: 0.5, ly: -0.25},
+  mehra_teach: {at: [[352, 201, 15], [462, 201, 15]], tilt: 0, lx: 0.2, ly: 0},
+};
+/** Mr Mehra. x,y = between his feet; gh = his standing height on screen. sag squashes him (tired), lean tips him.
+ *  lx, ly = where he looks (in the picture, before flip); one = only one eye open; wide = both eyes wide open */
+export const Mehra: React.FC<{t: number; id: MPose; x: number; y: number; gh: number; flip?: boolean; a?: number; sag?: number; o?: number; lx?: number; ly?: number; one?: boolean; wide?: number}> = ({t, id, x, y, gh, flip, a = 0, sag = 0, o = 1, lx, ly, one, wide = 0}) => {
   if (o <= 0) return null;
   const k = gh / MH,
     W = id === 'mehra_sleep' ? 840 : id === 'mehra_peek' ? 515 : id === 'mehra_point' ? 951 : 851,
@@ -40,6 +48,25 @@ export const Mehra: React.FC<{t: number; id: MPose; x: number; y: number; gh: nu
   return (
     <g opacity={cl(o)} transform={`translate(${x} ${y}) rotate(${a}) scale(${flip ? -k : k} ${k * (1 + breath - sag * 0.05)}) translate(${-W / 2} ${-H})`}>
       <Pic id={id} x={0} y={0} w={W} />
+      {MEYES[id].at.map(([ex, ey, r], i) => (
+        <g key={i} transform={`rotate(${MEYES[id].tilt} ${ex} ${ey})`}>
+          <Eye
+            x={ex}
+            y={ey}
+            r={r * (1 + wide * 0.2)}
+            ry={(r + 3) * (1 + wide * 0.25)}
+            lx={lx ?? MEYES[id].lx}
+            ly={ly ?? MEYES[id].ly}
+            lid={cl(0.24 + sag * 0.3) * (1 - wide)}
+            p={0.56 - wide * 0.1}
+            skin="#dca27c"
+            closed={id === 'mehra_sleep' || (one && i === 0) ? 1 : blink(t, 0.35) * (1 - wide)}
+            line={INK}
+            pc="#2a1710"
+            w="#fffaf0"
+          />
+        </g>
+      ))}
     </g>
   );
 };

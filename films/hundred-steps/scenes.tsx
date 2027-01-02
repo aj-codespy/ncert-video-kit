@@ -89,7 +89,7 @@ const S0: React.FC<T> = ({t}) => {
             return (
               <g>
                 <Shadow x={mx0} y={1130} w={420} o={0.25} />
-                <Mehra t={t} id="mehra_peek" x={mx0} y={1200} gh={1020} a={-bonk * 1.6 + sn(t, 2.7) * 0.6} sag={bonk * 0.4} />
+                <Mehra t={t} id="mehra_peek" x={mx0} y={1200} gh={1020} a={-bonk * 1.6 + sn(t, 2.7) * 0.6} sag={bonk * 0.4} lx={0.6} />
                 {[0, 1, 2].map((i) => (
                   <path key={i} d={`M${mx0 + 150 + i * 26} ${260 - i * 34}l${30 + i * 8} ${-10 - i * 6}`} stroke="#fff6b0" strokeWidth={7} strokeLinecap="round" opacity={bonk} />
                 ))}
@@ -159,10 +159,15 @@ const SeatedZoya: React.FC<{t: number; mood?: any; lx?: number; ly?: number}> = 
     </g>
   </g>
 );
-const Class: React.FC<{t: number; down?: (i: number) => number; write?: number; skip?: number[]}> = ({t, down, write = 1, skip = []}) => (
+const Class: React.FC<{t: number; down?: (i: number) => number; write?: number; skip?: number[]; onDesk?: (i: number) => React.ReactNode}> = ({t, down, write = 1, skip = [], onDesk}) => (
   <g>
     {SEATS.map((p, i) =>
-      skip.includes(i) ? null : <Student key={i} t={t} x={p.x} y={p.y} s={p.s} seed={i + 1} down={down ? down(i) : 0} write={write} look={sn(t, 3, i * 0.2) * 0.5} />,
+      skip.includes(i) ? null : (
+        <React.Fragment key={i}>
+          <Student t={t} x={p.x} y={p.y} s={p.s} seed={i + 1} down={down ? down(i) : 0} write={write} look={sn(t, 3, i * 0.2) * 0.5} />
+          {onDesk?.(i)}
+        </React.Fragment>
+      ),
     )}
   </g>
 );
@@ -219,9 +224,9 @@ const S1: React.FC<T> = ({t}) => {
               <g>
                 <Shadow x={1400} y={1040} w={300} />
                 {t > wd(1, 'You') && t < wd(1, 'From') ? (
-                  <Mehra t={t} id="mehra_point" x={1460} y={1040} gh={GH} flip a={4 + sn(t, 0.7) * 1.5} />
+                  <Mehra t={t} id="mehra_point" x={1460} y={1040} gh={GH} flip a={4 + sn(t, 0.7) * 1.5} one />
                 ) : (
-                  <Mehra t={t} id="mehra_peek" x={1400} y={1040} gh={GH} a={sn(t, 3) * 0.6} />
+                  <Mehra t={t} id="mehra_peek" x={1400} y={1040} gh={GH} a={sn(t, 3) * 0.6} one lx={-0.6} />
                 )}
               </g>
             )}
@@ -991,7 +996,7 @@ const S8: React.FC<T> = ({t}) => {
         ) : (
           <g>
             <Shadow x={1620} y={1050} w={330} />
-            <Mehra t={t} id="mehra_point" x={1660} y={1050 - pr(t, opens, opens + 0.3, back) * 10} gh={GH} flip />
+            <Mehra t={t} id="mehra_point" x={1660} y={1050 - pr(t, opens, opens + 0.3, back) * 10} gh={GH} flip wide={pr(t, opens, opens + 0.3, back)} />
             {/* both eyes open: a ring of little flashes round his head */}
             {[...Array(8)].map((_, i) => {
               const g = (i / 8) * Math.PI * 2,
@@ -1015,7 +1020,7 @@ const S9: React.FC<T> = ({t}) => {
     smiles = wd(9, 'smiles'),
     last = wd(9, 'last');
   const close = t > wd(9, 'He', 2) - 0.1;
-  const MX = 760,
+  const MX = 650,
     MY = 1100,
     MG = 900;
   const [fx, fy] = atM('mehra_point', MX, MY, MG, 930, 60);
@@ -1134,7 +1139,7 @@ const S10: React.FC<T> = ({t}) => {
         <rect x={hx - 5} y={hy - 4} width={10} height={28} rx={4} fill="#fffdf2" stroke={INK} strokeWidth={2} transform={`rotate(30 ${hx} ${hy})`} />
         {/* he steps in from the right as the hops finish */}
         <Shadow x={1580 + 260 * (1 - pr(t, threes - 0.6, threes + 0.4, eo))} y={1060} w={300} o={0.28 * pr(t, threes - 0.6, threes + 0.4)} />
-        <Mehra t={t} id="mehra_peek" x={1580 + 260 * (1 - pr(t, threes - 0.6, threes + 0.4, eo))} o={t < threes - 0.6 ? 0 : 1} y={1060} gh={GH} sag={pr(t, two2, two2 + 0.6)} a={-pr(t, two2, two2 + 0.6) * 2} />
+        <Mehra t={t} id="mehra_peek" x={1580 + 260 * (1 - pr(t, threes - 0.6, threes + 0.4, eo))} o={t < threes - 0.6 ? 0 : 1} y={1060} gh={GH} sag={pr(t, two2, two2 + 0.6)} a={-pr(t, two2, two2 + 0.6) * 2} lx={-0.6} />
       </Place>
       <Motes t={t} n={26} c="#fff2c0" o={0.55} r={3.5} />
       <Confetti t={t} a={two2 + 0.1} x={1195} y={580} n={36} v={800} life={1.6} />
@@ -1178,7 +1183,7 @@ const S11: React.FC<T> = ({t}) => {
             {t < mr ? (
               <g>
                 <Shadow x={700 + walk} y={1040} w={280} />
-                <Mehra t={t} id="mehra_teach" x={700 + walk} y={1040 - bob(0)} gh={GH} />
+                <Mehra t={t} id="mehra_teach" x={700 + walk} y={1040 - bob(0)} gh={GH} lx={0.6} />
                 <Shadow x={1040 + walk} y={1040} w={240} />
                 <Zoya t={t} id="zoya_done" x={1040 + walk} y={1040 - bob(0.4)} gh={GH} mood={t > wd(11, 'Everybody') ? 'happy2' : 'calm'} lx={-0.6} />
               </g>
@@ -1191,10 +1196,10 @@ const S11: React.FC<T> = ({t}) => {
             )}
           </Corridor>
           <Motes t={t} n={30} c="#fff2c0" o={0.6} r={3.5} />
-          <Card t={t} a={wd(11, 'Where')} b={wd(11, 'Everybody') - 0.1} x={760} y={200} s={60}>
+          <Card t={t} a={wd(11, 'Where')} b={wd(11, 'Everybody') - 0.1} x={760} y={125} s={60}>
             Where from?
           </Card>
-          <Card t={t} a={wd(11, 'Everybody')} b={gauss - 0.7} x={1200} y={200} s={60} c="#ffe7a8">
+          <Card t={t} a={wd(11, 'Everybody')} b={gauss - 0.7} x={1330} y={200} s={60} c="#ffe7a8">
             Everybody knows.
           </Card>
           {t > mr && (
@@ -1495,6 +1500,25 @@ const S14: React.FC<T> = ({t}) => {
   const drop = (i: number) => pr(t, together - 0.15 + rnd(i) * 0.06, together + 0.1 + rnd(i) * 0.06, ei);
   const down = (i: number) => pr(t, heads - 0.4 + rnd(i * 3) * 0.6, heads + 0.2 + rnd(i * 3) * 0.6, eio);
   const noteP = pr(t, desks, LE(14) + 5, lin);
+  // on each desk: the pens drop all at once, then the answer. Drawn row by row, so that nobody in front has them on the face
+  const onDesk = (i: number) => {
+    const p = SEATS[i];
+    return (
+      <>
+        {t < together - 0.2 || ((i === 23 || i === 24) && t > then + 0.2) ? null : (
+          <Pen x={p.x + 34 * p.s} y={p.y - mix(70, 8, drop(i)) * p.s} l={70 * p.s} a={mix(-60, 6, drop(i))} />
+        )}
+        {t > five && p.s >= 0.9 && (
+          <g opacity={1 - pr(t, then, then + 0.4)} transform={`translate(${p.x - 10 * p.s} ${p.y + 2}) scale(${popIn(t, five + rnd(i) * 0.4) * p.s * 0.8})`}>
+            <rect x={-88} y={-24} width={176} height={48} rx={8} fill="#fffaf0" stroke={NAVY} strokeWidth={3} />
+            <text y={14} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={NAVY}>
+              500,500
+            </text>
+          </g>
+        )}
+      </>
+    );
+  };
   return (
     <g>
       <Paint />
@@ -1534,30 +1558,16 @@ const S14: React.FC<T> = ({t}) => {
       {shot === 3 && (
         <g>
           <Place id="desks" v={v3} d={1}>
-            <Class t={t} skip={[ZSEAT, 23, 24]} write={t < together ? 1 : 0} down={down} />
+            <Class t={t} skip={[ZSEAT, 23, 24]} write={t < together ? 1 : 0} down={down} onDesk={onDesk} />
             {/* the two front-left pupils: Mr Mehra's desk comes in front of them, so they fade as it arrives */}
             <g opacity={1 - pr(t, then - 0.3, then + 0.2)}>
               {[23, 24].map((i) => (
                 <Student key={i} t={t} x={SEATS[i].x} y={SEATS[i].y} s={SEATS[i].s} seed={i + 1} down={down(i)} write={t < together ? 1 : 0} />
               ))}
             </g>
-            {/* the pens drop all at once */}
-            {SEATS.map((p, i) => {
-              if (i === ZSEAT || ((i === 23 || i === 24) && t > then + 0.2) || t < together - 0.2) return null;
-              const q = drop(i);
-              return <Pen key={i} x={p.x + 34 * p.s} y={p.y - mix(70, 8, q) * p.s} l={70 * p.s} a={mix(-60, 6, q)} />;
-            })}
-            {t > five &&
-              SEATS.map((p, i) =>
-                i === ZSEAT || p.s < 0.9 ? null : (
-                  <g key={i} opacity={1 - pr(t, then, then + 0.4)} transform={`translate(${p.x - 10 * p.s} ${p.y + 2}) scale(${popIn(t, five + rnd(i) * 0.4) * p.s * 0.8})`}>
-                    <rect x={-88} y={-24} width={176} height={48} rx={8} fill="#fffaf0" stroke={NAVY} strokeWidth={3} />
-                    <text y={14} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={NAVY}>
-                      500,500
-                    </text>
-                  </g>
-                ),
-              )}
+            {[23, 24].map((i) => (
+              <React.Fragment key={i}>{onDesk(i)}</React.Fragment>
+            ))}
             {/* Zoya at her own desk: only what shows above the desk top */}
             <clipPath id="zdesk">
               <rect x={0} y={-200} width={1920} height={1104} />
