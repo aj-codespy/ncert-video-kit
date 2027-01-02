@@ -12,8 +12,23 @@
   "Telling apart the signs ा and ी",
   "Words for father's parents"
  ],
- "mustSay": ["दादा", "दादी", "आ की मात्रा", "ई की मात्रा"],
- "pauses": {"default": 0.7, "3": 2.2},
- "music": {"shared": "bounce"},
- "video": "1-ahsr1-02-v1"
+ "mustSay": [
+  "दादा",
+  "दादी",
+  "आ की मात्रा",
+  "ई की मात्रा"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "3": 2.2
+ },
+ "music": {
+  "shared": "bounce"
+ },
+ "video": "1-ahsr1-02-v1",
+ "done": {
+  "film": "dada-dadi",
+  "on": "2027-01-02",
+  "length": "1:18"
+ }
 }
