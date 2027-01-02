@@ -556,7 +556,7 @@ export const SiteMap: React.FC<{t: number; x: number; y: number; w: number; h: n
                 <Brick x={0} y={0} u={13} />
               </g>
               {i < 2 && (
-                <text x={i ? -30 : 30} y={i ? 10 : 44} textAnchor={i ? 'end' : 'start'} fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={NAVY} stroke="#fff" strokeWidth={8} paintOrder="stroke">
+                <text x={i ? -30 : 30} y={10} textAnchor={i ? 'end' : 'start'} fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={NAVY} stroke="#fff" strokeWidth={8} paintOrder="stroke">
                   {SITES[i][0]}
                 </text>
               )}

@@ -511,7 +511,7 @@ const S5: React.FC<T> = ({t}) => {
     sett = wd(5, 'settlement'),
     some = wd(5, 'Somebody'),
     agr = wd(5, 'agreed');
-  const v = knock(fly(t, [[L(5) - 0.4, 900, 600, 1.16], [bricks + 0.3, 880, 680, 1.3], [thick, 800, 800, 1.45], [four + 1, 820, 790, 1.4], [moh - 0.4, 960, 560, 1.04], [some, 960, 560, 1.04], [some + 0.8, 960, 640, 1.18], [LE(5) + 0.8, 960, 660, 1.2]]), t, bricks + 0.45, 18);
+  const v = knock(fly(t, [[L(5) - 0.4, 900, 600, 1.16], [bricks + 0.3, 880, 680, 1.3], [thick, 800, 760, 1.3], [four + 1, 820, 760, 1.3], [moh - 0.4, 960, 560, 1.04], [some, 960, 560, 1.04], [some + 0.8, 960, 640, 1.18], [LE(5) + 0.8, 960, 660, 1.2]]), t, bricks + 0.45, 18);
   const fall = pr(t, bricks - 0.1, bricks + 0.45, ei),
     BX = 740,
     BY = 960,
@@ -847,12 +847,12 @@ const S9: React.FC<T> = ({t}) => {
       {/* the longest inscription: about 26 signs */}
       {strip > 0 && (
         <g transform="translate(960 850)">
-          <rect x={-860} y={-70} width={1720} height={140} rx={26} fill="url(#gStone)" stroke={INK} strokeWidth={5} />
+          <rect x={-565} y={-70} width={1425} height={140} rx={26} fill="url(#gStone)" stroke={INK} strokeWidth={5} />
           {[...Array(n26)].map((_, i) => (
             <g key={i}>
-              <Glyph i={(i * 3 + 1) % 10} x={790 - i * 63} y={0} s={46} c="#6e5a40" w={0.15} />
+              <Glyph i={(i * 3 + 1) % 10} x={800 - i * 52} y={0} s={46} c="#6e5a40" w={0.15} />
               {qs > 0 && (
- <text x={790 - i * 63} y={-84} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={50 * pr(qs, i / 40, i / 40 + 0.3, back)} fill={VELVET}>
+ <text x={800 - i * 52} y={-84} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={50 * pr(qs, i / 40, i / 40 + 0.3, back)} fill={VELVET}>
                   ?
                 </text>
               )}
@@ -870,10 +870,12 @@ const S9: React.FC<T> = ({t}) => {
       )}
       <Actor t={t} id="tara_stand" x={TX} y={TY} gh={G} mood={t > nob ? 'worry' : 'calm'} lx={0.9} ly={-0.2} seed={0.8} o={pr(t, wrote - 0.2, wrote + 0.4)} />
       {t > wrote - 0.2 && (
-        <Glass x={hx - 8} y={hy - 130} r={84} a={-10 + sn(t, 2.2) * 4} id="gl9">
-          <rect x={-100} y={-100} width={200} height={200} fill="#fff6dc" opacity={0.5} />
-          <Glyph i={4} x={0} y={0} s={90} c="#6e5a40" w={0.14} />
-        </Glass>
+        <g opacity={pr(t, wrote - 0.2, wrote + 0.4)}>
+          <Glass x={hx - 8} y={hy - 130} r={84} a={-10 + sn(t, 2.2) * 4} id="gl9">
+            <rect x={-100} y={-100} width={200} height={200} fill="#fff6dc" opacity={0.5} />
+            <Glyph i={4} x={0} y={0} s={90} c="#6e5a40" w={0.14} />
+          </Glass>
+        </g>
       )}
       <Pop t={t} a={four} b={rtl - 0.2} x={960} y={150} s={92} c={GOLD}>
         about 400 signs
