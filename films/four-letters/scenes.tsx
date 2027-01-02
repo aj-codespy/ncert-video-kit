@@ -920,7 +920,7 @@ const S7: React.FC<T> = ({t}) => {
             return (
               <g key={i}>
                 <path d={`M${x} ${ys + 60}V${ys + 170}`} stroke={i === 0 || p < 0.5 ? '#c9a878' : '#e0344e'} strokeWidth={6} strokeDasharray="8 8" />
-                <Bead x={x} y={ys + 250} r={62} k={i === 0 ? 0 : [8, 2, 9, 4, 10][i - 1]} o={0.4 + 0.6 * (i === 0 ? 1 : p)} />
+                <Bead x={x} y={ys + 250} r={62} k={i === 0 ? 0 : [9, 5, 2, 11, 10][i - 1]} o={0.4 + 0.6 * (i === 0 ? 1 : p)} />
                 <Txt x={x} y={ys + 370} s={46} c={i === 0 ? '#1d7a45' : p > 0.5 ? '#e0344e' : '#b89a70'}>
                   {['Met', 'Thr', 'Pro', 'Ser', 'Cys', 'Arg'][i]}
                 </Txt>
@@ -1033,7 +1033,7 @@ const S8: React.FC<T> = ({t}) => {
           <Slip x={x0} y={790} s={s} text="GCUGAGUUU" look={(i) => (i === 4 ? {flip: ch, glow: 0.7} : i >= 3 && i < 6 ? {glow: 0.4} : undefined)} />
           <Bracket x={x0 + 3 * s} y={790} s={s} />
           <path d="M960 710V580" stroke="#c9a878" strokeWidth={6} strokeDasharray="8 8" />
-          <Bead x={960} y={480} r={90} k={ch > 0.5 ? 7 : 3} />
+          <Bead x={960} y={480} r={90} k={ch > 0.5 ? 3 : 7} />
           <text x={1080} y={502} fontFamily={fontFamily} fontWeight={800} fontSize={64} fill={ch > 0.5 ? '#b3203a' : NAVY} stroke="#fffaf0" strokeWidth={12} paintOrder="stroke">
             {ch > 0.5 ? 'valine' : 'glutamate'}
           </text>
@@ -1523,10 +1523,10 @@ const S13: React.FC<T> = ({t}) => {
   if (t < cop) {
     const v = fly(t, [[L(13) - 0.4, 960, 560, 1.08], [alp, 960, 540, 1.02], [ord, 960, 560, 1.06], [cop, 960, 580, 1.1]]);
     const re = pr(t, ord - 0.2, ord + 0.9, eio);
-    const tigerSeq = 'ATGCCGTAGGCA',
-      mangoSeq = 'GCATAGGCTACG';
+    const tigerSeq = 'ATGCCGGTAGCA',
+      mangoSeq = 'GACCTGTGCAGA';
     // the same twelve letters, moved into a different order
-    const perm = [3, 0, 7, 1, 10, 4, 2, 11, 5, 9, 6, 8];
+    const perm = [1, 6, 10, 8, 2, 0, 5, 4, 11, 7, 3, 9];
     return (
       <g>
         <Paint />
@@ -1547,7 +1547,7 @@ const S13: React.FC<T> = ({t}) => {
                 return <Letter key={i} x={x} y={y} s={52} ch={c} o={popIn(t, alp - 0.3 + i * 0.04)} />;
               })}
               {/* the beads each order makes */}
-              <Chain pts={[...Array(4)].map((_, i) => [(r === 0 ? 260 : 1190) + i * 160, 570 + (r === 1 ? Math.sin(i * 2 + re * 3) * 30 * re : 0)] as P)} r={30} ks={r === 0 ? [0, 9, 3, 1] : re > 0.5 ? [5, 12, 18, 7] : [0, 9, 3, 1]} o={pr(t, alp + 0.3, alp + 0.6)} />
+              <Chain pts={[...Array(4)].map((_, i) => [(r === 0 ? 260 : 1190) + i * 160, 570 + (r === 1 ? Math.sin(i * 2 + re * 3) * 30 * re : 0)] as P)} r={30} ks={r === 0 ? [0, 5, 3, 6] : re > 0.5 ? [1, 4, 11, 10] : [0, 5, 3, 6]} o={pr(t, alp + 0.3, alp + 0.6)} />
             </g>
           ))}
           <text x={960} y={560} textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize={150} fill="#fff" stroke={NAVY} strokeWidth={14} paintOrder="stroke" opacity={cl(popIn(t, why))} transform={`rotate(${sn(t, 1.2) * 8} 960 510) translate(0 ${-Math.abs(sn(t, 0.8)) * 16})`}>
