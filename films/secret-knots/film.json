@@ -1,0 +1,40 @@
+{
+ "title": "How Do You Say No to the Colour Red?",
+ "chapter": "7-gekb1-03",
+ "topic": "Bandhani and resist dyeing",
+ "language": "en",
+ "look": "bright",
+ "voice": {
+  "elevenlabs": "2zRM7PkgwBPiau2jvVXc",
+  "model": "eleven_v4"
+ },
+ "speed": 1,
+ "budget": 1,
+ "ending": 6.5,
+ "concepts": [
+  "Resist dyeing",
+  "Preparing, tying and dyeing bandhani",
+  "Leheriya, shibori and batik",
+  "Dye from light to dark"
+ ],
+ "mustSay": [
+  "resist",
+  "bandhani",
+  "leheriya",
+  "shibori",
+  "batik"
+ ],
+ "pauses": {
+  "0": 0.9,
+  "default": 0.7
+ },
+ "music": {
+  "prompt": "Joyful Rajasthani-flavoured instrumental for an animated film: khartal, dholak, morchang, santoor and warm strings at 106 BPM in D major. Starts mischievous, bubbles with tension in the middle, bursts open into celebration at the end. No vocals.",
+  "dips": []
+ },
+ "done": {
+  "film": "secret-knots",
+  "on": "2027-01-02",
+  "length": "3:01"
+ }
+}
