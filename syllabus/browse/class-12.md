@@ -32,7 +32,7 @@
   - Logarithmic Differentiation
   - Derivatives of Functions in Parametric Forms
   - Second Order Derivative
-- `12-lemh1-06` **Application of Derivatives**
+- `12-lemh1-06` 🎬 **Application of Derivatives** · *How Do You Fold the Biggest Box from One Sheet?*
   - Rate of Change of Quantities
   - Increasing and Decreasing Functions
   - Maxima and Minima
@@ -1455,7 +1455,7 @@
   - GROUP BY Clause in SQL
   - Operations on Relations
   - Using Two Relations in a Query
-- `12-lecs1-10` **Computer Networks**
+- `12-lecs1-10` 🎬 **Computer Networks** · *Why Is Your Photo Torn Up Before It Is Sent?*
   - Introduction to Computer Networks
   - Evolution of Networking
   - Types of Networks

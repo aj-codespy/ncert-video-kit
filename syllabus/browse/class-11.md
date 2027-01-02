@@ -71,7 +71,7 @@
   - Coordinate axes and coordinate planes in three dimensions
   - Coordinates of a point
   - Distance between two points
-- `11-kemh1-12` **Limits and Derivatives**
+- `11-kemh1-12` 🎬 **Limits and Derivatives** · *How Fast Is the Cheetah Right Now?*
   - Intuitive idea of limit
   - Definition of derivative relate it to scope of tangent of the curve
 - `11-kemh1-13` **Statistics**

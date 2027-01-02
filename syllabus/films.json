@@ -69,7 +69,8 @@
   "title": "How Do You Fold the Biggest Box from One Sheet?",
   "chapter": "12-lemh1-06",
   "topic": "Maxima: where the slope is zero",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:27",
   "branch": "film/best-box"
  },
  "borrowed-page": {
@@ -137,14 +138,16 @@
   "title": "How Fast Is the Cheetah Right Now?",
   "chapter": "11-kemh1-12",
   "topic": "The derivative as speed at an instant",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:18",
   "branch": "film/cheetah-now"
  },
  "clean-pillar": {
   "title": "Why Has This Iron Pillar Not Rusted Away?",
   "chapter": "7-gees1-07",
   "topic": "The Gupta age: metal, numbers and stars",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:33",
   "branch": "film/clean-pillar"
  },
  "court-letter": {
@@ -187,7 +190,8 @@
   "title": "Why Is Your Photo Torn Up Before It Is Sent?",
   "chapter": "12-lecs1-10",
   "topic": "Packet switching and how the internet delivers",
-  "stage": "built",
+  "stage": "made",
+  "length": "3:13",
   "branch": "film/cut-photo"
  },
  "dada-dadi": {

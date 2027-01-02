@@ -171,7 +171,7 @@
 - `7-gees1-04` **New Beginnings: Cities and States**
 - `7-gees1-05` 🎬 **The Rise of Empires** · *The King Who Won and Said Sorry*
 - `7-gees1-06` **The Age of Reorganisation**
-- `7-gees1-07` **The Gupta Era: An Age of Tireless Creativity**
+- `7-gees1-07` 🎬 **The Gupta Era: An Age of Tireless Creativity** · *Why Has This Iron Pillar Not Rusted Away?*
 - `7-gees1-08` **How the Land Becomes Sacred**
 - `7-gees1-09` 🎬 **From the Rulers to the Ruled: Types of Governments** · *Who Should Choose Dinner for Ninety Cousins?*
 - `7-gees1-10` 🎬 **The Constitution of India: An Introduction** · *What If a Game Had No Rules?*
