@@ -1,1 +1,86 @@
-{}
+{
+ "cat_sit": [
+  728,
+  817,
+  "webp",
+  "class1"
+ ],
+ "cat_walk": [
+  963,
+  782,
+  "webp",
+  "class1"
+ ],
+ "cat_shock": [
+  963,
+  800,
+  "webp",
+  "class1"
+ ],
+ "cat_sleep": [
+  848,
+  517,
+  "webp",
+  "class1"
+ ],
+ "mouse": [
+  582,
+  724,
+  "webp",
+  "class1"
+ ],
+ "snake": [
+  739,
+  780,
+  "webp",
+  "class1"
+ ],
+ "crow": [
+  830,
+  772,
+  "webp",
+  "class1"
+ ],
+ "garden": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "pond": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "terrace": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "night": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "hen": [
+  780,
+  830,
+  "webp",
+  "class1"
+ ],
+ "chick": [
+  523,
+  805,
+  "webp",
+  "class1"
+ ],
+ "tortoise": [
+  1001,
+  614,
+  "webp",
+  "class1"
+ ]
+}
