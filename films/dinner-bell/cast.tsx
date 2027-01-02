@@ -37,13 +37,40 @@ export const Meher: React.FC<{t: number; id: MId; x: number; y: number; h: numbe
 export const mAt = (id: MId, x: number, y: number, h: number, px: number, py: number, flip = false): P => at(id, x, y, h, px, py, flip);
 export const HAND = {ring: [936, 236] as P, point: [1162, 200] as P, phone: [120, 488] as P, lipRing: [470, 318] as P, lipPhone: [470, 332] as P, cheek: [600, 300] as P};
 
-/* ---- Toffee: painted, so his face is his own. Same scale as Meher: h is Meher's height ---- */
+/* ---- Toffee: painted, with his eyes drawn here. Same scale as Meher: h is Meher's height ---- */
 const DOG = {
   toffee_sit: {mouth: [78, 238] as P, nose: [46, 140] as P, cheek: [190, 230] as P},
   toffee_tilt: {mouth: [276, 336] as P, nose: [268, 245] as P, cheek: [330, 300] as P},
   toffee_turn: {mouth: [915, 278] as P, nose: [960, 190] as P, cheek: [820, 250] as P},
 };
 export type DId = keyof typeof DOG;
+/* the picture leaves the eyes out: [x, y, lean of the head, how far the lid is down]. Side-on he shows one */
+const DOGEYES: Record<DId, [number, number, number, number][]> = {
+  toffee_sit: [[170, 118, 12, 0.34]],
+  toffee_tilt: [[180, 160, -13, 0.12], [312, 128, -13, 0.12]],
+  toffee_turn: [[834, 154, -10, 0.34]],
+};
+const DogEye: React.FC<{id: DId; x: number; y: number; r: number; lid: number}> = ({id, x, y, r, lid}) => {
+  const ly = -21 + 42 * lid, // the edge of the upper lid
+    w = 19 * Math.sqrt(Math.max(0, 1 - (ly / 21) ** 2)) + 4,
+    look = id === 'toffee_tilt' ? 0 : id === 'toffee_sit' ? -1 : 1;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${r})`} strokeLinecap="round">
+      <clipPath id={`dogeye${id}${x}`}>
+        <rect x={-30} y={ly} width={60} height={60} />
+      </clipPath>
+      {lid < 0.95 && (
+        <g clipPath={`url(#dogeye${id}${x})`}>
+          <ellipse rx={19} ry={21} fill="#2a140c" />
+          <ellipse cx={look * 3} cy={4} rx={13} ry={14} fill="#7a4220" />
+          <ellipse cx={look * 4} cy={3} rx={9} ry={10} fill="#1a0c08" />
+          <circle cx={look * 4 - 5} cy={Math.max(-7, ly + 8)} r={5} fill="#fff" />
+        </g>
+      )}
+      <path d={`M${-w} ${ly + 3}Q0 ${ly - 7 + 14 * lid} ${w} ${ly + 3}`} stroke="#4a2412" strokeWidth={6} fill="none" />
+    </g>
+  );
+};
 const dimOf = (id: string): [number, number] => [wOf(id), hOf(id, wOf(id))];
 function wOf(id: string) {
   return {toffee_sit: 928, toffee_tilt: 691, toffee_turn: 1004}[id as DId] ?? 1000;
@@ -67,6 +94,9 @@ export const Toffee: React.FC<{t: number; id: DId; x: number; y: number; h: numb
       <ellipse cx={x} cy={y + 2} rx={W * k * 0.46} ry={h * 0.024} fill="#7a3a10" opacity={0.3} />
       <g transform={`translate(${x} ${y}) rotate(${a}) scale(${(flip ? -k : k) * (1 + sq * 0.06)} ${k * (1 + br - sq * 0.06)}) translate(${-W / 2} ${-H})`}>
         <Pic id={id} x={0} y={0} w={W} />
+        {DOGEYES[id].map(([ex, ey, r, lid]) => (
+          <DogEye key={ex} id={id} x={ex} y={ey} r={r} lid={mix(lid, 1, blink(t, 0.3))} />
+        ))}
       </g>
       {glow > 0 && (
         <g opacity={glow}>
@@ -343,13 +373,7 @@ export const Phone: React.FC<{t: number; x: number; y: number; s?: number; a?: n
     {ping > 0 && (
       <g transform={`translate(0 ${-30 + (1 - ping) * -40}) scale(${ping})`}>
         <rect x={-38} y={-26} width={76} height={70} rx={10} fill="url(#pCoral)" stroke="#8a2a1a" strokeWidth={2} />
-        <Pizza x={-14} y={8} s={0.3} a={-90} />
-        <text x={14} y={2} fontFamily={fontFamily} fontWeight={800} fontSize={13} fill="#fff">
-          {mins.split(' ')[0]}
-        </text>
-        <text x={14} y={18} fontFamily={fontFamily} fontWeight={800} fontSize={11} fill="#fff">
-          {mins.split(' ')[1]}
-        </text>
+        <Pizza x={0} y={10} s={0.2} />
       </g>
     )}
     <rect x={-40} y={-80} width={18} height={160} rx={8} fill="#fff" opacity={0.18} />
@@ -537,25 +561,27 @@ export const Fountain: React.FC<{t: number; x: number; y: number; p: number; s?:
       })}
     </g>
   );
-/* ---- a dotted-outline dog: the dogs of 1900 are shown only like this ---- */
-export const DotDog: React.FC<{t: number; x: number; y: number; s?: number; o?: number; c?: string}> = ({t, x, y, s = 1, o = 1, c = '#2f6fb8'}) =>
+/* ---- a dotted-outline dog: the dogs of 1900 are shown only like this. A sitting retriever in profile, facing right (flip: left) ---- */
+export const DotDog: React.FC<{t: number; x: number; y: number; s?: number; o?: number; c?: string; flip?: boolean}> = ({t, x, y, s = 1, o = 1, c = '#2f6fb8', flip}) =>
   o <= 0 ? null : (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(0 ${sn(t, 2.4, x / 500) * 1.5})`} opacity={o} fill="none" strokeLinecap="round" strokeLinejoin="round">
-      <ellipse cx={0} cy={2} rx={110} ry={10} fill="#5a2a0e" opacity={0.18} />
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s}) translate(0 ${sn(t, 2.4, x / 500) * 1.5})`} opacity={o} fill="none" strokeLinecap="round" strokeLinejoin="round">
+      <ellipse cx={0} cy={2} rx={120} ry={11} fill="#5a2a0e" opacity={0.2} />
       <path
-        d="M-70 0C-112 -8 -122 -82 -84 -122C-62 -142 -34 -150 -14 -172C-12 -204 0 -236 30 -246C56 -256 76 -242 82 -228L116 -214C128 -208 126 -194 112 -190L72 -186C56 -170 50 -150 46 -120C40 -80 44 -40 50 0Z"
-        fill="#ffffff"
-        fillOpacity={0.6}
+        d="M48 0L64 -2Q74 -6 68 -16L60 -118Q82 -148 80 -176L118 -190Q134 -196 128 -212L100 -234Q80 -262 48 -258Q18 -254 8 -228Q-12 -188 -42 -150Q-102 -112 -106 -52Q-110 -6 -60 0Z"
+        fill="#fff6e4"
+        fillOpacity={0.82}
         stroke={c}
         strokeWidth={7}
-        strokeDasharray="2 13"
+        strokeDasharray="1 12"
       />
-      <path d="M30 -236C8 -222 4 -196 20 -180M18 -70L24 0M-74 -4C-120 0 -142 -22 -132 -48M-60 -60C-40 -40 -20 -10 -10 0" stroke={c} strokeWidth={6} strokeDasharray="2 13" />
-      <circle cx={72} cy={-226} r={6} fill={c} stroke="none" />
+      <path d="M40 -246Q18 -230 26 -188Q46 -198 52 -236" fill="#ffe9c4" fillOpacity={0.9} stroke={c} strokeWidth={6} strokeDasharray="1 11" />
+      <path d="M-102 -28Q-150 -22 -146 8Q-120 14 -96 4M-28 -16Q-40 -80 -92 -84M22 -4L30 -110" stroke={c} strokeWidth={6} strokeDasharray="1 12" />
+      <circle cx={86} cy={-230} r={7} fill={c} stroke="none" />
+      <circle cx={129} cy={-210} r={8} fill={c} stroke="none" />
     </g>
   );
 /** where a DotDog's lip is */
-export const dotLip = (x: number, y: number, s = 1): P => [x + 100 * s, y - 192 * s];
+export const dotLip = (x: number, y: number, s = 1, flip = false): P => [x + (flip ? -1 : 1) * 116 * s, y - 190 * s];
 /* ---- a flip calendar ---- */
 export const Calendar: React.FC<{x: number; y: number; s?: number; day: number; flip?: number}> = ({x, y, s = 1, day, flip = 0}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round">
@@ -565,7 +591,7 @@ export const Calendar: React.FC<{x: number; y: number; s?: number; day: number; 
     {[-50, 50].map((d) => (
       <rect key={d} x={d - 8} y={-138} width={16} height={36} rx={8} fill="url(#pBrassV)" stroke={NAVY} strokeWidth={3} />
     ))}
-    <text textAnchor="middle" y={-74} fontFamily={fontFamily} fontWeight={800} fontSize={36} fill="#fff">
+    <text textAnchor="middle" y={-70} fontFamily={fontFamily} fontWeight={800} fontSize={54} fill="#fff">
       DAY
     </text>
     <g transform={`translate(0 20) scale(1 ${Math.max(0.05, Math.abs(Math.cos(flip * Math.PI)))})`}>
@@ -607,7 +633,7 @@ export const Clock: React.FC<{x: number; y: number; s?: number; h: number; m: nu
 export const Word: React.FC<{t: number; a: number; b?: number; x: number; y: number; s?: number; c?: string; bg?: string; r?: number; children: string}> = ({t, a, b = 1e9, x, y, s = 64, c = NAVY, bg = '#fffdf6', r = 0, children}) => {
   if (t < a || t > b) return null;
   const p = pr(t, a, a + 0.35, back) * (1 - pr(t, b - 0.2, b, ei)),
-    w = [...children].reduce((n, ch) => n + (/[MW]/.test(ch) ? 0.95 : /[iIl.,:!' ]/.test(ch) ? 0.36 : /[A-Z0-9]/.test(ch) ? 0.74 : 0.6), 0) * s + s * 1.1;
+    w = [...children].reduce((n, ch) => n + (/[MW]/.test(ch) ? 0.95 : /[iIl.,:!' ]/.test(ch) ? 0.36 : /[A-Z0-9]/.test(ch) ? 0.74 : /[mw]/.test(ch) ? 0.9 : 0.62), 0) * s + s * 1.3;
   return (
     <g transform={`translate(${x} ${y + sn(t, 3.2, x / 500) * 3}) rotate(${r}) scale(${p})`}>
       <rect x={-w / 2 + 6} y={-s * 0.8 + 8} width={w} height={s * 1.6} rx={s * 0.8} fill="#7a3a10" opacity={0.22} />

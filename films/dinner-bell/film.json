@@ -30,7 +30,13 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Warm, dry-witted domestic comedy instrumental for an animated film: pizzicato strings, bansuri, celesta, light tabla and a small brass bell motif at 96 BPM in F major. Dignified and pompous for the dog at first, curious and ticking through the experiments, a sly hush before the phone pings, then a gentle, smug finish on the bell. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a dry, warm comedy about a very strict grandmother who inspects a very small kitchen, no vocals, 108 BPM, F major. Light chamber jazz with an Indian touch: pizzicato strings, clarinet, bansuri, soft tabla, upright bass, celesta, small wooden spoon and teacup taps. 0-20s proud and scandalised, a tiptoe march with a handbag; 20-45s wide and curious, then tender and steady, never sad; 45-65s a small bow to the past, then a cheeky clarinet for the cook; 65-85s two comic refusals, paper snips, a little deflation; 85-105s a sly discovery, then one silent second; 105-137s neat and precise, a clockwork groove, two clicks and a warm chord as the ring closes; 137-168s a door opens, a polite waltz, one tiny celesta note alone; 168-200s one instrument becomes two, then four, then eight, a joyful growing round; 200-213s a comic wedding band that stops short; 213-223s calm and honest, soft bansuri; 223-240s full, homely, happy tune passed from one instrument to the next, ending on one clean chord and a single spoon tap.",
+  "dips": [],
+  "from": "borrowed-page"
+ },
+ "done": {
+  "film": "dinner-bell",
+  "on": "2027-01-02",
+  "length": "3:27"
  }
 }
