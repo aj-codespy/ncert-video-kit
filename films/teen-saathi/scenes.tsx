@@ -254,14 +254,14 @@ const Runners: React.FC<{t: number}> = ({t}) => (
   </g>
 );
 
-const FISH1 = wd(1, 'तरफ़'), FISH2 = wd(3, 'दो') + 0.1, FISH3 = wd(5, 'तीन') + 0.3, END = LE(10) + 0.7;
+const FISH1 = wd(1, 'तरफ़'), FISH2 = wd(3, 'एक', 3) + 0.05, FISH3 = wd(5, 'तीन') + 0.3, END = LE(10) + 0.7;
 type Shots = [number, number, number, number][];
 /** everything there is; a scene only says where the camera is and adds its own extras */
 const Pond: React.FC<{t: number; shots: Shots; knocks?: number[]; children?: React.ReactNode}> = ({t, shots, knocks, children}) => (
   <Stage t={t} place="pond" h={H} floor={F} shots={shots} knocks={knocks} front={<Near t={t} kind="grass" side="left" />}>
     <Far t={t} />
     <Fish t={t} a={FISH1} b={L(2) + 0.1} x={1480} y={790} s={0.5} n={1} at={[FISH1 + 0.6]} />
-    <Fish t={t} a={FISH2 - 0.3} b={L(4) - 0.2} x={1560} y={830} s={0.62} n={2} at={[FISH2, FISH2 + 0.25]} />
+    <Fish t={t} a={FISH2 - 0.5} b={up1 + 0.3} x={1560} y={830} s={0.62} n={2} at={[FISH2, wd(3, 'दो') + 0.05]} />
     <Bank t={t} />
     <Fish t={t} a={FISH3 - 0.4} b={L(6) + 0.3} x={1610} y={890} s={0.74} n={3} at={[FISH3, FISH3 + 0.25, FISH3 + 0.5]} />
     <Fish t={t} a={wd(10, 'तालाब')} b={999} x={1660} y={960} s={1.15} n={4} at={[END, END + 0.55, END + 1.1, END + 1.65]} flower talk={[wd(10, 'मैं'), LE(10)]} />
@@ -313,7 +313,7 @@ const S4: React.FC<{t: number}> = ({t}) => {
     k = pr(t, c, c + 0.05) * tilt(t) * 0.28;
   return (
     <g transform={`translate(960 540) rotate(${k}) scale(${t > c ? 1.1 : 1}) translate(-960 -540)`}>
-      <Pond t={t} shots={[[L(4) - 1, 760, 660, 1.5], [up1, 740, 660, 1.5], [up1 + 0.6, 720, 540, 1.6], [b, 740, 560, 1.6], [b, 1190, 640, 1.5], [up2, 1190, 640, 1.5], [up2 + 0.6, 1210, 540, 1.6], [c, 1200, 560, 1.55], [c, 960, 640, 1.2], [L(5), 960, 640, 1.28]]}>
+      <Pond t={t} shots={[[L(4) - 1, 1050, 610, 1.24], [up1 - 0.05, 1040, 610, 1.24], [up1 + 0.75, 720, 540, 1.6], [b, 740, 560, 1.6], [b, 1190, 640, 1.5], [up2, 1190, 640, 1.5], [up2 + 0.6, 1210, 540, 1.6], [c, 1200, 560, 1.55], [c, 960, 640, 1.2], [L(5), 960, 640, 1.28]]}>
         {t > duo && <Puffs t={t} at={[duo, duo + 1.2]} x={960} y={600} text="heart" c="#ef5b8a" size={64} />}
       </Pond>
     </g>
@@ -367,7 +367,7 @@ const S8: React.FC<{t: number}> = ({t}) => {
 const S9: React.FC<{t: number}> = ({t}) => {
   const a = wd(9, 'बोला') + 0.35, to = goes + 1.1, one = (n: number) => wd(9, 'एक', n) - 0.05;
   return (
-    <Pond t={t} knocks={[chM]} shots={[[L(9) - 1, 960, 700, 1.5], [chM, 960, 650, 1.6], [one(1), 940, 600, 1.25], [one(3), 960, 600, 1.25], [one(3) + 0.5, 960, 620, 1.45], [wd(9, 'बोला'), 960, 620, 1.5], [a, 960, 600, 1.25], [L(10), 960, 600, 1.2]]}>
+    <Pond t={t} knocks={[chM]} shots={[[L(9), 960, 680, 1.5], [chM, 960, 650, 1.6], [one(1), 940, 600, 1.25], [one(3), 960, 600, 1.25], [one(3) + 0.5, 960, 620, 1.45], [wd(9, 'बोला'), 960, 620, 1.5], [a, 960, 600, 1.25], [L(10), 960, 600, 1.2]]}>
       {t > chM && t < chM + 0.7 && [...Array(10)].map((_, i) => <path key={i} transform={`translate(${PX} ${PY - 90}) rotate(${i * 36})`} d={`M0 ${-110 - (t - chM) * 130}v-34`} stroke="#ffb000" strokeWidth={11} strokeLinecap="round" opacity={1 - (t - chM) / 0.7} />)}
       <Tag t={t} at={[one(1), a]} n={1} p={head('cat', t)} />
       <Tag t={t} at={[one(2), a]} n={1} p={head('dog', t)} />
@@ -395,6 +395,6 @@ export const SCENES: Scene[] = [
   {C: S6, k: 'cut'},
   {C: S7, k: 'cut'},
   {C: S8, k: 'cut'},
-  {C: S9, k: 'zoom', from: ['#ffc23d', 960, 700]},
+  {C: S9, k: 'cut'},
   {C: S10, from: ['#f58bbd', 960, 600]},
 ];
