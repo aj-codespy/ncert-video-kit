@@ -1,1 +1,62 @@
-{}
+{
+ "monkey_sit": [
+  660,
+  760,
+  "webp",
+  "class1"
+ ],
+ "monkey_jump": [
+  1034,
+  786,
+  "webp",
+  "class1"
+ ],
+ "monkey_think": [
+  734,
+  824,
+  "webp",
+  "class1"
+ ],
+ "elephant": [
+  1034,
+  795,
+  "webp",
+  "class1"
+ ],
+ "elephant_sad": [
+  780,
+  786,
+  "webp",
+  "class1"
+ ],
+ "goat": [
+  787,
+  841,
+  "webp",
+  "class1"
+ ],
+ "forest": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "pond": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "hills": [
+  2560,
+  1440,
+  "jpg",
+  "class1"
+ ],
+ "mango": [
+  754,
+  701,
+  "webp",
+  "class1"
+ ]
+}
