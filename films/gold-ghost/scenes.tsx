@@ -601,7 +601,7 @@ const S5: React.FC<T> = ({t}) => {
       sp = [HEAD[0] + 60 + d * 260, Math.min(1035, HEAD[1] + d * d * 2400 - d * 300)];
       ang = 150 + d * 500;
     }
-    const v = knock(knock(fly(t, [[said, 800, 560, 1.06], [fired, 760, 600, 1.1], [shell + 0.3, 980, 600, 1.12], [paper, 1150, 620, 1.18], [came + 0.2, 900, 580, 1.1], [hit, 600, 520, 1.3], [so, 560, 520, 1.36]]), t, shell, 16), t, hit, 26, 0.6);
+    const v = knock(knock(fly(t, [[said, 800, 560, 1.06], [fired, 760, 600, 1.1], [shell + 0.3, 980, 600, 1.12], [paper, 1030, 620, 1.18], [came + 0.2, 900, 580, 1.1], [hit, 600, 520, 1.3], [so, 560, 520, 1.36]]), t, shell, 16), t, hit, 26, 0.6);
     const tisHit = t > paper ? Math.exp(-(t - paper) * 2.2) : 0;
     return (
       <g>
@@ -682,7 +682,6 @@ const S6: React.FC<T> = ({t}) => {
       <Paint />
       <Set id="study" v={v}>
         <Beams t={t} x={120} y={-60} a={-24} n={5} len={1500} o={0.2} w={90} />
-        <Card t={t} x={1320} y={230} s={0.62} n={1} p={popIn(t, clue)} />
         {COL.map((y, i) => (
           <g key={i} opacity={pr(t, al + i * 0.08, al + 0.3 + i * 0.08)}>
             <circle cx={1480} cy={y} r={29} fill={CHALK} opacity={0.75 * (1 - hollow)} />
@@ -699,13 +698,14 @@ const S6: React.FC<T> = ({t}) => {
             d = (t - a) * 700;
           return d > 0 && d < 520 ? <Alpha key={i} t={t} x={1240 + d} y={205 + i * 46} r={13} vx={700} seed={i} /> : null;
         })}
+        <Card t={t} x={1320} y={230} s={0.62} n={1} p={popIn(t, clue)} />
         <ChalkTxt x={1660} y={600} s={40} o={pr(t, emp, emp + 0.4)} c="#ffd23a">mostly empty</ChalkTxt>
         <Kid t={t} id={id} x={RX} y={RU[1]} gh={900} flip={think} mood={think ? 'calm' : t > det ? 'happy' : 'calm'} lx={think ? 0.8 : 0.5} ly={-0.2} />
         <Deerstalker x={hatx} y={haty - (1 - hatP) * 700} s={0.62} a={think ? 8 : -3} flip={think} />
         {!think && <Shadow x={RU[0]} y={RU[1]} w={380} />}
       </Set>
       <Motes t={t} n={24} c="#fff2c4" o={0.5} r={3.5} />
-      <Pop t={t} a={sol} b={most - 0.15} x={960} y={190} s={96} c="#ff8a6a">
+      <Pop t={t} a={sol} b={most - 0.15} x={1120} y={120} s={96} c="#ff8a6a">
         not a solid ball
       </Pop>
       {t > sol + 0.2 && t < most && <Cross t={t} a={sol + 0.2} x={pproj(v, 1480, 395)[0]} y={pproj(v, 1480, 395)[1]} s={70} />}
@@ -844,7 +844,7 @@ const S8: React.FC<T> = ({t}) => {
           )}
         </Set>
         <Motes t={t} n={24} c="#fff2c4" o={0.5} r={3.5} />
-        <Pop t={t} a={bk - 0.1} x={1250} y={200} s={110} c="#ff8a6a" r={-4}>
+        <Pop t={t} a={bk - 0.1} x={1330} y={960} s={110} c="#ff8a6a" r={-4}>
           straight back!
         </Pop>
       </g>
@@ -1107,10 +1107,11 @@ const S10: React.FC<T> = ({t}) => {
 };
 
 /* 11  So gold is mostly empty ... would fit inside a sugar cube. */
-const CHAIR = 'M612 640Q600 600 650 598L860 590Q905 592 905 640L910 760Q960 760 970 800L968 900Q960 930 930 930L925 1030H895L890 950H700L690 1035H655L650 940Q610 930 610 900L605 800Q610 760 640 760Z';
+const CHAIR = 'M600 630Q605 614 625 613Q632 613 637 616Q680 595 735 593Q790 597 815 614L845 607Q878 612 884 655Q878 690 873 720L874 746L955 754Q978 765 979 785Q974 806 957 810Q956 830 972 860Q976 890 970 941L958 944Q972 965 955 995L965 1000L962 1012H946Q944 985 945 965L932 948L750 966Q735 980 733 1005Q738 1030 730 1042H716L710 1030Q722 1020 715 1000Q703 985 703 965L637 930L621 797Z';
 const CROWD: [number, number, Who][] = [...Array(150)].map((_, i) => {
   const x = 40 + rnd(i * 1.7) * 1840,
-    yy = x > 560 && x < 880 ? 520 + rnd(i * 2.9) * 110 : 330 + rnd(i * 2.9) * 300;
+    top = x < 500 ? 360 : x < 1040 ? 520 : 410, // in the stands, not on the roofs
+    yy = top + rnd(i * 2.9) * (620 - top);
   const ids: Who[] = ['marsden_stand', 'marsden_point', 'marsden_jump', 'ruth_stand', 'ruth_shock', 'ruth_think', 'ruth_throw', 'marsden_stand'];
   return [x, yy, ids[i % 8]];
 });
@@ -1273,7 +1274,7 @@ const S12: React.FC<T> = ({t}) => {
           <Txt2 x={150} y={290} s={34} c="#fff">chair</Txt2>
         </g>
       )}
-      <Pop t={t} a={fall} b={bec} x={1300} y={240} s={96} c="#ff8a6a">
+      <Pop t={t} a={fall} b={bec} x={1440} y={140} s={96} c="#ff8a6a">
         fall through?
       </Pop>
       <Pop t={t} a={push2} b={you} x={1320} y={950} s={96} c="#ff8a6a">
