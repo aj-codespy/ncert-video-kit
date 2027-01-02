@@ -502,7 +502,6 @@ export const Katli: React.FC<{t: number; x: number; y: number; s?: number; open?
         );
       }),
     )}
-    <path d="M-60 -40H60" stroke="#c4122e" strokeWidth={14} />
     <Txt x={0} y={-24} s={28} c="#7a1020">
       KAJU KATLI
     </Txt>

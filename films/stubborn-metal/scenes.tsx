@@ -1554,7 +1554,7 @@ const S13: React.FC<T> = ({t}) => {
         {brk > 0 &&
           [...Array(12)].map((_, i) => {
             const x = 340 + i * 180 + ((t * 120) % 180);
-            return <Photon key={i} t={t} x={x} y={480 + Math.sin(((x - t * 300) / 320) * Math.PI * 2) * 110 * (1 - brk)} r={30 * brk} c={i % 2 ? '#b47aff' : '#ffd23a'} seed={i} />;
+            return <Photon key={i} t={t} x={x} y={480 + Math.sin(((x - t * 300) / 320) * Math.PI * 2) * 110 * (1 - brk)} r={30 * brk} c="#b47aff" seed={i} />;
           })}
         <Glow x={wx} y={480} r={160} c="#ffffff" o={0.3 * (1 - brk)} />
       </Set>
