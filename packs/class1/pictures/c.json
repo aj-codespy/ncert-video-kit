@@ -1,0 +1,180 @@
+{
+ "palette": "sunny yellow, clear sky blue, fresh leaf green, coral, soft lilac, crisp white, navy for small accents",
+ "look": "bright",
+ "sheets": [
+  {
+   "name": "pets",
+   "kind": "props",
+   "key": "magenta",
+   "rows": 3,
+   "size": "4K",
+   "about": "Friendly storybook animal characters in the style of an animated feature film, each with a painted, expressive face with big round eyes, clean shapes, soft shading. The same animal looks identical in each of its drawings. Full body, nothing cropped, clear gaps between them, nothing else drawn.",
+   "items": [
+    {
+     "name": "cat_sit",
+     "draw": "a fluffy orange-and-white cat sitting, smug"
+    },
+    {
+     "name": "cat_walk",
+     "draw": "the same cat walking to the right, tail up"
+    },
+    {
+     "name": "cat_shock",
+     "draw": "the same cat jumping in fright, fur on end"
+    },
+    {
+     "name": "cat_sleep",
+     "draw": "the same cat curled up asleep"
+    },
+    {
+     "name": "dog_sit",
+     "draw": "a small brown-and-white puppy with a red collar sitting, tongue out, happy"
+    },
+    {
+     "name": "dog_run",
+     "draw": "the same puppy running to the right"
+    },
+    {
+     "name": "dog_sad",
+     "draw": "the same puppy lying down, sad eyes"
+    },
+    {
+     "name": "dog_tilt",
+     "draw": "the same puppy standing, head tilted, puzzled"
+    },
+    {
+     "name": "monkey_sit",
+     "draw": "a cheeky small brown monkey sitting, grinning"
+    },
+    {
+     "name": "monkey_jump",
+     "draw": "the same monkey leaping to the right, arms out"
+    },
+    {
+     "name": "monkey_think",
+     "draw": "the same monkey scratching its head"
+    },
+    {
+     "name": "mouse",
+     "draw": "a tiny grey mouse standing upright, waving"
+    }
+   ]
+  },
+  {
+   "name": "farm",
+   "kind": "props",
+   "key": "magenta",
+   "rows": 3,
+   "size": "4K",
+   "about": "Friendly storybook animal characters in the style of an animated feature film, each with a painted, expressive face with big round eyes, clean shapes, soft shading. The same animal looks identical in each of its drawings. Full body, nothing cropped, clear gaps between them, nothing else drawn.",
+   "items": [
+    {
+     "name": "elephant",
+     "draw": "a baby elephant standing, seen from the side facing right, trunk raised, happy"
+    },
+    {
+     "name": "elephant_sad",
+     "draw": "the same baby elephant sitting, ears low, worried"
+    },
+    {
+     "name": "cow",
+     "draw": "a white cow with brown patches, side view facing right, calm"
+    },
+    {
+     "name": "hen",
+     "draw": "a plump white hen with a red comb, side view facing right, proud"
+    },
+    {
+     "name": "chick",
+     "draw": "a round fluffy yellow chick, facing the viewer"
+    },
+    {
+     "name": "duck",
+     "draw": "a yellow duckling walking to the right"
+    },
+    {
+     "name": "snake",
+     "draw": "a friendly slim blue snake with a pale belly, coiled, head up, smiling"
+    },
+    {
+     "name": "camel",
+     "draw": "a cheerful camel, side view facing right"
+    },
+    {
+     "name": "bear",
+     "draw": "a brown bear cub standing upright, arms open"
+    },
+    {
+     "name": "tortoise",
+     "draw": "a tortoise with a patterned shell walking to the right, slow and content"
+    },
+    {
+     "name": "crow",
+     "draw": "a glossy black crow perched, side view facing right, clever look"
+    },
+    {
+     "name": "goat",
+     "draw": "a small white goat, side view facing right, chewing"
+    }
+   ]
+  },
+  {
+   "name": "things",
+   "kind": "props",
+   "key": "magenta",
+   "rows": 3,
+   "size": "4K",
+   "about": "Appetising, beautifully painted objects, each a single clean object seen slightly from above, soft shading, no faces, no text, clear gaps between them, nothing else drawn.",
+   "items": [
+    {
+     "name": "mango",
+     "draw": "one ripe yellow-orange mango with a small leaf"
+    },
+    {
+     "name": "roti",
+     "draw": "one round puffed roti on a steel plate"
+    },
+    {
+     "name": "bhutta",
+     "draw": "one roasted corn cob with its green husk pulled back"
+    },
+    {
+     "name": "laddoo",
+     "draw": "one round golden laddoo"
+    },
+    {
+     "name": "jalebi",
+     "draw": "one shiny orange jalebi spiral"
+    },
+    {
+     "name": "birthday_cake",
+     "draw": "a small elegant birthday cake with white icing and strawberries, no candles"
+    },
+    {
+     "name": "basket",
+     "draw": "an empty woven cane basket"
+    },
+    {
+     "name": "gift",
+     "draw": "a gift box in blue paper with a yellow ribbon"
+    },
+    {
+     "name": "ball",
+     "draw": "a red-and-white rubber ball"
+    },
+    {
+     "name": "teddy",
+     "draw": "a soft honey-coloured teddy bear sitting"
+    },
+    {
+     "name": "toy_car",
+     "draw": "a red wooden toy car, side view"
+    },
+    {
+     "name": "sapling",
+     "draw": "a small green sapling in a clay pot"
+    }
+   ]
+  }
+ ]
+}
