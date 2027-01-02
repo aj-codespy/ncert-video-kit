@@ -94,7 +94,7 @@ const Shop: React.FC<{t: number; shots: [number, number, number, number][]; knoc
   <Stage t={t} place="toyshop" h={H} floor={G} shots={shots} knocks={knocks}>
     <Rug />
     {kite !== null && <Kite t={t} x={1130} y={385} {...kite} />}
-    <Who t={t} name="shopkeeper" x={SHOP} mood="happy" {...man} />
+    <Who t={t} name="shopkeeper" x={SHOP} y={G - 14} shade={0} mood="happy" {...man} />
     <CounterBack />{under}<CounterFront />
     <Teddy t={t} x={185} y={930} mood={teddy} />
     {on}{children}
@@ -209,7 +209,7 @@ const S5: React.FC<{t: number}> = ({t}) => {
         <Show t={t} open={open}>
           {act === 0 && coin(20, 0, a, -24, 190)}
           {act === 1 && [coin(10, -78, b), coin(10, 78, b2)]}
-          {act === 2 && [coin(10, -112, c1, -24, 130), coin(5, 6, c2, -24, 130), <g key="late" transform={`translate(${(1 - pr(t, c3 - 0.45, c3)) * 170} 0)`}>{coin(5, 112, c3, -24, 130)}</g>]}
+          {act === 2 && <g clipPath="url(#stage5)"><clipPath id="stage5"><rect x={-203} y={-300} width={406} height={300} /></clipPath>{[coin(10, -112, c1, -24, 130), coin(5, 6, c2, -24, 130), <g key="late" transform={`translate(${(1 - pr(t, c3 - 0.45, c3)) * 170} 0)`}>{coin(5, 112, c3, -24, 130)}</g>]}</g>}
           {act === 3 && [[20], [10, 10], [10, 5, 5]].map((row, j) => <g key={j}>{row.map((v, i) => coin(v, -128 + i * 76, all + 0.1 + j * 0.3, -178 + j * 75, 74, 8))}<Num x={84} y={-210 + j * 75} size={44} c="#fff">=</Num><Num x={138} y={-210 + j * 75} size={50} c="#ffd23a">20</Num></g>)}
         </Show>
         <Total t={t} n={[[a, '₹20'], [b2, '₹20'], [c3, '₹20']]} x={SHOP} y={TOP - 282} until={all - 0.1} size={46} c="#fffdf4" />
@@ -223,7 +223,7 @@ const S6: React.FC<{t: number}> = ({t}) => {
   const jump = [0, 1, 2, 3, 4].map((i) => miss + 0.25 + i * 0.62);
   return (
     <Shop t={t} shots={[[L(6) - 1, 1060, 680, 1.55], [n19, 1110, 690, 1.65], [kite - 0.2, 1130, 640, 1.6], [tw, 1170, 370, 2], [how - 0.1, 1170, 380, 2], [miss - 0.1, 1140, 760, 1.5], [L(7), 1250, 790, 1.72]]} kite={{tag: tw}}
-      man={{mood: [[0, 'happy'], [how, 'think']], look: [GAP, 690]}}
+      man={{x: SHOP + 72, mood: [[0, 'happy'], [how, 'think']], look: [GAP, 690]}}
       under={<g><Mouse t={t} shade={0} x={1650} y={G - 4} flip hop={jump.slice(1)} high={14} /><One t={t} shade={0} x={GAP + 60} y={G - 4} mood={[[0, 'happy'], [miss, 'laugh']]} cap={0} hop={jump} high={22} /></g>}
       on={<g>
         <Ten t={t} x={TEN + 12} hop={ten - 0.1} high={26} />
@@ -245,7 +245,7 @@ const S7: React.FC<{t: number}> = ({t}) => {
   const down: [number, number] = [GAP - 300, ease([[0, 640], [joy + 0.2, 930]], t, 1.5)];
   return (
     <Shop t={t} shots={[[L(7) - 1, 1180, 770, 1.6], [one + 0.3, 1330, 720, 1.8], [only, 1200, 700, 1.5], [joy, 640, 620, 1.9], [slow + 0.3, 650, 630, 2], [c + 0.1, 1330, 850, 1.9], [L(8), 1370, 860, 2]]}
-      teddy={[[0, 'think'], [one2, 'wow']]} man={{mood: [[0, 'think'], [one2, 'shock']], look: down, a: ease([[0, 0], [joy, -4]], t, 1.5)}}
+      teddy={[[0, 'think'], [one2, 'wow']]} man={{x: SHOP + 72, mood: [[0, 'think'], [one2, 'shock']], look: down, a: ease([[0, 0], [joy, -4]], t, 1.5)}}
       under={<g><Mouse t={t} shade={0} x={1650} y={G - 4} flip hop={[c + 0.35]} high={14} /><One t={t} shade={0} x={GAP + 60} y={G - 4} mood={[[0, 'happy'], [c - 0.2, 'wow'], [c + 0.5, 'laugh']]} cap={0} hop={[c + 0.3]} high={22} /></g>}
       on={<g>
         <Ten t={t} x={TEN + 12} /><Five t={t} dx={-10} />
@@ -264,7 +264,7 @@ const S8: React.FC<{t: number}> = ({t}) => {
   const one = <One t={t} shade={0.5} x={ease([[0, GAP + 60], [comes - 0.1, GAP + 10], [comes + 0.52, GAP - 110], [up, GAP]], t, 0.52)} y={ease([[0, G - 4], [comes + 0.52, 1005], [up, TOP]], t, 0.52)} hop={[up]} high={130} shake={dusty} mood={[[0, 'happy'], [dusty, 'proud'], [tw, 'laugh']]} cap={0} flip={false} />;
   return (
     <Shop t={t} shots={[[L(8) - 1, 1380, 860, 1.9], [coin, 1350, 880, 2], [small + 0.3, 1340, 880, 2.1], [up, 1240, 770, 1.6], [tw + 0.3, 1130, 690, 1.6], [kite, 900, 600, 1.35], [th, 640, 590, 1.5], [L(9), 620, 590, 1.55]]} knocks={[tw - 0.1]} kite={null}
-      teddy={[[0, 'wow'], [tw, 'laugh']]} man={{mood: [[0, 'wow'], [tw, 'laugh']], look: [[0, [GAP, 960]], [tw, [JOY, 500]]], dance: [tw, 99]}}
+      teddy={[[0, 'wow'], [tw, 'laugh']]} man={{x: SHOP + 72, mood: [[0, 'wow'], [tw, 'laugh']], look: [[0, [GAP, 960]], [tw, [JOY, 500]]], dance: [tw, 99]}}
       under={<g><Mouse t={t} shade={0} x={1650} y={G - 4} flip hop={[small, tw]} high={14} />{!out && one}</g>}
       on={<g>
         <Ten t={t} x={TEN + 12} hop={[nine, tw]} high={22} /><Five t={t} dx={-10} hop={(i) => [nine + 0.02, tw + 0.05 + i * 0.05]} />
@@ -292,7 +292,7 @@ const S9: React.FC<{t: number}> = ({t}) => {
   return (
     <Stage t={t} place="toyshop" h={H} floor={G} air="party" shots={[[L(9) - 1, 1100, 620, 1.2], [dr + 0.2, 1330, 620, 1.7], [tr - 0.2, 1400, 620, 1.6], [tr + 0.4, 1560, 630, 1.9], [make, 1300, 620, 1.35], [king, 1080 + 60, 600, 1.8], [one, 1190, 590, 2.15], [L(10), 1200, 590, 2.1]]}>
       <Rug />
-      <Who t={t} name="shopkeeper" x={SHOP + 110} mood="laugh" look={[1200, 640]} dance={[0, 99]} />
+      <Who t={t} name="shopkeeper" x={SHOP + 110} y={G - 14} shade={0} mood="laugh" look={[1200, 640]} dance={[0, 99]} />
       <CounterBack /><CounterFront />
       <Teddy t={t} x={185} y={930} mood="laugh" />
       <g>{[10, 2, 2, 2, 2, 1].map((v, i) => <Coin key={i} t={t} v={v} w={W} x={806 + i * 98 - (i ? 6 : 0)} y={TOP - 16} shade={0.5} hop={[king + i * 0.08, one + i * 0.06]} high={34} />)}</g>
@@ -309,7 +309,7 @@ const S9: React.FC<{t: number}> = ({t}) => {
       </Act>
       {t > tr && <Puffs t={t} at={[tr, LE(9)]} x={1620 + x} y={630} text="note" size={50} />}
       <Who t={t} name="meenu" x={MEENU} pose="stand" mood="laugh" hop={beat} high={34} look={[1100 + x, 640]} />
-      <Who t={t} name="joy" x={JOY} pose="cheer" mood="laugh" look={[1100 + x, 640]} />
+      <Who t={t} name="joy" x={JOY - 34} pose="cheer" mood="laugh" look={[1100 + x, 640]} />
       <Kite t={t} x={490} y={470} held a={10} />
       <Total t={t} n={[[one - 0.1, '₹1']]} x={1020 + x - 118} y={490} size={54} />
     </Stage>
