@@ -199,6 +199,12 @@ const Ring: React.FC<{t: number; a: number; b?: number; x: number; y: number; rx
     <ellipse cx={x} cy={y} rx={rx * pr(t, a, a + 0.35, back)} ry={ry * pr(t, a, a + 0.35, back)} stroke="#ef3f4f" strokeWidth={9} strokeDasharray="26 20" strokeDashoffset={-t * 50} />
   </g>
 ));
+/** points at the sign from above, so that nothing lies on the letters */
+const Arrow: React.FC<{t: number; a: number; b?: number; x: number; y: number}> = ({t, a, b, x, y}) => (
+  <Act t={t} x={x} y={y - 8 - Math.abs(sn(t, 0.9)) * 14} w={50} h={80} shade={0} show={b ? [a, b] : a}>
+    <path d="M0 0L-30 -34H-12V-78H12V-34H30Z" fill="#ef3f4f" stroke="#fff" strokeWidth={7} strokeLinejoin="round" paintOrder="stroke" />
+  </Act>
+);
 const Mouse: React.FC<any> = (p) => <Animal id="mouse" shade={0} s={0.72} {...p} />;
 const Whip: React.FC<{t: number; i: number}> = ({t, i}) => <Change t={t} at={cutAt(i)} kind="whip" />;
 
@@ -288,7 +294,7 @@ const S3: React.FC<{t: number}> = ({t}) => {
         <Gate t={t} board={{hop: mela, high: 30, hot: [[0, -1], [sign, 'े']], jump: [[small, 'े'], [top, 'े'], [sits, 'े'], [you, 'े']]}} />
         <Ride t={t} x={1150} joy={{a: t > like ? Math.sin(cl((t - like) / 0.5) * Math.PI * 0.5) * -9 : 0, mood: [[0, 'wow'], [sign, 'think'], [like, 'happy'], [you, 'laugh']], look: [[0, [800, 220]], [like, 'me']], hop: you, high: 26}} dada={{look: [[0, [800, 220]], [like, 'up']], talk: [[says, sign + 1], [small, LE(3)]]}} />
         <Mouse t={t} x={mix(1150, 1108, pr(t, like, like + 0.5))} y={214} flip hop={[mela, you]} high={26} />
-        <Ring t={t} a={sign + 0.5} x={748} y={146} rx={60} ry={48} />
+        <Arrow t={t} a={sign + 0.4} x={742} y={104} />
         <Ring t={t} a={like + 0.1} x={1136} y={300} rx={122} ry={136} />
       </Fair>
       <Whip t={t} i={4} />
@@ -316,7 +322,7 @@ const S5: React.FC<{t: number}> = ({t}) => {
     <g>
       <Fair t={t} empty shots={[[L(5) - 1, 510, 290, 1.9], [mid, 480, 280, 2], [top + 0.3, 490, 290, 1.95], [joy + 0.6, 640, 600, 1.35], [down, 640, 620, 1.4], [turn, 720, 640, 1.5], [L(6), 720, 640, 1.75]]}>
         <Jalebis t={t} seller={{mood: [[0, 'happy'], [turn, 'wow']], look: [[0, 'up'], [joy, [640, 640]]], talk: [take, down]}} board={{hot: [[0, -1], [L(5), 'े']], jump: [[mid, 'े'], [top, 'े']]}} />
-        <Ring t={t} a={mid} b={joy + 0.2} x={378} y={156} rx={54} ry={42} />
+        <Arrow t={t} a={mid} b={joy + 0.3} x={374} y={112} />
         {p > 0.01 ? (
           <Ride t={t} x={810} p={p} joy={{mood: 'laugh', look: 'left'}} dada={{look: [[0, [370, 200]], [joy, 'left']]}} />
         ) : (
