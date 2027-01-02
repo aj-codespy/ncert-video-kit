@@ -198,7 +198,7 @@ const S1: React.FC<{t: number}> = ({t}) => {
       {t > sit1 + 0.3 && t < goat && <Puffs t={t} at={[sit1 + 0.35, goat - 0.9]} x={560} y={430} text="?" size={80} />}
       <g transform={`translate(${gx - 1440} 0)`}>
         <Animal t={t} id="goat" x={1440} s={1.15} flip a={-4 * pr(t, she, lick)} hop={she - 0.3} high={40} />
-        <g transform="translate(1322 744)"><path d={`M6 -6Q${-120 * tongue} 22 ${-200 * tongue} ${-26 * tongue}Q${-236 * tongue} ${-30 * tongue} ${-230 * tongue} ${-4 * tongue}Q${-130 * tongue} 52 6 9Z`} fill="#ff8fa3" {...K} strokeWidth={4} opacity={cl(tongue * 5)} /></g>
+        <g transform="translate(1322 744)"><path d={`M6 -6Q${-120 * tongue} 22 ${-232 * tongue} ${-26 * tongue}Q${-268 * tongue} ${-30 * tongue} ${-262 * tongue} ${-4 * tongue}Q${-130 * tongue} 52 6 9Z`} fill="#ff8fa3" {...K} strokeWidth={4} opacity={cl(tongue * 5)} /></g>
       </g>
       <Dot t={t} x={p[0]} y={p[1]} r={24 + 8 * (1 - pr(t, 7.5, sit1)) + 8 * pr(t, lick + 0.35, lick + 0.7)} sq={land(t, sit1 - 0.05) + land(t, sit2 - 0.05)} a={t > lick + 0.35 ? (t - lick - 0.35) * 260 : 0} mood={[[0, 'happy'], [still, 'think'], [goat + 0.5, 'wow'], [sit2, 'happy'], [she, 'worry'], [lick, 'shock']]} look={[[0, 'me'], [sit1, 'left'], [still + 0.6, 'me'], [sit2, 'me'], [she, 'right']]} up={t > lick} />
     </Stage>
@@ -270,10 +270,10 @@ const S4: React.FC<{t: number}> = ({t}) => {
   return (
     <Fair t={t} shots={[[L(4) - 1, 1120, 780, 1.9], [me + 0.5, 1120, 770, 1.85], [kab, 1180, 700, 1.5], [put, 1400, 620, 1.75], [shy + 0.5, 1440, 610, 1.9], [down, 1300, 720, 1.5], [L(5), 1280, 730, 1.5]]} knocks={[down + 0.25]} crowd={{hop: [put + 0.2]}}>
       <Horse t={t} x={HX} sit={sit} mood={[[0, 'stiff'], [kab, 'side'], [put, 'wow'], [shy, 'shy']]} on={on ? 'head' : ''} dotProps={{r: 20, mood: 'proud', sq: land(t, put)}} nod={pr(t, shy, shy + 0.5) * 12} wag={0} />
-      <Who t={t} name="kabir" walk={[[kab - 0.9, 830], [kab + 0.1, 1010]]} pose={[[0, 'stand'], [put - 0.5, 'reach'], [put + 0.6, 'cheer'], [down, 'think']]} mood={[[0, 'think'], [kab, 'happy'], [put, 'laugh'], [down, 'worry']]} look={[[0, [1120, 860]], [put - 0.4, [1500, 500]], [down, 'right']]} />
+      <Who t={t} name="kabir" walk={[[kab, 830], [kab + 0.8, 1010]]} pose={[[0, 'stand'], [put - 0.5, 'reach'], [put + 0.6, 'cheer'], [down, 'think']]} mood={[[0, 'think'], [kab, 'happy'], [put, 'laugh'], [down, 'worry']]} look={[[0, [1120, 860]], [put - 0.4, [1500, 500]], [down, 'right']]} />
       <Thing t={t} id="box" x={1120} y={1040} w={190} face={[[0, 'calm'], [down + 0.3, 'wow']]} faceAt={[0, 0.6, 0.5]} />
       {!on && (t < put - 0.7 ? <Dot t={t} x={1120} y={864} r={30} sq={land(t, L(4))} talk={[L(4), kab - 0.1]} wave look="me" /> : <DotOn t={t} a={put - 0.7} b={put} from={[1120, 864]} to={head} r={24} h={130} mood="wow" />)}
-      <Say t={t} at={[me - 0.15, kab + 0.25]} x={1075} y={630} to={[1115, 828]} text="मैं कुछ करूँ?" size={40} />
+      <Say t={t} at={[me - 0.15, kab + 0.12]} x={1075} y={630} to={[1115, 828]} text="मैं कुछ करूँ?" size={40} />
       {t > shy && <Puffs t={t} at={[shy, down]} x={1560} y={470} text="heart" size={44} />}
     </Fair>
   );
@@ -284,12 +284,12 @@ const S5: React.FC<{t: number}> = ({t}) => {
   const put = wd(5, 'लगाया'), dance = wd(5, 'नाची'), no = wd(5, 'घोड़ा'), crowd = wd(5, 'भीड़'), wah = wd(5, 'वाह');
   const head = spot(HX, G + 104, 1, 'head'), tail: P = [HX - 196, G - 212 + 104];
   return (
-    <Fair t={t} shots={[[L(5) - 1, 1290, 730, 1.5], [put, 1130, 790, 1.8], [dance + 0.3, 1130, 790, 1.85], [no + 0.2, 1330, 720, 1.5], [crowd - 0.1, 1600, 760, 1.6], [L(6), 1590, 750, 1.75]]} crowd={{goat: {hop: [wah]}}}>
+    <Fair t={t} shots={[[L(5) - 1, 1290, 730, 1.5], [put, 1130, 790, 1.8], [dance + 0.3, 1130, 790, 1.85], [no + 0.2, 1330, 720, 1.5], [crowd - 0.1, 1600, 760, 1.6], [L(6), 1590, 750, 1.75]]}>
       <Horse t={t} x={HX} sit={1} mood={[[0, 'shy'], [dance, 'side'], [crowd, 'stiff']]} nod={t < dance ? 8 : -8 * pr(t, dance, dance + 0.3)} wag={pr(t, dance - 0.1, dance + 0.1)} on={t < put - 0.55 ? 'head' : t >= put ? 'tail' : ''} dotProps={{r: 20, mood: t > dance ? 'laugh' : 'proud', sq: land(t, put)}} />
       <Who t={t} name="kabir" x={960} pose={[[0, 'think'], [put - 0.5, 'point'], [dance, 'cheer'], [no + 0.3, 'stand']]} mood={[[0, 'think'], [put, 'happy'], [dance, 'laugh'], [no + 0.3, 'sad']]} look={[1110, 830]} />
       <Thing t={t} id="box" x={1170} y={1050} w={150} face="calm" faceAt={[0, 0.6, 0.5]} />
       {t >= put - 0.55 && t < put && <DotOn t={t} a={put - 0.55} b={put} from={head} to={tail} r={20} h={210} mood="wow" />}
-      <Say t={t} at={[wah - 0.1, L(6)]} x={1610} y={500} to={[1525, 735]} text="वाह।" size={46} />
+      <Say t={t} at={[wah - 0.1, L(6)]} x={1785} y={735} to={[1740, 872]} text="वाह।" size={46} />
     </Fair>
   );
 };
@@ -367,7 +367,7 @@ const S8: React.FC<{t: number}> = ({t}) => {
         <path d="M-560 20L-250 -420L-160 -360L40 -690L250 -400L330 -450L620 20Z" fill="#8fa3d9" {...K} strokeWidth={6} />
         <path d="M40 -690L-78 -496L-20 -530L24 -486L82 -536L150 -536Z" fill="#fff" {...K} />
         <path d="M-420 20L-240 -240L-60 20ZM120 20L330 -230L520 20Z" fill="#7a8fca" opacity={0.6} />
-        <Name t={t} text="पहाड" s={190} x={20} y={-350 + hop(wd(8, 'बिंदी', 3))} rim dot wave={t > hill} />
+        <Name t={t} text="पहाड" s={190} x={20} y={-410 + hop(wd(8, 'बिंदी', 3))} rim dot wave={t > hill} />
       </g>
       {/* grass and road run faster */}
       <path d={`M-100 ${870}Q300 846 700 866T1500 862T2100 866V1200H-100Z`} fill="#8ec558" />
@@ -382,7 +382,7 @@ const S8: React.FC<{t: number}> = ({t}) => {
         <path d="M-34 0C-20 -120 -24 -220 -40 -330H44C26 -220 26 -120 42 0Z" fill="#9a6a3c" {...K} />
         <path d="M-200 -380C-290 -470 -220 -600 -120 -590C-90 -700 90 -700 120 -596C230 -610 290 -480 196 -384C150 -310 -130 -310 -200 -380Z" fill="#68b04e" {...K} strokeWidth={6} />
         <path d="M-180 -500Q-150 -560 -96 -556M70 -620Q110 -610 120 -570" stroke="#a7d873" strokeWidth={12} fill="none" strokeLinecap="round" />
-        <Name t={t} text="पेड" s={190} y={-420 + hop(wd(8, 'बिंदी', 1))} rim dot wave={t > tree} />
+        <Name t={t} text="पेड" s={190} y={-450 + hop(wd(8, 'बिंदी', 1))} rim dot wave={t > tree} />
       </g>
       {/* the road sign */}
       <g transform={`translate(${X(road)} 896)`}>
