@@ -24,5 +24,10 @@
   "shared": "parade"
  },
  "video": "1-aejm1-12-v1",
- "ending": 4
+ "ending": 4,
+ "done": {
+  "film": "one-coin-king",
+  "on": "2027-01-02",
+  "length": "1:24"
+ }
 }
