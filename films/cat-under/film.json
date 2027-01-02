@@ -12,8 +12,26 @@
   "Position words: in, on, under, near, far",
   "Comparing sizes: bigger and smaller"
  ],
- "mustSay": ["inside", "on", "under", "near", "far", "bigger", "smaller"],
- "pauses": {"default": 0.7, "8": 2.2},
- "music": {"shared": "sneak"},
- "video": "1-aejm1-01-v1"
+ "mustSay": [
+  "inside",
+  "on",
+  "under",
+  "near",
+  "far",
+  "bigger",
+  "smaller"
+ ],
+ "pauses": {
+  "default": 0.7,
+  "8": 2.2
+ },
+ "music": {
+  "shared": "sneak"
+ },
+ "video": "1-aejm1-01-v1",
+ "done": {
+  "film": "cat-under",
+  "on": "2027-01-02",
+  "length": "1:21"
+ }
 }
