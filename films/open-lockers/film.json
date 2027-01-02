@@ -29,7 +29,13 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Bright, mischievous school-caper instrumental for an animated film: pizzicato strings, marimba, bansuri, tabla and light brass at 112 BPM in D major. Nervous ticking energy at the start, a playful counting groove in the middle, a sudden hush at the surprise, a quick, clever build as the plan comes together, then a warm, tender finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a sunny, dry-witted school sports comedy, no vocals, 120 BPM, D major. Hand claps, light snare rolls, plucky electric bass, marimba, bright brass stabs, a little dholak. 0-12s a proud fanfare that deflates; 12-35s neat and confident, ticking like a stopwatch; 35-60s a drive that keeps stopping dead, then starting again from nothing; 60-85s wide and gliding, one long smooth line; 85-115s clever plucked strings, counting on fingers; 115-150s comic failure, bassoon and slipping rhythm; 150-172s warm and curious, a quiet spark of hope; 172-205s building, claps getting tighter; 205-222s full speed, brass and dholak, never pausing; 222-250s a relaxed, gliding lunch-time groove that ends on one clean final chord.",
+  "dips": [],
+  "from": "lost-relay"
+ },
+ "done": {
+  "film": "open-lockers",
+  "on": "2027-01-02",
+  "length": "3:30"
  }
 }
