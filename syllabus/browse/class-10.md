@@ -182,7 +182,7 @@
   - Where Did the Workers Come From?
   - The Peculiarities of Industrial Growth
   - Market for Goods
-- `10-jess3-05` **Print Culture and the Modern World**
+- `10-jess3-05` 🎬 **Print Culture and the Modern World** · *What Happened When Books Became Cheap?*
   - The First Printed Books
   - Print in Japan
   - Print Comes to Europe
