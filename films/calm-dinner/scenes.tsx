@@ -1,7 +1,7 @@
 // "Why Did the Dinner Stay on the Table?"  One scene per line of script.txt.
 import React from 'react';
 import {L, LE, Layer, Motes, Place, Poof, Pop, Recap, Roll, back, cl, ei, eio, eo, fly, kf, knock, mix, pr, proj, rnd, sn, wd, type Scene, type View} from '@kit';
-import {Actor, Bench, Burst, Mango, Paper, Peacock, Bubble, Bulbs, Bus, Candle, Car, Clock, Doors, Force, Glass, Glints, Glow, Jug, NAVY, PURPLE, Paint, Places, Plate, ROSE, ROYAL, Ring, Ruler, SAFFRON, Sail, SideTable, TABLE, Table, Trolley, Word, at, popIn, type PlateFace} from './cast';
+import {Actor, Bench, Burst, ChairArm, Mango, Paper, Peacock, Bubble, Bulbs, Bus, Candle, Car, Clock, Doors, Force, Glass, Glints, Glow, Jug, NAVY, PURPLE, Paint, Places, Plate, ROSE, ROYAL, Ring, Ruler, SAFFRON, Sail, SideTable, TABLE, Table, Trolley, Word, at, popIn, type PlateFace} from './cast';
 
 type T = {t: number};
 const lin = (x: number) => x;
@@ -49,7 +49,7 @@ const S0: React.FC<T> = ({t}) => {
   const tip = t < kick ? 0 : 95 * pr(t, kick, kick + 0.35, back);
   const stain = pr(t, kick + 0.25, kick + 2.6, eo);
   let v: View;
-  if (shot === 0) v = fly(t, [[0, 220, 640, 1.3], [forty, 1150, 620, 1.28], [then, 1480, 560, 1.55]]);
+  if (shot === 0) v = fly(t, [[0, 330, 720, 2.5], [W(0, 'table'), 360, 712, 2.32], [W(0, 'moves') + 0.9, 760, 640, 1.3], [forty, 1150, 620, 1.28], [then, 1480, 560, 1.55]]);
   else if (shot === 1) v = fly(t, [[then, 300, 650, 2.6], [pea, 340, 640, 2.75]]);
   else if (shot === 2) v = knock(fly(t, [[pea - 0.15, px + 160, 640, 1.75], [kick, JX + 80, 650, 1.7], [beet, JX + 120, 650, 1.55]], 0.5), t, kick + 0.1, 14);
   else v = fly(t, [[beet + 0.15, 1640, 560, 1.7], [LE(0) + 0.8, 1660, 540, 2.0]]);
@@ -245,11 +245,11 @@ const S2: React.FC<T> = ({t}) => {
           <rect x={790} y={630} width={60} height={14} rx={5} fill="url(#cGold)" stroke="#5b3a22" strokeWidth={3} />
           <Candle t={t} x={820} y={632} s={110} lit={lit} smoke={pr(t, snuff, snuff + 1.6)} />
         </g>
-        <Actor t={t} id={close && t < abs ? 'bhandari_horror' : 'bhandari_proud'} x={560} y={1040} h={720} look={!close ? (t > pull ? 'sour' : 'calm') : t < abs ? 'shock' : 'sour'} lx={close && t < abs ? 0.7 : 0.8} a={t > abs ? -1.5 * pr(t, abs, abs + 0.3) : 0} />
+        <Actor t={t} id={close && t < abs ? 'bhandari_horror' : 'bhandari_proud'} x={560} y={1040} h={720} look={!close ? (t > pull ? 'sour' : 'calm') : t < abs ? 'shock' : 'sour'} lx={close && t < abs ? 0.7 : 0.8} talk={t > abs - 0.05 && t < LE(2) ? 1 : 0} a={t > abs ? -1.5 * pr(t, abs, abs + 0.3) : 0} />
         <Actor t={t} id="tara_explain" x={tx} y={ty - tb} h={th} look={t > pull ? 'happy' : 'calm'} lx={-0.7} talk={t > pull - 0.1 && t < pull + 1.2 ? 1 : 0} a={sn(t, 1.3) * 1.5} />
         {!close && (
-          <Bubble x={hx - 300} y={hy - 250} w={440} h={250} tx={hx - 30} ty={hy - 40} p={popIn(t, pull - 0.15) * (1 - pr(t, looks - 0.4, looks - 0.1))}>
-            <g transform={`translate(${hx - 300} ${hy - 330}) scale(0.26)`}>
+          <Bubble x={hx - 220} y={hy - 250} w={440} h={250} tx={hx - 30} ty={hy - 40} p={popIn(t, pull - 0.15) * (1 - pr(t, looks - 0.4, looks - 0.1))}>
+            <g transform={`translate(${hx - 220} ${hy - 330}) scale(0.26)`}>
               <Table t={t} x0={-650} x1={650} y={300} st={{bare: t > pull + 0.4}}>
                 <Places t={t} x0={-650} x1={650} y={300} step={300} s={170} />
               </Table>
@@ -286,7 +286,7 @@ const Haze: React.FC<{t: number; v: View}> = ({t, v}) => (
         <Glow key={i} x={x} y={y} r={120 + 10 * sn(t, 1.7, i * 0.3)} c="#ffd27a" o={0.8} />
       ))}
     </Place>
-    <rect width={1920} height={1080} fill="#fff6ea" opacity={0.32} />
+    <rect width={1920} height={1080} fill="#fff6ea" opacity={0.1} />
     <Layer v={v} d={0.25}>
       <Motes t={t} n={26} c="#fff1c8" o={0.7} r={6} vx={6} vy={-6} />
     </Layer>
@@ -499,17 +499,30 @@ const S4: React.FC<T> = ({t}) => {
         <g clipPath="url(#mag4)">
           <rect x={-400} y={-400} width={800} height={800} fill="#f6ead6" />
           {/* the threads of the cloth, woven over and under, sliding right with the cloth */}
-          {[0, 1, 2, 3, 4, 5].map((r) => (
-            <g key={r} transform={`translate(${(cl2 % 140) - 140 + (r % 2) * 70} ${40 + r * 56})`}>
-              {[...Array(9)].map((_, i) => (
-                <rect key={i} x={-380 + i * 140} y={0} width={124} height={46} rx={23} fill={r % 2 ? '#efe1c8' : '#fbf3e4'} stroke="#c9b28e" strokeWidth={4} />
-              ))}
-            </g>
-          ))}
-          {/* fuzzy fibres standing up from the top row */}
+          {[0, 1, 2, 3, 4, 5].map((r) => {
+            const off = (cl2 % 140) - 140,
+              y0 = 66 + r * 56,
+              ph = r % 2 ? 70 : 0;
+            // the warp: short upright threads that the weft passes over and under
+            const warp = [...Array(8)].map((_, i) => {
+              const x = -420 + i * 140 + off + ph + 70;
+              return <rect key={`w${i}`} x={x - 22} y={y0 - 30} width={44} height={60} rx={20} fill="#e6d3b2" stroke="#b39468" strokeWidth={4} />;
+            });
+            let d = `M${-560 + off + ph} ${y0}`;
+            for (let i = 0; i < 9; i++) d += `q35 -16 70 0t70 0`;
+            return (
+              <g key={r}>
+                {warp}
+                <path d={d} stroke="#b39468" strokeWidth={40} fill="none" strokeLinecap="round" />
+                <path d={d} stroke={r % 2 ? '#f3e6cd' : '#fffaf0'} strokeWidth={30} fill="none" strokeLinecap="round" />
+                <path d={d} stroke="#ffffff" strokeWidth={6} fill="none" opacity={0.7} transform="translate(0 -7)" />
+              </g>
+            );
+          })}
+          {/* fuzzy fibres standing up from the top row, hooking into the plate's bumps */}
           {[...Array(18)].map((_, i) => {
             const x = -420 + i * 50 + (cl2 % 50);
-            return <path key={i} d={`M${x} 44q-4 -22 8 -34q10 -8 4 -22`} stroke="#bfa47c" strokeWidth={5} fill="none" strokeLinecap="round" />;
+            return <path key={i} d={`M${x} 46q-6 -20 6 -32q10 -8 2 -20`} stroke="#a8875a" strokeWidth={5} fill="none" strokeLinecap="round" />;
           })}
           {/* the underside of the plate: smooth to the eye, bumpy up close */}
           <g transform={`translate(${pd * 0.5 - 40} 0)`}>
@@ -580,9 +593,9 @@ const S5: React.FC<T> = ({t}) => {
   const fx = fallen ? mix(plx, catchX, pr(t, tf, ca - 0.05, eo)) : plx,
     fy = fallen ? mix(STOP - 8, catchY, fallP) : STOP - 8,
     fa = fallen ? 150 * pr(t, tf, ca - 0.05) * (back2 ? 0 : 1) : 0;
-  const bx = t < ed - 0.3 ? 240 : mix(240, catchX - 188, pr(t, ed - 0.3, ed + 0.3, eo)) + (t > ed + 0.3 && t < ca - 0.2 ? sn(t, 0.5) * 6 : 0);
+  const bx = t < ed - 0.3 ? 420 : mix(420, catchX - 188, pr(t, ed - 0.3, ed + 0.3, eo)) + (t > ed + 0.3 && t < ca - 0.2 ? sn(t, 0.5) * 6 : 0);
   const pullX = edgeX + 10 + dx;
-  const v = back2 ? fly(t, [[nt - 0.1, 800, 620, 1.35], [LE(5) + 0.6, 760, 600, 1.45]]) : knock(fly(t, [[L(5) - 0.4, 980, 640, 1.15], [sl, 1000, 650, 1.25], [ed, 1080, 680, 1.4], [ov, 1100, 700, 1.3], [ca, 1060, 700, 1.32]]), t, ca - 0.15, 12);
+  const v = back2 ? fly(t, [[nt - 0.1, 800, 620, 1.35], [LE(5) + 0.6, 760, 600, 1.45]]) : knock(fly(t, [[L(5) - 0.4, 900, 640, 1.12], [sl, 940, 650, 1.18], [W(5, 'rides'), 960, 652, 1.22], [ed - 0.3, 1000, 660, 1.3], [ed, 1080, 680, 1.4], [ov, 1100, 700, 1.3], [ca, 1060, 700, 1.32]]), t, ca - 0.15, 12);
   const [fx2] = at('tara_pull', 0, 0, 760, 190, 510);
   const tx = pullX - fx2;
   return (
@@ -599,16 +612,16 @@ const S5: React.FC<T> = ({t}) => {
           {back2 && <Actor t={t} id="tara_explain" x={1270} y={SF + 6} h={760} look="sour" lx={-1} />}
           {fallen && !back2 && <Plate t={t} x={fx} y={fy} s={150} tilt={0.27} a={fa} face="wow" />}
           {back2 ? (
-            <Actor t={t} id="bhandari_proud" x={640} y={SF + 14} h={760} look="smug" lx={0.6} />
+            <Actor t={t} id="bhandari_proud" x={640} y={SF + 14} h={760} look="smug" lx={0.6} talk={t > nt - 0.05 && t < W(5, 'he', 1) ? 1 : 0} />
           ) : (
             t < ed - 0.3 ? (
-              <Actor t={t} id="bhandari_proud" x={240} y={SF + 14} h={760} look={t > W(5, 'rides') ? 'shock' : 'sour'} lx={0.8} a={sn(t, 1.1) * 1.2} />
+              <Actor t={t} id="bhandari_proud" x={420} y={SF + 14} h={760} look={t > W(5, 'rides') ? 'shock' : 'sour'} lx={0.8} a={sn(t, 1.1) * 1.2} />
             ) : (
               <Actor t={t} id="bhandari_catch" x={bx} y={SF + 20} h={760} look={t > ca - 0.1 ? 'calm' : t > ov ? 'shock' : 'sour'} lx={0.6} ly={t > ov ? -0.6 : 0} />
             )
           )}
           <Poof t={t} a={ed + 0.25} x={catchX - 300} y={SF + 10} r={110} n={9} c="#fff3dc" />
-          <Poof t={t} a={ed - 0.3} x={240} y={SF + 10} r={90} n={7} c="#fff3dc" seed={4} />
+          <Poof t={t} a={ed - 0.3} x={420} y={SF + 10} r={90} n={7} c="#fff3dc" seed={4} />
           <Glints t={t} pts={t > nt ? [[SX + 60, STOP - 30], [SX - 50, STOP - 20]] : []} r={26} />
         </Layer>
       </Pantry>
@@ -641,11 +654,11 @@ const S6: React.FC<T> = ({t}) => {
       <Paint />
       <Pantry t={t} v={v}>
         <Layer v={v}>
-          <Actor t={t} id={t < tug ? 'bhandari_proud' : 'bhandari_horror'} x={1330} y={SF - 110} h={520} look={t < tug ? 'sour' : 'shock'} lx={-0.8} />
+          {!close && <Actor t={t} id={t < tug ? 'bhandari_proud' : 'bhandari_horror'} x={1330} y={SF - 110} h={520} look={t < tug ? 'sour' : 'shock'} lx={-0.8} />}
           <SideTable x={SX} y={SF} w={SW} dx={dx} gone={gone} dir={-1}>
             <Plate t={t} x={SX + shift + wob} y={STOP - 8} s={150} tilt={0.27} a={wob * 0.6} face={t > lo - 0.2 ? 'offended' : t > tug ? 'wow' : null} />
           </SideTable>
-          <Actor t={t} id="tara_pull" x={SX - SW / 2 - 10 - ldx * 0.4 - fx2} y={SF + 6} h={760} flip look={t > tug ? 'happy' : 'grit'} lx={1} a={t > tug ? -6 * pr(t, tug, tug + 0.15) : 0} />
+          <Actor t={t} id="tara_pull" x={SX - SW / 2 - 10 - ldx * 0.4 - fx2} y={SF + 6} h={760} flip look={t > tug ? 'happy' : 'grit'} lx={1} a={t > tug ? -6 * pr(t, tug, tug + 0.15) : 4 * pr(t, fa, tug - 0.05, eio) + sn(t, 0.7) * 0.8} />
           {t > tug && t < tug + 0.6 && [0, 1, 2, 3].map((i) => <path key={i} d={`M${SX + 260} ${STOP - 30 + i * 32}H${SX - 380}`} stroke="#fff" strokeWidth={12} strokeLinecap="round" opacity={1 - pr(t, tug + 0.1, tug + 0.6)} />)}
           {t > tug && t < tug + 0.5 && (
             <path d={`M${SX - SW / 2 - ldx} ${STOP - 6}h-200`} stroke="#fff" strokeWidth={50} strokeLinecap="round" opacity={1 - pr(t, tug, tug + 0.5)} />
@@ -676,9 +689,9 @@ const S7: React.FC<T> = ({t}) => {
     dx = q * 400,
     contact = dx < 380,
     gx = 960,
-    top = 760;
+    top = 1030 - 560 * 0.82 - 10; // the plate's seat on the table top
   const two = t > ev - 0.1;
-  const v = two ? fly(t, [[ev - 0.1, 900, 600, 1.4], [st, 1250, 620, 1.3], [ine, 1150, 600, 1.12], [LE(7) + 0.6, 1100, 590, 1.1]]) : fly(t, [[L(7) - 0.4, 960, 620, 1.3], [sp, 960, 640, 1.55], [sh + 0.5, 960, 620, 1.45]]);
+  const v = two ? fly(t, [[ev - 0.1, 1160, 600, 1.4], [st, 1250, 620, 1.3], [ine, 1150, 600, 1.12], [LE(7) + 0.6, 1100, 590, 1.1]]) : fly(t, [[L(7) - 0.4, 960, 620, 1.3], [sp, 960, 640, 1.55], [sh + 0.5, 960, 620, 1.45]]);
   const sw = 1 + 0.4 * pr(t, ev, re);
   return (
     <g>
@@ -696,13 +709,13 @@ const S7: React.FC<T> = ({t}) => {
         <SideTable x={gx} y={1030} w={560} dx={dx} gone={t > sh} dir={-1}>
           <Plate t={t} x={gx - (contact ? dx * 0.012 : 3.6)} y={1030 - 560 * 0.82 - 10} s={190} tilt={0.27} face={two ? (t > re ? 'stubborn' : 'calm') : 'wow'} />
         </SideTable>
-        <Sail t={t} p={pr(t, sh, sh + 4, lin) * 0.5} x={gx - 300} y={760} w={560} dir={-1} stain={false} />
+        <Sail t={t} p={pr(t, sh, sh + 4, lin) * 0.5} x={gx - 300} y={top + 20} w={560} dir={-1} stain={false} />
         {/* friction: only while the cloth is still under the plate */}
-        {!two && contact && t > fr && <Force x={gx - 10} y={top - 20} ang={180} len={150} c={TEAL} w={30} o={0.6 + 0.4 * Math.abs(sn(t, 0.25))} />}
-        {!two && <Ring x={gx} y={top - 70} r={190} q={pr(t, fr - 0.3, sh, lin)} o={pr(t, fr - 0.3, fr) * (1 - pr(t, ev - 0.4, ev - 0.1))} />}
+        {!two && contact && t > fr && <Force x={gx - 100} y={top + 4} ang={180} len={150} c={TEAL} w={30} o={0.6 + 0.4 * Math.abs(sn(t, 0.25))} />}
+        {!two && <Ring x={gx} y={top} r={190} q={pr(t, fr - 0.3, sh, lin)} o={pr(t, fr - 0.3, fr) * (1 - pr(t, ev - 0.4, ev - 0.1))} />}
         {/* the speed the plate picked up: hardly any */}
         {!two && t > sh - 0.3 && (
-          <g opacity={pr(t, sh - 0.3, sh)} transform={`translate(${gx - 520} ${top - 300})`}>
+          <g opacity={pr(t, sh - 0.3, sh)} transform={`translate(${gx - 520} ${top - 150})`}>
             <rect x={0} y={0} width={70} height={300} rx={20} fill="#fff" stroke={NAVY} strokeWidth={6} />
             <rect x={10} y={280} width={50} height={10} rx={5} fill={TEAL} />
             <Word x={35} y={-24} s={44} c={NAVY}>
@@ -795,7 +808,7 @@ const S8: React.FC<T> = ({t}) => {
       )}
       {t < br - 0.2 && <Force x={1480} y={170} ang={0} len={260} p={pr(t, L(8) + 1, L(8) + 1.5)} c="#ffffff" w={34} o={0.9} />}
       {t < br - 0.2 && (
-        <Word x={1610} y={130} s={46} c={NAVY} o={pr(t, L(8) + 1, L(8) + 1.5)}>
+        <Word x={1610} y={122} s={46} c={NAVY} o={pr(t, L(8) + 1, L(8) + 1.5)}>
           bus moving
         </Word>
       )}
@@ -930,7 +943,7 @@ const S10: React.FC<T> = ({t}) => {
     hand = (330 - 960) * k; // from the hands back to the feet
   const shot = t < em - 0.1 ? 0 : t < fu - 0.1 ? 1 : 2;
   if (shot === 0) {
-    const v = fly(t, [[L(10) - 0.4, 960, 600, 1.1], [ma, 980, 620, 1.18], [em, 1000, 640, 1.22]]);
+    const v = fly(t, [[L(10) - 0.4, 700, 640, 1.28], [ma, 760, 630, 1.2], [W(10, 'inertia'), 1180, 640, 1.26], [W(10, 'knows'), 1000, 620, 1.14], [em, 980, 630, 1.16]]);
     return (
       <g>
         <Paint />
@@ -941,7 +954,7 @@ const S10: React.FC<T> = ({t}) => {
         <Layer v={v}>
           <Trolley t={t} x={560} y={1040} s={TS} />
           <Trolley t={t} x={1420} y={1040} s={TS} load={1} />
-          <Actor t={t} id="bhandari_proud" x={990} y={1050} h={H} look="smug" lx={sn(t, 2.4)} a={sn(t, 1.6) * 0.8} />
+          <Actor t={t} id="bhandari_proud" x={990} y={1050} h={700} look={t > W(10, 'knows') ? 'smug' : 'calm'} lx={t < W(10, 'inertia') ? -0.9 : t < W(10, 'knows') ? 0.9 : 0} a={sn(t, 1.6) * 0.8} />
           <Word x={560} y={560} s={52} c={NAVY} o={pr(t, ma, ma + 0.3)}>
             small mass
           </Word>
@@ -949,7 +962,7 @@ const S10: React.FC<T> = ({t}) => {
             big mass
           </Word>
         </Layer>
-        <Pop t={t} a={ma - 0.1} x={960} y={170} s={96} c={GOLD2} edge={NAVY}>
+        <Pop t={t} a={ma - 0.1} x={960} y={150} s={84} c={GOLD2} edge={NAVY}>
           more mass, more inertia
         </Pop>
       </g>
@@ -1124,7 +1137,7 @@ const S11: React.FC<T> = ({t}) => {
     );
   }
   // a few quiet words to the candlesticks
-  const v = fly(t, [[mr - 0.1, 160, 470, 1.8], [qu, 200, 450, 1.95], [LE(11) + 0.6, 230, 440, 2.0]], 0.5);
+  const v = fly(t, [[mr - 0.1, 160, 458, 1.65], [qu, 200, 450, 1.7], [LE(11) + 0.6, 230, 440, 1.75]], 0.5);
   const bow = pr(t, qu - 0.4, qu, eio) * (1 - pr(t, qu + 1.0, qu + 1.6, eio));
   const lean = bow * 12;
   return (
@@ -1171,7 +1184,7 @@ const S12: React.FC<T> = ({t}) => {
   const go = two + 0.05,
     gone = t > go;
   const [fx] = at('tara_pull', 0, 0, 640, 190, 510);
-  const v = knock(fly(t, [[L(12) - 0.4, 980, 600, 1.03], [go, 980, 600, 1.03], [sa, 960, 560, 1.06], [hu, 760, 600, 1.12], [ex + 0.5, 420, 560, 1.25], [ba + 0.6, 520, 590, 1.32], [LE(12) + 0.6, 560, 560, 1.22]]), t, go, 10);
+  const v = knock(fly(t, [[L(12) - 0.4, 980, 600, 1.03], [go, 980, 600, 1.03], [sa, 960, 560, 1.06], [hu, 760, 600, 1.12], [ex + 0.5, 420, 560, 1.25], [ba + 0.6, 520, 555, 1.32], [LE(12) + 0.6, 560, 560, 1.22]]), t, go, 10);
   const tug = gone ? 1 : 0;
   return (
     <g>
@@ -1242,7 +1255,7 @@ const S13: React.FC<T> = ({t}) => {
           <MarbleTop />
           <ellipse cx={860} cy={700} rx={600} ry={150} fill="none" stroke={NAVY} strokeWidth={5} strokeDasharray="22 14" opacity={pr(t, sl - 0.3, sl)} />
           <Plate t={t} x={860 + shift} y={700} s={1200} tilt={0.25} face={t > fr ? 'wow' : 'calm'} />
-          <Ruler x={1340} y={880} n={20} mm={mm} />
+          <Ruler x={1300} y={880} n={15} mm={mm} />
           <path d={`M${1460} 860V${740}M${1460 + mm} 860V740`} stroke={ROSE} strokeWidth={6} opacity={pr(t, sl, sl + 0.3)} />
           <Force x={1300} y={500} ang={0} len={160} p={pr(t, fr, fr + 0.3, back)} c={TEAL} w={34} o={t > fr + 1.3 ? 0.5 + 0.5 * Math.abs(sn(t, 0.3)) : 1} />
         </Layer>
@@ -1334,7 +1347,7 @@ const S14: React.FC<T> = ({t}) => {
             }
           />
           {/* the table's brass nameplate */}
-          <g transform={`translate(760 ${TY + 70})`}>
+          <g transform={`translate(980 ${TY + 70})`}>
             <rect x={-200} y={-34} width={400} height={68} rx={12} fill="url(#cGold)" stroke="#5b3a22" strokeWidth={4} />
             <Word x={0} y={14} s={40} c="#5b3a22" edge="#fff3c0">
               {"NEWTON'S TABLE"}
@@ -1344,6 +1357,12 @@ const S14: React.FC<T> = ({t}) => {
         </Table>
         <Glints t={t} pts={[[-200, TY - 60], [250, TY - 90], [800, TY - 50], [1200, TY - 100], [520, TY - 10], [40, TY - 30]]} r={t > ad ? 28 : 12} />
       </Layer>
+      {/* from the Maharani's own seat: the carved arm of her chair in the foreground */}
+      {!close && (
+        <Layer v={v}>
+          <ChairArm x={250} y={770} s={1.2} />
+        </Layer>
+      )}
       {close && (
         <g transform={`translate(560 330) scale(${popIn(t, bl - 0.5)})`}>
           <clipPath id="pk14">
@@ -1367,18 +1386,18 @@ const S14: React.FC<T> = ({t}) => {
 
 export const SCENES: Scene[] = [
   {C: S0},
-  {C: S1, from: ['#fff3d6', 960, 620]},
+  {C: S1, k: 'zoom', from: ['#fff3d6', 1100, 560]},
   {C: S2, from: ['#e0607e', 960, 640]},
   {C: S3, from: ['#fff6c0', 760, 700]},
-  {C: S4, k: 'dis'},
+  {C: S4, k: 'cut'},
   {C: S5, from: ['#f39a1e', 900, 640]},
   {C: S6, k: 'cut'},
   {C: S7, from: ['#ffffff', 960, 700]},
   {C: S8, from: ['#fff3c4', 960, 540]},
-  {C: S9, k: 'dis'},
+  {C: S9, k: 'zoom', from: ['#fff3c4', 960, 600]},
   {C: S10, from: ['#f39a1e', 960, 700]},
   {C: S11, from: ['#ffd27a', 960, 560]},
-  {C: S12, k: 'dis'},
+  {C: S12, k: 'cut'},
   {C: S13, from: ['#ffffff', 860, 700]},
   {C: S14, from: ['#ffd27a', 960, 600]},
 ];
