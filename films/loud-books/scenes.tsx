@@ -250,8 +250,8 @@ const S2: React.FC<T> = ({t}) => {
       hot = cl(1 - (t - born) * 0.8);
     const x0 = 420 + rnd(i) * 40,
       y0 = 870,
-      x1 = 470 + i * 34,
-      y1 = 930,
+      x1 = 510 + (i % 9) * 36,
+      y1 = 930 - Math.floor(i / 9) * 62,
       x2 = 560 + col * 36,
       y2 = 848 + row * 42;
     const x = mix(mix(x0, x1, inRow), x2, inPage),
@@ -759,7 +759,9 @@ const S6: React.FC<T> = ({t}) => {
     q2 = pr(t, into + 0.2, straight - 0.1, eio),
     q3 = pr(t, back2 - 0.2, LE(6) + 0.5, eio);
   const mouth: [number, number] = [people[1].x, 820],
-    amouth: [number, number] = [AX - 20, AY - 455];
+    amouth: [number, number] = [AX - 105, AY - 490],
+    BX = AX - 330,
+    BY = AY - 540;
   return (
     <g>
       <Paint />
@@ -772,7 +774,7 @@ const S6: React.FC<T> = ({t}) => {
         <ellipse cx={AX} cy={AY + 2} rx={110} ry={14} fill="#2a0f04" opacity={0.3} />
         <Kid t={t} id="anselmo_read" x={AX} y={AY} gh={AH} a={sn(t, 1.2) * 2} mood={t > straight ? 'happy2' : t < s2 ? 'happy2' : 'calm'} lx={-0.4} ly={0.5} />
         <Book t={t} x={bx} y={by + 4} w={140} open={1} fy={0.62} a={-4} seed={5} pic={t > into + 0.8 ? 0 : -1} />
-        {t < s2 && <Rings t={t} x={AX - 10} y={AY - 470} a={hear - 0.3} n={4} dir={-1} />}
+        {t < s2 && <Rings t={t} x={AX - 80} y={AY - 470} a={hear - 0.3} n={4} dir={-1} />}
         {people.map((p, i) => (
           <g key={i}>
             <Folk t={t} x={p.x} y={1150} s={0.9} seed={p.seed} book={p.reader ? 1 : 0} look={p.reader ? -0.3 : 0.4} hop={t > into && t < into + 0.4 ? Math.sin(((t - into) / 0.4) * Math.PI) * 10 : 0} />
@@ -789,11 +791,11 @@ const S6: React.FC<T> = ({t}) => {
         {/* the story: from a mouth into the press, out on a sheet, back out of Anselmo's mouth */}
         {t > mouths - 0.4 && t < into + 0.1 && <Bubble t={t} x={mix(mouth[0] + 40, PX - 40, q1)} y={mix(mouth[1] - 160, PY - 280, q1) - Math.sin(q1 * Math.PI) * 120} r={mix(70, 40, q1)} tx={mix(mouth[0], PX - 40, q1)} ty={mix(mouth[1] - 40, PY - 200, q1)} kind="dragon" p={popIn(t, mouths - 0.4)} />}
         {q2 > 0 && q2 < 1 && <Sheet x={mix(PX + 60, bx, q2)} y={mix(PY - 120, by - 10, q2) - Math.sin(q2 * Math.PI) * 40} w={mix(110, 70, q2)} pic={0} lines={3} a={q2 * 360} />}
-        {t > straight - 0.1 && <Bubble t={t} x={AX - 230} y={AY - 620} r={80} tx={amouth[0]} ty={amouth[1]} kind="dragon" p={popIn(t, straight - 0.1) * (1 - pr(t, LE(6) + 0.4, LE(6) + 0.6))} />}
+        {t > straight - 0.1 && <Bubble t={t} x={BX} y={BY} r={80} tx={amouth[0]} ty={amouth[1]} kind="dragon" p={popIn(t, straight - 0.1) * (1 - pr(t, LE(6) + 0.4, LE(6) + 0.6))} />}
         {[0, 2, 5].map((k, i) => {
           const q = cl(q3 * 1.3 - i * 0.15);
           return q > 0 && q < 1 ? (
-            <g key={k} transform={`translate(${mix(AX - 230, people[k].x, q)} ${mix(AY - 620, 860, q) - Math.sin(q * Math.PI) * 120}) scale(${mix(0.5, 0.36, q)})`}>
+            <g key={k} transform={`translate(${mix(BX, people[k].x, q)} ${mix(BY, 860, q) - Math.sin(q * Math.PI) * 120}) scale(${mix(0.5, 0.36, q)})`}>
               <TaleIconFly t={t} />
             </g>
           ) : null;
@@ -838,7 +840,7 @@ const PORTRAIT = (t: number, x: number, y: number, n: string, p: number) =>
         <ellipse rx={92} ry={120} />
       </clipPath>
       <g clipPath={`url(#por${n})`}>
-        <Kid t={t + x} id="anselmo_read" x={30} y={1290} gh={1500} mood="happy2" lx={0.4} />
+        <Kid t={t + x} id="anselmo_read" x={-at('anselmo_read', 0, 0, 1000, 350, 0)[0]} y={-at('anselmo_read', 0, 0, 1000, 0, 165)[1]} gh={1000} mood="happy2" lx={0.4} />
       </g>
       <rect x={-56} y={130} width={112} height={44} rx={10} fill={IVORY} stroke={INKY} strokeWidth={4} />
       <text textAnchor="middle" y={164} fontFamily={fontFamily} fontWeight={800} fontSize={36} fill={PLUM}>
@@ -879,7 +881,7 @@ const S7: React.FC<T> = ({t}) => {
         {t < but - 0.2 && PORTRAIT(t, 1200, 280, 'II', popIn(t, every + 0.2))}
         {t < but - 0.2 && PORTRAIT(t, 1440, 310, 'III', popIn(t, wd(7, 'Anselmo', 2)))}
         {t > wd(7, 'exactly') && t < but - 0.2 && (
-          <g transform={`translate(1200 330) rotate(-8) scale(${popIn(t, wd(7, 'exactly'))})`}>
+          <g transform={`translate(1200 565) rotate(-8) scale(${popIn(t, wd(7, 'exactly'))})`}>
             <rect x={-230} y={-46} width={460} height={92} rx={14} fill={IVORY} fillOpacity={0.85} stroke={VERM} strokeWidth={10} />
             <text textAnchor="middle" y={20} fontFamily={fontFamily} fontWeight={800} fontSize={56} fill={VERM}>
               IDENTICAL
