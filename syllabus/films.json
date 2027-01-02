@@ -192,7 +192,7 @@
   "chapter": "1-ahsr1-02",
   "topic": "Telling apart the signs ा and ी",
   "video": "1-ahsr1-02-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/dada-dadi"
  },
  "dadi-secret": {
@@ -1091,7 +1091,7 @@
   "chapter": "1-aemr1-09",
   "topic": "Colour names in a rainbow",
   "video": "1-aemr1-09-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/rainbow-queue"
  },
  "rang-wala-chehra": {
@@ -1422,7 +1422,7 @@
   "chapter": "1-ahsr1-06",
   "topic": "Small numbers in Hindi: एक, दो, तीन",
   "video": "1-ahsr1-06-v1",
-  "stage": "script",
+  "stage": "built",
   "branch": "film/teen-saathi"
  },
  "the-goat-ate-the-bill-how-much-butter-is-there": {
