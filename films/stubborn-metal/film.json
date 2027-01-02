@@ -29,7 +29,13 @@
   "default": 0.7
  },
  "music": {
-  "prompt": "Bright, cheeky Indian festival comedy instrumental for an animated film: shehnai, dholak, pizzicato strings, glockenspiel and brass at 104 BPM in D major. Pompous and brassy as the big lights arrive, a sudden tiny glockenspiel sparkle for the little torch, curious and bouncy through the puzzle and the coconut game, a warm rising swell at the discovery, then a sly playful finish. No vocals.",
-  "dips": []
+  "prompt": "Instrumental underscore for a funny garden-party mystery in an animated explainer, no vocals, 112 BPM, D major. Light Indian party band: plucked sitar and mandolin, clarinet, tabla, hand claps, upright bass, glockenspiel, spoons on glass. 0-15s a splash and a cheeky question; 15-55s sunny kitchen, confident and bouncy; 55-88s hotter and hotter, a comic tango that wobbles, then tiptoe suspense; 88-125s curious and clear, one plucked note per idea; 125-155s steady clever groove, bright bells when it clicks; 155-168s tense ticking; 168-205s fast joyful rescue, wedding brass arrives by accident; 205-218s almost silent, one held note, then a warm burst; 218-240s relaxed party ending with one last splash.",
+  "dips": [],
+  "from": "fair-mix"
+ },
+ "done": {
+  "film": "stubborn-metal",
+  "on": "2027-01-02",
+  "length": "3:29"
  }
 }
